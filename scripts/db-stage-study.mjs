@@ -1,3 +1,4 @@
+import { readGuide } from '../apps/web/lib/study-guide.ts';
 import pg from 'pg';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -22,6 +23,11 @@ export async function stageStudy(client, notes = null) {
         [study.id, arabic.id, study.surah, study.ayah, study.question, study.scope]);
       if (draft) await client.query(`UPDATE sirat_sources.verse_studies SET comparison_note=$2
         WHERE id=$1 AND import_id=$3 AND comparison_note IS NULL`, [study.id, draft.comparison, arabic.id]);
+      if (draft?.guide) {
+        const guide = readGuide(draft.guide, study.references.map(([id]) => id));
+        await client.query(`UPDATE sirat_sources.verse_studies SET reading_guide=$2
+          WHERE id=$1 AND import_id=$3 AND reading_guide IS NULL`, [study.id, guide, arabic.id]);
+      }
       for (const [id, work, tradition, edition, locator, url, question] of study.references) {
         if (draft && !draft[id]?.trim()) throw new Error('Source note missing');
         await client.query(`INSERT INTO sirat_sources.report_references

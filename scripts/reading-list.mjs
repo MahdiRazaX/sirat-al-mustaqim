@@ -40,6 +40,10 @@ export const studies = [
     scope: 'Consider the meaning of walī and whether the description of bowing identifies a particular act of charity.',
     references: [
       light(4, 'Section 8', '5:55', 'enlightening-commentary-light-holy-quran-vol-4/section-8-surah-al-maidah-verses-51-56-relation-muslims-their-opponents', 'How does the ring account inform the meaning of guardianship?'),
+      ['kafi-1-4-64-4', 'Al-Kāfī', shia, 'Thaqalayn', 'Volume 1 · book 4 · chapter 64 · hadith 4, opening and grading panel', 'https://thaqalayn.com/hadith/1/4/64/4', 'Which part of the account connects authority with Ghadir?'],
+      ['tabari-5-55', 'Al-Ṭabarī · Jāmiʿ al-bayān', sunni, 'King Saud University Arabic', '5:55 · reports 12210–12214 and note 77', 'https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya55.html', 'How does al-Suddī combine the ring episode with a collective reading?'],
+      ['kathir-ar-5-55', 'Ibn Kathīr · Tafsīr al-Qurʾān al-ʿaẓīm', sunni, 'King Saud University Arabic', '5:55 · Ibn Mardawayh’s route via al-Ḍaḥḥāk and the following comment', 'https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya55.html', 'Which link does Ibn Kathīr challenge?'],
+      ['grammar-5-55', 'Quranic Arabic Corpus', 'Arabic grammar', 'University of Leeds', 'Syntactic treebank · 5:55 · words 1–13', 'https://corpus.quran.com/treebank.jsp?chapter=5&verse=55', 'How does the final clause relate to the preceding verbs?'],
       ibnKathir('5:55', 'How does the commentary understand the reference to bowing?'),
     ],
   },

@@ -164,8 +164,18 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
       const query = 'SELECT sirat_sources.verse_study_preview($1,$2,$3) AS studies';
       const all = (await app!.query(query, [first.importId, null, null])).rows[0].studies;
       assert.equal(all.length, 7);
-      assert.equal(all.flatMap((study: {references: unknown[]}) => study.references).length, 21);
-      for (const item of all) {
+      assert.equal(all.flatMap((study: {references: unknown[]}) => study.references).length, 25);
+      const guide = { digest: 'a'.repeat(64), grammar: 'grammar-5-55', words: [{ meaning: 'Synthetic' }],
+        compare: [{ heading: 'Fixture', body: 'Synthetic', sources: ['tabari-5-55'] }],
+        transmission: [{ heading: 'Fixture', body: 'Synthetic', sources: ['kafi-1-4-64-4'] }] };
+      const notes = Object.fromEntries(all.map((item: {id: string; references: {id: string}[]}) =>
+        [item.id, { comparison: 'Synthetic', ...Object.fromEntries(item.references.map(r => [r.id, 'Synthetic'])) }]));
+      await assert.rejects(stageStudy(admin!, { ...notes, wilayah: { ...notes.wilayah, guide: { ...guide, grammar: 'missing' } } }), /Incomplete study guide/);
+      await stageStudy(admin!, { ...notes, wilayah: { ...notes.wilayah, guide } });
+      await stageStudy(admin!);
+      assert.deepEqual((await app!.query(query, [first.importId, 5, 55])).rows[0].studies[0].guide, guide);
+      const staged = (await app!.query(query, [first.importId, null, null])).rows[0].studies;
+      for (const item of staged) {
         const result = (await app!.query(query, [first.importId, item.surah, item.ayah])).rows[0].studies;
         assert.deepEqual(result, [item]);
       }
