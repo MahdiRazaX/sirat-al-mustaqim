@@ -27,6 +27,16 @@ export async function stageStudy(client, notes = null) {
         const guide = readGuide(draft.guide, study.references.map(([id]) => id));
         await client.query(`UPDATE sirat_sources.verse_studies SET reading_guide=$2
           WHERE id=$1 AND import_id=$3 AND reading_guide IS NULL`, [study.id, guide, arabic.id]);
+        // Append only to an identical, unextended draft. Never replace an existing dossier.
+        if (guide.dossier) {
+          const match = await client.query(`UPDATE sirat_sources.verse_studies SET reading_guide=$2::jsonb
+            WHERE id=$1 AND import_id=$3 AND reading_guide=($2::jsonb - 'dossier')
+              AND NOT (reading_guide ? 'dossier') RETURNING id`, [study.id, guide, arabic.id]);
+          if (!match.rowCount) {
+            const same = await client.query('SELECT id FROM sirat_sources.verse_studies WHERE id=$1 AND import_id=$2 AND reading_guide=$3::jsonb', [study.id, arabic.id, guide]);
+            if (!same.rowCount) throw new Error('The stored guide differs from the supplied draft.');
+          }
+        }
       }
       for (const [id, work, tradition, edition, locator, url, question] of study.references) {
         if (draft && !draft[id]?.trim()) throw new Error('Source note missing');

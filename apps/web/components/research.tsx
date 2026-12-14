@@ -3,21 +3,35 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { VerseJump } from "./verse-jump";
+import { ClassificationKey } from "./dossier";
+import { EnglishResults } from "./english-results";
 import { EvidenceResults } from "./evidence-results";
 import { matchingTopics } from "../lib/topics";
 import { TopicList } from "./topic-list";
 
 export function SearchPage() {
-  const query = (useSearchParams().get("q") || "").slice(0, 200).trim();
+  const input = useSearchParams();
+  const query = (input.get("q") || "").slice(0, 200).trim();
+  const options = new URLSearchParams({q:query});
+  for (const key of ["mode", "scope", "page", "surah"]) {
+    const value = input.get(key);
+    if (value) options.set(key, value);
+  }
+  const english = /[a-z]/iu.test(query);
+  const params = options.toString();
   return <div className="page-container home-studies">
     <h1>Search</h1>
     <div className="search-form"><VerseJump key={query} id="search-query" label="Search the collection" initial={query} topics/></div>
     <nav className="study-links search-examples" aria-label="Example searches">
-      <span>Try</span>{["Muslim 2408a", "ring", "Umm Salamah"].map(term =>
+      <span>Try</span>{["mercy", "straight path", "Muslim 2408a", "ring"].map(term =>
         <Link key={term} href={"/search/?q=" + encodeURIComponent(term)}>{term}</Link>)}
     </nav>
     {query && <h2 className="search-heading">Results for “<bdi>{query}</bdi>”</h2>}
-    {query && <EvidenceResults key={query} query={query}/>}
+    {english && <>
+      <nav className="study-links search-jumps" aria-label="Jump to results"><a href="#english">Quran</a><a href="#research">Mizan &amp; Turath</a></nav>
+      <EnglishResults key={params} params={params}/>
+    </>}
+    {query && <div id="research" tabIndex={-1}><EvidenceResults key={query} query={query}/></div>}
     {(!query || matchingTopics(query).length > 0) && <>
       <h2>{query ? "Matching topics" : "All studies"}</h2>
       <TopicList query={query}/>
@@ -33,9 +47,12 @@ export function MethodologyPage() {
     <p>Read the Arabic alongside Talal Itani’s English translation. The chapter and verse identify the passage in the displayed edition. A related verse points to an interpretation made in a cited source. <Link href="/licenses/">Inspect the editions and licenses.</Link></p>
     <h2>Mizan</h2>
     <p>Each question compares particular texts from a Twelver Shia editorial perspective, with Sunni readings alongside them. The notes describe the arguments of the named sources. Each study awaits independent scholarly review.</p>
+    <p>A level scale marked pending means review is open. A released finding can favour either named position, identify common ground, remain inconclusive or record insufficient evidence. No numerical score is calculated.</p>
+    <ClassificationKey mizan/>
     <h2>Turath</h2>
     <p>Follow the exact edition and locator to check a report in context. Versions can share a narrator or source. Judging authenticity, transmission and theological implications requires a separate assessment.</p>
-    <Link href="/mizan/">Browse the studies</Link>
+    <ClassificationKey mizan={false}/>
+    <div className="study-links"><Link href="/mizan/">Browse the studies</Link><Link href="/turath/#archive">Browse the archive</Link></div>
   </article>;
 }
 

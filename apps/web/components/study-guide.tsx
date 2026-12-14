@@ -7,7 +7,7 @@ export function ReadingGuide({ study, mizan }: { study: VerseStudy; mizan: boole
   const guide = study.guide;
   if (!guide) return null;
   const entries = mizan ? guide.compare : guide.transmission;
-  return <section className="reading-guide">
+  return <section className="reading-guide" tabIndex={-1} id={study.id + (mizan ? "-positions" : "-narrative")}>
     <p className="eyebrow">Draft · Pending scholarly review</p>
     <h3>{mizan ? "Comparing the evidence" : "Tracing the reports"}</h3>
     <nav className="study-links" aria-label="Read the surrounding passage">

@@ -1,5 +1,8 @@
 "use client";
 
+import { StudyDirectory } from "./study-directory";
+import { Dossier } from "./dossier";
+import { Archive } from "./archive";
 import { ReadingGuide } from "./study-guide";
 
 import Link from "next/link";
@@ -16,9 +19,11 @@ function subscribe(callback: () => void) {
 
 export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
   const hash = useSyncExternalStore(subscribe, () => location.hash.slice(1), () => "");
-  const topic = hash ? topics.find(t => hash === t.id || hash.startsWith(t.id + "-")) : topics[0];
+  const topic = hash ? topics.find(t => hash === t.id || hash.startsWith(t.id + "-")) : undefined;
   const nextTopic = topic ? topics[(topics.indexOf(topic) + 1) % topics.length] : undefined;
   const mizan = module === "Mizan";
+  const directory = !hash || hash === "directory";
+  const archive = !mizan && hash === "archive";
   const [studies, setStudies] = useState<VerseStudy[] | null>(null);
   const study = studies?.find(s => s.id === topic?.id && s.surah + ":" + s.ayah === topic.verse);
   const [failure, setFailure] = useState(false);
@@ -39,22 +44,30 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
     return () => controller.abort();
   }, [attempt]);
   useEffect(() => {
+    if (hash === "directory" && studies) document.getElementById("directory")?.focus();
+    if (archive && studies) document.getElementById("archive")?.focus();
     if (study && hash) {
       const target = document.getElementById(hash) ?? document.getElementById(study.id);
       if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: "start" }); }
     }
-  }, [study, hash]);
+  }, [study, hash, archive, studies]);
 
   return <div className="page-container source-index">
     <header className="study-header">
       <p className="eyebrow">Ṣirāṭ al-Mustaqīm</p>
-      <h1>{module} <span className="study-wordmark" lang="ar" dir="rtl">{mizan ? "ميزان" : "تراث"}</span></h1>
+      <h1>{module} <span className="study-wordmark" lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
+      <p className="eyebrow">{mizan ? "The weight of evidence" : "The heritage archive"}</p>
     </header>
-    <nav className="study-nav" aria-label="Study topics">{topics.map(item =>
+    {!directory && <nav className="study-nav" aria-label="Study topics">
+      <a href="#directory">{mizan ? "All questions" : "All accounts"}</a>
+      {!mizan && <a href="#archive" aria-current={archive ? "page" : undefined}>All source records</a>}
+      {topics.map(item =>
       <a key={item.id} href={"#" + item.id} aria-current={topic?.id === item.id ? "page" : undefined}>{item.name}</a>
-    )}</nav>
+    )}</nav>}
     {failure ? <div role="alert" className="notice"><p>The source index is unavailable. Please try again.</p><button className="text-link" onClick={() => { setFailure(false); setAttempt(value => value + 1); }}>Retry source index</button></div>
       : !studies ? <p role="status">Loading source references…</p>
+      : directory ? <StudyDirectory studies={studies} mizan={mizan}/>
+      : archive ? <Archive studies={studies}/>
       : !study || !topic ? <p className="notice">This study is unavailable. Choose another topic above.</p>
       : <article className="verse-study" id={study.id} tabIndex={-1}>
         <div className="study-intro">
@@ -64,9 +77,14 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
             <Link href={readerURL(study.surah, study.ayah)}>Read Quran {topic.verse}</Link>
             <Link href={`/${mizan ? "turath" : "mizan"}/#${study.id}`}>{mizan ? "Browse these sources in Turath" : "Compare these sources in Mizan"}</Link>
           </div>
+          <div className="study-links">
+            <a href="#directory">{mizan ? "All questions" : "All accounts"}</a>
+            {mizan ? <a href={"#"+study.id+"-matrix"}>View the scale</a> : <a href="#archive">Browse the full archive</a>}
+          </div>
           {mizan && <h3>{study.title}</h3>}
           <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>
         </div>
+        <Dossier study={study} mizan={mizan}/>
         <ReadingGuide study={study} mizan={mizan}/>
         <div className="study-columns"><section aria-labelledby={study.id + "-sources"}>
           <h3 tabIndex={-1} id={study.id + "-sources"}>{mizan ? "Readings by source" : "Source records"} <span className="source-count">({study.references.length})</span></h3>
@@ -77,6 +95,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
             <p>{ref.note ?? ref.question}</p>
             {mizan ? <Link className="text-link" href={`/turath/#${study.id}-${ref.id}`}>View archive record</Link>
               : <>
+                <p><strong>Attributed assessment</strong> · {study.guide?.dossier?.witnesses.find(w => w.id === ref.id)?.assessment ?? "Not assessed here"}</p>
                 <p className="muted">Reference checked <time dateTime={ref.checked}>{ref.checked}</time></p>
                 <a className="text-link" href={ref.url}>Read the original source</a>
                 {studies.filter(other => other.id !== study.id && other.references.some(item => item.id === ref.id)).map(other =>

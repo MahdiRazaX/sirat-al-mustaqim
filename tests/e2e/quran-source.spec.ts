@@ -230,3 +230,89 @@ test("source lookup links to both citations and specific research paragraphs", a
   await page.goto("/search/?q=zzzznosuchreport");
   await expect(page.getByText(/No matching sources/)).toBeVisible();
 });
+
+test("English words, phrases, pagination and direct research connections", async ({ page }) => {
+  test.setTimeout(60000);
+  await page.setViewportSize({width:390,height:844});
+  await page.goto("/quran/");
+  const field = page.getByLabel("Go to a verse");
+  await field.fill("mercy"); await field.press("Enter");
+  const english = page.locator("#english");
+  await expect(english.locator("li")).toHaveCount(10);
+  await expect(english).toContainText("Translation by Talal Itani");
+  const text = await english.locator("li").first().innerText();
+  await english.getByText("Next page").click();
+  await expect(english).toContainText("Page 2 of");
+  expect(await english.locator("li").first().innerText()).not.toEqual(text);
+  await page.getByLabel("Search the collection").fill("straight path");
+  await page.getByLabel("Search the collection").press("Enter");
+  await expect(page).toHaveURL(/q=straight%20path/);
+  await english.getByRole("combobox",{name:"Match"}).selectOption("phrase");
+  await expect(page).toHaveURL(/mode=phrase/);
+  await english.getByRole("combobox",{name:"Chapter"}).selectOption("1");
+  await expect(page).toHaveURL(/surah=1/);
+  await english.getByText(/With studies/).click();
+  await expect(english.locator("li")).toHaveCount(1);
+  await expect(english.getByText("Quran 1:6")).toHaveAttribute("href","/quran/?surah=1&ayah=6");
+  await expect(english.getByText("Turath")).toHaveAttribute("href","/turath/#straight-path");
+  await english.getByText("Mizan").click();
+  await expect(page.locator(".balance")).toContainText("Pending scholarly review");
+  await page.goto("/search/?q=slumber&scope=linked");
+  await english.getByText("Turath").click();
+  await expect(page.locator("#ayat-al-kursi-account")).toBeVisible();
+  for (const bad of ["q=%25%25","q=mercy&page=0","q=a&q=b","q=mercy&surah=115","q=test&scope=private"]) {
+    expect((await page.request.get("/api/quran/search/?"+bad)).status()).toBe(400);
+  }
+  const response = await page.request.get("/api/quran/search/?q=mercy");
+  expect(response.headers()["cache-control"]).toContain("no-store");
+});
+
+test("all matrices and the deduplicated archive link back to the same witnesses",async ({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width:320,height:825});
+  const data = await (await page.request.get("/api/research/source-preview/")).json();
+  for (const study of data.studies) {
+    await page.goto("/mizan/#"+study.id+"-matrix");
+    await expect(page.locator(".matrix li")).toHaveCount(study.references.length);
+    await expect(page.locator(".balance figcaption")).toHaveText("Pending scholarly review");
+    for (const ref of study.references) {
+      await expect(page.locator('.matrix a[href="/turath/#'+study.id+'-'+ref.id+'"]')).toHaveCount(1);
+    }
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  }
+  await page.locator(".matrix li a").last().click();
+  await expect(page.locator(".report-list li:focus")).toContainText("Attributed assessment");
+  await page.getByText("Browse the full archive").click();
+  await expect(page.locator(".archive li")).toHaveCount(36);
+  await page.getByLabel("Work or locator").fill("Muslim 2408a");
+  await expect(page.locator(".archive li")).toHaveCount(1);
+  await expect(page.locator(".archive li .study-links")).toHaveCount(2);
+  await page.getByRole("button",{name:"Clear filters"}).click();
+  await page.getByRole("combobox",{name:"Assessment"}).selectOption("attributed");
+  await expect(page.locator(".archive")).toContainText("Darussalam");
+  await expect(page.locator(".archive li")).not.toHaveCount(36);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  for (const url of ["/turath/#archive","/search/?q=mercy","/mizan/#wilayah"]) {
+    await page.goto(url);
+    await page.locator(".archive li,.english-results li,.matrix li").first().waitFor();
+    const audit = await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
+    expect(audit.violations.map(v=>[v.id,v.nodes[0].target])).toEqual([]);
+  }
+});
+
+test("pillar directories browse all seven studies and filter Turath accounts", async ({page})=>{
+  for (const path of ["/mizan/","/turath/"]) {
+    await page.goto(path);
+    await expect(page.locator(".study-directory li")).toHaveCount(7);
+    const audit=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
+    expect(audit.violations.map(v=>[v.id,v.nodes[0].target])).toEqual([]);
+  }
+  await page.getByRole("button",{name:"Sermons"}).click();
+  await expect(page.locator(".study-directory li")).toHaveCount(2);
+  await page.getByRole("link",{name:"Ghadir Khumm",exact:true}).click();
+  await expect(page.locator("#ghadir-khumm-account")).toBeVisible();
+  await page.goto("/");
+  await page.getByLabel("Find a verse or search the encyclopedia").fill("path");
+  await page.getByLabel("Find a verse or search the encyclopedia").press("Enter");
+  await expect(page.locator("#english li").first()).toBeVisible();
+});

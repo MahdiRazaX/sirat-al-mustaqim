@@ -48,6 +48,12 @@ export function findEvidence(studies: VerseStudy[], query: string): Hit[] {
         "/turath/#" + study.id + "-" + ref.id, [ref.id, ref.edition, ref.tradition].join(" "));
     }
     add("Mizan · Overview", study.title, study.comparison ?? study.scope, "/mizan/#" + study.id);
+    const dossier = study.guide?.dossier;
+    if (dossier) {
+      add("Mizan · Evidence matrix", dossier.proposition,
+        [dossier.objection, dossier.test, ...dossier.witnesses.map(w => w.reason)].join(" "), "/mizan/#" + study.id + "-matrix");
+      add("Turath · Account", dossier.setting, dossier.chronology + " " + dossier.dependence, "/turath/#" + study.id + "-account");
+    }
     for (const comparison of [true, false]) {
       const entries = comparison ? study.guide?.compare : study.guide?.transmission;
       entries?.forEach((entry, i) => add(comparison ? "Mizan · Comparison" : "Turath · Transmission",

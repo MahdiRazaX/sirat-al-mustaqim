@@ -11,7 +11,7 @@ export const topics = [
 function searchKey(value: string) {
   return value.normalize("NFD").replace(/[\p{M}\s\p{P}]/gu, "").toLowerCase();
 }
-export function matchingTopics(query: string) {
+export function matchingTopics(query: string, exact = false) {
   const key = searchKey(query);
-  return topics.filter(topic => [topic.name, topic.verse, ...topic.aliases].some(name => searchKey(name).includes(key)));
+  return topics.filter(topic => [topic.name, topic.verse, ...topic.aliases].some(name => exact ? searchKey(name) === key : searchKey(name).includes(key)));
 }

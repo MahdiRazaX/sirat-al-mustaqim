@@ -49,9 +49,9 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
       setMessage("Choose a surah from 1 to 114 and a positive verse number, for example 2:255.");
       return;
     }
-    if (topics) {
-      const results = matchingTopics(query);
-      if (results.length === 1) {
+    if (topics && (id !== "search-query" || /\p{Script=Arabic}/u.test(query))) {
+      const results = matchingTopics(query, true);
+      if (results.length === 1 && !/^straight path$/iu.test(query)) {
         router.push(`/mizan/#${results[0].id}`);
         return;
       }
@@ -77,6 +77,10 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
         return;
       }
     }
+    if (!topics && /^[a-z][a-z ’',.-]{0,199}$/iu.test(query)) {
+      router.push("/search/?q=" + encodeURIComponent(query));
+      return;
+    }
     if (topics && query.length <= 200) { router.push(`/search/?q=${encodeURIComponent(query)}`); return; }
     setMessage("Enter an exact surah:ayah reference, for example 2:255, or paste the full Arabic verse.");
   }
@@ -85,7 +89,7 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
     <label htmlFor={id}>{label}</label>
     <div className="search-box">
       <input id={id} type="text" name={topics ? "q" : "ref"} dir="auto" autoComplete="off" enterKeyHint={topics ? "search" : "go"}
-        placeholder={topics ? "2:255, Arabic verse, topic or report" : "2:255 or a full Arabic verse"} maxLength={4096}
+        placeholder={topics ? "Verse, English words or report" : "2:255, Arabic or English words"} maxLength={4096}
         defaultValue={initial} required onChange={reset} aria-describedby={message ? id + "-status" : undefined}/>
       <button type="submit">{topics ? "Search" : "Open verse"}</button>
     </div>

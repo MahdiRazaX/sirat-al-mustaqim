@@ -43,9 +43,9 @@ test('Quran source reader shows an honest unavailable state without substitute t
   await expect(page.getByText('No demonstration verse or generated text is substituted.', { exact: true })).toBeVisible();
   await expect(page.locator('.quran-source-arabic')).toHaveCount(0);
   await expect(page.getByRole('button', { name: 'Explore the word demonstration' })).toHaveCount(0);
-  await page.getByRole('textbox', { name: 'Go to a verse', exact: true }).fill('not-a-reference');
+  await page.getByRole('textbox', { name: 'Go to a verse', exact: true }).fill('115:1');
   await page.getByRole('button', { name: 'Open verse', exact: true }).click();
-  await expect(page.locator('.quran-reference-error')).toContainText('Enter an exact surah:ayah reference');
+  await expect(page.locator('.quran-reference-error')).toContainText('Choose a surah from 1 to 114');
   await expect(page.locator('.quran-source-arabic')).toHaveCount(0);
   await page.evaluate(() => document.fonts.ready);
   expect(await page.evaluate(() => document.fonts.check('32px Amiri'))).toBe(true);
@@ -95,4 +95,10 @@ test("unavailable evidence never falls back to draft examples", async ({ page })
   await page.goto("/search/?q=ring");
   await expect(page.getByRole("button", { name: "Retry source search" })).toBeVisible();
   await expect(page.locator(".evidence-results")).toHaveCount(0);
+});
+
+test("English translation search stays behind the source preview boundary",async ({request})=>{
+  const response = await request.get("/api/quran/search/?q=mercy");
+  expect(response.status()).toBe(503);
+  expect((await response.json()).error).toBe("SOURCE_PREVIEW_DISABLED");
 });
