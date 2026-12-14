@@ -96,7 +96,7 @@ test('public search is empty, fixtures opt in, unknown references and AI abstent
 });
 
 test('contribution review rejects self-review, hashes snapshots, resets approval and never publishes', async ({ page }) => {
-  await page.goto('/contribute/');
+  await page.goto('/demo/contribute/');
   await page.getByRole('button', { name: 'Fill with the example contribution' }).click();
   await page.getByRole('button', { name: 'Save private demo draft' }).click();
   await page.getByRole('button', { name: 'Submit revision for review' }).click();

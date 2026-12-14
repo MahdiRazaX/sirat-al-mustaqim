@@ -10,6 +10,8 @@ This repository begins as a specification kit. The current delivery authorizes l
 
 **Later owner authorization · December 14, 2026:** The owner explicitly requested creating the open-source GitHub repository under `MahdiRazaX`, acquiring the necessary dependencies/files, and continuing implementation. The owner separately approved a free Neon database named `sirat-development` connected only to Development and Preview. These specific approvals supersede the earlier prohibitions on repository publication and that database provisioning. Do not choose paid upgrades, publish uncleared reference libraries/corpora or bypass human scholarly publication controls.
 
+The owner also explicitly approved GitHub-to-Vercel automatic deployments for future pushes and pull-request previews. Account login/terms or OAuth connections still require the owner's own account step when the provider requests it.
+
 ## Active work routine
 
 Continue through the next unmet engineering milestone without requiring a new prompt for each step: implement a complete vertical slice, run its meaningful type/unit/database/browser checks, fix observed failures, review the public-source inventory, commit and push the authorized code, verify its deployment, and record actual remaining gaps. Preserve existing work and avoid speculative dependency/repository downloads. Routine reversible work stays within the approved scope. Pause dependent work for a genuinely required credential, manual account step, unresolved authorization or human scholarly decision; continue independent work. Never label a prototype, pure-function test or simulated role as a production service or database security proof.

@@ -576,3 +576,8 @@ html[data-theme="dark"] { --canvas: #111111; --text: #ffffff; --text-secondary: 
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 9pt; overflow-wrap: anywhere; }
   @page { margin: 22mm 25mm; }
 }
+
+.contribution-form fieldset, .studio-layout fieldset, .page-container form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+
+.header-account { text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 1023px) { .header-account { display: none; } }

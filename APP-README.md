@@ -1,69 +1,63 @@
-# Ṣirāṭ al-Mustaqīm — interface release v0.1.0
+# Ṣirāṭ al-Mustaqīm — development release v0.2.0
 
-The working web app is in `apps/web`. The original three supplied files are preserved unchanged at the project root. The ZIP has been extracted directly into this folder, without a second nested project.
+The project includes a working server-backed editorial foundation alongside the research-interface preview. The public source repository is [MahdiRazaX/sirat-al-mustaqim](https://github.com/MahdiRazaX/sirat-al-mustaqim), with an MIT software license, issues, contribution instructions and CI.
 
-This is a runnable interface release, not a completed scholarly encyclopedia. Quran text, source quotations, historical findings, real accounts, private server storage and public publication are not activated. Every demonstration record is labeled “Synthetic fixture — not historical evidence.”
+The original three supplied files and design library remain unchanged in the owner's local folder. They are excluded from public source where redistribution terms are not established. Arabic fonts retain OFL notices; no proprietary font binary is served.
 
-## Open the ready-built preview
+## Run the application
 
-Install Node.js 24, open a terminal in this folder, and run:
-
-```sh
-npm run preview
-```
-
-Open [the local preview](http://127.0.0.1:3000). The release ZIP includes `apps/web/out`, so this command does not require installing dependencies. Keep that terminal running while viewing the app. Stop it with Control-C. Set `PORT=3001` before the command if port 3000 is already occupied.
-
-## Develop and rebuild
+Use Node.js 24:
 
 ```sh
 npm ci
-npm run dev
-```
-
-The development server uses the same local address. To rebuild and serve the production export:
-
-```sh
 npm run build
 npm run preview
 ```
 
-All package versions are pinned in `package-lock.json`. Next.js App Router uses a static export for this release. The future PostgreSQL, authentication, storage, worker-provider and publication adapters remain disconnected.
+Open [the local app](http://127.0.0.1:3000). For live development use `npm run dev`. Public pages render without credentials; private operations fail closed when services are not configured. The v0.2.0 source ZIP needs installation/build after extraction; the old v0.1.0 ZIP contains the historical static preview.
 
-## Try the full demonstration
+The configured local backend also runs on [port 3001](http://127.0.0.1:3001). Follow [LOCAL-BACKEND.md](docs/LOCAL-BACKEND.md) to reproduce native PostgreSQL and loopback-only verification mail. Real external email delivery is not configured.
 
-1. From Home, open “The meaning of the name.” Inspect the citation, close it with Escape, and switch between Encyclopedia, Research and Book layouts.
-2. Open Quran and choose “Explore the word demonstration.” Select the two identical display words. Each has a distinct occurrence ID; the second has no root or lemma assigned. These words are language-interface examples, not a Quranic verse.
-3. Open Mizan. Inspect the evidence, then filter to Supports. No supporting evidence exists in the specimen; no finding is inferred from that absence.
-4. Open Turath and select Variants. Timeline and Calendar expose the same two fictional assertions: 10 and 11 Muharram, year unknown. No Gregorian date or weekday is invented.
-5. Search `src_demo`. Approved results are empty. Opt into demonstration records to inspect the fictional source. Also try `wrd_demo_2` and `1:6`; the latter leads to the approved-text unavailable state.
-6. Open Contribute, load the example and save a private demo draft. Submit it in Studio. A SHA-256 snapshot is created. Self-review fails. Select the independent reviewer simulation to record a demo decision. Editing creates a fresh revision and removes approval. Publication always stays disabled.
-7. Reload Studio. The tab-only draft disappears. No contribution is sent to a server or shared with other visitors.
+## Working engineering slice
 
-## Checks
+- Verified-email account registration, sign-in and sign-out through Better Auth with a dedicated PostgreSQL auth role.
+- Account-isolated persistent private submissions, database-hashed immutable revisions and exact-hash review submission.
+- Protected database roles, forced RLS, assigned independent review, same-person self-review rejection and prior-revision supersession.
+- Strict server validation, same-origin writes, bounded JSON requests, no-store private responses and database-backed limits.
+- Separate synthetic walkthroughs at `/demo/contribute` and `/demo/studio`; their selected roles do not control the real workspace.
+
+The real local account flow passed: registration, captured-email verification, sign-in, save/reload, revision submission, stale-hash rejection, forged-role rejection, cross-site rejection, anonymous denial and account isolation. PostgreSQL checks passed 13 test results with actual separate non-superuser connections and no skips. Type/lint/build, 16 unit tests and 7 reading/mobile/accessibility browser tests also passed.
+
+## Research and publication
+
+There is no approved Quran corpus, scholarly quotation library, chronology or reviewed Mizan finding. Research examples remain labeled “Synthetic fixture — not historical evidence.” Approved search is empty. Public AI abstains and no model is called. A code merge or an email-verified account does not approve scholarship. Publication remains disabled.
+
+See [PAGE-READINESS.md](docs/PAGE-READINESS.md) and [EXECUTION-PLAN.md](docs/EXECUTION-PLAN.md).
+
+## Hosting and account steps
+
+The protected interface preview is at [sirat-al-mustaqim.vercel.app](https://sirat-al-mustaqim.vercel.app). Its first deployment received Vercel's production alias while retaining explicit development-preview content and authentication; no scholarly knowledge was published.
+
+The owner approved free Neon and automatic Git deployment. Neon still needs Vercel login and terms acceptance. Vercel also requires a GitHub Login Connection before repository linking. No paid upgrade was selected. Hosted backend credentials, real verification mail and remote end-to-end validation remain pending.
+
+## Checks and packaging
 
 ```sh
-npm run typecheck
-npm run lint
-npm test
-npm run build
-npm run test:e2e
+npm run check
+npm run test:db
+npm run test:e2e -- tests/e2e/site.spec.ts
 ```
 
-Browser checks use local Google Chrome when available. On other machines, run `npx playwright install chromium`, or set `PLAYWRIGHT_CHROMIUM_EXECUTABLE` to a compatible browser. The test runner starts the production preview when it is not already running. Browser and accessibility evidence is written to `outputs/`.
-
-Regenerate the assembled reference and file manifest after source changes:
+The live account check is opt-in and fixed to local port 3001:
 
 ```sh
-python3 scripts/build_master.py
-python3 scripts/verify_package.py
+SIRAT_LIVE_E2E=1 npm run test:e2e -- tests/e2e/live-workspace.spec.ts --workers=1
+```
+
+It requires the local services from the setup guide. No fixture account is created on a public deployment. Owner-local packaging requires the preserved original design references:
+
+```sh
 npm run release
 ```
 
-The package verifier is a document and file-integrity check. It does not replace app, database, scholarly or operational checks. See [the delivery record](docs/DELIVERY.md) and [the engineering decision](docs/adr/0001-implementation.md).
-
-## Hosting
-
-The owner requested a Vercel preview. Read-only checks confirmed the connected account and its single available team. Automatic approval review rejected creating the project because the current project instructions prohibit external services and deployment. No Vercel project or deployment was created. Further hosting work requires explicit approval resolving that conflict and confirming the destination and possible hosting usage. The local preview remains available.
-
-Source and deployed assets must stay separate from the reference PDFs, PPTX, original ZIPs, private notes and raw research. No remote Git repository or domain has been created.
+It rebuilds the master/manifest, verifies the package and hashes a fresh ZIP extraction. Those checks do not certify scholarly sources or native Arabic review.

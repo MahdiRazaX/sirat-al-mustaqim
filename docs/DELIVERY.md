@@ -1,3 +1,19 @@
+# Server-backed milestone v0.2.0 — December 14, 2026
+
+The source-only repository is public at https://github.com/MahdiRazaX/sirat-al-mustaqim. MIT license, issues, contribution instructions and the initial CI run are active. Original archives, design sources, credentials and private data are excluded.
+
+The protected interface is deployed at https://sirat-al-mustaqim.vercel.app. Its first deployment was assigned Vercel's production alias while retaining development-preview content and Vercel authentication. This is not scholarly publication.
+
+The app has 19 authored pages and dynamic auth/editorial APIs. A real native local PostgreSQL database, dedicated auth/API roles, immutable revisions, edit supersession, verified-email accounts and persistent private submissions are implemented. Actual checks passed: strict type/lint/build, 16 unit tests, 13 PostgreSQL role/integrity results without skips, 7 reading/mobile/accessibility browser tests, and 1 full local account/persistence/isolation browser test. Test messages stayed in the loopback-only mailbox; no external email was sent.
+
+Neon is approved but not provisioned: its flow requires owner Vercel login and terms acceptance. Automatic Git deployment is approved but Vercel reports that a GitHub Login Connection is required. Earlier automatic-review rejections were not bypassed; specific owner approvals resolved their scope questions, and these current blockers are provider account requirements. No paid plan was chosen. Hosted backend credentials, real mail and remote verification remain pending.
+
+Public scholarly collections remain empty and publication disabled. See [LOCAL-BACKEND.md](LOCAL-BACKEND.md), [PAGE-READINESS.md](PAGE-READINESS.md) and [EXECUTION-PLAN.md](EXECUTION-PLAN.md).
+
+---
+
+The following v0.1.0 record is historical. Its former hosting/repository state is superseded above.
+
 # Interface release v0.1.0 — delivery record
 
 Date: December 13, 2026 · America/Toronto.

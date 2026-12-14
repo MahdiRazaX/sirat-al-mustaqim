@@ -4,13 +4,16 @@ import { notFound } from "next/navigation";
 import { ArticlePage, LibraryPage, SearchPage, MethodologyPage, AboutPage, LicensesPage } from "../../components/research";
 import { QuranPage, MizanPage, TurathPage, TimelinePage, CalendarPage } from "../../components/modules";
 import { ContributePage, StudioPage } from "../../components/editorial";
+import { LiveContributePage, LiveStudioPage } from "../../components/workspace";
+import { AccountPage } from "../../components/account";
 
 const routes: Record<string, string> = {
   quran: "Quran", mizan: "Mizan", turath: "Turath", timeline: "Timeline", calendar: "Calendar",
   "wiki/straight-path": "The meaning of Ṣirāṭ al-Mustaqīm", library: "Source library",
   "library/src_demo": "Demonstration source A", "library/src_demo_b": "Demonstration source B",
   search: "Search", methodology: "Methodology", about: "About the project", licenses: "Licenses & sources",
-  contribute: "Contribute", studio: "Editorial workspace",
+  contribute: "Contribute", studio: "Editorial workspace", account: "Your account",
+  "demo/contribute": "Contribution demonstration", "demo/studio": "Review demonstration",
 };
 export const dynamicParams = false;
 export function generateStaticParams() { return Object.keys(routes).map(route => ({ segments: route.split("/") })); }
@@ -32,8 +35,11 @@ export default async function Page({ params }: { params: Promise<{ segments: str
     case "methodology": return <MethodologyPage/>;
     case "about": return <AboutPage/>;
     case "licenses": return <LicensesPage/>;
-    case "contribute": return <ContributePage/>;
-    case "studio": return <StudioPage/>;
+    case "contribute": return <LiveContributePage/>;
+    case "studio": return <LiveStudioPage/>;
+    case "account": return <AccountPage/>;
+    case "demo/contribute": return <ContributePage/>;
+    case "demo/studio": return <StudioPage/>;
     default: notFound();
   }
 }

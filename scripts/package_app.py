@@ -13,15 +13,16 @@ from package_files import ROOT, package_files
 def main():
     output = ROOT / 'outputs'
     output.mkdir(exist_ok=True)
-    static = ROOT / 'apps/web/out'
-    if not (static / 'index.html').is_file():
+    version = json.loads((ROOT / 'package.json').read_text())['version']
+    if not (ROOT / 'apps/web/.next/BUILD_ID').is_file():
         raise RuntimeError('Run npm run build before packaging the release.')
     build()
     subprocess.run([sys.executable, str(ROOT / 'scripts/verify_package.py')], check=True)
     source = package_files(include_generated=True)
-    built = sorted(p for p in static.rglob('*') if p.is_file() and not p.is_symlink())
+    # Next's server build is rebuilt after npm ci; do not bundle stale static exports.
+    built = []
     paths = sorted(set(source + built))
-    archive = output / 'sirat-al-mustaqim-app-v0.1.0.zip'
+    archive = output / f'sirat-al-mustaqim-app-v{version}.zip'
     entries = []
     with zipfile.ZipFile(archive, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for path in paths:
@@ -41,10 +42,10 @@ def main():
                 if hashlib.sha256((extracted / entry['path']).read_bytes()).hexdigest() != entry['sha256']:
                     raise RuntimeError('Extracted file hash differs: ' + entry['path'])
             subprocess.run([sys.executable, str(extracted / 'scripts/verify_package.py')], check=True)
-    report = {'version': '0.1.0', 'archive': archive.name, 'sha256': hashlib.sha256(archive.read_bytes()).hexdigest(), 'files': entries}
+    report = {'version': version, 'archive': archive.name, 'sha256': hashlib.sha256(archive.read_bytes()).hexdigest(), 'files': entries, 'buildRequired': True}
     (output / 'APP-RELEASE-MANIFEST.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     (output / 'APP-SHA256SUMS.txt').write_text(report['sha256'] + '  ' + archive.name + '\n')
-    print(f'APP RELEASE PASS: {len(source)} source files + {len(built)} static files; fresh extraction and hashes verified.')
+    print(f'APP RELEASE PASS: {len(source)} source files; fresh extraction and hashes verified. Run npm ci and npm run build after extraction.')
     print(f'{archive.name}: {archive.stat().st_size} bytes; SHA-256 {report["sha256"]}')
 
 if __name__ == '__main__':

@@ -1,6 +1,6 @@
 # Page readiness — December 14, 2026
 
-This release is a **working interactive prototype**, not the completed production encyclopedia. All 16 application pages render. A working page does not imply its underlying research, corpus or production service exists.
+This release is a **working interactive prototype**, not the completed production encyclopedia. The interface now has 19 application pages plus dynamic account/editorial API routes. A working page does not imply its underlying research, corpus or production service exists.
 
 | Area | Working now | Still missing or demonstrated only |
 | --- | --- | --- |
@@ -10,17 +10,17 @@ This release is a **working interactive prototype**, not the completed productio
 | Mizan and Turath | Evidence filters, source inspection, narrative and variant tabs | Fictional evidence/accounts; no independently reviewed findings |
 | Timeline and Calendar | Shared event/date records, alternative dates and list/day controls | One fictional event; no recovered chronology, conversion or observance engine |
 | Search | Exact-ID and normalized lookup of opt-in demonstration records | No populated database index; approved collection is empty |
-| Contribution and Studio | Form, tab-memory draft, SHA-256 snapshot, review/change demonstration | Simulated roles, no login, no persistent storage, no authenticated service |
+| Contribution and Studio | Real verified accounts, PostgreSQL-backed private submissions, database-hashed immutable revisions and assigned review APIs work locally | Hosted backend waits for Neon account setup; real review appointments and production email delivery are not configured |
 | AI, import and worker boundaries | Deterministic abstention, staging validation and bounded draft job contracts | No live model, running research service or activated corpus |
 | Publication | Always disabled | Production PostgreSQL/RLS, trusted roles, independent human review and transactional release service |
 
-The 16 pages are Home, Quran, Mizan, Turath, Timeline, Calendar, the article specimen, Library, two source specimens, Search, Methodology, About, Licenses, Contribute and Studio. The framework also provides a not-found page.
+The 19 pages include Home, Quran, Mizan, Turath, Timeline, Calendar, the article specimen, Library, two source specimens, Search, Methodology, About, Licenses, live Contribute and Studio, Account, and two separate synthetic workflow demonstration routes. The framework also provides a not-found page.
 
 All examples display “Synthetic fixture — not historical evidence.” Passing browser and pure domain-rule tests proves the demonstrated behavior. It does not prove database authorization, scholarly accuracy, source permissions or production readiness.
 
 ## GitHub status
 
-The connected GitHub profile is Mahdi Raza (`MahdiRazaX`). Read-only account checks found no Sirat/Mustaqim project repository under that account. This folder has no `.git` repository or remote. The local MIT license and contribution guide do not make the project publicly available on GitHub. A public contribution workflow still requires a deliberately published repository with an appropriate public-source inventory.
+The connected GitHub profile is Mahdi Raza (`MahdiRazaX`). The initial account check found no project repository; one has now been created. The owner subsequently authorized publication. The source-only repository is now public at https://github.com/MahdiRazaX/sirat-al-mustaqim, with an MIT license, contribution guide, issues and CI. This local folder is linked to its origin remote.
 
 ## Next milestones
 

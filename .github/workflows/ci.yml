@@ -33,3 +33,43 @@ jobs:
         run: npm ci
       - name: Check the application
         run: npm run check
+
+  database:
+    name: PostgreSQL editorial permission boundary
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      postgres:
+        # Official postgres:17 manifest index verified through registry-1.docker.io
+        # on 2026-12-14; source metadata: docker-library/repo-info/repos/postgres/remote/17.md.
+        image: postgres:17@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9
+        env:
+          POSTGRES_USER: postgres
+          # Disposable CI fixture only. Never use this credential for app/hosted data.
+          POSTGRES_PASSWORD: sirat_ci_disposable_only
+          POSTGRES_DB: postgres
+          POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      # This suite creates/drops temporary databases and login roles in this service.
+      DATABASE_URL_TEST: postgresql://postgres:sirat_ci_disposable_only@127.0.0.1:5432/postgres
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.14.0'
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Test actual PostgreSQL permission failures
+        run: node --import tsx --test tests/integration/db-boundary.test.ts
