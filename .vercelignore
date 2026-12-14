@@ -1,0 +1,14 @@
+*
+!package.json
+!package-lock.json
+!apps
+!apps/web
+!apps/web/**
+!packages
+!packages/domain
+!packages/domain/src
+!packages/domain/src/index.ts
+apps/web/.next
+apps/web/out
+apps/web/node_modules
+apps/web/tsconfig.tsbuildinfo

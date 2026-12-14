@@ -1,0 +1,916 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:sirat-al-mustaqim:knowledge-contracts:0.1.0",
+  "title": "Ṣirāṭ al-Mustaqīm portable knowledge contracts",
+  "description": "Implementation specification only. Cross-record rights, human approval and publication rules must be enforced on the server/database.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/revision"
+    },
+    {
+      "$ref": "#/$defs/citation"
+    },
+    {
+      "$ref": "#/$defs/comparison"
+    },
+    {
+      "$ref": "#/$defs/dateAssertion"
+    },
+    {
+      "$ref": "#/$defs/mizanAssessment"
+    },
+    {
+      "$ref": "#/$defs/publicationRequest"
+    },
+    {
+      "$ref": "#/$defs/aiAnswer"
+    }
+  ],
+  "$defs": {
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "citation"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "editionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "sourcePassageId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "language": {
+          "type": "string",
+          "minLength": 1
+        },
+        "releasedRevisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "rightsClearanceId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "relation": {
+          "type": "string",
+          "enum": [
+            "supports",
+            "challenges",
+            "context",
+            "mentions"
+          ]
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limitations": {
+          "type": "string",
+          "minLength": 1
+        },
+        "permittedQuotation": {
+          "type": "string"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "kind",
+        "id",
+        "sourceId",
+        "editionId",
+        "sourcePassageId",
+        "locator",
+        "language",
+        "releasedRevisionId",
+        "rightsClearanceId",
+        "relation",
+        "attribution",
+        "limitations"
+      ]
+    },
+    "dependencyManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "sourceRevisionIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+          },
+          "uniqueItems": true
+        },
+        "rightsClearanceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+          },
+          "uniqueItems": true
+        },
+        "datasetVersions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+              },
+              "version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "id",
+              "version",
+              "sha256"
+            ]
+          }
+        },
+        "methodologyRevisionId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "sourceRevisionIds",
+        "rightsClearanceIds",
+        "datasetVersions",
+        "methodologyRevisionId"
+      ]
+    },
+    "revision": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "revision"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "recordId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "recordKind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revisionNumber": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "parentRevisionId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$"
+        },
+        "content": {
+          "type": "object"
+        },
+        "contentHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "evidenceManifest": {
+          "$ref": "#/$defs/dependencyManifest"
+        },
+        "authoredBy": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "frozenAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "id",
+        "recordId",
+        "recordKind",
+        "revisionNumber",
+        "parentRevisionId",
+        "language",
+        "content",
+        "contentHash",
+        "evidenceManifest",
+        "authoredBy",
+        "createdAt",
+        "frozenAt",
+        "changeReason"
+      ]
+    },
+    "comparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "comparison"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "claimId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "positionIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "classificationState": {
+          "type": "string",
+          "enum": [
+            "classified",
+            "partial",
+            "mixed",
+            "not_addressed",
+            "insufficient_evidence",
+            "intra_tradition_disagreement"
+          ]
+        },
+        "ruleCode": {
+          "enum": [
+            "R01",
+            "R02",
+            "R03",
+            "R04",
+            null
+          ]
+        },
+        "dimensions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "occurrence",
+                  "details",
+                  "wording",
+                  "meaning",
+                  "implications",
+                  "conclusion",
+                  "evidence"
+                ]
+              },
+              "agreement": {
+                "type": "string",
+                "enum": [
+                  "same",
+                  "different",
+                  "partial",
+                  "unknown",
+                  "not_addressed",
+                  "mixed"
+                ]
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "name",
+              "agreement",
+              "rationale"
+            ]
+          },
+          "minItems": 1
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limitations": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "id",
+        "claimId",
+        "positionIds",
+        "classificationState",
+        "ruleCode",
+        "dimensions",
+        "rationale",
+        "limitations"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "classificationState": {
+                "const": "classified"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "ruleCode": {
+                "enum": [
+                  "R01",
+                  "R02",
+                  "R03",
+                  "R04"
+                ]
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "ruleCode": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "dateAssertion": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "date_assertion"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "eventId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "sourcePassageId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "originalLiteral": {
+          "type": "string",
+          "minLength": 1
+        },
+        "calendarSystem": {
+          "type": "string",
+          "enum": [
+            "hijri_lunar",
+            "gregorian",
+            "julian",
+            "relative",
+            "unknown"
+          ]
+        },
+        "era": {
+          "type": "string",
+          "enum": [
+            "AH",
+            "BH",
+            "CE",
+            "BCE",
+            "not_applicable",
+            "unknown"
+          ]
+        },
+        "yearNumber": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "monthNumber": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 12
+        },
+        "dayNumber": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 31
+        },
+        "precision": {
+          "type": "string",
+          "enum": [
+            "day",
+            "month",
+            "year",
+            "range",
+            "relative",
+            "undated"
+          ]
+        },
+        "rangeEndLiteral": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "relativeToEventId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "uncertaintyNote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attributionNote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relativeRelation": {
+          "enum": [
+            "before",
+            "after",
+            "during",
+            "contemporaneous",
+            null
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "id",
+        "eventId",
+        "sourcePassageId",
+        "originalLiteral",
+        "calendarSystem",
+        "era",
+        "yearNumber",
+        "monthNumber",
+        "dayNumber",
+        "precision",
+        "rangeEndLiteral",
+        "relativeToEventId",
+        "uncertaintyNote",
+        "attributionNote",
+        "relativeRelation"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "precision": {
+                "const": "day"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "monthNumber": {
+                "type": "integer"
+              },
+              "dayNumber": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "precision": {
+                "const": "month"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "monthNumber": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "precision": {
+                "const": "year"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "yearNumber": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "precision": {
+                "const": "relative"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "relativeToEventId": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+              },
+              "relativeRelation": {
+                "enum": [
+                  "before",
+                  "after",
+                  "during",
+                  "contemporaneous"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "precision": {
+                "const": "undated"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "yearNumber": {
+                "type": "null"
+              },
+              "monthNumber": {
+                "type": "null"
+              },
+              "dayNumber": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "mizanAssessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "mizan_assessment"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "comparisonId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "methodologyRevisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "finding": {
+          "type": "string",
+          "enum": [
+            "supports_shia_position",
+            "supports_sunni_position",
+            "common_ground",
+            "inconclusive",
+            "insufficient_evidence",
+            "pending_review"
+          ]
+        },
+        "scopeNote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidenceMatrix": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "evidenceLinkId": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+              },
+              "relation": {
+                "type": "string",
+                "enum": [
+                  "supports",
+                  "challenges",
+                  "context",
+                  "mentions"
+                ]
+              },
+              "independenceNote": {
+                "type": "string",
+                "minLength": 1
+              },
+              "assessmentNote": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "evidenceLinkId",
+              "relation",
+              "independenceNote",
+              "assessmentNote"
+            ]
+          }
+        },
+        "counterarguments": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limitations": {
+          "type": "string",
+          "minLength": 1
+        },
+        "numericScoringEnabled": {
+          "const": false
+        },
+        "reviewState": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "released",
+            "retracted"
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "id",
+        "comparisonId",
+        "methodologyRevisionId",
+        "finding",
+        "scopeNote",
+        "evidenceMatrix",
+        "counterarguments",
+        "limitations",
+        "numericScoringEnabled",
+        "reviewState"
+      ]
+    },
+    "publicationRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "publication_request"
+        },
+        "idempotencyKey": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 128
+        },
+        "recordId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+        },
+        "contentHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "expectedPublicRevisionId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "idempotencyKey",
+        "recordId",
+        "revisionId",
+        "contentHash",
+        "expectedPublicRevisionId",
+        "changeReason"
+      ]
+    },
+    "aiAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "ai_answer"
+        },
+        "label": {
+          "const": "AI-generated answer from approved published knowledge"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "supported",
+            "insufficient_approved_sources",
+            "error"
+          ]
+        },
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/citation"
+          }
+        },
+        "retrievalRevisionIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+          },
+          "uniqueItems": true
+        },
+        "generatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "aiGenerated": {
+          "const": true
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "claimCitationMap": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "statementId": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "citationIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_:-]{2,127}$"
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "statementId",
+              "text",
+              "citationIds"
+            ]
+          }
+        }
+      },
+      "required": [
+        "kind",
+        "label",
+        "status",
+        "answer",
+        "citations",
+        "retrievalRevisionIds",
+        "generatedAt",
+        "aiGenerated",
+        "limitations",
+        "claimCitationMap"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "supported"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "citations": {
+                "minItems": 1
+              },
+              "retrievalRevisionIds": {
+                "minItems": 1
+              },
+              "claimCitationMap": {
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "claimCitationMap": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

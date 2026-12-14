@@ -1,0 +1,14 @@
+{
+  "kind": "ai_answer",
+  "label": "AI-generated answer from approved published knowledge",
+  "aiGenerated": true,
+  "status": "insufficient_approved_sources",
+  "answer": "The approved published collection does not contain sufficient evidence to answer this question.",
+  "citations": [],
+  "claimCitationMap": [],
+  "retrievalRevisionIds": [],
+  "limitations": [
+    "Synthetic fixture — no approved religious corpus is bundled."
+  ],
+  "generatedAt": "2026-12-13T18:00:00Z"
+}

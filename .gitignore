@@ -1,0 +1,64 @@
+# Local/private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Dependencies and build output
+node_modules/
+.next/
+dist/
+coverage/
+playwright-report/
+test-results/
+# Local research data is NOT cleared for public distribution
+data/private/
+data/raw/
+backups/
+*.dump
+*.log
+# OS/editor caches
+.DS_Store
+__pycache__/
+*.pyc
+# Future provider and local state
+.vercel/
+.supabase/
+
+# Local handoff scratch and generated downloads
+work/
+outputs/
+out/
+*.tsbuildinfo
+
+# Owner-supplied originals and generated handoff references stay local.
+/BRAND-PREVIEW-v1.1.html
+/SIRAT-AL-MUSTAQIM-MASTER-v1.1.md
+/sirat-al-mustaqim-codex-starter-v1.1.zip
+/MASTER-SPECIFICATION.md
+/FILE-MANIFEST.json
+
+# Imported design source has no recorded public redistribution clearance.
+# Preserve it in the local handoff; authored app styles remain in apps/web/app.
+/design/
+
+# Other local caches and private acquisition material
+.cache/
+.codex/
+.agents/
+.aws/
+data/quarantine/
+data/staging/
+**/data/private/
+**/data/raw/
+**/data/quarantine/
+**/data/staging/
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-journal
+*.sql.gz
+*.tar.gz
+*.tgz

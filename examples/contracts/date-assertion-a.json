@@ -1,0 +1,18 @@
+{
+  "kind": "date_assertion",
+  "id": "dat_demo_a",
+  "eventId": "evt_demo",
+  "sourcePassageId": "psg_demo_a",
+  "originalLiteral": "Synthetic source says the tenth day of the first month; year not supplied.",
+  "calendarSystem": "hijri_lunar",
+  "era": "AH",
+  "yearNumber": null,
+  "monthNumber": 1,
+  "dayNumber": 10,
+  "precision": "day",
+  "rangeEndLiteral": null,
+  "relativeToEventId": null,
+  "relativeRelation": null,
+  "uncertaintyNote": "Synthetic fixture — not historical evidence. Unknown year must remain unknown.",
+  "attributionNote": "Fictional source A for interface and partial-date testing only."
+}

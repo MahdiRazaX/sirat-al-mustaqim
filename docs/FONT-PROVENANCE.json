@@ -1,0 +1,20 @@
+[
+  {
+    "file": "Amiri-Regular.ttf",
+    "upstream": "https://github.com/aliftype/amiri/releases/tag/1.003",
+    "sha256": "cd2550c0f4c05eb341bf97958211aaa39382bca96577ba3a67d4a3b4912c43c0",
+    "licenseFile": "Amiri-OFL.txt",
+    "archiveSha256": "81af0aff7d2086d8af24cea7202f7546130997982534691373485cd96744d05e",
+    "version": "Amiri-1.003",
+    "altered": false
+  },
+  {
+    "file": "ArefRuqaa-Regular.ttf",
+    "upstream": "https://github.com/aliftype/aref-ruqaa/releases/tag/v1.008",
+    "sha256": "6269e3c6825184b65a4f749351f5799f6b5f2a72241707e816dcbb35929af2cc",
+    "licenseFile": "ArefRuqaa-OFL.txt",
+    "archiveSha256": "27e8b0b0d2c2f658fb4e115c959b919bc279ced18d2426e039f0beb21489afe9",
+    "version": "ArefRuqaa-1.008",
+    "altered": false
+  }
+]

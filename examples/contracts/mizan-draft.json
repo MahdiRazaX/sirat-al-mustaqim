@@ -1,0 +1,20 @@
+{
+  "kind": "mizan_assessment",
+  "id": "mzn_demo",
+  "comparisonId": "cmp_demo",
+  "methodologyRevisionId": "met_demo_unratified",
+  "finding": "pending_review",
+  "scopeNote": "Synthetic fixture — not historical evidence. Single demonstration proposition.",
+  "evidenceMatrix": [
+    {
+      "evidenceLinkId": "evd_demo",
+      "relation": "context",
+      "independenceNote": "No real evidence family evaluated.",
+      "assessmentNote": "Demonstrates the matrix shape only."
+    }
+  ],
+  "counterarguments": "A real dossier must include its strongest sourced contrary arguments.",
+  "limitations": "Unratified demonstration; must never render as an approved scholarly finding.",
+  "numericScoringEnabled": false,
+  "reviewState": "draft"
+}

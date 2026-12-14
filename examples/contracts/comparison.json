@@ -1,0 +1,25 @@
+{
+  "kind": "comparison",
+  "id": "cmp_demo",
+  "claimId": "clm_demo",
+  "positionIds": [
+    "pos_demo_a",
+    "pos_demo_b"
+  ],
+  "classificationState": "classified",
+  "ruleCode": "R03",
+  "dimensions": [
+    {
+      "name": "evidence",
+      "agreement": "same",
+      "rationale": "Both fictional positions cite the same synthetic passage."
+    },
+    {
+      "name": "conclusion",
+      "agreement": "different",
+      "rationale": "The fictional positions draw different conclusions."
+    }
+  ],
+  "rationale": "Synthetic fixture — not historical evidence. Demonstrates interpretive divergence.",
+  "limitations": "No real scholar, text or theological proposition is represented."
+}

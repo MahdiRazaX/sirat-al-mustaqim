@@ -1,0 +1,24 @@
+{
+  "kind": "revision",
+  "id": "rev_demo",
+  "recordId": "clm_demo",
+  "recordKind": "claim",
+  "revisionNumber": 1,
+  "parentRevisionId": null,
+  "language": "en",
+  "content": {
+    "fixture": true,
+    "text": "Synthetic fixture — not historical evidence."
+  },
+  "contentHash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "evidenceManifest": {
+    "sourceRevisionIds": [],
+    "rightsClearanceIds": [],
+    "datasetVersions": [],
+    "methodologyRevisionId": null
+  },
+  "authoredBy": "usr_demo",
+  "createdAt": "2026-12-13T18:00:00Z",
+  "frozenAt": null,
+  "changeReason": "Illustrative DTO only; placeholder hash is not computed content integrity."
+}

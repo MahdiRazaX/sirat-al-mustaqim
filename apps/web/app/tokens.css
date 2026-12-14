@@ -1,0 +1,126 @@
+/* Generated from design/brand/DESIGN-TOKENS.json. Do not edit. No font binaries. */
+:root {
+  --emerald: #064D32;
+  --deep: #033521;
+  --pale: #E8F1EC;
+  --mist: #F5F9F6;
+  --white: #FFFFFF;
+  --ink: #111111;
+  --secondary: #444444;
+  --muted: #646464;
+  --rule: #D4D4D4;
+  --input: #767676;
+  --dark-accent: #D7E8DE;
+  --latin: "Times New Roman", Times, "Liberation Serif", Tinos, serif;
+  --ar: Amiri, "Noto Naskh Arabic", serif;
+  --ar-display: "Aref Ruqaa", Amiri, serif;
+  --measure: 68ch;
+  --page: 1440px;
+  --gutter: 16px;
+  --gap: 32px;
+  --radius: 0px;
+  --toc-width: 224px;
+  --evidence-width: 280px;
+  --target-min: 44px;
+  --focus-width: 2px;
+  --focus-offset: 3px;
+  --motion: 160ms;
+  --motion-modern: 420ms;
+  --motion-timeline: 700ms;
+  --motion-mizan: 600ms;
+  --motion-stagger: 90ms;
+  --translation-max: 12px;
+  --space-0: 0px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-96: 96px;
+  --space-128: 128px;
+  --font-size-hero: 46px;
+  --line-height-hero: 1.08;
+  --font-weight-hero: 400;
+  --font-size-brand: 38px;
+  --line-height-brand: 1.1;
+  --font-weight-brand: 400;
+  --font-size-h1: 38px;
+  --line-height-h1: 1.12;
+  --font-weight-h1: 400;
+  --font-size-h2: 28px;
+  --line-height-h2: 1.2;
+  --font-weight-h2: 700;
+  --font-size-h3: 22px;
+  --line-height-h3: 1.3;
+  --font-weight-h3: 700;
+  --font-size-lead: 22px;
+  --line-height-lead: 1.5;
+  --font-weight-lead: 400;
+  --font-size-body: 19px;
+  --line-height-body: 1.6;
+  --font-weight-body: 400;
+  --font-size-compact: 18px;
+  --line-height-compact: 1.5;
+  --font-weight-compact: 400;
+  --font-size-control: 17px;
+  --line-height-control: 1.35;
+  --font-weight-control: 400;
+  --font-size-reference: 15px;
+  --line-height-reference: 1.45;
+  --font-weight-reference: 400;
+  --font-size-label: 13px;
+  --line-height-label: 1.35;
+  --font-weight-label: 400;
+  --font-size-arabic-display: 38px;
+  --line-height-arabic-display: 1.6;
+  --font-weight-arabic-display: 400;
+  --font-size-arabic-quote: 28px;
+  --line-height-arabic-quote: 1.9;
+  --font-weight-arabic-quote: 400;
+  --font-size-arabic-body: 24px;
+  --line-height-arabic-body: 1.9;
+  --font-weight-arabic-body: 400;
+}
+@media (min-width: 768px) {
+  :root {
+    --gutter: 32px;
+    --font-size-hero: 88px;
+    --line-height-hero: 1.02;
+    --font-size-brand: 72px;
+    --line-height-brand: 1.06;
+    --font-size-h1: 56px;
+    --line-height-h1: 1.08;
+    --font-size-h2: 32px;
+    --line-height-h2: 1.16;
+    --font-size-h3: 24px;
+    --line-height-h3: 1.25;
+    --font-size-lead: 24px;
+    --line-height-lead: 1.45;
+    --font-size-body: 20px;
+    --line-height-body: 1.58;
+    --font-size-compact: 18px;
+    --line-height-compact: 1.5;
+    --font-size-control: 17px;
+    --line-height-control: 1.3;
+    --font-size-reference: 15px;
+    --line-height-reference: 1.45;
+    --font-size-label: 13px;
+    --line-height-label: 1.35;
+    --font-size-arabic-display: 60px;
+    --line-height-arabic-display: 1.55;
+    --font-size-arabic-quote: 32px;
+    --line-height-arabic-quote: 1.85;
+    --font-size-arabic-body: 25px;
+    --line-height-arabic-body: 1.85;
+  }
+}
+@media (min-width: 1280px) {
+  :root {
+    --gutter: 48px;
+  }
+}

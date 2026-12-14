@@ -1,0 +1,5 @@
+work_record_id,source_id,work_title,author_or_compiler,tradition_scope,edition_translation_scope,status,editorial_notes,checked_date
+TAF-001,SRC-ALMIZAN,Tafsir al-Mizan,Muhammad Husayn al-Tabatabai,Twelver Shia,Arabic and English are separate rights scopes,links_only,No text/API/AI ingestion; online corrected edition linked,2026-12-13
+TAF-002,SRC-ALISLAM,Tafsir works hosted by Al-Islam.org,Select author/work,Per work; do not infer from host,Edition and translation not selected,pending_selection_and_permission,Build balanced coverage work by work,2026-12-13
+TAF-003,SRC-ALTAFSIR,Tafsir works hosted by Altafsir,Select author/work,Per work; record school and date,Edition and translation not selected,pending_selection_and_permission,Do not label every hosted author Sunni without checking,2026-12-13
+TAF-004,SRC-QUL,QUL tafsir resources,Select resource owner,Per resource,Resource ID and version not selected,pending_resource_rights,Catalog availability does not clear redistribution,2026-12-13

@@ -1,0 +1,18 @@
+{
+  "kind": "date_assertion",
+  "id": "dat_demo_relative",
+  "eventId": "evt_demo_later",
+  "sourcePassageId": "psg_demo_a",
+  "originalLiteral": "Synthetic narrative places this event after the demonstration event.",
+  "calendarSystem": "relative",
+  "era": "not_applicable",
+  "yearNumber": null,
+  "monthNumber": null,
+  "dayNumber": null,
+  "precision": "relative",
+  "rangeEndLiteral": null,
+  "relativeToEventId": "evt_demo",
+  "relativeRelation": "after",
+  "uncertaintyNote": "Synthetic fixture — not historical evidence. No absolute date exists.",
+  "attributionNote": "Fictional relative sequence, no sacred-history date asserted."
+}

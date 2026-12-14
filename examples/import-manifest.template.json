@@ -1,0 +1,34 @@
+{
+  "template": true,
+  "status": "not_imported_not_approved",
+  "sourceRegisterId": "SRC-TANZIL",
+  "sourceEditionId": null,
+  "upstreamUrl": "https://tanzil.net/download/",
+  "upstreamVersion": null,
+  "retrievedAt": null,
+  "sha256": null,
+  "encoding": "UTF-8",
+  "adapterVersion": null,
+  "intendedUses": [
+    "canonical_display"
+  ],
+  "rightsClearanceId": null,
+  "canonicalConvention": {
+    "reading": null,
+    "script": null,
+    "orthography": null,
+    "numbering": null,
+    "basmalaPolicy": null,
+    "tokenization": null
+  },
+  "counts": {
+    "surahs": null,
+    "verses": null,
+    "tokens": null,
+    "segments": null
+  },
+  "validationResults": [],
+  "humanIntegrityApprovals": [],
+  "requiredNotices": [],
+  "notes": "Template only. Fill from a permitted named release, never guess hashes/counts or mark this as approved."
+}

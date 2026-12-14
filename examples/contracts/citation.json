@@ -1,0 +1,14 @@
+{
+  "kind": "citation",
+  "id": "cit_demo",
+  "sourceId": "src_demo",
+  "editionId": "edn_demo",
+  "sourcePassageId": "psg_demo",
+  "locator": "Fictional edition, demonstration section 1",
+  "language": "en",
+  "releasedRevisionId": "rev_demo",
+  "rightsClearanceId": "rgt_demo",
+  "relation": "context",
+  "attribution": "Fictional author — synthetic fixture only.",
+  "limitations": "No real source or release exists; not eligible for public retrieval."
+}

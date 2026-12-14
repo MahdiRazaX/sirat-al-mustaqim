@@ -1,0 +1,18 @@
+{
+  "kind": "date_assertion",
+  "id": "dat_demo_b",
+  "eventId": "evt_demo",
+  "sourcePassageId": "psg_demo_b",
+  "originalLiteral": "Synthetic alternative source says the eleventh day of the first month; year not supplied.",
+  "calendarSystem": "hijri_lunar",
+  "era": "AH",
+  "yearNumber": null,
+  "monthNumber": 1,
+  "dayNumber": 11,
+  "precision": "day",
+  "rangeEndLiteral": null,
+  "relativeToEventId": null,
+  "relativeRelation": null,
+  "uncertaintyNote": "Synthetic fixture — not historical evidence. An alternative to dat_demo_a; do not silently choose one.",
+  "attributionNote": "Fictional source B for interface testing only."
+}

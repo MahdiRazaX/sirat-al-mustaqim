@@ -1,0 +1,9 @@
+{
+  "kind": "publication_request",
+  "idempotencyKey": "synthetic-release-request-001",
+  "recordId": "clm_demo",
+  "revisionId": "rev_demo",
+  "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "expectedPublicRevisionId": null,
+  "changeReason": "Synthetic contract example only. This is not an approval or an executable release."
+}

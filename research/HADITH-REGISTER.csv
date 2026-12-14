@@ -1,0 +1,7 @@
+work_record_id,source_id,work_title,author_or_compiler,tradition_scope,edition_translation_scope,status,editorial_notes,checked_date
+HAD-001,SRC-THAQALAYN,Al-Kafi,Muhammad ibn Yaqub al-Kulayni,Twelver Shia,Edition and translator pending,permission_pending,Retain matn; chain; edition-specific locator and attributed gradings,2026-12-13
+HAD-002,SRC-THAQALAYN,Man la yahduruhu al-faqih,Muhammad ibn Ali al-Saduq,Twelver Shia,Edition and translator pending,permission_pending,Do not infer grading from collection membership,2026-12-13
+HAD-003,SRC-THAQALAYN,Tahdhib al-ahkam,Muhammad ibn al-Hasan al-Tusi,Twelver Shia,Edition and translator pending,permission_pending,Cross-edition numbering mapping needed,2026-12-13
+HAD-004,SRC-SUNNAH,Sahih al-Bukhari,Muhammad ibn Ismail al-Bukhari,Sunni,Edition and translator pending,links_or_authorized_api_only,No mass reproduction; scholarly use of sahih is attributed,2026-12-13
+HAD-005,SRC-SUNNAH,Sahih Muslim,Muslim ibn al-Hajjaj,Sunni,Edition and translator pending,links_or_authorized_api_only,Separate variant numbers and scholarly interpretations,2026-12-13
+HAD-006,SRC-ALISLAM,Nahj al-Balagha,Compiled by al-Sharif al-Radi,Twelver Shia reception; attribution researched per passage,Edition and translator pending,permission_pending,Imam Ali About quotation research queue; no verified quote bundled,2026-12-13

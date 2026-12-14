@@ -1,0 +1,36 @@
+{
+  "name": "sirat-al-mustaqim",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace @sirat/web",
+    "build": "npm run build --workspace @sirat/web",
+    "preview": "node scripts/preview.mjs",
+    "typecheck": "npm run typecheck --workspace @sirat/web",
+    "lint": "eslint apps/web packages tests --no-warn-ignored",
+    "test": "node --import tsx --test tests/unit/*.test.ts",
+    "check": "npm run typecheck && npm run lint && npm test && npm run build",
+    "test:e2e": "playwright test",
+    "release": "python3 scripts/package_app.py"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "@types/node": "24.19.5",
+    "@types/nodemailer": "8.0.2",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "embedded-postgres": "17.12.0-beta.19",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.1",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  }
+}
