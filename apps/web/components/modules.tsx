@@ -150,7 +150,7 @@ export function TimelinePage() {
               <div className="timeline-date"><p className="eyebrow">Year unknown</p><strong>10 or 11 Muharram</strong><p className="muted">Two alternatives, one event</p></div>
               <div className="event-detail"><p className="eyebrow">Fictional event · {DEMO_EVENT.id}</p><h3>{DEMO_EVENT.title}</h3><p>{DEMO_EVENT.summary}</p><button className="text-link" type="button" aria-expanded={expanded} aria-controls="timeline-alternative-dates" onClick={() => setExpanded(!expanded)}>{expanded ? "Close date evidence" : "Inspect both date assertions"}</button>
                 {expanded && <div id="timeline-alternative-dates"><p>Neither date has been preferred or converted. Both assertions remain attached to the same event.</p>{DEMO_EVENT.assertions.map(assertion => <DateAssertionView key={assertion.id} assertion={assertion} />)}</div>}
-                <div className="form-actions"><Link className="button small outline" href="/calendar?event=evt_demo">View the same event in the calendar</Link><Link className="text-link" href="/turath">Read the account specimen</Link></div>
+                <div className="form-actions"><Link className="button small outline" href="/calendar?event=evt_demo">View the same event in the calendar</Link><Link className="text-link" href="/demo/turath/">Read the account specimen</Link></div>
               </div>
             </article></div>
           </>}

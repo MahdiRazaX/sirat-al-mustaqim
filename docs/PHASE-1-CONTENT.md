@@ -6,7 +6,7 @@ The free Neon resource `sirat-development` is connected to the existing Vercel p
 
 ## Use the reader
 
-Open [the protected Quran source reader](https://sirat-al-mustaqim-9hb2nosvo-mahdi-7611s-projects.vercel.app/quran/). Vercel may require the owner's account sign-in. Select a numbered surah, enter a direct reference such as `2:255`, move between verses, or copy the Arabic text verbatim. Source, edition, license, full upstream notice and checksums are available in the reader. Translations, tafsir and linguistic annotations have not been imported.
+Open [the protected Quran source reader](https://sirat-al-mustaqim-kjtqa44ge-mahdi-7611s-projects.vercel.app/quran/). Vercel may require the owner's account sign-in. Select a numbered surah, enter a direct reference such as `2:255`, move between verses, or copy the Arabic text verbatim. Source, edition, license, full upstream notice and checksums are available in the reader. English appears beneath the Arabic by default. Choose “Show English translation” to toggle it. Open 2:255 from the home search or paste its full Arabic, then follow the links to Mizan and Turath. Tafsir and morphology remain pending.
 
 The cloud-connected local reader also runs at `http://127.0.0.1:3002/quran/` while the development process is active. Closing that process does not remove the Neon data.
 
@@ -44,6 +44,20 @@ SIRAT_QURAN_E2E=1 npx playwright test tests/e2e/quran-source.spec.ts --workers=1
 
 The browser command requires the explicitly enabled real source reader on port 3002. A public clone without the private acquisition skips its source-integrity checks explicitly; it must not report those as passed. No downloaded Quran corpus or terms snapshot is bundled in Git, the app source deployment or the downloadable source package.
 
+## English and comparative references
+
+The protected database aligns all 6,236 English verses from Talal Itani’s ClearQuran Allah Edition with the Arabic edition by surah and ayah. The reader credits the translator and links to the publisher and license. The report index contains three bibliographic locators and the working question on 2:255. [Edition, source links and storage design](adr/0004-connected-verse-studies.md).
+
+To reproduce the English acquisition on a local development machine with Node.js 24 and `unzip`, run the following after importing the Arabic edition. The acquisition verifies the publisher’s archive, text and saved terms against pinned hashes. A changed upstream release needs a new edition review.
+
+```sh
+node scripts/acquire-english.mjs
+node --env-file=.env.database.local scripts/db-import-english.mjs
+node --env-file=.env.database.local scripts/db-stage-study.mjs
+```
+
+The hosted browser check opened 2:255 from the home field using Arabic-Indic digits, compared the displayed Arabic and English with the original files, followed Mizan to the exact Ṣaḥīḥ Muslim record in Turath and returned to the verse. The three pages had zero automated accessibility violations in that flow. A separate restricted-role query compared all 6,236 English verses from Neon with the publisher and confirmed that direct reads of the underlying private tables were denied.
+
 ## Next boundary
 
-The next content milestone is a named human verification decision tied to this exact artifact and convention record, followed by a separately sourced research dossier. Real hosted email/accounts, GitHub automatic deployment account connection, canonical activation and human scholarly publication are separate unfinished milestones. They do not prevent using this protected source reader now.
+The next content milestone is a named human verification decision tied to this exact artifact and convention record, and independent review of the linked pilot dossier. Real hosted email/accounts, GitHub automatic deployment account connection, canonical activation and human scholarly publication are separate unfinished milestones. They do not prevent using this protected source reader now.

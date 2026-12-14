@@ -1,7 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Shell } from "../components/shell";
 import { DemoEditorialProvider } from "../components/editorial";
 import "./globals.css";
+
+export const viewport: Viewport = { colorScheme: "only light", themeColor: "#F8F4E9" };
 
 export const metadata: Metadata = {
   title: { default: "Ṣirāṭ al-Mustaqīm — The Islamic Encyclopedia", template: "%s · Ṣirāṭ al-Mustaqīm" },

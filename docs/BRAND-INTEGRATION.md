@@ -15,7 +15,7 @@ The original 21-file library ZIP and PDF/PPTX are preserved unchanged. `SOURCE-P
 | Identity | Typographic wordmark concepts | Explicit typography-only identity; no independent symbol, monogram, arch or seal |
 | Modules | Mizan/Turath names | Parent-endorsed MIZAN/TURATH text wordmarks; balance remains a functional evidence visualization |
 | Geometry | 2px control radius | Square 0px geometry, thin rules, no pills or dashboard-style public reading |
-| Palette | Earlier secondary greens/neutrals | Supplied deep/pale/mist and neutral tokens; primary emerald remains #064D32 |
+| Palette | Earlier secondary greens/neutrals | Cream paper #F8F4E9 and inset #F0EADD on screen, ink #111111, emerald #064D32 and white print paper |
 | English fallback | Times/Georgia | Times New Roman, Times, Liberation Serif, Tinos, serif; fallbacks are not extra brand families |
 | Arabic | Amiri / Aref Ruqaa | Same core choice; Aref for display only, Amiri for study, explicitly shaped/language-tagged |
 | Type | Earlier ramp | Supplied mobile/desktop ramp, body 19/20px, references 15px, labels 13px; validate actual legibility |

@@ -5,6 +5,7 @@ import { ArticlePage, LibraryPage, SearchPage, MethodologyPage, AboutPage, Licen
 import { QuranPage, MizanPage, TurathPage, TimelinePage, CalendarPage } from "../../components/modules";
 import { ContributePage, StudioPage } from "../../components/editorial";
 import { LiveContributePage, LiveStudioPage } from "../../components/workspace";
+import { SourceStudies } from "../../components/source-studies";
 import { AccountPage } from "../../components/account";
 
 const routes: Record<string, string> = {
@@ -13,6 +14,7 @@ const routes: Record<string, string> = {
   "library/src_demo": "Demonstration source A", "library/src_demo_b": "Demonstration source B",
   search: "Search", methodology: "Methodology", about: "About the project", licenses: "Licenses & sources",
   contribute: "Contribute", studio: "Editorial workspace", account: "Your account",
+  "demo/mizan": "Mizan demonstration", "demo/turath": "Turath demonstration",
   "demo/contribute": "Contribution demonstration", "demo/studio": "Review demonstration",
 };
 export const dynamicParams = false;
@@ -22,9 +24,11 @@ export default async function Page({ params }: { params: Promise<{ segments: str
   const { segments } = await params;
   const route = segments.join("/");
   switch (route) {
-    case "quran": return <Suspense fallback={<p className="page-container">Preparing the word explorer…</p>}><QuranPage/></Suspense>;
-    case "mizan": return <MizanPage/>;
-    case "turath": return <TurathPage/>;
+    case "quran": return <Suspense fallback={<p className="page-container">Opening the Quran reader…</p>}><QuranPage/></Suspense>;
+    case "mizan": return <SourceStudies module="Mizan"/>;
+    case "demo/mizan": return <MizanPage/>;
+    case "turath": return <SourceStudies module="Turath"/>;
+    case "demo/turath": return <TurathPage/>;
     case "timeline": return <TimelinePage/>;
     case "calendar": return <CalendarPage/>;
     case "wiki/straight-path": return <ArticlePage/>;

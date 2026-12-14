@@ -14,7 +14,7 @@ async function copy(path) {
 }
 async function walk(path) {
   for (const item of await readdir(path, { withFileTypes: true })) {
-    if (['node_modules', '.next', 'out', '.vercel', 'data'].includes(item.name) || item.name.startsWith('.env') || item.name.endsWith('.tsbuildinfo')) continue;
+    if (['node_modules', '.next', 'out', '.vercel', 'data', 'AGENTS.md'].includes(item.name) || item.name.startsWith('.env') || item.name.endsWith('.tsbuildinfo')) continue;
     const next = join(path, item.name);
     if (item.isSymbolicLink()) throw new Error('Preview sources must not contain symlinks.');
     if (item.isDirectory()) await walk(next);

@@ -24,6 +24,8 @@ The owner narrowed the immediate delivery to a connected database and real usabl
 - [x] Provision the approved free Neon database for Development and Preview; keep privileged provider credentials out of the Preview app runtime.
 - [x] Import the untouched official Tanzil Uthmani v1.1 source witness with 114 surahs and 6,236 verses, full provenance and pending human verification.
 - [x] Verify the actual cloud API role can read the source projection and cannot read raw imports, modify text or assume the owner role.
+- [x] Display the licensed English edition at all 6,236 matching verse references and verify the returned texts against the publisher.
+- [x] Open a verse directly from home and connect 2:255 to one pending Mizan study and three real Turath edition locators in the protected preview.
 - [ ] Finish the owner's GitHub Login Connection in Vercel and enable approved automatic deployments.
 - [ ] Configure a production-appropriate email delivery service; local mail capture is for engineering verification only.
 - [x] Deploy and verify the protected source reader against actual hosted restricted credentials.

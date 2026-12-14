@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { VerseJump } from "../components/verse-jump";
 
 const pillars = [
-  { name: "Quran", arabic: "القرآن", subtitle: "The text, in context.", body: "Read closely. Move between words, language, interpretation and the sources behind each annotation.", href: "/quran", link: "Explore the Quran" },
+  { name: "Quran", arabic: "القرآن", subtitle: "The text, in context.", body: "Open a verse by reference or paste its Arabic. Read the original and its English translation together.", href: "/quran", link: "Explore the Quran" },
   { name: "Mizan", arabic: "ميزان", subtitle: "Evidence, weighed openly.", body: "Examine a question from named scholarly positions. Follow the evidence, counterarguments and limits of each finding.", href: "/mizan", link: "Enter the research" },
   { name: "Turath", arabic: "تراث", subtitle: "The record, preserved.", body: "Encounter historical accounts through their sources, variants and attributed assessments. Keep uncertainty in view.", href: "/turath", link: "Visit the archive" },
 ];
@@ -10,8 +11,8 @@ export default function Home() {
   return <>
     <section className="home-hero" aria-labelledby="home-title"><div className="hero-inner">
       <div className="hero-topline"><span className="eyebrow">The Islamic Encyclopedia</span><span className="hero-edition">A source-led institution</span></div>
-      <div className="hero-lockup"><h1 id="home-title" className="hero-name">Ṣirāṭ al-Mustaqīm</h1><p className="hero-arabic" lang="ar" dir="rtl">الصراط المستقيم</p><span className="hero-rule"/><p className="hero-verse">“Guide us to the Straight Path.”</p><p className="hero-reference">Al-Fātiḥah · 1:6</p></div>
-      <form className="hero-search" action="/search/" method="get"><label htmlFor="home-search" className="search-label">Begin with a question. Follow it to its sources.</label><div className="search-box"><input id="home-search" name="q" placeholder="Search a topic, verse reference or source…" type="search" maxLength={200}/><button type="submit">Search</button></div><div className="search-suggestions"><span>Explore:</span><Link href="/wiki/straight-path">The meaning of the name</Link><Link href="/methodology">Our methodology</Link><Link href="/timeline">The historical record</Link></div></form>
+      <div className="hero-lockup"><h1 id="home-title" className="hero-name">Ṣirāṭ al-Mustaqīm</h1><p className="hero-arabic" lang="ar" dir="rtl">الصراط المستقيم</p><span className="hero-rule"/><p className="hero-verse">“Guide us to the Straight Path.”</p><p className="hero-reference"><Link href="/quran/?surah=1&ayah=6">Al-Fātiḥah · 1:6</Link></p></div>
+      <div className="hero-search"><VerseJump id="home-search" label="Find a verse or search the encyclopedia" topics/><div className="search-suggestions"><Link href="/quran/?surah=2&ayah=255">Ayat al-Kursi · 2:255</Link><Link href="/wiki/straight-path">The meaning of the name</Link></div></div>
       <div className="hero-bottomline"><span>Quran · Evidence · Heritage</span><span>Open inquiry. Transparent sources.</span></div>
     </div></section>
     <section className="home-section page-container" aria-labelledby="pillars-title"><div className="section-heading"><div><p className="section-kicker">One institution. Three foundations.</p><h2 id="pillars-title" className="section-title">A path through the knowledge.</h2></div><Link className="text-link" href="/about">About Ṣirāṭ al-Mustaqīm</Link></div><div className="pillar-grid">{pillars.map((pillar) => <article className="pillar" key={pillar.name}><div className="pillar-heading"><h3><Link href={pillar.href}>{pillar.name}</Link></h3><span className="pillar-arabic" lang="ar" dir="rtl">{pillar.arabic}</span></div><p className="pillar-subtitle">{pillar.subtitle}</p><p>{pillar.body}</p><div className="pillar-footer"><Link href={pillar.href} className="text-link">{pillar.link}</Link></div></article>)}</div></section>

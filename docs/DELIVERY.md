@@ -1,3 +1,5 @@
+> Connected reading update · December 14, 2026. The protected Quran reader now pairs all 6,236 Arabic verses with Talal Itani’s English. Quran 2:255 links to one open Mizan question and three Turath report references in Neon. The hosted mobile reading path and all three pages passed browser and automated accessibility checks. [Current preview and source records](PHASE-1-CONTENT.md).
+
 > Phase 1 update · December 14, 2026: the free Neon database is connected to Development and Preview. The protected Quran reader now serves the unchanged Tanzil Uthmani v1.1 source witness (114 surahs / 6,236 verse records), explicitly pending named human canonical verification. See [Phase 1 content](PHASE-1-CONTENT.md). Earlier delivery records below remain historical.
 
 # Server-backed milestone v0.2.0 — December 14, 2026

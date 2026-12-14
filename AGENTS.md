@@ -36,7 +36,7 @@ Read `README.md`, `docs/DECISION-REGISTER.md`, `CONSTITUTION.md`, `docs/SYSTEM-A
 
 ## Brand and language
 
-Use exactly `Ṣirāṭ al-Mustaqīm`, Arabic beneath it, smaller “Guide us to the Straight Path.” and `Al-Fātiḥah · 1:6`. English UI uses Times New Roman regular, bold, italic and bold italic. Use Amiri in The Institution and Aref Ruqaa for Modern Classic accents. Modern Classic serves the hero, calendar and timeline; white/black/green institutional layouts serve reading and research. Emerald is `#064D32`; no sect-specific color coding. Avoid “in pursuit of truth” slogans.
+Use exactly `Ṣirāṭ al-Mustaqīm`, Arabic beneath it, smaller “Guide us to the Straight Path.” and `Al-Fātiḥah · 1:6`. English UI uses Times New Roman regular, bold, italic and bold italic. Use Amiri in The Institution and Aref Ruqaa for Modern Classic accents. Modern Classic serves the hero, calendar and timeline; cream, ink and emerald institutional layouts serve reading and research. Use one cream screen palette and prioritize reader UX. A known verse should open directly from the home search or a shared link. Preserve keyboard access, full diacritics and edition credit in the same flow. Emerald is `#064D32`; no sect-specific color coding. Avoid “in pursuit of truth” slogans.
 
 Use full honorifics at first mention within an article, then consistent academic names; do not modify quoted sources to insert honorifics. Historical imagery is sparse, light-opacity green/monochrome line art, labelled artistic interpretation. For Prophets and Ahlul Bayt, use restrained symbolic, faceless treatments and obtain editorial signoff. No generated historical likeness presented as documentary evidence.
 

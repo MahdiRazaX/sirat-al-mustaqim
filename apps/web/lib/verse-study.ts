@@ -1,0 +1,49 @@
+import type { VerseReference } from "./quran-reference";
+
+interface ReportReference {
+  id: string;
+  work: string;
+  tradition: string;
+  edition: string;
+  locator: string;
+  url: string;
+  checked: string;
+  question: string;
+}
+export interface VerseStudy extends VerseReference {
+  id: string;
+  title: string;
+  scope: string;
+  method: string;
+  references: ReportReference[];
+}
+
+function object(value: unknown): Record<string, unknown> {
+  if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("The source index is unavailable.");
+  return value as Record<string, unknown>;
+}
+function field(obj: Record<string, unknown>, key: string, format?: RegExp): string {
+  const val = obj[key];
+  if (typeof val !== "string" || !val || (format && !format.test(val))) throw new Error("A source reference is incomplete.");
+  return val;
+}
+const slug = /^[a-z0-9-]+$/u;
+
+export function readStudies(payload: unknown): VerseStudy[] {
+  if (!Array.isArray(payload)) throw new Error("The source index is unavailable.");
+  return payload.map(raw => {
+    const s = object(raw);
+    if (s.review !== "pending" || !Array.isArray(s.references) || !s.references.length
+      || !Number.isInteger(s.surah) || Number(s.surah) < 1 || Number(s.surah) > 114
+      || !Number.isInteger(s.ayah) || Number(s.ayah) < 1) throw new Error("The study’s references could not be verified.");
+    return { id: field(s, "id", slug), title: field(s, "title"), scope: field(s, "scope"), method: field(s, "method"),
+      surah: Number(s.surah), ayah: Number(s.ayah), references: s.references.map(raw => {
+        const r = object(raw);
+        const url = new URL(field(r, "url"));
+        if (url.protocol !== "https:") throw new Error("The edition link is unavailable.");
+        return { id: field(r, "id", slug), work: field(r, "work"), tradition: field(r, "tradition"),
+          edition: field(r, "edition"), locator: field(r, "locator"), url: url.href,
+          checked: field(r, "checked", /^\d{4}-\d\d-\d\d$/u), question: field(r, "question") };
+      }) };
+  });
+}

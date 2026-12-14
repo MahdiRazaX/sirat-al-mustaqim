@@ -11,8 +11,8 @@ def kebab(name):
     return re.sub(r'([a-z0-9])([A-Z])',r'\1-\2',name).lower()
 
 def render_token_css(t):
-    colors={'emerald':'emerald','deep':'deep','pale':'pale','mist':'mist','white':'white','ink':'ink',
-            'secondary':'secondary','muted':'muted','hairline':'rule','inputBorder':'input','darkAccent':'dark-accent'}
+    colors={'emerald':'emerald','deep':'deep','pale':'pale','mist':'mist','white':'white','paper':'paper','paperInset':'paper-inset','ink':'ink',
+            'secondary':'secondary','muted':'muted','hairline':'rule','inputBorder':'input'}
     v={('--'+target):t['colors'][source] for source,target in colors.items()}
     v.update({'--latin':t['typography']['latin'],'--ar':t['typography']['arabicInstitution'],
       '--ar-display':t['typography']['arabicModern'],'--measure':t['typography']['readingMeasure'],
@@ -56,7 +56,9 @@ def render_preview():
 
 def sync():
     t=json.loads((BRAND/'DESIGN-TOKENS.json').read_text(encoding='utf-8'))
-    (BRAND/'assets/tokens.generated.css').write_text(render_token_css(t),encoding='utf-8')
+    css = render_token_css(t)
+    (BRAND/'assets/tokens.generated.css').write_text(css,encoding='utf-8')
+    (ROOT/'apps/web/app/tokens.css').write_text(css,encoding='utf-8')
     (ROOT/'design/DESIGN-TOKENS.json').write_bytes((BRAND/'DESIGN-TOKENS.json').read_bytes())
     (ROOT/'design/tokens.css').write_text('/* Compatibility entry point; canonical design lives in design/brand. */\n@import url("./brand/assets/brand.css");\n',encoding='utf-8')
     for name in ['wordmark-institution.svg','wordmark-modern.svg']:

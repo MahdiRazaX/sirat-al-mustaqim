@@ -72,13 +72,13 @@ test('legacy synthetic word links never fall through to real source verses', asy
 });
 
 test('Mizan source details, empty relation, Turath alternatives and shared chronology', async ({ page }) => {
-  await page.goto('/mizan/');
+  await page.goto('/demo/mizan/');
   await expect(page.getByText('Pending scholarly review', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Inspect the evidence', exact: true }).first().click();
   await expect(page.locator('.evidence-row-detail')).toContainText('No historical dependency family evaluated');
   await page.getByLabel('Evidence relation').selectOption('supports');
   await expect(page.getByRole('heading', { name: 'No supporting evidence in this specimen' })).toBeVisible();
-  await page.goto('/turath/');
+  await page.goto('/demo/turath/');
   await page.getByRole('button', { name: 'Variants', exact: true }).click();
   await expect(page.locator('.date-assertion')).toHaveCount(2);
   await page.goto('/timeline/');
@@ -133,7 +133,7 @@ test('contribution review rejects self-review, hashes snapshots, resets approval
   await expect(page.getByRole('heading', { name: 'No draft in this tab.' })).toBeVisible();
 });
 
-test('mobile menu, reduced motion, dark mode and reflow across key widths', async ({ page }) => {
+test('mobile menu, reduced motion, a fixed cream palette and reflow across key widths', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
   await page.getByRole('button', { name: 'Menu', exact: true }).click();
@@ -142,8 +142,11 @@ test('mobile menu, reduced motion, dark mode and reflow across key widths', asyn
   await page.keyboard.press('Escape');
   await expect(menu).not.toBeVisible();
   await expect(page.getByRole('button', { name: 'Menu', exact: true })).toBeFocused();
-  await page.getByRole('button', { name: 'Switch color theme' }).click();
-  expect(await page.locator('html').getAttribute('data-theme')).toBe('dark');
+  await expect(page.getByRole('button', {name: 'Switch color theme'})).toHaveCount(0);
+  for (const colorScheme of ['dark', 'light'] as const) {
+    await page.emulateMedia({colorScheme});
+    await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(248, 244, 233)');
+  }
   await page.emulateMedia({ reducedMotion: 'reduce' });
   expect(await page.evaluate(() => getComputedStyle(document.documentElement).scrollBehavior)).toBe('auto');
   for (const width of [320, 390, 768, 1024, 1280, 1440, 1920]) {

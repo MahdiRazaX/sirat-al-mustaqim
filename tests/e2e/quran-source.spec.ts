@@ -13,6 +13,7 @@ interface Preview {
   configured: boolean;
   status: string;
   source: { id: string; title: string; version: string; sha256: string; attribution: string; copyrightNotice: string; sourceUrl: string; updatesUrl: string; licenseUrl: string; humanVerification: string; canonicalApproved: boolean };
+  english: { title: string; credit: string; verses: { surah: number; ayah: number; text: string }[] };
   surahs: { number: number; ayahCount: number }[];
   verses: Verse[];
 }
@@ -62,6 +63,12 @@ test("real Quran source preview reads verbatim database text and preserves its p
   const versePayload = await verseResponse.json() as Preview;
   const verse = versePayload.verses[0];
   expect(createHash("sha256").update(verse.text, "utf8").digest("hex")).toBe(verse.textSha256);
+  expect(versePayload.english.title).toContain("Allah Edition");
+  await expect(page.locator(".quran-source-english")).toHaveText(versePayload.english.verses[0].text);
+  await page.getByLabel("Show English translation").uncheck();
+  await expect(page.locator(".quran-source-english")).toHaveCount(0);
+  await expect(page.locator(".quran-source-arabic")).toHaveCount(1);
+  await page.getByLabel("Show English translation").check();
   const visibleVerse = await page.locator(".quran-source-arabic").textContent();
   expect(visibleVerse === verse.text, "Exact-reference navigation preserves the returned Arabic text").toBe(true);
   await expect(page.getByRole("link", { name: "Open verse 2:255", exact: true })).toBeVisible();
@@ -69,7 +76,7 @@ test("real Quran source preview reads verbatim database text and preserves its p
   await expect(page.locator(".quran-verse-provenance")).toContainText(verse.locator);
   await expect(page.locator(".quran-verse-provenance")).toContainText(verse.textSha256);
   await context.grantPermissions(["clipboard-read", "clipboard-write"], { origin: ORIGIN });
-  await page.getByRole("button", { name: "Copy verse 2:255", exact: true }).click();
+  await page.getByRole("button", { name: "Copy Arabic for verse 2:255", exact: true }).click();
   const copied = await page.evaluate(() => navigator.clipboard.readText());
   expect(copied === verse.text, "Full-verse copy is verbatim, including the original marks").toBe(true);
   await expect(page.locator(".quran-copy-status")).toContainText("copied verbatim");
@@ -100,4 +107,47 @@ test("real Quran source preview reads verbatim database text and preserves its p
   expect((await page.request.get("/api/quran/source-preview/?surah=2&ayah=999")).status()).toBe(404);
   expect((await page.request.get("/api/knowledge/")).status()).toBe(200);
   expect((await (await page.request.get("/api/knowledge/")).json()).records).toEqual([]);
+});
+
+test("quick verse lookup and three connected pillars on mobile", async ({ page }) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 390, height: 844 });
+  const getVerse = async (surah: number, ayah: number) => {
+    const response = await page.request.get(`/api/quran/source-preview/?surah=${surah}&ayah=${ayah}`);
+    expect(response.ok()).toBe(true);
+    return (await response.json() as Preview).verses[0].text;
+  };
+  const verse = await getVerse(2, 255);
+  const refrain = await getVerse(55, 13);
+  for (const query of ["٢:٢٥٥", "۲:۲۵۵", "Ayat al-Kursi", verse]) {
+    await page.goto("/");
+    const input = page.getByLabel("Find a verse or search the encyclopedia");
+    await input.fill(query);
+    await input.press("Enter");
+    await expect(page).toHaveURL(/quran\/?\?surah=2&ayah=255$/);
+    await expect(page.locator(".quran-source-arabic")).toHaveText(verse);
+  }
+  await page.getByRole("link", { name: "Compare sources in Mizan" }).click();
+  await expect(page.locator(".report-list li")).toHaveCount(3);
+  await expect(page.getByRole("heading", { name: "Pending scholarly review" })).toBeVisible();
+  const kafi = page.locator(".report-list li").filter({ hasText: "Al-Kāfī" });
+  await kafi.getByRole("link", { name: "View archive record" }).click();
+  await expect(page).toHaveURL(/turath\/#ayat-al-kursi-kafi-8-1-143-1$/);
+  const target = page.locator("#ayat-al-kursi-kafi-8-1-143-1");
+  await expect(target).toBeFocused();
+  await expect(target).toContainText("Volume 8, book 1, chapter 143, hadith 1");
+  await expect(target.getByRole("link", { name: "Read the report at its source" })).toHaveAttribute("href", "https://thaqalayn.com/hadith/8/1/143/1");
+  await page.getByRole("link", { name: "Read Quran 2:255" }).click();
+  await expect(page.locator(".quran-source-arabic")).toHaveText(verse);
+  const jump = page.getByRole("textbox", { name: "Go to a verse" });
+  await jump.fill(refrain); await jump.press("Enter");
+  const matches = page.getByRole("list", { name: "Matching verses" });
+  await expect(matches.getByRole("link", { name: "55:13", exact: true })).toBeVisible();
+  await expect(matches.getByRole("link", { name: "55:16", exact: true })).toBeVisible();
+  await matches.getByRole("link", { name: "55:16", exact: true }).click();
+  await expect(page.locator(".quran-source-arabic")).toHaveText(refrain);
+  await page.goto("/search/");
+  const search = page.getByLabel("Search the collection");
+  await search.fill("2:255"); await search.press("Enter");
+  await expect(page.locator(".quran-source-arabic")).toHaveText(verse);
 });
