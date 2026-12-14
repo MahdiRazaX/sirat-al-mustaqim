@@ -164,7 +164,7 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
       const query = 'SELECT sirat_sources.verse_study_preview($1,$2,$3) AS studies';
       const all = (await app!.query(query, [first.importId, null, null])).rows[0].studies;
       assert.equal(all.length, 7);
-      assert.equal(all.flatMap((study: {references: unknown[]}) => study.references).length, 25);
+      assert.equal(all.flatMap((study: {references: unknown[]}) => study.references).length, 39);
       const guide = { digest: 'a'.repeat(64), grammar: 'grammar-5-55', words: [{ meaning: 'Synthetic' }],
         compare: [{ heading: 'Fixture', body: 'Synthetic', sources: ['tabari-5-55'] }],
         transmission: [{ heading: 'Fixture', body: 'Synthetic', sources: ['kafi-1-4-64-4'] }] };
@@ -181,7 +181,7 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
       }
       const studies = (await app!.query(query, [first.importId, 2, 255])).rows[0].studies;
       assert.equal(studies.length, 1);
-      assert.equal(studies[0].references.length, 3);
+      assert.equal(studies[0].references.length, 6);
       assert.equal(studies[0].review, 'pending');
       assert.deepEqual((await app!.query(query, [first.importId, 2, 254])).rows[0].studies, []);
       for (const ref of studies[0].references) assert.equal('text' in ref, false);
