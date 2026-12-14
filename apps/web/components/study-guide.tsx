@@ -8,7 +8,7 @@ export function ReadingGuide({ study, mizan }: { study: VerseStudy; mizan: boole
   const entries = mizan ? guide.compare : guide.transmission;
   return <section className="reading-guide">
     <p className="eyebrow">Draft · Pending scholarly review</p>
-    <h3>{mizan ? "Two readings of the verse" : "Tracing the reports"}</h3>
+    <h3>{mizan ? "Comparing the evidence" : "Tracing the reports"}</h3>
     <nav className="study-links" aria-label="Read the surrounding passage">
       {[study.ayah - 1, study.ayah, study.ayah + 1].map(ayah =>
         <Link key={ayah} href={readerURL(study.surah, ayah)}>{study.surah}:{ayah}{ayah === study.ayah && " · Word by word"}</Link>)}
@@ -27,7 +27,7 @@ export function ReadingGuide({ study, mizan }: { study: VerseStudy; mizan: boole
 export function WordNotes({ study, verse }: { study: VerseStudy; verse: { text: string; textSha256: string } }) {
   const guide = study.guide;
   if (!guide || guide.digest !== verse.textSha256) return null;
-  const words = verse.text.split(/\s+/u);
+  const words = verse.text.split(/\s+/u).filter(token => /\p{L}/u.test(token));
   if (words.length !== guide.words.length) return null;
   const grammar = study.references.find(ref => ref.id === guide.grammar);
   return <details className="word-notes" open>
@@ -38,6 +38,6 @@ export function WordNotes({ study, verse }: { study: VerseStudy; verse: { text: 
       <span dir="ltr">{meaning}</span>
       {root && <small dir="ltr">Root <bdi lang="ar" dir="rtl">{root}</bdi></small>}
     </li>)}</ol>
-    {grammar && <a href={grammar.url}>Check the grammar in {grammar.work}</a>}
+    {grammar && <a href={grammar.url}>{grammar.work} · {grammar.locator}</a>}
   </details>;
 }

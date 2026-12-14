@@ -17,6 +17,7 @@ function subscribe(callback: () => void) {
 export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
   const hash = useSyncExternalStore(subscribe, () => location.hash.slice(1), () => "");
   const topic = hash ? topics.find(t => hash === t.id || hash.startsWith(t.id + "-")) : topics[0];
+  const nextTopic = topic ? topics[(topics.indexOf(topic) + 1) % topics.length] : undefined;
   const mizan = module === "Mizan";
   const [studies, setStudies] = useState<VerseStudy[] | null>(null);
   const study = studies?.find(s => s.id === topic?.id && s.surah + ":" + s.ayah === topic.verse);
@@ -88,6 +89,11 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
           <p>These notes describe selected sources. Transmission, contrary evidence and interpretation remain open for review.</p>
           <Link className="text-link" href="/methodology/">Read the methodology</Link>
         </aside></div>
+        <nav className="study-links study-footer" aria-label="Continue reading">
+          <a href={"#" + study.id}>Back to the study</a>
+          {nextTopic && studies.some(s => s.id === nextTopic.id) &&
+            <a href={"#" + nextTopic.id}>Next study · {nextTopic.name}</a>}
+        </nav>
       </article>}
   </div>;
 }

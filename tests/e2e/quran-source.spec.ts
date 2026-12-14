@@ -128,7 +128,7 @@ test("quick verse lookup and three connected pillars on mobile", async ({ page }
     await expect(page.locator(".quran-source-arabic")).toHaveText(verse);
   }
   await page.getByRole("link", { name: "Compare sources in Mizan" }).click();
-  await expect(page.locator(".report-list li")).toHaveCount(3);
+  await expect(page.locator(".report-list li")).toHaveCount(6);
   await expect(page.getByRole("heading", { name: "Pending scholarly review" })).toBeVisible();
   const kafi = page.locator(".report-list li").filter({ hasText: "Al-Kāfī" });
   await kafi.getByRole("link", { name: "View archive record" }).click();
@@ -159,10 +159,12 @@ test("all seven topics connect each passage, comparison and source record", asyn
   for (const study of index.studies) {
     await page.goto("/mizan/#" + study.id);
     await expect(page.locator("article")).toHaveAttribute("id", study.id);
+    await expect(page.locator(".reading-pair section")).toHaveCount(4);
     await expect(page.locator(".study-intro")).toContainText(study.comparison);
     await expect(page.locator(".report-list li")).toHaveCount(study.references.length);
     await page.getByText("Browse these sources in Turath").click();
     await expect(page.locator("article")).toHaveAttribute("id", study.id);
+    await expect(page.locator(".reading-guide section")).toHaveCount(5);
     for (const reference of study.references) {
       const record = page.locator("#" + study.id + "-" + reference.id);
       await expect(record).toContainText(reference.note);
@@ -171,6 +173,10 @@ test("all seven topics connect each passage, comparison and source record", asyn
     await page.locator(".study-links a").first().click();
     await expect(page.locator(".quran-source-english")).toHaveCount(1);
     await expect(page.locator(".verse-links a").first()).toHaveAttribute("href", "/mizan/#" + study.id);
+    const words = page.locator(".word-notes li > bdi");
+    const original = (await page.locator(".quran-source-arabic").innerText()).split(/\s+/u).filter(t => /\p{L}/u.test(t));
+    expect(await words.allTextContents()).toEqual(original);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await expect(page.locator(".verse-links a").last()).toHaveAttribute("href", "/turath/#" + study.id);
   }
 });
@@ -191,4 +197,14 @@ test("Wilayah connects the passage and the transmission notes on a narrow screen
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   const audit = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
   expect(audit.violations).toEqual([]);
+});
+
+test("continue reading cycles through the seven studies without leaving the current pillar", async ({ page }) => {
+  await page.goto("/turath/#straight-path");
+  for (const topic of ["ayat-al-kursi", "wilayah", "purification", "thaqalayn", "mubahilah", "ghadir-khumm", "straight-path"]) {
+    await page.getByRole("link", { name: /^Next study/ }).click();
+    await expect(page.locator("article")).toHaveAttribute("id", topic);
+    await expect(page.locator("article")).toBeFocused();
+    await expect(page.locator(".reading-guide section")).toHaveCount(5);
+  }
 });
