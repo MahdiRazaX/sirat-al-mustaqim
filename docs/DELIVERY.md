@@ -1,3 +1,5 @@
+> Phase 1 update · December 14, 2026: the free Neon database is connected to Development and Preview. The protected Quran reader now serves the unchanged Tanzil Uthmani v1.1 source witness (114 surahs / 6,236 verse records), explicitly pending named human canonical verification. See [Phase 1 content](PHASE-1-CONTENT.md). Earlier delivery records below remain historical.
+
 # Server-backed milestone v0.2.0 — December 14, 2026
 
 The source-only repository is public at https://github.com/MahdiRazaX/sirat-al-mustaqim. MIT license, issues, contribution instructions and the initial CI run are active. Original archives, design sources, credentials and private data are excluded.

@@ -50,7 +50,7 @@ The inherited master-generation, original-package verification, and full handoff
 
 ## Preview and research boundaries
 
-The current preview exposes an interface demonstration. Synthetic examples stay labeled and outside approved public retrieval. Real authentication, database-enforced private access, source rights clearance, canonical-text verification, qualified independent review, transactional publication, and operational readiness remain separate implementation and release gates.
+The protected development preview now also reads a licensed Tanzil source witness from Neon; the source remains pending named human canonical verification. No raw source bytes or downloaded terms pages are included in the public repository or deployment source bundle. Synthetic examples stay labeled and outside approved public retrieval. Real authentication, database-enforced private access, source rights clearance, canonical-text verification, qualified independent review, transactional publication, and operational readiness remain separate implementation and release gates.
 
 A software contribution, CI pass, repository license, or Vercel deployment cannot satisfy those gates. No scholarly source text, corpus, private contribution, or research archive is included merely because the code repository is public.
 

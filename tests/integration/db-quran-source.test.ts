@@ -1,0 +1,150 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createHash, randomBytes } from 'node:crypto';
+import { access, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join, resolve } from 'node:path';
+import pg from 'pg';
+
+const manifestPath = resolve(process.env.TANZIL_ACQUISITION_MANIFEST || 'data/quarantine/tanzil-uthmani-v1.1/acquisition-manifest.json');
+const adminUrl = process.env.DATABASE_URL_TEST;
+const digest = (bytes: Uint8Array | string) => createHash('sha256').update(bytes).digest('hex');
+const quoted = (value: string) => `"${value.replaceAll('"', '""')}"`;
+const literal = (value: string) => `'${value.replaceAll("'", "''")}'`;
+const state = (code: string) => (error: unknown) => Boolean(error && typeof error === 'object' && 'code' in error && error.code === code);
+
+test('official source witness validates without modifying Quran text or upstream notice', async suite => {
+  try { await access(manifestPath); } catch { suite.skip('Official acquisition manifest absent; source integrity was not verified.'); return; }
+  const { loadTanzilAcquisition, parseTanzilArtifact } = await import('../../packages/db/tanzil-import.mjs');
+  const acquired = await loadTanzilAcquisition(manifestPath);
+  await suite.test('the actual acquired artifact has its recorded byte hash, full inventory and unchanged Unicode fields', () => {
+    assert.equal(digest(acquired.raw), acquired.manifest.sha256);
+    assert.equal(acquired.counts.size, 114);
+    assert.equal(acquired.verses.length, 6236);
+    assert.equal(acquired.verses[0].surah, 1);
+    assert.equal(acquired.verses.at(-1).surah, 114);
+    for (const verse of acquired.verses) {
+      assert.equal(digest(Buffer.from(verse.text, 'utf8')), verse.textSha256);
+      assert.equal(JSON.parse(JSON.stringify(verse.text)), verse.text);
+    }
+    assert.equal(acquired.manifest.approvedCanonical, false);
+    assert.deepEqual(acquired.manifest.humanIntegrityApprovals, []);
+  });
+  await suite.test('changed bytes, global inventory or individual surah inventory fail before database writes', () => {
+    const changed = Buffer.from(acquired.raw);
+    changed[100] ^= 1;
+    assert.throws(() => parseTanzilArtifact(changed, acquired.manifest), /SHA-256/);
+    assert.throws(() => parseTanzilArtifact(acquired.raw, { ...acquired.manifest, counts: { ...acquired.manifest.counts, verses: 1 } }), /inventory/);
+    assert.throws(() => parseTanzilArtifact(acquired.raw, { ...acquired.manifest, perSurahVerseCounts: { ...acquired.manifest.perSurahVerseCounts, 2: 1 } }), /surah count/);
+  });
+  await suite.test('a truncated display notice cannot pass using its own recomputed file hash', async () => {
+    const directory = await mkdtemp(join(tmpdir(), 'sirat-notice-test-'));
+    try {
+      const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
+      const notice = 'Tanzil Project\nCHANGING IT IS NOT ALLOWED\n';
+      const noticePath = join(directory, 'notice.txt');
+      await writeFile(noticePath, notice);
+      manifest.requiredNotices[0] = { ...manifest.requiredNotices[0], text: notice, noticeTextPath: noticePath, noticeTextSha256: digest(notice) };
+      const truncated = join(directory, 'manifest.json');
+      await writeFile(truncated, JSON.stringify(manifest));
+      await assert.rejects(loadTanzilAcquisition(truncated), /complete upstream raw comment block/);
+    } finally { await rm(directory, { recursive: true, force: true }); }
+  });
+});
+
+test('PostgreSQL stores the actual source witness immutably and exposes a separate read-only pending preview', { skip: !adminUrl && 'DATABASE_URL_TEST absent; actual source persistence and grants were not verified.' }, async suite => {
+  try { await access(manifestPath); } catch { suite.skip('Official acquisition manifest absent; actual source import was not run.'); return; }
+  const { migrateDatabase } = await import('../../scripts/db-migrate.mjs');
+  const { loadTanzilAcquisition, importTanzilSource, verifyTanzilSource } = await import('../../packages/db/tanzil-import.mjs');
+  const acquired = await loadTanzilAcquisition(manifestPath);
+  const suffix = randomBytes(5).toString('hex');
+  const database = `sirat_quran_it_${suffix}`;
+  const role = `sirat_quran_it_${suffix}`;
+  const password = randomBytes(24).toString('hex');
+  const control = new pg.Client({ connectionString: adminUrl });
+  let admin: pg.Client | undefined;
+  let app: pg.Client | undefined;
+  let createdDatabase = false;
+  let createdRole = false;
+  try {
+    await control.connect();
+    await control.query(`CREATE DATABASE ${quoted(database)}`);
+    createdDatabase = true;
+    const dbUrl = new URL(adminUrl!);
+    dbUrl.pathname = `/${database}`;
+    admin = new pg.Client({ connectionString: dbUrl.toString() });
+    await admin.connect();
+    await migrateDatabase(admin);
+    await control.query(`CREATE ROLE ${quoted(role)} LOGIN PASSWORD ${literal(password)} NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS`);
+    createdRole = true;
+    await control.query(`GRANT sirat_api TO ${quoted(role)}`);
+    dbUrl.username = role;
+    dbUrl.password = password;
+    app = new pg.Client({ connectionString: dbUrl.toString() });
+    await app.connect();
+    await assert.rejects(app.query('SELECT sirat_sources.quran_source_preview(1,NULL)'), state('55000'));
+
+    const first = await importTanzilSource(admin, acquired);
+    await suite.test('the real import has 114 surahs and 6,236 verses with pending human verification', async () => {
+      assert.equal(first.surahCount, 114);
+      assert.equal(first.verseCount, 6236);
+      assert.equal(first.humanVerification, 'pending');
+      assert.equal(first.canonicalApproved, false);
+      assert.equal(first.alreadyPresent, false);
+      const verified = await verifyTanzilSource(admin!, acquired);
+      assert.equal(verified.sha256, acquired.manifest.sha256);
+    });
+    await suite.test('repeating the same artifact is idempotent and every stored source field still matches', async () => {
+      const replay = await importTanzilSource(admin!, acquired);
+      assert.equal(replay.alreadyPresent, true);
+      assert.equal((await admin!.query('SELECT count(*)::int AS count FROM sirat_sources.quran_imports')).rows[0].count, 1);
+      assert.equal((await admin!.query('SELECT count(*)::int AS count FROM sirat_sources.quran_verses')).rows[0].count, 6236);
+    });
+    await suite.test('source API projection preserves every original text field and includes complete attribution and notice', async () => {
+      let count = 0;
+      for (let surah = 1; surah <= 114; surah++) {
+        const preview = (await app!.query('SELECT sirat_sources.quran_source_preview($1,NULL) AS data', [surah])).rows[0].data;
+        assert.equal(preview.status, 'staged');
+        assert.equal(preview.source.humanVerification, 'pending');
+        assert.equal(preview.source.canonicalApproved, false);
+        assert.equal(preview.source.sha256, acquired.manifest.sha256);
+        assert.equal(preview.source.copyrightNotice, acquired.notice);
+        assert.equal(preview.surahs.length, 114);
+        const originals = acquired.verses.filter((verse: { surah: number }) => verse.surah === surah);
+        assert.equal(preview.verses.length, originals.length);
+        for (let index = 0; index < originals.length; index++) {
+          const verse = preview.verses[index];
+          assert.equal(verse.text, originals[index].text);
+          assert.equal(verse.textSha256, originals[index].textSha256);
+          assert.equal(verse.locator, `${surah}:${originals[index].ayah}`);
+        }
+        count += preview.verses.length;
+        assert.equal('raw_artifact' in preview.source, false);
+        assert.equal('acquisition_manifest' in preview.source, false);
+      }
+      assert.equal(count, 6236);
+    });
+    await suite.test('app credentials cannot mutate source rows, inspect raw artifacts or claim approval', async () => {
+      await assert.rejects(app!.query('SELECT raw_artifact FROM sirat_sources.quran_imports'), state('42501'));
+      await assert.rejects(app!.query("UPDATE sirat_sources.quran_imports SET canonical_approved=true"), state('42501'));
+      await assert.rejects(app!.query("UPDATE sirat_sources.quran_verses SET text_verbatim='altered'"), state('42501'));
+      await assert.rejects(app!.query('DELETE FROM sirat_sources.quran_verses'), state('42501'));
+      await assert.rejects(admin!.query("UPDATE sirat_sources.quran_verses SET text_verbatim='altered' WHERE surah_number=1 AND ayah_number=1"), state('55000'));
+      await assert.rejects(admin!.query('INSERT INTO sirat_sources.quran_verses(import_id,surah_number,ayah_number,text_verbatim,text_sha256) VALUES($1,1,999,$2,$3)', [first.importId, 'corrupt test specimen', '0'.repeat(64)]), state('23514'));
+    });
+    await suite.test('invalid references fail and staged source text never enters approved public knowledge', async () => {
+      await assert.rejects(app!.query('SELECT sirat_sources.quran_source_preview(0,NULL)'), state('22023'));
+      await assert.rejects(app!.query('SELECT sirat_sources.quran_source_preview(1,999)'), state('P0002'));
+      const exact = (await app!.query('SELECT sirat_sources.quran_source_preview(2,255) AS data')).rows[0].data;
+      assert.equal(exact.verses.length, 1);
+      assert.equal(exact.verses[0].locator, '2:255');
+      assert.equal((await app!.query('SELECT * FROM sirat_core.read_public_records()')).rowCount, 0);
+    });
+  } finally {
+    if (app) await app.end().catch(() => undefined);
+    if (admin) await admin.end().catch(() => undefined);
+    if (createdDatabase) await control.query(`DROP DATABASE ${quoted(database)} WITH (FORCE)`).catch(() => undefined);
+    if (createdRole) await control.query(`DROP ROLE IF EXISTS ${quoted(role)}`).catch(() => undefined);
+    await control.end().catch(() => undefined);
+  }
+});

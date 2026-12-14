@@ -6,17 +6,17 @@ This release is a **working interactive prototype**, not the completed productio
 | --- | --- | --- |
 | Home, About, Methodology, Licenses | Branded content, navigation, mobile menu, theme, rights notices | No established scholarly collection or appointed board |
 | Article and source library | Reading modes, print, citation dialog, edition and exact-locator views | Article and source records are specimens; no reviewed research publication |
-| Quran | RTL word selection, occurrence-specific IDs, annotation tabs, copy and provenance UI | Two synthetic word examples; no canonical Quran corpus, translation or tafsir import |
+| Quran | Real Neon-backed Tanzil Uthmani v1.1 source reader: 114 surahs, 6,236 verse records, direct references, copy, source license and checksum | Source verification preview; named human canonical verification pending; no translations, tafsir or morphology |
 | Mizan and Turath | Evidence filters, source inspection, narrative and variant tabs | Fictional evidence/accounts; no independently reviewed findings |
 | Timeline and Calendar | Shared event/date records, alternative dates and list/day controls | One fictional event; no recovered chronology, conversion or observance engine |
 | Search | Exact-ID and normalized lookup of opt-in demonstration records | No populated database index; approved collection is empty |
-| Contribution and Studio | Real verified accounts, PostgreSQL-backed private submissions, database-hashed immutable revisions and assigned review APIs work locally | Hosted backend waits for Neon account setup; real review appointments and production email delivery are not configured |
+| Contribution and Studio | Real verified accounts, PostgreSQL-backed private submissions, database-hashed immutable revisions and assigned review APIs work locally | Neon is provisioned and the source reader is connected; hosted account/email activation and real review appointments remain unfinished |
 | AI, import and worker boundaries | Deterministic abstention, staging validation and bounded draft job contracts | No live model, running research service or activated corpus |
-| Publication | Always disabled | Production PostgreSQL/RLS, trusted roles, independent human review and transactional release service |
+| Publication | Always disabled; real private editorial PostgreSQL boundary tested | Complete human release transaction, ratified reviewer appointments and operational readiness |
 
 The 19 pages include Home, Quran, Mizan, Turath, Timeline, Calendar, the article specimen, Library, two source specimens, Search, Methodology, About, Licenses, live Contribute and Studio, Account, and two separate synthetic workflow demonstration routes. The framework also provides a not-found page.
 
-All examples display “Synthetic fixture — not historical evidence.” Passing browser and pure domain-rule tests proves the demonstrated behavior. It does not prove database authorization, scholarly accuracy, source permissions or production readiness.
+Synthetic examples display “Synthetic fixture — not historical evidence.” The Quran reader shows actual licensed source text with a distinct pending human verification disclosure. Passing browser and pure domain-rule tests proves the demonstrated behavior. It does not prove database authorization, scholarly accuracy, source permissions or production readiness.
 
 ## GitHub status
 
@@ -24,7 +24,7 @@ The connected GitHub profile is Mahdi Raza (`MahdiRazaX`). The initial account c
 
 ## Next milestones
 
-1. Publish a reviewed source-only GitHub repository if the owner requests it, keeping original reference archives and any uncleared material outside the public repository.
-2. Build trusted authentication and a durable PostgreSQL draft/review boundary, then run actual database-role negative tests.
-3. Import one identified, rights-cleared and independently verified source release; preserve canonical text and annotation versions separately.
+1. Complete Phase 1 reader browser and hosted verification, then use the protected real-content preview.
+2. Appoint a named human Quran verifier and record a decision bound to the exact source hash before canonical activation.
+3. Configure real email delivery and the remaining GitHub-to-Vercel account connection.
 4. Complete and independently review a pilot dossier before enabling a human-controlled publication service.

@@ -5,7 +5,7 @@
 
 An open-source Islamic research platform built around three permanent pillars: **Quran**, **Mizan**, and **Turath**. The project presents a disclosed Twelver Shia editorial perspective, with serious Sunni comparison, traceable sources, and room for scholarly challenge.
 
-The current development preview is a working interface milestone, not a completed scholarly encyclopedia. It contains 19 authored routes plus real authentication/editorial APIs, source and citation views, an Arabic word interaction, shared timeline/calendar date assertions, and a draft-review demonstration. Every example is labeled **“Synthetic fixture — not historical evidence.”** Approved collections are empty; no Quran corpus, source quotations, or scholarly findings are bundled.
+The current development preview contains 19 authored routes, real authentication/editorial APIs and a database-backed Quran source reader. The protected reader now uses the unchanged official Tanzil Uthmani v1.1 export: 114 surahs and 6,236 verse records in the approved free Neon development database. It is explicitly pending named human canonical verification and remains separate from approved scholarly knowledge. Other research examples remain labeled **“Synthetic fixture — not historical evidence.”** No corpus is bundled in this public repository. See [Phase 1: use the real reader](docs/PHASE-1-CONTENT.md).
 
 ## Run locally
 
@@ -31,7 +31,7 @@ The public source repository does not include a prebuilt export. Build it before
 
 ## Explore the preview
 
-- **Quran:** open the word demonstration, select two identical display words, and inspect their distinct occurrence IDs and synthetic annotations. These are isolated language examples, not a Quranic verse.
+- **Quran:** in the configured protected preview, select a surah, jump directly to a reference such as `2:255`, read/copy the verbatim Arabic and inspect Tanzil attribution, license, checksum and pending verification status. A public clone without source configuration shows an unavailable state; it does not invent substitute text.
 - **Mizan:** inspect a proposition-scoped evidence matrix and its pending scholarly review state. No sect-wide score or approved finding is produced.
 - **Turath:** switch between a fictional narrative, source evidence, and variants.
 - **Timeline and Calendar:** inspect the same two fictional date assertions: 10 and 11 Muharram, year unknown. Neither a weekday nor a Gregorian date is invented.
@@ -46,9 +46,9 @@ The public source repository does not include a prebuilt export. Build it before
 | Domain rules | Revision/evidence binding, independent-review checks, public-projection filtering, and source-import validation with unit tests |
 | Demonstration data | Explicitly synthetic; excluded from approved retrieval |
 | Research worker | Bounded draft-job foundation; no external research provider connected |
-| Authentication and persistence | Verified locally with Better Auth, dedicated PostgreSQL roles and private account-isolated submissions; hosted connection pending |
-| Scholarly publication | Disabled; requires real database enforcement, qualified human review, and a human publisher |
-| Source corpus | Not imported; permissions and canonical-text verification remain required |
+| Authentication and persistence | Verified locally with Better Auth and account-isolated submissions; Neon database and restricted source reader are connected; hosted email/account activation remains pending |
+| Scholarly publication | Disabled; requires a complete publication transaction, qualified human review and a human publisher |
+| Source text | Tanzil Uthmani v1.1 source witness stored in protected Neon preview; canonical verification remains pending; no translations or tafsir imported |
 
 The software can be developed in public without treating a code merge or a preview deployment as scholarly approval. January 1, 2027 remains a conditional launch target, not a promise of a complete corpus.
 
@@ -97,7 +97,7 @@ Legacy handoff packaging commands depend on excluded original reference files an
 ## Current links and account setup
 
 - [Public contribution repository](https://github.com/MahdiRazaX/sirat-al-mustaqim)
-- [Protected hosted interface preview](https://sirat-al-mustaqim.vercel.app)
+- [Protected Quran source reader](https://sirat-al-mustaqim-9hb2nosvo-mahdi-7611s-projects.vercel.app/quran/)
 - [Page readiness](docs/PAGE-READINESS.md) and [execution plan](docs/EXECUTION-PLAN.md)
 
-The free hosted database needs owner acceptance of Neon terms. Automatic deployment is approved but needs a GitHub Login Connection in Vercel. Hosted private accounts are not claimed live until setup and verification succeed.
+The free Neon database is connected to Development and Preview. The source reader is available in the protected preview; hosted private registration still needs real email delivery. Automatic deployment is approved but still needs the owner’s GitHub Login Connection in Vercel.

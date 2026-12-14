@@ -1,0 +1,103 @@
+import { test, expect } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { createHash } from "node:crypto";
+import { mkdir } from "node:fs/promises";
+
+// A real imported source and server flag are required; no success response is mocked.
+const ORIGIN = "http://127.0.0.1:3002";
+test.use({ baseURL: ORIGIN });
+test.skip(process.env.SIRAT_QURAN_E2E !== "1", "Requires the enabled, database-connected local source preview on port 3002.");
+
+interface Verse { surah: number; ayah: number; text: string; locator: string; textSha256: string; }
+interface Preview {
+  configured: boolean;
+  status: string;
+  source: { id: string; title: string; version: string; sha256: string; attribution: string; copyrightNotice: string; sourceUrl: string; updatesUrl: string; licenseUrl: string; humanVerification: string; canonicalApproved: boolean };
+  surahs: { number: number; ayahCount: number }[];
+  verses: Verse[];
+}
+
+test("real Quran source preview reads verbatim database text and preserves its pending status", async ({ page, context }) => {
+  test.setTimeout(120_000);
+  const firstResponse = await page.request.get("/api/quran/source-preview/?surah=1");
+  expect(firstResponse.status(), "The explicitly enabled local source API is available").toBe(200);
+  expect(firstResponse.headers()["cache-control"]).toContain("no-store");
+  const first = await firstResponse.json() as Preview;
+  expect(first.configured).toBe(true);
+  expect(first.status).toBe("staged");
+  expect(first.source.humanVerification).toBe("pending");
+  expect(first.source.canonicalApproved).toBe(false);
+  expect(first.source.sha256).toBe("6933e133dd56db778c801bf738848454e43648105a151e8d84d86a7cae39ec5f");
+  expect(first.surahs).toHaveLength(114);
+  expect(first.surahs.reduce((count, item) => count + item.ayahCount, 0)).toBe(6236);
+  expect(first.verses.every(verse => createHash("sha256").update(verse.text, "utf8").digest("hex") === verse.textSha256), "Returned verse hashes match their actual UTF-8 text").toBe(true);
+
+  await page.goto("/quran/");
+  await expect(page.locator(".quran-source-arabic")).toHaveCount(first.verses.length);
+  const displayed = await page.locator(".quran-source-arabic").allTextContents();
+  expect(displayed.every((text, index) => text === first.verses[index].text), "Displayed Arabic is verbatim from the database response").toBe(true);
+  await expect(page.getByLabel("Choose a surah").locator("option")).toHaveCount(114);
+  await expect(page.locator(".quran-verification-notice")).toContainText("human canonical verification pending");
+  expect(await page.locator(".quran-copyright-notice").textContent() === first.source.copyrightNotice, "The complete upstream copyright notice is retained verbatim").toBe(true);
+  await expect(page.getByRole("link", { name: "Read at the original source" })).toHaveAttribute("href", first.source.sourceUrl);
+  await expect(page.getByRole("link", { name: "Check source updates" })).toHaveAttribute("href", first.source.updatesUrl);
+  await expect(page.getByRole("link", { name: "Read the source license" })).toHaveAttribute("href", first.source.licenseUrl);
+  await expect(page.locator(".fixture-notice")).toHaveCount(0);
+  expect(await page.locator(".quran-source-arabic").first().getAttribute("lang")).toBe("ar");
+  expect(await page.locator(".quran-source-arabic").first().getAttribute("dir")).toBe("rtl");
+  await page.evaluate(() => document.fonts.ready);
+  expect(await page.evaluate(() => document.fonts.check("32px Amiri"))).toBe(true);
+
+  await page.getByLabel("Choose a surah").selectOption("2");
+  await page.waitForURL("**/quran/?surah=2");
+  const secondCount = first.surahs.find(item => item.number === 2)?.ayahCount;
+  if (!secondCount) throw new Error("The imported source is missing Surah 2 in its catalogue.");
+  await expect(page.locator(".quran-source-arabic")).toHaveCount(secondCount);
+  await page.getByRole("textbox", { name: "Go to a verse", exact: true }).fill("2:255");
+  await page.getByRole("button", { name: "Open verse", exact: true }).click();
+  await page.waitForURL("**/quran/?surah=2&ayah=255");
+  await expect(page.locator(".quran-source-arabic")).toHaveCount(1);
+  const verseResponse = await page.request.get("/api/quran/source-preview/?surah=2&ayah=255");
+  expect(verseResponse.status()).toBe(200);
+  const versePayload = await verseResponse.json() as Preview;
+  const verse = versePayload.verses[0];
+  expect(createHash("sha256").update(verse.text, "utf8").digest("hex")).toBe(verse.textSha256);
+  const visibleVerse = await page.locator(".quran-source-arabic").textContent();
+  expect(visibleVerse === verse.text, "Exact-reference navigation preserves the returned Arabic text").toBe(true);
+  await expect(page.getByRole("link", { name: "Open verse 2:255", exact: true })).toBeVisible();
+  await page.getByText("Verse source locator and checksum", { exact: true }).click();
+  await expect(page.locator(".quran-verse-provenance")).toContainText(verse.locator);
+  await expect(page.locator(".quran-verse-provenance")).toContainText(verse.textSha256);
+  await context.grantPermissions(["clipboard-read", "clipboard-write"], { origin: ORIGIN });
+  await page.getByRole("button", { name: "Copy verse 2:255", exact: true }).click();
+  const copied = await page.evaluate(() => navigator.clipboard.readText());
+  expect(copied === verse.text, "Full-verse copy is verbatim, including the original marks").toBe(true);
+  await expect(page.locator(".quran-copy-status")).toContainText("copied verbatim");
+
+  const accessibility = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+  expect(accessibility.violations).toEqual([]);
+  await mkdir("outputs/screenshots", { recursive: true });
+  await page.evaluate(() => { if (document.activeElement instanceof HTMLElement) document.activeElement.blur(); window.scrollTo(0, 0); });
+  await page.screenshot({ path: "outputs/screenshots/quran-source-desktop.png", fullPage: true });
+  for (const width of [320, 390, 768, 1280, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), `Source reader fits ${width}px`).toBe(false);
+    if (width === 390) await page.screenshot({ path: "outputs/screenshots/quran-source-mobile.png", fullPage: true });
+  }
+
+  await page.getByRole("button", { name: "Next verse", exact: true }).click();
+  await page.waitForURL("**/quran/?surah=2&ayah=256");
+  await expect(page.getByRole("link", { name: "Open verse 2:256", exact: true })).toBeVisible();
+  await page.getByRole("button", { name: "Previous verse", exact: true }).click();
+  await page.waitForURL("**/quran/?surah=2&ayah=255");
+  await expect(page.getByRole("link", { name: "Open verse 2:255", exact: true })).toBeVisible();
+  await page.getByRole("textbox", { name: "Go to a verse", exact: true }).fill("2:999");
+  await page.getByRole("button", { name: "Open verse", exact: true }).click();
+  await expect(page.locator(".quran-reference-error")).toContainText(`has ${secondCount} verses in this source`);
+  await page.goto("/quran/?surah=2&ayah=999");
+  await expect(page.getByRole("heading", { name: "The source text is unavailable." })).toBeVisible();
+  await expect(page.locator(".quran-source-arabic")).toHaveCount(0);
+  expect((await page.request.get("/api/quran/source-preview/?surah=2&ayah=999")).status()).toBe(404);
+  expect((await page.request.get("/api/knowledge/")).status()).toBe(200);
+  expect((await (await page.request.get("/api/knowledge/")).json()).records).toEqual([]);
+});

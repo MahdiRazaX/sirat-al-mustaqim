@@ -7,7 +7,7 @@ test('published preview routes hydrate without errors and meet automated accessi
   page.on('pageerror', error => errors.push(`${page.url()}: ${error.message}`));
   const reports = [];
   await mkdir('outputs/screenshots', { recursive: true });
-  for (const route of ['/', '/wiki/straight-path/', '/library/src_demo/', '/quran/?word=wrd_demo_1', '/mizan/', '/turath/', '/timeline/', '/calendar/', '/contribute/', '/studio/', '/search/?q=test', '/methodology/']) {
+  for (const route of ['/', '/wiki/straight-path/', '/library/src_demo/', '/quran/', '/mizan/', '/turath/', '/timeline/', '/calendar/', '/contribute/', '/studio/', '/search/?q=test', '/methodology/']) {
     await page.goto(route);
     await page.evaluate(() => document.fonts.ready);
     const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
@@ -42,18 +42,33 @@ test('home, article and exact citation with keyboard focus restoration', async (
   await expect(page.locator('.toc')).toBeVisible();
 });
 
-test('Quran fixture retains exact occurrence, missing annotations and Arabic font', async ({ page }) => {
-  await page.goto('/quran/?word=wrd_demo_2');
-  await expect(page.getByRole('heading', { name: 'One word. Two distinct occurrences.' })).toBeVisible();
-  await expect(page.locator('.word-inspector')).toContainText('wrd_demo_2');
-  await page.getByRole('button', { name: 'Root & lemma', exact: true }).click();
-  await expect(page.locator('.word-detail')).toContainText('Not assigned');
-  await page.getByRole('button', { name: /synthetic occurrence 1/ }).click();
-  await expect(page).toHaveURL(/word=wrd_demo_1/);
-  await expect(page.locator('.word-inspector')).toContainText('wrd_demo_1');
-  await expect(page.locator('.word-detail')).toContainText('ك ت ب');
+test('Quran source reader shows an honest unavailable state without substitute text', async ({ page }) => {
+  await page.route('**/api/quran/source-preview/**', route => route.fulfill({ status: 503, contentType: 'application/json', body: JSON.stringify({ configured: false, status: 'unavailable', error: 'SOURCE_PREVIEW_UNAVAILABLE', message: 'The source text is not connected in this test environment.' }) }));
+  await page.goto('/quran/');
+  await expect(page.getByRole('heading', { name: 'The source text is unavailable.' })).toBeVisible();
+  await expect(page.getByText('No demonstration verse or generated text is substituted.', { exact: true })).toBeVisible();
+  await expect(page.locator('.quran-source-arabic')).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Explore the word demonstration' })).toHaveCount(0);
+  await page.getByRole('textbox', { name: 'Go to a verse', exact: true }).fill('not-a-reference');
+  await page.getByRole('button', { name: 'Open verse', exact: true }).click();
+  await expect(page.locator('.quran-reference-error')).toContainText('Enter an exact surah:ayah reference');
+  await expect(page.locator('.quran-source-arabic')).toHaveCount(0);
   await page.evaluate(() => document.fonts.ready);
   expect(await page.evaluate(() => document.fonts.check('32px Amiri'))).toBe(true);
+});
+
+test('legacy synthetic word links never fall through to real source verses', async ({ page }) => {
+  let sourceRequests = 0;
+  await page.route('**/api/quran/source-preview/**', route => { sourceRequests += 1; return route.abort(); });
+  for (const word of ['wrd_demo_1', 'wrd_demo_2']) {
+    await page.goto(`/quran/?word=${word}`);
+    await expect(page.getByRole('heading', { name: 'This synthetic word link has no source text.' })).toBeVisible();
+    await expect(page.getByText('Synthetic fixture — not historical evidence.', { exact: true })).toBeVisible();
+    await expect(page.locator('.quran-source-arabic')).toHaveCount(0);
+    await expect(page.getByRole('link', { name: 'Open Surah 1', exact: true })).toHaveAttribute('href', '/quran/?surah=1');
+    await page.waitForLoadState('networkidle');
+  }
+  expect(sourceRequests, 'Legacy fixture identifiers must not request a real source chapter').toBe(0);
 });
 
 test('Mizan source details, empty relation, Turath alternatives and shared chronology', async ({ page }) => {

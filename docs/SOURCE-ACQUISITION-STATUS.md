@@ -1,5 +1,7 @@
 # Source acquisition status
 
+**Update · December 14, 2026:** The official Tanzil Uthmani v1.1 artifact has now been acquired into ignored quarantine and structurally checked: 114 surahs, 6,236 verse records, SHA-256 `6933e133dd56db778c801bf738848454e43648105a151e8d84d86a7cae39ec5f`. See [the actual acquisition record](TANZIL-ACQUISITION.md). The owner’s subsequent connect-and-provide-content request authorizes the exact unchanged text in the protected, free, no-advertising Development/Preview reader with notices; the original acquisition manifest remains historical. Human canonical verification remains pending. The planning-only report below records the earlier state and is superseded for artifact availability, observed form method, counts and digest.
+
 Checked: December 14, 2026 · Evidence review only · No scholarly release
 
 The source and license registers remain the record of candidate status. This note selects a minimal next acquisition path; it does not clear rights, verify the Quran text, activate a corpus, or approve a scholarly publication. No corpus, annotation dataset, external repository or model was downloaded for this review. Official public documentation was inspected; the shell could not resolve `tanzil.net`, and the web tool could not retrieve its metadata artifacts. Therefore no artifact digest, inventory or byte-preservation result is asserted here.

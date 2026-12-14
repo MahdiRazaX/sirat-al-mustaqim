@@ -160,6 +160,29 @@ export async function handleEditorialRequest(request: Request, path: readonly st
       try { const user = await authenticatedUser(request); return jsonResponse({ configured, user }); }
       catch (error) { if (error instanceof ApiError && error.status === 401) return jsonResponse({ configured, user: null }); throw error; }
     }
+    if (request.method === "GET" && route === "quran/source-preview") {
+      const vercelEnvironment = process.env.VERCEL_ENV;
+      if (process.env.SIRAT_SOURCE_PREVIEW !== "1" || (vercelEnvironment && !["preview", "development"].includes(vercelEnvironment))) {
+        return jsonResponse({ configured: false, status: "unavailable", error: "SOURCE_PREVIEW_DISABLED", message: "The source-verification preview is unavailable in this environment." }, 503);
+      }
+      const query = new URL(request.url).searchParams;
+      const surahInput = query.get("surah") ?? "1";
+      const ayahInput = query.get("ayah");
+      if (query.getAll("surah").length > 1 || query.getAll("ayah").length > 1 || !/^[1-9]\d{0,2}$/.test(surahInput)
+        || Number(surahInput) > 114 || (ayahInput !== null && !/^[1-9]\d{0,2}$/.test(ayahInput))) {
+        throw new ApiError(400, "INVALID_REFERENCE", "Select a surah from 1–114 and an optional positive ayah number.");
+      }
+      let client: PoolClient | null = null;
+      try {
+        client = await acquireDatabase();
+        const result = await client.query<{ data: unknown }>("SELECT sirat_sources.quran_source_preview($1,$2) AS data", [Number(surahInput), ayahInput === null ? null : Number(ayahInput)]);
+        return jsonResponse(result.rows[0].data);
+      } catch (error) {
+        const code = error && typeof error === "object" && "code" in error ? String(error.code) : "";
+        if (code === "P0002") throw new ApiError(404, "REFERENCE_NOT_FOUND", "That reference is absent from this source edition.");
+        return jsonResponse({ configured: false, status: "unavailable", error: "SOURCE_PREVIEW_UNAVAILABLE", message: "The source-verification preview is not ready. No approved corpus has been substituted." }, 503);
+      } finally { client?.release(); }
+    }
     if (request.method === "GET" && route === "knowledge") {
       const client = await acquireDatabase();
       try { return jsonResponse({ records: (await client.query("SELECT * FROM sirat_core.read_public_records()")).rows }); }

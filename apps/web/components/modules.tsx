@@ -1,13 +1,11 @@
 "use client";
 
-import { useRef, useState } from "react";
-import { useSearchParams } from "next/navigation";
+import { useState } from "react";
 import Link from "next/link";
 import {
   DEMO_CITATIONS,
   DEMO_EVENT,
   DEMO_MIZAN,
-  DEMO_WORDS,
   SYNTHETIC_LABEL,
   type DateAssertion,
 } from "../../../packages/domain/src/index";
@@ -46,104 +44,7 @@ function CitationSummary({ citationId }: { citationId: string }) {
   );
 }
 
-export function QuranPage() {
-  const params = useSearchParams();
-  const queryId = params.get("word");
-  const queryWord = DEMO_WORDS.find(word => word.id === queryId);
-  const [demoOverride, setDemoVisible] = useState<boolean | null>(null);
-  const demoVisible = demoOverride ?? Boolean(queryWord);
-  const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [view, setView] = useState<"morphology" | "root" | "provenance">("morphology");
-  const [copied, setCopied] = useState(false);
-  const [copyError, setCopyError] = useState(false);
-  const inspector = useRef<HTMLElement>(null);
-  const selected = DEMO_WORDS.find(word => word.id === selectedId) ?? queryWord ?? DEMO_WORDS[0];
-
-  function selectWord(id: string) {
-    setSelectedId(id);
-    setCopied(false);
-    setCopyError(false);
-    window.history.replaceState(null, "", `${window.location.pathname}?word=${encodeURIComponent(id)}`);
-    inspector.current?.focus({ preventScroll: true });
-  }
-
-  async function copyFixture() {
-    try {
-      await navigator.clipboard.writeText(selected.text);
-      setCopied(true);
-      setCopyError(false);
-    } catch {
-      setCopyError(true);
-    }
-  }
-
-  return (
-    <div className="page-container">
-      <ModuleHeader name="Quran" arabic="القرآن الكريم" title="Read closely. Follow every word.">
-        <p>A place for the Quranic text, its language, and the sources that illuminate it.</p>
-      </ModuleHeader>
-
-      <section className="empty-state" aria-labelledby="quran-collection-title">
-        <p className="eyebrow">The approved collection</p>
-        <h2 id="quran-collection-title">A verified text comes first.</h2>
-        <p>The canonical Quran, translations, and commentaries will become available after their source, permissions, and text integrity have been reviewed. No approved corpus is included in this preview.</p>
-        <div className="form-actions">
-          <button className="button primary" type="button" aria-expanded={demoVisible} aria-controls="word-demonstration" onClick={() => setDemoVisible(!demoVisible)}>
-            {demoVisible ? "Close word demonstration" : "Explore the word demonstration"}
-          </button>
-          <Link className="text-link" href="/methodology">How text is verified</Link>
-        </div>
-      </section>
-
-      {demoVisible && <section id="word-demonstration" className="article-section" aria-labelledby="word-demo-title">
-        <div className="section-heading">
-          <div><p className="eyebrow">Language interface specimen</p><h2 id="word-demo-title">One word. Two distinct occurrences.</h2></div>
-        </div>
-        <FixtureNotice />
-        <p>These isolated Arabic words demonstrate the interface. They are not a Quranic verse or a canonical text import. The annotations below are synthetic examples.</p>
-        <div className="page-grid word-workspace">
-          <div className="verse-panel">
-            <p className="eyebrow">Select an occurrence</p>
-            <div className="word-grid" lang="ar" dir="rtl">
-              {DEMO_WORDS.map(word => (
-                <button key={word.id} type="button" className="word-button" aria-pressed={selected.id === word.id} aria-label={`${word.text} — synthetic occurrence ${word.position}`} onClick={() => selectWord(word.id)}>
-                  <span className="arabic-text">{word.text}</span>
-                  <span className="word-occurrence" lang="en" dir="ltr">Occurrence {word.position}</span>
-                </button>
-              ))}
-            </div>
-            <p className="muted">The repeated display form does not replace the occurrence identifier. Each word retains its own annotations.</p>
-          </div>
-
-          <section className="panel word-inspector" aria-labelledby="selected-word-heading" ref={inspector} tabIndex={-1}>
-            <p className="eyebrow">Selected occurrence · {selected.position}</p>
-            <h2 id="selected-word-heading" className="arabic-text" lang="ar" dir="rtl">{selected.text}</h2>
-            <p className="source-meta">{selected.id} · {selected.reference}</p>
-            <div className="segmented-control" role="group" aria-label="Word information">
-              {([['morphology', 'Morphology'], ['root', 'Root & lemma'], ['provenance', 'Provenance']] as const).map(([key, label]) => (
-                <button className="tab" type="button" key={key} aria-pressed={view === key} onClick={() => setView(key)}>{label}</button>
-              ))}
-            </div>
-            <div className="word-detail" aria-live="polite">
-              {view === "morphology" && <><h3>Synthetic annotation</h3><p>{selected.annotation.morphology}</p><p className="muted">No reviewed grammatical analysis is available.</p></>}
-              {view === "root" && <><h3>Root & lemma</h3><dl className="definition-list"><div><dt>Root</dt><dd>{selected.annotation.root ? <span lang="ar" dir="rtl" className="arabic-text">{selected.annotation.root}</span> : "Not assigned"}</dd></div><div><dt>Lemma</dt><dd>{selected.annotation.lemma ? <span lang="ar" dir="rtl" className="arabic-text">{selected.annotation.lemma}</span> : "Not assigned"}</dd></div></dl><p className="muted">Synthetic annotation only. A lexical root does not establish the meaning of a particular Quranic occurrence.</p></>}
-              {view === "provenance" && <><h3>Annotation provenance</h3><dl className="definition-list"><div><dt>Release</dt><dd>{selected.annotation.releaseId}</dd></div><div><dt>Source</dt><dd>{selected.annotation.source}</dd></div><div><dt>Canonical corpus</dt><dd>None · isolated interface fixture</dd></div><div><dt>Review</dt><dd>Not reviewed or eligible for publication</dd></div></dl></>}
-            </div>
-            <button className="button small outline" type="button" onClick={copyFixture}>{copied ? "Word copied" : "Copy this fixture word"}</button>
-            <p role="status" className="muted">{copyError ? "Clipboard access is unavailable. You can select and copy the word directly." : copied ? "The selected fixture word was copied verbatim." : ""}</p>
-          </section>
-        </div>
-      </section>}
-
-      <section className="article-section prose">
-        <p className="eyebrow">A text and its layers</p>
-        <h2>Keep the original distinct from its interpretation.</h2>
-        <p>Canonical Arabic, translations, linguistic annotations, and tafsir have separate sources and review histories. When an annotation is unavailable, the explorer will say so.</p>
-        <Link href="/library" className="text-link">Visit the source library</Link>
-      </section>
-    </div>
-  );
-}
+export { QuranSourceReader as QuranPage } from "./quran-reader";
 
 export function MizanPage() {
   const [selectedCitation, setSelectedCitation] = useState<string | null>(null);

@@ -1,3 +1,5 @@
+> Phase 1 update · December 14, 2026: a real Neon-backed Tanzil source reader is now available in the protected preview. See [Phase 1 content](docs/PHASE-1-CONTENT.md) for current use and verification; the earlier milestone details below are retained for context.
+
 # Ṣirāṭ al-Mustaqīm — development release v0.2.0
 
 The project includes a working server-backed editorial foundation alongside the research-interface preview. The public source repository is [MahdiRazaX/sirat-al-mustaqim](https://github.com/MahdiRazaX/sirat-al-mustaqim), with an MIT software license, issues, contribution instructions and CI.
