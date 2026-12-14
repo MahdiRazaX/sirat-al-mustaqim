@@ -1,3 +1,4 @@
+import { readingId } from "../lib/evidence-search";
 import Link from "next/link";
 import type { VerseStudy } from "../lib/verse-study";
 import { readerURL } from "../lib/quran-reference";
@@ -15,7 +16,7 @@ export function ReadingGuide({ study, mizan }: { study: VerseStudy; mizan: boole
       <a href={"#" + study.id + "-sources"}>All sources</a>
     </nav>
     <div className={mizan ? "reading-pair" : ""}>{entries.map((entry, i) =>
-      <section key={i}>
+      <section key={i} id={readingId(study.id, mizan, i)} tabIndex={-1}>
         <h4>{entry.heading}</h4>
         <p>{entry.body}</p>
         <div className="study-links">{entry.sources.map(id =>

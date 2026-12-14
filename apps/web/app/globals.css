@@ -711,3 +711,12 @@ button.text-link { background: transparent; border: 0; padding: 8px 0; min-heigh
 }
 
 .study-footer { justify-content: space-between; border-top: 1px solid var(--border); margin-top: 24px; padding-block: 16px; }
+.search-examples { align-items: center; margin-block: -28px 28px; }
+.search-heading, .evidence-results { overflow-wrap: anywhere; }
+.evidence-results { max-width: 68ch; margin-block: 24px 40px; }
+.home-studies .evidence-results h2 { margin-bottom: 4px; font-size: 24px; }
+.evidence-results ul { list-style: none; padding: 0; }
+.evidence-results li { padding-block: 16px; border-block-start: 1px solid var(--border); }
+.evidence-results li p, .evidence-results h3 { margin-block: 6px; }
+.evidence-results h3 { font-size: 22px; line-height: 1.35; }
+.reading-guide section { scroll-margin-top: 20px; }

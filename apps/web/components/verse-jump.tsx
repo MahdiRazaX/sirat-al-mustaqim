@@ -56,7 +56,7 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
         return;
       }
     }
-    if (/\p{Script=Arabic}/u.test(query)) {
+    if (/\p{Script=Arabic}/u.test(westernDigits(query))) {
       const request = new AbortController();
       active.current = request;
       setMessage("Looking up the Arabic text…");
@@ -85,7 +85,7 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
     <label htmlFor={id}>{label}</label>
     <div className="search-box">
       <input id={id} type="text" name={topics ? "q" : "ref"} dir="auto" autoComplete="off" enterKeyHint={topics ? "search" : "go"}
-        placeholder={topics ? "2:255, a full Arabic verse, or a topic" : "2:255 or a full Arabic verse"} maxLength={4096}
+        placeholder={topics ? "2:255, Arabic verse, topic or report" : "2:255 or a full Arabic verse"} maxLength={4096}
         defaultValue={initial} required onChange={reset} aria-describedby={message ? id + "-status" : undefined}/>
       <button type="submit">{topics ? "Search" : "Open verse"}</button>
     </div>

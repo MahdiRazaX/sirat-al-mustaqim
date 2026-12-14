@@ -3,15 +3,26 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { VerseJump } from "./verse-jump";
+import { EvidenceResults } from "./evidence-results";
+import { matchingTopics } from "../lib/topics";
 import { TopicList } from "./topic-list";
 
 export function SearchPage() {
-  const query = (useSearchParams().get("q") || "").slice(0, 200);
+  const query = (useSearchParams().get("q") || "").slice(0, 200).trim();
   return <div className="page-container home-studies">
     <h1>Search</h1>
     <div className="search-form"><VerseJump key={query} id="search-query" label="Search the collection" initial={query} topics/></div>
-    <h2>{query ? "Topics matching “" + query + "”" : "All studies"}</h2>
-    <TopicList query={query}/>
+    <nav className="study-links search-examples" aria-label="Example searches">
+      <span>Try</span>{["Muslim 2408a", "ring", "Umm Salamah"].map(term =>
+        <Link key={term} href={"/search/?q=" + encodeURIComponent(term)}>{term}</Link>)}
+    </nav>
+    {query && <h2 className="search-heading">Results for “<bdi>{query}</bdi>”</h2>}
+    {query && <EvidenceResults key={query} query={query}/>}
+    {(!query || matchingTopics(query).length > 0) && <>
+      <h2>{query ? "Matching topics" : "All studies"}</h2>
+      <TopicList query={query}/>
+    </>}
+    {query && <Link className="text-link" href="/search/">Browse all studies</Link>}
   </div>;
 }
 

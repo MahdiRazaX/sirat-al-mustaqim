@@ -208,3 +208,25 @@ test("continue reading cycles through the seven studies without leaving the curr
     await expect(page.locator(".reading-guide section")).toHaveCount(5);
   }
 });
+
+test("source lookup links to both citations and specific research paragraphs", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto("/");
+  const search = page.getByLabel("Find a verse or search the encyclopedia");
+  await search.fill("Muslim ٢٤٠٨a");
+  await search.press("Enter");
+  const hits = page.locator(".evidence-results");
+  await expect(hits.locator('a[href$="-muslim-2408a"]')).toHaveCount(2);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  const audit = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+  expect(audit.violations).toEqual([]);
+  await hits.locator('a[href="/turath/#thaqalayn-muslim-2408a"]').click();
+  await expect(page.locator("#thaqalayn-muslim-2408a")).toBeFocused();
+  for (const kind of ["comparison", "transmission"]) {
+    await page.goto("/search/?q=ring");
+    await hits.locator('a[href*="wilayah-' + kind + '-"]').first().click();
+    await expect(page.locator(".reading-guide section:focus")).toContainText(/ring/i);
+  }
+  await page.goto("/search/?q=zzzznosuchreport");
+  await expect(page.getByText(/No matching sources/)).toBeVisible();
+});

@@ -90,3 +90,9 @@ test('mobile menu, reduced motion, a fixed cream palette and reflow across key w
     }
   }
 });
+
+test("unavailable evidence never falls back to draft examples", async ({ page }) => {
+  await page.goto("/search/?q=ring");
+  await expect(page.getByRole("button", { name: "Retry source search" })).toBeVisible();
+  await expect(page.locator(".evidence-results")).toHaveCount(0);
+});
