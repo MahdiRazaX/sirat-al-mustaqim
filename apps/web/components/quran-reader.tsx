@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
+import { topics } from "../lib/topics";
 import { VerseJump } from "./verse-jump";
 import { readerURL, verseReference, westernDigits } from "../lib/quran-reference";
 import { readStudies, type VerseStudy } from "../lib/verse-study";
@@ -215,7 +216,8 @@ export function QuranSourceReader() {
           {showEnglish && data.english && <p className="quran-source-english" lang="en" dir="ltr" translate="no">{data.english.verses[index]}</p>}
           {data.studies.filter(study => study.ayah === verse.ayah && study.surah === verse.surah).map(study =>
             <nav className="study-links verse-links" key={study.id} aria-label={`Related research for ${verse.surah}:${verse.ayah}`}>
-              <Link href={`/mizan/#${study.id}`}>Compare sources in Mizan</Link><Link href={`/turath/#${study.id}`}>Read the reports in Turath</Link>
+              <strong>{topics.find(topic => topic.id === study.id)?.name}</strong>
+              <Link href={`/mizan/#${study.id}`}>Compare sources in Mizan</Link><Link href={`/turath/#${study.id}`}>View sources in Turath</Link>
             </nav>)}
           {ayah !== null ? <details className="quran-verse-provenance"><summary>Verse source locator and checksum</summary><dl className="definition-list"><div><dt>Locator</dt><dd>{verse.locator}</dd></div><div><dt>Text SHA-256</dt><dd className="quran-checksum">{verse.textSha256}</dd></div></dl></details> : null}
         </li>)}</ol>

@@ -5,7 +5,7 @@
 
 An open-source Islamic research platform built around three permanent pillars: **Quran**, **Mizan**, and **Turath**. The project presents a disclosed Twelver Shia editorial perspective, with serious Sunni comparison, traceable sources, and room for scholarly challenge.
 
-The protected development preview connects the three pillars to Neon. Read 6,236 Arabic verses with English beneath them, then follow Quran 2:255 to a Mizan research question and three Turath report references. Named human canonical verification and independent scholarly assessment are pending. [Reader and data setup](docs/PHASE-1-CONTENT.md).
+The protected reading preview connects 6,236 Arabic and English verse pairs with seven studies. Open a verse, compare interpretations in Mizan and inspect the source record in Turath. Vercel protects the deployment. The reader requires no separate account and uses no AI service. The studies are drafts awaiting independent review. [Reading edition](docs/adr/0005-reading-edition.md).
 
 ## Run locally
 
@@ -18,7 +18,7 @@ npm ci
 npm run dev
 ```
 
-Open [the local development app](http://127.0.0.1:3000). No account or database is required to browse public pages. Private contributions require [local backend setup](docs/LOCAL-BACKEND.md).
+Open [the local development app](http://127.0.0.1:3000). The source reader requires a configured PostgreSQL connection, private acquisitions and the preview flag. [Source setup](docs/PHASE-1-CONTENT.md).
 
 To build and serve the application:
 
@@ -32,25 +32,10 @@ The public source repository does not include a prebuilt export. Build it before
 ## Explore the preview
 
 - **Quran** opens a numbered reference, Ayat al-Kursi by name, or an exact pasted Arabic verse. Read Tanzil Uthmani v1.1 with Talal Itani’s ClearQuran Allah Edition, hide English, or copy the original Arabic.
-- **Mizan** connects the working question on 2:255 to three named source records and their exact locators.
-- **Turath** opens those records in their original digital editions. The old interface specimens remain available at `/demo/mizan/` and `/demo/turath/`.
-- **Timeline and Calendar:** inspect the same two fictional date assertions: 10 and 11 Muharram, year unknown. Neither a weekday nor a Gregorian date is invented.
-- **Article and Library:** open a citation, inspect its edition and exact locator, and change the reading layout.
-- **Contribute and Studio:** verified-account, PostgreSQL-backed private workspaces are implemented and tested locally. The separate `/demo/contribute` and `/demo/studio` routes retain the synthetic walkthrough. Publication stays disabled.
-
-## Development status
-
-| Area | Current state |
-|---|---|
-| Web app | Next.js App Router, strict TypeScript, responsive institutional reading layouts |
-| Domain rules | Revision/evidence binding, independent-review checks, public-projection filtering, and source-import validation with unit tests |
-| Demonstration data | Explicitly synthetic; excluded from approved retrieval |
-| Research worker | Bounded draft-job foundation; no external research provider connected |
-| Authentication and persistence | Verified locally with Better Auth and account-isolated submissions; Neon database and restricted source reader are connected; hosted email/account activation remains pending |
-| Scholarly publication | Disabled; requires a complete publication transaction, qualified human review and a human publisher |
-| Source text | Tanzil Uthmani v1.1 and a separately licensed English edition aligned at every verse. Canonical verification and tafsir review remain pending |
-
-The software can be developed in public without treating a code merge or a preview deployment as scholarly approval. January 1, 2027 remains a conditional launch target, not a promise of a complete corpus.
+- **Mizan** presents seven comparative reading guides, with pending review labels and links to the sources.
+- **Turath** provides 21 study references to 19 distinct digital records. Full report and tafsir texts stay with their respective editions.
+- The directory accepts numeric verse references and English or Arabic topic names. The older article and library links lead into the new reader.
+- The app omits sign-in, the editorial workspace, AI answers and demonstration screens. Earlier development components and database tests remain in the repository. Scholarly publication stays disabled.
 
 ## Check a change
 
@@ -94,10 +79,10 @@ The public repository excludes the owner’s original handoff archives, generate
 
 Legacy handoff packaging commands depend on excluded original reference files and are intended for the owner’s complete local handoff. Use `npm run check` and the browser commands above to verify a public clone.
 
-## Current links and account setup
+## Current links
 
 - [Public contribution repository](https://github.com/MahdiRazaX/sirat-al-mustaqim)
-- [Quran 2:255 in Arabic and English](https://sirat-al-mustaqim-kjtqa44ge-mahdi-7611s-projects.vercel.app/quran/?surah=2&ayah=255) · [Mizan](https://sirat-al-mustaqim-kjtqa44ge-mahdi-7611s-projects.vercel.app/mizan/) · [Turath](https://sirat-al-mustaqim-kjtqa44ge-mahdi-7611s-projects.vercel.app/turath/)
+- [Quran 2:255 in Arabic and English](https://sirat-al-mustaqim-lj2w58nb2-mahdi-7611s-projects.vercel.app/quran/?surah=2&ayah=255) · [Mizan](https://sirat-al-mustaqim-lj2w58nb2-mahdi-7611s-projects.vercel.app/mizan/) · [Turath](https://sirat-al-mustaqim-lj2w58nb2-mahdi-7611s-projects.vercel.app/turath/)
 - [Page readiness](docs/PAGE-READINESS.md) and [execution plan](docs/EXECUTION-PLAN.md)
 
-The free Neon database is connected to Development and Preview. The source reader is available in the protected preview; hosted private registration still needs real email delivery. Automatic deployment is approved but still needs the owner’s GitHub Login Connection in Vercel.
+The free Neon database is connected to Development and Preview. The reading edition is deployed manually using the source-only Vercel preparation script.

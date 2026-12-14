@@ -136,7 +136,7 @@ test("quick verse lookup and three connected pillars on mobile", async ({ page }
   const target = page.locator("#ayat-al-kursi-kafi-8-1-143-1");
   await expect(target).toBeFocused();
   await expect(target).toContainText("Volume 8, book 1, chapter 143, hadith 1");
-  await expect(target.getByRole("link", { name: "Read the report at its source" })).toHaveAttribute("href", "https://thaqalayn.com/hadith/8/1/143/1");
+  await expect(target.getByRole("link", { name: "Read the original source" })).toHaveAttribute("href", "https://thaqalayn.com/hadith/8/1/143/1");
   await page.getByRole("link", { name: "Read Quran 2:255" }).click();
   await expect(page.locator(".quran-source-arabic")).toHaveText(verse);
   const jump = page.getByRole("textbox", { name: "Go to a verse" });
@@ -150,4 +150,27 @@ test("quick verse lookup and three connected pillars on mobile", async ({ page }
   const search = page.getByLabel("Search the collection");
   await search.fill("2:255"); await search.press("Enter");
   await expect(page.locator(".quran-source-arabic")).toHaveText(verse);
+});
+
+test("all seven topics connect each passage, comparison and source record", async ({ page }) => {
+  test.setTimeout(100_000);
+  const index = await (await page.request.get("/api/research/source-preview/")).json();
+  expect(index.studies).toHaveLength(7);
+  for (const study of index.studies) {
+    await page.goto("/mizan/#" + study.id);
+    await expect(page.locator("article")).toHaveAttribute("id", study.id);
+    await expect(page.locator(".study-intro")).toContainText(study.comparison);
+    await expect(page.locator(".report-list li")).toHaveCount(study.references.length);
+    await page.getByText("Browse these sources in Turath").click();
+    await expect(page.locator("article")).toHaveAttribute("id", study.id);
+    for (const reference of study.references) {
+      const record = page.locator("#" + study.id + "-" + reference.id);
+      await expect(record).toContainText(reference.note);
+      await expect(record.locator("h4 a")).toHaveAttribute("href", reference.url);
+    }
+    await page.locator(".study-links a").first().click();
+    await expect(page.locator(".quran-source-english")).toHaveCount(1);
+    await expect(page.locator(".verse-links a").first()).toHaveAttribute("href", "/mizan/#" + study.id);
+    await expect(page.locator(".verse-links a").last()).toHaveAttribute("href", "/turath/#" + study.id);
+  }
 });

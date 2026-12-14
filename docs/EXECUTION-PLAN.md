@@ -1,5 +1,7 @@
 # Engineering execution plan
 
+> The [seven-study reading edition](adr/0005-reading-edition.md) supersedes the account, AI and single-study scope below. Earlier milestones describe the development history.
+
 Owner instruction: keep building toward a complete, contributor-ready project without requiring a new prompt for each routine step. Date: December 14, 2026, America/Toronto.
 
 ## Repeatable routine

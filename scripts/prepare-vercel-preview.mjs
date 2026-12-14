@@ -16,6 +16,8 @@ async function walk(path) {
   for (const item of await readdir(path, { withFileTypes: true })) {
     if (['node_modules', '.next', 'out', '.vercel', 'data', 'AGENTS.md'].includes(item.name) || item.name.startsWith('.env') || item.name.endsWith('.tsbuildinfo')) continue;
     const next = join(path, item.name);
+    if (['apps/web/components/account.tsx', 'apps/web/components/editorial.tsx', 'apps/web/components/workspace.tsx',
+         'apps/web/components/modules.tsx', 'apps/web/lib/auth.ts', 'apps/web/lib/auth-client.ts'].includes(next)) continue;
     if (item.isSymbolicLink()) throw new Error('Preview sources must not contain symlinks.');
     if (item.isDirectory()) await walk(next);
     else if (item.isFile()) await copy(next);

@@ -1,12 +1,14 @@
 # Phase 1: connected database and usable source text
 
+> The [seven-study reading edition](adr/0005-reading-edition.md) supersedes the account, AI and single-study scope below. Earlier milestones describe the development history.
+
 December 14, 2026 · Owner priority: start using real content before expanding the platform.
 
 The free Neon resource `sirat-development` is connected to the existing Vercel project for **Development and Preview only**. Its protected source reader contains the actual official Tanzil Uthmani v1.1 export: 114 surahs and 6,236 verse records. This is a source-verification preview, with named human canonical verification still pending. It is separate from approved scholarly knowledge.
 
 ## Use the reader
 
-Open [the protected Quran source reader](https://sirat-al-mustaqim-kjtqa44ge-mahdi-7611s-projects.vercel.app/quran/). Vercel may require the owner's account sign-in. Select a numbered surah, enter a direct reference such as `2:255`, move between verses, or copy the Arabic text verbatim. Source, edition, license, full upstream notice and checksums are available in the reader. English appears beneath the Arabic by default. Choose “Show English translation” to toggle it. Open 2:255 from the home search or paste its full Arabic, then follow the links to Mizan and Turath. Tafsir and morphology remain pending.
+Open [the protected Quran source reader](https://sirat-al-mustaqim-lj2w58nb2-mahdi-7611s-projects.vercel.app/quran/). Vercel may require the owner's account sign-in. Select a numbered surah, enter a direct reference such as `2:255`, move between verses, or copy the Arabic text verbatim. Source, edition, license, full upstream notice and checksums are available in the reader. English appears beneath the Arabic by default. Choose “Show English translation” to toggle it. Open 2:255 from the home search or paste its full Arabic, then follow the links to Mizan and Turath. Tafsir and morphology remain pending.
 
 The cloud-connected local reader also runs at `http://127.0.0.1:3002/quran/` while the development process is active. Closing that process does not remove the Neon data.
 

@@ -9,11 +9,13 @@ interface ReportReference {
   url: string;
   checked: string;
   question: string;
+  note?: string;
 }
 export interface VerseStudy extends VerseReference {
   id: string;
   title: string;
   scope: string;
+  comparison?: string;
   method: string;
   references: ReportReference[];
 }
@@ -36,14 +38,14 @@ export function readStudies(payload: unknown): VerseStudy[] {
     if (s.review !== "pending" || !Array.isArray(s.references) || !s.references.length
       || !Number.isInteger(s.surah) || Number(s.surah) < 1 || Number(s.surah) > 114
       || !Number.isInteger(s.ayah) || Number(s.ayah) < 1) throw new Error("The study’s references could not be verified.");
-    return { id: field(s, "id", slug), title: field(s, "title"), scope: field(s, "scope"), method: field(s, "method"),
+    return { id: field(s, "id", slug), title: field(s, "title"), scope: field(s, "scope"), comparison: s.comparison == null ? undefined : field(s, "comparison"), method: field(s, "method"),
       surah: Number(s.surah), ayah: Number(s.ayah), references: s.references.map(raw => {
         const r = object(raw);
         const url = new URL(field(r, "url"));
         if (url.protocol !== "https:") throw new Error("The edition link is unavailable.");
         return { id: field(r, "id", slug), work: field(r, "work"), tradition: field(r, "tradition"),
           edition: field(r, "edition"), locator: field(r, "locator"), url: url.href,
-          checked: field(r, "checked", /^\d{4}-\d\d-\d\d$/u), question: field(r, "question") };
+          checked: field(r, "checked", /^\d{4}-\d\d-\d\d$/u), question: field(r, "question"), note: r.note == null ? undefined : field(r, "note") };
       }) };
   });
 }

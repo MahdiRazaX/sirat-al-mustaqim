@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type SubmitEvent } from "react";
 import { readerURL, verseReference, westernDigits, type VerseReference } from "../lib/quran-reference";
 
+import { matchingTopics } from "../lib/topics";
+
 interface Props {
   id: string;
   label: string;
@@ -46,6 +48,13 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
     if (/^\d+\s*[:：/]/u.test(westernDigits(query))) {
       setMessage("Choose a surah from 1 to 114 and a positive verse number, for example 2:255.");
       return;
+    }
+    if (topics) {
+      const results = matchingTopics(query);
+      if (results.length === 1) {
+        router.push(`/mizan/#${results[0].id}`);
+        return;
+      }
     }
     if (/\p{Script=Arabic}/u.test(query)) {
       const request = new AbortController();

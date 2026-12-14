@@ -7,14 +7,14 @@ test('published preview routes hydrate without errors and meet automated accessi
   page.on('pageerror', error => errors.push(`${page.url()}: ${error.message}`));
   const reports = [];
   await mkdir('outputs/screenshots', { recursive: true });
-  for (const route of ['/', '/wiki/straight-path/', '/library/src_demo/', '/quran/', '/mizan/', '/turath/', '/timeline/', '/calendar/', '/contribute/', '/studio/', '/search/?q=test', '/methodology/']) {
+  for (const route of ['/', '/quran/', '/mizan/', '/turath/', '/licenses/', '/about/', '/search/?q=test', '/methodology/']) {
     await page.goto(route);
     await page.evaluate(() => document.fonts.ready);
     const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
     reports.push({ route, violations: result.violations, incomplete: result.incomplete.map(item => item.id) });
     expect(result.violations, `Accessibility violations on ${route}`).toEqual([]);
     if (route === '/') await page.screenshot({ path: 'outputs/screenshots/home-desktop.png', fullPage: true });
-    if (route === '/wiki/straight-path/') await page.screenshot({ path: 'outputs/screenshots/article-desktop.png', fullPage: true });
+    if (route === '/mizan/') await page.screenshot({ path: 'outputs/screenshots/article-desktop.png', fullPage: true });
   }
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
@@ -23,23 +23,17 @@ test('published preview routes hydrate without errors and meet automated accessi
   expect(errors).toEqual([]);
 });
 
-test('home, article and exact citation with keyboard focus restoration', async ({ page }) => {
+test('the reader has no login, contribution or AI paths', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ṣirāṭ al-Mustaqīm');
-  await page.getByRole('link', { name: 'The meaning of the name', exact: true }).click();
-  const citation = page.getByRole('button', { name: 'Inspect the demonstration citation [1]', exact: true });
-  await citation.click();
-  const dialog = page.getByRole('dialog');
-  await expect(dialog).toBeVisible();
-  await expect(dialog).toContainText('edn_demo');
-  await expect(dialog).toContainText('Fictional edition · demonstration section 1');
-  await page.keyboard.press('Escape');
-  await expect(dialog).not.toBeVisible();
-  await expect(citation).toBeFocused();
-  await page.getByRole('button', { name: 'Book', exact: true }).click();
-  await expect(page.locator('.toc')).toBeHidden();
-  await page.getByRole('button', { name: 'Research', exact: true }).click();
-  await expect(page.locator('.toc')).toBeVisible();
+  await expect(page.locator('.topic-list li')).toHaveCount(7);
+  await expect(page.locator('a[href*="account"], a[href*="contribute"], a[href*="studio"]')).toHaveCount(0);
+  for (const route of ['/api/auth/service-status/', '/api/session/', '/api/reviews/', '/api/submissions/', '/api/ai/']) {
+    expect((await page.request.get(route)).status()).toBe(404);
+  }
+  expect((await page.request.post('/api/publish/')).status()).toBe(403);
+  await page.goto('/search/?q=ghadir');
+  await expect(page.locator('.topic-list li')).toHaveCount(1);
+  await expect(page.locator('.ai-abstention')).toHaveCount(0);
 });
 
 test('Quran source reader shows an honest unavailable state without substitute text', async ({ page }) => {
@@ -71,68 +65,6 @@ test('legacy synthetic word links never fall through to real source verses', asy
   expect(sourceRequests, 'Legacy fixture identifiers must not request a real source chapter').toBe(0);
 });
 
-test('Mizan source details, empty relation, Turath alternatives and shared chronology', async ({ page }) => {
-  await page.goto('/demo/mizan/');
-  await expect(page.getByText('Pending scholarly review', { exact: true })).toBeVisible();
-  await page.getByRole('button', { name: 'Inspect the evidence', exact: true }).first().click();
-  await expect(page.locator('.evidence-row-detail')).toContainText('No historical dependency family evaluated');
-  await page.getByLabel('Evidence relation').selectOption('supports');
-  await expect(page.getByRole('heading', { name: 'No supporting evidence in this specimen' })).toBeVisible();
-  await page.goto('/demo/turath/');
-  await page.getByRole('button', { name: 'Variants', exact: true }).click();
-  await expect(page.locator('.date-assertion')).toHaveCount(2);
-  await page.goto('/timeline/');
-  await expect(page.locator('.date-assertion')).toHaveCount(2);
-  await expect(page.locator('.date-assertion').first()).toContainText('10 Muharram');
-  await expect(page.locator('.date-assertion').last()).toContainText('11 Muharram');
-  await page.getByRole('link', { name: 'View the same event in the calendar' }).click();
-  await expect(page.locator('.date-assertion')).toHaveCount(2);
-  await page.getByRole('button', { name: 'Day 11, fictional event date assertion', exact: true }).click();
-  await expect(page.locator('.date-assertion')).toHaveCount(1);
-  await page.getByRole('button', { name: 'Show both alternatives', exact: true }).click();
-  await expect(page.locator('.date-assertion')).toHaveCount(2);
-  await page.getByRole('button', { name: 'Date list', exact: true }).click();
-  await expect(page.locator('.date-assertion')).toHaveCount(2);
-  await expect(page.getByText('year unknown', { exact: false }).first()).toBeVisible();
-});
-
-test('public search is empty, fixtures opt in, unknown references and AI abstention', async ({ page }) => {
-  await page.goto('/search/?q=src_demo');
-  await expect(page.locator('.search-result')).toHaveCount(0);
-  await expect(page.getByRole('heading', { name: 'No approved research results yet.' })).toBeVisible();
-  await page.getByLabel('Include demonstration records').check();
-  await expect(page.locator('.search-result')).toHaveCount(1);
-  await page.locator('.search-result').click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Demonstration source A');
-  await page.goto('/search/?q=unlisted-source');
-  await page.getByLabel('Include demonstration records').check();
-  await expect(page.locator('.search-result')).toHaveCount(0);
-  await expect(page.locator('.ai-abstention')).toContainText('does not contain sufficient evidence');
-});
-
-test('contribution review rejects self-review, hashes snapshots, resets approval and never publishes', async ({ page }) => {
-  await page.goto('/demo/contribute/');
-  await page.getByRole('button', { name: 'Fill with the example contribution' }).click();
-  await page.getByRole('button', { name: 'Save private demo draft' }).click();
-  await page.getByRole('button', { name: 'Submit revision for review' }).click();
-  await expect(page.locator('output')).toHaveText(/^[a-f0-9]{64}$/);
-  const firstHash = await page.locator('output').textContent();
-  await page.getByRole('button', { name: 'Approve demo revision', exact: true }).click();
-  await expect(page.locator('p[role="status"]')).toContainText('Self-review blocked');
-  await page.getByLabel('Simulated identity').selectOption('reviewer');
-  await page.getByRole('button', { name: 'Approve demo revision', exact: true }).click();
-  await expect(page.locator('p[role="status"]')).toContainText('Publication remains disabled');
-  await expect(page.getByRole('button', { name: 'Publish · disabled' })).toBeDisabled();
-  await page.getByRole('link', { name: 'Edit as a new revision' }).click();
-  await page.getByLabel('Research note').fill('A revised fictional note. No historical claim is made.');
-  await page.getByRole('button', { name: 'Save private demo draft' }).click();
-  await expect(page.locator('.review-log')).toHaveCount(0);
-  await page.getByRole('button', { name: 'Submit revision for review' }).click();
-  expect(await page.locator('output').textContent()).not.toBe(firstHash);
-  await page.reload();
-  await expect(page.getByRole('heading', { name: 'No draft in this tab.' })).toBeVisible();
-});
-
 test('mobile menu, reduced motion, a fixed cream palette and reflow across key widths', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
@@ -151,7 +83,7 @@ test('mobile menu, reduced motion, a fixed cream palette and reflow across key w
   expect(await page.evaluate(() => getComputedStyle(document.documentElement).scrollBehavior)).toBe('auto');
   for (const width of [320, 390, 768, 1024, 1280, 1440, 1920]) {
     await page.setViewportSize({ width, height: 900 });
-    for (const route of ['/', '/wiki/straight-path/', '/calendar/', '/contribute/']) {
+    for (const route of ['/', '/quran/', '/mizan/', '/turath/']) {
       await page.goto(route);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
       expect(overflow, `${route} overflows at ${width}px`).toBe(false);

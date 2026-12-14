@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Shell } from "../components/shell";
-import { DemoEditorialProvider } from "../components/editorial";
 import "./globals.css";
 
 export const viewport: Viewport = { colorScheme: "only light", themeColor: "#F8F4E9" };
@@ -12,5 +11,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body><DemoEditorialProvider><Shell>{children}</Shell></DemoEditorialProvider></body></html>;
+  return <html lang="en"><body><Shell>{children}</Shell></body></html>;
 }
