@@ -150,11 +150,37 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
         count += result.verses.length;
       }
       assert.equal(count, 6236);
+      const { stageStudy } = await import('../../scripts/db-stage-study.mjs');
+      await stageStudy(admin!);
+      const search = async (q: string, phrase = false, linked = false, page = 1, surah: number | null = null) =>
+        (await app!.query('SELECT sirat_sources.search_english($1,$2,$3,$4,$5) AS data', [q, phrase, linked, page, surah])).rows[0].data;
+      for (const role of ['sirat_public_reader', 'sirat_ai', 'sirat_app']) {
+        assert.equal((await admin!.query("SELECT has_function_privilege($1,'sirat_sources.search_english(text,boolean,boolean,integer,integer)','EXECUTE') AS allowed", [role])).rows[0].allowed, false);
+      }
+      const matches = source.verses.filter((v: {text: string}) => /\bmercy\b/i.test(v.text));
+      const results = await search('MERCY');
+      assert.equal(results.total, matches.length);
+      assert.equal(results.sha256, edition.textSha256);
+      for (let page = 1; page <= Math.ceil(matches.length / 10); page++) {
+        const hits = (await search('mercy', false, false, page)).verses;
+        assert.deepEqual(hits.map(({surah, ayah, text}: {surah:number; ayah:number; text:string}) => ({surah, ayah, text})), matches.slice((page-1)*10, page*10));
+      }
+      assert.equal((await search('path straight', true, false, 1, 1)).total, 0);
+      assert.equal((await search('path straight', false, false, 1, 1)).total, 1);
+      assert.deepEqual((await search('straight path', true, true, 1, 1)).verses[0].studies, ['straight-path']);
+      assert.equal((await search('unfindableword')).total, 0);
+      await assert.rejects(search('%%%'), state('22023'));
+      await assert.rejects(search('test', false, false, 0), state('22023'));
+      await admin!.query('BEGIN');
+      await admin!.query("UPDATE sirat_sources.verse_studies SET visible_in_preview=false WHERE id='straight-path'");
+      assert.equal((await admin!.query("SELECT sirat_sources.search_english('straight path',true,true,1,1) AS data")).rows[0].data.linked, 0);
+      await admin!.query('ROLLBACK');
       await assert.rejects(app!.query('SELECT raw_artifact FROM sirat_sources.translation_editions'), state('42501'));
       await assert.rejects(app!.query('DELETE FROM sirat_sources.english_preview_selection'), state('42501'));
       await assert.rejects(admin!.query("UPDATE sirat_sources.translation_verses SET text_verbatim='changed' WHERE surah_number=1 AND ayah_number=1"), state('55000'));
       await admin!.query('DELETE FROM sirat_sources.english_preview_selection');
       await importTranslation(admin!, source);
+      assert.equal(await search('mercy'), null);
       assert.equal((await app!.query(query, [first.importId, 2])).rows[0].edition, null);
     });
     await suite.test('linked Mizan and Turath references are verse-bound, metadata-only and revocable', async () => {

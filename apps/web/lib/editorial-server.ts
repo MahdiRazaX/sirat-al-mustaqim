@@ -54,12 +54,32 @@ export async function handleReadingRequest(request: Request, path: readonly stri
   try {
     const route = path.join("/");
     if (request.method === "POST" && route === "publish") return jsonResponse({ error: "PUBLICATION_DISABLED" }, 403);
-    if (request.method === "GET" && ["quran/source-preview", "quran/locate", "research/source-preview"].includes(route)) {
+    if (request.method === "GET" && ["quran/search", "quran/source-preview", "quran/locate", "research/source-preview"].includes(route)) {
       const vercelEnvironment = process.env.VERCEL_ENV;
       if (process.env.SIRAT_SOURCE_PREVIEW !== "1" || (vercelEnvironment && !["preview", "development"].includes(vercelEnvironment))) {
         return jsonResponse({ configured: false, status: "unavailable", error: "SOURCE_PREVIEW_DISABLED", message: "The source-verification preview is unavailable in this environment." }, 503);
       }
       const query = new URL(request.url).searchParams;
+      if (route === "quran/search") {
+        const terms = query.get("q")?.trim() ?? "";
+        const page = query.get("page") ?? "1";
+        const chapter = query.get("surah");
+        const mode = query.get("mode") ?? "words";
+        const scope = query.get("scope") ?? "all";
+        if ([...query.keys()].some(k => !["q", "page", "surah", "mode", "scope"].includes(k) || query.getAll(k).length !== 1)
+          || !/[a-z0-9]/iu.test(terms) || terms.length > 200 || !/^[1-9]\d{0,2}$/u.test(page) || Number(page) > 624
+          || (chapter !== null && (!/^[1-9]\d{0,2}$/u.test(chapter) || Number(chapter) > 114))
+          || !["words", "phrase"].includes(mode) || !["all", "linked"].includes(scope)) {
+          throw new ApiError(400, "INVALID_SEARCH", "Enter English words and select a valid chapter or page.");
+        }
+        const client = await acquireDatabase();
+        try {
+          const { rows } = await client.query("SELECT sirat_sources.search_english($1,$2,$3,$4,$5) AS result",
+            [terms, mode === "phrase", scope === "linked", Number(page), chapter === null ? null : Number(chapter)]);
+          if (!rows[0].result) throw unavailable();
+          return jsonResponse({ status: "staged", ...rows[0].result });
+        } finally { client.release(); }
+      }
       if (route === "research/source-preview") {
         const client = await acquireDatabase();
         try {
