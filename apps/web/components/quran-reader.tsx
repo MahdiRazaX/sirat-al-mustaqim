@@ -1,5 +1,7 @@
 "use client";
 
+import { WordNotes } from "./study-guide";
+
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -215,10 +217,10 @@ export function QuranSourceReader() {
           <p className="quran-source-arabic" lang="ar" dir="rtl" translate="no">{verse.text}</p>
           {showEnglish && data.english && <p className="quran-source-english" lang="en" dir="ltr" translate="no">{data.english.verses[index]}</p>}
           {data.studies.filter(study => study.ayah === verse.ayah && study.surah === verse.surah).map(study =>
-            <nav className="study-links verse-links" key={study.id} aria-label={`Related research for ${verse.surah}:${verse.ayah}`}>
+            <div key={study.id}><nav className="study-links verse-links" aria-label={`Related research for ${verse.surah}:${verse.ayah}`}>
               <strong>{topics.find(topic => topic.id === study.id)?.name}</strong>
               <Link href={`/mizan/#${study.id}`}>Compare sources in Mizan</Link><Link href={`/turath/#${study.id}`}>View sources in Turath</Link>
-            </nav>)}
+            </nav>{ayah !== null && <WordNotes study={study} verse={verse}/>}</div>)}
           {ayah !== null ? <details className="quran-verse-provenance"><summary>Verse source locator and checksum</summary><dl className="definition-list"><div><dt>Locator</dt><dd>{verse.locator}</dd></div><div><dt>Text SHA-256</dt><dd className="quran-checksum">{verse.textSha256}</dd></div></dl></details> : null}
         </li>)}</ol>
       </section><aside className="quran-source-record" aria-labelledby="quran-source-title"><p className="eyebrow">The text’s provenance</p><h3 id="quran-source-title">{data.source.title}</h3><p>{data.source.attribution}</p><dl className="definition-list"><div><dt>Edition</dt><dd>{data.source.editionId}</dd></div><div><dt>Version</dt><dd>{data.source.version}</dd></div><div><dt>Script</dt><dd>{data.source.script}</dd></div><div><dt>Verification</dt><dd>Named-human canonical verification pending</dd></div><div><dt>License</dt><dd><a href={data.source.licenseUrl}>{data.source.license}</a></dd></div></dl><p><a className="text-link" href={data.source.sourceUrl}>Read at the original source</a></p><p><a className="text-link" href={data.source.updatesUrl}>Check source updates</a></p><p><a className="text-link" href={data.source.licenseUrl}>Read the source license</a></p><p className="muted">Verse boundaries and displayed Arabic follow the imported export. No spelling, diacritics, or wording are generated or corrected here.</p></aside></div>

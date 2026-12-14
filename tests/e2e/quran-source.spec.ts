@@ -174,3 +174,21 @@ test("all seven topics connect each passage, comparison and source record", asyn
     await expect(page.locator(".verse-links a").last()).toHaveAttribute("href", "/turath/#" + study.id);
   }
 });
+
+test("Wilayah connects the passage and the transmission notes on a narrow screen", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 825 });
+  await page.goto("/mizan/#wilayah");
+  await expect(page.locator(".reading-pair section")).toHaveCount(4);
+  await page.locator(".reading-pair a").first().click();
+  await expect(page.locator(".report-list li:focus")).toHaveCount(1);
+  await page.getByText("Browse these sources in Turath").click();
+  await expect(page.locator(".reading-guide section")).toHaveCount(5);
+  await expect(page.locator(".reading-guide")).toContainText("12210");
+  await page.getByRole("link", { name: "5:55 · Word by word" }).click();
+  const words = page.locator(".word-notes li > bdi");
+  await expect(words).toHaveCount(13);
+  expect((await words.allTextContents()).join(" ")).toBe(await page.locator(".quran-source-arabic").textContent());
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  const audit = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+  expect(audit.violations).toEqual([]);
+});

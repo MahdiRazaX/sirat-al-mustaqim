@@ -1,5 +1,7 @@
 "use client";
 
+import { ReadingGuide } from "./study-guide";
+
 import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { readerURL } from "../lib/quran-reference";
@@ -64,8 +66,9 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
           {mizan && <h3>{study.title}</h3>}
           <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>
         </div>
+        <ReadingGuide study={study} mizan={mizan}/>
         <div className="study-columns"><section aria-labelledby={study.id + "-sources"}>
-          <h3 id={study.id + "-sources"}>{mizan ? "Readings by source" : "Source records"} <span className="source-count">({study.references.length})</span></h3>
+          <h3 tabIndex={-1} id={study.id + "-sources"}>{mizan ? "Readings by source" : "Source records"} <span className="source-count">({study.references.length})</span></h3>
           <ul className="report-list">{study.references.map(ref => <li key={ref.id} id={study.id + "-" + ref.id} tabIndex={-1}>
             <p className="eyebrow">{ref.tradition} · {ref.edition}</p>
             <h4><a href={ref.url}>{ref.work}</a></h4>

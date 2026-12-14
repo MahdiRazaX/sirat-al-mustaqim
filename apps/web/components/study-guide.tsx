@@ -1,0 +1,43 @@
+import Link from "next/link";
+import type { VerseStudy } from "../lib/verse-study";
+import { readerURL } from "../lib/quran-reference";
+
+export function ReadingGuide({ study, mizan }: { study: VerseStudy; mizan: boolean }) {
+  const guide = study.guide;
+  if (!guide) return null;
+  const entries = mizan ? guide.compare : guide.transmission;
+  return <section className="reading-guide">
+    <p className="eyebrow">Draft · Pending scholarly review</p>
+    <h3>{mizan ? "Two readings of the verse" : "Tracing the reports"}</h3>
+    <nav className="study-links" aria-label="Read the surrounding passage">
+      {[study.ayah - 1, study.ayah, study.ayah + 1].map(ayah =>
+        <Link key={ayah} href={readerURL(study.surah, ayah)}>{study.surah}:{ayah}{ayah === study.ayah && " · Word by word"}</Link>)}
+      <a href={"#" + study.id + "-sources"}>All sources</a>
+    </nav>
+    <div className={mizan ? "reading-pair" : ""}>{entries.map((entry, i) =>
+      <section key={i}>
+        <h4>{entry.heading}</h4>
+        <p>{entry.body}</p>
+        <div className="study-links">{entry.sources.map(id =>
+          <a href={"#" + study.id + "-" + id} key={id}>{study.references.find(ref => ref.id === id)?.work}</a>)}</div>
+      </section>)}</div>
+  </section>;
+}
+
+export function WordNotes({ study, verse }: { study: VerseStudy; verse: { text: string; textSha256: string } }) {
+  const guide = study.guide;
+  if (!guide || guide.digest !== verse.textSha256) return null;
+  const words = verse.text.split(/\s+/u);
+  if (words.length !== guide.words.length) return null;
+  const grammar = study.references.find(ref => ref.id === guide.grammar);
+  return <details className="word-notes" open>
+    <summary>Word by word · {study.surah}:{study.ayah}</summary>
+    <p>Draft glosses and selected roots · Pending scholarly review</p>
+    <ol dir="rtl">{guide.words.map(({ meaning, root }, i) => <li key={i}>
+      <bdi lang="ar" translate="no">{words[i]}</bdi>
+      <span dir="ltr">{meaning}</span>
+      {root && <small dir="ltr">Root <bdi lang="ar" dir="rtl">{root}</bdi></small>}
+    </li>)}</ol>
+    {grammar && <a href={grammar.url}>Check the grammar in {grammar.work}</a>}
+  </details>;
+}

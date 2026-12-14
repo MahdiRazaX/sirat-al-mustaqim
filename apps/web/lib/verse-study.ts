@@ -1,3 +1,4 @@
+import { readGuide, type StudyGuide } from "./study-guide";
 import type { VerseReference } from "./quran-reference";
 
 interface ReportReference {
@@ -15,6 +16,7 @@ export interface VerseStudy extends VerseReference {
   id: string;
   title: string;
   scope: string;
+  guide?: StudyGuide;
   comparison?: string;
   method: string;
   references: ReportReference[];
@@ -38,7 +40,8 @@ export function readStudies(payload: unknown): VerseStudy[] {
     if (s.review !== "pending" || !Array.isArray(s.references) || !s.references.length
       || !Number.isInteger(s.surah) || Number(s.surah) < 1 || Number(s.surah) > 114
       || !Number.isInteger(s.ayah) || Number(s.ayah) < 1) throw new Error("The study’s references could not be verified.");
-    return { id: field(s, "id", slug), title: field(s, "title"), scope: field(s, "scope"), comparison: s.comparison == null ? undefined : field(s, "comparison"), method: field(s, "method"),
+    const guide = s.guide == null ? undefined : readGuide(s.guide, s.references.map(r => field(object(r), "id", slug)));
+    return { guide, id: field(s, "id", slug), title: field(s, "title"), scope: field(s, "scope"), comparison: s.comparison == null ? undefined : field(s, "comparison"), method: field(s, "method"),
       surah: Number(s.surah), ayah: Number(s.ayah), references: s.references.map(raw => {
         const r = object(raw);
         const url = new URL(field(r, "url"));

@@ -690,3 +690,22 @@ button.text-link { background: transparent; border: 0; padding: 8px 0; min-heigh
   .topic-list li { display: block; }
   .study-nav { gap: 0 16px; }
 }
+
+.reading-guide { margin-block: 8px 36px; }
+.reading-guide h3 { margin: 8px 0; font-size: clamp(26px, 3vw, 36px); }
+.reading-guide section { border-top: 1px solid var(--border); padding-block: 20px; max-width: 68ch; }
+.reading-guide h4, .word-notes summary { color: var(--link); font-size: 23px; margin: 0; }
+.reading-guide section p { margin-block: 10px 4px; }
+.reading-guide > nav { margin-bottom: 10px; }
+.reading-guide section a { font-size: 16px; }
+.word-notes { margin-block: 24px; padding-block: 16px; border-block: 1px solid var(--border); }
+.word-notes summary { cursor: pointer; }
+.word-notes p, .word-notes a { font-size: 16px; }
+.word-notes ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(134px, 100%), 1fr)); padding: 0; list-style: none; }
+.word-notes li { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 12px 4px; border-top: 1px solid var(--border); font-size: 17px; }
+.word-notes li > bdi { font: 400 29px/2 var(--ar, Amiri, serif); }
+.word-notes small { color: var(--link); font-size: 16px; }
+.word-notes small bdi { font: 400 20px/1.7 var(--ar, Amiri, serif); }
+@media (min-width: 768px) {
+  .reading-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(24px, 5vw, 64px); }
+}

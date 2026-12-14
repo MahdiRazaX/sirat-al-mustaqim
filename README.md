@@ -33,7 +33,7 @@ The public source repository does not include a prebuilt export. Build it before
 
 - **Quran** opens a numbered reference, Ayat al-Kursi by name, or an exact pasted Arabic verse. Read Tanzil Uthmani v1.1 with Talal Itani’s ClearQuran Allah Edition, hide English, or copy the original Arabic.
 - **Mizan** presents seven comparative reading guides, with pending review labels and links to the sources.
-- **Turath** provides 21 study references to 19 distinct digital records. Full report and tafsir texts stay with their respective editions.
+- **Turath** provides 25 study references to 23 distinct digital records. Full report and tafsir texts stay with their respective editions.
 - The directory accepts numeric verse references and English or Arabic topic names. The older article and library links lead into the new reader.
 - The app omits sign-in, the editorial workspace, AI answers and demonstration screens. Earlier development components and database tests remain in the repository. Scholarly publication stays disabled.
 
