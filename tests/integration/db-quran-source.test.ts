@@ -132,6 +132,52 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
       await assert.rejects(admin!.query("UPDATE sirat_sources.quran_verses SET text_verbatim='altered' WHERE surah_number=1 AND ayah_number=1"), state('55000'));
       await assert.rejects(admin!.query('INSERT INTO sirat_sources.quran_verses(import_id,surah_number,ayah_number,text_verbatim,text_sha256) VALUES($1,1,999,$2,$3)', [first.importId, 'corrupt test specimen', '0'.repeat(64)]), state('23514'));
     });
+    await suite.test('English import preserves every locator and byte and withdrawal survives a replay', async t => {
+      const { edition, readTranslation, loadTranslation, importTranslation } = await import('../../packages/db/clearquran.mjs');
+      try { await access('data/quarantine/clearquran-itani-allah/source.zip'); } catch { t.skip('Publisher acquisition absent.'); return; }
+      const source = await loadTranslation();
+      assert.throws(() => readTranslation(Buffer.from('different edition'), source.terms), /differ/);
+      await assert.rejects(importTranslation(admin!, { ...source, raw: source.raw.subarray(5) }), /differ/);
+      assert.equal((await importTranslation(admin!, source)).existing, false);
+      assert.equal((await importTranslation(admin!, source)).existing, true);
+      const query = 'SELECT sirat_sources.quran_english_preview($1,$2,NULL) AS edition';
+      let count = 0;
+      for (let chapter = 1; chapter <= 114; chapter++) {
+        const result = (await app!.query(query, [first.importId, chapter])).rows[0].edition;
+        assert.equal(result.sha256, edition.textSha256);
+        assert.equal(result.status, 'staged');
+        assert.deepEqual(result.verses, source.verses.filter((v: { surah: number }) => v.surah === chapter));
+        count += result.verses.length;
+      }
+      assert.equal(count, 6236);
+      await assert.rejects(app!.query('SELECT raw_artifact FROM sirat_sources.translation_editions'), state('42501'));
+      await assert.rejects(app!.query('DELETE FROM sirat_sources.english_preview_selection'), state('42501'));
+      await assert.rejects(admin!.query("UPDATE sirat_sources.translation_verses SET text_verbatim='changed' WHERE surah_number=1 AND ayah_number=1"), state('55000'));
+      await admin!.query('DELETE FROM sirat_sources.english_preview_selection');
+      await importTranslation(admin!, source);
+      assert.equal((await app!.query(query, [first.importId, 2])).rows[0].edition, null);
+    });
+    await suite.test('linked Mizan and Turath references are verse-bound, metadata-only and revocable', async () => {
+      const { stageStudy } = await import('../../scripts/db-stage-study.mjs');
+      await stageStudy(admin!);
+      await stageStudy(admin!);
+      const query = 'SELECT sirat_sources.verse_study_preview($1,$2,$3) AS studies';
+      const studies = (await app!.query(query, [first.importId, 2, 255])).rows[0].studies;
+      assert.equal(studies.length, 1);
+      assert.equal(studies[0].references.length, 3);
+      assert.equal(studies[0].review, 'pending');
+      assert.deepEqual((await app!.query(query, [first.importId, 2, 254])).rows[0].studies, []);
+      for (const ref of studies[0].references) assert.equal('text' in ref, false);
+      for (const role of ['sirat_ai','sirat_app','sirat_public_reader']) {
+        const access = await admin!.query("SELECT has_function_privilege($1,'sirat_sources.verse_study_preview(text,integer,integer)','EXECUTE') AS research, has_function_privilege($1,'sirat_sources.quran_english_preview(text,integer,integer)','EXECUTE') AS english", [role]);
+        assert.deepEqual(access.rows[0], { research: false, english: false });
+      }
+      await assert.rejects(app!.query('SELECT * FROM sirat_sources.report_references'), state('42501'));
+      await assert.rejects(app!.query('UPDATE sirat_sources.verse_studies SET visible_in_preview=true'), state('42501'));
+      await admin!.query('UPDATE sirat_sources.verse_studies SET visible_in_preview=false');
+      await stageStudy(admin!);
+      assert.deepEqual((await app!.query(query, [null, null, null])).rows[0].studies, []);
+    });
     await suite.test('invalid references fail and staged source text never enters approved public knowledge', async () => {
       await assert.rejects(app!.query('SELECT sirat_sources.quran_source_preview(0,NULL)'), state('22023'));
       await assert.rejects(app!.query('SELECT sirat_sources.quran_source_preview(1,999)'), state('P0002'));

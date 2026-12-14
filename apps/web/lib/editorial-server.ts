@@ -160,12 +160,30 @@ export async function handleEditorialRequest(request: Request, path: readonly st
       try { const user = await authenticatedUser(request); return jsonResponse({ configured, user }); }
       catch (error) { if (error instanceof ApiError && error.status === 401) return jsonResponse({ configured, user: null }); throw error; }
     }
-    if (request.method === "GET" && route === "quran/source-preview") {
+    if (request.method === "GET" && ["quran/source-preview", "quran/locate", "research/source-preview"].includes(route)) {
       const vercelEnvironment = process.env.VERCEL_ENV;
       if (process.env.SIRAT_SOURCE_PREVIEW !== "1" || (vercelEnvironment && !["preview", "development"].includes(vercelEnvironment))) {
         return jsonResponse({ configured: false, status: "unavailable", error: "SOURCE_PREVIEW_DISABLED", message: "The source-verification preview is unavailable in this environment." }, 503);
       }
       const query = new URL(request.url).searchParams;
+      if (route === "research/source-preview") {
+        const client = await acquireDatabase();
+        try {
+          const result = await client.query("SELECT sirat_sources.verse_study_preview(NULL,NULL,NULL) AS studies");
+          return jsonResponse({ status: "staged", studies: result.rows[0].studies });
+        } finally { client.release(); }
+      }
+      if (route === "quran/locate") {
+        const checksum = query.get("sha256") || "";
+        if (query.getAll("sha256").length !== 1 || !HASH.test(checksum)) {
+          throw new ApiError(400, "INVALID_INPUT", "A complete verse fingerprint is required.");
+        }
+        const client = await acquireDatabase();
+        try {
+          const { rows } = await client.query("SELECT surah, ayah FROM sirat_sources.locate_quran_verse($1)", [checksum]);
+          return jsonResponse({ matches: rows });
+        } finally { client.release(); }
+      }
       const surahInput = query.get("surah") ?? "1";
       const ayahInput = query.get("ayah");
       if (query.getAll("surah").length > 1 || query.getAll("ayah").length > 1 || !/^[1-9]\d{0,2}$/.test(surahInput)
@@ -175,7 +193,12 @@ export async function handleEditorialRequest(request: Request, path: readonly st
       let client: PoolClient | null = null;
       try {
         client = await acquireDatabase();
-        const result = await client.query<{ data: unknown }>("SELECT sirat_sources.quran_source_preview($1,$2) AS data", [Number(surahInput), ayahInput === null ? null : Number(ayahInput)]);
+        const result = await client.query<{ data: unknown }>(`
+          WITH arabic AS MATERIALIZED (SELECT sirat_sources.quran_source_preview($1,$2) AS data)
+          SELECT data || jsonb_build_object('english',
+            sirat_sources.quran_english_preview(data->'source'->>'importId', $1, $2),
+            'studies', sirat_sources.verse_study_preview(data->'source'->>'importId', $1, $2)) AS data FROM arabic`,
+          [Number(surahInput), ayahInput === null ? null : Number(ayahInput)]);
         return jsonResponse(result.rows[0].data);
       } catch (error) {
         const code = error && typeof error === "object" && "code" in error ? String(error.code) : "";
