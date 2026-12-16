@@ -20,6 +20,12 @@ function valid(data: Results & {status: string; sha256: string}) {
       && v.studies.every(id => topics.some(t => t.id === id && t.verse === v.surah + ":" + v.ayah)))));
 }
 
+function SearchText({text, query}: {text: string; query: string}) {
+  const terms = new Set(query.toLowerCase().split(/[^a-z0-9]+/u).filter(Boolean));
+  return <>{text.split(/([a-zA-Z0-9]+)/u).map((part, i) =>
+    terms.has(part.toLowerCase()) ? <mark key={i}>{part}</mark> : part)}</>;
+}
+
 export function EnglishResults({ params }: {params: string}) {
   const [results, setResults] = useState<Results | null>(null);
   const [failed, setFailed] = useState(false);
@@ -72,7 +78,7 @@ export function EnglishResults({ params }: {params: string}) {
           <p className="muted"><a href={results.sourceUrl}>{results.credit}</a> · <a href={results.licenseUrl}>{results.license}</a></p>
           <ol start={10*(page-1)+1}>{results.verses.map(v => <li key={v.surah+":"+v.ayah}>
             <Link className="verse-number" href={readerURL(v.surah,v.ayah)}>Quran {v.surah}:{v.ayah}</Link>
-            <p lang="en" translate="no">{v.text}</p>
+            <p lang="en" translate="no"><SearchText text={v.text} query={options.get("q") ?? ""}/></p>
             {v.studies?.map(id => {
               const topic = topics.find(t => t.id === id)!;
               return <div className="study-links" key={id}>

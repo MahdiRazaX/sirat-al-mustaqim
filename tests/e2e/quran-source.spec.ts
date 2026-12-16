@@ -316,3 +316,25 @@ test("pillar directories browse all seven studies and filter Turath accounts", a
   await page.getByLabel("Find a verse or search the encyclopedia").press("Enter");
   await expect(page.locator("#english li").first()).toBeVisible();
 });
+
+test("home shortcuts reach the scale and sources, shared reports compare uses and highlights keep original text", async ({page}) => {
+  await page.setViewportSize({width:390,height:844});
+  await page.goto("/");
+  await page.getByRole("link",{name:"Mizan scale for The Verse of Wilayah"}).click();
+  await expect(page.locator("#wilayah-matrix")).toBeFocused();
+  await page.goto("/");
+  await page.getByRole("link",{name:"Turath sources for The Verse of Wilayah"}).click();
+  await expect(page.locator("#wilayah-sources")).toBeFocused();
+  await page.goto("/");
+  await page.getByText("Browse the Turath archive").click();
+  await page.getByLabel("Cited in more than one study").check();
+  await expect(page.locator(".archive li")).toHaveCount(3);
+  await expect(page.locator(".archive-use")).toHaveCount(6);
+  await page.getByText("Clear filters").click();
+  await expect(page.locator(".archive li")).toHaveCount(36);
+  await page.goto("/search/?q=straight+path&mode=phrase");
+  const verse = page.locator("#english li p[translate=no]").first();
+  await expect(verse.locator("mark")).toHaveCount(2);
+  const original = await (await page.request.get("/api/quran/search/?q=straight+path&mode=phrase")).json();
+  expect(await verse.textContent()).toBe(original.verses[0].text);
+});
