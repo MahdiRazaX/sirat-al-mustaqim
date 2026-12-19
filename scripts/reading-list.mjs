@@ -1,3 +1,4 @@
+import { additions } from "./additional-studies.mjs";
 // Bibliographic links and questions only. Research drafts are supplied separately.
 const commentary = 'An Enlightening Commentary';
 const tafsir = 'Ibn Kathīr · Abridged Tafsir';
@@ -118,4 +119,5 @@ export const studies = [
       ['glimpses-manzilah','Glimpses of Shiism in the Musnad of Ibn Hanbal',shia,'Al-Islam.org','Message of Thaqalayn · vol. 6 no. 2 · section 2','https://al-islam.org/message-thaqalayn/vol-6-no-2-winter-2001/glimpses-shiism-musnad-hanbal-kazim-tabatabai/2-hadith-manzila','How is the Medina appointment situated?'],
     ],
   },
+  ...additions,
 ];

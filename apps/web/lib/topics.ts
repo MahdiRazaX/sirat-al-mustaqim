@@ -7,6 +7,14 @@ export const topics = [
   { id: "mubahilah", name: "Mubahilah", verse: "3:61", aliases: ["mubahala", "mubahalah", "المباهلة"] },
   { id: "ghadir-khumm", name: "Ghadir Khumm", verse: "5:67", aliases: ["ghadir khum", "ghadeer", "غدير خم"], related: true },
   { id: "manzilah", name: "Hadith al-Manzilah", verse: "20:29", aliases: ["manzila", "manzilah", "Tabuk", "حديث المنزلة"], related: true },
+  {"id": "saqifah", "name": "Saqifah", "verse": "42:38", "aliases": ["saqifa", "السقيفة", "saqifah"], "related": true},
+  {"id": "fadak", "name": "Fadak", "verse": "27:16", "aliases": ["inheritance", "فدك", "fadak"], "related": true},
+  {"id": "imamate", "name": "Imamate and divine leadership", "verse": "2:124", "aliases": ["imamah", "الإمامة", "imamate"], "related": true},
+  {"id": "succession", "name": "Succession after the Prophet", "verse": "26:214", "aliases": ["family summons", "يوم الدار", "succession"], "related": true},
+  {"id": "twelve-successors", "name": "The Twelve Successors", "verse": "5:12", "aliases": ["twelve caliphs", "الخلفاء الاثنا عشر", "twelve-successors"], "related": true},
+  {"id": "divine-justice", "name": "Divine justice", "verse": "4:40", "aliases": ["adl", "العدل", "divine-justice"], "related": true},
+  {"id": "infallibility", "name": "Prophetic infallibility", "verse": "53:3", "aliases": ["ismah", "العصمة", "infallibility"], "related": true},
+  {"id": "occultation", "name": "Occultation and Imam Mahdi", "verse": "28:5", "aliases": ["ghaybah", "الغيبة", "occultation"], "related": true},
 ];
 
 function searchKey(value: string) {

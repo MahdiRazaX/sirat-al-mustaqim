@@ -11,7 +11,7 @@ export default function Home() {
     </div></section>
     <section className="page-container home-studies" aria-labelledby="studies-title">
       <p className="section-kicker">Mizan &amp; Turath</p>
-      <h2 id="studies-title">Explore the eight studies</h2>
+      <h2 id="studies-title">Explore the sixteen studies</h2>
       <nav className="study-links home-library" aria-label="Explore the collection">
         <Link href="/search/">Search the Quran in English</Link>
         <Link href="/mizan/">Compare evidence in Mizan</Link>
