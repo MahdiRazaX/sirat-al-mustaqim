@@ -1,19 +1,21 @@
-# Reading preview · December 14, 2026
+# Reading preview · December 19, 2026
 
 | Area | Available |
 | --- | --- |
-| Home and search | Seven topic links, Arabic and English aliases, direct verse entry, exact pasted Arabic lookup and direct links to matching source records and guide sections |
+| Home and search | Eight topic links, Arabic and English aliases, direct verse entry, exact pasted Arabic lookup and direct links to matching source records and guide sections |
 | Quran | 114 surahs, 6,236 Arabic and English pairs, whole-translation word and phrase search, chapter and linked-study filters, attribution and copy |
-| Mizan | Seven draft propositions, pending scales, source matrices, counterarguments, dependency notes and review limitations |
-| Turath | 39 study citations across 36 distinct external records, with a searchable catalogue, four overlapping collections, assessment filters and links between studies |
+| Mizan | Eight draft propositions, pending scales, source matrices, counterarguments, dependency notes and review limitations |
+| Turath | 43 study citations across 40 distinct external records, with a searchable catalogue, four overlapping collections, assessment filters and links between studies |
 | About, methodology, licenses | Scope, review status and attribution |
 
 The app has no account, submission, AI answer or publication interface. The deployment uses Vercel access protection. [Reading edition and sources](adr/0005-reading-edition.md).
 
 Named human canonical verification, independent review of the comparisons and permissions for any future reproduction of linked commentary or hadith texts remain outstanding. The approved research collection is empty.
 
-All seven [protected guides](adr/0006-study-guide.md) include comparative arguments, transmission notes and word glosses with selected roots. The seven passages have 168 word positions. Standalone recitation marks remain in the verse and are skipped in the word index. For Thaqalayn and Ghadir, 4:59 and 5:67 are related passages. The other Quran verses retain their Arabic and English reading view.
+All eight [protected guides](adr/0006-study-guide.md) include comparative arguments, transmission notes and word glosses with selected roots. The eight passages have 173 word positions. Standalone recitation marks remain in the verse and are skipped in the word index. For Thaqalayn and Ghadir, 4:59 and 5:67 are related passages. The other Quran verses retain their Arabic and English reading view.
 
 Evidence search runs in the browser over the validated, uncached study preview. A report can have several results when different studies cite it. Search covers linked metadata and original notes. External works are not indexed. Outside the protected preview, the topic directory remains available and the source search reports that it is unavailable.
 
-[Search and dossier design](adr/0007-english-search-and-dossiers.md). The available archive is a selected research collection. Material outside these seven studies, broader manuscript coverage and formal classifications remain outstanding.
+[Search and dossier design](adr/0007-english-search-and-dossiers.md). The available archive is a selected research collection. Material outside these eight studies, broader manuscript coverage and formal classifications remain outstanding.
+
+The Manzilah guide links to 20:29 as the start of the request for a helper. The comparison identifies the Tabuk setting through al-Bukhārī 4416 and distinguishes the shorter formulation in Muslim 2404a. Its draft proposition remains pending.

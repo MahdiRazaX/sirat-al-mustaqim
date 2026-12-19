@@ -152,10 +152,10 @@ test("quick verse lookup and three connected pillars on mobile", async ({ page }
   await expect(page.locator(".quran-source-arabic")).toHaveText(verse);
 });
 
-test("all seven topics connect each passage, comparison and source record", async ({ page }) => {
+test("all eight topics connect each passage, comparison and source record", async ({ page }) => {
   test.setTimeout(100_000);
   const index = await (await page.request.get("/api/research/source-preview/")).json();
-  expect(index.studies).toHaveLength(7);
+  expect(index.studies).toHaveLength(8);
   for (const study of index.studies) {
     await page.goto("/mizan/#" + study.id);
     await expect(page.locator("article")).toHaveAttribute("id", study.id);
@@ -199,9 +199,9 @@ test("Wilayah connects the passage and the transmission notes on a narrow screen
   expect(audit.violations).toEqual([]);
 });
 
-test("continue reading cycles through the seven studies without leaving the current pillar", async ({ page }) => {
+test("continue reading cycles through the eight studies without leaving the current pillar", async ({ page }) => {
   await page.goto("/turath/#straight-path");
-  for (const topic of ["ayat-al-kursi", "wilayah", "purification", "thaqalayn", "mubahilah", "ghadir-khumm", "straight-path"]) {
+  for (const topic of ["ayat-al-kursi", "wilayah", "purification", "thaqalayn", "mubahilah", "ghadir-khumm", "manzilah", "straight-path"]) {
     await page.getByRole("link", { name: /^Next study/ }).click();
     await expect(page.locator("article")).toHaveAttribute("id", topic);
     await expect(page.locator("article")).toBeFocused();
@@ -283,14 +283,14 @@ test("all matrices and the deduplicated archive link back to the same witnesses"
   await page.locator(".matrix li a").last().click();
   await expect(page.locator(".report-list li:focus")).toContainText("Attributed assessment");
   await page.getByText("Browse the full archive").click();
-  await expect(page.locator(".archive li")).toHaveCount(36);
+  await expect(page.locator(".archive li")).toHaveCount(40);
   await page.getByLabel("Work or locator").fill("Muslim 2408a");
   await expect(page.locator(".archive li")).toHaveCount(1);
   await expect(page.locator(".archive li .study-links")).toHaveCount(2);
   await page.getByRole("button",{name:"Clear filters"}).click();
   await page.getByRole("combobox",{name:"Assessment"}).selectOption("attributed");
   await expect(page.locator(".archive")).toContainText("Darussalam");
-  await expect(page.locator(".archive li")).not.toHaveCount(36);
+  await expect(page.locator(".archive li")).not.toHaveCount(40);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   for (const url of ["/turath/#archive","/search/?q=mercy","/mizan/#wilayah"]) {
     await page.goto(url);
@@ -300,10 +300,10 @@ test("all matrices and the deduplicated archive link back to the same witnesses"
   }
 });
 
-test("pillar directories browse all seven studies and filter Turath accounts", async ({page})=>{
+test("pillar directories browse all eight studies and filter Turath accounts", async ({page})=>{
   for (const path of ["/mizan/","/turath/"]) {
     await page.goto(path);
-    await expect(page.locator(".study-directory li")).toHaveCount(7);
+    await expect(page.locator(".study-directory li")).toHaveCount(8);
     const audit=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
     expect(audit.violations.map(v=>[v.id,v.nodes[0].target])).toEqual([]);
   }
@@ -331,7 +331,7 @@ test("home shortcuts reach the scale and sources, shared reports compare uses an
   await expect(page.locator(".archive li")).toHaveCount(3);
   await expect(page.locator(".archive-use")).toHaveCount(6);
   await page.getByText("Clear filters").click();
-  await expect(page.locator(".archive li")).toHaveCount(36);
+  await expect(page.locator(".archive li")).toHaveCount(40);
   await page.goto("/search/?q=straight+path&mode=phrase");
   const verse = page.locator("#english li p[translate=no]").first();
   await expect(verse.locator("mark")).toHaveCount(2);

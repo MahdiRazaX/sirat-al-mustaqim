@@ -6,6 +6,7 @@ export const topics = [
   { id: "thaqalayn", name: "Hadith al-Thaqalayn", verse: "4:59", aliases: ["thaqalain", "two weighty things", "الثقلين"], related: true },
   { id: "mubahilah", name: "Mubahilah", verse: "3:61", aliases: ["mubahala", "mubahalah", "المباهلة"] },
   { id: "ghadir-khumm", name: "Ghadir Khumm", verse: "5:67", aliases: ["ghadir khum", "ghadeer", "غدير خم"], related: true },
+  { id: "manzilah", name: "Hadith al-Manzilah", verse: "20:29", aliases: ["manzila", "manzilah", "Tabuk", "حديث المنزلة"], related: true },
 ];
 
 function searchKey(value: string) {

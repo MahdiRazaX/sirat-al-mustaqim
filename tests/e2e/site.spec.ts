@@ -25,7 +25,7 @@ test('published preview routes hydrate without errors and meet automated accessi
 
 test('the reader has no login, contribution or AI paths', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('.topic-list li')).toHaveCount(7);
+  await expect(page.locator('.topic-list li')).toHaveCount(8);
   await expect(page.locator('a[href*="account"], a[href*="contribute"], a[href*="studio"]')).toHaveCount(0);
   for (const route of ['/api/auth/service-status/', '/api/session/', '/api/reviews/', '/api/submissions/', '/api/ai/']) {
     expect((await page.request.get(route)).status()).toBe(404);

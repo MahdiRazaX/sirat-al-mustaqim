@@ -5,7 +5,7 @@
 
 An open-source Islamic research platform built around three permanent pillars: **Quran**, **Mizan**, and **Turath**. The project presents a disclosed Twelver Shia editorial perspective, with serious Sunni comparison, traceable sources, and room for scholarly challenge.
 
-The protected reading preview connects 6,236 Arabic and English verse pairs with seven studies. Open a verse, compare interpretations in Mizan and inspect the source record in Turath. Vercel protects the deployment. The reader requires no separate account and uses no AI service. The studies are drafts awaiting independent review. [Reading edition](docs/adr/0005-reading-edition.md).
+The protected reading preview connects 6,236 Arabic and English verse pairs with eight studies. Open a verse, compare interpretations in Mizan and inspect the source record in Turath. Vercel protects the deployment. The reader requires no separate account and uses no AI service. The studies are drafts awaiting independent review. [Reading edition](docs/adr/0005-reading-edition.md).
 
 ## Run locally
 
@@ -32,8 +32,8 @@ The public source repository does not include a prebuilt export. Build it before
 ## Explore the preview
 
 - **Quran** opens a numbered reference, Ayat al-Kursi by name, or an exact pasted Arabic verse. Search all 6,236 English verses by words or phrase, with optional surah and linked-study filters. Read Tanzil Uthmani v1.1 with Talal Itani’s ClearQuran Allah Edition, hide English, or copy the original Arabic.
-- **Mizan** presents seven evidence matrices with pending scales, objections, shared chains, source links and reading guides.
-- **Turath** provides 39 study references to 36 distinct digital records. Browse the catalogue by collection, tradition and attributed assessment. Full report and tafsir texts stay with their respective editions.
+- **Mizan** presents eight evidence matrices with pending scales, objections, shared chains, source links and reading guides.
+- **Turath** provides 43 study references to 40 distinct digital records. Browse the catalogue by collection, tradition and attributed assessment. Full report and tafsir texts stay with their respective editions.
 - The directory accepts numeric verse references and English or Arabic topic names. The older article and library links lead into the new reader.
 - The app omits sign-in, the editorial workspace, AI answers and demonstration screens. Earlier development components and database tests remain in the repository. Scholarly publication stays disabled.
 
@@ -82,8 +82,8 @@ Legacy handoff packaging commands depend on excluded original reference files an
 ## Current links
 
 - [Public contribution repository](https://github.com/MahdiRazaX/sirat-al-mustaqim)
-- [Quran 2:255 in Arabic and English](https://sirat-al-mustaqim-9kgripjic-mahdi-7611s-projects.vercel.app/quran/?surah=2&ayah=255) · [Mizan](https://sirat-al-mustaqim-9kgripjic-mahdi-7611s-projects.vercel.app/mizan/) · [Turath](https://sirat-al-mustaqim-9kgripjic-mahdi-7611s-projects.vercel.app/turath/)
-- [English verse search](https://sirat-al-mustaqim-9kgripjic-mahdi-7611s-projects.vercel.app/search/?q=slumber) · [Mizan evidence matrix](https://sirat-al-mustaqim-9kgripjic-mahdi-7611s-projects.vercel.app/mizan/#wilayah-matrix) · [Turath source catalogue](https://sirat-al-mustaqim-9kgripjic-mahdi-7611s-projects.vercel.app/turath/#archive)
+- [Quran 2:255 in Arabic and English](https://sirat-al-mustaqim-mkkxbrim0-mahdi-7611s-projects.vercel.app/quran/?surah=2&ayah=255) · [Mizan](https://sirat-al-mustaqim-mkkxbrim0-mahdi-7611s-projects.vercel.app/mizan/) · [Turath](https://sirat-al-mustaqim-mkkxbrim0-mahdi-7611s-projects.vercel.app/turath/)
+- [English verse search](https://sirat-al-mustaqim-mkkxbrim0-mahdi-7611s-projects.vercel.app/search/?q=slumber) · [Mizan evidence matrix](https://sirat-al-mustaqim-mkkxbrim0-mahdi-7611s-projects.vercel.app/mizan/#wilayah-matrix) · [Turath source catalogue](https://sirat-al-mustaqim-mkkxbrim0-mahdi-7611s-projects.vercel.app/turath/#archive)
 - [Page readiness](docs/PAGE-READINESS.md) and [execution plan](docs/EXECUTION-PLAN.md)
 
 The free Neon database is connected to Development and Preview. The reading edition is deployed manually using the source-only Vercel preparation script.

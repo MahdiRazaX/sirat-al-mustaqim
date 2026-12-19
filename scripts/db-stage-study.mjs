@@ -42,8 +42,8 @@ export async function stageStudy(client, notes = null) {
         if (draft && !draft[id]?.trim()) throw new Error('Source note missing');
         await client.query(`INSERT INTO sirat_sources.report_references
           (id,work,tradition,digital_edition,locator,source_url,checked_on)
-          VALUES ($1,$2,$3,$4,$5,$6,DATE '2026-12-14') ON CONFLICT (id) DO NOTHING`,
-          [id, work, tradition, edition + ' digital edition', locator, url]);
+          VALUES ($1,$2,$3,$4,$5,$6,$7::date) ON CONFLICT (id) DO NOTHING`,
+          [id, work, tradition, edition + ' digital edition', locator, url, study.checked ?? '2026-12-14']);
         await client.query(`INSERT INTO sirat_sources.study_references (study_id,reference_id,reading_question)
           VALUES ($1,$2,$3) ON CONFLICT (study_id,reference_id) DO NOTHING`, [study.id, id, question]);
         if (draft) await client.query(`UPDATE sirat_sources.study_references SET source_note=$3

@@ -107,4 +107,15 @@ export const studies = [
       ['tirmidhi-3713', tirmidhi, sunni, 'Sunnah.com', 'Hadith 3713', 'https://sunnah.com/tirmidhi:3713', 'What wording is preserved in this brief report?'],
     ],
   },
+  {
+    id: 'manzilah', surah: 20, ayah: 29, question: 'How far does the analogy with Aaron extend?',
+    scope: 'Compare the appointment at Tabuk with the wording of the analogy and the prayer in 20:29–32.',
+    checked: '2026-12-19',
+    references: [
+      ['grammar-20-29','Quranic Arabic Corpus','Arabic grammar','University of Leeds','20:29 · word 3','https://corpus.quran.com/wordmorphology.jsp?location=(20:29:3)','What office is requested?'],
+      ['bukhari-4416','Ṣaḥīḥ al-Bukhārī',sunni,'Sunnah.com','Hadith 4416 · expedition to Tabuk','https://sunnah.com/bukhari:4416','What prompted the comparison?'],
+      ['muslim-2404a',muslim,sunni,'Sunnah.com','Hadith 2404a · report of Saʿd','https://sunnah.com/muslim:2404a','Which exception is explicit?'],
+      ['glimpses-manzilah','Glimpses of Shiism in the Musnad of Ibn Hanbal',shia,'Al-Islam.org','Message of Thaqalayn · vol. 6 no. 2 · section 2','https://al-islam.org/message-thaqalayn/vol-6-no-2-winter-2001/glimpses-shiism-musnad-hanbal-kazim-tabatabai/2-hadith-manzila','How is the Medina appointment situated?'],
+    ],
+  },
 ];

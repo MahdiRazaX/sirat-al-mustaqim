@@ -189,8 +189,8 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
       await stageStudy(admin!);
       const query = 'SELECT sirat_sources.verse_study_preview($1,$2,$3) AS studies';
       const all = (await app!.query(query, [first.importId, null, null])).rows[0].studies;
-      assert.equal(all.length, 7);
-      assert.equal(all.flatMap((study: {references: unknown[]}) => study.references).length, 39);
+      assert.equal(all.length, 8);
+      assert.equal(all.flatMap((study: {references: unknown[]}) => study.references).length, 43);
       const guide = { digest: 'a'.repeat(64), grammar: 'grammar-5-55', words: [{ meaning: 'Synthetic' }],
         compare: [{ heading: 'Fixture', body: 'Synthetic', sources: ['tabari-5-55'] }],
         transmission: [{ heading: 'Fixture', body: 'Synthetic', sources: ['kafi-1-4-64-4'] }] };
