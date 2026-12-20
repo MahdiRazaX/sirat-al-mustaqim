@@ -482,3 +482,33 @@ test("both pillars display verified passage text in place and fail closed on wit
   await expect(page.locator(".study-passages")).toContainText("passage is unavailable");
   await expect(page.locator(".study-verse")).toHaveCount(0);
 });
+
+test("Turath offers independent heritage accounts through collections, search and catalogue", async ({page}) => {
+  await page.setViewportSize({width:320,height:825});
+  await page.goto("/turath/");
+  await page.getByRole("button",{name:"Letters",exact:true}).click();
+  await expect(page.locator(".heritage-index a")).toHaveCount(2);
+  await page.getByText(/A banquet in Basra/).click();
+  const record = page.locator(".heritage-account");
+  await expect(record).toBeFocused();
+  await expect(record).toContainText("Letter 45");
+  await expect(page.locator(".balance")).toHaveCount(0);
+  await record.getByText("Related study · Fadak").click();
+  await expect(page.locator("article#fadak")).toBeFocused();
+  await page.goto("/search/?q=1572a");
+  await page.locator(".evidence-results").getByText("The Birmingham Quran leaves").click();
+  await expect(record).toContainText("568–645");
+  await expect(record.locator('a[href*="birmingham.ac.uk"]')).toHaveCount(1);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  await record.getByText("Quran 20:1").click();
+  await expect(page).toHaveURL(/quran\/\?surah=20&ayah=1/);
+  await page.goto("/turath/#archive");
+  await expect(page.locator(".archive [role=status]")).toContainText("80 of 80");
+  await page.getByLabel("Work or locator").fill("preface");
+  await page.locator(".heritage-index a").click();
+  await expect(record).toContainText("three categories");
+  await record.getByText(/Choosing a judge/).click();
+  await expect(record).toContainText("Letter 53");
+  await page.goto("/turath/#heritage-unlisted");
+  await expect(page.getByText(/Record unavailable/)).toBeFocused();
+});

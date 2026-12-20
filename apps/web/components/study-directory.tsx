@@ -1,14 +1,15 @@
 import Link from "next/link";
 import { useState } from "react";
-import type { VerseStudy } from "../lib/verse-study";
+import type { Heritage, VerseStudy } from "../lib/verse-study";
 import { topics } from "../lib/topics";
 import { readerURL } from "../lib/quran-reference";
 import { scaleState } from "../lib/mizan";
 import { Scale } from "./dossier";
 
-export function StudyDirectory({studies,mizan}: {studies:VerseStudy[];mizan:boolean}) {
+export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];mizan:boolean;heritage:Heritage[]}) {
   const [collection, setCollection] = useState("");
-  const collections = Array.from(new Set(studies.flatMap(s => s.guide?.dossier?.collections ?? []))).sort();
+  const collections = Array.from(new Set([...studies.flatMap(s => s.guide?.dossier?.collections ?? []), ...heritage.map(h=>h.collection)])).sort();
+  const records = mizan ? [] : heritage.filter(h=>!collection || h.collection===collection);
   const available = topics.flatMap(topic => {
     const study = studies.find(s => s.id === topic.id && s.surah + ":" + s.ayah === topic.verse);
     return study && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
@@ -28,7 +29,12 @@ export function StudyDirectory({studies,mizan}: {studies:VerseStudy[];mizan:bool
     {!mizan && <div className="collection-filters" role="group" aria-label="Filter accounts">
       {["", ...collections].map(c => <button key={c} aria-pressed={c===collection} onClick={()=>setCollection(c)}>{c || "All accounts"}</button>)}
     </div>}
-    <p className="muted" role="status">{available.length} of {studies.length} studies</p>
+    <p className="muted" role="status">{available.length} of {studies.length} studies{!mizan && " · "+records.length+" of "+heritage.length+" independent records"}</p>
+    {records.length>0 && <section className="heritage-index">
+      <h3>Heritage readings</h3>
+      <p>Draft accounts and catalogue notes · No Mizan finding</p>
+      {records.map(h=><p key={h.id}><a href={"#heritage-"+h.id}>{h.title}</a><br/><span className="muted">{h.collection} · {h.edition}</span></p>)}
+    </section>}
     <ol>{available.map(({topic,study}) => <li key={study.id}>
       <div>
         <p className="eyebrow">{mizan ? "Pending scholarly review" : study.guide?.dossier?.collections.join(" · ")}</p>
@@ -42,4 +48,30 @@ export function StudyDirectory({studies,mizan}: {studies:VerseStudy[];mizan:bool
       </div>
     </li>)}</ol>
   </section>;
+}
+
+export function HeritageAccount({hash, records}: {hash:string; records:Heritage[]}) {
+  const item = records.find(h=>"heritage-"+h.id===hash);
+  const topic = topics.find(t=>t.id===item?.related);
+  if (!item) return <p id={hash} tabIndex={-1} className="notice">Record unavailable. <a href="#directory">All accounts</a></p>;
+  return <article className="heritage-account" id={hash} tabIndex={-1}>
+    <p className="eyebrow">{item.collection} · Draft · Pending review</p>
+    <h2>{item.title}</h2>
+    <p>{item.narrative}</p>
+    <h3>What remains open</h3>
+    <p>{item.limits}</p>
+    <h3>Source and locator</h3>
+    <p><a href={item.url}>{item.edition}</a><br/>{item.locator}</p>
+    <p className="muted">Reference checked <time dateTime={item.checked}>{item.checked}</time>. This is an editorial summary. Text and images remain with the linked source. Attribution and authenticity have not been independently assessed here.</p>
+    {item.id==="mingana-1572a" && <nav className="study-links" aria-label="Read the corresponding Quran passages">
+      {[ [18,17],[19,91],[20,1] ].map(([s,a])=><Link key={s} href={readerURL(s,a)}>Quran {s}:{a}</Link>)}
+    </nav>}
+    {topic && <div className="study-links">
+      <a href={"#"+topic.id}>Related study · {topic.name}</a>
+      <Link href={"/mizan/#"+topic.id+"-matrix"}>Mizan · {topic.name}</Link>
+    </div>}
+    <h3>Continue in Turath</h3>
+    {records.filter(h=>h.id!==item.id).map(h=><p key={h.id}><a href={"#heritage-"+h.id}>{h.title}</a></p>)}
+    <a href="#directory">All accounts</a>
+  </article>;
 }

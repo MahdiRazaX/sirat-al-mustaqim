@@ -1,6 +1,6 @@
 "use client";
 
-import { StudyDirectory } from "./study-directory";
+import { StudyDirectory, HeritageAccount } from "./study-directory";
 import { Dossier } from "./dossier";
 import { Archive, pairHash, SourcePair } from "./archive";
 import { StudyPassages } from "./quran-reader";
@@ -9,7 +9,7 @@ import { ReadingGuide, PassageLinks } from "./study-guide";
 import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { readerURL } from "../lib/quran-reference";
-import { readStudies, type VerseStudy } from "../lib/verse-study";
+import { readHeritage, type Heritage, readStudies, type VerseStudy } from "../lib/verse-study";
 
 import { readingId } from "../lib/evidence-search";
 import { topics } from "../lib/topics";
@@ -29,6 +29,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
   const [studies, setStudies] = useState<VerseStudy[] | null>(null);
   const study = studies?.find(s => s.id === topic?.id && s.surah + ":" + s.ayah === topic.verse);
   const [failure, setFailure] = useState(false);
+  const [heritage, setHeritage] = useState<Heritage[]>([]);
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     const controller = new AbortController();
@@ -39,7 +40,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
         const data = await response.json();
         if (data.status !== "staged") throw new Error();
         const index = readStudies(data.studies);
-        if (!controller.signal.aborted) setStudies(index);
+        if (!controller.signal.aborted) { setHeritage(readHeritage(data.heritage)); setStudies(index); }
       } catch { if (!controller.signal.aborted) setFailure(true); }
     }
     void fetchStudies();
@@ -47,6 +48,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
   }, [attempt]);
   useEffect(() => {
     if (hash === "directory" && studies) document.getElementById("directory")?.focus();
+    if (studies && hash.startsWith("heritage-")) document.getElementById(hash)?.focus();
     if (archive && studies) document.getElementById("archive")?.focus();
     if (study && hash) {
       const target = document.getElementById(hash) ?? document.getElementById(study.id);
@@ -69,8 +71,9 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
     )}</nav>}
     {failure ? <div role="alert" className="notice"><p>The source index is unavailable. Please try again.</p><button className="text-link" onClick={() => { setFailure(false); setAttempt(value => value + 1); }}>Retry source index</button></div>
       : !studies ? <p role="status">Loading source references…</p>
-      : directory ? <StudyDirectory studies={studies} mizan={mizan}/>
-      : archive ? <Archive studies={studies}/>
+      : directory ? <StudyDirectory studies={studies} mizan={mizan} heritage={heritage}/>
+      : !mizan && hash.startsWith("heritage-") ? <HeritageAccount hash={hash} records={heritage}/>
+      : archive ? <Archive studies={studies} heritage={heritage}/>
       : !study || !topic ? <p className="notice">This study is unavailable. Choose another topic above.</p>
       : <article className="verse-study" id={study.id} tabIndex={-1}>
         <div className="study-intro">
@@ -90,6 +93,8 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
           {mizan && <h3>{study.title}</h3>}
           <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>
         </div>
+        {!mizan && heritage.filter(h => h.related===study.id).map(h =>
+          <p key={h.id}><a href={"#heritage-"+h.id}>{h.collection} · {h.title}</a></p>)}
         <StudyPassages key={study.id} study={study}/>
         {!mizan && <SourcePair study={study} hash={hash}/>}
         <Dossier study={study} mizan={mizan} studies={studies} hash={hash}/>

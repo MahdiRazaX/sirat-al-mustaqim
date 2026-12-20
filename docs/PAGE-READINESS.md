@@ -5,7 +5,7 @@
 | Home and search | Sixteen topic links, Arabic and English aliases, direct verse entry, exact pasted Arabic lookup and direct links to matching source records and guide sections |
 | Quran | 114 surahs, 6,236 Arabic and English pairs, whole-translation word and phrase search, chapter and linked-study filters, attribution and copy |
 | Mizan | Sixteen draft propositions, pending scales, source matrices, counterarguments, dependency notes and review limitations |
-| Turath | 79 study citations across 76 distinct external records, with a searchable catalogue, five overlapping collections, assessment filters and links between studies |
+| Turath | 80 records including 76 source locators used by 79 study citations and four independent readings, with a searchable catalogue, eight overlapping collections, assessment filters and links between studies |
 | About, methodology, licenses | Scope, review status and attribution |
 
 The app has no account, submission, AI answer or publication interface. The deployment uses Vercel access protection. [Reading edition and sources](adr/0005-reading-edition.md).
@@ -31,3 +31,5 @@ Evidence search runs in the browser over the validated, uncached study preview. 
 The Manzilah guide links to 20:29 as the start of the request for a helper. The comparison identifies the Tabuk setting through al-Bukhārī 4416 and distinguishes the shorter formulation in Muslim 2404a. Its draft proposition remains pending.
 
 The latest draft guides cover Saqifah (42:38), Fadak (27:16), Imamate (2:124), succession (26:214), twelve successors (5:12), divine justice (4:40), infallibility (53:3) and occultation (28:5). These passages are entry points for comparison. Historical claims require separate evidence.
+
+[Independent Turath readings](adr/0009-independent-heritage.md) cover two letters attributed to Imam ʿAlī (peace be upon him), the compiler’s preface and a Birmingham manuscript catalogue entry. These summaries are pending review. No translated letters, images or manuscript transcriptions are hosted.

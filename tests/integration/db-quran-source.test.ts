@@ -84,6 +84,26 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
     await app.connect();
     await assert.rejects(app.query('SELECT sirat_sources.quran_source_preview(1,NULL)'), state('55000'));
 
+    await suite.test("independent heritage records are preview-only, revocable and read-only", async () => {
+      const query = "SELECT sirat_sources.heritage_preview() AS records";
+      await admin!.query(`INSERT INTO sirat_sources.heritage_accounts
+        (id,collection,title,edition,locator,source_url,checked_on,narrative,limits)
+        VALUES ('fixture','Letters','Synthetic fixture','Test','Test','https://al-islam.org/',CURRENT_DATE,'Synthetic fixture','Test')`);
+      assert.deepEqual((await app!.query(query)).rows[0].records, []);
+      await admin!.query("UPDATE sirat_sources.heritage_accounts SET visible_in_preview=true");
+      const records = (await app!.query(query)).rows[0].records;
+      assert.equal(records.length,1);
+      assert.equal(records[0].review,"pending");
+      for (const role of ["sirat_ai","sirat_app","sirat_public_reader"]) {
+        const access = await admin!.query("SELECT has_function_privilege($1,'sirat_sources.heritage_preview()','EXECUTE') AS ok",[role]);
+        assert.equal(access.rows[0].ok,false);
+      }
+      await assert.rejects(app!.query("SELECT * FROM sirat_sources.heritage_accounts"),state("42501"));
+      await assert.rejects(app!.query("DELETE FROM sirat_sources.heritage_accounts"),state("42501"));
+      await admin!.query("UPDATE sirat_sources.heritage_accounts SET visible_in_preview=false");
+      assert.deepEqual((await app!.query(query)).rows[0].records, []);
+    });
+
     const first = await importTanzilSource(admin, acquired);
     await suite.test('the real import has 114 surahs and 6,236 verses with pending human verification', async () => {
       assert.equal(first.surahCount, 114);

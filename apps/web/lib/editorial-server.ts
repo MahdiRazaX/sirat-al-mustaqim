@@ -83,8 +83,8 @@ export async function handleReadingRequest(request: Request, path: readonly stri
       if (route === "research/source-preview") {
         const client = await acquireDatabase();
         try {
-          const result = await client.query("SELECT sirat_sources.verse_study_preview(NULL,NULL,NULL) AS studies");
-          return jsonResponse({ status: "staged", studies: result.rows[0].studies });
+          const result = await client.query("SELECT sirat_sources.verse_study_preview(NULL,NULL,NULL) AS studies, sirat_sources.heritage_preview() AS heritage");
+          return jsonResponse({ status: "staged", studies: result.rows[0].studies, heritage: result.rows[0].heritage });
         } finally { client.release(); }
       }
       if (route === "quran/locate") {

@@ -1,6 +1,6 @@
 import { westernDigits } from "./quran-reference";
 import { topics } from "./topics";
-import type { VerseStudy } from "./verse-study";
+import type { Heritage, VerseStudy } from "./verse-study";
 
 export function evidenceKey(input: string) {
   return westernDigits(input).normalize("NFD").toLowerCase()
@@ -20,7 +20,7 @@ interface Hit {
   score: number;
 }
 
-export function findEvidence(studies: VerseStudy[], query: string): Hit[] {
+export function findEvidence(studies: VerseStudy[], query: string, heritage: Heritage[] = []): Hit[] {
   const key = evidenceKey(query);
   if (!key) return [];
   const terms = key.split(" ");
@@ -59,6 +59,11 @@ export function findEvidence(studies: VerseStudy[], query: string): Hit[] {
       entries?.forEach((entry, i) => add(comparison ? "Mizan · Comparison" : "Turath · Transmission",
         entry.heading, entry.body, (comparison ? "/mizan/#" : "/turath/#") + readingId(study.id, comparison, i)));
     }
+  }
+  for (const h of heritage) {
+    const text=evidenceKey([h.collection,h.title,h.edition,h.locator,h.narrative,h.limits].join(" "));
+    if (terms.every(t=>text.includes(t))) hits.push({title:h.title,topic:h.collection,category:"Turath",
+      href:"/turath/#heritage-"+h.id,excerpt:h.narrative,score:evidenceKey(h.title).includes(key)?0:2});
   }
   return hits.sort((a, b) => a.score - b.score);
 }

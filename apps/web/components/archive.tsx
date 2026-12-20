@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { useState } from "react";
-import type { VerseStudy } from "../lib/verse-study";
+import type { Heritage, VerseStudy } from "../lib/verse-study";
 import { topics } from "../lib/topics";
 import { evidenceKey } from "../lib/evidence-search";
 
-export function Archive({studies}: {studies:VerseStudy[]}) {
+export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Heritage[]}) {
   const [collection, setCollection] = useState("");
   const [tradition, setTradition] = useState("");
   const [filter, setFilter] = useState("");
@@ -13,7 +13,7 @@ export function Archive({studies}: {studies:VerseStudy[]}) {
   const records = studies.flatMap(s => s.references.map(ref => ({
     study: s, ref, assessment:s.guide?.dossier?.witnesses.find(w => w.id === ref.id)?.assessment
   })));
-  const collections = Array.from(new Set(studies.flatMap(s => s.guide?.dossier?.collections ?? []))).sort();
+  const collections = Array.from(new Set([...studies.flatMap(s => s.guide?.dossier?.collections ?? []), ...heritage.map(h=>h.collection)])).sort();
   const traditions = Array.from(new Set(records.map(r => r.ref.tradition))).sort();
   const counts = new Map<string, number>();
   for (const {ref} of records) counts.set(ref.id, (counts.get(ref.id) ?? 0) + 1);
@@ -22,6 +22,9 @@ export function Archive({studies}: {studies:VerseStudy[]}) {
     (!shared || (counts.get(ref.id) ?? 0) > 1) && (!collection || study.guide?.dossier?.collections.includes(collection)) && (!tradition || tradition === ref.tradition)
     && (!filter || (filter === "attributed" ? assessment : !assessment))
     && evidenceKey(query).split(" ").every(t => evidenceKey([ref.work,ref.locator,ref.edition,ref.id,assessment].join(" ")).includes(t)));
+  const independent = heritage.filter(h => !shared && !tradition && filter!=="attributed"
+    && (!collection || h.collection===collection)
+    && evidenceKey(query).split(" ").every(t => evidenceKey([h.title,h.edition,h.locator,h.id].join(" ")).includes(t)));
   const unique = Array.from(new Map(visible.map(row => [row.ref.id,row.ref])).values());
   return <section className="archive" id="archive" tabIndex={-1}>
     <p className="eyebrow">Turath · Source catalogue</p>
@@ -37,9 +40,13 @@ export function Archive({studies}: {studies:VerseStudy[]}) {
         <option value="attributed">Attributed assessment</option><option value="none">None recorded here</option></select></label>
     </div>
     <label className="archive-shared"><input type="checkbox" checked={shared} onChange={e => setShared(e.target.checked)}/> Cited in more than one study</label>
-    <p role="status">{unique.length} of {total} records · {total-unique.length} excluded by filters</p>
+    <p role="status">{unique.length+independent.length} of {total+heritage.length} records · {total+heritage.length-unique.length-independent.length} excluded by filters</p>
     <button className="text-link" onClick={()=>{setCollection(""); setTradition(""); setFilter(""); setQuery(""); setShared(false);}}>Clear filters</button>
     <p className="muted">An absent assessment means no grade is recorded here. Assessments use their named scholar’s or edition’s criteria.</p>
+    {independent.length>0 && <section className="heritage-index">
+      <h3>Heritage readings</h3>
+      {independent.map(h=><p key={h.id}><a href={"#heritage-"+h.id}>{h.title}</a><br/>{h.locator}</p>)}
+    </section>}
     <ul className="report-list">{unique.map(ref=>{
       const uses = visible.filter(row=>row.ref.id===ref.id);
       return <li key={ref.id}>

@@ -804,3 +804,7 @@ button.text-link { background: transparent; border: 0; padding: 8px 0; min-heigh
 .study-passages button[aria-expanded=true] { background: var(--link); color: var(--canvas); }
 .study-verse { padding-block: 14px; border-block: 1px solid var(--border); }
 .study-verse .quran-source-arabic { overflow-wrap: anywhere; }
+.heritage-account, .heritage-index { max-width: 68ch; margin-block: 28px; line-height: 1.65; overflow-wrap: anywhere; }
+.heritage-index { padding-block: 16px; border-block-start: 1px solid var(--border); }
+.heritage-account h2 { font-size: clamp(28px,4vw,42px); line-height: 1.2; }
+.heritage-index a, .heritage-account a { text-decoration: underline; text-underline-offset: .18em; }

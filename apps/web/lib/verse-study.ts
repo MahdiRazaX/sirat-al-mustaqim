@@ -64,3 +64,22 @@ export function readStudies(payload: unknown): VerseStudy[] {
       }) };
   });
 }
+
+export interface Heritage {
+  id:string; collection:string; title:string; edition:string; locator:string; url:string;
+  checked:string; narrative:string; limits:string; related:string|null;
+}
+
+export function readHeritage(payload:unknown): Heritage[] {
+  if (!Array.isArray(payload)) return [];
+  return payload.map(raw => {
+    const row=object(raw);
+    const url=new URL(field(row,"url"));
+    if (row.review!=="pending" || url.protocol!=="https:" || url.username || url.password
+      || !["al-islam.org","www.birmingham.ac.uk"].includes(url.host)) throw new Error("Invalid heritage source");
+    return {id:field(row,"id",slug), collection:field(row,"collection"), title:field(row,"title"),
+      edition:field(row,"edition"), locator:field(row,"locator"), url:url.href,
+      checked:field(row,"checked",/^\d{4}-\d\d-\d\d$/u), narrative:field(row,"narrative"), limits:field(row,"limits"),
+      related:row.related==null ? null : field(row,"related",slug)};
+  });
+}
