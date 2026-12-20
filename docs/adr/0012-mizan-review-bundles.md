@@ -1,0 +1,11 @@
+# ADR 0012 · Mizan review bundles
+
+The staging database holds two separate kinds of record. A reading preview is a working draft. An editorial revision is an immutable submission snapshot. Opening a preview version link or generating a private worksheet does not produce an editorial revision or decision.
+
+Migrations 0013 and 0014 add a private database check for proposed sets of decisions on editorial revisions. The bundle names the exact revision and evidence hashes, methodology version, three decision identifiers and intended publisher. The database checks that the revision is submitted, that each decision belongs to the same task snapshot, and that two qualified theological reviewers and one qualified editor represent three distinct verified people. The submission author, revision author and proposed publisher cannot be counted among those three. The proposed publisher must also be distinct from the authors and hold the publisher role.
+
+The review procedure serializes decisions on each task. The check uses audit event order to select the latest decision before it tests for approval. An unanswered task, an unaudited decision, an unresolved rejection or a change request prevents a match. A withdrawal invalidates any bundle naming the former decision. A subsequent approval is a new decision and requires a new bundle. Additional qualifications and roles are evaluated at query time. Reinstating an expired qualification or revoked role can restore eligibility if the exact same decisions remain current.
+
+Only the database owner can stage a bundle. The application, AI, preview API and public reader have no bundle privileges. The table preserves history and the current view rechecks each set at read time. Neither is a publication credential. This check does not verify external identities, establish institutional independence, collect conflicts, ratify methodology, adjudicate dissent, clear rights or permit release. A future release procedure would need to lock and recheck these dependencies transactionally. Publication remains disabled.
+
+Verification uses disposable PostgreSQL databases and test logins with separate roles. These simulated identities demonstrate database behaviour only. No real reviewer appointment or scholarly approval is implied.
