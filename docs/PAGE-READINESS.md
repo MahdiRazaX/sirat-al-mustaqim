@@ -35,3 +35,5 @@ The Manzilah guide links to 20:29 as the start of the request for a helper. The 
 The latest draft guides cover Saqifah (42:38), Fadak (27:16), Imamate (2:124), succession (26:214), twelve successors (5:12), divine justice (4:40), infallibility (53:3) and occultation (28:5). These passages are entry points for comparison. Historical claims require separate evidence.
 
 [Independent Turath readings](adr/0009-independent-heritage.md) cover two letters attributed to Imam ʿAlī (peace be upon him), the compiler’s preface and a Birmingham manuscript catalogue entry. These summaries are pending review. No translated letters, images or manuscript transcriptions are hosted.
+
+The [private review packet](adr/0011-draft-review-packets.md) covers staged study and heritage records. Version links check the current digest before displaying a draft. These are read-only checks and confer no editorial authority.

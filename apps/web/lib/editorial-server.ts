@@ -1,4 +1,5 @@
 // Trusted server boundary. Never import into a client component.
+import { versionDraft } from "./draft-version";
 import { Pool, type PoolClient } from "pg";
 const HASH = /^[a-f0-9]{64}$/;
 let database: Pool | null = null;
@@ -84,7 +85,7 @@ export async function handleReadingRequest(request: Request, path: readonly stri
         const client = await acquireDatabase();
         try {
           const result = await client.query("SELECT sirat_sources.verse_study_preview(NULL,NULL,NULL) AS studies, sirat_sources.heritage_preview() AS heritage");
-          return jsonResponse({ status: "staged", studies: result.rows[0].studies, heritage: result.rows[0].heritage });
+          return jsonResponse({ status: "staged", studies: result.rows[0].studies.map(versionDraft), heritage: result.rows[0].heritage.map(versionDraft) });
         } finally { client.release(); }
       }
       if (route === "quran/locate") {

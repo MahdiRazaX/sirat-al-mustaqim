@@ -70,8 +70,19 @@ export function HeritageAccount({hash, records}: {hash:string; records:Heritage[
       <a href={"#"+topic.id}>Related study · {topic.name}</a>
       <Link href={"/mizan/#"+topic.id+"-matrix"}>Mizan · {topic.name}</Link>
     </div>}
+    <DraftVersion id={hash} digest={item.draftHash}/>
     <h3>Continue in Turath</h3>
     {records.filter(h=>h.id!==item.id).map(h=><p key={h.id}><a href={"#heritage-"+h.id}>{h.title}</a></p>)}
     <a href="#directory">All accounts</a>
   </article>;
+}
+
+export function DraftVersion({id,digest}:{id:string;digest?:string}) {
+  if (!digest) return null;
+  return <details className="draft-version">
+    <summary>Check draft version</summary>
+    <p>This link checks the current record against the saved SHA-256 digest. It does not preserve a copy of a withdrawn draft or certify approval.</p>
+    <code>{digest}</code>
+    <p><a href={"#review~"+id+"~"+digest}>Open version check</a></p>
+  </details>;
 }

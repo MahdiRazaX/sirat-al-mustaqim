@@ -568,3 +568,22 @@ test("Mizan shows citation overlap without assigning a finding", async ({page}) 
   await expect(page.locator("#scale-guide")).toContainText("Inconclusive");
   await expect(page.locator("#scale-guide")).not.toContainText("Strongly");
 });
+
+test("review links verify the selected draft and reject stale or withdrawn records",async ({page})=>{
+  for(const [path,id] of [["mizan","fadak"],["turath","heritage-letter-45"]]){
+    await page.goto("/"+path+"/#"+id);
+    await page.locator(".draft-version summary").click();
+    const digest=await page.locator(".draft-version code").innerText();
+    await page.getByText("Open version check").click();
+    await expect(page.locator("#version-check")).toContainText("matches");
+    await expect(page.locator("#version-check")).toBeFocused();
+    await expect(page.locator("article#"+id)).toBeVisible();
+    await page.goto("/"+path+"/#review~"+id+"~"+"0".repeat(64));
+    await expect(page.locator("#version-check")).toContainText("unavailable");
+    await expect(page.locator("article#"+id)).toHaveCount(0);
+    await page.goto("/"+path+"/#review~unknown~"+digest);
+    await expect(page.locator("#version-check")).toContainText("unavailable");
+    await page.getByText("Browse current drafts").click();
+    await expect(page.locator(".study-directory")).toBeVisible();
+  }
+});

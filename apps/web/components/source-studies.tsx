@@ -1,6 +1,6 @@
 "use client";
 
-import { StudyDirectory, HeritageAccount } from "./study-directory";
+import { StudyDirectory, HeritageAccount, DraftVersion } from "./study-directory";
 import { Dossier } from "./dossier";
 import { Archive, pairHash, SourcePair } from "./archive";
 import { StudyPassages } from "./quran-reader";
@@ -20,16 +20,27 @@ function subscribe(callback: () => void) {
 }
 
 export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
-  const hash = useSyncExternalStore(subscribe, () => location.hash.slice(1), () => "");
+  const fragment = useSyncExternalStore(subscribe, () => location.hash.slice(1), () => "");
+  const review = fragment.startsWith("review~");
+  return <ResearchView key={review ? fragment : "reader"} fragment={fragment} mizan={module==="Mizan"}/>;
+}
+
+function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
+  const pinned = fragment.startsWith("review~");
+  const [,target,expected] = fragment.split("~");
+  const hash = pinned ? target : fragment;
   const topic = hash ? topics.find(t => hash === t.id || hash.startsWith(t.id + "-")) : undefined;
   const nextTopic = topic ? topics[(topics.indexOf(topic) + 1) % topics.length] : undefined;
-  const mizan = module === "Mizan";
+
   const directory = !hash || hash === "directory";
   const archive = !mizan && hash === "archive";
   const [studies, setStudies] = useState<VerseStudy[] | null>(null);
   const study = studies?.find(s => s.id === topic?.id && s.surah + ":" + s.ayah === topic.verse);
   const [failure, setFailure] = useState(false);
   const [heritage, setHeritage] = useState<Heritage[]>([]);
+  const version = study?.id === hash ? study.draftHash :
+    !mizan ? heritage.find(h=>"heritage-"+h.id===hash)?.draftHash : undefined;
+  const mismatch = pinned && (!version || expected!==version || fragment.split("~").length!==3);
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     const controller = new AbortController();
@@ -47,6 +58,12 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
     return () => controller.abort();
   }, [attempt]);
   useEffect(() => {
+    if (pinned && studies) {
+      const message = document.getElementById("version-check");
+      message?.focus({preventScroll:true});
+      message?.scrollIntoView({block:"start"});
+      return;
+    }
     if (hash === "directory" && studies) document.getElementById("directory")?.focus();
     if (studies && hash.startsWith("heritage-")) document.getElementById(hash)?.focus();
     if (archive && studies) document.getElementById("archive")?.focus();
@@ -55,12 +72,12 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
       if (target?.matches(".source-pair, .matrix") && target.contains(document.activeElement)) return;
       if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: "start" }); }
     }
-  }, [study, hash, archive, studies]);
+  }, [study, hash, archive, studies, pinned]);
 
   return <div className="page-container source-index">
     <header className="study-header">
       <p className="eyebrow">Ṣirāṭ al-Mustaqīm</p>
-      <h1>{module} <span className="study-wordmark" lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
+      <h1>{mizan ? "Mizan" : "Turath"} <span className="study-wordmark" lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
       <p className="eyebrow">{mizan ? "The weight of evidence" : "The heritage archive"}</p>
     </header>
     {!directory && <nav className="study-nav" aria-label="Study topics">
@@ -69,15 +86,21 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
       {topics.map(item =>
       <a key={item.id} href={"#" + item.id} aria-current={topic?.id === item.id ? "page" : undefined}>{item.name}</a>
     )}</nav>}
+    {studies && pinned && !mismatch && <p id="version-check" tabIndex={-1} className="notice" role="status">Draft version matches the review link. Scholarly review remains pending.</p>}
     {failure ? <div role="alert" className="notice"><p>The source index is unavailable. Please try again.</p><button className="text-link" onClick={() => { setFailure(false); setAttempt(value => value + 1); }}>Retry source index</button></div>
       : !studies ? <p role="status">Loading source references…</p>
+      : mismatch ? <div id="version-check" tabIndex={-1} className="notice" role="alert">
+        <h2>Draft version unavailable</h2>
+        <p>The link may be invalid, or this draft has changed or been withdrawn. The requested version cannot be verified.</p>
+        <a href="#directory">Browse current drafts</a>
+      </div>
       : directory ? <StudyDirectory studies={studies} mizan={mizan} heritage={heritage}/>
       : !mizan && hash.startsWith("heritage-") ? <HeritageAccount hash={hash} records={heritage}/>
       : archive ? <Archive studies={studies} heritage={heritage}/>
       : !study || !topic ? <p className="notice">This study is unavailable. Choose another topic above.</p>
       : <article className="verse-study" id={study.id} tabIndex={-1}>
         <div className="study-intro">
-          <p className="section-kicker">{module} · {topic.related ? "Related verse" : "Quran"} {topic.verse}</p>
+          <p className="section-kicker">{mizan ? "Mizan" : "Turath"} · {topic.related ? "Related verse" : "Quran"} {topic.verse}</p>
           <h2>{topic.name}</h2>
           <div className="study-links">
             <Link href={readerURL(study.surah, study.ayah)}>Read Quran {topic.verse}</Link>
@@ -122,6 +145,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
           <p>{study.method}</p>
           <p>These notes describe selected sources. Transmission, contrary evidence and interpretation remain open for review.</p>
           <Link className="text-link" href="/methodology/">Read the methodology</Link>
+          <DraftVersion id={study.id} digest={study.draftHash}/>
         </aside></div>
         <nav className="study-links study-footer" aria-label="Continue reading">
           <a href={"#" + study.id}>Back to the study</a>

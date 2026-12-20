@@ -815,3 +815,4 @@ button.text-link { background: transparent; border: 0; padding: 8px 0; min-heigh
 @media (min-width: 768px) {
   .matrix-controls, .matrix-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 24px; }
 }
+.draft-version { margin-block: 18px; overflow-wrap: anywhere; } .draft-version code { font-size: 15px; }
