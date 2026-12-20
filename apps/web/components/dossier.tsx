@@ -59,8 +59,21 @@ export function Dossier({study, mizan, studies, hash}: {study: VerseStudy; mizan
       entry, comparison, id: readingId(study.id, comparison, i)
     })));
   const scoped = hash.startsWith(matrixId+"~");
-  const selected = sections.find(item => hash === matrixId+"~"+item.id);
-  const rows = scoped ? d.witnesses.filter(w => selected?.entry.sources.includes(w.id)) : d.witnesses;
+  const ids = scoped ? hash.split("~").slice(1) : [];
+  const choices = ids.map(id => sections.find(item => item.id === id));
+  const valid = ids.length <= 2 && new Set(ids).size === ids.length && choices.every(Boolean);
+  const selected = valid ? choices[0] : undefined;
+  const other = valid ? choices[1] : undefined;
+  const rows = scoped ? d.witnesses.filter(w =>
+    selected?.entry.sources.includes(w.id) || other?.entry.sources.includes(w.id)) : d.witnesses;
+  const shared = selected && other && rows.some(w =>
+    selected.entry.sources.includes(w.id) && other.entry.sources.includes(w.id));
+  function options(exclude?: string) {
+    return [true,false].map(comparison => <optgroup key={String(comparison)} label={comparison ? "Mizan · Arguments" : "Turath · Transmission"}>
+      {sections.filter(item => item.comparison === comparison).map(item =>
+        <option key={item.id} value={item.id} disabled={item.id===exclude}>{item.entry.heading}</option>)}
+    </optgroup>);
+  }
   return <section className="assessment" id={study.id+"-matrix"} tabIndex={-1}>
     <div className="assessment-head">
       <div><p className="eyebrow">Proposition under review</p><h3>{d.proposition}</h3>
@@ -69,29 +82,42 @@ export function Dossier({study, mizan, studies, hash}: {study: VerseStudy; mizan
       <Scale state={scaleState("pending", "pending_review")}/>
     </div>
     <div className="study-links"><a href={"#"+study.id+"-positions"}>Named readings</a><a href={"#"+study.id+"-evidence"}>Evidence matrix</a>
-      <Link href={"/turath/#"+study.id+"-account"}>Transmission and dates</Link></div>
+      <Link href={"/turath/#"+study.id+"-account"}>Transmission and dates</Link>
+      <Link href="/methodology/#scale-guide">Scale labels and review</Link></div>
     <div className="objections"><div><h4>Objection</h4><p>{d.objection}</p></div>
       <div><h4>What would clarify it?</h4><p>{d.test}</p></div></div>
     <section className="matrix" id={scoped ? hash : matrixId} tabIndex={-1}>
       <h3>Evidence matrix</h3>
-      <label className="matrix-filter">Sources cited in
-        <select value={selected?.id ?? ""} onChange={event => {
-          const id = event.target.value;
-          window.location.hash = matrixId + (id ? "~"+id : "");
-        }}>
-          <option value="">Entire study</option>
-          {[true, false].map(comparison => <optgroup key={String(comparison)} label={comparison ? "Mizan · Arguments" : "Turath · Transmission"}>
-            {sections.filter(item => item.comparison === comparison).map(item =>
-              <option key={item.id} value={item.id}>{item.entry.heading}</option>)}
-          </optgroup>)}
-        </select>
-      </label>
-      {selected && <div className="matrix-excerpt">
-        <h4>{selected.entry.heading}</h4>
-        <p>{selected.entry.body}</p>
-        {selected.comparison ? <a href={"#"+selected.id}>Read in Mizan</a>
-          : <Link href={"/turath/#"+selected.id}>Read in Turath</Link>}
-      </div>}
+      <div className="matrix-controls">
+        <label className="matrix-filter">Sources cited in
+          <select value={selected?.id ?? ""} onChange={event => {
+            const id = event.target.value;
+            window.location.hash = matrixId + (id ? "~"+id+(other ? "~"+other.id : "") : "");
+          }}>
+            <option value="">Entire study</option>
+            {options(other?.id)}
+          </select>
+        </label>
+        {selected && <label className="matrix-filter">Compare citations with
+          <select value={other?.id ?? ""} onChange={event => {
+            const id = event.target.value;
+            window.location.hash = matrixId+"~"+selected.id+(id ? "~"+id : "");
+          }}>
+            <option value="">One passage only</option>
+            {options(selected.id)}
+          </select>
+        </label>}
+      </div>
+      {!scoped && sections.length>1 && <a href={"#"+matrixId+"~"+sections[0].id+"~"+sections[1].id}>Compare the first two readings</a>}
+      <div className={other ? "matrix-pair" : undefined}>
+        {[selected,other].map((item,i) => item && <div className="matrix-excerpt" key={item.id}>
+          <h4>{other && (i ? "B · " : "A · ")}{item.entry.heading}</h4>
+          <p>{item.entry.body}</p>
+          {item.comparison ? <a href={"#"+item.id}>Read in Mizan</a>
+            : <Link href={"/turath/#"+item.id}>Read in Turath</Link>}
+        </div>)}
+      </div>
+      {other && <p>{shared ? "Both passages cite at least one of the same records." : "These passages share no catalogue record."} The labels A and B describe citations in the two passages only. Different records can share a transmission route.</p>}
       <p role="status">{scoped && !selected ? "This passage is unavailable." :
         rows.length+" of "+d.witnesses.length+" sources shown."} {scoped && <a href={"#"+matrixId}>Show all sources</a>}</p>
       <p>Evidence labels refer to the full proposition. A citation alone does not establish agreement or independent testimony.</p>
@@ -106,7 +132,10 @@ export function Dossier({study, mizan, studies, hash}: {study: VerseStudy; mizan
               other.references.some(r => r.id === ref.id && r.url === ref.url)).map(other =>
               <p key={other.id}><a href={"#"+other.id+"-relation-"+ref.id}>Also cited in {topics.find(t => t.id === other.id)?.name ?? other.title}</a></p>)}
           </div>
-          <div><strong>{({supports:"Supports", challenges:"Challenges", context:"Contextual", mentions:"Mentions"})[w.relation]}</strong>
+          <div>{selected && other && <p className="eyebrow">{selected.entry.sources.includes(w.id)
+            ? other.entry.sources.includes(w.id) ? "Cited in both" : "Cited in A only"
+            : "Cited in B only"}</p>}
+            <strong>{({supports:"Supports", challenges:"Challenges", context:"Contextual", mentions:"Mentions"})[w.relation]}</strong>
             <p>{w.reason}</p></div>
           <Link href={"/turath/#"+study.id+"-"+w.id}>Inspect record</Link>
         </li>;

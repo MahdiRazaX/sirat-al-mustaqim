@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { VerseJump } from "./verse-jump";
+import { scaleLegend } from "../lib/mizan";
 import { ClassificationKey } from "./dossier";
 import { EnglishResults } from "./english-results";
 import { EvidenceResults } from "./evidence-results";
@@ -47,7 +48,15 @@ export function MethodologyPage() {
     <p>Read the Arabic alongside Talal Itani’s English translation. The chapter and verse identify the passage in the displayed edition. A related verse points to an interpretation made in a cited source. <Link href="/licenses/">Inspect the editions and licenses.</Link></p>
     <h2>Mizan</h2>
     <p>Each question compares particular texts from a Twelver Shia editorial perspective, with Sunni readings alongside them. The notes describe the arguments of the named sources. Each study awaits independent scholarly review.</p>
-    <p>A level scale marked pending means review is open. A released finding can favour either named position, identify common ground, remain inconclusive or record insufficient evidence. No numerical score is calculated.</p>
+    <section id="scale-guide" tabIndex={-1}>
+      <h3>How to read the scale</h3>
+      <p>These are the six proposed labels. Only the pending label applies to the current drafts. After release, a lower pan would indicate the favoured position. A level beam has several possible meanings, so read the caption first.</p>
+      <dl className="scale-legend">{scaleLegend.map(item => <div key={item.label}>
+        <dt>{item.label}</dt><dd>{item.meaning}</dd>
+      </div>)}</dl>
+      <p>The scale applies to one proposition. A shared citation can support different arguments. Neither the number of sources nor the angle of a beam gives a numerical score.</p>
+      <p>Release requires a ratified method, two independent qualified human reviewers and a human publisher. A revised claim or method needs fresh review.</p>
+    </section>
     <ClassificationKey mizan/>
     <h2>Turath</h2>
     <p>Follow the exact edition and locator to check a report in context. Versions can share a narrator or source. Judging authenticity, transmission and theological implications requires a separate assessment.</p>

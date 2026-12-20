@@ -538,3 +538,33 @@ test("English manuscript filter and reader use the same bounded Turath catalogue
   await page.goto("/search/?q=slumber&scope=manuscripts");
   await expect(english).toContainText("No matching verse has a manuscript record");
 });
+
+test("Mizan shows citation overlap without assigning a finding", async ({page}) => {
+  await page.setViewportSize({width:320,height:825});
+  await page.goto("/mizan/#thaqalayn-matrix");
+  await page.getByText("Compare the first two readings").click();
+  const matrix = page.locator(".matrix");
+  await expect(matrix).toContainText("share no catalogue record");
+  await matrix.getByLabel("Compare citations with").selectOption("thaqalayn-comparison-3");
+  await matrix.getByLabel("Sources cited in").selectOption("thaqalayn-comparison-2");
+  await expect(page).toHaveURL(/thaqalayn-evidence~thaqalayn-comparison-2~thaqalayn-comparison-3$/);
+  await page.reload();
+  await expect(matrix.locator("li")).toHaveCount(3);
+  await expect(matrix.locator("#thaqalayn-relation-muslim-2408a")).toContainText("Cited in both");
+  await expect(matrix.locator("#thaqalayn-relation-kathir-4-59")).toContainText("Cited in A only");
+  await expect(matrix.locator("#thaqalayn-relation-tirmidhi-3788")).toContainText("Cited in B only");
+  await expect(page.locator(".balance figcaption")).toHaveText("Pending scholarly review");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  await matrix.getByLabel("Compare citations with").selectOption("thaqalayn-transmission-1");
+  await matrix.getByText("Read in Turath").click();
+  await expect(page.locator("#thaqalayn-transmission-1")).toBeFocused();
+  for(const second of ["thaqalayn-comparison-2","wilayah-comparison-1","unknown"]) {
+    await page.goto("/mizan/#thaqalayn-evidence~thaqalayn-comparison-2~"+second);
+    await expect(matrix.getByRole("status")).toContainText("unavailable");
+    await expect(matrix.locator("li")).toHaveCount(0);
+  }
+  await page.getByText("Scale labels and review").click();
+  await expect(page.locator("#scale-guide dt")).toHaveCount(6);
+  await expect(page.locator("#scale-guide")).toContainText("Inconclusive");
+  await expect(page.locator("#scale-guide")).not.toContainText("Strongly");
+});

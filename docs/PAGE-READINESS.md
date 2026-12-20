@@ -20,7 +20,7 @@ English search and the reader offer [context links](adr/0008-context-passages.md
 
 All sixteen [protected guides](adr/0006-study-guide.md) include comparative arguments, transmission notes and word glosses with selected roots. The sixteen passages have 300 word positions. Standalone recitation marks remain in the verse and are skipped in the word index. For Thaqalayn and Ghadir, 4:59 and 5:67 are related passages. The other Quran verses retain their Arabic and English reading view.
 
-Mizan can focus each matrix on a single comparison or transmission paragraph. All 143 passage views use the citation lists in the staged guides. A shared report links across studies when both its identifier and edition URL match. The scoped view preserves the full proposition and pending scale.
+Mizan can focus each matrix on one or two comparison or transmission paragraphs. When two passages are selected, each row indicates whether A, B or both cite that locator. Sharing a catalogue identifier does not establish common conclusions. Distinct identifiers do not establish independent transmission. The methodology guide explains all six scale labels separately from the study findings. All 143 passage views use the citation lists in the staged guides. A shared report links across studies when both its identifier and edition URL match. The scoped view preserves the full proposition and pending scale.
 
 The Turath comparison view accepts two distinct source IDs from the same study. The URL preserves their order. The view shows each edition, locator, draft note, attributed assessment when available and a direct link to the corresponding Mizan evidence row. The dependency note covers the study as a whole.
 
