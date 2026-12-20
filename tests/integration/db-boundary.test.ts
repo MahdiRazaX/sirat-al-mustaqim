@@ -27,6 +27,9 @@ test('PostgreSQL enforces private editorial permissions with actual separate log
     await admin!.query(`CREATE ROLE ${quoted(login)} LOGIN PASSWORD ${literal(password)} NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS`);
     roles.push(login);
     await admin!.query(`GRANT ${options.anonymous ? 'sirat_public_reader' : 'sirat_app'} TO ${quoted(login)}`);
+    if (options.kind !== "ai" && options.roles?.some(r => ["reviewer","editor"].includes(r))) {
+      await admin!.query(`GRANT sirat_review_officer TO ${quoted(login)}`);
+    }
     const id = randomUUID();
     const authId = `auth_${suffix}_${name}`;
     const person = options.person || randomUUID();
@@ -235,9 +238,52 @@ test('PostgreSQL enforces private editorial permissions with actual separate log
       assert.equal(await current(),0);
       await admin!.query(insert,args([first,replacement,ed]));
       assert.equal(await current(),1);
-      await draft('disposable_method_2');
+      for (const dbRole of ["sirat_api","sirat_ai","sirat_public_reader","sirat_app"]) {
+        const access=await admin!.query("SELECT has_function_privilege($1,'sirat_core.recuse_reviewer(uuid,text,text)','EXECUTE') AS ok",[dbRole]);
+        assert.equal(access.rows[0].ok,false);
+      }
+      const recuse = (actor:Fixture,assignment:string,reason="Disposable conflict") =>
+        actor.client.query("SELECT sirat_core.recuse_reviewer($1,'affiliation',$2) AS id",[assignment,reason]);
+      for (const actor of [author,other,ai,publisher,administrator,second,anonymous]) {
+        await assert.rejects(recuse(actor,t1),state('42501'));
+      }
+      await assert.rejects(recuse(reviewer,t1,"   "),state('23514'));
+      const pending=await fixture("pending_recusal",{roles:["reviewer"]});
+      const pendingTask=await assign(pending,"theological");
       assert.equal(await current(),0);
-      assert.equal((await admin!.query("SELECT id FROM sirat_core.mizan_review_bundles")).rowCount,2);
+      await recuse(pending,pendingTask);
+      assert.equal(await current(),1,"a recused unanswered task cannot prevent an independent review");
+      await assert.rejects(decide(pending,pendingTask,"approve"),state("42501"));
+      const dissenting=await fixture("dissenting",{roles:["reviewer"]});
+      const dissentTask=await assign(dissenting,"theological");
+      await decide(dissenting,dissentTask,"reject");
+      await recuse(editor,dissentTask);
+      assert.equal(await current(),0,"recusal must not remove a dissenting decision");
+      await assert.rejects(decide(dissenting,dissentTask,"approve"),state("42501"));
+      await decide(dissenting,dissentTask,"withdraw");
+      assert.equal(await current(),1);
+      const {rows:[event]}=await recuse(reviewer,t1);
+      assert.equal(await current(),0);
+      await assert.rejects(recuse(duplicate,ta),state("23505"));
+      await assert.rejects(admin!.query(insert,args([first,replacement,ed])),state("55000"));
+      for (const actor of [reviewer,duplicate]){
+        assert.equal((await actor.client.query("SELECT id FROM sirat_core.revisions WHERE id=$1",[r.id])).rowCount,0);
+        await assert.rejects(actor.client.query("SELECT reason FROM sirat_core.review_recusals"),state("42501"));
+      }
+      await assert.rejects(decide(duplicate,ta,"approve"),state("42501"));
+      assert.equal((await second.client.query("SELECT id FROM sirat_core.revisions WHERE id=$1",[r.id])).rowCount,1);
+      assert.equal((await admin!.query("SELECT id FROM sirat_core.audit_events WHERE target_id=$1 AND actor_id=$2 AND action='review_recusal'",[event.id,reviewer.id])).rowCount,1);
+      await assert.rejects(admin!.query("DELETE FROM sirat_core.review_recusals WHERE id=$1",[event.id]),state("55000"));
+      const alternate=await fixture("alternate",{roles:["reviewer"]});
+      const alternateTask=await assign(alternate,"theological");
+      const alternateDecision=await decide(alternate,alternateTask,"approve");
+      await admin!.query(insert,args([alternateDecision,replacement,ed]));
+      assert.equal(await current(),1);
+      const newer=await draft('disposable_method_2');
+      await author.client.query("SELECT sirat_core.submit_for_review($1,$2)",[newer.id,newer.content_hash]);
+      await assert.rejects(editor.client.query("SELECT sirat_core.assign_review($1,$2,'theological')",[newer.id,duplicate.id]),state("42501"));
+      assert.equal(await current(),0);
+      assert.equal((await admin!.query("SELECT id FROM sirat_core.mizan_review_bundles")).rowCount,3);
     });
     await suite.test('publication is unavailable for every actor and no private content reaches public projection', async () => {
       for (const actor of [author, reviewer, editor, ai, publisher, administrator]) {

@@ -39,3 +39,5 @@ The latest draft guides cover Saqifah (42:38), Fadak (27:16), Imamate (2:124), s
 The [private review packet](adr/0011-draft-review-packets.md) covers staged study and heritage records. Version links check the current digest before displaying a draft. These are read-only checks and confer no editorial authority.
 
 The private database now [checks proposed Mizan review bundles](adr/0012-mizan-review-bundles.md) for two theological reviewers, a separate editor and an independent publisher. No public route or release authority is attached to this check. The reading preview remains separate from editorial submissions.
+
+[Private recusal controls](adr/0013-review-recusals.md) prevent conflicted reviewers from supplying a qualifying decision across accounts and revisions of the same submission. A recorded rejection survives recusal. Human conflict adjudication and reviewer appointments remain outstanding.
