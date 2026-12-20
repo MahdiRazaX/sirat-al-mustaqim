@@ -349,3 +349,36 @@ test("home shortcuts reach the scale and sources, shared reports compare uses an
   const original = await (await page.request.get("/api/quran/search/?q=straight+path&mode=phrase")).json();
   expect(await verse.textContent()).toBe(original.verses[0].text);
 });
+
+test("Turath compares distinct witnesses within a study and shares the exact pair", async ({page}) => {
+  await page.setViewportSize({width:320,height:825});
+  await page.goto("/mizan/#fadak");
+  await page.getByText("Compare two sources").click();
+  const pair = page.locator(".source-pair");
+  await expect(pair).toBeFocused();
+  const first = pair.getByLabel("First source");
+  const second = pair.getByLabel("Second source");
+  await first.selectOption("bukhari-4240");
+  await expect(second.locator('option[value="bukhari-4240"]')).toBeDisabled();
+  await second.focus();
+  await second.selectOption("muslim-1759a");
+  await expect(page).toHaveURL(/#fadak-pair~bukhari-4240~muslim-1759a$/);
+  await expect(second).toBeFocused();
+  await page.reload();
+  await expect(first).toHaveValue("bukhari-4240");
+  await expect(second).toHaveValue("muslim-1759a");
+  await expect(pair.locator("h4 a").last()).toHaveAttribute("href","https://sunnah.com/muslim:1759a");
+  await expect(pair).toContainText("ʿUrwa");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  await pair.getByText("Evidence row").last().click();
+  await expect(page.locator("#fadak-relation-muslim-1759a")).toBeFocused();
+  for (const id of ["bukhari-4240","kafi-80","unknown"]) {
+    await page.goto("/turath/#fadak-pair~bukhari-4240~"+id);
+    await expect(page.getByText("This comparison is unavailable.",{exact:false})).toBeFocused();
+    await expect(pair).toHaveCount(0);
+  }
+  await page.goto("/turath/#archive");
+  await page.getByLabel("Work or locator").fill("1759a");
+  await page.getByText("Compare sources",{exact:true}).click();
+  await expect(first).toHaveValue("muslim-1759a");
+});

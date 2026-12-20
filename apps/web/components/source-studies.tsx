@@ -2,7 +2,7 @@
 
 import { StudyDirectory } from "./study-directory";
 import { Dossier } from "./dossier";
-import { Archive } from "./archive";
+import { Archive, pairHash, SourcePair } from "./archive";
 import { ReadingGuide } from "./study-guide";
 
 import Link from "next/link";
@@ -49,6 +49,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
     if (archive && studies) document.getElementById("archive")?.focus();
     if (study && hash) {
       const target = document.getElementById(hash) ?? document.getElementById(study.id);
+      if (target?.classList.contains("source-pair") && target.contains(document.activeElement)) return;
       if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: "start" }); }
     }
   }, [study, hash, archive, studies]);
@@ -79,12 +80,16 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
             <Link href={`/${mizan ? "turath" : "mizan"}/#${study.id}`}>{mizan ? "Browse these sources in Turath" : "Compare these sources in Mizan"}</Link>
           </div>
           <div className="study-links">
+            {study.guide?.dossier && study.references.length > 1 && (mizan
+              ? <Link href={"/turath/"+pairHash(study)}>Compare two sources</Link>
+              : <a href={pairHash(study)!}>Compare two sources</a>)}
             <a href="#directory">{mizan ? "All questions" : "All accounts"}</a>
             {mizan ? <a href={"#"+study.id+"-matrix"}>View the scale</a> : <a href="#archive">Browse the full archive</a>}
           </div>
           {mizan && <h3>{study.title}</h3>}
           <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>
         </div>
+        {!mizan && <SourcePair study={study} hash={hash}/>}
         <Dossier study={study} mizan={mizan}/>
         <ReadingGuide study={study} mizan={mizan}/>
         <div className="study-columns"><section aria-labelledby={study.id + "-sources"}>

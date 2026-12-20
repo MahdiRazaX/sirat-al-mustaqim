@@ -49,9 +49,61 @@ export function Archive({studies}: {studies:VerseStudy[]}) {
           {uses.length > 1 && <p className="archive-use"><strong>{study.title}</strong><br/>{study.references.find(item => item.id === ref.id)?.note}</p>}
           {assessment && <p>{assessment}</p>}
           <div className="study-links"><a href={"#"+study.id+"-"+ref.id}>{topics.find(t=>t.id===study.id)?.name ?? study.title}</a>
+            {study.guide?.dossier && study.references.length > 1 && <a href={pairHash(study,ref.id)!}>Compare sources</a>}
             <Link href={"/mizan/#"+study.id+"-matrix"}>Compare in Mizan</Link></div>
         </div>)}
       </li>;
     })}</ul>
+  </section>;
+}
+
+export function pairHash(study: VerseStudy, first = study.references[0].id) {
+  const second = study.references.find(ref => ref.id !== first);
+  return second ? "#" + study.id + "-pair~" + first + "~" + second.id : null;
+}
+
+export function SourcePair({study, hash}: {study: VerseStudy; hash: string}) {
+  const prefix = study.id + "-pair~";
+  if (!hash.startsWith(prefix)) return null;
+  const ids = hash.slice(prefix.length).split("~");
+  const refs = ids.map(id => study.references.find(ref => ref.id === id));
+  const dossier = study.guide?.dossier;
+  if (ids.length !== 2 || ids[0] === ids[1] || !refs[0] || !refs[1] || !dossier) {
+    return <p className="notice" id={hash} tabIndex={-1}>This comparison is unavailable. <a href={"#"+study.id+"-sources"}>Check the study’s records</a></p>;
+  }
+  return <section className="source-pair" tabIndex={-1} id={hash} aria-labelledby="pair-heading">
+    <p className="eyebrow">Turath · Draft comparison</p>
+    <h3 id="pair-heading">Compare source records</h3>
+    <p>{dossier.proposition}</p>
+    <div className="reading-pair">
+      {[refs[0], refs[1]].map((ref, i) => {
+        const witness = dossier.witnesses.find(w => w.id === ref.id);
+        return <section key={i}>
+          <label>{i ? "Second source" : "First source"}
+            <select value={ref.id} onChange={event => {
+              const next = [...ids];
+              next[i] = event.target.value;
+              window.location.hash = prefix + next.join("~");
+            }}>
+              {study.references.map(r => <option key={r.id} value={r.id} disabled={ids[1-i] === r.id}>{r.work} · {r.locator}</option>)}
+            </select>
+          </label>
+          <h4><a href={ref.url}>{ref.work}</a></h4>
+          <p>{ref.locator}<br/>{ref.tradition} · {ref.edition}</p>
+          <p>{ref.note ?? ref.question}</p>
+          <p><strong>Attributed assessment</strong> · {witness?.assessment ?? "Not assessed here"}</p>
+          {witness && <p><strong>Relevance</strong> · {witness.reason}</p>}
+          <div className="study-links">
+            <a href={"#"+study.id+"-"+ref.id}>Source record</a>
+            {witness && <Link href={"/mizan/#"+study.id+"-relation-"+ref.id}>Evidence row</Link>}
+          </div>
+        </section>;
+      })}
+    </div>
+    <h4>Source relationships across the study</h4>
+    <p>{dossier.dependence}</p>
+    <p className="muted">These draft notes summarize the linked editions. Assessments follow their cited methods. A missing assessment leaves the question open.</p>
+    <div className="study-links"><a href={"#"+study.id+"-narrative"}>Read the account</a>
+      <Link href={"/mizan/#"+study.id+"-matrix"}>Full Mizan matrix</Link></div>
   </section>;
 }

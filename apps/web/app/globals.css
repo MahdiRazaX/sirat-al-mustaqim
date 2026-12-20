@@ -788,3 +788,8 @@ button.text-link { background: transparent; border: 0; padding: 8px 0; min-heigh
   .home-studies .topic-list li div { column-gap: 16px; }
   .home-studies .topic-list li div a { font-size: 16px; }
 }
+
+.source-pair { margin-block: 28px; padding-block: 24px; border-block: 1px solid var(--border); scroll-margin-top: 16px; overflow-wrap: anywhere; }
+.source-pair .reading-pair section { min-width: 0; border-block-start: 1px solid var(--border); padding-block: 20px; }
+.source-pair label { display: block; font-weight: bold; }
+.source-pair select { display: block; margin-top: 8px; width: 100%; min-height: 44px; background: var(--canvas); color: var(--ink); border: 1px solid var(--border); font: inherit; font-weight: normal; }
