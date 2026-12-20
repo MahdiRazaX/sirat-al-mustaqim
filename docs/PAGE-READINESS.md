@@ -14,6 +14,8 @@ Named human canonical verification, independent review of the comparisons and pe
 
 All sixteen [protected guides](adr/0006-study-guide.md) include comparative arguments, transmission notes and word glosses with selected roots. The sixteen passages have 300 word positions. Standalone recitation marks remain in the verse and are skipped in the word index. For Thaqalayn and Ghadir, 4:59 and 5:67 are related passages. The other Quran verses retain their Arabic and English reading view.
 
+Each source record links to its exact Mizan evidence row. Expand “Where this source is cited” to jump to the comparison and transmission paragraphs that cite the record in that study.
+
 Evidence search runs in the browser over the validated, uncached study preview. A report can have several results when different studies cite it. Search covers linked metadata and original notes. External works are not indexed. Outside the protected preview, the topic directory remains available and the source search reports that it is unavailable.
 
 [Search and dossier design](adr/0007-english-search-and-dossiers.md). The available archive is a selected research collection. Material outside these sixteen studies, broader manuscript coverage and formal classifications remain outstanding.

@@ -167,6 +167,8 @@ test("all sixteen topics connect each passage, comparison and source record", as
     await expect(page.locator(".reading-guide section")).toHaveCount(study.id === "imamate" ? 4 : 5);
     for (const reference of study.references) {
       const record = page.locator("#" + study.id + "-" + reference.id);
+      await expect(record.locator("details a").first()).toBeAttached();
+      await expect(record.getByText("View this source in the evidence matrix")).toHaveAttribute("href", "/mizan/#"+study.id+"-relation-"+reference.id);
       await expect(record).toContainText(reference.note);
       await expect(record.locator("h4 a")).toHaveAttribute("href", reference.url);
     }
@@ -280,8 +282,17 @@ test("all matrices and the deduplicated archive link back to the same witnesses"
     }
     expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   }
-  await page.locator(".matrix li a").last().click();
+  await page.goto("/mizan/#occultation-matrix");
+  await page.locator("#occultation-relation-kafi-80").getByText("Inspect record").click();
   await expect(page.locator(".report-list li:focus")).toContainText("Attributed assessment");
+  const record = page.locator(".report-list li:focus");
+  await record.getByText("View this source in the evidence matrix").click();
+  await expect(page.locator(".matrix li:focus")).toContainText("Inspect record");
+  await page.locator(".matrix li:focus").getByText("Inspect record").click();
+  const details = page.locator(".report-list li:focus details");
+  await details.locator("summary").click();
+  await page.locator('.report-list details[open] a[href*="-transmission-"]').first().click();
+  await expect(page.locator(".reading-guide section:focus")).toBeVisible();
   await page.getByText("Browse the full archive").click();
   await expect(page.locator(".archive li")).toHaveCount(76);
   await page.getByLabel("Work or locator").fill("Muslim 2408a");

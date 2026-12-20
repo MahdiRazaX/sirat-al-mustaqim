@@ -10,6 +10,7 @@ import { useEffect, useState, useSyncExternalStore } from "react";
 import { readerURL } from "../lib/quran-reference";
 import { readStudies, type VerseStudy } from "../lib/verse-study";
 
+import { readingId } from "../lib/evidence-search";
 import { topics } from "../lib/topics";
 
 function subscribe(callback: () => void) {
@@ -93,6 +94,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
             <h4><a href={ref.url}>{ref.work}</a></h4>
             <p className="report-locator">{ref.locator}</p>
             <p>{ref.note ?? ref.question}</p>
+            <CitationLinks study={study} source={ref.id} mizan={mizan}/>
             {mizan ? <Link className="text-link" href={`/turath/#${study.id}-${ref.id}`}>View archive record</Link>
               : <>
                 <p><strong>Attributed assessment</strong> · {study.guide?.dossier?.witnesses.find(w => w.id === ref.id)?.assessment ?? "Not assessed here"}</p>
@@ -115,4 +117,29 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
         </nav>
       </article>}
   </div>;
+}
+
+function CitationLinks({study, source, mizan}: {study: VerseStudy; source: string; mizan: boolean}) {
+  const guide = study.guide;
+  if (!guide) return null;
+  const row = "#" + study.id + "-relation-" + source;
+  const label = "View this source in the evidence matrix";
+  const citations = [true, false].flatMap(comparison =>
+    (comparison ? guide.compare : guide.transmission).flatMap((entry, i) => {
+      if (!entry.sources.includes(source)) return [];
+      const hash = "#" + readingId(study.id, comparison, i);
+      const title = (comparison ? "Mizan" : "Turath") + " · " + entry.heading;
+      return [<p key={hash}>{comparison === mizan
+        ? <a href={hash}>{title}</a>
+        : <Link href={(comparison ? "/mizan/" : "/turath/") + hash}>{title}</Link>}</p>];
+    }));
+  return <>
+    {guide.dossier?.witnesses.some(w => w.id === source) && <p>{mizan
+      ? <a className="text-link" href={row}>{label}</a>
+      : <Link className="text-link" href={"/mizan/" + row}>{label}</Link>}</p>}
+    {citations.length > 0 && <details>
+      <summary>Where this source is cited</summary>
+      {citations}
+    </details>}
+  </>;
 }

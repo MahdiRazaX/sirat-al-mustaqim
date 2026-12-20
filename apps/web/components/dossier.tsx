@@ -68,7 +68,7 @@ export function Dossier({study, mizan}: {study: VerseStudy; mizan: boolean}) {
       <p><strong>Chronology</strong> · {d.chronology}</p>
       <ul>{d.witnesses.map(w => {
         const ref = study.references.find(r => r.id === w.id)!;
-        return <li key={w.id}>
+        return <li key={w.id} id={study.id+"-relation-"+w.id} tabIndex={-1}>
           <div><a href={"#"+study.id+"-"+w.id}>{ref.work}</a><p>{ref.locator}</p></div>
           <div><strong>{({supports:"Supports", challenges:"Challenges", context:"Contextual", mentions:"Mentions"})[w.relation]}</strong>
             <p>{w.reason}</p></div>
