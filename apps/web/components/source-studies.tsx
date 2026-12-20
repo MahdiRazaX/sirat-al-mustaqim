@@ -49,7 +49,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
     if (archive && studies) document.getElementById("archive")?.focus();
     if (study && hash) {
       const target = document.getElementById(hash) ?? document.getElementById(study.id);
-      if (target?.classList.contains("source-pair") && target.contains(document.activeElement)) return;
+      if (target?.matches(".source-pair, .matrix") && target.contains(document.activeElement)) return;
       if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: "start" }); }
     }
   }, [study, hash, archive, studies]);
@@ -90,7 +90,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
           <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>
         </div>
         {!mizan && <SourcePair study={study} hash={hash}/>}
-        <Dossier study={study} mizan={mizan}/>
+        <Dossier study={study} mizan={mizan} studies={studies} hash={hash}/>
         <ReadingGuide study={study} mizan={mizan}/>
         <div className="study-columns"><section aria-labelledby={study.id + "-sources"}>
           <h3 tabIndex={-1} id={study.id + "-sources"}>{mizan ? "Readings by source" : "Source records"} <span className="source-count">({study.references.length})</span></h3>

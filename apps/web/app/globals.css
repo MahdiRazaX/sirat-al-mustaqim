@@ -793,3 +793,9 @@ button.text-link { background: transparent; border: 0; padding: 8px 0; min-heigh
 .source-pair .reading-pair section { min-width: 0; border-block-start: 1px solid var(--border); padding-block: 20px; }
 .source-pair label { display: block; font-weight: bold; }
 .source-pair select { display: block; margin-top: 8px; width: 100%; min-height: 44px; background: var(--canvas); color: var(--ink); border: 1px solid var(--border); font: inherit; font-weight: normal; }
+
+.matrix-filter { display: block; max-width: 68ch; font-weight: bold; }
+.matrix-filter select { display: block; width: 100%; min-height: 44px; margin-block: 8px 16px; padding-inline: 8px; background: var(--canvas); border: 1px solid var(--border); color: var(--ink); font: inherit; font-weight: normal; }
+.matrix-excerpt { max-width: 68ch; margin-block: 18px; border-inline-start: 2px solid var(--link); padding-inline-start: 16px; }
+.matrix-excerpt h4 { margin: 0; }
+.matrix li > div { overflow-wrap: anywhere; }

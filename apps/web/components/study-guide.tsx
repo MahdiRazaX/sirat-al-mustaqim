@@ -20,7 +20,11 @@ export function ReadingGuide({ study, mizan }: { study: VerseStudy; mizan: boole
         <h4>{entry.heading}</h4>
         <p>{entry.body}</p>
         <div className="study-links">{entry.sources.map(id =>
-          <a href={"#" + study.id + "-" + id} key={id}>{study.references.find(ref => ref.id === id)?.work}</a>)}</div>
+          <a href={"#" + study.id + "-" + id} key={id}>{study.references.find(ref => ref.id === id)?.work}</a>)}
+          {guide.dossier && (mizan
+            ? <a href={"#"+study.id+"-evidence~"+readingId(study.id,true,i)}>View cited evidence</a>
+            : <Link href={"/mizan/#"+study.id+"-evidence~"+readingId(study.id,false,i)}>View cited evidence</Link>)}
+        </div>
       </section>)}</div>
   </section>;
 }

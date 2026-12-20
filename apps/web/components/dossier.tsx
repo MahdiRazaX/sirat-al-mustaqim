@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { readingId } from "../lib/evidence-search";
+import { topics } from "../lib/topics";
 import { comparisonRules, coverageRules, scaleState } from "../lib/mizan";
 import type { VerseStudy } from "../lib/verse-study";
 
@@ -33,7 +35,7 @@ export function ClassificationKey({mizan}: {mizan: boolean}) {
   </details>;
 }
 
-export function Dossier({study, mizan}: {study: VerseStudy; mizan: boolean}) {
+export function Dossier({study, mizan, studies, hash}: {study: VerseStudy; mizan: boolean; studies: VerseStudy[]; hash: string}) {
   const d = study.guide?.dossier;
   if (!d) return null;
   if (!mizan) return <section className="archive-context" id={study.id+"-account"} tabIndex={-1}>
@@ -50,6 +52,14 @@ export function Dossier({study, mizan}: {study: VerseStudy; mizan: boolean}) {
     </details>
     <ClassificationKey mizan={false}/>
   </section>;
+  const matrixId = study.id + "-evidence";
+  const sections = [true, false].flatMap(comparison =>
+    (comparison ? study.guide!.compare : study.guide!.transmission).map((entry, i) => ({
+      entry, comparison, id: readingId(study.id, comparison, i)
+    })));
+  const scoped = hash.startsWith(matrixId+"~");
+  const selected = sections.find(item => hash === matrixId+"~"+item.id);
+  const rows = scoped ? d.witnesses.filter(w => selected?.entry.sources.includes(w.id)) : d.witnesses;
   return <section className="assessment" id={study.id+"-matrix"} tabIndex={-1}>
     <div className="assessment-head">
       <div><p className="eyebrow">Proposition under review</p><h3>{d.proposition}</h3>
@@ -61,15 +71,40 @@ export function Dossier({study, mizan}: {study: VerseStudy; mizan: boolean}) {
       <Link href={"/turath/#"+study.id+"-account"}>Transmission and dates</Link></div>
     <div className="objections"><div><h4>Objection</h4><p>{d.objection}</p></div>
       <div><h4>What would clarify it?</h4><p>{d.test}</p></div></div>
-    <section className="matrix" id={study.id+"-evidence"} tabIndex={-1}>
+    <section className="matrix" id={scoped ? hash : matrixId} tabIndex={-1}>
       <h3>Evidence matrix</h3>
-      <p>Each relation concerns the proposition above. Shared witnesses count as related evidence.</p>
+      <label className="matrix-filter">Sources cited in
+        <select value={selected?.id ?? ""} onChange={event => {
+          const id = event.target.value;
+          window.location.hash = matrixId + (id ? "~"+id : "");
+        }}>
+          <option value="">Entire study</option>
+          {[true, false].map(comparison => <optgroup key={String(comparison)} label={comparison ? "Mizan · Arguments" : "Turath · Transmission"}>
+            {sections.filter(item => item.comparison === comparison).map(item =>
+              <option key={item.id} value={item.id}>{item.entry.heading}</option>)}
+          </optgroup>)}
+        </select>
+      </label>
+      {selected && <div className="matrix-excerpt">
+        <h4>{selected.entry.heading}</h4>
+        <p>{selected.entry.body}</p>
+        {selected.comparison ? <a href={"#"+selected.id}>Read in Mizan</a>
+          : <Link href={"/turath/#"+selected.id}>Read in Turath</Link>}
+      </div>}
+      <p role="status">{scoped && !selected ? "This passage is unavailable." :
+        rows.length+" of "+d.witnesses.length+" sources shown."} {scoped && <a href={"#"+matrixId}>Show all sources</a>}</p>
+      <p>Evidence labels refer to the full proposition. A citation alone does not establish agreement or independent testimony.</p>
       <p><strong>Independence</strong> · {d.dependence}</p>
       <p><strong>Chronology</strong> · {d.chronology}</p>
-      <ul>{d.witnesses.map(w => {
+      <ul>{rows.map(w => {
         const ref = study.references.find(r => r.id === w.id)!;
         return <li key={w.id} id={study.id+"-relation-"+w.id} tabIndex={-1}>
-          <div><a href={"#"+study.id+"-"+w.id}>{ref.work}</a><p>{ref.locator}</p></div>
+          <div><a href={"#"+study.id+"-"+w.id}>{ref.work}</a><p>{ref.locator}</p>
+            <p>{ref.tradition} · {ref.edition}</p>
+            {studies.filter(other => other.id !== study.id && other.guide?.dossier &&
+              other.references.some(r => r.id === ref.id && r.url === ref.url)).map(other =>
+              <p key={other.id}><a href={"#"+other.id+"-relation-"+ref.id}>Also cited in {topics.find(t => t.id === other.id)?.name ?? other.title}</a></p>)}
+          </div>
           <div><strong>{({supports:"Supports", challenges:"Challenges", context:"Contextual", mentions:"Mentions"})[w.relation]}</strong>
             <p>{w.reason}</p></div>
           <Link href={"/turath/#"+study.id+"-"+w.id}>Inspect record</Link>

@@ -32,7 +32,7 @@ The public source repository does not include a prebuilt export. Build it before
 ## Explore the preview
 
 - **Quran** opens a numbered reference, Ayat al-Kursi by name, or an exact pasted Arabic verse. Search all 6,236 English verses by words or phrase, with optional surah and linked-study filters. Read Tanzil Uthmani v1.1 with Talal Itani’s ClearQuran Allah Edition, hide English, or copy the original Arabic.
-- **Mizan** presents sixteen evidence matrices with pending scales, objections, shared chains, source links and reading guides.
+- **Mizan** lets readers filter each matrix by argument or transmission note. It presents sixteen evidence matrices with pending scales, objections, shared chains, source links and reading guides.
 - **Turath** provides 79 study references to 76 distinct digital records. Browse the catalogue by collection, tradition and attributed assessment. Compare two records from one study and share a link to that pair. Full report and tafsir texts stay with their respective editions.
 - The directory accepts numeric verse references and English or Arabic topic names. The older article and library links lead into the new reader.
 - The app omits sign-in, the editorial workspace, AI answers and demonstration screens. Earlier development components and database tests remain in the repository. Scholarly publication stays disabled.
@@ -82,8 +82,8 @@ Legacy handoff packaging commands depend on excluded original reference files an
 ## Current links
 
 - [Public contribution repository](https://github.com/MahdiRazaX/sirat-al-mustaqim)
-- [Quran 2:255 in Arabic and English](https://sirat-al-mustaqim-icwdu4eps-mahdi-7611s-projects.vercel.app/quran/?surah=2&ayah=255) · [Mizan](https://sirat-al-mustaqim-icwdu4eps-mahdi-7611s-projects.vercel.app/mizan/) · [Turath](https://sirat-al-mustaqim-icwdu4eps-mahdi-7611s-projects.vercel.app/turath/)
-- [English verse search](https://sirat-al-mustaqim-icwdu4eps-mahdi-7611s-projects.vercel.app/search/?q=slumber) · [Mizan evidence matrix](https://sirat-al-mustaqim-icwdu4eps-mahdi-7611s-projects.vercel.app/mizan/#wilayah-matrix) · [Turath source catalogue](https://sirat-al-mustaqim-icwdu4eps-mahdi-7611s-projects.vercel.app/turath/#archive)
+- [Quran 2:255 in Arabic and English](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/quran/?surah=2&ayah=255) · [Mizan](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/mizan/) · [Turath](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/turath/)
+- [English verse search](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/search/?q=slumber) · [Mizan evidence matrix](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/mizan/#wilayah-matrix) · [Turath source catalogue](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/turath/#archive)
 - [Page readiness](docs/PAGE-READINESS.md) and [execution plan](docs/EXECUTION-PLAN.md)
 
 The free Neon database is connected to Development and Preview. The reading edition is deployed manually using the source-only Vercel preparation script.

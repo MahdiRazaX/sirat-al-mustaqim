@@ -382,3 +382,54 @@ test("Turath compares distinct witnesses within a study and shares the exact pai
   await page.getByText("Compare sources",{exact:true}).click();
   await expect(first).toHaveValue("muslim-1759a");
 });
+
+test("Mizan traces a Turath passage to its evidence and the same report in another study", async ({page}) => {
+  await page.setViewportSize({width:320,height:825});
+  await page.goto("/turath/#thaqalayn-transmission-1");
+  await page.locator("#thaqalayn-transmission-1").getByText("View cited evidence").click();
+  const matrix = page.locator(".matrix");
+  await expect(matrix).toBeFocused();
+  await expect(matrix.locator("li")).toHaveCount(1);
+  await expect(matrix.locator("li")).toHaveAttribute("id","thaqalayn-relation-muslim-2408a");
+  await expect(matrix.locator(".matrix-excerpt")).toContainText("A recollection at Khumm");
+  await matrix.getByText(/Also cited in/).click();
+  await expect(page.locator("#ghadir-khumm-relation-muslim-2408a")).toBeFocused();
+  await page.goBack();
+  await expect(matrix.locator("li")).toHaveCount(1);
+  const select = matrix.getByLabel("Sources cited in");
+  await select.selectOption("thaqalayn-comparison-2");
+  await expect(matrix.locator("li")).toHaveCount(2);
+  await page.reload();
+  await expect(select).toHaveValue("thaqalayn-comparison-2");
+  await expect(page.locator(".balance figcaption")).toHaveText("Pending scholarly review");
+  await expect(matrix.locator("li")).toHaveCount(2);
+  await matrix.getByText("Show all sources").click();
+  await expect(matrix.locator("li")).toHaveCount(5);
+  await page.goto("/mizan/#thaqalayn-evidence~fadak-comparison-1");
+  await expect(matrix.getByRole("status")).toContainText("unavailable");
+  await expect(matrix.locator("li")).toHaveCount(0);
+});
+
+test("every argument and transmission matrix matches the passage citations exactly", async ({page}) => {
+  test.setTimeout(90000);
+  await page.setViewportSize({width:320,height:825});
+  const response = page.waitForResponse(r => r.url().endsWith("/api/research/source-preview/"));
+  await page.goto("/mizan/");
+  const data = await (await response).json();
+  expect(data.studies).toHaveLength(16);
+  for (const study of data.studies) {
+    for (const kind of ["compare","transmission"]) {
+      expect(study.guide[kind].length).toBeGreaterThan(0);
+      for (const [index, entry] of study.guide[kind].entries()) {
+        const key = study.id+"-"+(kind === "compare" ? "comparison" : kind)+"-"+(index+1);
+        const hash = study.id+"-evidence~"+key;
+        await page.evaluate(h => { location.hash=h; },hash);
+        await expect(page.locator(".matrix")).toHaveAttribute("id",hash);
+        const expected = [...new Set<string>(entry.sources.map((id: string) => study.id+"-relation-"+id))].sort();
+        expect(await page.locator(".matrix li").evaluateAll(rows => rows.map(row => row.id).sort())).toEqual(expected);
+        await expect(page.locator(".matrix-excerpt h4")).toHaveText(entry.heading);
+        expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+      }
+    }
+  }
+});
