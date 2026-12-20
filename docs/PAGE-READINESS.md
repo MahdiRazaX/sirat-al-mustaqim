@@ -3,7 +3,7 @@
 | Area | Available |
 | --- | --- |
 | Home and search | Sixteen topic links, Arabic and English aliases, direct verse entry, exact pasted Arabic lookup and direct links to matching source records and guide sections |
-| Quran | 114 surahs, 6,236 Arabic and English pairs, whole-translation word and phrase search, chapter and linked-study filters, attribution and copy |
+| Quran | 114 surahs, 6,236 Arabic and English pairs, whole-translation word and phrase search, chapter, study and manuscript filters, attribution and copy |
 | Mizan | Sixteen draft propositions, pending scales, source matrices, counterarguments, dependency notes and review limitations |
 | Turath | 80 records including 76 source locators used by 79 study citations and four independent readings, with a searchable catalogue, eight overlapping collections, assessment filters and links between studies |
 | About, methodology, licenses | Scope, review status and attribution |
@@ -13,6 +13,8 @@ The app has no account, submission, AI answer or publication interface. The depl
 Named human canonical verification, independent review of the comparisons and permissions for any future reproduction of linked commentary or hadith texts remain outstanding. The approved research collection is empty.
 
 Both Mizan and Turath let readers open the study verse and cited context passages in place. Each selection fetches the verse again, checks the study link and shows the source attribution. Closing the panel removes the text.
+
+The [manuscript filter](adr/0010-manuscript-passages.md) covers 63 verse positions. Five also have a study link, giving 87 distinct verses linked to at least one study or manuscript record.
 
 English search and the reader offer [context links](adr/0008-context-passages.md) alongside primary studies. The linked-study filter currently covers 29 distinct verses across 16 studies.
 

@@ -1,19 +1,20 @@
-import { ContextLinks } from "./study-guide";
+import { ContextLinks, ManuscriptLinks } from "./study-guide";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { readerURL } from "../lib/quran-reference";
 import { topics } from "../lib/topics";
 
-interface Match { contexts: unknown; surah: number; ayah: number; text: string; studies: string[] | null }
+interface Match { witnesses:unknown; contexts: unknown; surah: number; ayah: number; text: string; studies: string[] | null }
 interface Results {
-  total: number; linked: number; verses: Match[];
+  total: number; manuscripts:number; linked: number; verses: Match[];
   credit: string; sourceUrl: string; license: string; licenseUrl: string;
 }
 function valid(data: Results & {status: string; sha256: string}) {
   return data.status === "staged" && data.sha256 === "138b00041d6013f2dd96e84038529044da53748e8c534942af37edd2a4ca3eb5"
     && data.sourceUrl === "https://clearquran.com/" && data.licenseUrl === "https://creativecommons.org/licenses/by-nd/4.0/"
     && data.credit === "Translation by Talal Itani, ClearQuran.com" && data.license === "CC BY-ND 4.0"
+    && Number.isInteger(data.manuscripts) && data.manuscripts >= 0 && data.manuscripts <= data.total
     && Number.isInteger(data.total) && Number.isInteger(data.linked) && data.linked >= 0 && data.linked <= data.total
     && Array.isArray(data.verses) && data.verses.length <= 10 && data.verses.every(v =>
       Number.isInteger(v.surah) && v.surah > 0 && v.surah <= 114 && Number.isInteger(v.ayah) && v.ayah > 0
@@ -34,6 +35,7 @@ export function EnglishResults({ params }: {params: string}) {
   const router = useRouter();
   const options = new URLSearchParams(params);
   const page = Number(options.get("page") || 1);
+  const manuscripts = options.get("scope") === "manuscripts";
   const linked = options.get("scope") === "linked";
   function url(field: string, value: string) {
     const next = new URLSearchParams(params);
@@ -56,7 +58,7 @@ export function EnglishResults({ params }: {params: string}) {
     return () => controller.abort();
   }, [attempt, params]);
 
-  const count = results ? (linked ? results.linked : results.total) : 0;
+  const count = results ? (linked ? results.linked : manuscripts ? results.manuscripts : results.total) : 0;
   const pages = Math.ceil(count / 10);
   return <section id="english" className="english-results" aria-labelledby="english-title" tabIndex={-1}>
     <h2 id="english-title">Quran in English</h2>
@@ -72,9 +74,11 @@ export function EnglishResults({ params }: {params: string}) {
     {failed ? <p role="alert">English search is unavailable. <button className="text-link" onClick={() => { setFailed(false); retry(n => n+1); }}>Try again</button></p>
       : !results ? <p role="status">Searching the English translation…</p> : <>
         <nav className="study-links" aria-label="Filter verse results">
-          <Link href={url("scope","")} aria-current={!linked ? "true" : undefined}>All matches ({results.total})</Link>
+          <Link href={url("scope","")} aria-current={!linked && !manuscripts ? "true" : undefined}>All matches ({results.total})</Link>
           <Link href={url("scope","linked")} aria-current={linked ? "true" : undefined}>With studies ({results.linked})</Link>
+          <Link href={url("scope","manuscripts")} aria-current={manuscripts ? "true" : undefined}>With manuscripts ({results.manuscripts})</Link>
         </nav>
+        {manuscripts && <p>These English matches fall within passages listed in the Turath manuscript catalogue. The translation follows the reader edition. Individual manuscript readings have not been compared.</p>}
         {results.verses.length ? <>
           <p className="muted"><a href={results.sourceUrl}>{results.credit}</a> · <a href={results.licenseUrl}>{results.license}</a></p>
           <ol start={10*(page-1)+1}>{results.verses.map(v => <li key={v.surah+":"+v.ayah}>
@@ -88,8 +92,9 @@ export function EnglishResults({ params }: {params: string}) {
               </div>;
             })}
             <ContextLinks contexts={v.contexts} surah={v.surah} ayah={v.ayah}/>
+            <ManuscriptLinks witnesses={v.witnesses} surah={v.surah} ayah={v.ayah}/>
           </li>)}</ol>
-        </> : <p role="status">{page > 1 ? "No results on this page." : linked ? "No matching verse has a linked study yet." : "No verses matched these words in this edition."}</p>}
+        </> : <p role="status">{page > 1 ? "No results on this page." : manuscripts ? "No matching verse has a manuscript record in Turath yet." : linked ? "No matching verse has a linked study yet." : "No verses matched these words in this edition."}</p>}
         {(pages > 1 || page > 1) && <nav className="study-links" aria-label="Verse pages">
           {page > 1 && <Link href={url("page","")}>First page</Link>}
           {page > 2 && <Link href={url("page",String(page-1))}>Previous</Link>}

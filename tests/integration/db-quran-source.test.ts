@@ -175,9 +175,38 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
       const search = async (q: string, phrase = false, linked = false, page = 1, surah: number | null = null) =>
         (await app!.query('SELECT sirat_sources.search_english($1,$2,$3,$4,$5) AS data', [q, phrase, linked, page, surah])).rows[0].data;
       for (const role of ['sirat_public_reader', 'sirat_ai', 'sirat_app']) {
+        for (const signature of ["sirat_sources.manuscript_passages()", "sirat_sources.search_english(text,boolean,boolean,integer,integer,boolean)"]) {
+          assert.equal((await admin!.query("SELECT has_function_privilege($1,$2::text,'EXECUTE') AS allowed", [role,signature])).rows[0].allowed,false);
+        }
         assert.equal((await admin!.query("SELECT has_function_privilege($1,'sirat_sources.study_context(text)','EXECUTE') AS allowed", [role])).rows[0].allowed, false);
         assert.equal((await admin!.query("SELECT has_function_privilege($1,'sirat_sources.search_english(text,boolean,boolean,integer,integer)','EXECUTE') AS allowed", [role])).rows[0].allowed, false);
       }
+      await admin!.query("BEGIN");
+      try {
+        await admin!.query(`INSERT INTO sirat_sources.heritage_accounts
+          (id,collection,title,edition,locator,source_url,checked_on,narrative,limits,visible_in_preview)
+          VALUES ('mingana-1572a','Manuscripts and textual transmission','Synthetic fixture','Test','Test',
+          'https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/faqs',
+          CURRENT_DATE,'Synthetic fixture','Test',true)`);
+        const passages=await admin!.query("SELECT surah,ayah FROM sirat_sources.manuscript_passages() ORDER BY surah,ayah");
+        const expected = [[18,17,31],[19,91,98],[20,1,40]].flatMap(([surah,start,end]) =>
+          Array.from({length:end-start+1},(_,i)=>({surah,ayah:start+i})));
+        assert.deepEqual(passages.rows,expected);
+        const manuscriptSearch = async (page:number) => (await admin!.query(
+          "SELECT sirat_sources.search_english('the',false,false,$1,NULL,true) AS data",[page])).rows[0].data;
+        const hits = source.verses.filter((v:{surah:number;ayah:number;text:string}) =>
+          /\bthe\b/i.test(v.text) && expected.some(e=>e.surah===v.surah && e.ayah===v.ayah));
+        assert.ok(hits.length>10);
+        for(let page=1;page<=Math.ceil(hits.length/10);page++) {
+          const selection=await manuscriptSearch(page);
+          assert.equal(selection.manuscripts,hits.length);
+          assert.deepEqual(selection.verses.map(({surah,ayah,text}:{surah:number;ayah:number;text:string})=>({surah,ayah,text})),hits.slice((page-1)*10,page*10));
+        }
+        await admin!.query("UPDATE sirat_sources.heritage_accounts SET visible_in_preview=false WHERE id='mingana-1572a'");
+        assert.equal((await manuscriptSearch(1)).manuscripts,0);
+        assert.deepEqual((await manuscriptSearch(1)).verses,[]);
+      } finally { await admin!.query("ROLLBACK"); }
+      await assert.rejects(app!.query("SELECT sirat_sources.search_english('the',false,true,1,NULL,true)"),state('22023'));
       const matches = source.verses.filter((v: {text: string}) => /\bmercy\b/i.test(v.text));
       const results = await search('MERCY');
       assert.equal(results.total, matches.length);

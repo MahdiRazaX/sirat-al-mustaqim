@@ -69,13 +69,13 @@ export async function handleReadingRequest(request: Request, path: readonly stri
         if ([...query.keys()].some(k => !["q", "page", "surah", "mode", "scope"].includes(k) || query.getAll(k).length !== 1)
           || !/[a-z0-9]/iu.test(terms) || terms.length > 200 || !/^[1-9]\d{0,2}$/u.test(page) || Number(page) > 624
           || (chapter !== null && (!/^[1-9]\d{0,2}$/u.test(chapter) || Number(chapter) > 114))
-          || !["words", "phrase"].includes(mode) || !["all", "linked"].includes(scope)) {
+          || !["words", "phrase"].includes(mode) || !["all", "linked", "manuscripts"].includes(scope)) {
           throw new ApiError(400, "INVALID_SEARCH", "Enter English words and select a valid chapter or page.");
         }
         const client = await acquireDatabase();
         try {
-          const { rows } = await client.query("SELECT sirat_sources.search_english($1,$2,$3,$4,$5) AS result",
-            [terms, mode === "phrase", scope === "linked", Number(page), chapter === null ? null : Number(chapter)]);
+          const { rows } = await client.query("SELECT sirat_sources.search_english($1,$2,$3,$4,$5,$6) AS result",
+            [terms, mode === "phrase", scope === "linked", Number(page), chapter === null ? null : Number(chapter), scope === "manuscripts"]);
           if (!rows[0].result) throw unavailable();
           return jsonResponse({ status: "staged", ...rows[0].result });
         } finally { client.release(); }
@@ -111,6 +111,8 @@ export async function handleReadingRequest(request: Request, path: readonly stri
           WITH arabic AS MATERIALIZED (SELECT sirat_sources.quran_source_preview($1,$2) AS data)
           SELECT data || jsonb_build_object('english',
             sirat_sources.quran_english_preview(data->'source'->>'importId', $1, $2),
+            'witnesses', (SELECT jsonb_agg(to_jsonb(m) ORDER BY m.ayah,m.id)
+              FROM sirat_sources.manuscript_passages() m WHERE m.surah=$1 AND ($2 IS NULL OR m.ayah=$2)),
             'contexts', (SELECT jsonb_agg(to_jsonb(c) ORDER BY c.ayah,c.study)
               FROM sirat_sources.study_context(data->'source'->>'importId') c
               WHERE c.surah=$1 AND ($2 IS NULL OR c.ayah=$2)),

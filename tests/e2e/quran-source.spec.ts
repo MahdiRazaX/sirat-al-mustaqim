@@ -512,3 +512,29 @@ test("Turath offers independent heritage accounts through collections, search an
   await page.goto("/turath/#heritage-unlisted");
   await expect(page.getByText(/Record unavailable/)).toBeFocused();
 });
+
+test("English manuscript filter and reader use the same bounded Turath catalogue ranges", async ({page}) => {
+  test.setTimeout(60000);
+  await page.setViewportSize({width:320,height:825});
+  await page.goto("/search/?q=the");
+  const english=page.locator("#english");
+  await english.getByText(/With manuscripts/).click();
+  await expect(page).toHaveURL(/scope=manuscripts/);
+  await expect(english.locator(".manuscript-links")).toHaveCount(10);
+  await english.getByText("Next page").click();
+  await expect(english).toContainText("Page 2 of");
+  await english.locator(".manuscript-links a").first().click();
+  await expect(page.locator("#heritage-mingana-1572a")).toBeFocused();
+  await page.getByText("Quran 20:1").click();
+  await expect(page.locator(".manuscript-links a")).toHaveAttribute("href","/turath/#heritage-mingana-1572a");
+  for (const [chapter,start,end] of [[18,17,31],[19,91,98],[20,1,40]]) {
+    await page.goto("/quran/?surah="+chapter);
+    const links=page.locator(".quran-source-verse:has(.manuscript-links)");
+    await expect(links).toHaveCount(end-start+1);
+    expect(await links.evaluateAll(items=>items.map(el=>el.id))).toEqual(
+      Array.from({length:end-start+1},(_,i)=>"verse-"+chapter+"-"+(i+start)));
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  }
+  await page.goto("/search/?q=slumber&scope=manuscripts");
+  await expect(english).toContainText("No matching verse has a manuscript record");
+});

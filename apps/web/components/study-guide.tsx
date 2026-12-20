@@ -73,3 +73,15 @@ export function PassageLinks({study, target}: {study:VerseStudy; target:string})
   return citations.length ? <div className="study-links passage-links">{citations.map(c =>
     <Link key={c.surah+":"+c.ayah} href={readerURL(c.surah,c.ayah)}>Quran {c.surah}:{c.ayah}</Link>)}</div> : null;
 }
+
+export function ManuscriptLinks({witnesses,surah,ayah}: {witnesses:unknown; surah:number; ayah:number}) {
+  if (!Array.isArray(witnesses)) return null;
+  return witnesses.map(w => {
+    if (w?.surah !== surah || w.ayah !== ayah || typeof w.id !== "string" || !/^[a-z0-9-]+$/.test(w.id)
+      || typeof w.title !== "string" || !Number.isInteger(w.first_ayah) || !Number.isInteger(w.last_ayah)
+      || w.first_ayah < 1 || w.first_ayah > ayah || w.last_ayah < ayah || w.last_ayah > 286) return null;
+    return <div className="study-links manuscript-links" key={w.id}>
+      <Link href={"/turath/#heritage-"+w.id}>Turath manuscript · {w.title} ({surah}:{w.first_ayah}–{w.last_ayah})</Link>
+    </div>;
+  });
+}
