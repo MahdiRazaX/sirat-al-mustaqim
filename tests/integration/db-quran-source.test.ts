@@ -155,6 +155,7 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
       const search = async (q: string, phrase = false, linked = false, page = 1, surah: number | null = null) =>
         (await app!.query('SELECT sirat_sources.search_english($1,$2,$3,$4,$5) AS data', [q, phrase, linked, page, surah])).rows[0].data;
       for (const role of ['sirat_public_reader', 'sirat_ai', 'sirat_app']) {
+        assert.equal((await admin!.query("SELECT has_function_privilege($1,'sirat_sources.study_context(text)','EXECUTE') AS allowed", [role])).rows[0].allowed, false);
         assert.equal((await admin!.query("SELECT has_function_privilege($1,'sirat_sources.search_english(text,boolean,boolean,integer,integer)','EXECUTE') AS allowed", [role])).rows[0].allowed, false);
       }
       const matches = source.verses.filter((v: {text: string}) => /\bmercy\b/i.test(v.text));
@@ -172,6 +173,18 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
       await assert.rejects(search('%%%'), state('22023'));
       await assert.rejects(search('test', false, false, 0), state('22023'));
       await admin!.query('BEGIN');
+      // Transaction-only locator fixture, never committed to the preview.
+      await admin!.query(`UPDATE sirat_sources.verse_studies
+        SET reading_guide='{"compare":[{},{},{"body":"Fixture 20:30–32"}]}'::jsonb WHERE id='manzilah'`);
+      const contextSearch = async () => (await admin!.query("SELECT sirat_sources.search_english('aaron',false,true,1,20) AS data")).rows[0].data;
+      const linked = await contextSearch();
+      assert.equal(linked.linked, 1);
+      assert.equal(linked.verses[0].studies, null);
+      assert.deepEqual(linked.verses[0].contexts, [{study:"manzilah",surah:20,ayah:30,target:"comparison-3"}]);
+      await admin!.query("UPDATE sirat_sources.verse_studies SET visible_in_preview=false WHERE id='manzilah'");
+      assert.equal((await contextSearch()).linked, 0);
+      await admin!.query("UPDATE sirat_sources.verse_studies SET visible_in_preview=true, reading_guide='{}' WHERE id='manzilah'");
+      assert.equal((await contextSearch()).linked, 0);
       await admin!.query("UPDATE sirat_sources.verse_studies SET visible_in_preview=false WHERE id='straight-path'");
       assert.equal((await admin!.query("SELECT sirat_sources.search_english('straight path',true,true,1,1) AS data")).rows[0].data.linked, 0);
       await admin!.query('ROLLBACK');

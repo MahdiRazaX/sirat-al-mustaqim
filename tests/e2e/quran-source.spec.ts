@@ -433,3 +433,22 @@ test("every argument and transmission matrix matches the passage citations exact
     }
   }
 });
+
+test("English search and reader distinguish context citations from the study verse", async ({page}) => {
+  await page.setViewportSize({width:320,height:825});
+  await page.goto("/search/?q=aaron&scope=linked&surah=20");
+  const context = page.locator("#english .context-links");
+  await expect(context).toContainText("Manzilah");
+  await context.getByText(/Mizan/).click();
+  await expect(page.locator("#manzilah-comparison-3")).toBeFocused();
+  await page.goto("/quran/?surah=20&ayah=30");
+  await expect(page.locator(".context-links")).toHaveCount(1);
+  await expect(page.locator(".word-notes")).toHaveCount(0);
+  await page.locator(".context-links").getByText(/Turath/).click();
+  await expect(page.locator("#manzilah-sources")).toBeFocused();
+  await page.goto("/quran/?surah=5&ayah=55");
+  await expect(page.locator(".verse-links")).toContainText("Wilayah");
+  await expect(page.locator(".context-links")).toContainText("Ghadir");
+  await expect(page.locator(".word-notes")).toHaveCount(1);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+});

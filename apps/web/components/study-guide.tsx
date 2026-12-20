@@ -1,3 +1,4 @@
+import { topics } from "../lib/topics";
 import { readingId } from "../lib/evidence-search";
 import Link from "next/link";
 import type { VerseStudy } from "../lib/verse-study";
@@ -45,4 +46,23 @@ export function WordNotes({ study, verse }: { study: VerseStudy; verse: { text: 
     </li>)}</ol>
     {grammar && <a href={grammar.url}>{grammar.work} · {grammar.locator}</a>}
   </details>;
+}
+
+export function ContextLinks({contexts, surah, ayah}: {contexts: unknown; surah: number; ayah: number}) {
+  if (!Array.isArray(contexts)) return null;
+  return contexts.map(item => {
+    if (item?.surah !== surah || item.ayah !== ayah || typeof item.target !== "string"
+        || !/^(comparison-[1-9][0-9]*|chronology|kafi-[0-9-]+)$/.test(item.target)) return null;
+    const topic = topics.find(t => t.id === item.study);
+    if (!topic || topic.verse === surah+":"+ayah) return null;
+    const comparison = item.target.startsWith("comparison-");
+    const chronology = item.target === "chronology";
+    const mizan = chronology ? "evidence" : item.target;
+    const turath = chronology ? "account" : comparison ? "sources" : item.target;
+    return <div className="study-links context-links" key={topic.id}>
+      <strong>Context for {topic.name} · {topic.verse}</strong>
+      <Link href={"/mizan/#"+topic.id+"-"+mizan}>Mizan · {comparison ? "Read argument" : chronology ? "See chronology" : "Read source note"}</Link>
+      <Link href={"/turath/#"+topic.id+"-"+turath}>Turath · {comparison ? "Study sources" : chronology ? "Setting and dates" : "Source record"}</Link>
+    </div>;
+  });
 }

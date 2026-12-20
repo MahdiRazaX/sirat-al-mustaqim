@@ -12,6 +12,8 @@ The app has no account, submission, AI answer or publication interface. The depl
 
 Named human canonical verification, independent review of the comparisons and permissions for any future reproduction of linked commentary or hadith texts remain outstanding. The approved research collection is empty.
 
+English search and the reader offer [context links](adr/0008-context-passages.md) alongside primary studies. The linked-study filter currently covers 29 distinct verses across 16 studies.
+
 All sixteen [protected guides](adr/0006-study-guide.md) include comparative arguments, transmission notes and word glosses with selected roots. The sixteen passages have 300 word positions. Standalone recitation marks remain in the verse and are skipped in the word index. For Thaqalayn and Ghadir, 4:59 and 5:67 are related passages. The other Quran verses retain their Arabic and English reading view.
 
 Mizan can focus each matrix on a single comparison or transmission paragraph. All 143 passage views use the citation lists in the staged guides. A shared report links across studies when both its identifier and edition URL match. The scoped view preserves the full proposition and pending scale.

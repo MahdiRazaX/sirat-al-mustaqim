@@ -1,10 +1,11 @@
+import { ContextLinks } from "./study-guide";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { readerURL } from "../lib/quran-reference";
 import { topics } from "../lib/topics";
 
-interface Match { surah: number; ayah: number; text: string; studies: string[] | null }
+interface Match { contexts: unknown; surah: number; ayah: number; text: string; studies: string[] | null }
 interface Results {
   total: number; linked: number; verses: Match[];
   credit: string; sourceUrl: string; license: string; licenseUrl: string;
@@ -86,6 +87,7 @@ export function EnglishResults({ params }: {params: string}) {
                 <Link href={"/mizan/#"+id}>Mizan</Link><Link href={"/turath/#"+id}>Turath</Link>
               </div>;
             })}
+            <ContextLinks contexts={v.contexts} surah={v.surah} ayah={v.ayah}/>
           </li>)}</ol>
         </> : <p role="status">{page > 1 ? "No results on this page." : linked ? "No matching verse has a linked study yet." : "No verses matched these words in this edition."}</p>}
         {(pages > 1 || page > 1) && <nav className="study-links" aria-label="Verse pages">

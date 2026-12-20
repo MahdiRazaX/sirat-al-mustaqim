@@ -111,6 +111,9 @@ export async function handleReadingRequest(request: Request, path: readonly stri
           WITH arabic AS MATERIALIZED (SELECT sirat_sources.quran_source_preview($1,$2) AS data)
           SELECT data || jsonb_build_object('english',
             sirat_sources.quran_english_preview(data->'source'->>'importId', $1, $2),
+            'contexts', (SELECT jsonb_agg(to_jsonb(c) ORDER BY c.ayah,c.study)
+              FROM sirat_sources.study_context(data->'source'->>'importId') c
+              WHERE c.surah=$1 AND ($2 IS NULL OR c.ayah=$2)),
             'studies', sirat_sources.verse_study_preview(data->'source'->>'importId', $1, $2)) AS data FROM arabic`,
           [Number(surahInput), ayahInput === null ? null : Number(ayahInput)]);
         return jsonResponse(result.rows[0].data);

@@ -1,6 +1,6 @@
 "use client";
 
-import { WordNotes } from "./study-guide";
+import { ContextLinks, WordNotes } from "./study-guide";
 
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -33,7 +33,7 @@ interface EnglishEdition {
   title: string; credit: string; sourceUrl: string; license: string; licenseUrl: string; termsUrl: string; sha256: string;
   verses: string[];
 }
-interface SourcePreview { english: EnglishEdition | null; studies: VerseStudy[]; configured: true; status: "staged"; source: SourceRecord; surahs: SurahEntry[]; surah: { number: number }; verses: SourceVerse[]; }
+interface SourcePreview { contexts: unknown; english: EnglishEdition | null; studies: VerseStudy[]; configured: true; status: "staged"; source: SourceRecord; surahs: SurahEntry[]; surah: { number: number }; verses: SourceVerse[]; }
 interface RequestedReference { surah: number; ayah: number | null; error: string | null; }
 const SHA256 = /^[a-f0-9]{64}$/i;
 
@@ -102,7 +102,7 @@ function readPreview(payload: unknown, requestedSurah: number, requestedAyah: nu
   let studies: VerseStudy[] = [];
   try { studies = readStudies(data.studies ?? []); } catch { /* The verse can be read without linked research. */ }
   return {
-    configured: true, status: "staged", english, studies, source: {
+    configured: true, status: "staged", english, studies, contexts: data.contexts, source: {
       id: sourceString(source.id), editionId: sourceString(source.editionId), title: sourceString(source.title), version: sourceString(source.version), script: sourceString(source.script),
       sourceUrl: sourceURL(source.sourceUrl), updatesUrl: sourceURL(source.updatesUrl), licenseUrl: sourceURL(source.licenseUrl), license: sourceString(source.license), attribution: sourceString(source.attribution),
       copyrightNotice: sourceString(source.copyrightNotice), sha256: sourceHash(source.sha256), humanVerification: "pending", canonicalApproved: false,
@@ -221,6 +221,7 @@ export function QuranSourceReader() {
               <strong>{topics.find(topic => topic.id === study.id)?.name}</strong>
               <Link href={`/mizan/#${study.id}`}>Compare sources in Mizan</Link><Link href={`/turath/#${study.id}`}>View sources in Turath</Link>
             </nav>{ayah !== null && <WordNotes study={study} verse={verse}/>}</div>)}
+          <ContextLinks contexts={data.contexts} surah={verse.surah} ayah={verse.ayah}/>
           {ayah !== null ? <details className="quran-verse-provenance"><summary>Verse source locator and checksum</summary><dl className="definition-list"><div><dt>Locator</dt><dd>{verse.locator}</dd></div><div><dt>Text SHA-256</dt><dd className="quran-checksum">{verse.textSha256}</dd></div></dl></details> : null}
         </li>)}</ol>
       </section><aside className="quran-source-record" aria-labelledby="quran-source-title"><p className="eyebrow">The text’s provenance</p><h3 id="quran-source-title">{data.source.title}</h3><p>{data.source.attribution}</p><dl className="definition-list"><div><dt>Edition</dt><dd>{data.source.editionId}</dd></div><div><dt>Version</dt><dd>{data.source.version}</dd></div><div><dt>Script</dt><dd>{data.source.script}</dd></div><div><dt>Verification</dt><dd>Named-human canonical verification pending</dd></div><div><dt>License</dt><dd><a href={data.source.licenseUrl}>{data.source.license}</a></dd></div></dl><p><a className="text-link" href={data.source.sourceUrl}>Read at the original source</a></p><p><a className="text-link" href={data.source.updatesUrl}>Check source updates</a></p><p><a className="text-link" href={data.source.licenseUrl}>Read the source license</a></p><p className="muted">Verse boundaries and displayed Arabic follow the imported export. No spelling, diacritics, or wording are generated or corrected here.</p></aside></div>

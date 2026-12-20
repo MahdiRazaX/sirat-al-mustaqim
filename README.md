@@ -5,7 +5,7 @@
 
 An open-source Islamic research platform built around three permanent pillars: **Quran**, **Mizan**, and **Turath**. The project presents a disclosed Twelver Shia editorial perspective, with serious Sunni comparison, traceable sources, and room for scholarly challenge.
 
-The protected reading preview connects 6,236 Arabic and English verse pairs with sixteen studies. Open a verse, compare interpretations in Mizan and inspect the source record in Turath. Vercel protects the deployment. The reader requires no separate account and uses no AI service. The studies are drafts awaiting independent review. [Reading edition](docs/adr/0005-reading-edition.md).
+The protected reading preview connects 6,236 Arabic and English verse pairs with sixteen studies. Research links cover 29 verses, including [context passages](docs/adr/0008-context-passages.md). Open a verse, compare interpretations in Mizan and inspect the source record in Turath. Vercel protects the deployment. The reader requires no separate account and uses no AI service. The studies are drafts awaiting independent review. [Reading edition](docs/adr/0005-reading-edition.md).
 
 ## Run locally
 
@@ -82,8 +82,8 @@ Legacy handoff packaging commands depend on excluded original reference files an
 ## Current links
 
 - [Public contribution repository](https://github.com/MahdiRazaX/sirat-al-mustaqim)
-- [Quran 2:255 in Arabic and English](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/quran/?surah=2&ayah=255) · [Mizan](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/mizan/) · [Turath](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/turath/)
-- [English verse search](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/search/?q=slumber) · [Mizan evidence matrix](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/mizan/#wilayah-matrix) · [Turath source catalogue](https://sirat-al-mustaqim-nvo1q4ao1-mahdi-7611s-projects.vercel.app/turath/#archive)
+- [Quran 2:255 in Arabic and English](https://sirat-al-mustaqim-i2ktkzt4w-mahdi-7611s-projects.vercel.app/quran/?surah=2&ayah=255) · [Mizan](https://sirat-al-mustaqim-i2ktkzt4w-mahdi-7611s-projects.vercel.app/mizan/) · [Turath](https://sirat-al-mustaqim-i2ktkzt4w-mahdi-7611s-projects.vercel.app/turath/)
+- [English verse search](https://sirat-al-mustaqim-i2ktkzt4w-mahdi-7611s-projects.vercel.app/search/?q=slumber) · [Mizan evidence matrix](https://sirat-al-mustaqim-i2ktkzt4w-mahdi-7611s-projects.vercel.app/mizan/#wilayah-matrix) · [Turath source catalogue](https://sirat-al-mustaqim-i2ktkzt4w-mahdi-7611s-projects.vercel.app/turath/#archive)
 - [Page readiness](docs/PAGE-READINESS.md) and [execution plan](docs/EXECUTION-PLAN.md)
 
 The free Neon database is connected to Development and Preview. The reading edition is deployed manually using the source-only Vercel preparation script.
