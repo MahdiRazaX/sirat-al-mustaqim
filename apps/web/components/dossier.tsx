@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { readingId } from "../lib/evidence-search";
+import { PassageLinks } from "./study-guide";
 import { topics } from "../lib/topics";
 import { comparisonRules, coverageRules, scaleState } from "../lib/mizan";
 import type { VerseStudy } from "../lib/verse-study";
@@ -41,7 +42,7 @@ export function Dossier({study, mizan, studies, hash}: {study: VerseStudy; mizan
   if (!mizan) return <section className="archive-context" id={study.id+"-account"} tabIndex={-1}>
     <p className="eyebrow">{d.collections.join(" · ")}</p>
     <h3>Setting and chronology</h3>
-    <p>{d.setting}</p><p>{d.chronology}</p>
+    <p>{d.setting}</p><p>{d.chronology}</p><PassageLinks study={study} target="chronology"/>
     <h4>Shared sources</h4><p>{d.dependence}</p>
     <div className="study-links"><a href={"#"+study.id+"-narrative"}>Read the account</a>
       <a href={"#"+study.id+"-sources"}>Evidence and assessments</a>
@@ -95,7 +96,7 @@ export function Dossier({study, mizan, studies, hash}: {study: VerseStudy; mizan
         rows.length+" of "+d.witnesses.length+" sources shown."} {scoped && <a href={"#"+matrixId}>Show all sources</a>}</p>
       <p>Evidence labels refer to the full proposition. A citation alone does not establish agreement or independent testimony.</p>
       <p><strong>Independence</strong> · {d.dependence}</p>
-      <p><strong>Chronology</strong> · {d.chronology}</p>
+      <p><strong>Chronology</strong> · {d.chronology}</p><PassageLinks study={study} target="chronology"/>
       <ul>{rows.map(w => {
         const ref = study.references.find(r => r.id === w.id)!;
         return <li key={w.id} id={study.id+"-relation-"+w.id} tabIndex={-1}>

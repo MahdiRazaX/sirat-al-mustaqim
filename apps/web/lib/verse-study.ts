@@ -19,6 +19,7 @@ export interface VerseStudy extends VerseReference {
   guide?: StudyGuide;
   comparison?: string;
   method: string;
+  contexts: (VerseReference & {target: string})[];
   references: ReportReference[];
 }
 
@@ -41,7 +42,18 @@ export function readStudies(payload: unknown): VerseStudy[] {
       || !Number.isInteger(s.surah) || Number(s.surah) < 1 || Number(s.surah) > 114
       || !Number.isInteger(s.ayah) || Number(s.ayah) < 1) throw new Error("The study’s references could not be verified.");
     const guide = s.guide == null ? undefined : readGuide(s.guide, s.references.map(r => field(object(r), "id", slug)));
-    return { guide, id: field(s, "id", slug), title: field(s, "title"), scope: field(s, "scope"), comparison: s.comparison == null ? undefined : field(s, "comparison"), method: field(s, "method"),
+    const contexts = Array.isArray(s.contexts) ? s.contexts.map(rawContext => {
+      const c = object(rawContext);
+      const target = field(c,"target",slug);
+      if (c.study !== s.id || !Number.isInteger(c.surah) || Number(c.surah)<1 || Number(c.surah)>114
+          || !Number.isInteger(c.ayah) || Number(c.ayah)<1 || Number(c.ayah)>286
+          || !(target === "chronology" || guide?.compare.some((_, i) => target === "comparison-"+(i+1))
+            || (s.references as unknown[]).some(ref => object(ref).id === target))) {
+        throw new Error("Invalid context passage.");
+      }
+      return { surah:Number(c.surah), ayah:Number(c.ayah), target };
+    }) : [];
+    return { guide, contexts, id: field(s, "id", slug), title: field(s, "title"), scope: field(s, "scope"), comparison: s.comparison == null ? undefined : field(s, "comparison"), method: field(s, "method"),
       surah: Number(s.surah), ayah: Number(s.ayah), references: s.references.map(raw => {
         const r = object(raw);
         const url = new URL(field(r, "url"));

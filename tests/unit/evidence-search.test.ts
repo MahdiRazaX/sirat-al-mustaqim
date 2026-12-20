@@ -4,6 +4,7 @@ import { evidenceKey, findEvidence } from "../../apps/web/lib/evidence-search";
 import type { VerseStudy } from "../../apps/web/lib/verse-study";
 
 const fixture: VerseStudy = {
+  contexts: [],
   id: "wilayah", surah: 5, ayah: 55, title: "Synthetic test", scope: "During a test", method: "Fixture",
   references: [{ id: "sample-123", work: "Synthetic Ḥadīth", locator: "Report 123", url: "https://example.org",
     question: "Synthetic question", checked: "2026-12-14", edition: "Fixture", tradition: "Test" }],

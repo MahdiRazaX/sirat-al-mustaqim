@@ -177,14 +177,21 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
       await admin!.query(`UPDATE sirat_sources.verse_studies
         SET reading_guide='{"compare":[{},{},{"body":"Fixture 20:30–32"}]}'::jsonb WHERE id='manzilah'`);
       const contextSearch = async () => (await admin!.query("SELECT sirat_sources.search_english('aaron',false,true,1,20) AS data")).rows[0].data;
+      const studyPassages = async () => (await admin!.query(
+        "SELECT sirat_sources.verse_study_preview(NULL,20,29)->0->'contexts' AS links")).rows[0].links;
+      assert.deepEqual(await studyPassages(), [30,31,32].map(ayah => ({
+        study:"manzilah",surah:20,ayah,target:"comparison-3"
+      })));
       const linked = await contextSearch();
       assert.equal(linked.linked, 1);
       assert.equal(linked.verses[0].studies, null);
       assert.deepEqual(linked.verses[0].contexts, [{study:"manzilah",surah:20,ayah:30,target:"comparison-3"}]);
       await admin!.query("UPDATE sirat_sources.verse_studies SET visible_in_preview=false WHERE id='manzilah'");
       assert.equal((await contextSearch()).linked, 0);
+      assert.equal(await studyPassages(), null);
       await admin!.query("UPDATE sirat_sources.verse_studies SET visible_in_preview=true, reading_guide='{}' WHERE id='manzilah'");
       assert.equal((await contextSearch()).linked, 0);
+      assert.deepEqual(await studyPassages(), []);
       await admin!.query("UPDATE sirat_sources.verse_studies SET visible_in_preview=false WHERE id='straight-path'");
       assert.equal((await admin!.query("SELECT sirat_sources.search_english('straight path',true,true,1,1) AS data")).rows[0].data.linked, 0);
       await admin!.query('ROLLBACK');

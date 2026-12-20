@@ -3,7 +3,8 @@
 import { StudyDirectory } from "./study-directory";
 import { Dossier } from "./dossier";
 import { Archive, pairHash, SourcePair } from "./archive";
-import { ReadingGuide } from "./study-guide";
+import { StudyPassages } from "./quran-reader";
+import { ReadingGuide, PassageLinks } from "./study-guide";
 
 import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
@@ -89,6 +90,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
           {mizan && <h3>{study.title}</h3>}
           <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>
         </div>
+        <StudyPassages key={study.id} study={study}/>
         {!mizan && <SourcePair study={study} hash={hash}/>}
         <Dossier study={study} mizan={mizan} studies={studies} hash={hash}/>
         <ReadingGuide study={study} mizan={mizan}/>
@@ -99,6 +101,7 @@ export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
             <h4><a href={ref.url}>{ref.work}</a></h4>
             <p className="report-locator">{ref.locator}</p>
             <p>{ref.note ?? ref.question}</p>
+            <PassageLinks study={study} target={ref.id}/>
             <CitationLinks study={study} source={ref.id} mizan={mizan}/>
             {mizan ? <Link className="text-link" href={`/turath/#${study.id}-${ref.id}`}>View archive record</Link>
               : <>

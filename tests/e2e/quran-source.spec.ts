@@ -452,3 +452,33 @@ test("English search and reader distinguish context citations from the study ver
   await expect(page.locator(".word-notes")).toHaveCount(1);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
 });
+
+test("both pillars display verified passage text in place and fail closed on withdrawn context", async ({page}) => {
+  test.setTimeout(60000);
+  await page.setViewportSize({width:320,height:825});
+  for (const pillar of ["mizan","turath"]) {
+    await page.goto("/"+pillar+"/#manzilah");
+    const panel = page.locator(".study-passages");
+    for (const ayah of [29,30,31,32]) {
+      const response = page.waitForResponse(r => r.url().endsWith("source-preview/?surah=20&ayah="+ayah));
+      await panel.getByRole("button",{name:new RegExp("20:"+ayah+"$")}).click();
+      const data = await (await response).json();
+      await expect(panel.locator(".quran-source-arabic")).toHaveText(data.verses[0].text);
+      await expect(panel.locator(".quran-source-english")).toHaveText(data.english.verses[0].text);
+      await expect(panel).toContainText(data.english.credit);
+      await expect(panel.locator(".quran-copyright-notice")).toHaveText(data.source.copyrightNotice);
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+    }
+    await panel.getByText("Open Quran 20:32").click();
+    await expect(page).toHaveURL(/quran\/\?surah=20&ayah=32/);
+  }
+  await page.goto("/mizan/#manzilah-comparison-3");
+  await expect(page.locator("#manzilah-comparison-3 .passage-links a")).toHaveCount(3);
+  await page.route("**/source-preview/?surah=20&ayah=30",async route => {
+    const response = await route.fetch();
+    await route.fulfill({response,json:{...await response.json(),contexts:[]}});
+  });
+  await page.getByRole("button",{name:"Context 20:30"}).click();
+  await expect(page.locator(".study-passages")).toContainText("passage is unavailable");
+  await expect(page.locator(".study-verse")).toHaveCount(0);
+});

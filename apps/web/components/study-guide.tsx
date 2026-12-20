@@ -20,6 +20,7 @@ export function ReadingGuide({ study, mizan }: { study: VerseStudy; mizan: boole
       <section key={i} id={readingId(study.id, mizan, i)} tabIndex={-1}>
         <h4>{entry.heading}</h4>
         <p>{entry.body}</p>
+        {mizan && <PassageLinks study={study} target={"comparison-"+(i+1)}/>}
         <div className="study-links">{entry.sources.map(id =>
           <a href={"#" + study.id + "-" + id} key={id}>{study.references.find(ref => ref.id === id)?.work}</a>)}
           {guide.dossier && (mizan
@@ -65,4 +66,10 @@ export function ContextLinks({contexts, surah, ayah}: {contexts: unknown; surah:
       <Link href={"/turath/#"+topic.id+"-"+turath}>Turath · {comparison ? "Study sources" : chronology ? "Setting and dates" : "Source record"}</Link>
     </div>;
   });
+}
+
+export function PassageLinks({study, target}: {study:VerseStudy; target:string}) {
+  const citations = study.contexts.filter(c => c.target === target);
+  return citations.length ? <div className="study-links passage-links">{citations.map(c =>
+    <Link key={c.surah+":"+c.ayah} href={readerURL(c.surah,c.ayah)}>Quran {c.surah}:{c.ayah}</Link>)}</div> : null;
 }

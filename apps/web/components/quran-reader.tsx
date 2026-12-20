@@ -229,3 +229,48 @@ export function QuranSourceReader() {
     </> : null}
   </div>;
 }
+
+function StudyVerse({surah, ayah, studyId}: {surah:number; ayah:number; studyId:string}) {
+  const [result, setResult] = useState<SourcePreview | "failed" | null>(null);
+  useEffect(() => {
+    const controller = new AbortController();
+    void fetch(`/api/quran/source-preview/?surah=${surah}&ayah=${ayah}`, {cache:"no-store", signal:controller.signal})
+      .then(async response => {
+        if (!response.ok) throw new Error();
+        const preview = readPreview(await response.json(), surah, ayah);
+        const cited = Array.isArray(preview.contexts) && preview.contexts.some(c =>
+          c?.study === studyId && c.surah === surah && c.ayah === ayah);
+        if (!cited && !preview.studies.some(s => s.id === studyId && s.surah === surah && s.ayah === ayah)) throw new Error();
+        if (!controller.signal.aborted) setResult(preview);
+      }).catch(() => { if (!controller.signal.aborted) setResult("failed"); });
+    return () => controller.abort();
+  }, [surah, ayah, studyId]);
+  if (!result) return <p role="status">Loading Quran {surah}:{ayah}…</p>;
+  if (result === "failed") return <p role="status">This study passage is unavailable. Close and reopen to retry.</p>;
+  const {source,english} = result;
+  return <div className="study-verse">
+    <p className="eyebrow">Quran {surah}:{ayah} · Pending verification</p>
+    <p className="quran-source-arabic" lang="ar" dir="rtl" translate="no">{result.verses[0].text}</p>
+    {english ? <><p className="quran-source-english" lang="en" translate="no">{english.verses[0]}</p>
+      <p><a href={english.sourceUrl}>{english.credit}</a> · <a href={english.licenseUrl}>{english.license}</a></p></>
+      : <p>English translation unavailable.</p>}
+    <p><a href={source.sourceUrl}>{source.title} · {source.version}</a> · <a href={source.licenseUrl}>{source.license}</a> · <a href={source.updatesUrl}>Updates</a></p>
+    <details><summary>Arabic source and copyright</summary><p>{source.attribution}</p>
+      <pre className="quran-copyright-notice">{source.copyrightNotice}</pre></details>
+    <Link className="text-link" href={readerURL(surah,ayah)}>Open Quran {surah}:{ayah}</Link>
+  </div>;
+}
+
+export function StudyPassages({study}: {study:VerseStudy}) {
+  const [selected, setSelected] = useState<number | null>(null);
+  const passages = [study, ...study.contexts];
+  const verse = selected === null ? null : passages[selected];
+  return <section className="study-passages" aria-label="Quran passages in this study">
+    <p>Read alongside the study</p>
+    <div className="collection-filters">{passages.map((v,i) =>
+      <button key={v.surah+":"+v.ayah} aria-expanded={selected===i} aria-controls="study-passage"
+        onClick={() => setSelected(i===selected ? null : i)}>{i===0 ? "Quran" : "Context"} {v.surah}:{v.ayah}</button>)}</div>
+    <div id="study-passage" hidden={!verse}>{verse &&
+      <StudyVerse key={selected} surah={verse.surah} ayah={verse.ayah} studyId={study.id}/>}</div>
+  </section>;
+}
