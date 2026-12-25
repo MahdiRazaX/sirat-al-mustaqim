@@ -21,7 +21,7 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
     <div className="directory-heading">
       <div><h2>{mizan ? "Research questions" : "Accounts and collections"}</h2>
         <p>{mizan ? "Read the named positions, inspect each witness and examine objections. Read the AI assessment for each published question. A level scale means no position has been ranked."
-          : "Follow each account through its narrators, variants and sources. AI assessments are labelled separately from working notes."}</p>
+          : "Explore the editions, locators and sources behind each account. AI assessments are labelled separately from working notes."}</p>
         <div className="study-links">
           {mizan ? <Link href="/methodology/">How the scale works</Link> : <a href="#archive">Browse all source records</a>}
           <Link href="/search/">Search the collection</Link>
@@ -33,10 +33,10 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
       <label>Find a study by topic or verse<input type="search" value={query} placeholder="Fadak, Saqifah, 2:255…" onChange={e=>setQuery(e.target.value)}/></label>
       {query && <button type="button" className="text-link" onClick={()=>setQuery("")}>Clear search</button>}
     </div>
-    {!mizan && <div className="collection-filters" role="group" aria-label="Filter accounts">
+    {!mizan && collections.length>0 && <div className="collection-filters" role="group" aria-label="Filter accounts">
       {["", ...collections].map(c => <button key={c} aria-pressed={c===collection} onClick={()=>setCollection(c)}>{c || "All accounts"}</button>)}
     </div>}
-    <p className="muted" role="status">{available.length} of {studies.length} studies{!mizan && " · "+records.length+" of "+heritage.length+" independent records"}</p>
+    <p className="muted" role="status">{available.length} of {studies.length} studies{!mizan && heritage.length>0 && " · "+records.length+" of "+heritage.length+" independent records"}</p>
     {records.length>0 && <section className="heritage-index">
       <h3>Heritage readings</h3>
       <p>Draft accounts and catalogue notes · No Mizan finding</p>
@@ -47,14 +47,14 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
         <p className="eyebrow">{mizan ? (study.edition ? "Published AI analysis" : "Working notes") : study.guide?.dossier?.collections.join(" · ")}</p>
         <h3><a href={"#"+study.id}>{topic.name}</a></h3>
         <p>{mizan ? study.title : study.guide?.dossier?.setting ?? study.scope}</p>
-        {mizan && study.guide?.dossier && <details className="scale-preview">
+        {mizan && (study.guide?.dossier || study.edition) && <details className="scale-preview">
           <summary>Inspect the scale</summary>
           <div className="assessment-head">
-            <div><strong>{study.guide.dossier.proposition}</strong>
-            {study.edition && <p>{study.edition.answer}</p>}<p>What would clarify it? {study.guide.dossier.test}</p></div>
+            <div><strong>{study.guide?.dossier?.proposition ?? study.scope}</strong>
+            {study.edition && <p>{study.edition.answer}</p>}<p>What would clarify it? {study.guide?.dossier?.test ?? study.edition?.test}</p></div>
             <Scale state={scaleState("pending","pending_review")}/>
           </div>
-          <a href={"#"+study.id+"-positions"}>Compare named positions</a>
+          <a href={"#"+study.id+(study.guide?"-positions":"-sources")}>Compare sources</a>
         </details>}
       </div>
       <div className="study-links">

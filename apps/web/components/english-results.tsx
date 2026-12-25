@@ -77,7 +77,7 @@ export function EnglishResults({ params }: {params: string}) {
         <nav className="study-links" aria-label="Filter verse results">
           <Link href={url("scope","")} aria-current={!linked && !manuscripts ? "true" : undefined}>All matches ({results.total})</Link>
           <Link href={url("scope","linked")} aria-current={linked ? "true" : undefined}>With studies ({results.linked})</Link>
-          <Link href={url("scope","manuscripts")} aria-current={manuscripts ? "true" : undefined}>With manuscripts ({results.manuscripts})</Link>
+          {(results.manuscripts>0 || manuscripts) && <Link href={url("scope","manuscripts")} aria-current={manuscripts ? "true" : undefined}>With manuscripts ({results.manuscripts})</Link>}
         </nav>
         {manuscripts && <p>These English matches fall within passages listed in the Turath manuscript catalogue. The translation follows the reader edition. Individual manuscript readings have not been compared.</p>}
         {results.verses.length ? <>

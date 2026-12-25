@@ -1,7 +1,8 @@
 "use client";
 
 import { StudyDirectory, HeritageAccount, DraftVersion } from "./study-directory";
-import { Dossier } from "./dossier";
+import { scaleState } from "../lib/mizan";
+import { Scale, Dossier } from "./dossier";
 import { Archive, Routes, pairHash, SourcePair } from "./archive";
 import { StudyPassages } from "./quran-reader";
 import { ReadingGuide, PassageLinks } from "./study-guide";
@@ -127,8 +128,12 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
             <a href="#directory">{mizan ? "All questions" : "All accounts"}</a>
             {mizan ? <a href={"#"+study.id+"-matrix"}>View the scale</a> : <a href="#archive">Browse the full archive</a>}
           </div>
-          {mizan && <h3>{study.title}</h3>}
-          <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>
+          {!study.guide && mizan && <section id={study.id+"-matrix"} tabIndex={-1} className="assessment-head">
+            <div><h3>Claim examined</h3><p>{study.scope}</p><p>The scale stays level because this analysis assigns no directional rating.</p></div>
+            <Scale state={scaleState("pending","pending_review")}/>
+          </section>}
+          {study.guide && mizan && <h3>{study.title}</h3>}
+          {study.guide && <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>}
         </div>
         {!mizan && heritage.filter(h => h.related===study.id).map(h =>
           <p key={h.id}><a href={"#heritage-"+h.id}>{h.collection} · {h.title}</a></p>)}
@@ -136,13 +141,13 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
         {!mizan && <SourcePair study={study} hash={hash}/>}
         <Dossier study={study} mizan={mizan} studies={studies} hash={hash}/>
         <ReadingGuide study={study} mizan={mizan}/>
-        <div className="study-columns"><section aria-labelledby={study.id + "-sources"}>
-          <h3 tabIndex={-1} id={study.id + "-sources"}>{mizan ? "Readings by source" : "Source records"} <span className="source-count">({study.references.length})</span></h3>
+        <div className="study-columns" id={study.guide ? undefined : study.id+"-evidence"} tabIndex={-1}><section aria-labelledby={study.id + "-sources"}>
+          <h3 tabIndex={-1} id={study.id + "-sources"}>{mizan ? "Evidence by source" : "Source records"} <span className="source-count">({study.references.length})</span></h3>
           <ul className="report-list">{study.references.map(ref => <li key={ref.id} id={study.id + "-" + ref.id} tabIndex={-1}>
             <p className="eyebrow">{ref.tradition} · {ref.edition}</p>
             <h4><a href={ref.url}>{ref.work}</a></h4>
             <p className="report-locator">{ref.locator}</p>
-            <p>{ref.note ?? ref.question}</p>
+            {study.guide && <p>{ref.note ?? ref.question}</p>}
             <PassageLinks study={study} target={ref.id}/>
             <CitationLinks study={study} source={ref.id} mizan={mizan}/>
             {!mizan && <Routes record={ref}/>}

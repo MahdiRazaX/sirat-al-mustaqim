@@ -1,3 +1,4 @@
+import {released,publicResearch,publicChapter,publicLocate,publicSearch} from "./public-reader";
 // Trusted server boundary. Never import into a client component.
 import { versionDraft } from "./draft-version";
 import { Pool, type PoolClient } from "pg";
@@ -57,7 +58,7 @@ export async function handleReadingRequest(request: Request, path: readonly stri
     if (request.method === "POST" && route === "publish") return jsonResponse({ error: "PUBLICATION_DISABLED" }, 403);
     if (request.method === "GET" && ["quran/search", "quran/source-preview", "quran/locate", "research/source-preview"].includes(route)) {
       const vercelEnvironment = process.env.VERCEL_ENV;
-      if (process.env.SIRAT_SOURCE_PREVIEW !== "1" || (vercelEnvironment && !["preview", "development"].includes(vercelEnvironment))) {
+      if (!released && (process.env.SIRAT_SOURCE_PREVIEW !== "1" || (vercelEnvironment && !["preview", "development"].includes(vercelEnvironment)))) {
         return jsonResponse({ configured: false, status: "unavailable", error: "SOURCE_PREVIEW_DISABLED", message: "The source-verification preview is unavailable in this environment." }, 503);
       }
       const query = new URL(request.url).searchParams;
@@ -73,6 +74,7 @@ export async function handleReadingRequest(request: Request, path: readonly stri
           || !["words", "phrase"].includes(mode) || !["all", "linked", "manuscripts"].includes(scope)) {
           throw new ApiError(400, "INVALID_SEARCH", "Enter English words and select a valid chapter or page.");
         }
+        if(released) return jsonResponse(publicSearch(terms,mode==="phrase",scope,Number(page),chapter?Number(chapter):null));
         const client = await acquireDatabase();
         try {
           const { rows } = await client.query("SELECT sirat_sources.search_english($1,$2,$3,$4,$5,$6) AS result",
@@ -82,6 +84,7 @@ export async function handleReadingRequest(request: Request, path: readonly stri
         } finally { client.release(); }
       }
       if (route === "research/source-preview") {
+        if(released) return jsonResponse(await publicResearch());
         const client = await acquireDatabase();
         try {
           const result = await client.query("SELECT sirat_sources.verse_study_preview(NULL,NULL,NULL) AS studies, sirat_sources.heritage_preview() AS heritage, sirat_editions.current_notes() AS editions");
@@ -93,6 +96,7 @@ export async function handleReadingRequest(request: Request, path: readonly stri
         if (query.getAll("sha256").length !== 1 || !HASH.test(checksum)) {
           throw new ApiError(400, "INVALID_INPUT", "A complete verse fingerprint is required.");
         }
+        if(released) return jsonResponse({matches:publicLocate(checksum)});
         const client = await acquireDatabase();
         try {
           const { rows } = await client.query("SELECT surah, ayah FROM sirat_sources.locate_quran_verse($1)", [checksum]);
@@ -104,6 +108,11 @@ export async function handleReadingRequest(request: Request, path: readonly stri
       if (query.getAll("surah").length > 1 || query.getAll("ayah").length > 1 || !/^[1-9]\d{0,2}$/.test(surahInput)
         || Number(surahInput) > 114 || (ayahInput !== null && !/^[1-9]\d{0,2}$/.test(ayahInput))) {
         throw new ApiError(400, "INVALID_REFERENCE", "Select a surah from 1–114 and an optional positive ayah number.");
+      }
+      if(released){
+        const chapter=publicChapter(Number(surahInput),ayahInput?Number(ayahInput):null);
+        if(!chapter) throw new ApiError(404,"REFERENCE_NOT_FOUND","Verse unavailable.");
+        return jsonResponse(chapter);
       }
       let client: PoolClient | null = null;
       try {

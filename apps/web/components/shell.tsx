@@ -13,7 +13,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const links = navigation.map(([label, href]) => <Link key={href} href={href} aria-current={pathname.startsWith(href) ? "page" : undefined} onClick={() => setMenuOpen(false)}>{label}</Link>);
   return <>
     <a className="skip-link" href="#main-content">Skip to content</a>
-    <div className="preview-banner">Reading preview <span>·</span> AI analysis · Human endorsement optional</div>
+    <div className="preview-banner">AI research <span>·</span> Read the sources and compare interpretations</div>
     <header className="site-header" onBlur={e=>{
       if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setMenuOpen(false);
     }} onKeyDown={event=>{
@@ -27,6 +27,6 @@ export function Shell({ children }: { children: React.ReactNode }) {
       {menuOpen ? <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile primary">{links}<Link href="/methodology" onClick={() => setMenuOpen(false)}>Methodology</Link></nav> : null}
     </header>
     <main id="main-content" className="site-main" tabIndex={-1}>{children}</main>
-    <footer className="site-footer"><div className="page-container"><div className="footer-top"><div className="footer-brand"><Link href="/">Ṣirāṭ al-Mustaqīm</Link><p lang="ar" dir="rtl">الصراط المستقيم</p><p className="muted">The Islamic Encyclopedia</p></div><div className="footer-links"><div><span className="eyebrow">The collection</span><Link href="/quran">Quran</Link><Link href="/mizan">Mizan</Link><Link href="/turath">Turath</Link></div><div><span className="eyebrow">The institution</span><Link href="/about">About the project</Link><Link href="/methodology">Methodology</Link><Link href="/licenses">Licenses & sources</Link></div></div></div><div className="footer-bottom"><span>Free access. Careful research. Accountable scholarship.</span><span>Development edition · 2026</span></div></div></footer>
+    <footer className="site-footer"><div className="page-container"><div className="footer-top"><div className="footer-brand"><Link href="/">Ṣirāṭ al-Mustaqīm</Link><p lang="ar" dir="rtl">الصراط المستقيم</p><p className="muted">The Islamic Encyclopedia</p></div><div className="footer-links"><div><span className="eyebrow">The collection</span><Link href="/quran">Quran</Link><Link href="/mizan">Mizan</Link><Link href="/turath">Turath</Link></div><div><span className="eyebrow">The institution</span><Link href="/about">About the project</Link><Link href="/methodology">Methodology</Link><Link href="/licenses">Licenses & sources</Link></div></div></div><div className="footer-bottom"><span>Free access. Careful research. Accountable scholarship.</span><span>Reading edition · 2026</span></div></div></footer>
   </>;
 }

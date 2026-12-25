@@ -30,17 +30,17 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
   return <section className="archive" id="archive" tabIndex={-1}>
     <p className="eyebrow">Turath · Source catalogue</p>
     <h2>Browse the archive</h2>
-    <p>One record per digital locator. Open a study to see its account, variants and sources. Draft notes await review.</p>
+    <p>One record per digital locator. Open a study to compare its sources.</p>
     <div className="search-options">
-      <label>Work or locator, or narrator<input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="e.g. Muslim 2408a"/></label>
-      <label>Collection<select value={collection} onChange={e=>setCollection(e.target.value)}><option value="">All collections</option>
-        {collections.map(c=><option key={c}>{c}</option>)}</select></label>
+      <label>Work or locator{collections.length>0 && ", or narrator"}<input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="e.g. Muslim 2408a"/></label>
+      {collections.length>0 && <label>Collection<select value={collection} onChange={e=>setCollection(e.target.value)}><option value="">All collections</option>
+        {collections.map(c=><option key={c}>{c}</option>)}</select></label>}
       <label>Source tradition<select value={tradition} onChange={e=>setTradition(e.target.value)}><option value="">All traditions</option>
         {traditions.map(t=><option key={t}>{t}</option>)}</select></label>
-      <label>Assessment<select value={filter} onChange={e=>setFilter(e.target.value)}><option value="">All records</option>
-        <option value="attributed">Attributed assessment</option><option value="none">None recorded here</option></select></label>
+      {collections.length>0 && <label>Assessment<select value={filter} onChange={e=>setFilter(e.target.value)}><option value="">All records</option>
+        <option value="attributed">Attributed assessment</option><option value="none">None recorded here</option></select></label>}
     </div>
-    <label className="archive-shared"><input type="checkbox" checked={routesOnly} onChange={e=>setRoutesOnly(e.target.checked)}/> Has a transmission route</label>
+    {collections.length>0 && <label className="archive-shared"><input type="checkbox" checked={routesOnly} onChange={e=>setRoutesOnly(e.target.checked)}/> Has a transmission route</label>}
     <label className="archive-shared"><input type="checkbox" checked={shared} onChange={e => setShared(e.target.checked)}/> Cited in more than one study</label>
     <p role="status">{unique.length+independent.length} of {total+heritage.length} records · {total+heritage.length-unique.length-independent.length} excluded by filters</p>
     <button className="text-link" onClick={()=>{setCollection(""); setTradition(""); setFilter(""); setQuery(""); setShared(false); setRoutesOnly(false);}}>Clear filters</button>

@@ -32,7 +32,7 @@ export function EvidenceResults({ query }: { query: string }) {
   if (!results.length) return <p role="status">No matching sources or notes. Try a report number or a shorter phrase.</p>;
   return <section className="evidence-results" aria-label="Research matches">
     <h2>Sources and notes ({results.length})</h2>
-    <p className="muted">Drafts · Pending scholarly review</p>
+    <p className="muted">Source records and AI analysis</p>
     <ul>{results.map(hit => <li key={hit.href}>
       <p className="eyebrow">{hit.category} · {hit.topic}</p>
       <h3><Link href={hit.href} aria-label={hit.title + " · " + hit.topic}>{hit.title}</Link></h3>

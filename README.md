@@ -3,6 +3,8 @@
 **The Islamic Encyclopedia · الصراط المستقيم**  
 “Guide us to the Straight Path.” · Al-Fātiḥah · 1:6
 
+[Open the public edition](https://sirat-al-mustaqim.vercel.app/) · [Cloud research workflow](research/editions/CLOUD.md)
+
 An open-source Islamic research platform built around three permanent pillars: **Quran**, **Mizan**, and **Turath**. The project presents a disclosed Twelver Shia editorial perspective, with serious Sunni comparison, traceable sources, and room for scholarly challenge.
 
 The protected reading preview connects 6,236 Arabic and English verse pairs with sixteen studies. Study links cover 29 verses, including [context passages](docs/adr/0008-context-passages.md). The [manuscript filter](docs/adr/0010-manuscript-passages.md) covers 63 verses, five of which also have study links. Read Arabic and English alongside a study, compare interpretations in Mizan and inspect the source record in Turath. Vercel protects the deployment. The reader requires no separate account. [Read all 16 public AI assessments](research/editions/README.md). Each includes an objection, a test and a bibliography. Human endorsement is optional. [Publication method](docs/adr/0014-ai-editions.md). [Reading edition](docs/adr/0005-reading-edition.md).
