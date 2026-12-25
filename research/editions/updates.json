@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "ayat-al-kursi",
+    "base": "08726aa94feedeb1b86ea6175c07c3a9516800d142c52c81b07aeb22854284ac",
+    "issued": "2026-12-25T11:04:54Z",
+    "sources": [
+      "kafi-8-1-143-1",
+      "kathir-2-255",
+      "reflective-2-255",
+      "abudawud-1460",
+      "muslim-810"
+    ],
+    "analysis": {
+      "answer": "A metaphorical reading is documented in Light of the Quran, commentary on 2:255, sections 8–9: kursī symbolizes power and authority sustaining creation. Ibn Kathīr, commentary on 2:255, sections 8–9, instead preserves Ibn ʿAbbās’s footstool reading while likewise connecting preservation to effortless divine sustaining. The evidence supports sustaining authority as a coherent Twelver reading, not the only early reading.",
+      "challenge": "Al-Kāfī 8:1:143:1 distinguishes kursī from ʿarsh and depicts both cosmologically, but al-Majlisī grades the chain majhūl and al-Behbūdī omits it from Ṣaḥīḥ al-Kāfī. It cannot establish a reliable or representative Twelver doctrine by citation alone. Ṣaḥīḥ Muslim 810 and Sunan Abī Dāwūd 1460 establish the verse’s excellence, not the referent of kursī.",
+      "test": "Reassess if a critically edited Imami source with a sound chain explicitly equates kursī with sustaining authority, or if early Sunni and Imami lexical evidence resolves whether the verse intends a distinct created referent, knowledge, dominion or a nonexclusive metaphor. Keep authenticity and interpretation separate.",
+      "model": "OpenAI Codex · GPT-5"
+    }
+  }
+]
