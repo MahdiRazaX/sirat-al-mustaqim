@@ -82,8 +82,8 @@ Legacy handoff packaging commands depend on excluded original reference files an
 ## Current links
 
 - [Public contribution repository](https://github.com/MahdiRazaX/sirat-al-mustaqim)
-- [Quran 2:255 in Arabic and English](https://sirat-al-mustaqim-pwp6h6947-mahdi-7611s-projects.vercel.app/quran/?surah=2&ayah=255) · [Mizan](https://sirat-al-mustaqim-pwp6h6947-mahdi-7611s-projects.vercel.app/mizan/) · [Turath](https://sirat-al-mustaqim-pwp6h6947-mahdi-7611s-projects.vercel.app/turath/)
-- [English verse search](https://sirat-al-mustaqim-pwp6h6947-mahdi-7611s-projects.vercel.app/search/?q=slumber) · [Mizan evidence matrix](https://sirat-al-mustaqim-pwp6h6947-mahdi-7611s-projects.vercel.app/mizan/#wilayah-matrix) · [Turath source catalogue](https://sirat-al-mustaqim-pwp6h6947-mahdi-7611s-projects.vercel.app/turath/#archive)
+- [Quran 2:255 in Arabic and English](https://sirat-al-mustaqim-6dozxx5m1-mahdi-7611s-projects.vercel.app/quran/?surah=2&ayah=255) · [Mizan](https://sirat-al-mustaqim-6dozxx5m1-mahdi-7611s-projects.vercel.app/mizan/) · [Turath](https://sirat-al-mustaqim-6dozxx5m1-mahdi-7611s-projects.vercel.app/turath/)
+- [English verse search](https://sirat-al-mustaqim-6dozxx5m1-mahdi-7611s-projects.vercel.app/search/?q=slumber) · [Mizan evidence matrix](https://sirat-al-mustaqim-6dozxx5m1-mahdi-7611s-projects.vercel.app/mizan/#wilayah-matrix) · [Turath source catalogue](https://sirat-al-mustaqim-6dozxx5m1-mahdi-7611s-projects.vercel.app/turath/#archive)
 - [Page readiness](docs/PAGE-READINESS.md) and [execution plan](docs/EXECUTION-PLAN.md)
 
 The free Neon database is connected to Development and Preview. The reading edition is deployed manually using the source-only Vercel preparation script.

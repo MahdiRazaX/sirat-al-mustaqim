@@ -45,7 +45,7 @@ export function findEvidence(studies: VerseStudy[], query: string, heritage: Her
     }
     for (const ref of study.references) {
       add("Turath · Source", ref.work + " · " + ref.locator, ref.note ?? ref.question,
-        "/turath/#" + study.id + "-" + ref.id, [ref.id, ref.edition, ref.tradition].join(" "));
+        "/turath/#" + study.id + "-" + ref.id, [ref.id, ref.edition, ref.tradition, ref.transmission?.routes.flat().join(" ")].join(" "));
     }
     add("Mizan · Overview", study.title, study.comparison ?? study.scope, "/mizan/#" + study.id);
     const dossier = study.guide?.dossier;

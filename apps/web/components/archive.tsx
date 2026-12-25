@@ -21,7 +21,7 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
   const visible = records.filter(({study,ref,assessment}) =>
     (!shared || (counts.get(ref.id) ?? 0) > 1) && (!collection || study.guide?.dossier?.collections.includes(collection)) && (!tradition || tradition === ref.tradition)
     && (!filter || (filter === "attributed" ? assessment : !assessment))
-    && evidenceKey(query).split(" ").every(t => evidenceKey([ref.work,ref.locator,ref.edition,ref.id,assessment].join(" ")).includes(t)));
+    && evidenceKey(query).split(" ").every(t => evidenceKey([ref.work,ref.locator,ref.edition,ref.id,ref.transmission?.routes.flat().join(" "),assessment].join(" ")).includes(t)));
   const independent = heritage.filter(h => !shared && !tradition && filter!=="attributed"
     && (!collection || h.collection===collection)
     && evidenceKey(query).split(" ").every(t => evidenceKey([h.title,h.edition,h.locator,h.id].join(" ")).includes(t)));
@@ -31,7 +31,7 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
     <h2>Browse the archive</h2>
     <p>One record per digital locator. Open a study to see its account, variants and sources. Draft notes await review.</p>
     <div className="search-options">
-      <label>Work or locator<input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="e.g. Muslim 2408a"/></label>
+      <label>Work or locator, or narrator<input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="e.g. Muslim 2408a"/></label>
       <label>Collection<select value={collection} onChange={e=>setCollection(e.target.value)}><option value="">All collections</option>
         {collections.map(c=><option key={c}>{c}</option>)}</select></label>
       <label>Source tradition<select value={tradition} onChange={e=>setTradition(e.target.value)}><option value="">All traditions</option>
@@ -51,7 +51,7 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
       const uses = visible.filter(row=>row.ref.id===ref.id);
       return <li key={ref.id}>
         <p className="eyebrow">{ref.tradition} · {ref.edition}</p>
-        <h3><a href={ref.url}>{ref.work}</a></h3><p>{ref.locator}</p>
+        <h3><a href={ref.url}>{ref.work}</a></h3><p>{ref.locator}</p><Routes record={ref}/>
         {uses.map(({study,assessment})=><div key={study.id}>
           {uses.length > 1 && <p className="archive-use"><strong>{study.title}</strong><br/>{study.references.find(item => item.id === ref.id)?.note}</p>}
           {assessment && <p>{assessment}</p>}
@@ -78,10 +78,15 @@ export function SourcePair({study, hash}: {study: VerseStudy; hash: string}) {
   if (ids.length !== 2 || ids[0] === ids[1] || !refs[0] || !refs[1] || !dossier) {
     return <p className="notice" id={hash} tabIndex={-1}>This comparison is unavailable. <a href={"#"+study.id+"-sources"}>Check the study’s records</a></p>;
   }
+  const first = refs[0].transmission;
+  const second = refs[1].transmission;
+  const shared = first && second && [...new Set(first.routes.flat())]
+    .filter(name => name !== "his father" && !name.includes(" or ") && second.routes.flat().includes(name));
   return <section className="source-pair" tabIndex={-1} id={hash} aria-labelledby="pair-heading">
     <p className="eyebrow">Turath · Draft comparison</p>
     <h3 id="pair-heading">Compare source records</h3>
     <p>{dossier.proposition}</p>
+    {shared && <p><strong>Names in both records</strong> · {shared.join(", ") || "No matching labels"}. Short names and aliases may obscure identities. Label matches alone establish neither independence nor authenticity.</p>}
     <div className="reading-pair">
       {[refs[0], refs[1]].map((ref, i) => {
         const witness = dossier.witnesses.find(w => w.id === ref.id);
@@ -97,7 +102,7 @@ export function SourcePair({study, hash}: {study: VerseStudy; hash: string}) {
           </label>
           <h4><a href={ref.url}>{ref.work}</a></h4>
           <p>{ref.locator}<br/>{ref.tradition} · {ref.edition}</p>
-          <p>{ref.note ?? ref.question}</p>
+          <p>{ref.note ?? ref.question}</p><Routes record={ref}/>
           <p><strong>Attributed assessment</strong> · {witness?.assessment ?? "Not assessed here"}</p>
           {witness && <p><strong>Relevance</strong> · {witness.reason}</p>}
           <div className="study-links">
@@ -113,4 +118,14 @@ export function SourcePair({study, hash}: {study: VerseStudy; hash: string}) {
     <div className="study-links"><a href={"#"+study.id+"-narrative"}>Read the account</a>
       <Link href={"/mizan/#"+study.id+"-matrix"}>Full Mizan matrix</Link></div>
   </section>;
+}
+
+export function Routes({record}: {record: VerseStudy["references"][number]}) {
+  const t = record.transmission;
+  if (!t) return null;
+  return <div className="report-routes">
+    <p><strong>Transmission · draft</strong> · From the compiler’s informant toward the reporter</p>
+    {t.routes.map((route,i) => <p key={i}>{t.routes.length > 1 && <strong>Route {i+1} · </strong>}{route.join(" → ")}</p>)}
+    <p className="muted">{t.note} Based on {record.locator} · Checked {t.checked} · Awaiting review</p>
+  </div>;
 }

@@ -2,7 +2,7 @@
 
 import { StudyDirectory, HeritageAccount, DraftVersion } from "./study-directory";
 import { Dossier } from "./dossier";
-import { Archive, pairHash, SourcePair } from "./archive";
+import { Archive, Routes, pairHash, SourcePair } from "./archive";
 import { StudyPassages } from "./quran-reader";
 import { ReadingGuide, PassageLinks } from "./study-guide";
 
@@ -131,6 +131,7 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
             <p>{ref.note ?? ref.question}</p>
             <PassageLinks study={study} target={ref.id}/>
             <CitationLinks study={study} source={ref.id} mizan={mizan}/>
+            {!mizan && <Routes record={ref}/>}
             {mizan ? <Link className="text-link" href={`/turath/#${study.id}-${ref.id}`}>View archive record</Link>
               : <>
                 <p><strong>Attributed assessment</strong> · {study.guide?.dossier?.witnesses.find(w => w.id === ref.id)?.assessment ?? "Not assessed here"}</p>

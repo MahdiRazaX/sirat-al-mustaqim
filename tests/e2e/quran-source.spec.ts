@@ -587,3 +587,12 @@ test("review links verify the selected draft and reject stale or withdrawn recor
     await expect(page.locator(".study-directory")).toBeVisible();
   }
 });
+
+test("Turath finds narrators and distinguishes shared labels from authentication", async ({page})=>{
+  await page.goto("/turath/#archive");
+  await page.getByLabel("Work or locator").fill("Uqayl");
+  await expect(page.locator(".report-routes")).toHaveCount(2);
+  await page.goto("/turath/#fadak-pair~bukhari-4240~muslim-1759a");
+  await expect(page.locator(".source-pair")).toContainText("al-Layth, ʿUqayl, Ibn Shihāb, ʿUrwa, ʿĀʾishah");
+  await expect(page.locator(".source-pair .report-routes")).toHaveCount(2);
+});

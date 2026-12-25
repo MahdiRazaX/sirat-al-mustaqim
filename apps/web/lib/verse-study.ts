@@ -10,6 +10,7 @@ interface ReportReference {
   url: string;
   checked: string;
   question: string;
+  transmission?: ReturnType<typeof readTransmission>;
   note?: string;
 }
 export interface VerseStudy extends VerseReference {
@@ -61,7 +62,7 @@ export function readStudies(payload: unknown): VerseStudy[] {
         if (url.protocol !== "https:") throw new Error("The edition link is unavailable.");
         return { id: field(r, "id", slug), work: field(r, "work"), tradition: field(r, "tradition"),
           edition: field(r, "edition"), locator: field(r, "locator"), url: url.href,
-          checked: field(r, "checked", /^\d{4}-\d\d-\d\d$/u), question: field(r, "question"), note: r.note == null ? undefined : field(r, "note") };
+          checked: field(r, "checked", /^\d{4}-\d\d-\d\d$/u), question: field(r, "question"), transmission: r.transmission == null ? undefined : readTransmission(r.transmission), note: r.note == null ? undefined : field(r, "note") };
       }) };
   });
 }
@@ -84,4 +85,17 @@ export function readHeritage(payload:unknown): Heritage[] {
       checked:field(row,"checked",/^\d{4}-\d\d-\d\d$/u), narrative:field(row,"narrative"), limits:field(row,"limits"),
       related:row.related==null ? null : field(row,"related",slug)};
   });
+}
+
+export function readTransmission(value: unknown) {
+  const t = object(value);
+  if (!Array.isArray(t.routes) || !t.routes.length || t.routes.length > 20 ||
+      typeof t.note !== "string" || t.note.length > 500) throw new Error("Invalid transmission record");
+  const routes = t.routes.map((route: unknown): string[] => {
+    if (!Array.isArray(route) || route.length < 2 || route.length > 40 ||
+        route.some(n => typeof n !== "string" || !n.trim() || n.length > 160))
+      throw new Error("Invalid route");
+    return route;
+  });
+  return { routes, note: t.note, checked: field(t, "checked", /^\d{4}-\d\d-\d\d$/u) };
 }

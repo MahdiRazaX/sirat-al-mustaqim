@@ -26,3 +26,12 @@ test("blank input, withdrawn studies and mismatched verses cannot supply evidenc
   assert.deepEqual(findEvidence([], "ring"), []);
   assert.deepEqual(findEvidence([{ ...fixture, ayah: 54 }], "ring"), []);
 });
+
+test("narrator search resolves the source and rejects invalid routes", async () => {
+  const {readTransmission} = await import("../../apps/web/lib/verse-study");
+  const raw = {routes:[["First","Ḥasan"]],note:"",checked:"2026-12-24"};
+  const ref = {...fixture.references[0],transmission:readTransmission(raw)};
+  assert.equal(findEvidence([{...fixture,references:[ref]}],"hasan")[0].href,"/turath/#wilayah-sample-123");
+  for(const routes of [[],[[""]],[["First",null]],["First"]])
+    assert.throws(()=>readTransmission({...raw,routes}));
+});

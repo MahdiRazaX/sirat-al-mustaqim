@@ -53,6 +53,8 @@ try {
       for(const ref of r.references){
         const w=d.witnesses.find(x=>x.id===ref.id);
         html+='<h3 id="'+esc(id+"--"+ref.id)+'">'+link(ref.url,ref.work)+'</h3><p>'+esc(ref.edition+" · "+ref.locator+" · "+ref.checked)+'</p><p>'+esc(ref.note??ref.question)+'</p><p>'+esc(w.relation+" · "+w.reason)+'</p><p>'+esc(w.assessment??"No attributed assessment recorded here.")+'</p>';
+        const t=ref.transmission;
+        if(t) html+=section("Draft transmission · "+t.checked,[...t.routes.map(route=>route.join(" → ")),t.note].join("\n"));
       }
     }else html+=section(r.collection,r.narrative)+section("Limits",r.limits)+link(r.url,r.edition)+" · "+esc(r.locator+" · "+r.checked);
     html+='<p><a href="#top">Return to index</a></p></article>';

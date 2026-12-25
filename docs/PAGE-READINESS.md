@@ -1,4 +1,4 @@
-# Reading preview · December 19, 2026
+# Reading preview · December 24, 2026
 
 | Area | Available |
 | --- | --- |
@@ -41,3 +41,9 @@ The [private review packet](adr/0011-draft-review-packets.md) covers staged stud
 The private database now [checks proposed Mizan review bundles](adr/0012-mizan-review-bundles.md) for two theological reviewers, a separate editor and an independent publisher. No public route or release authority is attached to this check. The reading preview remains separate from editorial submissions.
 
 [Private recusal controls](adr/0013-review-recusals.md) prevent conflicted reviewers from supplying a qualifying decision across accounts and revisions of the same submission. A recorded rejection survives recusal. Human conflict adjudication and reviewer appointments remain outstanding.
+
+## Narrator lookup in the protected preview
+
+Search Turath by transliterated narrator name with or without diacritics. The draft index covers 32 paths in 23 selected reports from four collections. The comparison shows matching labels across branches. Aliases, abbreviated names and embedded speech still need human reconciliation. A name match has no effect on a Mizan finding.
+
+The private input contains pairs of reference ID and a record with routes (ordered name arrays), note and checked date. Run `node --env-file=.env.database.local --import tsx scripts/db-stage-routes.mjs data/private/routes.json` locally. Unknown references and conflicting data roll back the batch. Rebuild the private review packet after staging. Never transfer a decision across different revision hashes.
