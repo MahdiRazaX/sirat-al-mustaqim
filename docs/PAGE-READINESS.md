@@ -47,3 +47,7 @@ The private database now [checks proposed Mizan review bundles](adr/0012-mizan-r
 Search Turath by transliterated narrator name with or without diacritics. The draft index covers 44 paths in 28 selected reports from six collections. The comparison shows matching labels across branches. Aliases, abbreviated names and embedded speech still need human reconciliation. A name match has no effect on a Mizan finding.
 
 The private input contains pairs of reference ID and a record with routes (ordered name arrays), note and checked date. Run `node --env-file=.env.database.local --import tsx scripts/db-stage-routes.mjs data/private/routes-all.json` locally. Unknown references and conflicting data roll back the batch. Rebuild the private review packet after staging. Never transfer a decision across different revision hashes.
+
+## Reader navigation
+
+The verse field accepts English words across all 114 chapters. Linked matches open the study, evidence matrix or source list directly. Context and manuscript links retain their distinct labels. Both study directories filter by verse and title. Each Mizan scale preview shows the draft proposition and what would clarify it. Turath can limit the archive to records with mapped routes. Frosted navigation uses an opaque fallback with reduced transparency. Reading panels remain solid cream.

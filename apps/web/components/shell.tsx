@@ -14,13 +14,17 @@ export function Shell({ children }: { children: React.ReactNode }) {
   return <>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <div className="preview-banner">Reading preview <span>·</span> Pending scholarly review</div>
-    <header className="site-header">
+    <header className="site-header" onBlur={e=>{
+      if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setMenuOpen(false);
+    }} onKeyDown={event=>{
+      if (menuOpen && event.key === "Escape") { setMenuOpen(false); menuButton.current?.focus(); }
+    }}>
       <div className="header-inner">
         <Link className="brand-link" href="/" aria-label="Ṣirāṭ al-Mustaqīm home"><strong>Ṣirāṭ al-Mustaqīm</strong><span lang="ar" dir="rtl">الصراط المستقيم</span></Link>
         <nav className="desktop-nav" aria-label="Primary">{links}</nav>
         <div className="header-actions"><Link href="/search" className="header-search" aria-label="Search the encyclopedia"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Search</span></Link><button className="menu-toggle" ref={menuButton} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? "Close" : "Menu"}</button></div>
       </div>
-      {menuOpen ? <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile primary" onKeyDown={(event) => { if (event.key === "Escape") { setMenuOpen(false); menuButton.current?.focus(); } }}>{links}<Link href="/methodology" onClick={() => setMenuOpen(false)}>Methodology</Link></nav> : null}
+      {menuOpen ? <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile primary">{links}<Link href="/methodology" onClick={() => setMenuOpen(false)}>Methodology</Link></nav> : null}
     </header>
     <main id="main-content" className="site-main" tabIndex={-1}>{children}</main>
     <footer className="site-footer"><div className="page-container"><div className="footer-top"><div className="footer-brand"><Link href="/">Ṣirāṭ al-Mustaqīm</Link><p lang="ar" dir="rtl">الصراط المستقيم</p><p className="muted">The Islamic Encyclopedia</p></div><div className="footer-links"><div><span className="eyebrow">The collection</span><Link href="/quran">Quran</Link><Link href="/mizan">Mizan</Link><Link href="/turath">Turath</Link></div><div><span className="eyebrow">The institution</span><Link href="/about">About the project</Link><Link href="/methodology">Methodology</Link><Link href="/licenses">Licenses & sources</Link></div></div></div><div className="footer-bottom"><span>Free access. Careful research. Accountable scholarship.</span><span>Development edition · 2026</span></div></div></footer>

@@ -174,6 +174,15 @@ test('PostgreSQL stores the actual source witness immutably and exposes a separa
       await stageStudy(admin!);
       const search = async (q: string, phrase = false, linked = false, page = 1, surah: number | null = null) =>
         (await app!.query('SELECT sirat_sources.search_english($1,$2,$3,$4,$5) AS data', [q, phrase, linked, page, surah])).rows[0].data;
+      // A real search in every chapter, including the shortest surahs.
+      for (let chapter=1; chapter<=114; chapter++) {
+        const firstVerse = source.verses.find((v:{surah:number})=>v.surah===chapter);
+        const word = firstVerse.text.match(/[a-z]{2,}/i)?.[0];
+        assert.ok(word);
+        const hits = await search(word,false,false,1,chapter);
+        assert.equal(hits.verses[0].surah,chapter);
+        assert.equal(hits.verses[0].text,firstVerse.text);
+      }
       for (const role of ['sirat_public_reader', 'sirat_ai', 'sirat_app']) {
         for (const signature of ["sirat_sources.manuscript_passages()", "sirat_sources.search_english(text,boolean,boolean,integer,integer,boolean)"]) {
           assert.equal((await admin!.query("SELECT has_function_privilege($1,$2::text,'EXECUTE') AS allowed", [role,signature])).rows[0].allowed,false);

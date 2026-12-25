@@ -256,11 +256,11 @@ test("English words, phrases, pagination and direct research connections", async
   await english.getByText(/With studies/).click();
   await expect(english.locator("li")).toHaveCount(1);
   await expect(english.getByText("Quran 1:6")).toHaveAttribute("href","/quran/?surah=1&ayah=6");
-  await expect(english.getByText("Turath")).toHaveAttribute("href","/turath/#straight-path");
-  await english.getByText("Mizan").click();
+  await expect(english.getByRole("link",{name:"Turath",exact:true})).toHaveAttribute("href","/turath/#straight-path");
+  await english.getByRole("link",{name:"Mizan",exact:true}).click();
   await expect(page.locator(".balance")).toContainText("Pending scholarly review");
   await page.goto("/search/?q=slumber&scope=linked");
-  await english.getByText("Turath").click();
+  await english.getByRole("link",{name:"Turath",exact:true}).click();
   await expect(page.locator("#ayat-al-kursi-account")).toBeVisible();
   for (const bad of ["q=%25%25","q=mercy&page=0","q=a&q=b","q=mercy&surah=115","q=test&scope=private"]) {
     expect((await page.request.get("/api/quran/search/?"+bad)).status()).toBe(400);
@@ -595,4 +595,28 @@ test("Turath finds narrators and distinguishes shared labels from authentication
   await page.goto("/turath/#fadak-pair~bukhari-4240~muslim-1759a");
   await expect(page.locator(".source-pair")).toContainText("al-Layth, ʿUqayl, Ibn Shihāb, ʿUrwa, ʿĀʾishah");
   await expect(page.locator(".source-pair .report-routes")).toHaveCount(2);
+});
+
+test("English search leads directly to evidence, scales and mapped Turath records",async ({page})=>{
+  await page.setViewportSize({width:390,height:844});
+  await page.emulateMedia({reducedMotion:"reduce"});
+  await page.goto("/quran/");
+  await page.getByLabel("Go to a verse").fill("slumber");
+  await page.locator(".quran-reader-controls").getByRole("button",{name:"Search"}).click();
+  const results = page.locator("#english");
+  await expect(results.getByText("Source records").first()).toHaveAttribute("href","/turath/#ayat-al-kursi-sources");
+  await results.getByText("Evidence matrix").first().click();
+  const matrix = page.locator("#ayat-al-kursi-evidence");
+  await expect(matrix).toBeVisible();
+  await expect.poll(()=>matrix.evaluate(el=>el.getBoundingClientRect().top >= document.querySelector(".site-header")!.getBoundingClientRect().bottom)).toBeTruthy();
+  await page.goto("/mizan/");
+  await page.getByLabel("Find a study").fill("saqifah");
+  await expect(page.locator(".study-directory li")).toHaveCount(1);
+  await page.getByText("Inspect the scale").click();
+  await expect(page.locator(".scale-preview figcaption")).toHaveText("Pending scholarly review");
+  await page.goto("/turath/#archive");
+  await page.getByLabel("Has a transmission route").check();
+  await expect(page.locator(".archive .report-routes")).toHaveCount(28);
+  await page.getByText("Clear filters").click();
+  await expect(page.getByLabel("Has a transmission route")).not.toBeChecked();
 });

@@ -62,6 +62,7 @@ export function EnglishResults({ params }: {params: string}) {
   const pages = Math.ceil(count / 10);
   return <section id="english" className="english-results" aria-labelledby="english-title" tabIndex={-1}>
     <h2 id="english-title">Quran in English</h2>
+    <p className="muted">Search all 114 surahs or choose a chapter. Select “With studies” to find verses connected to Mizan and Turath.</p>
     <div className="search-options">
       <label>Match <select value={options.get("mode") || "words"} onChange={e => router.push(url("mode", e.target.value))}>
         <option value="words">All words</option><option value="phrase">Exact phrase</option>
@@ -89,6 +90,8 @@ export function EnglishResults({ params }: {params: string}) {
               return <div className="study-links" key={id}>
                 <strong>{topic.related ? "Related study · " : ""}{topic.name}</strong>
                 <Link href={"/mizan/#"+id}>Mizan</Link><Link href={"/turath/#"+id}>Turath</Link>
+                <Link href={"/mizan/#"+id+"-evidence"}>Evidence matrix</Link>
+                <Link href={"/turath/#"+id+"-sources"}>Source records</Link>
               </div>;
             })}
             <ContextLinks contexts={v.contexts} surah={v.surah} ayah={v.ayah}/>

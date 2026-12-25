@@ -9,6 +9,7 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
   const [tradition, setTradition] = useState("");
   const [filter, setFilter] = useState("");
   const [shared, setShared] = useState(false);
+  const [routesOnly, setRoutesOnly] = useState(false);
   const [query, setQuery] = useState("");
   const records = studies.flatMap(s => s.references.map(ref => ({
     study: s, ref, assessment:s.guide?.dossier?.witnesses.find(w => w.id === ref.id)?.assessment
@@ -19,10 +20,10 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
   for (const {ref} of records) counts.set(ref.id, (counts.get(ref.id) ?? 0) + 1);
   const total = counts.size;
   const visible = records.filter(({study,ref,assessment}) =>
-    (!shared || (counts.get(ref.id) ?? 0) > 1) && (!collection || study.guide?.dossier?.collections.includes(collection)) && (!tradition || tradition === ref.tradition)
+    (!routesOnly || ref.transmission) && (!shared || (counts.get(ref.id) ?? 0) > 1) && (!collection || study.guide?.dossier?.collections.includes(collection)) && (!tradition || tradition === ref.tradition)
     && (!filter || (filter === "attributed" ? assessment : !assessment))
     && evidenceKey(query).split(" ").every(t => evidenceKey([ref.work,ref.locator,ref.edition,ref.id,ref.transmission?.routes.flat().join(" "),assessment].join(" ")).includes(t)));
-  const independent = heritage.filter(h => !shared && !tradition && filter!=="attributed"
+  const independent = heritage.filter(h => !routesOnly && !shared && !tradition && filter!=="attributed"
     && (!collection || h.collection===collection)
     && evidenceKey(query).split(" ").every(t => evidenceKey([h.title,h.edition,h.locator,h.id].join(" ")).includes(t)));
   const unique = Array.from(new Map(visible.map(row => [row.ref.id,row.ref])).values());
@@ -39,9 +40,10 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
       <label>Assessment<select value={filter} onChange={e=>setFilter(e.target.value)}><option value="">All records</option>
         <option value="attributed">Attributed assessment</option><option value="none">None recorded here</option></select></label>
     </div>
+    <label className="archive-shared"><input type="checkbox" checked={routesOnly} onChange={e=>setRoutesOnly(e.target.checked)}/> Has a transmission route</label>
     <label className="archive-shared"><input type="checkbox" checked={shared} onChange={e => setShared(e.target.checked)}/> Cited in more than one study</label>
     <p role="status">{unique.length+independent.length} of {total+heritage.length} records · {total+heritage.length-unique.length-independent.length} excluded by filters</p>
-    <button className="text-link" onClick={()=>{setCollection(""); setTradition(""); setFilter(""); setQuery(""); setShared(false);}}>Clear filters</button>
+    <button className="text-link" onClick={()=>{setCollection(""); setTradition(""); setFilter(""); setQuery(""); setShared(false); setRoutesOnly(false);}}>Clear filters</button>
     <p className="muted">An absent assessment means no grade is recorded here. Assessments use their named scholar’s or edition’s criteria.</p>
     {independent.length>0 && <section className="heritage-index">
       <h3>Heritage readings</h3>

@@ -4,15 +4,18 @@ import type { Heritage, VerseStudy } from "../lib/verse-study";
 import { topics } from "../lib/topics";
 import { readerURL } from "../lib/quran-reference";
 import { scaleState } from "../lib/mizan";
+import { evidenceKey } from "../lib/evidence-search";
 import { Scale } from "./dossier";
 
 export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];mizan:boolean;heritage:Heritage[]}) {
+  const [query, setQuery] = useState("");
+  const matches = (text:string) => evidenceKey(query).split(" ").every(word=>evidenceKey(text).includes(word));
   const [collection, setCollection] = useState("");
   const collections = Array.from(new Set([...studies.flatMap(s => s.guide?.dossier?.collections ?? []), ...heritage.map(h=>h.collection)])).sort();
-  const records = mizan ? [] : heritage.filter(h=>!collection || h.collection===collection);
+  const records = mizan ? [] : heritage.filter(h=>(!collection || h.collection===collection) && matches([h.title,h.locator,h.collection].join(" ")));
   const available = topics.flatMap(topic => {
     const study = studies.find(s => s.id === topic.id && s.surah + ":" + s.ayah === topic.verse);
-    return study && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
+    return study && matches([topic.name,topic.verse,study.title,study.id,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
   });
   return <section className="study-directory" id="directory" tabIndex={-1}>
     <div className="directory-heading">
@@ -25,6 +28,10 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
         </div>
       </div>
       {mizan && <Scale state={scaleState("pending","pending_review")}/>}
+    </div>
+    <div className="search-options directory-search">
+      <label>Find a study by topic or verse<input type="search" value={query} placeholder="Fadak, Saqifah, 2:255…" onChange={e=>setQuery(e.target.value)}/></label>
+      {query && <button type="button" className="text-link" onClick={()=>setQuery("")}>Clear search</button>}
     </div>
     {!mizan && <div className="collection-filters" role="group" aria-label="Filter accounts">
       {["", ...collections].map(c => <button key={c} aria-pressed={c===collection} onClick={()=>setCollection(c)}>{c || "All accounts"}</button>)}
@@ -40,6 +47,15 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
         <p className="eyebrow">{mizan ? "Pending scholarly review" : study.guide?.dossier?.collections.join(" · ")}</p>
         <h3><a href={"#"+study.id}>{topic.name}</a></h3>
         <p>{mizan ? study.title : study.guide?.dossier?.setting ?? study.scope}</p>
+        {mizan && study.guide?.dossier && <details className="scale-preview">
+          <summary>Inspect the scale</summary>
+          <div className="assessment-head">
+            <div><strong>{study.guide.dossier.proposition}</strong>
+            <p>What would clarify it? {study.guide.dossier.test}</p></div>
+            <Scale state={scaleState("pending","pending_review")}/>
+          </div>
+          <a href={"#"+study.id+"-positions"}>Compare named positions</a>
+        </details>}
       </div>
       <div className="study-links">
         <Link href={readerURL(study.surah,study.ayah)}>{topic.related ? "Related verse" : "Quran"} {topic.verse}</Link>

@@ -19,6 +19,7 @@ interface Props {
 export function VerseJump({ id, label, initial = "", topics = false, catalogue = [], onOpen }: Props) {
   const router = useRouter();
   const active = useRef<AbortController | null>(null);
+  const [english, setEnglish] = useState(false);
   const [message, setMessage] = useState("");
   const [matches, setMatches] = useState<VerseReference[]>([]);
   useEffect(() => () => active.current?.abort(), []);
@@ -86,12 +87,12 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
   }
 
   return <form className={topics ? "verse-jump" : "verse-jump reader-jump"} action={topics ? "/search/" : "/quran/"} method="get" onSubmit={submit}>
-    <label htmlFor={id}>{label}</label>
+    <label htmlFor={id}>{label}{onOpen && <span aria-hidden="true" className="reader-hint"> or search in English</span>}</label>
     <div className="search-box">
       <input id={id} type="text" name={topics ? "q" : "ref"} dir="auto" autoComplete="off" enterKeyHint={topics ? "search" : "go"}
         placeholder={topics ? "Verse, English words or report" : "2:255, Arabic or English words"} maxLength={4096}
-        defaultValue={initial} required onChange={reset} aria-describedby={message ? id + "-status" : undefined}/>
-      <button type="submit">{topics ? "Search" : "Open verse"}</button>
+        defaultValue={initial} required onChange={event => {reset(); setEnglish(/[a-z]/i.test(event.target.value));}} aria-describedby={message ? id + "-status" : undefined}/>
+      <button type="submit">{topics || english ? "Search" : "Open verse"}</button>
     </div>
     <p className="quran-reference-error" id={id + "-status"} role="status">{message}</p>
     {matches.length > 0 && <ul className="verse-matches" aria-label="Matching verses">{matches.map(ref =>
