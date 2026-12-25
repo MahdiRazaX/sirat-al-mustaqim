@@ -1,6 +1,6 @@
 # Mizan Methodology
 
-Status: specification and proposed implementation rubric. The institution's human scholarly governance must ratify a methodology version before live findings are issued. No religious proposition is assessed by this document.
+AI comparison v1 permits documented, non-directional AI evaluations under the amended constitution. The following rubric covers separately endorsed directional findings. The institution's human scholarly governance must ratify a methodology version before live findings are issued. No religious proposition is assessed by this document.
 
 ## What Mizan assesses
 

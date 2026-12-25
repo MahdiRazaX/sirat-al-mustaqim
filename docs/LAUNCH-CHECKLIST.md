@@ -1,5 +1,7 @@
 # Release checklist
 
+**December 25, 2026 amendment.** [AI comparison v1](adr/0014-ai-editions.md) publishes documented AI assessments independently of optional human endorsement. Earlier human-only gates below apply to the endorsed collection. Source permissions and Quran integrity remain mandatory.
+
 This is a future launch gate, not authorization to provision, deploy or publish now. Proposed release: January 1, 2027. A human owner records the final scope and decision.
 
 ## Knowledge and rights

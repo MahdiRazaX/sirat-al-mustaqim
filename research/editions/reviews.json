@@ -1,0 +1,178 @@
+[
+  {
+    "id": "ayat-al-kursi",
+    "draftHash": "89e65039f9a1a0a3fdc34f65ab253f785fe8ff5010c82fe5bbedb18bfc622c57",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Sustaining authority is a coherent reading of 2:255. The link between preservation and the absence of fatigue explains why the image matters, even without deciding what kind of reality the kursī denotes.",
+      "challenge": "An account that gives the kursī a distinct referent can retain the same point about divine power. A report about the verse’s excellence cannot decide between these readings.",
+      "test": "Compare the referents of the pronouns in the final clauses with the distinction between kursī and throne in the cited account. Test whether either reading rules out the other."
+    }
+  },
+  {
+    "id": "divine-justice",
+    "draftHash": "4ee1065fccb940e4e50b9a31bef4347ce5956d2d6b985f7dc4b88ab2b962abbd",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Justice and generosity can coexist in 4:40. Paying less than a person is owed and granting more than a person earned are different actions. The second need not entail the first.",
+      "challenge": "If two people have an equal claim and only one receives an increase, the fairness of the distribution remains a separate question.",
+      "test": "Specify which entitlement each commentary assumes. Then ask whether an increase for one recipient deprives another of anything due."
+    }
+  },
+  {
+    "id": "fadak",
+    "draftHash": "dbc5e3958ee7a0195c1244509da7bfd9b323246d0b7824137d481b7feeb5a702",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Even if inheritance in 27:16 includes wealth, that interpretation leaves the legal status of Fadak open. An inheritance claim and a claim that ownership had already transferred require different evidence.",
+      "challenge": "Singling out Solomon may point to a particular office. Yet a narrative can single out one heir for reasons other than the exclusion of property.",
+      "test": "Identify the precise property claim in each report, then examine the scope of the proposed exception. Treat the shared transmission segment in the two reports as a dependency."
+    }
+  },
+  {
+    "id": "ghadir-khumm",
+    "draftHash": "c4540399bb411a40f3996bbb2760fc350193af685192db21a8162f5c32497f80",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The duty to convey revelation in 5:67 is compatible with a specific announcement at Ghadir. Establishing a connection to that occasion and establishing what authority the announcement conferred are separate tasks.",
+      "challenge": "The warning and promise of protection can support a high-stakes occasion. They also make sense under a general duty to convey difficult teachings.",
+      "test": "Compare evidence dating the verse to the event separately from evidence explaining mawlā. Ask which conclusion survives if either link is disputed."
+    }
+  },
+  {
+    "id": "imamate",
+    "draftHash": "81ba576502060a3fc5d96864775936db0045dfb8fc06c6fbe82178377186364e",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The dispute in 2:124 turns on time. Excluding a person while unjust and excluding anyone with any history of injustice yield different eligibility rules.",
+      "challenge": "A covenant of exemplary leadership might require an unbroken record. The present status of a person alone would then be too narrow a criterion.",
+      "test": "Apply each reading to a person who repented before appointment. Look for a grammatical or contextual reason that resolves that specific case."
+    }
+  },
+  {
+    "id": "infallibility",
+    "draftHash": "dd6101fb0a7a79674b9f9ce31075cc7f1d948565dab07449fef2311af46df2a1",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The scope of speech in 53:3–4 matters more here than the strength of the denial. A claim about transmitting revelation cannot by itself determine every category of prophetic speech.",
+      "challenge": "A report permitting a listener to record speech can support a wider teaching role. The circumstances of that permission still affect how far it extends.",
+      "test": "Classify the speech in the cited report as recitation, instruction or ordinary conversation. Check which of those categories each argument actually covers."
+    }
+  },
+  {
+    "id": "manzilah",
+    "draftHash": "26bfb33066b20440de1a8448dc6659c2f588a6bbebdc242fc6bffbbb76751e32",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The analogy with Aaron supports a position of trust. Inferring succession after death requires showing that the comparison extends beyond the immediate delegation.",
+      "challenge": "The explicit exception concerning prophethood gives a broader reading real force. A single exception can also clarify a comparison without transferring every feature.",
+      "test": "Compare the circumstances in both reports with the request for assistance in 20:29. Identify any wording that specifies the duration of the appointment."
+    }
+  },
+  {
+    "id": "mubahilah",
+    "draftHash": "e22b4a21684413ec958b0df3f285fc72ddf12c6a1224b75f0db9d28b808042e4",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The strongest distinction in 3:61 is between participation and grammatical assignment. Participation supports exceptional closeness. Assigning a participant to a particular expression adds an interpretive step.",
+      "challenge": "Once the children and women are identified, the remaining category offers a plausible argument by elimination. That argument assumes the categories exhaust the functions of those present.",
+      "test": "Look for an explicit assignment of names to categories in each report. Record separately any assignments inferred from the composition of the group."
+    }
+  },
+  {
+    "id": "occultation",
+    "draftHash": "971bc3b56719395bc8505f320153487e0b43a4bbe8eac8d92b0ec2f3b621b6d9",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "A later application of 28:5 can draw on a pattern of vindication while preserving the passage’s historical setting. The pattern by itself gives no timetable for occultation.",
+      "challenge": "A transmitted interpretation might identify a future application more precisely than an analogy could. Its weight depends on its transmission and wording.",
+      "test": "Separate the report about absence from the report about lineage. Check whether either explicitly interprets this particular verse."
+    }
+  },
+  {
+    "id": "purification",
+    "draftHash": "36953299dba75d433eb93e925803dbbd9f45db228ebc543181f33ae303151dd6",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The argument for including the people under the cloak is stronger than the inference that every other person is excluded. An act identifying a group does not automatically define its outer boundary.",
+      "challenge": "A shift in address and a report distinguishing specific people could together support a narrower reading than the surrounding context suggests.",
+      "test": "Compare the response to the question about inclusion across the cited versions. Distinguish membership in the gathering from the scope of the purification clause."
+    }
+  },
+  {
+    "id": "saqifah",
+    "draftHash": "dcc4c44bc90a6f1db40553db3964f59555296da5d19d123965383d42f2401370",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Consultation in 42:38 supplies a principle. Applying it to the initial pledge requires a further rule about who could decide, who participated and whether succession was open to selection.",
+      "challenge": "An urgent decision followed by wider assent could be defended as a staged consultation. Later acceptance would still need its own evidence and criteria.",
+      "test": "Separate the initial meeting from subsequent pledges. For each stage identify whose assent the argument requires and which testimony records it."
+    }
+  },
+  {
+    "id": "straight-path",
+    "draftHash": "6aa09dcd4975a50cd0be787be8b66abb5c897e8ee79c94f8b32d743f09a51813",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "A believer can coherently ask for guidance repeatedly. Recognizing the path, remaining on it and deciding how to act in a new situation are distinct needs.",
+      "challenge": "Identifying a guide gives the petition a more specific object. That interpretation can coexist with a continuing need for guidance.",
+      "test": "Compare the object of guidance in the commentaries with the function of the petition in prayer. Ask whether either reading requires guidance to be a one-time event."
+    }
+  },
+  {
+    "id": "succession",
+    "draftHash": "fd17b7460fb8ce5dcaa06df7d6e185ee1ea3750f386763f55cae341c5833488b",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The command to warn relatives in 26:214 leaves open what was said at a particular gathering. A succession claim depends on the wording and transmission of the appointment account.",
+      "challenge": "An account of a public warning that omits appointment language may describe another occasion. Its silence has limited force against a separate gathering.",
+      "test": "Compare audience, setting and sequence before treating the accounts as variants. Then isolate the exact language alleged to confer office."
+    }
+  },
+  {
+    "id": "thaqalayn",
+    "draftHash": "445adf91581296d0804fd7f396dc0b847bbbd42448f5408db8c5104dbe0c6f19",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The obligation to care for the Household and the obligation to follow its teaching differ in scope. The strength of the second inference depends on which command governs which object in each version.",
+      "challenge": "A version joining the Book and Household under one instruction can support a shared obligation. Reading that wording into every transmission would erase a relevant difference.",
+      "test": "Trace the governing verb in each version independently. Compare the resulting obligations before connecting them to the authority discussed in 4:59."
+    }
+  },
+  {
+    "id": "twelve-successors",
+    "draftHash": "1e2062ccd23e9ffb947745cd261fdfae3d62963bd2787f5dea2b869cd7b3bd17",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "A count of twelve can constrain a proposed identification, but several lists can satisfy the same number. A numerical parallel with 5:12 cannot select a unique list.",
+      "challenge": "A naming tradition could supply the missing identification. It would need to establish that it concerns the same office and sequence as the reports being explained.",
+      "test": "Compare the scope of the office, lineage and order of succession. Test a proposed list against all three criteria independently of the numerical match."
+    }
+  },
+  {
+    "id": "wilayah",
+    "draftHash": "8c76578fb8a7c957127878fc78f876f2d2a422a9100df95d6176744fe44a6316",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "An individual occasion for 5:55 and a general rule for believers can coexist. Even accepting the ring account leaves the question of exclusive reference open.",
+      "challenge": "Reading the final phrase as the timing of a particular gift narrows the possible referent. That supports a specific example more directly than it establishes exclusivity.",
+      "test": "Compare the grammatical readings with the cited reports in al-Ṭabarī. Look for a separate reason to restrict the rule to the individual associated with the occasion."
+    }
+  }
+]

@@ -12,9 +12,9 @@
 2. **Reason:** expose premises, assumptions, inferential steps and counterarguments. A sound inference and a sound premise are separate questions.
 3. **Evidence:** cite original works through identified editions and locators. Trace quotation and translation provenance.
 4. **History:** preserve accounts, variants and contested dates without collapsing them into a single unsupported story.
-5. **Scholarship:** qualified humans review knowledge. Invite Sunni scholars to participate, review and challenge research. Disclose limitations in representation.
+5. **Scholarship:** AI may research, challenge, review and publish documented original analysis autonomously. Human review and endorsement are optional. Invite Sunni scholars to participate, review and challenge research. Disclose limitations in representation.
 6. **Openness:** public access is free. Source code is open source. Data is open only where its rights permit the proposed distribution.
-7. **Accountability:** publication, correction, withdrawal and assessment changes have named human authorization and an auditable history. AI has no publishing authority.
+7. **Accountability:** every edition identifies its origin, evidence snapshot, method and revision. Preserve objections, uncertainty and corrections. AI may issue new documented editions. Only a human can grant their own endorsement.
 8. **Dignity:** critique propositions and methods without insulting communities or living individuals. Scholarly disagreement remains visible.
 
 ## What the institution promises readers
@@ -27,6 +27,8 @@ The encyclopedia does not announce that academia has universally established the
 
 Quran, Mizan and Turath are the permanent core. Library, encyclopedia, contribution, timeline and calendar experiences serve the same knowledge database. A later Atlas may visualize sourced relationships; it is not a week-one dependency. No advertisements, engagement traps or competitive sect scoring belong in the core experience.
 
-## Ratification
+## Owner amendment · December 25, 2026
 
-This records product decisions accepted in the planning conversation. Detailed review procedures, reviewer qualifications and Mizan assessment criteria in this kit are implementation defaults pending owner and scholarly governance ratification before theological publication. No board, legal organization or academic endorsement is implied to exist.
+This amendment supersedes earlier human-only publication requirements for AI research. An AI edition must identify the proposition, evidence with edition and locator, reasoning, counterargument, test for revision, authorship, date and limitations. A citation documents a source. It cannot establish authenticity, independence, permission or neutrality by itself. Unresolved claims must be qualified or withheld.
+
+AI comparison v1 permits original analysis and bibliographic links. It grants no rights to republish third-party texts or modify Quran witnesses. The separate optional human endorsement process retains conflict and revision controls. No institutional endorsement is inferred from publication. Readers may challenge any edition.

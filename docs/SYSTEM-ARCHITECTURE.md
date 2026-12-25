@@ -1,5 +1,7 @@
 # System architecture
 
+**December 25, 2026 amendment.** [AI comparison v1](adr/0014-ai-editions.md) publishes documented AI assessments independently of optional human endorsement. Earlier human-only gates below apply to the endorsed collection. Source permissions and Quran integrity remain mandatory.
+
 Status: implementation baseline proposed in this package, 13 December 2026. Product and editorial decisions come from the approved conversation; engineering details below are reviewable defaults. No hosted project, repository, database or deployment has been created.
 
 ## Shape of the application

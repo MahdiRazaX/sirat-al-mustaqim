@@ -13,7 +13,15 @@ interface ReportReference {
   transmission?: ReturnType<typeof readTransmission>;
   note?: string;
 }
+export function readEdition(value:unknown) {
+  const e=object(value), a=object(e.analysis);
+  if (e.method!=="AI comparison v1" || a.scope!=="original-analysis-links-only") throw new Error("Invalid AI method");
+  return {id:field(e,"id",slug),verse:field(e,"verse"),digest:field(e,"digest",/^[a-f0-9]{64}$/),
+    issued:field(e,"issued",/^\d{4}-\d\d-\d\dT/).slice(0,10),model:field(a,"model"),
+    answer:field(a,"answer"),challenge:field(a,"challenge"),test:field(a,"test")};
+}
 export interface VerseStudy extends VerseReference {
+  edition?: ReturnType<typeof readEdition>;
   draftHash?:string;
   id: string;
   title: string;

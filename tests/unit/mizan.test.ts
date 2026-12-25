@@ -4,7 +4,7 @@ import { scaleState, coverageRules, comparisonRules } from "../../apps/web/lib/m
 import { readGuide } from "../../apps/web/lib/study-guide";
 
 test("only known released qualitative findings can move the scale", () => {
-  const pending = { label: "Pending scholarly review", direction: "level" };
+  const pending = { label: "No directional rating", direction: "level" };
   for (const state of ["pending", "withdrawn", "approved", "draft"]) {
     for (const finding of ["supports_shia_position","supports_sunni_position","inconclusive","common_ground"]) {
       assert.deepEqual(scaleState(state,finding),pending);

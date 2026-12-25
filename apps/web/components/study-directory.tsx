@@ -19,9 +19,9 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
   });
   return <section className="study-directory" id="directory" tabIndex={-1}>
     <div className="directory-heading">
-      <div><h2>{mizan ? "Questions under review" : "Accounts and collections"}</h2>
-        <p>{mizan ? "Read the named positions, inspect each witness and examine objections. The scales stay level until independent reviewers and a human publisher release a finding."
-          : "Follow each account through its narrators, variants and sources. These readings are drafts awaiting independent review."}</p>
+      <div><h2>{mizan ? "Research questions" : "Accounts and collections"}</h2>
+        <p>{mizan ? "Read the named positions, inspect each witness and examine objections. Read the AI assessment for each published question. A level scale means no position has been ranked."
+          : "Follow each account through its narrators, variants and sources. AI assessments are labelled separately from working notes."}</p>
         <div className="study-links">
           {mizan ? <Link href="/methodology/">How the scale works</Link> : <a href="#archive">Browse all source records</a>}
           <Link href="/search/">Search the collection</Link>
@@ -44,14 +44,14 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
     </section>}
     <ol>{available.map(({topic,study}) => <li key={study.id}>
       <div>
-        <p className="eyebrow">{mizan ? "Pending scholarly review" : study.guide?.dossier?.collections.join(" · ")}</p>
+        <p className="eyebrow">{mizan ? (study.edition ? "Published AI analysis" : "Working notes") : study.guide?.dossier?.collections.join(" · ")}</p>
         <h3><a href={"#"+study.id}>{topic.name}</a></h3>
         <p>{mizan ? study.title : study.guide?.dossier?.setting ?? study.scope}</p>
         {mizan && study.guide?.dossier && <details className="scale-preview">
           <summary>Inspect the scale</summary>
           <div className="assessment-head">
             <div><strong>{study.guide.dossier.proposition}</strong>
-            <p>What would clarify it? {study.guide.dossier.test}</p></div>
+            {study.edition && <p>{study.edition.answer}</p>}<p>What would clarify it? {study.guide.dossier.test}</p></div>
             <Scale state={scaleState("pending","pending_review")}/>
           </div>
           <a href={"#"+study.id+"-positions"}>Compare named positions</a>

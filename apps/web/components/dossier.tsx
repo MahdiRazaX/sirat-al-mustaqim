@@ -76,9 +76,9 @@ export function Dossier({study, mizan, studies, hash}: {study: VerseStudy; mizan
   }
   return <section className="assessment" id={study.id+"-matrix"} tabIndex={-1}>
     <div className="assessment-head">
-      <div><p className="eyebrow">Proposition under review</p><h3>{d.proposition}</h3>
+      <div><p className="eyebrow">Proposition examined</p><h3>{d.proposition}</h3>
         <p>{study.method} · Unratified</p>
-        <p>The level beam indicates an open review. No finding has been issued.</p></div>
+        <p>The level beam indicates no directional rating. The analysis evaluates the proposition without ranking traditions.</p></div>
       <Scale state={scaleState("pending", "pending_review")}/>
     </div>
     <div className="study-links"><a href={"#"+study.id+"-positions"}>Named readings</a><a href={"#"+study.id+"-evidence"}>Evidence matrix</a>

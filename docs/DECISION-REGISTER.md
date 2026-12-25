@@ -20,7 +20,7 @@ The referenced chat is **Unseen Quran Occurrences**, conversation `6b19f7d8-165c
 | D08 | Quran, Mizan and Turath are permanent core pillars | Continued acceptance of narrowed core |
 | D09 | Open-source software and legally permitted open data; free public knowledge access | Final MIZAN development decisions and continued planning |
 | D10 | Anyone with a verified account may contribute | Explicit final governance decision |
-| D11 | Everything AI produces for publication requires human approval | Explicit final governance decision |
+| D11 | AI research may be reviewed and released autonomously under AI comparison v1. Human endorsements are optional | Owner amendment December 25, 2026 |
 | D12 | Invite Sunni scholars, including review and challenges | Explicit final governance decision |
 | D13 | Focus on Sunni and Twelver Shia comparison | Explicit final scope decision |
 | D14 | Transparent evidence scale with scholarly approval | Explicit Mizan decision; no adopted numeric formula |

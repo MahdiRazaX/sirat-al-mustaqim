@@ -1,5 +1,5 @@
 const outcomes = {
-  pending_review: "Pending scholarly review",
+  pending_review: "No directional rating",
   supports_shia_position: "Favours the Shia position",
   supports_sunni_position: "Favours the Sunni position",
   common_ground: "Common ground",

@@ -47,15 +47,15 @@ export function MethodologyPage() {
     <h2>Quran</h2>
     <p>Read the Arabic alongside Talal Itani’s English translation. The chapter and verse identify the passage in the displayed edition. A related verse points to an interpretation made in a cited source. <Link href="/licenses/">Inspect the editions and licenses.</Link></p>
     <h2>Mizan</h2>
-    <p>Each question compares particular texts from a Twelver Shia editorial perspective, with Sunni readings alongside them. The notes describe the arguments of the named sources. Each study awaits independent scholarly review.</p>
+    <p>Each question compares particular texts from a Twelver Shia editorial perspective, with Sunni readings alongside them. The notes describe the arguments of the named sources. Published AI analyses are distinct from the working notes. Human review is optional.</p>
     <section id="scale-guide" tabIndex={-1}>
       <h3>How to read the scale</h3>
-      <p>These are the six proposed labels. Only the pending label applies to the current drafts. After release, a lower pan would indicate the favoured position. A level beam has several possible meanings, so read the caption first.</p>
+      <p>The current AI editions evaluate the limits of each argument without assigning a directional rating. A lower pan would indicate the favoured position. A level beam has several possible meanings, so read the caption first.</p>
       <dl className="scale-legend">{scaleLegend.map(item => <div key={item.label}>
         <dt>{item.label}</dt><dd>{item.meaning}</dd>
       </div>)}</dl>
       <p>The scale applies to one proposition. A shared citation can support different arguments. Neither the number of sources nor the angle of a beam gives a numerical score.</p>
-      <p>Release requires a ratified method, two independent qualified human reviewers and a human publisher. A revised claim or method needs fresh review.</p>
+      <p>AI comparison v1 publishes original analysis with source locators, an objection, a way to test the conclusion and a version record. The same AI drafts and critiques the analysis. Automated checks verify documentation structure. They cannot guarantee accuracy, neutrality or authenticity. A change to the underlying study hides its analysis until reassessed. Human endorsement follows a separate process.</p>
     </section>
     <ClassificationKey mizan/>
     <h2>Turath</h2>

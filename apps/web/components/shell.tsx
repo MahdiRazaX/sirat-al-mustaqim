@@ -13,7 +13,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const links = navigation.map(([label, href]) => <Link key={href} href={href} aria-current={pathname.startsWith(href) ? "page" : undefined} onClick={() => setMenuOpen(false)}>{label}</Link>);
   return <>
     <a className="skip-link" href="#main-content">Skip to content</a>
-    <div className="preview-banner">Reading preview <span>·</span> Pending scholarly review</div>
+    <div className="preview-banner">Reading preview <span>·</span> AI analysis · Human endorsement optional</div>
     <header className="site-header" onBlur={e=>{
       if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setMenuOpen(false);
     }} onKeyDown={event=>{

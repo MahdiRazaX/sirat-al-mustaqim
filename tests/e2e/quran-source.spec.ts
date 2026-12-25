@@ -129,7 +129,7 @@ test("quick verse lookup and three connected pillars on mobile", async ({ page }
   }
   await page.getByRole("link", { name: "Compare sources in Mizan" }).click();
   await expect(page.locator(".report-list li")).toHaveCount(6);
-  await expect(page.getByRole("heading", { name: "Pending scholarly review" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Optional human review" })).toBeVisible();
   const kafi = page.locator(".report-list li").filter({ hasText: "Al-Kāfī" });
   await kafi.getByRole("link", { name: "View archive record" }).click();
   await expect(page).toHaveURL(/turath\/#ayat-al-kursi-kafi-8-1-143-1$/);
@@ -156,8 +156,15 @@ test("all sixteen topics connect each passage, comparison and source record", as
   test.setTimeout(100_000);
   const index = await (await page.request.get("/api/research/source-preview/")).json();
   expect(index.studies).toHaveLength(16);
+  expect(index.editions).toHaveLength(16);
   for (const study of index.studies) {
+    const edition=index.editions.find((e:{id:string})=>e.id===study.id);
+    expect(edition.citations).toHaveLength(study.references.length);
     await page.goto("/mizan/#" + study.id);
+    await expect(page.locator(".ai-edition")).toContainText(edition.analysis.answer);
+    await page.locator(".ai-edition summary").click();
+    await expect(page.locator(".ai-edition")).toContainText(edition.analysis.challenge);
+    await expect(page.locator(".ai-edition code")).toHaveText(edition.digest);
     await expect(page.locator("article")).toHaveAttribute("id", study.id);
     await expect(page.locator(".reading-pair section")).toHaveCount(4);
     await expect(page.locator(".study-intro")).toContainText(study.comparison);
@@ -258,7 +265,7 @@ test("English words, phrases, pagination and direct research connections", async
   await expect(english.getByText("Quran 1:6")).toHaveAttribute("href","/quran/?surah=1&ayah=6");
   await expect(english.getByRole("link",{name:"Turath",exact:true})).toHaveAttribute("href","/turath/#straight-path");
   await english.getByRole("link",{name:"Mizan",exact:true}).click();
-  await expect(page.locator(".balance")).toContainText("Pending scholarly review");
+  await expect(page.locator(".balance")).toContainText("No directional rating");
   await page.goto("/search/?q=slumber&scope=linked");
   await english.getByRole("link",{name:"Turath",exact:true}).click();
   await expect(page.locator("#ayat-al-kursi-account")).toBeVisible();
@@ -276,7 +283,7 @@ test("all matrices and the deduplicated archive link back to the same witnesses"
   for (const study of data.studies) {
     await page.goto("/mizan/#"+study.id+"-matrix");
     await expect(page.locator(".matrix li")).toHaveCount(study.references.length);
-    await expect(page.locator(".balance figcaption")).toHaveText("Pending scholarly review");
+    await expect(page.locator(".balance figcaption")).toHaveText("No directional rating");
     for (const ref of study.references) {
       await expect(page.locator('.matrix a[href="/turath/#'+study.id+'-'+ref.id+'"]')).toHaveCount(1);
     }
@@ -401,7 +408,7 @@ test("Mizan traces a Turath passage to its evidence and the same report in anoth
   await expect(matrix.locator("li")).toHaveCount(2);
   await page.reload();
   await expect(select).toHaveValue("thaqalayn-comparison-2");
-  await expect(page.locator(".balance figcaption")).toHaveText("Pending scholarly review");
+  await expect(page.locator(".balance figcaption")).toHaveText("No directional rating");
   await expect(matrix.locator("li")).toHaveCount(2);
   await matrix.getByText("Show all sources").click();
   await expect(matrix.locator("li")).toHaveCount(5);
@@ -553,7 +560,7 @@ test("Mizan shows citation overlap without assigning a finding", async ({page}) 
   await expect(matrix.locator("#thaqalayn-relation-muslim-2408a")).toContainText("Cited in both");
   await expect(matrix.locator("#thaqalayn-relation-kathir-4-59")).toContainText("Cited in A only");
   await expect(matrix.locator("#thaqalayn-relation-tirmidhi-3788")).toContainText("Cited in B only");
-  await expect(page.locator(".balance figcaption")).toHaveText("Pending scholarly review");
+  await expect(page.locator(".balance figcaption")).toHaveText("No directional rating");
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   await matrix.getByLabel("Compare citations with").selectOption("thaqalayn-transmission-1");
   await matrix.getByText("Read in Turath").click();
@@ -613,7 +620,7 @@ test("English search leads directly to evidence, scales and mapped Turath record
   await page.getByLabel("Find a study").fill("saqifah");
   await expect(page.locator(".study-directory li")).toHaveCount(1);
   await page.getByText("Inspect the scale").click();
-  await expect(page.locator(".scale-preview figcaption")).toHaveText("Pending scholarly review");
+  await expect(page.locator(".scale-preview figcaption")).toHaveText("No directional rating");
   await page.goto("/turath/#archive");
   await page.getByLabel("Has a transmission route").check();
   await expect(page.locator(".archive .report-routes")).toHaveCount(28);

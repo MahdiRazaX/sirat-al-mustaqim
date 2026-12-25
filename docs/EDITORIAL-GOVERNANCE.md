@@ -2,9 +2,11 @@
 
 ## Authority
 
-Humans exclusively authorize public knowledge. An AI can collect, classify, compare and draft, but cannot approve its own output, decide religious authenticity or update a public Mizan assessment. Database permissions, release transactions and public read projections must enforce that rule.
+AI comparison v1 is the default publication process for documented research on the 16 study topics. AI researches the question, compares the named readings, tests its reasoning against an objection and publishes a versioned edition. Review by a human is optional. The same model can perform the critique and must disclose that limitation. Follow [AI editions](adr/0014-ai-editions.md) for documentation, withdrawal and renewal.
 
-## Roles
+The roles and approval workflow below describe the separate human endorsement track. A missing endorsement does not prevent an AI edition from appearing. An AI cannot sign for a person, change a canonical witness, claim neutrality or convert reference access into redistribution rights.
+
+## Optional human endorsement roles
 
 | Role | Allowed | Excluded |
 |---|---|---|
@@ -20,7 +22,7 @@ Humans exclusively authorize public knowledge. An AI can collect, classify, comp
 
 A person may hold several roles, but cannot approve a revision they authored or satisfy multiple required independent reviews for it. Use server-side identity claims backed by protected role assignments. Public reviewer biographies describe expertise, affiliation and conflicts; private contact details remain private.
 
-## State machine
+## Human endorsement state machine
 
 `draft → submitted → triage → sourcing → editorial_review → scholarly_review → approved → scheduled → published`.
 

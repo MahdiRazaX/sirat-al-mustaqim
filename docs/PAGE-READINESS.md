@@ -1,16 +1,18 @@
 # Reading preview · December 24, 2026
 
+**December 25, 2026 amendment.** [AI comparison v1](adr/0014-ai-editions.md) publishes documented AI assessments independently of optional human endorsement. Earlier human-only gates below apply to the endorsed collection. Source permissions and Quran integrity remain mandatory.
+
 | Area | Available |
 | --- | --- |
 | Home and search | Sixteen topic links, Arabic and English aliases, direct verse entry, exact pasted Arabic lookup and direct links to matching source records and guide sections |
 | Quran | 114 surahs, 6,236 Arabic and English pairs, whole-translation word and phrase search, chapter, study and manuscript filters, attribution and copy |
-| Mizan | Sixteen draft propositions, pending scales, source matrices, counterarguments, dependency notes and review limitations |
+| Mizan | Sixteen published AI assessments, non-directional scales, source matrices, counterarguments, dependency notes and review limitations |
 | Turath | 80 records including 76 source locators used by 79 study citations and four independent readings, with a searchable catalogue, eight overlapping collections, assessment filters and links between studies |
 | About, methodology, licenses | Scope, review status and attribution |
 
 The app has no account, submission, AI answer or publication interface. The deployment uses Vercel access protection. [Reading edition and sources](adr/0005-reading-edition.md).
 
-Named human canonical verification, independent review of the comparisons and permissions for any future reproduction of linked commentary or hadith texts remain outstanding. The approved research collection is empty.
+Named human canonical verification, independent review of the comparisons and permissions for any future reproduction of linked commentary or hadith texts remain outstanding. The human-endorsed collection is empty. AI editions are available separately.
 
 Both Mizan and Turath let readers open the study verse and cited context passages in place. Each selection fetches the verse again, checks the study link and shows the source attribution. Closing the panel removes the text.
 

@@ -1,5 +1,7 @@
 # Security and data integrity plan
 
+**December 25, 2026 amendment.** [AI comparison v1](adr/0014-ai-editions.md) publishes documented AI assessments independently of optional human endorsement. Earlier human-only gates below apply to the endorsed collection. Source permissions and Quran integrity remain mandatory.
+
 This is the required implementation plan. No live service has been configured or security-tested by this specification package. Security depends on server and database controls, not a prompt instructing an AI to behave.
 
 ## Threats and boundaries

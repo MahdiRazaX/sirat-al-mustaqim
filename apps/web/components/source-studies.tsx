@@ -9,7 +9,7 @@ import { ReadingGuide, PassageLinks } from "./study-guide";
 import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { readerURL } from "../lib/quran-reference";
-import { readHeritage, type Heritage, readStudies, type VerseStudy } from "../lib/verse-study";
+import { readEdition, readHeritage, type Heritage, readStudies, type VerseStudy } from "../lib/verse-study";
 
 import { readingId } from "../lib/evidence-search";
 import { topics } from "../lib/topics";
@@ -51,6 +51,8 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
         const data = await response.json();
         if (data.status !== "staged") throw new Error();
         const index = readStudies(data.studies);
+        const notes = (Array.isArray(data.editions) ? data.editions as unknown[] : []).map(readEdition);
+        for (const s of index) s.edition=notes.find(e=>e.id===s.id && e.verse===s.surah+":"+s.ayah);
         if (!controller.signal.aborted) { setHeritage(readHeritage(data.heritage)); setStudies(index); }
       } catch { if (!controller.signal.aborted) setFailure(true); }
     }
@@ -86,7 +88,7 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
       {topics.map(item =>
       <a key={item.id} href={"#" + item.id} aria-current={topic?.id === item.id ? "page" : undefined}>{item.name}</a>
     )}</nav>}
-    {studies && pinned && !mismatch && <p id="version-check" tabIndex={-1} className="notice" role="status">Draft version matches the review link. Scholarly review remains pending.</p>}
+    {studies && pinned && !mismatch && <p id="version-check" tabIndex={-1} className="notice" role="status">Draft version matches the review link. Human endorsement is separate.</p>}
     {failure ? <div role="alert" className="notice"><p>The source index is unavailable. Please try again.</p><button className="text-link" onClick={() => { setFailure(false); setAttempt(value => value + 1); }}>Retry source index</button></div>
       : !studies ? <p role="status">Loading source references…</p>
       : mismatch ? <div id="version-check" tabIndex={-1} className="notice" role="alert">
@@ -102,6 +104,18 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
         <div className="study-intro">
           <p className="section-kicker">{mizan ? "Mizan" : "Turath"} · {topic.related ? "Related verse" : "Quran"} {topic.verse}</p>
           <h2>{topic.name}</h2>
+          {study.edition && <section className="ai-edition" id={study.id+"-analysis"} tabIndex={-1}>
+            <p className="eyebrow">Published AI analysis · {study.edition.issued}</p>
+            <h3>{study.title}</h3>
+            <p>{study.edition.answer}</p>
+            <details><summary>Counterargument and evidence test</summary>
+              <p>{study.edition.challenge}</p><p><strong>How to test it</strong> · {study.edition.test}</p>
+              <p className="muted">{study.edition.model} · AI comparison v1 · The same AI wrote and reviewed this analysis. No human endorsement claimed.</p>
+              <code>{study.edition.digest}</code>
+            </details>
+            <div className="edition-links"><a href={"#"+study.id+"-sources"}>Check {study.references.length} sources</a>
+            <Link href={"/mizan/#"+study.id+"-evidence"}>Inspect evidence</Link></div>
+          </section>}
           <div className="study-links">
             <Link href={readerURL(study.surah, study.ayah)}>Read Quran {topic.verse}</Link>
             <Link href={`/${mizan ? "turath" : "mizan"}/#${study.id}`}>{mizan ? "Browse these sources in Turath" : "Compare these sources in Mizan"}</Link>
@@ -142,7 +156,7 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
               </>}
           </li>)}</ul>
         </section><aside className="study-review">
-          <h3>Pending scholarly review</h3>
+          <h3>Optional human review</h3>
           <p>{study.method}</p>
           <p>These notes describe selected sources. Transmission, contrary evidence and interpretation remain open for review.</p>
           <Link className="text-link" href="/methodology/">Read the methodology</Link>
