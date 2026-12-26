@@ -1,7 +1,7 @@
 "use client";
 
 import { StudyDirectory, HeritageAccount, DraftVersion } from "./study-directory";
-import { Verdict, Dossier } from "./dossier";
+import { Verdict, Dossier, TafsirComparison } from "./dossier";
 import { publishedStudies, grade, relationships, Archive, Routes, pairHash, SourcePair } from "./archive";
 import { StudyPassages } from "./quran-reader";
 import { ReadingGuide, PassageLinks } from "./study-guide";
@@ -14,6 +14,7 @@ import { readHeritage, type Heritage, type VerseStudy } from "../lib/verse-study
 import { readingId } from "../lib/evidence-search";
 import crossReadings from "../lib/cross-readings.json";
 import { people } from "../lib/history";
+import { reportPairs } from "../lib/report-pairs";
 import { topics } from "../lib/topics";
 
 function subscribe(callback: () => void) {
@@ -35,6 +36,9 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
   const topic = hash ? topics.find(t => hash === t.id || hash.startsWith(t.id + "-")) : undefined;
   const nextTopic = topic ? topics[(topics.indexOf(topic) + 1) % topics.length] : undefined;
 
+  const comparisonTopic=crossReadings.find(r=>r.id===topic?.id)?.parent;
+  const hadith=topic && (reportPairs().find(pair=>pair.topic.id===topic.id) ??
+    reportPairs().find(pair=>pair.topic.id===comparisonTopic));
   const directory = !hash || hash === "directory";
   const archive = !mizan && hash === "archive";
   const [studies, setStudies] = useState<VerseStudy[] | null>(()=>initial ? publishedStudies(initial) : null);
@@ -122,6 +126,7 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
             {study.references.length > 1 && (mizan
               ? <Link href={"/turath/"+pairHash(study)}>Compare two sources</Link>
               : <a href={pairHash(study)!}>Compare two sources</a>)}
+            {hadith&&<Link prefetch={false} href={"/turath/hadith/#pair-"+hadith.topic.id}>Related hadith · {hadith.title}</Link>}
             {nextTopic && (mizan ? <Link href={"/mizan/"+nextTopic.id+"/"}>Next debate →</Link> : <a href={"#"+nextTopic.id}>Next topic →</a>)}
           </div>
           {study.edition && <details className="study-background" id={study.id+"-analysis"} tabIndex={-1}>
@@ -146,7 +151,7 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
           <p className="muted">The records identify supplementary readings and selected chains. Report grades follow the named critics. A sound chain alone cannot settle interpretation.</p>
           <div className="study-links"><a href={"#"+study.id+"-sources"}>Inspect the chains</a></div>
         </section>}
-        {!mizan && study.id.startsWith("context-") && <p>{study.edition?.answer}</p>}
+        {!mizan && study.id.startsWith("context-") && <><TafsirComparison study={study}/>{study.edition && study.edition.digest!==crossReadings.find(r=>r.id===study.id)?.digest && <p>{study.edition.answer}</p>}<Link href={"/mizan/"+study.id+"/"}>Read the argument and objection in Mizan →</Link></>}
         {crossReadings.some(r=>r.parent===study.id) && <nav className="study-links" aria-label="Related Quran studies">
           <strong>Related readings</strong>
           {crossReadings.filter(r=>r.parent===study.id).map(r=><Link prefetch={false} key={r.id} href={"/mizan/"+r.id+"/"}>{r.verse} · {r.name}</Link>)}

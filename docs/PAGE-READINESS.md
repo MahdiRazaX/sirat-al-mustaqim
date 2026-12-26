@@ -7,7 +7,7 @@
 | Home and search | Fifty topic links, Arabic and English aliases, direct verse entry, exact pasted Arabic lookup and direct links to matching source records and guide sections |
 | Quran | 114 surahs, 6,236 Arabic and English pairs, whole-translation word and phrase search, chapter, study and manuscript filters, attribution and copy |
 | Mizan | Fifty published AI assessments, argument-specific scales, source matrices, counterarguments, dependency notes and review limitations |
-| Turath | 80 records including 76 source locators used by 79 study citations and four independent readings, with a searchable catalogue, eight overlapping collections, assessment filters and links between studies |
+| Turath | 144 distinct baseline study locators, including 68 direct commentary references. Live HadeethEnc and Thaqalayn search in English and Arabic plus 17 thematic pairs. Provider availability and quotas apply |
 | About, methodology, licenses | Scope, review status and attribution |
 
 The app has no account, submission, AI answer or publication interface. The deployment uses Vercel access protection. [Reading edition and sources](adr/0005-reading-edition.md).

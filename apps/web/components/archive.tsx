@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { readEdition, readStudies, type Heritage, type VerseStudy } from "../lib/verse-study";
+import crossReadings from "../lib/cross-readings.json";
 import { topics } from "../lib/topics";
 import { evidenceKey } from "../lib/evidence-search";
 
@@ -106,7 +107,10 @@ export function enrich(study: VerseStudy) {
     const shia=url.startsWith("https://thaqalayn.com/");
     study.references.push({id,work,locator,url,checked,question:work,tradition:shia?"Twelver Shia":"Sunni",edition:shia?"Thaqalayn · Supplement":"Sunnah.com · Supplement"});
   }
+  const reading=crossReadings.find(d=>d.id===study.id && d.digest===study.edition?.digest);
   for (const ref of study.references) {
+    if(reading && ref.id===reading.refs[0])ref.note=reading.sunni;
+    if(reading && ref.id===reading.refs[1])ref.note=reading.shia;
     // Verified alternate locators in the same editions. Preserve the published catalogue
     // and its digest. The treebank endpoint for 53:3 currently opens 1:1.
     if (ref.id === "grammar-infallibility" && ref.url === "https://corpus.quran.com/treebank.jsp?chapter=53&verse=3") {
@@ -159,7 +163,7 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
   const visible = records.filter(({study,ref,assessment}) =>
     (!routesOnly || ref.transmission) && (!shared || (counts.get(ref.id) ?? 0) > 1) && (!collection || ref.work===collection || study.guide?.dossier?.collections.includes(collection)) && (!tradition || tradition === ref.tradition)
     && (!filter || (filter === "attributed" ? assessment : !assessment))
-    && evidenceKey(query).split(" ").every(t => evidenceKey([ref.work,ref.locator,ref.edition,ref.id,ref.transmission?.routes.flat().join(" "),assessment].join(" ")).includes(t)));
+    && evidenceKey(query).split(" ").every(t => evidenceKey([ref.work,ref.locator,ref.edition,ref.id,ref.note,ref.transmission?.routes.flat().join(" "),assessment].join(" ")).includes(t)));
   const independent = heritage.filter(h => !routesOnly && !shared && !tradition && filter!=="attributed"
     && (!collection || h.collection===collection)
     && evidenceKey(query).split(" ").every(t => evidenceKey([h.title,h.edition,h.locator,h.id].join(" ")).includes(t)));
@@ -203,7 +207,12 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
   </section>;
 }
 
-export function pairHash(study: VerseStudy, first = study.references[0].id) {
+export function pairHash(study: VerseStudy, selected?: string) {
+  const first=selected??study.references[0].id;
+  const direct = study.references.find(ref=>ref.id==="ibn-"+study.id);
+  const other = study.references.find(ref=>ref.id==="nur-"+study.id);
+  if (direct && other && !selected)
+    return "#"+study.id+"-pair~"+direct.id+"~"+other.id;
   const second = study.references.find(ref => ref.id !== first);
   return second ? "#" + study.id + "-pair~" + first + "~" + second.id : null;
 }

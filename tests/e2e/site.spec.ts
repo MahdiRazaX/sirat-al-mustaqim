@@ -168,3 +168,16 @@ test("history connects profiles to events and the hadith form accepts both scrip
   await expect(page.getByRole("link",{name:"الصلاة"})).toHaveAttribute("href",/language|q=/);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
+
+test("hadith pair directory and collection filters work without a live provider",async({page})=>{
+  await page.setViewportSize({width:390,height:844});
+  await page.goto("/turath/hadith/");
+  await expect(page.locator(".topic-pair")).toHaveCount(17);
+  await page.getByRole("radio",{name:"Twelver Shia"}).check();
+  await expect(page.getByRole("radio",{name:"Sunni"})).not.toBeChecked();
+  const pair=page.locator("#pair-fadak");
+  await expect(pair.locator(".pair-links a").first()).toHaveAttribute("href","https://sunnah.com/bukhari:4240");
+  await expect(pair.locator(".pair-links a").last()).toHaveAttribute("href","https://thaqalayn.com/hadith/1/4/130/5");
+  await pair.getByRole("link",{name:"Mizan · Fadak"}).click();
+  await expect(page).toHaveURL(/mizan\/fadak\//);
+});

@@ -8,23 +8,47 @@ import type { VerseStudy } from "../lib/verse-study";
 import crossReadings from "../lib/cross-readings.json";
 import { debateFor } from "../lib/debates";
 
+export function TafsirComparison({study}:{study:VerseStudy}) {
+  const entry=crossReadings.find(r=>r.id===study.id && r.digest===study.edition?.digest);
+  if(!entry || !debateFor(study))return null;
+  return <section className="tafsir" aria-label="Commentaries on this verse">
+    <h3>Two readings of {entry.verse}</h3>
+    {entry.refs.slice(0,2).map((id,i)=>{
+      const ref=study.references.find(r=>r.id===id)!;
+      return <div key={id}>
+        <p className="eyebrow">{ref.tradition} · <a href={ref.url}>{ref.work} · {entry.verse}</a></p>
+        <p>{i===0?entry.sunni:entry.shia}</p>
+      </div>;
+    })}
+    <nav className="study-links" aria-label="Read related verses">
+      <strong>Compare in the Quran</strong>
+      {entry.also.map(v=><Link key={v} href={"/quran/?ref="+v}>{v}</Link>)}
+    </nav>
+  </section>;
+}
+
 export function Verdict({study}: {study:VerseStudy}) {
   const decision = debateFor(study);
   const parentId=crossReadings.find(r=>r.id===study.id)?.parent;
   const parent=parentId?topics.find(t=>t.id===parentId):null;
   if (!decision) return <section id={study.id+"-matrix"} tabIndex={-1}>
-    <h2>{study.title}</h2><p>Verdict pending for this edition. You can still check the sources below.</p>
+    <h2>{study.title}</h2>
+    {study.edition && <><p className="eyebrow">Updated AI assessment · {study.edition.issued}</p>
+      <p>{study.edition.answer}</p><h3>Objection</h3><p>{study.edition.challenge}</p>
+      <h3>How to test it</h3><p>{study.edition.test}</p></>}
+    <p>Verdict pending for this edition. You can still check the sources below.</p>
   </section>;
   const {question,winner,loser,kind,why,objection,test,records} = decision;
   return <section id={study.id+"-matrix"} className="verdict" tabIndex={-1}>
     <h2>{question}</h2>
     <p className="decision-type">{kind==="Proof" ? "Verdict on the burden of proof" : "Verdict on interpretation"} · AI analysis</p>
     <Scale state={{label:"Left pan · stronger argument. The angle does not measure certainty.",direction:"left"}}/>
-    {parent && <p className="credit">Read <Link href={"/quran/?ref="+parent.verse}>{parent.verse}</Link> alongside this verse. The secondary sources below address <Link href={"/mizan/"+parent.id+"/"}>{parent.name}</Link>. They may not discuss {study.surah}:{study.ayah} directly.</p>}
+    {parent && <p className="credit">Read <Link href={"/quran/?ref="+parent.verse}>{parent.verse}</Link> alongside this verse. The other records give context for <Link href={"/mizan/"+parent.id+"/"}>{parent.name}</Link>. They may not discuss {study.surah}:{study.ayah} directly.</p>}
     <dl className="outcome">
       <div><dt>Winner</dt><dd>{winner}</dd></div>
       <div><dt>Loser</dt><dd>{loser}</dd></div>
     </dl>
+    <TafsirComparison study={study}/>
     <div className="decision-text">
       <h3>Why this argument wins</h3><p>{why}</p>
       <h3>Strongest objection</h3><p>{objection}</p>
@@ -33,7 +57,7 @@ export function Verdict({study}: {study:VerseStudy}) {
     <h3>Check the evidence</h3>
     <ul className="proof-list">
       <li><span>Quran</span><Link href={"/quran/?ref="+study.surah+":"+study.ayah}>Read {study.surah}:{study.ayah} in Arabic and English</Link></li>
-      {records.map(ref => <li key={ref.id}>
+      {records.filter(ref=>!parent || ![ "ibn-"+study.id,"nur-"+study.id ].includes(ref.id)).map(ref => <li key={ref.id}>
         <span>{ref.tradition}</span>
         <a href={ref.url}>{ref.work} · {ref.locator}</a>
       </li>)}

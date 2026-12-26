@@ -80,3 +80,7 @@ These numeric choices are supplied implementation defaults, adjustable after bro
 ## December 26, 2026 · Linked research
 
 The owner extended autonomous publication to all 50 studies and linked historical entries, subject to documentation and rights checks. See [decision 0016](adr/0016-linked-readings.md).
+
+## December 26, 2026 · Direct commentary
+
+The owner requested deeper study of all 34 readings and Sunni and Shia library search. [Decision 0017](adr/0017-direct-commentaries.md) records the paired locators and provider permissions.

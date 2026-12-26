@@ -4,6 +4,8 @@ The reader at https://sirat-al-mustaqim.vercel.app/ uses the released catalogue 
 
 Only edit updates.json for online revisions. Preserve other entries, include at most one per study, and check the current main branch before writing. The evidence set and edition digest must match catalogue.json. The public reader checks the format, source identifiers and named traditions. When the feed is unavailable or invalid, it serves the bundled published assessments. Allow for caching. The database and historical Markdown remain baseline snapshots.
 
+For each of the 34 context studies, cite both direct commentary IDs (ibn- and nur- followed by the complete study id). Read the full passage in each edition. Distinguish these from the other records used for the related debate. Review the 17 thematic pair links in apps/web/lib/report-pairs.ts on rotation. Report provider or source corrections outside this feed separately.
+
 Each entry has the following fields.
 
 - id and base are the study id and original edition digest.

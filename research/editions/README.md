@@ -98,27 +98,29 @@ Dependence on God can include learning from people
 
 **AI assessment**
 
-The speaker addresses God in 1:5 and asks for direction in 1:6. A teacher can be a means through which that prayer is answered. The passage identifies whom the worshipper petitions without specifying every means of help. Read 1:5 alongside 1:6. The secondary sources concern the related question. They need not comment directly on 1:5.
+Ibn Kathīr draws attention to the object coming before each verb. The repeated address gives worship and reliance the same exclusive focus. Nūr al-Qurʾān follows the shift from praise to direct address. It makes room for the use of means while locating their power in God. The same worshippers who ask God for help in 1:5 ask for guidance in 1:6. In 5:2 people must help one another in good works. A reading that disallows even a teacher’s assistance would make that command difficult to fulfil. The decisive question is what power the learner attributes to the teacher.
 
 **Counterargument**
 
-A teacher treated as independently decisive would compete with the dependence expressed in the prayer.
+Cooperation between living people is a narrower case than invoking someone absent. An appeal made as worship would fall under the first verb as well as the second.
 
 **How to test it**
 
-Distinguish a guide whose claims can be checked against revelation from one who claims an independent source of authority.
+Compare the action requested with the cooperation in 5:2. A claim about unseen powers needs evidence beyond this example.
 
 - [An Enlightening Commentary · Volume 1 · Al-Fātiḥah · 1:6](https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/surah-al-fatiha-chapter-1) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 1:6](https://quran.com/1:6/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 1:5](https://quran.com/1:5/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Maʿānī al-akhbār · Book 1 · chapter 22 · hadith 3](https://thaqalayn.com/hadith/28/1/22/3) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
+- [Nūr al-Qurʾān · Quran 1:5](https://thaqalayn.com/quran/1/5) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 1:6 · syntactic treebank · words 1–3](https://corpus.quran.com/treebank.jsp?chapter=1&verse=6) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 395a · the final petition](https://sunnah.com/muslim:395a) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `46c35fcbe75c359fb936a4edfea94eaf57d83e2f9a97d7098781d4fe4e4e137c`
+Evidence snapshot `8e2183138fc9977276d6428de7df35b77d487e9dd94ebd15431eff5eb345dee6`
 
-Edition `0e4e7af2b399f68e3d644f1e9460efeaf83022924dba6e851bf220b1e11a4466`
+Edition `35eb4cfbee439e0f2b27c5e132c127f88d7ec08c57fed6d192a2533cc01e0eec`
 
 ## context-1-7
 
@@ -130,27 +132,29 @@ The description supplies a criterion
 
 **AI assessment**
 
-Verse 1:7 describes people by the favour they receive. A commentary can illustrate that category with named exemplars, but the description alone supplies no names. Compare the different functions of the guidance petition and the identification of a guide in the 1:6 sources. Read 1:7 alongside 1:6. The secondary sources concern the related question. They need not comment directly on 1:7.
+Ibn Kathīr identifies the recipients of favour through the classes of companions described in 4:69. Nūr al-Qurʾān also uses 4:69 and traces the connection between truthful witness, sacrifice and righteous conduct. The prayer moves from a path in 1:6 to people in 1:7. In 4:69 those who obey are promised companionship with several groups. Companionship gives the petitioner a model to follow without requiring every petitioner to hold the office of a prophet. The two commentaries converge on this wider frame.
 
 **Counterargument**
 
-A transmitted explanation might specify a group that readers cannot identify from the words alone.
+A report could identify the foremost guides within a broader company. A plural description alone would not disprove that claim.
 
 **How to test it**
 
-Look for language ruling out further examples in the identifying report, then assess how that restriction is transmitted.
+Ask whether a proposed identification names an example, gives a condition of membership or explicitly excludes other members. Only the third would establish a closed list.
 
 - [An Enlightening Commentary · Volume 1 · Al-Fātiḥah · 1:6](https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/surah-al-fatiha-chapter-1) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 1:6](https://quran.com/1:6/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 1:7](https://quran.com/1:7/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Maʿānī al-akhbār · Book 1 · chapter 22 · hadith 3](https://thaqalayn.com/hadith/28/1/22/3) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
+- [Nūr al-Qurʾān · Quran 1:7](https://thaqalayn.com/quran/1/7) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 1:6 · syntactic treebank · words 1–3](https://corpus.quran.com/treebank.jsp?chapter=1&verse=6) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 395a · the final petition](https://sunnah.com/muslim:395a) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `161b331fd5c04a80d9562b261e0f5e2d970c624fb0bd098030f127898cbaedc4`
+Evidence snapshot `243714bbf8642f886344e446783940b6706cfb50a789d74fed386220e18d7aa2`
 
-Edition `a0a7b134499282ce08e7b451b0c43d3c46a21321cedfca4c292f82b6e285fcfb`
+Edition `64c80c21adc56669332b7912993208f13049d31cf44c7949c30e33c3aee05ba4`
 
 ## context-16-44
 
@@ -162,26 +166,28 @@ Explaining a message can involve more than repetition
 
 **AI assessment**
 
-Verse 16:44 distinguishes revelation from the task of making it clear to the audience. This provides a reason to examine teaching as its own category when interpreting 53:3. It leaves the scope of protection from error a further issue. Read 16:44 alongside 53:3. The secondary sources concern the related question. They need not comment directly on 16:44.
+Ibn Kathīr connects the task of making revelation clear with knowledge of its meaning and the ability to unfold its details. Nūr al-Qurʾān treats recourse to knowledgeable people in the surrounding passage as a basis for specialisation, then connects explanation to reflection. The Reminder is sent to the Prophet (peace and blessings be upon him and his family) so that he may clarify what has come to people. The final aim involves their reflection. Verse 16:64 adds the concrete problem of disagreement. Explanation that resolves a dispute has a function distinguishable from transmitting the words alone.
 
 **Counterargument**
 
-Delivering a text clearly can itself be a form of explanation without adding further doctrine.
+Clear recitation in a familiar language can itself settle a misunderstanding. The verse does not require every explanation to take the form of a separate binding rule.
 
 **How to test it**
 
-Compare a case of a practical explanation with a report that only records recitation. Identify what authority is claimed for each.
+For a proposed explanation, identify what is unclear, how the reported teaching resolves it and what connects that report to the Prophet. These are separate evidentiary steps.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 53:3](https://quran.com/53:3/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 16:44](https://quran.com/16:44/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 16:44](https://thaqalayn.com/quran/16/44) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 53:3 · syntax](https://corpus.quran.com/treebank.jsp?chapter=53&verse=3) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Sunan Abī Dāwūd · Hadith 3646](https://sunnah.com/abudawud:3646) · Sunnah.com digital edition · Sunni · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 53:3](https://thaqalayn.com/quran/53/3) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `ebb16e9e1f092ec0d29ce501eb26c6abe7895609679210f932dba576cbdb9321`
+Evidence snapshot `83647944f65b777bdce80ade28e99eee6fc92848fd96bbcd6691202a926bf680`
 
-Edition `08d08cd51e8d05ce16aa03b8b9318cd8dc0457c83cee9decd48eb3a2dc04f0cf`
+Edition `d7887955b9350309f5a51e65f6146b18a89e856d71f99ad092b5588cd3c13fe8`
 
 ## context-19-6
 
@@ -193,17 +199,19 @@ The request leaves the object of inheritance open
 
 **AI assessment**
 
-Verse 19:6 joins inheritance from a person to inheritance from a family. That combination permits a question about continuity of a family vocation. As in 27:16, identifying the heir is only one part of identifying the inheritance. Read 19:6 alongside 27:16. The secondary sources concern the related question. They need not comment directly on 19:6.
+Ibn Kathīr reads the anxiety about future relatives in 19:5 as concern for religious guidance and argues against a financial motive. Nūr al-Qurʾān records competing objects of inheritance and brings the verse into the dispute over the estate claimed by Lady Fāṭimah (peace be upon her). The speaker asks for someone to inherit from himself and from the house of Jacob. The second expression broadens the family horizon, while the request that the heir be pleasing concerns his character. Neither expression names the inherited asset. Even a material reading needs a further argument before the rule can decide ownership of Fadak.
 
 **Counterargument**
 
-An ordinary estate also passes through a family. A request for a worthy heir is compatible with concern about property.
+An ordinary estate is a plausible default for inheritance. A reader who narrows the term to knowledge or office must account for that ordinary sense.
 
 **How to test it**
 
-Compare the goods, responsibilities and qualifications named around 19:5–6 and 27:15–16 before importing a single sense into both passages.
+Compare the heir named in 19:7 with the succession in 27:16. For Fadak, test the estate report separately from evidence of a transfer during the previous holder’s life.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 27:16](https://quran.com/27:16/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 19:6](https://quran.com/19:6/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 19:6](https://thaqalayn.com/quran/19/6) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 27:16 · word 1](https://corpus.quran.com/wordmorphology.jsp?location=%2827:16:1%29) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 27:16](https://thaqalayn.com/quran/27/16) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 - [Ṣaḥīḥ Muslim · Hadith 1759a](https://sunnah.com/muslim:1759a) · Sunnah.com digital edition · Sunni · 2026-12-19
@@ -211,9 +219,9 @@ Compare the goods, responsibilities and qualifications named around 19:5–6 and
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `b38edf42d18be8f4a2c944767197257b3dd0d24a5a28ce55d40e6bdca97598be`
+Evidence snapshot `e1efafa43c4c71dc87c57403f63bc918610e4eb21b3dce118f8c15715c766361`
 
-Edition `b8276f5e2df35d0d2ca71bb6fae2d5a3225a8a811cd58c6f3006b67ab15d8c98`
+Edition `65c83ae6cd5dc5928f447fc24942e0e47d9c86b995b795cc12612617dfe02cdf`
 
 ## context-2-177
 
@@ -225,28 +233,30 @@ The combination can describe a class
 
 **AI assessment**
 
-Verse 2:177 combines belief, giving and worship in a broad description of righteousness. Consequently those features alone cannot establish an exclusive individual in 5:55. The final clause about bowing does the additional argumentative work. Read 2:177 alongside 5:55. The secondary sources concern the related question. They need not comment directly on 2:177.
+Ibn Kathīr distinguishes the obligatory payment of zakat from other giving mentioned earlier in the verse. Nūr al-Qurʾān treats the catalogue as a portrait of faith expressed in conduct, beginning with belief and its effects on the believer. The verse moves from a description of a righteous person to multiple recipients of aid and finally to a plural judgement on the truthful. Verse 9:71 likewise combines prayer and giving across a community. The pairing in 5:55 therefore needs some further feature to identify one person. The force of the reference to bowing becomes central.
 
 **Counterargument**
 
-Giving at the very moment of bowing could distinguish a particular occasion from the general pattern.
+A general description can deliberately recall a single exemplary act. An occasion report may explain why the additional circumstance appears in 5:55.
 
 **How to test it**
 
-Test the temporal reading of the final clause and then look for evidence that the occasion restricts the rule.
+Compare versions of the report for agreement on the giver, the gift and the timing of the bow. Then ask independently whether an occasion limits all later applications.
 
 - [Al-Kāfī · Volume 1 · book 4 · chapter 64 · hadith 4, opening and grading panel](https://thaqalayn.com/hadith/1/4/64/4) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
 - [Al-Ṭabarī · Jāmiʿ al-bayān · 5:55 · reports 12210–12214 and note 77](https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya55.html) · King Saud University Arabic digital edition · Sunni · 2026-12-14
 - [An Enlightening Commentary · Volume 4 · Section 8 · 5:55](https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-al-maidah-verses-51-56-relation-muslims-their-opponents) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 5:55](https://quran.com/5:55/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 2:177](https://quran.com/2:177/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Ibn Kathīr · Tafsīr al-Qurʾān al-ʿaẓīm · 5:55 · Ibn Mardawayh’s route via al-Ḍaḥḥāk and the following comment](https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya55.html) · King Saud University Arabic digital edition · Sunni · 2026-12-14
+- [Nūr al-Qurʾān · Quran 2:177](https://thaqalayn.com/quran/2/177) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · Syntactic treebank · 5:55 · words 1–13](https://corpus.quran.com/treebank.jsp?chapter=5&verse=55) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `ca3723f46b5f00bfde794f2992e414c05444a0404f3b6e4f88addfcfaa87509f`
+Evidence snapshot `0d6893d611627a52a8111d000439f06c88cea3ce78b721fe533272d529fa2a44`
 
-Edition `9ee1cab32d94c46d4174274470c4a5f0ab13b8c3ce61fc52c2b6af4e178e3986`
+Edition `85b8090ed16dffaf63a4a77511581bc7232b88202377681c607be846c265028a`
 
 ## context-2-186
 
@@ -258,27 +268,29 @@ Direct prayer and instruction can coexist
 
 **AI assessment**
 
-The two directions of response in 2:186 matter. God answers the caller and calls for a response from the person praying. Guidance can concern how to respond, even where access to God is direct. Read 2:186 alongside 1:6. The secondary sources concern the related question. They need not comment directly on 2:186.
+Ibn Kathīr relates an account of voices raised on a journey. Divine hearing makes an increase in volume unnecessary. Nūr al-Qurʾān counts the repeated references to God and His servants. Their close alternation gives the response its personal quality. The opening question is addressed to the Prophet (peace and blessings be upon him and his family). God answers in the first person. The verse then asks the petitioners to respond in turn. Surrounded by instructions about fasting in 2:185 and 2:187, this prayer presupposes that a person can learn a practice from a messenger and still call directly on God.
 
 **Counterargument**
 
-A reader may take the unmediated address as a warning against making access conditional on a teacher.
+A teacher can explain when and how to pray without being a necessary intermediary in every petition. The immediacy of the answer counts against making that further claim.
 
 **How to test it**
 
-Compare a claim about how to pray with a claim that prayer is impossible without an intermediary. Only the latter requires that additional condition.
+Read 16:44 for the task of explanation. Look separately for a condition on whose prayers God hears before treating instruction as a gate to divine access.
 
 - [An Enlightening Commentary · Volume 1 · Al-Fātiḥah · 1:6](https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/surah-al-fatiha-chapter-1) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 1:6](https://quran.com/1:6/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 2:186](https://quran.com/2:186/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Maʿānī al-akhbār · Book 1 · chapter 22 · hadith 3](https://thaqalayn.com/hadith/28/1/22/3) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
+- [Nūr al-Qurʾān · Quran 2:186](https://thaqalayn.com/quran/2/186) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 1:6 · syntactic treebank · words 1–3](https://corpus.quran.com/treebank.jsp?chapter=1&verse=6) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 395a · the final petition](https://sunnah.com/muslim:395a) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `5d5d9641b1816115ff9d47e11949639724459ee9a1511d8878a406dade8f6197`
+Evidence snapshot `3fadfca2263fbf48937e15d25dfffd1f7be47e8649cab0a362835ef70cb07ca8`
 
-Edition `626fbf863c2bfebba8df2000b21970c4c46611c5073af460e6efb71ea436d358`
+Edition `2c285a5f826ee16e2110f2cc918721cfdaffb22fadb1cb8824248866200d0018`
 
 ## context-2-30
 
@@ -290,25 +302,27 @@ Different settings require a separate argument for transfer
 
 **AI assessment**
 
-Verse 2:30 presents an announcement to the angels. Verse 2:124 concerns a covenant and the question of descendants. Both involve divine initiative, but the subjects and conditions differ. A shared origin does not identify every later procedure. Read 2:30 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 2:30.
+Ibn Kathīr brings in 6:165 and the succession of generations, extending the discussion beyond the first human being. Nūr al-Qurʾān develops the idea of a human vicegerent whose qualities reflect divine attributes. The capacity to represent is central to this reading. The angels ask about bloodshed and corruption on earth. Their question concerns the conduct of a kind of agent. In 38:26 a named person receives a charge to judge justly. The same family of words can therefore invite questions about both humanity’s place and a particular ruler’s duties. A rule for filling every later office needs an additional premise.
 
 **Counterargument**
 
-A repeated pattern of divine initiative could count in favour of a general principle of designation.
+Divine initiative recurs in distinct settings. The pattern may carry more normative force than a reading confined to the first creation allows.
 
 **How to test it**
 
-Specify which features remain constant between the two accounts and which text extends those features to a later community.
+Compare the addressee, task and stated disqualification in 2:30, 2:124 and 38:26. Specify which feature would exclude another process in a later community.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 2:124](https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 2:30](https://quran.com/2:30/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 2:30](https://thaqalayn.com/quran/2/30) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 2:124 · syntax](https://corpus.quran.com/treebank.jsp?chapter=2&verse=124) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 2:124](https://thaqalayn.com/quran/2/124) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `2b95cf1e76060d98aa700e42413cb82a7937c161dc75fdaec7e0f9240f2eb026`
+Evidence snapshot `2c1da165cfd4e8e9076884de3ae2a9f1ba639bf95fff37a37c481edbf0dbc3dd`
 
-Edition `9eb4e68489325775d704f56803e6ae0d42bf388fa975734ffcd174cae4bef252`
+Edition `481daca25474a99b296de3c7370031c01466bf644c19c5a604b8815276efb43f`
 
 ## context-20-109
 
@@ -320,28 +334,30 @@ Intercession depends on divine authorization
 
 **AI assessment**
 
-Verse 2:255 makes permission a condition. Verse 20:109 also directs attention to approval of speech. Read together they distinguish whether intercession is possible from who controls its effect. Read 20:109 alongside 2:255. The secondary sources concern the related question. They need not comment directly on 20:109.
+Ibn Kathīr brings the permission clause of 2:255 into the discussion of intercession on the Day of Judgement. Nūr al-Qurʾān cites reports identifying potential intercessors and others restricting who may benefit. The reports add claims beyond the bare exception. Three questions can be separated. Who speaks, whose case is heard, and who grants leave? Verse 20:109 pairs permission with approval of speech. Verse 21:28 also restricts the beneficiaries. Even if the exception is read primarily about the beneficiary, neither participant can compel the outcome.
 
 **Counterargument**
 
-A granted office might carry broad discretion even when it originates in a superior authority.
+A standing promise of permission might make intercession dependable. That is a stronger proposal than treating it as an occasional possibility.
 
 **How to test it**
 
-Identify a text specifying the reach of the permission and whether approval concerns the speaker, the words, or the beneficiary.
+Check whether a report promises permission to a specific speaker for a defined class of beneficiaries. Reliability of a promise and independence from its giver are different claims.
 
 - [Al-Kāfī · Volume 8, book 1, chapter 143, hadith 1](https://thaqalayn.com/hadith/8/1/143/1) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 2:255](https://quran.com/2:255/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 20:109](https://quran.com/20:109/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Light of the Quran · Analytical and Reflective Tafsir · Volume 3 · commentary on 2:253–286 · verse 255 · discussion of kursiyy](https://al-islam.org/light-quran-analytical-reflective-tafsir-volume-3/commentary-2nd-chapter-verses-253-286) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
+- [Nūr al-Qurʾān · Quran 20:109](https://thaqalayn.com/quran/20/109) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 2:255 · syntactic treebank · words 1–50](https://corpus.quran.com/treebank.jsp?chapter=2&verse=255) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Sunan Abī Dāwūd · Hadith 1460 · book 8, hadith 45](https://sunnah.com/abudawud:1460) · Sunnah.com digital edition · Sunni · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 810 · book 6, hadith 313](https://sunnah.com/muslim:810) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `61d858d0c92d5694ef11ed676e00455e83deddfa3db7657c74d2e987bff9efc6`
+Evidence snapshot `7c0c48211ebd486462a576efdee44dc1df9f55bce1f6c76c0e58c42344b263c3`
 
-Edition `ace16c6325e684c07f7b67ba62c6463b9b5bb3f04f6e1111e30a0f8911f125a3`
+Edition `0a0f88f555829e5b054110ed89cd5a50247e831a2f92aaaaaeeed8175431b03c`
 
 ## context-20-30
 
@@ -353,26 +369,28 @@ An analogy can select a relationship of service
 
 **AI assessment**
 
-In 20:29–30 the helper requested is a brother. A comparison built on the function of assistance can preserve closeness without repeating every feature of the original family relationship. That makes the scope of the comparison central. Read 20:30 alongside 20:29. The secondary sources concern the related question. They need not comment directly on 20:30.
+Ibn Kathīr treats the naming of Aaron as a personal request for his help and also discusses his prophetic standing. Nūr al-Qurʾān follows the progression from a helper within the family to a specific brother with abilities suited to the mission. The phrase in 20:30 fills a role left open in 20:29. Verse 20:31 gives the purpose of strengthening the petitioner. In 19:53 Aaron’s prophethood is stated independently. The Manzilah comparison can therefore carry substantial force without transferring every feature, especially where the report itself makes an exception.
 
 **Counterargument**
 
-A relationship framed in family terms can deliberately express a rank stronger than ordinary assistance.
+An express exception for prophecy could suggest that the other transferable features remain in force. A reading limited to a single practical errand must account for the breadth of that wording.
 
 **How to test it**
 
-List each shared and unshared feature before deciding which feature the wording in the Tabuk reports emphasizes.
+Compare Muslim 2404a with Bukhārī 4416. Separate the occasion, the relationship affirmed and the exception before deciding which features a later analogy can carry.
 
 - [Glimpses of Shiism in the Musnad of Ibn Hanbal · Message of Thaqalayn · vol. 6 no. 2 · section 2](https://al-islam.org/message-thaqalayn/vol-6-no-2-winter-2001/glimpses-shiism-musnad-hanbal-kazim-tabatabai/2-hadith-manzila) · Al-Islam.org digital edition · Twelver Shia · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 20:30](https://quran.com/20:30/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 20:30](https://thaqalayn.com/quran/20/30) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 20:29 · word 3](https://corpus.quran.com/wordmorphology.jsp?location=%2820:29:3%29) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Ṣaḥīḥ Muslim · Hadith 2404a · report of Saʿd](https://sunnah.com/muslim:2404a) · Sunnah.com digital edition · Sunni · 2026-12-19
 - [Ṣaḥīḥ al-Bukhārī · Hadith 4416 · expedition to Tabuk](https://sunnah.com/bukhari:4416) · Sunnah.com digital edition · Sunni · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `5ba374142a600377575c9085bdebc3bfe6cde6e86a33f4449958e60ada873d92`
+Evidence snapshot `db0c1b74431a43ddcc5dbf277f14d5bc2ec280aab6de85892f3e85897f59cfa1`
 
-Edition `faca79544cbaf5b9e43c3ba07a0ecbc5bbf12c2216b1d0e87c2a08fc1b564985`
+Edition `f97f58c71faad7ed3e6177c3b72d2a9f5650f97a5a7dcc154fe6e576fc201a75`
 
 ## context-20-32
 
@@ -384,26 +402,28 @@ Participation can occur during a mission
 
 **AI assessment**
 
-The request in 20:32 concerns participation in a task. Two people can carry a responsibility together before either leaves office. A posthumous succession argument therefore needs a premise about duration. Read 20:32 alongside 20:29. The secondary sources concern the related question. They need not comment directly on 20:32.
+Ibn Kathīr glosses participation in the task in terms of consultation, giving the helper an active advisory role. Nūr al-Qurʾān reads the request more broadly as sharing both the rank of messenger and the work of the mission. The plural verbs in 20:33–34 describe what the brothers hope to do together. Verse 20:42 then sends them together. Their participation is already meaningful while both are present. This narrows the disagreement between the two commentaries to the kind of participation. Neither the timing nor the plural verbs settle who takes over after a death.
 
 **Counterargument**
 
-Entrusting someone with a central role may prepare them for later leadership.
+A partner entrusted with the work is a plausible person to continue it. Shared responsibility can be evidence of fitness for succession.
 
 **How to test it**
 
-Find evidence distinguishing preparation for an office from an actual designation to hold it after the principal’s death.
+Look for an instruction that extends the partner’s authority beyond the first holder’s absence or death. Compare the specific instruction before the absence in 7:142.
 
 - [Glimpses of Shiism in the Musnad of Ibn Hanbal · Message of Thaqalayn · vol. 6 no. 2 · section 2](https://al-islam.org/message-thaqalayn/vol-6-no-2-winter-2001/glimpses-shiism-musnad-hanbal-kazim-tabatabai/2-hadith-manzila) · Al-Islam.org digital edition · Twelver Shia · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 20:32](https://quran.com/20:32/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 20:32](https://thaqalayn.com/quran/20/32) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 20:29 · word 3](https://corpus.quran.com/wordmorphology.jsp?location=%2820:29:3%29) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Ṣaḥīḥ Muslim · Hadith 2404a · report of Saʿd](https://sunnah.com/muslim:2404a) · Sunnah.com digital edition · Sunni · 2026-12-19
 - [Ṣaḥīḥ al-Bukhārī · Hadith 4416 · expedition to Tabuk](https://sunnah.com/bukhari:4416) · Sunnah.com digital edition · Sunni · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `696c744f81935c192703736c796d58e72220fd61e447705cbe004dbc77ea028d`
+Evidence snapshot `d5485d4624e01d69a03e9806dbf73b6288b59377f175f47f02dbd3a41375f45b`
 
-Edition `e1566fcc977ea413113400ae64e86ad112401131d13045d2e15667399baf403e`
+Edition `992e5e81da89d8358a06e7c26a58fb2fec7f7b751b2429af1ef1189378c92975`
 
 ## context-21-73
 
@@ -415,25 +435,27 @@ Guidance has a distinct function
 
 **AI assessment**
 
-The description in 21:73 connects leadership with guidance, worship and good works. It offers a way to discuss an Imam’s function even when territorial rule is disputed. It does not specify every power of such a leader. Read 21:73 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 21:73.
+Ibn Kathīr explains the leaders as examples for others to follow. Their practice illustrates the guidance they give. Nūr al-Qurʾān treats divinely conferred imamate as a rank with an effect on those guided. It distinguishes that gift from acquiring power by force. After the family named in 21:72, the passage gives concrete examples of what guidance looks like. Good works, prayer, charitable giving and worship are observable without an apparatus of government. Compare the explicit judicial charge of 38:26. The functions can coincide in one person without becoming interchangeable.
 
 **Counterargument**
 
-Public authority might be one means through which the stated duties are carried out.
+Guiding a community in giving and collective worship can require public authority. An account limited to private moral example may be too narrow.
 
 **How to test it**
 
-Look for wording that makes control of government a necessary condition of the guidance being described.
+Identify an act in the passage that requires coercive jurisdiction. Then ask whether that power follows from the title in every occurrence or from a separate commission.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 2:124](https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 21:73](https://quran.com/21:73/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 21:73](https://thaqalayn.com/quran/21/73) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 2:124 · syntax](https://corpus.quran.com/treebank.jsp?chapter=2&verse=124) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 2:124](https://thaqalayn.com/quran/2/124) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `8dccd14608e8e882e1338b81acd8ec91916716e4324ae9ba490119a3f0a18bf2`
+Evidence snapshot `b06df953fa0e58adf7cd776af5ba21a877b8ddf33eb74ca0208624f0a7c77da4`
 
-Edition `27ec4df9f1f680f1b9262d900a1983421232d7d51bce6ca9c5b517f61c59bebc`
+Edition `dc7b614b2cb1d1328b2cf1c56ee523173a9a432124f38cf53c2141f2a2f86c54`
 
 ## context-24-55
 
@@ -445,27 +467,29 @@ The promise identifies conditions and a change of state
 
 **AI assessment**
 
-Verse 24:55 describes believers, righteous conduct and the prospect of security. It does not name a date. The comparison with 28:5 may strengthen a theme of reversal without supplying a chronology. Read 24:55 alongside 28:5. The secondary sources concern the related question. They need not comment directly on 24:55.
+Ibn Kathīr reads the promise in the history of the Prophet’s community and relates its fulfilment to the exercise of rule. Nūr al-Qurʾān considers the insecurity of the believers following migration to Medina. The promise of safety addresses a practical fear in that setting. Succession, establishment of religion and the change from fear to security are related promises. The verse also speaks about worship and fidelity. A date assigned by counting reigns would require a starting event, an interval and a rule for counting. None is given here. This leaves the extent of fulfilment open to historical argument.
 
 **Counterargument**
 
-A separate report might connect the promise to a particular future leader or event.
+If a later period fits all the conditions more closely than an earlier one, it might be a stronger candidate for full fulfilment. The absence of a date does not settle that comparison.
 
 **How to test it**
 
-Evaluate the chain and wording of the dating evidence separately from the thematic comparison.
+Define the community, the duration of security and the sense of establishment before comparing historical periods. A specific forecast requires additional dated evidence.
 
 - [Al-Kāfī · Volume 1 · book 4 · chapter 80 · hadith 1](https://thaqalayn.com/hadith/1/4/80/1) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 28:5](https://quran.com/28:5/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 24:55](https://quran.com/24:55/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 24:55](https://thaqalayn.com/quran/24/55) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 28:5 · word 10](https://corpus.quran.com/wordmorphology.jsp?location=%2828:5:10%29) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Sunan Abī Dāwūd · Hadith 4284](https://sunnah.com/abudawud:4284) · Sunnah.com digital edition · Sunni · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 28:5](https://thaqalayn.com/quran/28/5) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `d33727d0e41579f19d4b83006c1d1f0122c8796b36c56440e85fe38a655b4267`
+Evidence snapshot `dd3eb310c169b53327e63de7f16beae012f1e9505ed8d0ad5c0512bd23ce4e53`
 
-Edition `c4af787a66f691bac30b8c365a6a637d486d2c76eacb1ca50e14f1a457096a1b`
+Edition `afef3e41a8a8d1af1aaeb32272a7b42972750ec523293defd8043f1580a73bc6`
 
 ## context-26-215
 
@@ -477,17 +501,19 @@ The response of believers matters alongside kinship
 
 **AI assessment**
 
-After the instruction concerning relatives in 26:214, the next verse directs care toward believers who follow. The shift makes it difficult to infer a general right to office from kinship alone. Read 26:215 alongside 26:214. The secondary sources concern the related question. They need not comment directly on 26:215.
+Ibn Kathīr narrates the public summons at Ṣafā and the warning addressed to specific relatives. Closeness alone provides no exemption. Nūr al-Qurʾān relates a gathering of close relatives and places the family summons within a duty of warning that reaches everyone. The audience of the warning in 26:214 is defined by kinship. The object of gentleness in 26:215 is defined by faithful following. Verse 216 contemplates disobedience. The change of description leaves room for a relative to respond in an exceptional way without making family membership itself a grant of authority.
 
 **Counterargument**
 
-A report could single out one relative because of a distinctive response to the summons.
+A specific designation might have occurred during a family gathering. The general wording of the command cannot exclude an additional statement at the event.
 
 **How to test it**
 
-Separate the basis for gathering the family from the words allegedly assigning an office to one participant.
+Separate accounts of a public warning from accounts of a meal. Compare their named participants and the wording of any appointment before combining details into a single event.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 26:214](https://quran.com/26:214/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 26:215](https://quran.com/26:215/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 26:215](https://thaqalayn.com/quran/26/215) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 26:214 · word 1](https://corpus.quran.com/wordmorphology.jsp?location=%2826:214:1%29) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 26:214](https://thaqalayn.com/quran/26/214) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 - [Ṣaḥīḥ Muslim · Hadith 2387](https://sunnah.com/muslim:2387) · Sunnah.com digital edition · Sunni · 2026-12-19
@@ -495,9 +521,9 @@ Separate the basis for gathering the family from the words allegedly assigning a
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `9ac6dd5a5d7bbe8369813d430c15465e497d54c0876dd0526837c8b51ad7fe86`
+Evidence snapshot `e10583a7701b3865d34f5e38dfdbb0dcf6779752a49ae69e90531ad15e92e50b`
 
-Edition `3c6ed183b32016fb245adee3bfb056e7ce5dd0ab62885d9115d74c19c5ccf41d`
+Edition `d14535cc31cb1d72ac4655a5460c758516aa1f291db441e17c1d51d2d8503704`
 
 ## context-28-4
 
@@ -509,27 +535,29 @@ The persecuted people in the preceding scene
 
 **AI assessment**
 
-Verse 28:4 establishes a ruler, a divided population and a persecuted group. The next verse announces a reversal of weakness. Reading the two together identifies a historical setting before considering a later application. Read 28:4 alongside 28:5. The secondary sources concern the related question. They need not comment directly on 28:4.
+Ibn Kathīr identifies the targeted people as the Children of Israel and describes the failure of Pharaoh’s measures to avert what he feared. Nūr al-Qurʾān treats Pharaoh’s self-exaltation and division of the population as instruments of domination. The persecution belongs to that political setting. The account names Moses and Pharaoh in 28:3. Verse 4 describes one group being weakened. Verse 5 turns to those who were weakened, and verse 6 names Pharaoh again. The repetition connects injury to reversal within one story. A later community may recognise a pattern here, but that requires a second interpretive step.
 
 **Counterargument**
 
-A later application can preserve the pattern even when it does not share the original participants.
+A narrative can describe a recurring divine practice. A later application to the Mahdi could preserve the story’s first referent while extending its significance.
 
 **How to test it**
 
-Distinguish a claim about the first audience from an argument that the same pattern can recur.
+Identify what recurs in the proposed parallel. Distinguish a comparison of circumstances from a report naming a later fulfilment and examine its transmission separately.
 
 - [Al-Kāfī · Volume 1 · book 4 · chapter 80 · hadith 1](https://thaqalayn.com/hadith/1/4/80/1) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 28:5](https://quran.com/28:5/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 28:4](https://quran.com/28:4/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 28:4](https://thaqalayn.com/quran/28/4) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 28:5 · word 10](https://corpus.quran.com/wordmorphology.jsp?location=%2828:5:10%29) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Sunan Abī Dāwūd · Hadith 4284](https://sunnah.com/abudawud:4284) · Sunnah.com digital edition · Sunni · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 28:5](https://thaqalayn.com/quran/28/5) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `ec1e71c4bae66643d7531aa2687dfb1bfcc6e6c4e04ccb7474a2ace5a07a768e`
+Evidence snapshot `ea41b0964e08fb43f40cf23476c7e295f45931957b68c7275124d0dfa61bd8ec`
 
-Edition `8d1e64d6f35bc25154a796261ba63064d5d82c94c13121ffa50fe1eef4937377`
+Edition `07adfd57a411241cbf292891ba09f53e9c678e63465367ab9f5af8547f09eae0`
 
 ## context-3-159
 
@@ -541,17 +569,19 @@ Consultation and final resolve are distinct steps
 
 **AI assessment**
 
-Verse 3:159 moves from pardon and consultation to resolve and trust. A duty to hear others does not itself tell readers how to count votes or define a quorum. The distinction matters when assessing Saqifah. Read 3:159 alongside 42:38. The secondary sources concern the related question. They need not comment directly on 3:159.
+Ibn Kathīr describes consultation as part of the Prophet’s practice and connects a decision reached after counsel to reliance on God. Nūr al-Qurʾān reads the pardon and renewal of consultation against the defeat at Uḥud. People who had failed still had a place in deliberation. The sequence matters. Pardon and a request for forgiveness precede consultation. Resolve and trust follow it. The singular address identifies the person charged with acting in this setting. Verse 42:38 describes a community practice. Neither passage counts votes, defines a quorum or identifies those entitled to select a successor.
 
 **Counterargument**
 
-The communal formulation in 42:38 may support stronger collective participation than the singular address in this passage.
+The continued duty to consult after failure may imply more than optional advice. A process that could always ignore the participants risks emptying the command of force.
 
 **How to test it**
 
-Compare who is addressed and who resolves the matter in each passage. Identify an additional rule if a voting procedure is claimed.
+For the Saqifah accounts, distinguish who was invited, who spoke, which alternatives were considered and how assent was registered. Test each feature against the two verses separately.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 42:38](https://quran.com/42:38/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 3:159](https://quran.com/3:159/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 3:159](https://thaqalayn.com/quran/3/159) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 42:38 · word 7](https://corpus.quran.com/wordmorphology.jsp?location=%2842:38:7%29) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 42:38](https://thaqalayn.com/quran/42/38) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 - [Ṣaḥīḥ al-Bukhārī · Hadith 6830](https://sunnah.com/bukhari:6830) · Sunnah.com digital edition · Sunni · 2026-12-19
@@ -559,9 +589,9 @@ Compare who is addressed and who resolves the matter in each passage. Identify a
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `b3d85d2ae70c358e27e3470f949a2d65a2d3504a2cd94ec81e0dc00f49153d5a`
+Evidence snapshot `3bc150d88256ff99fe85c242bce364e5d727f7838f479983f035b80375b01c1c`
 
-Edition `279f9937468ffd19b7cd95a558eac89c827d2cda13b674c7e99aa74a53cfd950`
+Edition `db2a60d6c25152bcf0790ac5fbd83555aae1e7d3762cfa46f32db9494d001164`
 
 ## context-3-59
 
@@ -573,27 +603,29 @@ The analogy addresses the specified point of comparison
 
 **AI assessment**
 
-Verse 3:59 draws a comparison in an argument about creation. Its explanatory force depends on a shared feature. This illustrates why a claim about rank in the nearby invitation to mutual invocation needs its own textual basis. Read 3:59 alongside 3:61. The secondary sources concern the related question. They need not comment directly on 3:59.
+Ibn Kathīr develops a comparison between different forms of human creation. The case of Adam tests an inference drawn from the absence of a father. Nūr al-Qurʾān locates the comparison in a dispute about whether the birth of Jesus could establish divinity. The earlier question in 3:47 concerns the possibility of a birth without a man. Verse 3:59 supplies a harder case for anyone treating unusual origin as sufficient evidence of divinity. If that reasoning were consistent, it would also apply to Adam. The comparison leaves room for differences in parentage, mission and historical circumstances.
 
 **Counterargument**
 
-A comparison can carry implications beyond its most explicit feature when the context supports them.
+The creative command could ground a wider theological resemblance. A counterexample to one argument does not exhaust what the analogy can teach.
 
 **How to test it**
 
-Identify what objection the analogy answers and test whether a wider claim helps answer that objection.
+List the features expressly mentioned in 3:59. For each additional feature, ask whether the comparison would cease to work if the two figures differed in that respect.
 
 - [An Enlightening Commentary · Volume 3 · Section 6 · 3:61](https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-6-surah-aal-imran-verses-55-64-promise-rescue-jesus) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 3:61](https://quran.com/3:61/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 3:59](https://quran.com/3:59/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Jāmiʿ al-Tirmidhī · Hadith 2999 · commentary on 3:61](https://sunnah.com/tirmidhi:2999) · Sunnah.com digital edition · Sunni · 2026-12-14
+- [Nūr al-Qurʾān · Quran 3:59](https://thaqalayn.com/quran/3/59) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 3:61 · syntactic treebank · words 1–25](https://corpus.quran.com/treebank.jsp?chapter=3&verse=61) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 2404d · third merit](https://sunnah.com/muslim:2404d) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `f82584d881f2ec990337c420f7b39f1d20f40162f57776a3ddf8577a53b82d22`
+Evidence snapshot `0523a41e33df9720fa6b7b983e5e4122e1a35faca68b2a36aa4042d8b727bd65`
 
-Edition `f2d45fe8bac9860b0432e2c295e2c1eb3d5ceb2792ee83fd325d218ae79bca7c`
+Edition `7ce90ccc03c638df0af9f052a1e4462aa6ff6d69b3e35ce94c386a71ce64c4bb`
 
 ## context-3-64
 
@@ -605,27 +637,29 @@ Shared premises can coexist with disagreement
 
 **AI assessment**
 
-The appeal in 3:64 identifies terms on which discussion can proceed. Read beside 3:61, it shows why a challenge and a proposal for common ground need not be mutually exclusive. Read 3:64 alongside 3:61. The secondary sources concern the related question. They need not comment directly on 3:64.
+Ibn Kathīr explains the common terms through worship and the limits of obedience to human beings. Nūr al-Qurʾān sees an opportunity to cooperate around shared aims and still maintain a distinct confession if the invitation is refused. The challenge in 3:61 and the invitation in 3:64 ask different things of the interlocutors. One confronts a dispute after evidence has been presented. The other proposes a basis for further engagement. The possibility of refusal at the close of 3:64 makes agreement an invitation rather than an accomplished fact.
 
 **Counterargument**
 
-The two appeals could address different audiences or moments. Their literary proximity cannot itself establish a sequence of negotiations.
+A change of audience could explain the change of register. Sequence alone cannot prove that the same delegation received both invitations at one meeting.
 
 **How to test it**
 
-Check the addressees and source accounts of the discussions before reconstructing their historical order.
+Compare the forms of address in 3:61, 3:64 and 3:65. Require a separate dated report before treating their literary order as a transcript of one exchange.
 
 - [An Enlightening Commentary · Volume 3 · Section 6 · 3:61](https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-6-surah-aal-imran-verses-55-64-promise-rescue-jesus) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 3:61](https://quran.com/3:61/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 3:64](https://quran.com/3:64/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Jāmiʿ al-Tirmidhī · Hadith 2999 · commentary on 3:61](https://sunnah.com/tirmidhi:2999) · Sunnah.com digital edition · Sunni · 2026-12-14
+- [Nūr al-Qurʾān · Quran 3:64](https://thaqalayn.com/quran/3/64) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 3:61 · syntactic treebank · words 1–25](https://corpus.quran.com/treebank.jsp?chapter=3&verse=61) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 2404d · third merit](https://sunnah.com/muslim:2404d) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `f6f49da77791fca2971394c5bca82094273bf2ba042d3aa368d2fef7af7dc557`
+Evidence snapshot `925dc45a20a26aeb502fe617ac8a532c374f3ee16f44f43e45582e1af75940be`
 
-Edition `5d4fb3ad0bb84cc0ba801fd87cd633f02f1708fea986fd327b2455bb8c25b76d`
+Edition `883928c4f8dec81008049d3f7f27dce6d453d968126bf01627336a5ec7fae5b3`
 
 ## context-32-24
 
@@ -637,25 +671,27 @@ Qualifications and appointment are distinguishable
 
 **AI assessment**
 
-In 32:24 patience and certainty accompany the appointment of guides. The distinction between the agent appointing and the qualities of those appointed matters. Shared qualities need not imply shared office. Read 32:24 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 32:24.
+Ibn Kathīr places the leaders among the Children of Israel and links their patience to obedience and their certainty to the divine signs. Nūr al-Qurʾān treats perseverance and certainty as necessary qualities while reserving the appointment of divine leaders to God. The text first identifies a group from whom leaders were made. It then describes endurance and certainty. Even if these qualities explain why the chosen leaders could guide, it does not follow that everyone with those qualities receives the same charge. The distinction matters when a claimant offers exemplary conduct as proof of office.
 
 **Counterargument**
 
-The qualities could provide a public means of recognizing a leader whose appointment is otherwise unknown.
+A stable connection between conduct and leadership may support public recognition of qualified people, even without a separate appointment narrative for each.
 
 **How to test it**
 
-Ask whether two people could display the same patience and certainty. If so, identify what would distinguish their respective authority.
+Look for a statement that all who meet the conditions thereby become leaders. Compare that proposed universal rule with the selection from within a community in 32:23–25.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 2:124](https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 32:24](https://quran.com/32:24/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 32:24](https://thaqalayn.com/quran/32/24) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 2:124 · syntax](https://corpus.quran.com/treebank.jsp?chapter=2&verse=124) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 2:124](https://thaqalayn.com/quran/2/124) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `0fa6edea86ec9eeb2a08daff32f9403bc95f6bb02a32e90255fc5ef27ce9494f`
+Evidence snapshot `a0005cc8f279cc9586f33655ee1e05d664ffdbfa56711dfd87384787a64dbc6b`
 
-Edition `8376c996d0cde5f708befce0e02a5f0120fbad437c2d1f8b47ddd72078f29772`
+Edition `9c8e39bc6002e3654719a831614f1373be5ed673ffc0867dce00d79ea7b391c8`
 
 ## context-33-32
 
@@ -667,28 +703,30 @@ It creates an initial expectation of continuity
 
 **AI assessment**
 
-The direct address in 33:32 establishes a starting audience. Readers proposing a change within the next verse must explain it. That expectation is evidence for continuity without making an intervening address impossible. Read 33:32 alongside 33:33. The secondary sources concern the related question. They need not comment directly on 33:32.
+Ibn Kathīr reads the instruction about speech as addressed to the wives and argues from the surrounding passage for their inclusion in the household. Nūr al-Qurʾān distinguishes how one speaks from the content of the speech. Both instructions concern the conduct of the wives in this verse. The explicit address at the start of 33:32 establishes a baseline. The feminine plural continues into the opening instructions of 33:33. The forms attached to the purification statement then change. Continuity makes inclusion plausible, while the change requires an account of whom the widened or redirected address reaches.
 
 **Counterargument**
 
-A grammatical change and a report tied to the clause could supply exactly the evidence needed for an intervening address.
+The cloak report in Muslim 2424 supplies named people in connection with purification. A distinct address within a longer passage could account for those names even with the wives addressed on either side.
 
 **How to test it**
 
-Mark each change in pronoun and compare the scope it allows with the people named in the cloak reports.
+Compare the report’s verbs of gathering and recitation with the grammatical shift. Check whether any version expressly rules on the status of those outside the cloak.
 
 - [Al-Kāfī · Volume 1, book 4, chapter 64, hadith 1](https://thaqalayn.com/hadith/1/4/64/1) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
 - [An Enlightening Commentary · Volume 14 · Section 4 · 33:33](https://al-islam.org/node/29668) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 33:33](https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 33:32](https://quran.com/33:32/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Jāmiʿ al-Tirmidhī · Hadith 3787 · exchange with Umm Salamah](https://sunnah.com/tirmidhi:3787) · Sunnah.com digital edition · Sunni · 2026-12-14
+- [Nūr al-Qurʾān · Quran 33:32](https://thaqalayn.com/quran/33/32) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 33:33 · word 20 · pronoun](https://corpus.quran.com/wordmorphology.jsp?location=%2833:33:20%29) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 2424](https://sunnah.com/muslim:2424) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `a1fde20864bf7315c47819547a32b96ed4d80b82c061c424c767e4ceffce0c79`
+Evidence snapshot `ee744c19ba828e85f6504f9ba731f192c233b978f6756db444045149946aa1c3`
 
-Edition `bc0d78c69640b04dbd3f68f65c91cfbe4377a712916c7b438785f629a7988858`
+Edition `429227348a943240101259768a2e305feed5ebe24944dda20f6dbc174130bdd1`
 
 ## context-33-34
 
@@ -700,28 +738,30 @@ The return strengthens a contextual argument
 
 **AI assessment**
 
-Verse 33:34 refers to what is recited in the homes. This supports reading the surrounding instructions together. It still allows the possibility that a clause inside that sequence addresses an overlapping group. Read 33:34 alongside 33:33. The secondary sources concern the related question. They need not comment directly on 33:34.
+Ibn Kathīr reads the wisdom recited in the homes as the Sunnah and treats the wives’ access to that instruction as a special favour. Nūr al-Qurʾān highlights the educational privilege of living where revelation is received and discusses how wisdom relates to the revealed signs. The possessive form in “your homes” brings the wives back into unmistakable focus. That strengthens the domestic frame of 33:32–34. It can also mark a return from a shorter address to another group. The same endpoint fits both structures. The decisive evidence must explain the transition into the purification clause as well as the return from it.
 
 **Counterargument**
 
-Introducing a second audience and returning to the first requires more explanation than a single continuous address.
+Where no explicit change of scene appears, a continuous audience may be the simpler explanation. A proposed insertion should account for its placement in this sequence.
 
 **How to test it**
 
-Compare the continuity reading and the parenthetical reading against every pronoun change in 33:32–34.
+Mark the pronouns on each side of the clause. Compare a reading that expands the audience with one that replaces it, then check which difference the reports actually resolve.
 
 - [Al-Kāfī · Volume 1, book 4, chapter 64, hadith 1](https://thaqalayn.com/hadith/1/4/64/1) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
 - [An Enlightening Commentary · Volume 14 · Section 4 · 33:33](https://al-islam.org/node/29668) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 33:33](https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 33:34](https://quran.com/33:34/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Jāmiʿ al-Tirmidhī · Hadith 3787 · exchange with Umm Salamah](https://sunnah.com/tirmidhi:3787) · Sunnah.com digital edition · Sunni · 2026-12-14
+- [Nūr al-Qurʾān · Quran 33:34](https://thaqalayn.com/quran/33/34) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 33:33 · word 20 · pronoun](https://corpus.quran.com/wordmorphology.jsp?location=%2833:33:20%29) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 2424](https://sunnah.com/muslim:2424) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `f877d5511e5fd29c4e4a41326c8a01d7e409fd98127a5e4e16e14cd2055a8007`
+Evidence snapshot `851c167a75ede246f5192c0a5c3c85bba0c96eafbc2f7956c78c3671a19147be`
 
-Edition `6efff66a5729659888351cd9eed1512d9006f901dc426d9c1e236cf2cdec63f2`
+Edition `410cab0b89185c66da407121b3af862288d3abcabd84cbbe9667218191f0585d`
 
 ## context-33-6
 
@@ -733,28 +773,30 @@ A title can define one relationship without defining all others
 
 **AI assessment**
 
-Verse 33:6 distinguishes the Prophet’s relation to believers, the wives’ maternal designation and claims of kinship. Those functions can differ. One title cannot settle the exact scope of the purification clause by itself. Read 33:6 alongside 33:33. The secondary sources concern the related question. They need not comment directly on 33:6.
+Ibn Kathīr connects the maternal title with respect and prohibited marriage, while distinguishing the ordinary rules of family access. Nūr al-Qurʾān tests the scope of the title against inheritance. The maternal relationship does not automatically produce a share of an estate. The verse changes legal relationships within one paragraph. The Prophet (peace and blessings be upon him and his family) has a special claim on believers, his wives have maternal standing, and blood relatives retain priority. Verse 33:53 gives one concrete consequence for remarriage. None of these propositions supplies a complete membership list for the purification clause in 33:33.
 
 **Counterargument**
 
-The surrounding address to the wives gives a stronger contextual reason for inclusion than the title alone.
+A public title of honour strengthens the case for including the wives in an ordinary household address. The title still has contextual weight.
 
 **How to test it**
 
-Read 33:32–34 as a unit, then compare the function of its address with the legal and social relationships in 33:6.
+Compare the addressees in 33:32–34 with the named participants in the cloak reports. Ask which evidence addresses household membership and which addresses a specific legal consequence.
 
 - [Al-Kāfī · Volume 1, book 4, chapter 64, hadith 1](https://thaqalayn.com/hadith/1/4/64/1) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
 - [An Enlightening Commentary · Volume 14 · Section 4 · 33:33](https://al-islam.org/node/29668) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 33:33](https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 33:6](https://quran.com/33:6/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Jāmiʿ al-Tirmidhī · Hadith 3787 · exchange with Umm Salamah](https://sunnah.com/tirmidhi:3787) · Sunnah.com digital edition · Sunni · 2026-12-14
+- [Nūr al-Qurʾān · Quran 33:6](https://thaqalayn.com/quran/33/6) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 33:33 · word 20 · pronoun](https://corpus.quran.com/wordmorphology.jsp?location=%2833:33:20%29) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 2424](https://sunnah.com/muslim:2424) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `95ea44e5e4eeac332a9e3dddbec2ef372bab38f2f3ca01737d1af73d44892dac`
+Evidence snapshot `efa774a1002d28ab0b78ab93a83b9022b753bb09f2af4e860853c94d1e1d0f20`
 
-Edition `48756373fc34c1756bd8651ac340fc9793908a1ae458fee9c36670e6a75c87e6`
+Edition `7f3ebc52ecbfe3e99823975672a64dadd2d538c53011bbbb2f27d2e39f8f2114`
 
 ## context-4-135
 
@@ -766,26 +808,28 @@ Justice can require evidence against one’s own side
 
 **AI assessment**
 
-Verse 4:135 explicitly brings self-interest and kinship into the test of testimony. A method that accepts favourable reports on a lower standard than adverse ones fails this test even if the preferred conclusion is true. Read 4:135 alongside 4:40. The secondary sources concern the related question. They need not comment directly on 4:135.
+Ibn Kathīr examines the pressure exerted by wealth and poverty alongside the cost of testifying against oneself. Nūr al-Qurʾān identifies desire as a source of distortion and treats refusal to give evidence as part of the problem. The verse takes away two ready excuses. The witness might protect a parent out of affection or favour a poor litigant out of compassion. Either impulse can change the testimony. Read with 5:8, the rule reaches both favourable and hostile bias. For a disputed family report this means recording adverse details even when the witness belongs to one’s own community.
 
 **Counterargument**
 
-Witnesses can have unequal access and reliability. Identical treatment of unequal witnesses could obscure that difference.
+A family member may know facts unavailable to outsiders. Treating closeness as automatic disqualification could suppress the best evidence.
 
 **How to test it**
 
-Apply the same reliability criteria with the parties’ names concealed. Check whether changing the labels changes the result.
+List each witness’s access to the event separately from the interests at stake. Repeat the assessment with the parties reversed and explain any difference in evidentiary weight.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 4:40](https://quran.com/4:40/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 4:135](https://quran.com/4:135/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 4:135](https://thaqalayn.com/quran/4/135) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 4:40 · syntax](https://corpus.quran.com/treebank.jsp?chapter=4&verse=40) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 4:40](https://thaqalayn.com/quran/4/40) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 - [Ṣaḥīḥ Muslim · Hadith 2577a](https://sunnah.com/muslim:2577a) · Sunnah.com digital edition · Sunni · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `0c4e9e42f08568a7c47b4d9310af0be292d7e077167572b3862fff3c58216007`
+Evidence snapshot `12985360b73093239cf4a6124adf7438c3c3ed02be0c7f64b199e8caa6d17666`
 
-Edition `867ade2128be1dd3a94cef3071b9768b7257df3269e9c98075641efb71a8c2ef`
+Edition `c53c5b87f2db3407d0dbe628e7d4390ca3f6288620c38bd541a07c6f533c8ba5`
 
 ## context-4-58
 
@@ -797,25 +841,27 @@ A standard of conduct leaves appointment open
 
 **AI assessment**
 
-Verse 4:58 joins returning trusts with fair judgment. That makes misuse of office open to criticism, but two candidates could satisfy the same standard. The covenant argument in 2:124 asks a further question about eligibility. Read 4:58 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 4:58.
+Ibn Kathīr treats the duty to restore trusts generally and transmits an account concerning custody of the Kaʿbah key. Nūr al-Qurʾān uses the return of the key to explore why the standing of an office cannot justify taking it from its proper holder. A key has to be returned to someone. The instruction therefore presupposes a way to recognise the rightful custodian. The next clause sets a standard for decisions between people. Neither clause names a successor. Compare 2:124, where an appointment is actually addressed to a person and the covenant is discussed explicitly.
 
 **Counterargument**
 
-A source might construe the trust itself as a designated office owed to a specific recipient.
+Leadership could itself be the trust. If a transmitted explanation identifies its recipients, restoration might have consequences for succession.
 
 **How to test it**
 
-Find an identification of the trust and its recipient that is independent of the disputed appointment.
+Test the proposed identification against both clauses. Does the evidence name a recipient, establish a right of succession and explain how that right is conveyed? An analogy to custody alone supplies only the first step.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 2:124](https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 4:58](https://quran.com/4:58/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 4:58](https://thaqalayn.com/quran/4/58) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 2:124 · syntax](https://corpus.quran.com/treebank.jsp?chapter=2&verse=124) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 2:124](https://thaqalayn.com/quran/2/124) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `b6074eb3ae70339321301e62b6869268cdfc349ad5e949efee137d8f234191fb`
+Evidence snapshot `e17aea6639987c26c778d4f949347ed4c332420456eba70af24c5cd6280a5aa2`
 
-Edition `2902fba673ff6bd907c40bf452d4fb7020a04626b6e7795dcbb4843685303f85`
+Edition `a151db3ca18101647245bbae93234984ce817bc5bf9c4cd180e1ad5369f1b04d`
 
 ## context-4-7
 
@@ -827,17 +873,19 @@ Entitlement and estate classification are separate
 
 **AI assessment**
 
-Verse 4:7 includes women among those entitled to inherit. Applying the rule to a specified asset also requires showing that the asset belonged to the estate. This separates the general principle from the dispute recorded in the Fadak reports. Read 4:7 alongside 27:16. The secondary sources concern the related question. They need not comment directly on 4:7.
+Ibn Kathīr contrasts the shares given here with an earlier practice of excluding women and children. Nūr al-Qurʾān stresses the binding character of the portion, including where the amount left is small. The parallel clauses make sex an inadequate reason to exclude an heir. The phrase about what the relatives leave still requires an inventory. Verses 4:11–12 discuss debts and bequests. A property already given away would raise a different question from a property retained until death. The Fadak dispute turns partly on which description applies.
 
 **Counterargument**
 
-An exception to a general entitlement needs a sufficient evidentiary basis. Merely asserting a different classification would be circular.
+A special rule for prophetic estates, if established and applicable, could affect distribution even when the property belonged to the deceased.
 
 **How to test it**
 
-Identify the document or report establishing the asset’s status, then test any exception independently of the claimant’s identity.
+Test three claims in order. Establish title at death, examine the scope and transmission of the proposed exception, then determine the heir’s share under the applicable rule.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 27:16](https://quran.com/27:16/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 4:7](https://quran.com/4:7/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 4:7](https://thaqalayn.com/quran/4/7) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 27:16 · word 1](https://corpus.quran.com/wordmorphology.jsp?location=%2827:16:1%29) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 27:16](https://thaqalayn.com/quran/27/16) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 - [Ṣaḥīḥ Muslim · Hadith 1759a](https://sunnah.com/muslim:1759a) · Sunnah.com digital edition · Sunni · 2026-12-19
@@ -845,9 +893,9 @@ Identify the document or report establishing the asset’s status, then test any
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `dcb4702f634779a40289f6da428b56a3d71cf039539e1c9af7a3071c284af270`
+Evidence snapshot `33a241ca77375da7dccfd0e6218e5cb5f49ecb36df7b29d53e5d082196889d8c`
 
-Edition `92912e373bf237a0c0637bcb2fafd278d050033e6fdcdfedd2e0d07eeb253a84`
+Edition `4439037ac1ef5b33df680b8a97ce5ea20a70e913cb59e96160b6d0e433b435a8`
 
 ## context-4-83
 
@@ -859,27 +907,29 @@ Assessing reports is a specified exercise of authority
 
 **AI assessment**
 
-The setting in 4:83 is circulation of news about security or danger. The reference to those able to draw conclusions makes competence relevant. That function cannot by itself decide every question about obedience in 4:59. Read 4:83 alongside 4:59. The secondary sources concern the related question. They need not comment directly on 4:83.
+Ibn Kathīr warns against circulating an alarming report before testing it. His examples concern how information travels through a community. Nūr al-Qurʾān treats security information as a responsibility of leadership and stresses the judgement required to draw sound conclusions. The problem begins with premature disclosure. The proposed remedy sends news to people capable of drawing out its significance. Judging whether a report is reliable and deciding whether to announce it are distinct tasks. The exercise of expertise here helps explain one function of authority in 4:59. It does not define every limit of obedience.
 
 **Counterargument**
 
-The recurrence of the authority expression may support identifying the same people in both verses.
+If the same authorities are intended in both passages, the referral may illustrate a wider binding office. Competence in one domain need not exhaust that office.
 
 **How to test it**
 
-Compare the task and addressees in each verse, then ask which report identifies the officeholders and which powers it assigns.
+Compare who receives the news in 4:83 with who resolves a dispute in 4:59. Ask whether the proposed identification accounts for both functions and the verification duty in 49:6.
 
 - [Al-Kāfī · Volume 1, book 4, chapter 64, hadith 1](https://thaqalayn.com/hadith/1/4/64/1) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 4:59](https://quran.com/4:59/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 4:83](https://quran.com/4:83/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Jāmiʿ al-Tirmidhī · Hadith 3788](https://sunnah.com/tirmidhi:3788) · Sunnah.com digital edition · Sunni · 2026-12-14
+- [Nūr al-Qurʾān · Quran 4:83](https://thaqalayn.com/quran/4/83) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 4:59 · syntactic treebank · words 1–28](https://corpus.quran.com/treebank.jsp?chapter=4&verse=59) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 2408a](https://sunnah.com/muslim:2408a) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `bb8653c1752519c08e9f23d3812eb0eae161fd7b2f05ec49966268162c707d6a`
+Evidence snapshot `59d387ed84cdb34ef138370c646e88985fb151993f922e230c8b58e30f827526`
 
-Edition `c57ffb3d7d1c999c7831e509da6d1ebb4733e59469e6ea1666c1ab5627c7134d`
+Edition `ce08ee4d50b6868c8ba81092102dfa8ad27f67e88a075ee7eb8fc9b06827a38e`
 
 ## context-42-11
 
@@ -891,28 +941,30 @@ A bodily analogy needs additional justification
 
 **AI assessment**
 
-The denial of likeness in 42:11 sits alongside language of hearing and seeing. Applying that distinction to 2:255 allows a meaningful claim about divine rule without measuring God by a created object. Read 42:11 alongside 2:255. The secondary sources concern the related question. They need not comment directly on 42:11.
+Ibn Kathīr moves from the creation of pairs to the uniqueness of their Creator. Hearing and sight remain affirmed in the same sentence. Nūr al-Qurʾān reads the emphatic denial of likeness as applying to the divine essence and attributes. The verse names hearing and seeing immediately after denying likeness. Inferring the organs of human perception from those verbs would import the very comparison the passage challenges. Applied to the Kursī in 2:255, this puts the burden on a reading that gives God bodily dimensions. It leaves open what sort of reality the Kursī has.
 
 **Counterargument**
 
-A real created kursī could be affirmed without making God resemble a created body.
+A reader could affirm a real created object without locating God inside it. Rejecting bodily resemblance alone cannot prove that the object is a metaphor.
 
 **How to test it**
 
-Ask whether the source is describing a created object, the divine essence, or an aspect of authority. The first proposition need not entail the second.
+Separate the claim about the extent of the Kursī in 2:255 from a claim about the position of God. Identify the words that would require the second proposition.
 
 - [Al-Kāfī · Volume 8, book 1, chapter 143, hadith 1](https://thaqalayn.com/hadith/8/1/143/1) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 2:255](https://quran.com/2:255/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 42:11](https://quran.com/42:11/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Light of the Quran · Analytical and Reflective Tafsir · Volume 3 · commentary on 2:253–286 · verse 255 · discussion of kursiyy](https://al-islam.org/light-quran-analytical-reflective-tafsir-volume-3/commentary-2nd-chapter-verses-253-286) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
+- [Nūr al-Qurʾān · Quran 42:11](https://thaqalayn.com/quran/42/11) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 2:255 · syntactic treebank · words 1–50](https://corpus.quran.com/treebank.jsp?chapter=2&verse=255) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Sunan Abī Dāwūd · Hadith 1460 · book 8, hadith 45](https://sunnah.com/abudawud:1460) · Sunnah.com digital edition · Sunni · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 810 · book 6, hadith 313](https://sunnah.com/muslim:810) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `9e703c1f21908234a6a22a567832e7e47d17529417d146823735c2b3f8ed7ba2`
+Evidence snapshot `0be4f4f818a65a760c57ca6b38341780b142ba6fef9065da2c0f48e1e691c0db`
 
-Edition `17d3ddf763aca4ebe84f9c2760b7bd61e6e1f158bd760420b3e0f8eddbefe477`
+Edition `a0dc5aca472a83c521d3a8f1bd5797a222574ce9115c18cbcafa2703c5ef5a70`
 
 ## context-5-13
 
@@ -924,17 +976,19 @@ A covenant can be breached despite representation
 
 **AI assessment**
 
-Verse 5:12 describes a covenant and twelve representatives. The next verse discusses breach. This prevents the presence of a representative structure from functioning as a guarantee of the entire community’s conduct. Read 5:13 alongside 5:12. The secondary sources concern the related question. They need not comment directly on 5:13.
+Ibn Kathīr connects the hardened hearts with the breach and discusses the later instruction to forgive those who have wronged others. Nūr al-Qurʾān follows the theme of keeping commitments from the opening of the surah through the covenant in 5:12 and its breach in 5:13. The appointment of twelve representatives in 5:12 is followed by a conditional promise. Verse 13 records a breach and makes an exception for a few. This sequence separates the existence of a representative structure from the response of a community. It cannot establish the personal guilt of each representative or the identities of later leaders.
 
 **Counterargument**
 
-Collective breach would not establish that every representative failed. A claim about individual protection remains logically possible.
+The recurrence of twelve in another report may invite a typological comparison. A failed response in one community does not make every feature of that comparison irrelevant.
 
 **How to test it**
 
-Identify the subject of the breach and compare it with the persons whose conduct the argument seeks to establish.
+Compare the work assigned to the representatives with the office described in Muslim 1821a. Require a link beyond the number before transferring names or guarantees.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 5:12](https://quran.com/5:12/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 5:13](https://quran.com/5:13/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 5:13](https://thaqalayn.com/quran/5/13) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 5:12 · syntax](https://corpus.quran.com/treebank.jsp?chapter=5&verse=12) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 5:12](https://thaqalayn.com/quran/5/12) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 - [Ṣaḥīḥ Muslim · Hadith 1821a](https://sunnah.com/muslim:1821a) · Sunnah.com digital edition · Sunni · 2026-12-19
@@ -942,9 +996,9 @@ Identify the subject of the breach and compare it with the persons whose conduct
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `ee53da76a2e0ff00ae3a9e2067f84022574215796ee3db41cfbae9e9db3bd7f7`
+Evidence snapshot `952741b212620931ac162bfb251eac3e99be8028bac66061626daec03241c0a3`
 
-Edition `0495a01846cce5a94f4704548fd5f4a3f328cf64be78e0ec27e23c7eff8a7561`
+Edition `23db0080eb07a1a634834a4e12c1f66f6271ce0a071d1e62bcb52e99c336927d`
 
 ## context-5-3
 
@@ -956,28 +1010,30 @@ Dating the declaration needs an independent link
 
 **AI assessment**
 
-The language of completion in 5:3 can be related to the duty of proclamation in 5:67. That conceptual connection does not give a date or identify the subject of the proclamation. Chronology must be argued separately. Read 5:3 alongside 5:67. The secondary sources concern the related question. They need not comment directly on 5:3.
+Ibn Kathīr cites the account of ʿUmar placing the declaration at ʿArafah. His discussion distinguishes the location from a narrator’s uncertainty about the weekday. Nūr al-Qurʾān identifies the day with Ghadir Khumm and understands the appointment of Imam ʿAlī (peace be upon him) as securing the future of the community. The word “today” directs the first audience to an occasion. For a later reader the reference needs reconstruction. The surrounding food rules explain the legal setting but supply no place name. An account of a speech at Ghadir and an account dating the revelation of 5:3 answer different historical questions. Each requires its own evidence.
 
 **Counterargument**
 
-A transmitted account could join the two passages to a single occasion, giving the connection historical force.
+Completion could refer to the establishment of continuing authority. That gives the Ghadir reading a coherent theological rationale even if a report of the speech omits the verse.
 
 **How to test it**
 
-Identify which account names the location and dates both passages. Separate its chain from reports that mention only the declaration.
+Compare the earliest available wording in each route. Track who heard the verse, who reported the location and whether the report dates first revelation or subsequent recitation.
 
 - [Al-Kāfī · Volume 1 · book 4 · chapter 64 · hadith 4, opening and grading panel](https://thaqalayn.com/hadith/1/4/64/4) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
 - [An Enlightening Commentary · Volume 4 · Section 10 · 5:67](https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-10-surah-al-maidah-verses-67-77-christian-deviation-truth) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 5:67](https://quran.com/5:67/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 5:3](https://quran.com/5:3/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Jāmiʿ al-Tirmidhī · Hadith 3713](https://sunnah.com/tirmidhi:3713) · Sunnah.com digital edition · Sunni · 2026-12-14
+- [Nūr al-Qurʾān · Quran 5:3](https://thaqalayn.com/quran/5/3) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 5:67 · syntactic treebank · words 1–24](https://corpus.quran.com/treebank.jsp?chapter=5&verse=67) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 2408a](https://sunnah.com/muslim:2408a) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `3f69518cae4a8315d259102c2d838985c8ac4ea547a026238b47a82d7319cd98`
+Evidence snapshot `39ad64ce1be87b2243e5e107ba5d7c0f556421f9840cd8debb6d11ee06c06341`
 
-Edition `a8927530a15b9318483bb7eb6680de50523a9905bbe421062757d9860f3e707c`
+Edition `b772c1023ca1ddcb80ec437081ded35afc3cdefc874d8fbe35fb839f1335f25f`
 
 ## context-5-56
 
@@ -989,28 +1045,30 @@ The verse describes an alliance and its outcome
 
 **AI assessment**
 
-Verse 5:56 shifts attention to those who take the described allegiance and the prospect of victory. This helps explain the communal consequence of 5:55. It does not itself supply the proper name of a beneficiary. Read 5:56 alongside 5:55. The secondary sources concern the related question. They need not comment directly on 5:56.
+Ibn Kathīr reads the closing promise through allegiance to God, the Messenger and believers, with the surrounding discussion of alliances in view. Nūr al-Qurʾān treats the verse as completing the preceding statement on guardianship. It reads the victorious group in light of that relationship. The conditional opening makes the person who enters the relationship the subject of interest. The conclusion describes the success of a group. A group can form around a particular leader or through mutual allegiance. The outcome in 5:56 therefore cannot by itself decide which sense of authority or which individual was intended in 5:55.
 
 **Counterargument**
 
-The preceding verse could have already established a specific referent, making repetition unnecessary.
+The repeated sequence of God, Messenger and believers makes a close semantic connection likely. If 5:55 identifies one guardian, that finding would shape the next verse.
 
 **How to test it**
 
-Read the two verses in sequence and identify whether the name comes from the grammar, the occasion report or a later explanation.
+Compare the adjacent uses in 5:55–57 and the reciprocal relation in 9:71. Decide what evidence singles out a guardian before using the promise of victory to support that identification.
 
 - [Al-Kāfī · Volume 1 · book 4 · chapter 64 · hadith 4, opening and grading panel](https://thaqalayn.com/hadith/1/4/64/4) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
 - [Al-Ṭabarī · Jāmiʿ al-bayān · 5:55 · reports 12210–12214 and note 77](https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya55.html) · King Saud University Arabic digital edition · Sunni · 2026-12-14
 - [An Enlightening Commentary · Volume 4 · Section 8 · 5:55](https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-al-maidah-verses-51-56-relation-muslims-their-opponents) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 5:55](https://quran.com/5:55/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 5:56](https://quran.com/5:56/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Ibn Kathīr · Tafsīr al-Qurʾān al-ʿaẓīm · 5:55 · Ibn Mardawayh’s route via al-Ḍaḥḥāk and the following comment](https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya55.html) · King Saud University Arabic digital edition · Sunni · 2026-12-14
+- [Nūr al-Qurʾān · Quran 5:56](https://thaqalayn.com/quran/5/56) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · Syntactic treebank · 5:55 · words 1–13](https://corpus.quran.com/treebank.jsp?chapter=5&verse=55) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `f1e2cc477084eddfadf480719007fd1815dcc3df7919baa7855441d730a841d4`
+Evidence snapshot `0f50d8006eb66a8eb93f99f4f4a89ed75cd65090a0c6688de130dede9eee0848`
 
-Edition `c927f491a8baadbb73636d4ea6b2c7dfac54723c46d42e5035ede8da539ce3ee`
+Edition `5c13bfdd656efaa6cf76a941ad386f8bcea774480996bf948ff018f8f4d54579`
 
 ## context-5-8
 
@@ -1022,26 +1080,28 @@ Hostility increases the need for a fairness check
 
 **AI assessment**
 
-Verse 5:8 treats enmity as a danger to the judgment of the witness. A history of conflict can explain caution about a report without settling whether its contents are true. Read 5:8 alongside 4:40. The secondary sources concern the related question. They need not comment directly on 5:8.
+Ibn Kathīr extends the demand for justice to people toward whom the witness feels enmity. Nūr al-Qurʾān singles out tribal hostility and personal grievances as ways that collective judgement can go wrong. In 4:135 commitment to justice comes beside testimony for God. In 5:8 the order of the two ideas reverses. The new danger is hostility. When rival sources transmit the same event, discounting an inconvenient detail solely because of its community of origin would apply a double standard. The rule concerns fair evaluation, even if the eventual conclusions differ.
 
 **Counterargument**
 
-Conflict can give a witness an actual motive to distort testimony.
+A hostile source may have a motive to distort a report. Neutral treatment should still allow evidence of deliberate alteration to count.
 
 **How to test it**
 
-Identify evidence of distortion in wording or transmission independently of the witness’s group identity.
+Apply one test of proximity, motive and corroboration to both sources. Then identify which discrepancy remains relevant after the community labels are removed.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 4:40](https://quran.com/4:40/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 5:8](https://quran.com/5:8/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 5:8](https://thaqalayn.com/quran/5/8) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 4:40 · syntax](https://corpus.quran.com/treebank.jsp?chapter=4&verse=40) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 4:40](https://thaqalayn.com/quran/4/40) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 - [Ṣaḥīḥ Muslim · Hadith 2577a](https://sunnah.com/muslim:2577a) · Sunnah.com digital edition · Sunni · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `a0d149fd1bb4b092220599b7a949b1a8b57591ddf564d6767f7b0e723eda380e`
+Evidence snapshot `881af0a2a909efe93292b1d39c4912eb3f03c59f8dc186ca9cb1347fd2b38feb`
 
-Edition `fc31d7953378a359288bceec9e20ee99984ecbcd6d318503c06cd15c27f4ec5b`
+Edition `ef8daca7feb4638e4657637af012e4df655c453eedccdc64e43000181293d753`
 
 ## context-5-99
 
@@ -1053,28 +1113,30 @@ A general duty can include a special instruction
 
 **AI assessment**
 
-Verse 5:99 describes the task of conveying a message. A general duty and an instruction to fulfil it in one difficult instance can both hold. This removes one objection to a particular reading of 5:67 without proving that occasion. Read 5:99 alongside 5:67. The secondary sources concern the related question. They need not comment directly on 5:99.
+Ibn Kathīr reads the closing reminder about what people hide and display as a warning to the recipients of the message. Nūr al-Qurʾān links the warning and mercy in 5:98 to personal responsibility. The Messenger conveys the message without compelling a response. The limitation in 5:99 answers who bears responsibility once a message has reached its audience. The command in 5:67 concerns what must reach them. Those are compatible questions. The second verse can press for a particular announcement without giving the messenger control of the result. Neither verse here supplies its historical audience by name.
 
 **Counterargument**
 
-The broader duty already explains the command economically and may make an additional occasion unnecessary.
+If conveyance exhausted every function of the office, even authoritative explanation might seem to exceed it. The restrictive wording deserves more than a passing gloss.
 
 **How to test it**
 
-Ask which details of the proposed occasion are independently attested and which are inferred from the force of the command.
+Read the duty to explain in 16:44 alongside 5:99. Then seek independent evidence identifying what was to be conveyed in 5:67 and when.
 
 - [Al-Kāfī · Volume 1 · book 4 · chapter 64 · hadith 4, opening and grading panel](https://thaqalayn.com/hadith/1/4/64/4) · Thaqalayn digital edition · Twelver Shia · 2026-12-14
 - [An Enlightening Commentary · Volume 4 · Section 10 · 5:67](https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-10-surah-al-maidah-verses-67-77-christian-deviation-truth) · Al-Islam.org digital edition · Twelver Shia · 2026-12-14
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 5:67](https://quran.com/5:67/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-14
+- [Ibn Kathīr · Tafsir · Quran 5:99](https://quran.com/5:99/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
 - [Jāmiʿ al-Tirmidhī · Hadith 3713](https://sunnah.com/tirmidhi:3713) · Sunnah.com digital edition · Sunni · 2026-12-14
+- [Nūr al-Qurʾān · Quran 5:99](https://thaqalayn.com/quran/5/99) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 5:67 · syntactic treebank · words 1–24](https://corpus.quran.com/treebank.jsp?chapter=5&verse=67) · University of Leeds digital edition · Arabic grammar · 2026-12-14
 - [Ṣaḥīḥ Muslim · Hadith 2408a](https://sunnah.com/muslim:2408a) · Sunnah.com digital edition · Sunni · 2026-12-14
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `19fc0c3b6e321fd96534c3df363e5f07f201ae30c876eb94d6c5db15f9d75216`
+Evidence snapshot `063c0b86d4cb2e388b9c33e12229437c7434cb0e609899967f7f87b696f8bf98`
 
-Edition `8975b35cd1d5c045009fe399ed06274d7c3b635fb7b57cde4575d19b5b7550a2`
+Edition `0682816327e96616998f61b7ff7181881a4a26a48a6bd4671a39c91eae7639f8`
 
 ## context-53-4
 
@@ -1086,26 +1148,28 @@ Its referent must be established from context
 
 **AI assessment**
 
-The assertion of revelation in 53:4 is emphatic. Its reach depends on what the preceding speech refers to. Confidence in the assertion and certainty about its scope are different questions. Read 53:4 alongside 53:3. The secondary sources concern the related question. They need not comment directly on 53:4.
+Ibn Kathīr supplements the denial of desire with a report about permission to write down the Prophet’s words. That report extends the evidentiary discussion beyond the pronoun. Nūr al-Qurʾān reads 53:3–4 together and treats prophetic utterance as grounded in revelation rather than personal inclination. The short sentence points back to the speech in 53:3 and forward to teaching in 53:5. The sequence strongly protects the message being taught. Extending that conclusion to every kind of speech involves another step. Even a guarantee of truthfulness differs logically from a claim that each utterance is itself a revealed text.
 
 **Counterargument**
 
-The lack of an explicit restriction in 53:3 may favour a broad reading when the verses are read continuously.
+A broad denial of speaking from desire, coupled with permission to record speech, supports more than reliability in recitation alone.
 
 **How to test it**
 
-Compare the nearest identifiable subject with the speech in the writing report. Does the report extend the same predicate to a different setting?
+Examine Abū Dāwūd 3646 for the range of speech under discussion. Then test separately whether its assurance concerns truth, divine instruction or the wording of each statement.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 53:3](https://quran.com/53:3/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 53:4](https://quran.com/53:4/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 53:4](https://thaqalayn.com/quran/53/4) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 53:3 · syntax](https://corpus.quran.com/treebank.jsp?chapter=53&verse=3) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Sunan Abī Dāwūd · Hadith 3646](https://sunnah.com/abudawud:3646) · Sunnah.com digital edition · Sunni · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 53:3](https://thaqalayn.com/quran/53/3) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `8cf10b76a77678a13c546c00657db86b544abfb99182cbab97a00b7b694fb95d`
+Evidence snapshot `4a7d114b42bf226e183ce23239c0214ec430457b98f112894d7f105343870a79`
 
-Edition `ceae30af7ea2adc1940a3feb9fc9e5fd241c0975daa4fb7089507f4fbeaa1a9c`
+Edition `855ba1a0742860ea11f0e3d692cded64b3ba96180ab49ee104498fcd47d28066`
 
 ## context-69-44
 
@@ -1117,26 +1181,28 @@ A hypothetical warning leaves the event unasserted
 
 **AI assessment**
 
-The conditional sequence in 69:44–47 describes consequences on a stated supposition. A reader cannot infer that the condition was fulfilled simply because the consequences are severe. Read 69:44 alongside 53:3. The secondary sources concern the related question. They need not comment directly on 69:44.
+Ibn Kathīr treats fabrication as an allegation answered by describing what God would do if it were true. Nūr al-Qurʾān focuses on the act of ascribing a saying falsely to God and the severity of the threatened consequence. Verse 69:43 identifies the source of the revelation. Verses 44–47 then form a conditional argument whose consequence extends across several verse boundaries. Quoting only the opening condition can turn an answer to an accusation into an apparent admission. The passage targets false attribution, a narrower issue than every possible human mistake.
 
 **Counterargument**
 
-A meaningful warning may still be used to argue that the act was possible even if it never occurred.
+The threat may function as a guarantee of protection. If fabrication would bring immediate intervention, the continuation of the mission carries evidentiary weight.
 
 **How to test it**
 
-Distinguish occurrence, possibility and deliberate attribution. Determine which of the three the wider passage actually addresses.
+State the proposed guarantee precisely. Check whether the act described in 69:44 includes an inadvertent judgement on an everyday matter before extending the inference to that case.
 
 - [Ibn Kathīr · Abridged Tafsir · Commentary on 53:3](https://quran.com/53:3/tafsirs/en-tafisr-ibn-kathir) · Quran.com digital edition · Sunni · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 69:44](https://quran.com/69:44/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 69:44](https://thaqalayn.com/quran/69/44) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 53:3 · syntax](https://corpus.quran.com/treebank.jsp?chapter=53&verse=3) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Sunan Abī Dāwūd · Hadith 3646](https://sunnah.com/abudawud:3646) · Sunnah.com digital edition · Sunni · 2026-12-19
 - [Tafsīr Nūr al-Qurʾān · Commentary on 53:3](https://thaqalayn.com/quran/53/3) · Thaqalayn digital edition · Twelver Shia · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `349b085ccdaddbc5140ecfa6ac8300e90c974c4158678cc2b9c9d07ac3aa724f`
+Evidence snapshot `312a205d8918bcc5f36515e334cd60538d4d4bafee1839b25abc05e754ccce7b`
 
-Edition `1d08ded7d13aadff16b38a31c5354a2f8dedee5b50ef51ac6419ba18922f538b`
+Edition `e1fab641c10aa6ca4b2c586eaf1dbc64b2d2f4afcb6eff4a2155a7cb3a8fb88b`
 
 ## context-7-142
 
@@ -1148,26 +1214,28 @@ It establishes real delegated responsibility
 
 **AI assessment**
 
-The period of absence in 7:142 gives Aaron a concrete responsibility while Moses is away. Delegation is substantive even when time-limited. This offers a comparison for the setting of the Tabuk reports. Read 7:142 alongside 20:29. The secondary sources concern the related question. They need not comment directly on 7:142.
+Ibn Kathīr places Aaron in charge of the Children of Israel during the appointed interval and reads the warning against corruption as a reminder. Nūr al-Qurʾān presents the charge to put affairs right as an instruction given before departure. It joins the appointment to the duty of reform. The forty nights establish the setting of the command. In 20:90 Aaron warns the people, and in 20:94 he explains his concern about division. His actions expose the cost of governing in someone else’s absence. This is stronger evidence for genuine delegated authority than for a permanent transfer of office.
 
 **Counterargument**
 
-A trusted deputy could also be the intended permanent successor. The temporary appointment might form part of a cumulative case.
+A temporary occasion can reveal an enduring relationship of trust. Its duration need not exhaust the significance of the choice of deputy.
 
 **How to test it**
 
-Identify wording about authority after return or death rather than assuming the duration from the importance of the task.
+Read the account of the return in 7:150. Which powers are exercised in the absence, which survive the return, and where would the analogy acquire a rule about succession after death?
 
 - [Glimpses of Shiism in the Musnad of Ibn Hanbal · Message of Thaqalayn · vol. 6 no. 2 · section 2](https://al-islam.org/message-thaqalayn/vol-6-no-2-winter-2001/glimpses-shiism-musnad-hanbal-kazim-tabatabai/2-hadith-manzila) · Al-Islam.org digital edition · Twelver Shia · 2026-12-19
+- [Ibn Kathīr · Tafsir · Quran 7:142](https://quran.com/7:142/tafsirs/en-tafisr-ibn-kathir) · Quran.com · English abridgement · Sunni · 2026-12-26
+- [Nūr al-Qurʾān · Quran 7:142](https://thaqalayn.com/quran/7/142) · Thaqalayn · English digital edition · Twelver Shia · 2026-12-26
 - [Quranic Arabic Corpus · 20:29 · word 3](https://corpus.quran.com/wordmorphology.jsp?location=%2820:29:3%29) · University of Leeds digital edition · Arabic grammar · 2026-12-19
 - [Ṣaḥīḥ Muslim · Hadith 2404a · report of Saʿd](https://sunnah.com/muslim:2404a) · Sunnah.com digital edition · Sunni · 2026-12-19
 - [Ṣaḥīḥ al-Bukhārī · Hadith 4416 · expedition to Tabuk](https://sunnah.com/bukhari:4416) · Sunnah.com digital edition · Sunni · 2026-12-19
 
 OpenAI Codex · GPT-6 · AI comparison v1 · 2026-12-26
 
-Evidence snapshot `30e5718483a8d6f4c867c27a3329ed46070ed63f832a4dd047c2ceb6c86cf39e`
+Evidence snapshot `3b04dac34c707f8f9e04620ca0a8d2d7ce0daa85194322aed5b7108cf1906700`
 
-Edition `3aaf1e4ccd2ee742467f010214aa5351d97e593a5f8e799de18eaec7168c56a6`
+Edition `a7b44678ae6bf6e91a0fb30f5b32de73f5d658f909df5b2074a84253c7269556`
 
 ## divine-justice
 

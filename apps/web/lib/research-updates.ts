@@ -11,6 +11,8 @@ export function validUpdates(input:unknown,editions:{id:string;digest:string;cit
       || !Number.isFinite(Date.parse(u.issued))||Date.parse(u.issued)>Date.now()
       || !Array.isArray(u.sources)||!u.sources.every(id=>original.citations.some(c=>c.id===id))
       || !["Sunni","Twelver Shia"].every(t=>original.citations.some(c=>c.tradition===t&&u.sources.includes(c.id))))throw Error("Unverified citation set");
+    if (u.id.startsWith("context-") && !["ibn-","nur-"].every(prefix=>u.sources.includes(prefix+u.id)))
+      throw Error("Both direct commentary locators required");
     const {answer,challenge,test,model}=u.analysis;
     if(![answer,challenge,test,model].every(s=>typeof s==="string"&&s.trim().length>=(s===model?3:32)&&s.length<=900&&!/[<>\r\n]|https?:/i.test(s)))throw Error("Invalid analysis");
     seen.add(u.id);

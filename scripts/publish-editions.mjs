@@ -10,7 +10,8 @@ if(url.hostname.endsWith(".neon.tech")) url.searchParams.set("sslmode","verify-f
 const db=new pg.Client({connectionString:url.href});
 const root="research/editions/";
 const notes=JSON.parse(await readFile(root+"reviews.json","utf8"));
-const check=process.argv.includes("--check");
+const prepare=process.argv.includes("--prepare-comparisons");
+const check=prepare || process.argv.includes("--check");
 const current="SELECT sirat_editions.current_notes() AS notes";
 const publish="SELECT sirat_editions.publish($1,$2) AS digest";
 async function denied(sql,args,code){
@@ -37,7 +38,7 @@ try{
   await db.connect();
   await migrateDatabase(db);
   await db.query("BEGIN");
-  const studies=await stageCrossReadings(db,notes);
+  const studies=await stageCrossReadings(db,notes,prepare);
   assert.equal(new Set(notes.map(n=>n.id)).size,notes.length);
   assert.equal(notes.length,50);
   for(const n of notes){
@@ -78,6 +79,7 @@ try{
   }
   const text=markdown(rows);
   await db.query(check?"ROLLBACK":"COMMIT");
+  if(prepare)await writeFile("outputs/comparison-reviews.json",JSON.stringify(notes,null,2)+"\n");
   if(!check){
     await writeFile(root+"README.md",text);
     await writeFile(root+"reviews.json",JSON.stringify(notes,null,2)+"\n");

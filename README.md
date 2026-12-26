@@ -7,7 +7,7 @@
 
 An open-source Islamic research platform built around three permanent pillars: **Quran**, **Mizan**, and **Turath**. The project presents a disclosed Twelver Shia editorial perspective, with serious Sunni comparison, traceable sources, and room for scholarly challenge.
 
-[Search the English Quran](https://sirat-al-mustaqim.vercel.app/search/?q=slumber) across 6,236 Arabic and English verse pairs. Follow linked verses to [Mizan](https://sirat-al-mustaqim.vercel.app/mizan/) for the competing readings and [Turath](https://sirat-al-mustaqim.vercel.app/turath/) for source records. The [50 AI editions](research/editions/README.md) include 16 original studies and 34 related verse readings. Human endorsement is optional. Explore [history and people](https://sirat-al-mustaqim.vercel.app/timeline/) or [search hadith](https://sirat-al-mustaqim.vercel.app/turath/hadith/). [Publication method](docs/adr/0014-ai-editions.md) · [Reading edition](docs/adr/0005-reading-edition.md).
+[Search the English Quran](https://sirat-al-mustaqim.vercel.app/search/?q=slumber) across 6,236 Arabic and English verse pairs. Follow linked verses to [Mizan](https://sirat-al-mustaqim.vercel.app/mizan/) for the competing readings and [Turath](https://sirat-al-mustaqim.vercel.app/turath/) for source records. The [50 AI editions](research/editions/README.md) include 16 original studies and 34 verse comparisons with direct links to Ibn Kathīr and Nūr al-Qurʾān. Human endorsement is optional. Explore [history and people](https://sirat-al-mustaqim.vercel.app/timeline/) or [search Sunni and Twelver Shia reports](https://sirat-al-mustaqim.vercel.app/turath/hadith/). [Publication method](docs/adr/0014-ai-editions.md) · [Reading edition](docs/adr/0005-reading-edition.md).
 
 ## Run locally
 
