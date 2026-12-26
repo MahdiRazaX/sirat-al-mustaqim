@@ -1,0 +1,1178 @@
+{
+  "straight-path": {
+    "digest": "6dad50d21abadff5c7283276b95a126c0926057577a8d4c4dbdb47763cf2e7e1",
+    "also": [
+      "1:5",
+      "1:7",
+      "4:69"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The prayer moves from worship already offered to a request for a course to follow. Guidance remains necessary."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr explains why believers need to remain on the path. Muslim 395a situates the request in recurring prayer."
+    },
+    "shia": {
+      "outcome": "open",
+      "reason": "Maʿānī 1:22:3 identifies a guide. Identification by itself does not state whether recognizing him completes the request."
+    },
+    "authenticated": {
+      "outcome": "same",
+      "reason": "Muslim 395a locates the petition within prayer itself. Repeated petition is evidence of continuing need."
+    }
+  },
+  "ayat-al-kursi": {
+    "digest": "339dc9b1e3fe4f1626b46c74b3af7c481b19249690881b181f26acd4ac035263",
+    "also": [
+      "20:109"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The encompassing image is framed by knowledge and effortless preservation. That framing favours sustaining authority."
+    },
+    "sunni": {
+      "outcome": "open",
+      "reason": "Ibn Kathīr transmits a concrete reading from Ibn ʿAbbās. A referent and the point of the image can differ."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "The reflection on 2:255 treats the image as authority. The ordered creation in al-Kāfī can illustrate that theme."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "Neither a commentary nor an unverified creation account can supply a qualifying report on the image here."
+    }
+  },
+  "wilayah": {
+    "digest": "33ea91a1f34db9fa66ebafd462cb8f1684548ee607f0547632e2666fdb1d5843",
+    "also": [
+      "5:56",
+      "9:71",
+      "2:177"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The plural description leads to a group in 5:56. Prayer and giving also describe many believers in 9:71."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr questions the exclusive inference from bowing. Al-Ṭabarī preserves competing applications. The mawlā report does not make this verse exclusive."
+    },
+    "shia": {
+      "outcome": "reversed",
+      "reason": "The ring account and al-Kāfī 1:4:64:4 tie the unusual act to ʿAlī and read it through his proclamation of authority."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "Al-Tirmidhī 3713 establishes a relationship but gives no identification of the verse’s donor. Al-Kāfī 64:4 is graded ḥasan."
+    }
+  },
+  "purification": {
+    "digest": "5166cf85bd97560907bcef4ae328c32f17c0b0c833041f424743aafeef61163b",
+    "also": [
+      "33:32",
+      "33:34"
+    ],
+    "quran": {
+      "outcome": "open",
+      "reason": "The wives frame the passage and the pronouns change. The text alone does not name the five participants."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr includes the wives through the surrounding address. Muslim 2424 and al-Tirmidhī 3787 identify the special gathering."
+    },
+    "shia": {
+      "outcome": "reversed",
+      "reason": "Al-Kāfī 1:4:64:1 distinguishes those gathered from Umm Salamah. The pronoun shift strengthens the exclusive reading in this selection."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The cloak group is well attested. Establishing an exhaustive boundary requires more than the reports of the prayer."
+    }
+  },
+  "thaqalayn": {
+    "digest": "5ec7ed015ab4653fc607779a7f5d93b46f7f6309e70614afc0a1c196921763e6",
+    "also": [
+      "4:83"
+    ],
+    "quran": {
+      "outcome": "open",
+      "reason": "4:59 identifies authority and a way to settle disputes. It does not report the wording of the address at Khumm."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "The difference between Muslim 2408a and al-Tirmidhī 3788 matters. The latter links adherence to both with avoiding error, going beyond a duty of care."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "The inseparability in Maʿānī 1:33:1 and the named authority in al-Kāfī 1:4:64:1 support a role in guidance."
+    },
+    "authenticated": {
+      "outcome": "same",
+      "reason": "Al-Tirmidhī 3786 and 3788 give positive support for guidance alongside the Book. Muslim 2408a preserves a more limited imperative."
+    }
+  },
+  "mubahilah": {
+    "digest": "ca513e4e450fe26457a5f10202f1f49da66925608c61df6e99f0e37ccf0ac372",
+    "also": [
+      "3:59"
+    ],
+    "quran": {
+      "outcome": "open",
+      "reason": "3:61 specifies groups but gives no list of participants. The identity of the person accompanying the Prophet needs testimony."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Saʿd’s delegation in Muslim 2404d and al-Tirmidhī 2999 leaves ʿAlī most naturally under the category of selves, although the assignment is inferred."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "The Prophet alone is the objection in ʿUyūn. Imam al-Riḍā answers that the designation includes ʿAlī, as the accompanying commentary also argues."
+    },
+    "authenticated": {
+      "outcome": "same",
+      "reason": "The two versions trace to Saʿd. The reported list fits the broader category of selves, though the reports leave the mapping implicit."
+    }
+  },
+  "ghadir-khumm": {
+    "digest": "68b4f66557334f8d79f5933989fefd2de6b70a856223038cd209f0ce8303bfd3",
+    "also": [
+      "5:55",
+      "5:56"
+    ],
+    "quran": {
+      "outcome": "open",
+      "reason": "The duty to convey revelation and the language of allegiance leave the identity and duration of this particular obligation open."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Al-Tirmidhī 3712 extends the relationship beyond the immediate grievance in Bukhārī 4350. The short declaration in 3713 fits a continuing obligation."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Al-Kāfī 1:4:64:4 and al-Amālī 26:2 connect an enduring authority to the proclamation. In this selection the interpretation extends to succession."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The short formula in 3713 and a grievance in Bukhārī 4350 survive. The explicit duration in 3712 and the link in al-Kāfī 64:4 fall outside the strict cut."
+    }
+  },
+  "manzilah": {
+    "digest": "c8ab82e28a0e3d3b95fba88bde6a7eb8f808d30a5ad93716c61b040ce7fe06c1",
+    "also": [
+      "7:142",
+      "20:30"
+    ],
+    "quran": {
+      "outcome": "open",
+      "reason": "Moses entrusts his people to Aaron in 7:142. The later appointment of ʿAlī must be established from an account of Tabuk."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Bukhārī 4416 and Muslim 2404a ground the analogy in an actual delegation. The duration beyond the journey remains unspecified."
+    },
+    "shia": {
+      "outcome": "reversed",
+      "reason": "Maʿānī 1:30:1 attributes a lasting succession reading to Jābir. The exception for prophecy strengthens the broader reading within this set."
+    },
+    "authenticated": {
+      "outcome": "same",
+      "reason": "The Ṣaḥīḥ accounts support a deputy during absence. They return to Saʿd and contain no explicit posthumous term."
+    }
+  },
+  "saqifah": {
+    "digest": "b49b393f956a06186ebf7de4623d8b252122b18bf09021e41e4c6b0466ba4772",
+    "also": [
+      "3:159"
+    ],
+    "quran": {
+      "outcome": "open",
+      "reason": "Consultation is commended. The verses give no record of who was present for either pledge."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "The urgency in Bukhārī 6830, the public pledge in 7219 and the later objection in 4240 jointly favour distinct stages."
+    },
+    "shia": {
+      "outcome": "open",
+      "reason": "Nūr al-Qurʾān distinguishes ordinary consultation from divine appointments. Its discussion does not establish the meeting’s attendance or order of pledges."
+    },
+    "authenticated": {
+      "outcome": "same",
+      "reason": "Bukhārī 6830, 7219 and 4240–41 preserve different perspectives on the initial decision and the subsequent expansion of support."
+    }
+  },
+  "fadak": {
+    "digest": "f91a7f1e96edfcde0af9333bf049e41a59bc6dc9ef57a313350c0d36358c3cfa",
+    "also": [
+      "4:7",
+      "19:6",
+      "17:26"
+    ],
+    "quran": {
+      "outcome": "reversed",
+      "reason": "If this is an ordinary estate, 4:7 supplies a positive right. No Fadak-specific exception appears in these passages. The gift question remains open."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "The overlapping reports in Bukhārī 4240 and Muslim 1759a support administration. Muslim 1757c concerns different land and helps only with the rule."
+    },
+    "shia": {
+      "outcome": "reversed",
+      "reason": "Nūr al-Qurʾān on 27:16 allows material inheritance. If we assume the parcel remained in the estate, the selected Shia records do not establish a special bar to distribution. The gift account challenges that assumption."
+    },
+    "authenticated": {
+      "outcome": "same",
+      "reason": "The Ṣaḥīḥ records support a special rule on the stated estate assumption. The disputed transfer account is outside the cut. Its exclusion cannot disprove a gift."
+    }
+  },
+  "imamate": {
+    "digest": "b6b74373e273cb464a26c0d4ce957f2e9d5a86a1872a32f84abb90aa675ca290",
+    "also": [
+      "25:70",
+      "21:73",
+      "32:24"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The covenant excludes wrongdoers. The possibility of repentance in 25:70 weighs against treating a former description as automatically permanent."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr emphasizes testing and the exclusion of unjust descendants. His reading of 25:70 allows a changed moral state."
+    },
+    "shia": {
+      "outcome": "reversed",
+      "reason": "Nūr al-Qurʾān on 2:124 argues for an unbroken record of justice for this exceptional office, even if repentance changes other consequences."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The selected dispute concerns exegesis. No separately graded report here fixes the duration of the bar."
+    }
+  },
+  "succession": {
+    "digest": "6f23005c18eab14392e089b4f2ef5fbe903a72335b3635afdd94465997a593c6",
+    "also": [
+      "42:38",
+      "4:59",
+      "5:67"
+    ],
+    "quran": {
+      "outcome": "open",
+      "reason": "The warning to kin, consultation and obedience clauses do not identify a first caliph or narrate the pledges."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Bukhārī 7218 and 7219 distinguish choice and public assent. The appointment language in the family reports has disputed scope and transmission."
+    },
+    "shia": {
+      "outcome": "reversed",
+      "reason": "Al-Kāfī 1:4:64:4, al-Amālī 26:2 and al-Mufīd’s account of the family meeting form a case for prior designation within this set."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The pledges are strongly attested. Al-Kāfī 1:4:126:1 also preserves specific succession testimony. Real selection and an earlier unfulfilled instruction could coexist."
+    }
+  },
+  "twelve-successors": {
+    "digest": "05f15fa3e5349de8f43d21c2f373b2510ac5095914ccd3e6eef32a31dfc91661",
+    "also": [
+      "2:124"
+    ],
+    "quran": {
+      "outcome": "open",
+      "reason": "5:12 discusses Israel. A matching number does not identify the individuals in a subsequent report."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Jābir’s language in Bukhārī 7222 and Muslim 1821a and 1821d concerns Qurayshī rulers and public strength without naming them."
+    },
+    "shia": {
+      "outcome": "reversed",
+      "reason": "Nūr al-Qurʾān links twelve representatives to the Imams. Al-Kāfī 1:4:126:1 supplies a specific sequence within that reading."
+    },
+    "authenticated": {
+      "outcome": "same",
+      "reason": "The accepted al-Kāfī account gives a sequence. It has a different speaker and setting from Jābir’s account of public rulers, so the identification remains an inference."
+    }
+  },
+  "divine-justice": {
+    "digest": "2c9885453f138c751d1698866fdd2dd21dd81ef4ea1758912a41e3476b49425c",
+    "also": [
+      "6:160"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "4:40 expressly joins protection from loss to multiplication. The same distinction is visible in 6:160."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr’s reading and Muslim 2577a distinguish refusing someone their due from giving an additional reward."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān connects increase with generosity. The injustice described in al-Kāfī concerns a victim whose rights are violated."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "Muslim 2577a forbids oppression. The further question about the exact relation of multiplication to justice is clearer in the verse."
+    }
+  },
+  "infallibility": {
+    "digest": "e37860db39205914a63f19fdd5bf6a74b8291ecb2f2e73fee78a05bb229c1c87",
+    "also": [
+      "16:44",
+      "69:44"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The duty of explanation in 16:44 gives a reason to extend protection to authoritative teaching while leaving technical advice open."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Abū Dāwūd 3646 supports recording speech beyond recitation. Muslim 2363 places agricultural judgement in a different category."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān reads 53:3–4 broadly enough to include explanation of revelation."
+    },
+    "authenticated": {
+      "outcome": "same",
+      "reason": "Al-Albānī grades Abū Dāwūd 3646 ṣaḥīḥ. Read with Muslim 2363 it supports protected instruction with a boundary around practical advice."
+    }
+  },
+  "occultation": {
+    "digest": "d627fa0c28a932edd1a794ace2125ea2d5fd4e85377c75e437c015f7fbf0a6df",
+    "also": [
+      "28:4",
+      "28:6",
+      "24:55"
+    ],
+    "quran": {
+      "outcome": "open",
+      "reason": "The first subject is Israel. A parallel reversal in 24:55 permits analogy but supplies no identification of the Mahdi."
+    },
+    "sunni": {
+      "outcome": "open",
+      "reason": "Ibn Kathīr gives the Egyptian setting. Abū Dāwūd 4284 gives a lineage without explicitly applying 28:5."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān explicitly makes the later application. The al-Kāfī disappearance reports add an interpretive setting subject to chain uncertainty."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "Abū Dāwūd 4284 supports ancestry. Neither selected al-Kāfī disappearance report has the required grade for establishing the connection."
+    }
+  },
+  "context-1-5": {
+    "digest": "35eb4cfbee439e0f2b27c5e132c127f88d7ec08c57fed6d192a2533cc01e0eec",
+    "also": [
+      "1:6",
+      "5:2"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The exclusive address in 1:5 stands beside a command to cooperate in 5:2."
+    },
+    "sunni": {
+      "outcome": "open",
+      "reason": "Ibn Kathīr draws attention to the object coming before each verb. The repeated address gives worship and reliance the same exclusive focus. Exclusive reliance alone leaves the status of ordinary means open."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān follows the shift from praise to direct address. It makes room for the use of means while locating their power in God. The use of a teacher fits this account of means."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 1:5 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-1-7": {
+    "digest": "64c80c21adc56669332b7912993208f13049d31cf44c7949c30e33c3aee05ba4",
+    "also": [
+      "1:6",
+      "4:69"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The prayer describes people by the favour they received. It gives no list of names."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr identifies the recipients of favour through the classes of companions described in 4:69. The classes supply examples without a closed roster."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān also uses 4:69 and traces the connection between truthful witness, sacrifice and righteous conduct. A standard of conduct permits multiple people to meet it."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 1:7 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-2-186": {
+    "digest": "2c285a5f826ee16e2110f2cc918721cfdaffb22fadb1cb8824248866200d0018",
+    "also": [
+      "2:185",
+      "2:187",
+      "16:44"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "God’s response in 2:186 sits among instructions on fasting. In 16:44 the Messenger explains what was revealed."
+    },
+    "sunni": {
+      "outcome": "open",
+      "reason": "Ibn Kathīr relates an account of voices raised on a journey. Divine hearing makes an increase in volume unnecessary. The example concerns volume rather than the need for teaching."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān counts the repeated references to God and His servants. Their close alternation gives the response its personal quality. Direct response and being taught how to respond are compatible."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 2:186 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-20-109": {
+    "digest": "0a0f88f555829e5b054110ed89cd5a50247e831a2f92aaaaaeeed8175431b03c",
+    "also": [
+      "2:255",
+      "21:28"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "Permission and approval restrict the benefit of intercession on the Day of Judgement."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr brings the permission clause of 2:255 into the discussion of intercession on the Day of Judgement. The extra reference to permission preserves the condition."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān cites reports identifying potential intercessors and others restricting who may benefit. The reports add claims beyond the bare exception. The limits on beneficiaries also constrain discretion."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 20:109 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-42-11": {
+    "digest": "a0dc5aca472a83c521d3a8f1bd5797a222574ce9115c18cbcafa2703c5ef5a70",
+    "also": [
+      "2:255",
+      "112:4"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The verse denies likeness while affirming hearing and sight. A bodily mechanism is an extra premise."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr moves from the creation of pairs to the uniqueness of their Creator. Hearing and sight remain affirmed in the same sentence. Affirming perception does not determine a physical mechanism."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān reads the emphatic denial of likeness as applying to the divine essence and attributes. A bodily comparison needs another premise."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 42:11 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-4-58": {
+    "digest": "a151db3ca18101647245bbae93234984ce817bc5bf9c4cd180e1ad5369f1b04d",
+    "also": [
+      "4:59",
+      "2:124"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The commands concern returning trusts and judging fairly. A procedure for choosing judges is absent."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr treats the duty to restore trusts generally and transmits an account concerning custody of the Kaʿbah key. Restoring custody presupposes an existing claim."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān uses the return of the key to explore why the standing of an office cannot justify taking it from its proper holder. The key episode starts with a particular entitlement."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 4:58 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-4-135": {
+    "digest": "c53c5b87f2db3407d0dbe628e7d4390ca3f6288620c38bd541a07c6f533c8ba5",
+    "also": [
+      "5:8",
+      "4:40"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The duty to testify extends expressly to cases against oneself, parents and relatives."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr examines the pressure exerted by wealth and poverty alongside the cost of testifying against oneself. Family ties cannot decide credibility in advance."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān identifies desire as a source of distortion and treats refusal to give evidence as part of the problem. The risk of distortion applies to loyalty as much as financial gain."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 4:135 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-5-8": {
+    "digest": "ef8daca7feb4638e4657637af012e4df655c453eedccdc64e43000181293d753",
+    "also": [
+      "4:135",
+      "60:8"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The verse identifies enmity as a danger to fair judgement."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr extends the demand for justice to people toward whom the witness feels enmity. The obligation extends to an opponent."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān singles out tribal hostility and personal grievances as ways that collective judgement can go wrong. Hostility gives a reason to test bias."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 5:8 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-2-177": {
+    "digest": "85b8090ed16dffaf63a4a77511581bc7232b88202377681c607be846c265028a",
+    "also": [
+      "5:55",
+      "9:71"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "Prayer, almsgiving and fulfilment of promises form part of a wider account of righteousness."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr distinguishes the obligatory payment of zakat from other giving mentioned earlier in the verse. The distinction between kinds of giving describes conduct."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān treats the catalogue as a portrait of faith expressed in conduct, beginning with belief and its effects on the believer. A portrait of righteousness can apply to more than one donor."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 2:177 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-19-6": {
+    "digest": "65c83ae6cd5dc5928f447fc24942e0e47d9c86b995b795cc12612617dfe02cdf",
+    "also": [
+      "19:5",
+      "19:7",
+      "27:16"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The prayer concerns an heir to Zechariah and the house of Jacob. It leaves the precise object unstated."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr reads the anxiety about future relatives in 19:5 as concern for religious guidance and argues against a financial motive. A religious reading alone defeats the claim of necessary property inheritance."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān records competing objects of inheritance and brings the verse into the dispute over the estate claimed by Lady Fāṭimah (peace be upon her). The recorded alternatives demonstrate the disputed scope."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 19:6 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-4-7": {
+    "digest": "4439037ac1ef5b33df680b8a97ce5ea20a70e913cb59e96160b6d0e433b435a8",
+    "also": [
+      "4:11",
+      "4:12",
+      "19:6"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "Women and men have prescribed shares of what relatives leave. The phrase presupposes an estate."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr contrasts the shares given here with an earlier practice of excluding women and children. Eligibility for a share leaves the owner of a disputed parcel to be proved."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān stresses the binding character of the portion, including where the amount left is small. The size of an estate and ownership of a particular asset are distinct."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 4:7 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-33-6": {
+    "digest": "7f3ebc52ecbfe3e99823975672a64dadd2d538c53011bbbb2f27d2e39f8f2114",
+    "also": [
+      "33:33",
+      "33:53",
+      "4:23"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The wives’ maternal title appears alongside a distinction concerning blood ties."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr connects the maternal title with respect and prohibited marriage, while distinguishing the ordinary rules of family access. The legal effects have to be established one at a time."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān tests the scope of the title against inheritance. The maternal relationship does not automatically produce a share of an estate. The inheritance example defeats a universal transfer of legal consequences."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 33:6 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-5-3": {
+    "digest": "b772c1023ca1ddcb80ec437081ded35afc3cdefc874d8fbe35fb839f1335f25f",
+    "also": [
+      "5:67",
+      "5:4"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The completion declaration refers to a day. It supplies neither a place name nor a list of participants."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr cites the account of ʿUmar placing the declaration at ʿArafah. His discussion distinguishes the location from a narrator’s uncertainty about the weekday. The proposed date rests on a reported occasion."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān identifies the day with Ghadir Khumm and understands the appointment of Imam ʿAlī (peace be upon him) as securing the future of the community. The identification depends on the Ghadir connection as an additional premise."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 5:3 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-5-99": {
+    "digest": "0682816327e96616998f61b7ff7181881a4a26a48a6bd4671a39c91eae7639f8",
+    "also": [
+      "5:98",
+      "5:67",
+      "16:44"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The Messenger’s responsibility to convey the message stands beside a warning about what people conceal."
+    },
+    "sunni": {
+      "outcome": "open",
+      "reason": "Ibn Kathīr reads the closing reminder about what people hide and display as a warning to the recipients of the message. The warning to listeners leaves the specific occasion open."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān links the warning and mercy in 5:98 to personal responsibility. The Messenger conveys the message without compelling a response. Personal responsibility when a message arrives is compatible with a particular instruction."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 5:99 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-16-44": {
+    "digest": "d7887955b9350309f5a51e65f6146b18a89e856d71f99ad092b5588cd3c13fe8",
+    "also": [
+      "16:43",
+      "16:64",
+      "53:4"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The passage distinguishes receiving revelation from making it clear to others."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr connects the task of making revelation clear with knowledge of its meaning and the ability to unfold its details. Explanation can resolve what a listener has not understood."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān treats recourse to knowledgeable people in the surrounding passage as a basis for specialisation, then connects explanation to reflection. Expert instruction adds something to hearing the words."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 16:44 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-2-30": {
+    "digest": "481daca25474a99b296de3c7370031c01466bf644c19c5a604b8815276efb43f",
+    "also": [
+      "6:165",
+      "2:124",
+      "38:26"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The announcement to the angels introduces an earthly role in the account of Adam."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr brings in 6:165 and the succession of generations, extending the discussion beyond the first human being. Several kinds of succession make a universal procedure harder to infer."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān develops the idea of a human vicegerent whose qualities reflect divine attributes. The capacity to represent is central to this reading. A human capacity does not specify how each later ruler takes office."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 2:30 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-21-73": {
+    "digest": "dc7b614b2cb1d1328b2cf1c56ee523173a9a432124f38cf53c2141f2a2f86c54",
+    "also": [
+      "21:72",
+      "2:124",
+      "38:26"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The leaders guide by divine command, with good works, prayer and giving specified alongside guidance."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr explains the leaders as examples for others to follow. Their practice illustrates the guidance they give. Exemplary conduct adds a role beyond political control."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān treats divinely conferred imamate as a rank with an effect on those guided. It distinguishes that gift from acquiring power by force. The effect on those guided exceeds administration."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 21:73 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-32-24": {
+    "digest": "9c8e39bc6002e3654719a831614f1373be5ed673ffc0867dce00d79ea7b391c8",
+    "also": [
+      "32:23",
+      "32:25",
+      "21:73"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "God appoints leaders from among a group. The passage also describes their patience and conviction."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr places the leaders among the Children of Israel and links their patience to obedience and their certainty to the divine signs. Perseverance explains a qualification without supplying a selection rule."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān treats perseverance and certainty as necessary qualities while reserving the appointment of divine leaders to God. The appointment remains a separate act."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 32:24 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-53-4": {
+    "digest": "855ba1a0742860ea11f0e3d692cded64b3ba96180ab49ee104498fcd47d28066",
+    "also": [
+      "53:2",
+      "53:3",
+      "53:5",
+      "16:44"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The pronoun follows the denial of speaking from desire. Its scope depends on what the preceding speech concerns."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr supplements the denial of desire with a report about permission to write down the Prophet’s words. That report extends the evidentiary discussion beyond the pronoun. The additional report carries some of the interpretive weight."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān reads 53:3–4 together and treats prophetic utterance as grounded in revelation rather than personal inclination. The broader reading relies on both verses together."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 53:4 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-69-44": {
+    "digest": "e1fab641c10aa6ca4b2c586eaf1dbc64b2d2f4afcb6eff4a2155a7cb3a8fb88b",
+    "also": [
+      "69:43",
+      "69:45",
+      "69:46",
+      "69:47"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The conditional clause in 69:44 leads to threatened consequences in 69:45–47."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr treats fabrication as an allegation answered by describing what God would do if it were true. A response to a charge need not concede it."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān focuses on the act of ascribing a saying falsely to God and the severity of the threatened consequence. A threatened consequence leaves the offence hypothetical."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 69:44 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-20-30": {
+    "digest": "f97f58c71faad7ed3e6177c3b72d2a9f5650f97a5a7dcc154fe6e576fc201a75",
+    "also": [
+      "20:29",
+      "20:31",
+      "19:53"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "Moses names his brother Aaron after asking for a helper from his family."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr treats the naming of Aaron as a personal request for his help and also discusses his prophetic standing. The function of helper can be shared separately from other attributes."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān follows the progression from a helper within the family to a specific brother with abilities suited to the mission. The family relationship explains the request for a suitable helper."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 20:30 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-20-32": {
+    "digest": "992e5e81da89d8358a06e7c26a58fb2fec7f7b751b2429af1ef1189378c92975",
+    "also": [
+      "20:31",
+      "20:33",
+      "20:34",
+      "20:42"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "Moses asks to share the task. The next verses describe joint remembrance of God."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr glosses participation in the task in terms of consultation, giving the helper an active advisory role. Advice can be given while both leaders are present."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān reads the request more broadly as sharing both the rank of messenger and the work of the mission. Joint work can take place before any succession."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 20:32 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-7-142": {
+    "digest": "a7b44678ae6bf6e91a0fb30f5b32de73f5d658f909df5b2074a84253c7269556",
+    "also": [
+      "20:90",
+      "20:94",
+      "7:150"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "Moses entrusts his people to Aaron during an appointed absence and gives directions for their welfare."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr places Aaron in charge of the Children of Israel during the appointed interval and reads the warning against corruption as a reminder. The named interval limits what the appointment alone establishes."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān presents the charge to put affairs right as an instruction given before departure. It joins the appointment to the duty of reform. Specific instructions show real authority during the absence."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 7:142 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-3-59": {
+    "digest": "7ce90ccc03c638df0af9f052a1e4462aa6ff6d69b3e35ce94c386a71ce64c4bb",
+    "also": [
+      "3:47",
+      "3:60",
+      "3:61"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The comparison of Jesus with Adam focuses on creation by divine command."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr develops a comparison between different forms of human creation. The case of Adam tests an inference drawn from the absence of a father. Different modes of creation can share a single relevant feature."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān locates the comparison in a dispute about whether the birth of Jesus could establish divinity. The purpose of the comparison limits its scope."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 3:59 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-3-64": {
+    "digest": "883928c4f8dec81008049d3f7f27dce6d453d968126bf01627336a5ec7fae5b3",
+    "also": [
+      "3:59",
+      "3:61",
+      "3:65"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The invitation identifies common terms and anticipates the possibility of refusal."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr explains the common terms through worship and the limits of obedience to human beings. A common principle can be proposed while other issues remain disputed."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān sees an opportunity to cooperate around shared aims and still maintain a distinct confession if the invitation is refused. The possibility of refusal shows that agreement is limited."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 3:64 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-33-32": {
+    "digest": "429227348a943240101259768a2e305feed5ebe24944dda20f6dbc174130bdd1",
+    "also": [
+      "33:33",
+      "33:34"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The verse directly addresses the wives. The instructions continue into the next verse."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr reads the instruction about speech as addressed to the wives and argues from the surrounding passage for their inclusion in the household. The opening address matters without foreclosing a later shift."
+    },
+    "shia": {
+      "outcome": "open",
+      "reason": "Nūr al-Qurʾān distinguishes how one speaks from the content of the speech. Both instructions concern the conduct of the wives in this verse. The instructions identify the wives but do not decide the next clause’s scope."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 33:32 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-33-34": {
+    "digest": "410cab0b89185c66da407121b3af862288d3abcabd84cbbe9667218191f0585d",
+    "also": [
+      "33:32",
+      "33:33",
+      "4:113"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The instruction to remember what is recited in the homes returns to the wives."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr reads the wisdom recited in the homes as the Sunnah and treats the wives’ access to that instruction as a special favour. The homes locate the surrounding teaching without defining every member."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān highlights the educational privilege of living where revelation is received and discusses how wisdom relates to the revealed signs. The educational setting strengthens the connection to the wives."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 33:34 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-28-4": {
+    "digest": "07adfd57a411241cbf292891ba09f53e9c678e63465367ab9f5af8547f09eae0",
+    "also": [
+      "28:3",
+      "28:5",
+      "28:6"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "Pharaoh divides the population and targets one group. The reversal in 28:5 follows directly."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr identifies the targeted people as the Children of Israel and describes the failure of Pharaoh’s measures to avert what he feared. The preceding narrative supplies the people who suffered."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān treats Pharaoh’s self-exaltation and division of the population as instruments of domination. The persecution belongs to that political setting. The reversal has an identifiable group of victims."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 28:4 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-24-55": {
+    "digest": "afef3e41a8a8d1af1aaeb32272a7b42972750ec523293defd8043f1580a73bc6",
+    "also": [
+      "24:54",
+      "24:56",
+      "28:5"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "Faith, conduct and a movement from fear to security define the promise. A calendar date is absent."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr reads the promise in the history of the Prophet’s community and relates its fulfilment to the exercise of rule. A proposed historical fulfilment is a separate dating argument."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān considers the insecurity of the believers following migration to Medina. The promise of safety addresses a practical fear in that setting. The earlier fear helps explain the promise without fixing a deadline."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 24:55 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-3-159": {
+    "digest": "db2a60d6c25152bcf0790ac5fbd83555aae1e7d3762cfa46f32db9494d001164",
+    "also": [
+      "3:152",
+      "3:160",
+      "42:38"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The instruction to consult precedes a separate direction about resolve and trust in God."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr describes consultation as part of the Prophet’s practice and connects a decision reached after counsel to reliance on God. A final resolve and the act of seeking advice have different functions."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān reads the pardon and renewal of consultation against the defeat at Uḥud. People who had failed still had a place in deliberation. Renewed participation does not prescribe how decisions must be counted."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 3:159 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-26-215": {
+    "digest": "d14535cc31cb1d72ac4655a5460c758516aa1f291db441e17c1d51d2d8503704",
+    "also": [
+      "26:214",
+      "26:216",
+      "26:217"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The warning to relatives in 26:214 is followed by a direction concerning believers who follow the Messenger."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr narrates the public summons at Ṣafā and the warning addressed to specific relatives. Closeness alone provides no exemption. A warning to relatives does not automatically commission them."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān relates a gathering of close relatives and places the family summons within a duty of warning that reaches everyone. The summons still distinguishes those who respond."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 26:215 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-4-83": {
+    "digest": "ce08ee4d50b6868c8ba81092102dfa8ad27f67e88a075ee7eb8fc9b06827a38e",
+    "also": [
+      "4:59",
+      "49:6"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The verse specifies reports of safety or danger and the ability to draw conclusions from them."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr warns against circulating an alarming report before testing it. His examples concern how information travels through a community. Testing urgent information is a particular responsibility."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān treats security information as a responsibility of leadership and stresses the judgement required to draw sound conclusions. An ability to draw conclusions in one area does not settle every office."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 4:83 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-5-13": {
+    "digest": "23db0080eb07a1a634834a4e12c1f66f6271ce0a071d1e62bcb52e99c336927d",
+    "also": [
+      "5:1",
+      "5:12",
+      "5:14"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The breach follows the covenant and appointment of representatives described in 5:12."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr connects the hardened hearts with the breach and discusses the later instruction to forgive those who have wronged others. Breach can follow a formal commitment."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān follows the theme of keeping commitments from the opening of the surah through the covenant in 5:12 and its breach in 5:13. Representation and keeping the covenant remain distinct."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 5:13 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  },
+  "context-5-56": {
+    "digest": "5c13bfdd656efaa6cf76a941ad386f8bcea774480996bf948ff018f8f4d54579",
+    "also": [
+      "5:55",
+      "5:57",
+      "9:71"
+    ],
+    "quran": {
+      "outcome": "same",
+      "reason": "The promise concerns the group aligned with God, the Messenger and believers. The naming question arises in 5:55."
+    },
+    "sunni": {
+      "outcome": "same",
+      "reason": "Ibn Kathīr reads the closing promise through allegiance to God, the Messenger and believers, with the surrounding discussion of alliances in view. A promise to allies does not select one individual by name."
+    },
+    "shia": {
+      "outcome": "same",
+      "reason": "Nūr al-Qurʾān treats the verse as completing the preceding statement on guardianship. It reads the victorious group in light of that relationship. The identification depends on the interpretation of the previous verse."
+    },
+    "authenticated": {
+      "outcome": "open",
+      "reason": "The two direct readings of 5:56 are commentaries. The reports linked for the parent debate have not been established as independent, graded evidence for this narrower question."
+    }
+  }
+}

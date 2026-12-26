@@ -1,4 +1,5 @@
 import crossReadings from "./cross-readings.json";
+import {extended} from "./expanded";
 export const topics = [
   { id: "straight-path", name: "The meaning of Ṣirāṭ al-Mustaqīm", verse: "1:6", aliases: ["straight path", "sirat al mustaqim", "fatiha", "الصراط المستقيم"] },
   { id: "ayat-al-kursi", name: "Ayat al-Kursi", verse: "2:255", aliases: ["ayat ul kursi", "throne verse", "آية الكرسي"] },
@@ -16,6 +17,9 @@ export const topics = [
   {"id": "divine-justice", "name": "Divine justice", "verse": "4:40", "aliases": ["adl", "العدل", "divine-justice"], "related": true},
   {"id": "infallibility", "name": "Prophetic infallibility", "verse": "53:3", "aliases": ["ismah", "العصمة", "infallibility"], "related": true},
   {"id": "occultation", "name": "Occultation and Imam Mahdi", "verse": "28:5", "aliases": ["ghaybah", "الغيبة", "occultation"], "related": true},
+  ...[...extended.values()].map(({id,name,verse,question,group})=>({
+    id,name,verse,aliases:[question,group,id,...(id==="prophetic-choice"?["succession","Ghadir","Saqifah","خلافة"]:[])],related:true
+  })),
   ...crossReadings.map(({id,name,verse})=>({id,name,verse,aliases:[name],related:false})),
 ];
 

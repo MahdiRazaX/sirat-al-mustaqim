@@ -38,5 +38,9 @@ try {
   assert.equal(new Set(verses.map(v=>v.surah+":"+v.ayah)).size,6236);
   console.log(source.title,source.sha256,source.license,english.license,Object.keys(english));
   await writeFile(join(destination,"apps/web/lib/edition.json"),JSON.stringify({source,surahs,english,verses,editions}));
-  await writeFile("research/editions/catalogue.json",JSON.stringify(editions,null,2)+"\n");
+  // Keep the link-only series outside the licensed snapshot when refreshing the original fifty.
+  const current=JSON.parse(await readFile("research/editions/catalogue.json","utf8"));
+  const additions=current.filter(entry=>!editions.some(e=>e.id===entry.id));
+  assert.equal(additions.length,50);
+  await writeFile("research/editions/catalogue.json",JSON.stringify([...editions,...additions],null,2)+"\n");
 }finally{await c.end();}

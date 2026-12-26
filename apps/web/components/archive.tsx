@@ -134,7 +134,7 @@ export function enrich(study: VerseStudy) {
       ref.url = "https://sunnah.com/muslim/32/61";
       ref.checked = checked;
     }
-    if (ref.id === "muslim-2404d" && ref.url === "https://sunnah.com/muslim:2404d") {
+    if (study.id==="mubahilah" && ref.id === "muslim-2404d" && ref.url === "https://sunnah.com/muslim:2404d") {
       ref.url = "https://sunnah.com/muslim/44/50";
       ref.checked = checked;
     }

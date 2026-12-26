@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import AxeBuilder from "@axe-core/playwright";
 import catalogue from "../../research/editions/catalogue.json";
 import updates from "../../research/editions/updates.json";
+import { additionalAssessments, groups } from "../../apps/web/lib/expanded";
 import assessments from "../../apps/web/lib/assessments.json";
 import reviews from "../../apps/web/lib/comparisons.json";
 import { validUpdates } from "../../apps/web/lib/research-updates";
@@ -74,9 +75,9 @@ test("phone filters open a scoped finding and connect both traditions to people 
   test.setTimeout(75000);
   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
   await page.goto("/mizan/");
-  await expect(page.locator(".verdict-confidence")).toHaveCount(50);
+  await expect(page.locator(".verdict-confidence")).toHaveCount(100);
   await page.getByLabel("Verdict confidence").selectOption("Limited");
-  await expect(page.locator(".verdict-confidence")).toHaveCount(assessments.filter(a=>a.confidence==="Limited").length);
+  await expect(page.locator(".verdict-confidence")).toHaveCount([...assessments,...additionalAssessments].filter(a=>a.confidence==="Limited").length);
   await page.locator('a[href="/mizan/fadak/#fadak-criteria"]').tap();
   await expect(page.locator(".evidence-review dd").first()).toBeVisible();
   await expect(page.locator(".prior-title")).toContainText("Unresolved");
@@ -111,4 +112,44 @@ test("all related verse findings open individually at phone width",async({page})
     await expect(page.locator(".tafsir > div")).toHaveCount(2);
     expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth),item.id).toBeLessThanOrEqual(1);
   }
+});
+
+test("five study areas and every succession evidence view work by touch",async({page})=>{
+  test.setTimeout(90000);
+  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+  const fits=async()=>expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+  for(const section of ["turath","mizan"]){
+    await page.goto("/"+section+"/");
+    for(const group of groups){
+      await page.getByLabel("Study area").selectOption(group);
+      await expect(page.locator(".study-directory li")).toHaveCount(10);
+      await fits();
+    }
+  }
+  await page.getByLabel("Study area").selectOption(groups[0]);
+  await page.locator('.study-directory h3 a[href="/mizan/prophetic-choice/"]').tap();
+  await expect(page.locator(".succession-path h4 a")).toHaveCount(10);
+  await expect(page.locator(".evidence-review")).toContainText("Limited confidence");
+  await fits();
+  for(const [label,state] of [["Quran only","open"],["Sunni sources","same"],["Twelver Shia sources","reversed"],["Authenticated reports","open"]]){
+    await page.getByRole("button",{name:label,exact:true}).tap();
+    await expect(page.locator(".subset-result")).toHaveAttribute("data-outcome",state);
+    await expect(page.locator(".scope-buttons [aria-pressed=true]")).toHaveText(label);
+    await expect(page.locator(".comparison-panel,.study-columns,.evidence-review")).toHaveCount(0);
+    await expect(page.locator(".outcome dt").first()).toHaveText(state==="open"?"Argument A":state==="same"?"Winner":"Loser");
+    const sources=page.locator(".filtered-sources");
+    if(label==="Quran only")await expect(sources.getByRole("link")).toHaveCount(8);
+    if(state==="reversed")await expect(sources.locator("li > span").first()).toHaveText("Twelver Shia");
+    if(label==="Authenticated reports")await expect(sources).toContainText("Al-Majlisī");
+    await fits();
+  }
+  const a=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
+  expect(a.violations).toEqual([]);
+  await page.getByRole("button",{name:"Return to all evidence"}).tap();
+  await expect(page.locator(".outcome dt").first()).toHaveText("Winner");
+  await expect(page.locator(".scope-buttons button").first()).toBeFocused();
+  await page.goto("/mizan/negotiation-terms/");
+  await expect(page.locator(".two-readings h4")).toHaveCount(2);
+  await expect(page.locator('a[href="/turath/history/#karbala"]')).toBeVisible();
+  await fits();
 });

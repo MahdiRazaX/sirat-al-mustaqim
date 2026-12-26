@@ -11,13 +11,14 @@ async function get(path){
 }
 for(const path of ["/","/mizan/","/turath/","/quran/","/search/"])assert.match(await get(path),/Ṣirāṭ/);
 const {editions,studies,heritage}=await get("/api/research/source-preview/");
-assert.equal(editions.length,50);
-assert.equal(studies.length,50);
+assert.equal(editions.length,100);
+assert.equal(studies.length,100);
 assert.deepEqual(heritage,[]);
 for(const r of catalogue){
   const latest=changes.find(c=>c.id===r.id);
   const item=editions.find(e=>e.id===r.id);
   assert.deepEqual(item.citations,r.citations);
+  if(!latest)assert.equal(item.digest,r.digest);
   assert.equal(item.analysis.answer,latest?.analysis.answer??r.analysis.answer);
   assert.ok(!studies.find(s=>s.id===r.id).guide);
 }
@@ -26,4 +27,4 @@ assert.equal(q.surahs.reduce((n,s)=>n+s.ayahCount,0),6236);
 assert.equal(q.english.verses.length,1);
 const search=await get("/api/quran/search/?q=slumber&scope=linked");
 assert.ok(search.verses.some(v=>v.studies.includes("ayat-al-kursi")));
-console.log("Public site verified · 50 editions · 6,236 verse inventory · English search and research links");
+console.log("Public site verified · 100 editions · 6,236 verse inventory · English search and research links");

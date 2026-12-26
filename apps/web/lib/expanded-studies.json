@@ -1,0 +1,3818 @@
+[
+  {
+    "id": "prophetic-choice",
+    "group": "Ahlul Bayt and succession",
+    "verse": "4:59",
+    "also": [
+      "5:55",
+      "5:67",
+      "3:61",
+      "42:38",
+      "7:142",
+      "26:214",
+      "2:124"
+    ],
+    "name": "Who was to lead after the Prophet?",
+    "confidence": "Limited",
+    "question": "Did the Prophet bind the community to Imam ʿAlī as its next ruler, or leave the choice open?",
+    "winner": "The community retained a choice of ruler",
+    "loser": "A binding appointment of Imam ʿAlī to immediate rule",
+    "independence": "Saʿd supplies the deputyship and family evidence in Muslim 2404d. Count his Tabuk account once. The prayer report and proposed writing overlap through ʿĀʾishah. Do not count the later explanations of Ghadir as new witnesses to the speech. The family gathering and the public summons in Ibn Kathīr on 26:214 need separate transmission histories.",
+    "history": "Tabuk addressed absence. Mubahilah concerned representation. The declaration at Khumm preceded the final illness. Saqifah and the subsequent pledge show what people did. They cannot by themselves establish what they were entitled to do.",
+    "logic": "An open choice has a narrow edge. ʿUmar expressly contrasts leaving the question open with appointing a successor. That explains why he debates both procedures. The case for designation coherently joins authority, family guidance and deputyship, but assigning immediate political office depends chiefly on later explanations of the earlier words. This preference assumes a participant’s specific procedural recollection carries more historical weight than later interpretation. It gives no blanket approval to the procedure at Saqifah.",
+    "challenge": "ʿUmar helped secure the pledge and had a stake in its legitimacy. If the Imams reliably preserve an authoritative explanation of Ghadir, the obligation could have been ignored. Resistance to an appointment would also explain a contested meeting and ʿAlī’s complaint about exclusion. Nūr al-Qurʾān on 26:214 preserves explicit language in a family setting. Its scope and transmission matter more than the number of later works that cite it.",
+    "test": "An independent early instruction identifying the first ruler, or expressly empowering the community to choose after death, would carry more weight than later conduct. An early route tying the Ghadir formula to the first vacancy could reverse this verdict.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "4:59 commands obedience, 42:38 praises consultation and 5:67 requires delivery. God grants leadership to Abraham in 2:124. That establishes the possibility of divine appointment without specifying the Prophet’s immediate successor. Consultation can coexist with a designated leader."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "The strongest evidence for an open choice is ʿUmar’s explicit interpretation in Bukhārī 7218, reinforced by the dispute in 6830. Al-Tirmidhī 3712 and 3788 give ʿAlī and the Household enduring standing. They leave the exact office contested. Prayer leadership and a proposed document show preference for Abū Bakr without a completed appointment. Ibn Kathīr on 5:55 argues for the wider community of believers. On 2:124 he stresses Abraham’s example and cites the exclusion of unjust rulers."
+      },
+      "shia": {
+        "outcome": "reversed",
+        "reason": "Al-Kāfī 1:4:64:1 and 4 connect obedience and Ghadir to named leaders. Al-Amālī 26:2 explicitly interprets mawlā as the Imam after the Prophet. Maʿānī 1:30:1 and al-Kāfī 1:4:126:1 make succession a better explanation within this set than honour alone. Nūr al-Qurʾān at 26:214 also gives explicit succession wording in the family gathering. Its reading of 42:38 reserves divine appointments from ordinary consultation. On 2:124 it treats Imamate as a divine appointment encompassing government."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "Al-Majlisī accepts the chains of al-Kāfī 1:4:64:1 and 126:1. They preserve explicit identifications through later accounts. Bukhārī 7218 gives a conflicting early participant’s judgement. The accepted reports disagree about scope, and the short formula in al-Tirmidhī 3713 cannot settle it alone."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-prophetic-choice",
+        "url": "https://quran.com/4:59/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 4:59",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-prophetic-choice",
+        "url": "https://thaqalayn.com/quran/4/59",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 4:59",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "tirmidhi-3713",
+        "url": "https://sunnah.com/tirmidhi:3713",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 3713",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3712",
+        "url": "https://sunnah.com/tirmidhi:3712",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 3712",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4350",
+        "url": "https://sunnah.com/bukhari:4350",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4350",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-2408a",
+        "url": "https://sunnah.com/muslim:2408a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2408a",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3788",
+        "url": "https://sunnah.com/tirmidhi:3788",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 3788",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4416",
+        "url": "https://sunnah.com/bukhari:4416",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4416",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-2404d",
+        "url": "https://sunnah.com/muslim:2404d",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2404d",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-678",
+        "url": "https://sunnah.com/bukhari:678",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 678",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-687",
+        "url": "https://sunnah.com/bukhari:687",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 687",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-2387",
+        "url": "https://sunnah.com/muslim:2387",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2387",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-7218",
+        "url": "https://sunnah.com/bukhari:7218",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 7218",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-6830",
+        "url": "https://sunnah.com/bukhari:6830",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 6830",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-7219",
+        "url": "https://sunnah.com/bukhari:7219",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 7219",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4240",
+        "url": "https://sunnah.com/bukhari:4240",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4240–41",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kafi-1-4-64-1",
+        "url": "https://thaqalayn.com/hadith/1/4/64/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 64 · Report 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kafi-1-4-64-4",
+        "url": "https://thaqalayn.com/hadith/1/4/64/4",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 64 · Report 4",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "amali-26-2",
+        "url": "https://thaqalayn.com/hadith/29/1/26/2",
+        "work": "Al-Ṣadūq · Al-Amālī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Book 1 · Chapter 26 · Report 2",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "maani-30-1",
+        "url": "https://thaqalayn.com/hadith/28/1/30/1",
+        "work": "Al-Ṣadūq · Maʿānī al-akhbār",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Book 1 · Chapter 30 · Report 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "uyun-23-1",
+        "url": "https://thaqalayn.com/hadith/11/2/23/1",
+        "work": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 2 · Chapter 23 · Report 1 · third verse",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kafi-1-4-126-1",
+        "url": "https://thaqalayn.com/hadith/1/4/126/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 126 · Report 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "askari-prayer",
+        "url": "https://al-islam.org/prophets-last-prayer-sayyid-murtadha-al-askari/prophets-last-prayer",
+        "work": "Murtaḍā al-ʿAskarī · The Prophet’s Last Prayer",
+        "checked": "2026-12-26",
+        "edition": "Al-Islam.org · English",
+        "locator": "Conclusions and Analyses of traditions · prayer leadership",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "nahj-sermon-67",
+        "url": "https://al-islam.org/nahjul-balagha-part-1-sermons/sermon-67-why-didnt-you-argue",
+        "work": "Nahj al-balāghah",
+        "checked": "2026-12-26",
+        "edition": "Al-Islam.org · English & Arabic",
+        "locator": "Sermon 67 · Quraysh and kinship",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "tafsir-ibn-5-55",
+        "url": "https://quran.com/5:55/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 5:55",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tafsir-nur-5-55",
+        "url": "https://thaqalayn.com/quran/5/55",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 5:55",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "tafsir-ibn-5-67",
+        "url": "https://quran.com/5:67/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 5:67",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tafsir-nur-5-67",
+        "url": "https://thaqalayn.com/quran/5/67",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 5:67",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "tafsir-ibn-42-38",
+        "url": "https://quran.com/42:38/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 42:38",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tafsir-nur-42-38",
+        "url": "https://thaqalayn.com/quran/42/38",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 42:38",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "tafsir-ibn-26-214",
+        "url": "https://quran.com/26:214/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 26:214",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tafsir-nur-26-214",
+        "url": "https://thaqalayn.com/quran/26/214",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 26:214",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-418a",
+        "url": "https://sunnah.com/muslim:418a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 418a",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3786",
+        "url": "https://sunnah.com/tirmidhi:3786",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 3786",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-2408d",
+        "url": "https://sunnah.com/muslim:2408d",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2408d",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nahj-letter-62",
+        "url": "https://al-islam.org/node/20890",
+        "work": "Nahj al-balāghah",
+        "checked": "2026-12-26",
+        "edition": "Al-Islam.org · English & Arabic",
+        "locator": "Letter 62 · To the people of Egypt, withholding support",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "tafsir-ibn-2-124",
+        "url": "https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 2:124",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tafsir-nur-2-124",
+        "url": "https://thaqalayn.com/quran/2/124",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 2:124",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "59735524a16a74dc49379fc604453e2f3c7f6a4c2b4e60c66796f65b067e00d8",
+    "digest": "f8f538d18a98b75c6bc67abfa4382e72ab75f313d0a3949baa33076afd07e906"
+  },
+  {
+    "id": "prayer-leadership",
+    "group": "Ahlul Bayt and succession",
+    "verse": "4:102",
+    "also": [
+      "4:59"
+    ],
+    "name": "Abū Bakr leading prayer",
+    "confidence": "High",
+    "question": "Did leading prayer during the final illness itself confer the caliphate?",
+    "winner": "A religious deputation with evidence of trust",
+    "loser": "A binding transfer of political rule by that act",
+    "independence": "The account from Abū Mūsā is distinct from ʿĀʾishah’s. The two versions from her add detail without adding another participant.",
+    "history": "In one service Abū Bakr follows the seated Prophet while the congregation follows Abū Bakr. A single permanent transfer fits that sequence poorly.",
+    "logic": "Entrusting public prayer has real evidentiary value for suitability. Appointment to another office needs a bridge between the duties.",
+    "challenge": "Repeated selection even after objections could have communicated a deliberate preference to the congregation.",
+    "test": "Find an early instruction or contemporary explanation that the final prayer assignment was binding on the community after death.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "4:102 distinguishes leading worship from other duties during danger. It says nothing about who led the final prayers or inherited rule."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Abū Mūsā in Bukhārī 678 reports an instruction about prayer. The sequence in Bukhārī 687 and Muslim 418a shows leadership within one service could change."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-ʿAskarī challenges the use of prayer as a succession test by pointing to other prayer leaders. His reconstruction of the final illness is a later argument."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "The two Ṣaḥīḥ collections support an instruction to lead worship. Neither transmits a rule that this office automatically survives the Prophet’s death."
+      }
+    },
+    "citations": [
+      {
+        "id": "bukhari-678",
+        "url": "https://sunnah.com/bukhari:678",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 678",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-687",
+        "url": "https://sunnah.com/bukhari:687",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 687",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-418a",
+        "url": "https://sunnah.com/muslim:418a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 418a",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "askari-prayer",
+        "url": "https://al-islam.org/prophets-last-prayer-sayyid-murtadha-al-askari/prophets-last-prayer",
+        "work": "Murtaḍā al-ʿAskarī · The Prophet’s Last Prayer",
+        "checked": "2026-12-26",
+        "edition": "Al-Islam.org · English",
+        "locator": "Conclusions and Analyses of traditions · prayer leadership",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "b862327e127a814266412fd976167a45600652f2e3ed9a12a1132c7fbbfb393b",
+    "digest": "359ad9ee7dc0f46f717ed0ceca1fe69a9b555f5ec7960d9f4ca61851677aa9cd"
+  },
+  {
+    "id": "last-document",
+    "group": "Ahlul Bayt and succession",
+    "verse": "2:282",
+    "also": [
+      "42:38"
+    ],
+    "name": "The intended document",
+    "confidence": "High",
+    "question": "Can we identify the contents of the requested Thursday document from the illness accounts?",
+    "winner": "Its intended wording remains unknown",
+    "loser": "The Thursday request certainly named Abū Bakr",
+    "independence": "Two narrators can describe different conversations during the same illness. Neither identifies the other’s conversation.",
+    "history": "The setting overlaps, but Thursday is specified in only one of these two illness accounts.",
+    "logic": "A plan to write about a claimant makes a succession document plausible. Identity of subject and occasion still needs evidence.",
+    "challenge": "Anxiety about rival claims and the wish to prevent misguidance could reflect one coherent plan.",
+    "test": "An early version naming the intended recipient and explicitly connecting both exchanges would settle the identification.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "2:282 concerns recording debts. It cannot identify a proposed political document."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Muslim 2387 reports an intention involving Abū Bakr and his family. Bukhārī 4431 gives a Thursday request without a candidate or the document’s wording."
+      },
+      "shia": {
+        "outcome": "open",
+        "reason": "Al-Kāfī 1:4:126:1 attributes a succession testimony to al-Khiḍr. It supplies no account of what was to be written on Thursday."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "The reports from ʿĀʾishah and Ibn ʿAbbās differ in addressee and detail. Accepting both cannot establish that they describe one request."
+      }
+    },
+    "citations": [
+      {
+        "id": "muslim-2387",
+        "url": "https://sunnah.com/muslim:2387",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2387",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4431",
+        "url": "https://sunnah.com/bukhari:4431",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4431",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kafi-1-4-126-1",
+        "url": "https://thaqalayn.com/hadith/1/4/126/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 126 · Report 1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "45ae1fe2950db9f803de2df5f0eca213aec1d2381f151735e3a6a3f540057c93",
+    "digest": "ab06f814e7efd11204d88987604497b8039a3a6b51fb40fb51b1f814e752045a"
+  },
+  {
+    "id": "obedience-scope",
+    "group": "Ahlul Bayt and succession",
+    "verse": "4:59",
+    "also": [
+      "4:83"
+    ],
+    "name": "Who holds authority?",
+    "confidence": "Moderate",
+    "question": "Does 4:59 by itself identify a closed list of officeholders?",
+    "winner": "The verse gives a duty and a rule for disagreement",
+    "loser": "A fixed roster can be read directly from the verse",
+    "independence": "Al-Kāfī’s two paths converge on Abū Baṣīr. They are not two separate public identifications.",
+    "history": "A command applicable across time need not name all successive holders of the role.",
+    "logic": "The distinction permits a strong argument from transmitted interpretation without inserting names into the verse.",
+    "challenge": "The apparent breadth of obedience may imply protection from error and narrow the class sharply.",
+    "test": "Show how the wording alone selects each individual without appealing to a transmitted explanation.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "The command names roles. The direction to refer disputes to God and the Messenger gives a procedure without listing names."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr discusses rulers and obedience within the limits of divine commands. His account of a commander illustrates a role."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān identifies the Imams. Al-Kāfī 1:4:64:1 explains why prophetic clarification supplies names, comparing the need for details of prayer."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "In al-Kāfī 1:4:64:1 the objection about absent names receives an answer from the function of explanation. The report itself distinguishes text from identification."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-obedience-scope",
+        "url": "https://quran.com/4:59/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 4:59",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-obedience-scope",
+        "url": "https://thaqalayn.com/quran/4/59",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 4:59",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kafi-1-4-64-1",
+        "url": "https://thaqalayn.com/hadith/1/4/64/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 64 · Report 1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "ad803d3e2301281ebcc19b547504df9822fb4dc80ee283a6c434f08955718f5f",
+    "digest": "f87dd8910d4adfa5ea61f48f0cea39886cd5dc159378a79b30ba78549aebf0e6"
+  },
+  {
+    "id": "mawla-meaning",
+    "group": "Ahlul Bayt and succession",
+    "verse": "5:67",
+    "also": [
+      "5:55"
+    ],
+    "name": "Ghadir and the meaning of mawlā",
+    "confidence": "Moderate",
+    "question": "Does the short mawlā formula settle the exact office without an explanation?",
+    "winner": "The declaration needs context to specify an office",
+    "loser": "The short formula alone specifies the next political ruler",
+    "independence": "The uncertainty in 3713 about the Companion’s name creates alternatives within a route. It does not double the testimony.",
+    "history": "The grievance in Bukhārī 4350 gives a possible reason for publicly defending ʿAlī. It does not date the wording of 3713.",
+    "logic": "A durable obligation and immediate succession can overlap. Only the second requires a specified transition of government.",
+    "challenge": "A parallel with the Prophet’s own authority might have been sufficiently clear to the first listeners without a technical title.",
+    "test": "An independent report of what the audience understood itself obliged to do at the first vacancy would test this reading.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "5:67 requires delivery of the message. It does not reproduce the formula or define its office."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Al-Tirmidhī 3713 expresses a parallel relationship. Report 3712 adds a continuing bond in a complaint setting. Ibn Kathīr discusses the duty to convey revelation."
+      },
+      "shia": {
+        "outcome": "open",
+        "reason": "Nūr al-Qurʾān reads the proclamation as an appointment. Al-Amālī 26:2 attributes to Imam ʿAlī ibn al-Ḥusayn an explicit succession sense of the phrase itself. This is already an explanation of the formula."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Darussalam grades 3713 ṣaḥīḥ. The formula in this version lacks an explicit term for the first caliphate. The longer 3712 has a different grade and setting."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-mawla-meaning",
+        "url": "https://quran.com/5:67/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 5:67",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-mawla-meaning",
+        "url": "https://thaqalayn.com/quran/5/67",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 5:67",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "tirmidhi-3713",
+        "url": "https://sunnah.com/tirmidhi:3713",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 3713",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3712",
+        "url": "https://sunnah.com/tirmidhi:3712",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 3712",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4350",
+        "url": "https://sunnah.com/bukhari:4350",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4350",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "amali-26-2",
+        "url": "https://thaqalayn.com/hadith/29/1/26/2",
+        "work": "Al-Ṣadūq · Al-Amālī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Book 1 · Chapter 26 · Report 2",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kafi-1-4-64-4",
+        "url": "https://thaqalayn.com/hadith/1/4/64/4",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 64 · Report 4",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "ff09928eec4ad12f4c4fb1f0db1bd6596590192cfa25fba84903aebe704aec49",
+    "digest": "869da795220ca4e3d4a4b1e511d3c47115919a67c65dad8733169e350fb58370"
+  },
+  {
+    "id": "two-trusts-words",
+    "group": "Ahlul Bayt and succession",
+    "verse": "3:103",
+    "also": [
+      "4:59"
+    ],
+    "name": "Different wordings of Thaqalayn",
+    "confidence": "High",
+    "question": "Can one identical command to hold both trusts be attributed to every version?",
+    "winner": "The versions differ in the command they preserve",
+    "loser": "Every version explicitly gives both the same imperative",
+    "independence": "The two Muslim versions meet at Yazīd and Zayd. The Abū Saʿīd line through ʿAṭiyyah also occurs in the transmission behind 3788.",
+    "history": "The Jābir report in 3786 concerns ʿArafah. Zayd recalls Khumm. Separate addresses can express a common teaching differently.",
+    "logic": "A common purpose is compatible with distinct imperatives. Combining the texts into one quotation would hide the strongest alternative.",
+    "challenge": "An abbreviated report could omit a command that was actually spoken.",
+    "test": "An earlier complete version on Zayd’s own route giving both objects the identical command could strengthen the reconstruction.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "3:103 commands common attachment to God’s rope. It cannot reconstruct individual narrators’ wording."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Muslim 2408a emphasizes adherence to the Book and responsibility toward the family. Al-Tirmidhī 3788 more directly associates both with protection from error."
+      },
+      "shia": {
+        "outcome": "open",
+        "reason": "Maʿānī 1:33:1 treats the two as inseparable. One account cannot recover the exact imperative in every version."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Muslim 2408a and the version in 3788 graded ṣaḥīḥ by Darussalam still differ in how they express the family’s role."
+      }
+    },
+    "citations": [
+      {
+        "id": "muslim-2408a",
+        "url": "https://sunnah.com/muslim:2408a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2408a",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-2408d",
+        "url": "https://sunnah.com/muslim:2408d",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2408d",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3786",
+        "url": "https://sunnah.com/tirmidhi:3786",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 3786",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3788",
+        "url": "https://sunnah.com/tirmidhi:3788",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 3788",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "maani-33-1",
+        "url": "https://thaqalayn.com/hadith/28/1/33/1",
+        "work": "Al-Ṣadūq · Maʿānī al-akhbār",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Book 1 · Chapter 33 · Report 1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "53db5c0fca3dd43c542c1901f430423db5ffe8b7c59b95776c21b9198b944bd2",
+    "digest": "a7f16cc313f6e03e7d3c3f97a66e6e895fd1213a4da713dc5e15679707b25b16"
+  },
+  {
+    "id": "household-heirs",
+    "group": "Ahlul Bayt and succession",
+    "verse": "33:6",
+    "also": [
+      "33:33"
+    ],
+    "name": "Kinship and the charity restriction",
+    "confidence": "Moderate",
+    "question": "Must the legal category of relatives barred from alms equal the group under the cloak?",
+    "winner": "Membership depends on the purpose of each account",
+    "loser": "The two groups necessarily have identical boundaries",
+    "independence": "The two answers attributed to Zayd share a route. The cloak account through ʿĀʾishah supplies a different setting.",
+    "history": "The visitors’ question about kinship comes after the sermon. The answer is Zayd’s explanation.",
+    "logic": "A legal restriction can include relatives outside a selected prayer group. The narrower gathering cannot by itself define every use of Household.",
+    "challenge": "A single technical meaning might underlie both accounts if one deliberately lists only a subset.",
+    "test": "Find a report expressly equating eligibility under the alms rule with inclusion under the cloak.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "33:6 gives the wives a maternal status and distinguishes blood relations. A term of relationship need not carry every legal consequence."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Zayd discusses relatives excluded from alms in Muslim 2408a and 2408d. Muslim 2424 describes a particular gathering under the cloak."
+      },
+      "shia": {
+        "outcome": "open",
+        "reason": "Al-Kāfī 1:4:64:1 identifies a special family group but does not enumerate every branch barred from alms."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "The accounts identify particular people in a prayer and several branches of kin for alms. Their scopes differ even when both are accepted."
+      }
+    },
+    "citations": [
+      {
+        "id": "muslim-2408a",
+        "url": "https://sunnah.com/muslim:2408a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2408a",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-2408d",
+        "url": "https://sunnah.com/muslim:2408d",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2408d",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-2424",
+        "url": "https://sunnah.com/muslim:2424",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2424",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kafi-1-4-64-1",
+        "url": "https://thaqalayn.com/hadith/1/4/64/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 64 · Report 1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "a31c5e85426f3b75fb0579cb0a6c22e5450f9b877eb64fae430eeea127212433",
+    "digest": "f6004c66d07abf0f57e87aa5c18e1e5f22bad45ca41e86bf184bd844d940c7b8"
+  },
+  {
+    "id": "aaron-exception",
+    "group": "Ahlul Bayt and succession",
+    "verse": "7:142",
+    "also": [
+      "20:30",
+      "20:32"
+    ],
+    "name": "The exception about prophecy",
+    "confidence": "Moderate",
+    "question": "Does excluding prophecy transfer every other function of Aaron?",
+    "winner": "The exception leaves the remaining comparison to context",
+    "loser": "Every other office transfers, including succession after death",
+    "independence": "The Sunni versions return to Saʿd. Jābir’s reported explanation adds interpretation from another line.",
+    "history": "The period of deputation begins during a journey. The first vacancy after death raises a distinct temporal question.",
+    "logic": "One explicit exception can block a likely misunderstanding without converting every other characteristic into a term of office.",
+    "challenge": "Specifically excluding prophecy would be unusually emphatic for an ordinary temporary assignment.",
+    "test": "An independent prophetic use of the analogy expressly describing rule after death would shift the balance.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "7:142 gives Aaron responsibility during an absence. In 20:30–32 the request also concerns kinship and shared service. The features are separable."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Bukhārī 4416 locates the analogy at Tabuk. Muslim 2404d places it among merits that Saʿd remembers."
+      },
+      "shia": {
+        "outcome": "reversed",
+        "reason": "Maʿānī 1:30:1 attributes an explicitly enduring interpretation to Jābir. He draws succession over the community from the comparison."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "The cited Ṣaḥīḥ versions establish the exception and an actual appointment during absence. They do not name its posthumous duration."
+      }
+    },
+    "citations": [
+      {
+        "id": "bukhari-4416",
+        "url": "https://sunnah.com/bukhari:4416",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4416",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-2404d",
+        "url": "https://sunnah.com/muslim:2404d",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2404d",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "maani-30-1",
+        "url": "https://thaqalayn.com/hadith/28/1/30/1",
+        "work": "Al-Ṣadūq · Maʿānī al-akhbār",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Book 1 · Chapter 30 · Report 1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "c881a200c7c470c1bd79930c2ad0243f6f0fca59f2620c6ceb9bb239ecb6db87",
+    "digest": "c644bf9bd8ac156c588d44a48f829421a736beff1e9c1a6b09673c6875c86e7c"
+  },
+  {
+    "id": "delegation-rank",
+    "group": "Ahlul Bayt and succession",
+    "verse": "3:61",
+    "also": [
+      "3:59"
+    ],
+    "name": "Mubahilah and equality of rank",
+    "confidence": "High",
+    "question": "Does representing the Prophet at Mubahilah establish equality in every office?",
+    "winner": "A privileged representative can have a distinct office",
+    "loser": "Representation makes all functions interchangeable",
+    "independence": "Saʿd’s list of merits is one recollection. The later debate in ʿUyūn interprets the categories.",
+    "history": "The occasion asks who will stand in a religious challenge. It gives no procedure for the next political vacancy.",
+    "logic": "The argument for special authority survives the distinction between shared representation and identical powers.",
+    "challenge": "Selection under the most intimate category might still be evidence of priority over other candidates.",
+    "test": "An explicit link between this representation and governing after the Prophet would extend its political force.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "3:61 concerns participation in a challenge. The comparison in 3:59 also has a specific point rather than unlimited scope."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr situates the challenge in the argument over Jesus. Muslim 2404d names the family called together and separately records an exception concerning prophecy."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān identifies the delegation. In ʿUyūn 1:2:23:1 Imam al-Riḍā argues that the reference to selves includes ʿAlī. That assigns an exceptional place without transferring every office."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Muslim 2404d contains both the family summons and the exception concerning prophecy. Together they exclude complete interchangeability."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-delegation-rank",
+        "url": "https://quran.com/3:61/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 3:61",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-delegation-rank",
+        "url": "https://thaqalayn.com/quran/3/61",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 3:61",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-2404d",
+        "url": "https://sunnah.com/muslim:2404d",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2404d",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "uyun-23-1",
+        "url": "https://thaqalayn.com/hadith/11/2/23/1",
+        "work": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 2 · Chapter 23 · Report 1 · third verse",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "1e08f9b7f29a09e94fb8e1d44d3e0d776247716b17440a35ff3fbdf59d9386f1",
+    "digest": "6b6dbfa502518a19064349542404ae04b4ba84efe728b88bd43fe205d9c4dade"
+  },
+  {
+    "id": "pledge-kinship",
+    "group": "Ahlul Bayt and succession",
+    "verse": "42:38",
+    "also": [
+      "33:6"
+    ],
+    "name": "Quraysh and the Prophet’s family",
+    "confidence": "Moderate",
+    "question": "Could an appeal to Quraysh alone answer the closer family’s claim at Saqifah?",
+    "winner": "Tribal standing alone leaves the family’s claim unanswered",
+    "loser": "Membership in Quraysh settles priority within the tribe",
+    "independence": "ʿUmar’s recollection and the account through ʿĀʾishah come from different perspectives. The later sermon collection preserves an attributed critique.",
+    "history": "The argument addressed rivalry at the first meeting. The later pledge does not establish who was consulted beforehand.",
+    "logic": "A criterion shared by several candidates cannot distinguish among them without another consideration.",
+    "challenge": "Practical acceptance among tribes could have been the immediate issue, with kinship only incidental.",
+    "test": "Show an agreed additional selection rule and evidence that the affected relatives accepted it before the pledge.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "Consultation in 42:38 does not rank branches of a tribe. The kinship provision in 33:6 does not give a selection procedure."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Bukhārī 6830 records an argument about Arab acceptance of Quraysh. In 4240 ʿAlī’s family claim and complaint about consultation remain to be addressed."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Sermon 67 challenges the consistency of using a family connection for the tribe while passing over closer kin."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "The two Bukhārī accounts document an argument for broader recognition and a distinct objection from within the family."
+      }
+    },
+    "citations": [
+      {
+        "id": "bukhari-6830",
+        "url": "https://sunnah.com/bukhari:6830",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 6830",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4240",
+        "url": "https://sunnah.com/bukhari:4240",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4240–41",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nahj-sermon-67",
+        "url": "https://al-islam.org/nahjul-balagha-part-1-sermons/sermon-67-why-didnt-you-argue",
+        "work": "Nahj al-balāghah",
+        "checked": "2026-12-26",
+        "edition": "Al-Islam.org · English & Arabic",
+        "locator": "Sermon 67 · Quraysh and kinship",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "a34df73b93f0534ad0cb9c965fcb5c75f7e1f301f74ccf974b5864880541cc5e",
+    "digest": "0520c23a0ebfca503813aaa07697f67448658cd9f82072641e1a2a9b3ef24fed"
+  },
+  {
+    "id": "uhud-pardon",
+    "group": "Companions and early history",
+    "verse": "3:155",
+    "also": [
+      "3:152"
+    ],
+    "name": "Retreat and forgiveness at Uḥud",
+    "confidence": "High",
+    "question": "Does forgiveness at Uḥud mean no one retreated?",
+    "winner": "The passage acknowledges a lapse and pardon",
+    "loser": "The pardon denies that a lapse occurred",
+    "independence": "Both readings depend on the same description. A roster of participants requires historical testimony.",
+    "history": "A judgement after a retreat cannot undo the occurrence of the retreat.",
+    "logic": "Pardon answers the question of liability. The narrative still records what happened.",
+    "challenge": "The language of forgiveness may prevent using the event to condemn participants indefinitely.",
+    "test": "An alternative account identifying who withdrew could change individual applications while leaving the distinction intact.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "3:155 describes turning away, a contributing cause and pardon in sequence."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr connects the pardon to flight and relates ʿUthmān’s answer to a question about it."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān connects earlier conduct with vulnerability to temptation and treats the withdrawal as a real event."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "No separately assessed hadith is needed to distinguish the act from its pardon."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-uhud-pardon",
+        "url": "https://quran.com/3:155/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 3:155",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-uhud-pardon",
+        "url": "https://thaqalayn.com/quran/3/155",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 3:155",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "15bab717c6bebee38043d241808b09122b2fefce95a3c48b6edf78018e40dce7",
+    "digest": "00597fbb017f7120cf13860a5081b3f177f47c24077a097df97e01876c9e6e49"
+  },
+  {
+    "id": "hidden-hypocrisy",
+    "group": "Companions and early history",
+    "verse": "9:101",
+    "also": [
+      "9:100"
+    ],
+    "name": "Hidden hypocrisy in Medina",
+    "confidence": "High",
+    "question": "Does 9:101 identify any particular Companion as a hypocrite?",
+    "winner": "The warning is specific to groups but leaves individual identity open",
+    "loser": "Residence or public association identifies the guilty individuals",
+    "independence": "Two descriptions of the same verse give no independent list of names.",
+    "history": "Location in the early community supplies context for investigation. It is insufficient for attributing secret intention.",
+    "logic": "A group can contain concealed wrongdoing without every member sharing it. Blanket accusation and blanket clearance both exceed the passage.",
+    "challenge": "A separate report might identify a person otherwise left unnamed.",
+    "test": "Require an independently traceable identification with a clear connection to this passage and event.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "The verse identifies settings and stresses concealed conduct. It gives no personal names."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr distinguishes the surrounding Bedouins and people of Medina, discussing the limits of recognizing individuals."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān warns of entrenched hypocrisy within the city as well as outside it. The warning requires vigilance."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "The selected commentaries supply no separately graded identification of an individual under this verse."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-hidden-hypocrisy",
+        "url": "https://quran.com/9:101/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 9:101",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-hidden-hypocrisy",
+        "url": "https://thaqalayn.com/quran/9/101",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 9:101",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "5a081fd21a6341249d0f85e02ad0bcf97ac1fb66820dbc6f7f96044f317b2971",
+    "digest": "be7733ed5f5aec401c8c5c008c27602709351911f0eb230dc995669628a3f833"
+  },
+  {
+    "id": "civil-conflict",
+    "group": "Companions and early history",
+    "verse": "49:9",
+    "also": [
+      "49:10"
+    ],
+    "name": "Faith during civil conflict",
+    "confidence": "High",
+    "question": "Does armed conflict automatically remove both groups from the community of believers?",
+    "winner": "Belief can coexist with grave wrongdoing",
+    "loser": "Fighting itself removes both groups from belief",
+    "independence": "The report illustrates the principle in a particular conflict. Its use by a commentator adds no fresh witness.",
+    "history": "A negotiated settlement after violence can acknowledge common faith while leaving responsibility unequal.",
+    "logic": "The instruction to resist aggression makes little sense as an assertion of equal innocence. It still treats both sides as believers.",
+    "challenge": "A separate public repudiation of faith could change the description of an individual or group.",
+    "test": "Show that expulsion follows from fighting alone in a directly comparable passage, independently of any additional offence.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "49:9 calls both parties believers before assigning a duty to resist the aggressor. The following verse commands reconciliation."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr uses the verse against expelling people from faith for a grave sin. Bukhārī 2704 anticipates reconciliation of two Muslim groups through al-Ḥasan."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān distinguishes the fact of fighting from what faith demands and insists on intervening against aggression."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Bukhārī 2704 preserves the description of two Muslim groups in a settlement involving al-Ḥasan."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-civil-conflict",
+        "url": "https://quran.com/49:9/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 49:9",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-civil-conflict",
+        "url": "https://thaqalayn.com/quran/49/9",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 49:9",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "bukhari-2704",
+        "url": "https://sunnah.com/bukhari:2704",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2704",
+        "tradition": "Sunni"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "0c93870cd558ed391d5939713be41bd0c17a861240306e4612614784d659c5ff",
+    "digest": "f95e765d4db43ace6cbcffa2c7fe5b3db80d3f8a1d641a551c1ea41cd90590fc"
+  },
+  {
+    "id": "later-believers",
+    "group": "Companions and early history",
+    "verse": "59:10",
+    "also": [
+      "59:8",
+      "59:9",
+      "4:135"
+    ],
+    "name": "How later Muslims speak of predecessors",
+    "confidence": "Moderate",
+    "question": "Does prayer for earlier believers rule out investigating their conduct?",
+    "winner": "Goodwill and historical scrutiny can coexist",
+    "loser": "Goodwill requires treating every action as correct",
+    "independence": "The agreement concerns a moral duty. It is not two independent confirmations of every early action.",
+    "history": "The prayer belongs to a later generation reflecting on those who came before.",
+    "logic": "A petition for forgiveness already allows human fallibility. Fair inquiry does not require hatred.",
+    "challenge": "Selective retelling can become abuse even if each chosen detail is true.",
+    "test": "A specific prohibition extending to accurate, relevant testimony would narrow the conclusion.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "59:10 asks for forgiveness and freedom from rancour. 4:135 still requires truthful testimony even when it is costly."
+      },
+      "sunni": {
+        "outcome": "open",
+        "reason": "Ibn Kathīr relates the prayer to later beneficiaries of communal property and cites a severe judgement about abuse of the Companions. The boundary of fair criticism needs a separate argument."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān stresses freedom from conceit, solidarity and purification of the heart. Those aims can govern how evidence is examined."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "No individually graded report defining the limits of historical inquiry is included."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-later-believers",
+        "url": "https://quran.com/59:10/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 59:10",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-later-believers",
+        "url": "https://thaqalayn.com/quran/59/10",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 59:10",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "940f51745983e49456fb21f0d4479516707cc084f6d20885648d8c8239cb6abb",
+    "digest": "a2ea9a98ca8497dcce0bd268f5e8108cc1bbf739597b920132c5aca516193f33"
+  },
+  {
+    "id": "hatib-letter",
+    "group": "Companions and early history",
+    "verse": "60:1",
+    "also": [
+      "60:8"
+    ],
+    "name": "Ḥāṭib’s letter to Mecca",
+    "confidence": "High",
+    "question": "Did sending the letter by itself prove that Ḥāṭib had abandoned his faith?",
+    "winner": "The act is censured while intention is examined separately",
+    "loser": "The letter alone conclusively establishes disbelief",
+    "independence": "The commentaries and the hadith revisit one intercepted message. Repetition does not establish three separate acts.",
+    "history": "The letter concerns preparations before the conquest. His earlier participation at Badr also figures in the discussion.",
+    "logic": "A harmful disclosure is evidence of conduct. The inquiry into motive shows why a conclusion about inward belief needs more.",
+    "challenge": "An explanation designed to protect family could also conceal political sympathy.",
+    "test": "Reliable contrary correspondence showing a different purpose would change the assessment of motive.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "60:1 addresses believers who risk betraying confidence. The verse does not identify the sender or explain his motive."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Bukhārī 4890 preserves Ḥāṭib’s explanation about his relatives and the Prophet’s response. Ibn Kathīr places the warning before the conquest of Mecca."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān recounts a warning sent to Mecca and the concern for family that prompted it. The wrong remains serious."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "In Bukhārī 4890 the Prophet asks the sender to account for himself and accepts his explanation."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-hatib-letter",
+        "url": "https://quran.com/60:1/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 60:1",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-hatib-letter",
+        "url": "https://thaqalayn.com/quran/60/1",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 60:1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "bukhari-4890",
+        "url": "https://sunnah.com/bukhari:4890",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4890",
+        "tradition": "Sunni"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "f1f6ff013e384c9868a9ab7052090359ce51aed00121d26e9bcd398a11b334d8",
+    "digest": "1ff8077ce0d37ea1fea782700504e173805ea5d88e9f2cc4ecea24aa4e874ae5"
+  },
+  {
+    "id": "slander-burden",
+    "group": "Companions and early history",
+    "verse": "24:11",
+    "also": [
+      "24:12",
+      "24:13"
+    ],
+    "name": "Responsibility for circulating slander",
+    "confidence": "High",
+    "question": "Does a shared rumour imply identical responsibility for every participant?",
+    "winner": "Responsibility varies with participation",
+    "loser": "Every participant bears the same burden",
+    "independence": "The identification in a commentary may derive from the same narrative. The distinction in responsibility is textual.",
+    "history": "Starting an allegation, repeating it and challenging it are different actions even within one incident.",
+    "logic": "The explicit reference to a larger burden rules out an automatic equal division of blame.",
+    "challenge": "Even a secondary retelling can do as much damage as the first accusation.",
+    "test": "Evidence tracing a particular speaker’s initiative or reach could alter that person’s share of responsibility.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "24:11 assigns each a share of what was earned and singles out a greater burden. The next verses demand evidence."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr identifies ʿĀʾishah as the target and distinguishes the principal instigator from those who repeated the story."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān emphasizes the group behind the accusation and the separate responsibility of those who took part."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Bukhārī 4750 gives ʿĀʾishah’s narrative and distinguishes a principal role in spreading the accusation."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-slander-burden",
+        "url": "https://quran.com/24:11/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 24:11",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-slander-burden",
+        "url": "https://thaqalayn.com/quran/24/11",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 24:11",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "bukhari-4750",
+        "url": "https://sunnah.com/bukhari:4750",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4750",
+        "tradition": "Sunni"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "1ff298bacb65bef267aac3fada5568df45447e80319f7092094a4006bcef59bc",
+    "digest": "f8445f9cabf2d92cc3ed2e047f83750f97cd76747522baf1973e404774dd65ab"
+  },
+  {
+    "id": "basra-authority",
+    "group": "Companions and early history",
+    "verse": "33:6",
+    "also": [
+      "49:9"
+    ],
+    "name": "ʿĀʾishah and political allegiance at Jamal",
+    "confidence": "Moderate",
+    "question": "Did status as a Mother of the Believers require obedience to a military appeal?",
+    "winner": "Maternal honour and political obedience are distinct",
+    "loser": "The title alone made the political appeal binding",
+    "independence": "The speech and letter both favour ʿAlī. Their agreement is weaker evidence for what the other camp thought.",
+    "history": "The two appeals address mobilization around Basra. Neither reconstructs the opening of battle.",
+    "logic": "A duty of respect supplies no rule for resolving divergent political instructions from respected people.",
+    "challenge": "ʿĀʾishah’s knowledge and proximity to the Prophet could give her judgement considerable weight.",
+    "test": "A specific mandate to obey her in this conflict would be stronger evidence than the title alone.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "33:6 establishes the maternal relationship. It assigns no military command to the wives."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Bukhārī 7100 reports ʿAmmār affirming ʿĀʾishah’s dignity while urging a choice contrary to her political position."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Letter 1 asks Kufa to support ʿAlī on the basis of the pledge and his account of the crisis surrounding ʿUthmān."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Bukhārī 7100 directly preserves an early argument separating a wife’s standing from the course to follow."
+      }
+    },
+    "citations": [
+      {
+        "id": "bukhari-7100",
+        "url": "https://sunnah.com/bukhari:7100",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 7100",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nahj-letter-1",
+        "url": "https://al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-1-addressed-people-kufa-proceeding-battle-jamal",
+        "work": "Nahj al-balāghah",
+        "checked": "2026-12-26",
+        "edition": "Al-Islam.org · English & Arabic",
+        "locator": "Letter 1 · Appeal to Kufa",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "8530a5a57554b59dfc892f65bd49cda52272550ee3bbce0c5d6430723694df93",
+    "digest": "401d1df9a098572a724bfd9334b5636185d5fb5999eab4e0b419aa859ca1f1fa"
+  },
+  {
+    "id": "siffin-responsibility",
+    "group": "Companions and early history",
+    "verse": "49:9",
+    "also": [
+      "4:135"
+    ],
+    "name": "Ṣiffīn and the death of ʿAmmār",
+    "confidence": "Moderate",
+    "question": "Would identifying a rebellious force establish the intent of every soldier?",
+    "winner": "Collective responsibility leaves individual intent to be tested",
+    "loser": "Every participant necessarily shared the same intent",
+    "independence": "Accounts of the prediction and of hesitation address different issues. They cannot identify every soldier’s knowledge.",
+    "history": "Knowledge before a death, conduct during fighting and a later interpretation of the event need separate evidence.",
+    "logic": "A collective judgement has practical force without proving the inward state of each person.",
+    "challenge": "Continuing to assist an aggressor after a clear warning can itself be culpable.",
+    "test": "Establish who received and accepted the warning, what each person did afterwards and whether withdrawal was possible.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "49:9 allows action against a transgressing group. It gives no individual inventory of motives."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Bukhārī 447 and Muslim 2916a link ʿAmmār’s death to a rebellious party. Sahl’s caution in Bukhārī 3181 shows that participants could question their own judgement."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Letter 58 attributes to ʿAlī a distinction between shared faith and disagreement over ʿUthmān’s blood. The writer defends his own side."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "The reports about ʿAmmār characterize a party. The separate account from Ṣiffīn concerns a participant’s hesitation."
+      }
+    },
+    "citations": [
+      {
+        "id": "bukhari-447",
+        "url": "https://sunnah.com/bukhari:447",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 447",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-2916a",
+        "url": "https://sunnah.com/muslim:2916a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 2916a",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-3181",
+        "url": "https://sunnah.com/bukhari:3181",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 3181",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nahj-letter-58",
+        "url": "https://al-islam.org/node/20886",
+        "work": "Nahj al-balāghah",
+        "checked": "2026-12-26",
+        "edition": "Al-Islam.org · English & Arabic",
+        "locator": "Letter 58 · Ṣiffīn and the Syrians",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "2b0b4b8a9a0dba1d9ad83dff1730f1054d968fd4eaff7f9f2317ba92553bcc70",
+    "digest": "fbb80794a94493aa7645bd851e7ba7b959ea48b7e18f18b6727d42d598ceb94b"
+  },
+  {
+    "id": "delayed-pledge",
+    "group": "Companions and early history",
+    "verse": "42:38",
+    "also": [
+      "8:46"
+    ],
+    "name": "ʿAlī’s delayed pledge and cooperation",
+    "confidence": "Moderate",
+    "question": "Does later cooperation establish that ʿAlī accepted the original procedure without objection?",
+    "winner": "Cooperation can follow a disputed choice",
+    "loser": "Later cooperation proves prior unqualified assent",
+    "independence": "The later collection attributes motives to ʿAlī. It cannot independently authenticate every detail of the Bukhārī narrative.",
+    "history": "The complaint is about participation at the beginning. Cooperation answers a later political need.",
+    "logic": "A person can respect a working arrangement while objecting to its origin. This leaves the extent of later acceptance open.",
+    "challenge": "Reconciliation may represent a sincere revision of the earlier judgement.",
+    "test": "A dated declaration explicitly withdrawing the initial procedural objection could establish a change of position.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "42:38 commends consultation and 8:46 warns against divisive conflict. Neither records ʿAlī’s private view."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Bukhārī 4240–41 reports both a grievance about exclusion and subsequent reconciliation. The later act cannot erase the earlier speech."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Letter 62 explains assistance by concern for the community despite loss of authority. Sermon 67 preserves an objection to the use of kinship."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Bukhārī 4240–41 contains the objection and the pledge within one account."
+      }
+    },
+    "citations": [
+      {
+        "id": "bukhari-4240",
+        "url": "https://sunnah.com/bukhari:4240",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4240–41",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nahj-letter-62",
+        "url": "https://al-islam.org/node/20890",
+        "work": "Nahj al-balāghah",
+        "checked": "2026-12-26",
+        "edition": "Al-Islam.org · English & Arabic",
+        "locator": "Letter 62 · To the people of Egypt, withholding support",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "nahj-sermon-67",
+        "url": "https://al-islam.org/nahjul-balagha-part-1-sermons/sermon-67-why-didnt-you-argue",
+        "work": "Nahj al-balāghah",
+        "checked": "2026-12-26",
+        "edition": "Al-Islam.org · English & Arabic",
+        "locator": "Sermon 67 · Quraysh and kinship",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "644c6c777eb970d2fa0837cd39e81a561e1888cd0430e895e645f432dae7a5d3",
+    "digest": "33dba3b3fda63b3a300c17ade0c754694382e9bf02100ed5094af0379d8a44aa"
+  },
+  {
+    "id": "successor-precedents",
+    "group": "Companions and early history",
+    "verse": "42:38",
+    "also": [
+      "4:58"
+    ],
+    "name": "How ʿUmar compared succession precedents",
+    "confidence": "Moderate",
+    "question": "Did ʿUmar present nomination as the only legitimate precedent?",
+    "winner": "His account allows more than one procedure",
+    "loser": "He presents nomination as compulsory",
+    "independence": "Both political arguments associated with ʿUmar come from the same interested participant. Anas in 7219 describes events, not a constitutional rule.",
+    "history": "The question at the end of ʿUmar’s rule differs from the emergency following the Prophet’s death.",
+    "logic": "A choice between two precedents contradicts the claim of a single compulsory procedure in his answer.",
+    "challenge": "An appeal to discretion might have been a justification of his plans rather than an exact account of the Prophet’s intention.",
+    "test": "An earlier version restricting the alternatives to different stages of one required process would weaken this reading.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "42:38 gives a principle of consultation without recording ʿUmar’s options."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "In Bukhārī 7218 ʿUmar cites Abū Bakr for nomination and the Prophet for leaving the matter open. His warning in 6830 also places limits on unilateral action."
+      },
+      "shia": {
+        "outcome": "open",
+        "reason": "Sermon 67 challenges arguments used at Saqifah. It cannot establish the exact alternatives ʿUmar later articulated."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "The two precedents are contrasted in Bukhārī 7218. The report establishes ʿUmar’s stated view even if his historical premise is disputed."
+      }
+    },
+    "citations": [
+      {
+        "id": "bukhari-7218",
+        "url": "https://sunnah.com/bukhari:7218",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 7218",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-7219",
+        "url": "https://sunnah.com/bukhari:7219",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 7219",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-6830",
+        "url": "https://sunnah.com/bukhari:6830",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 6830",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nahj-sermon-67",
+        "url": "https://al-islam.org/nahjul-balagha-part-1-sermons/sermon-67-why-didnt-you-argue",
+        "work": "Nahj al-balāghah",
+        "checked": "2026-12-26",
+        "edition": "Al-Islam.org · English & Arabic",
+        "locator": "Sermon 67 · Quraysh and kinship",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "d081172749e2fccc3be4a914ea041e7aab542d7afc922b856cc5c17aeb3fec21",
+    "digest": "f6f035facd5b4ad8b9d1715f8ff982bcd6ccffd05c17a9f759abdc5ee00951e6"
+  },
+  {
+    "id": "wudu-feet",
+    "group": "Jurisprudence",
+    "verse": "5:6",
+    "also": [],
+    "name": "Washing or wiping the feet",
+    "confidence": "Moderate",
+    "question": "Does the evidence sustain a genuine reading requiring wiping of bare feet in wuḍūʾ?",
+    "winner": "Wiping has a substantial textual and transmitted basis",
+    "loser": "Washing is the only reading with transmitted support",
+    "independence": "The demonstration attributed to ʿUthmān and the instruction transmitted through Zurārah are separate forms of evidence.",
+    "history": "One account describes practice. The other explicitly distinguishes the required act from additional washing.",
+    "logic": "The explicit instruction to wipe defeats exclusivity. Establishing that one practice is always obligatory would require a further judgement about the competing authorities.",
+    "challenge": "An observed prophetic demonstration may carry more weight than a later prescriptive explanation even when the latter has a respected grading.",
+    "test": "A secure explanation tying each practice to particular circumstances could narrow the disagreement. Bare feet and footwear must be distinguished.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "The shared sentence places feet after the instruction to wipe. Attachment to the earlier washing clause remains a grammatical possibility."
+      },
+      "sunni": {
+        "outcome": "open",
+        "reason": "Ibn Kathīr argues for washing. Bukhārī 159 describes ʿUthmān washing his feet up to the ankles while demonstrating the Prophet’s ablution. This set supports washing. It cannot rule out a separate wiping tradition."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān reads the feet with the wiping clause. Al-Kāfī 3:1:19:8 explicitly treats washing as insufficient when substituted for wiping."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Al-Behbūdī includes al-Kāfī 3:1:19:8 as ṣaḥīḥ, while al-Majlisī calls it ḥasan. Bukhārī 159 independently supports washing. The evidence for wiping survives the stated inclusion rule."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-wudu-feet",
+        "url": "https://quran.com/5:6/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 5:6",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-wudu-feet",
+        "url": "https://thaqalayn.com/quran/5/6",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 5:6",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "bukhari-159",
+        "url": "https://sunnah.com/bukhari:159",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 159",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kafi-3-1-19-8",
+        "url": "https://thaqalayn.com/hadith/3/1/19/8",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 3 · Book 1 · Chapter 19 · Report 8",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "cee4a58f41e7324324325a2051344dc96285078f968d07072bc591153725fa27",
+    "digest": "2bbe9c6164558eb7056dbc147a80ee1a945cd24870a6ddde74af859d535f5c3e"
+  },
+  {
+    "id": "dry-ablution",
+    "group": "Jurisprudence",
+    "verse": "4:43",
+    "also": [
+      "5:6"
+    ],
+    "name": "Tayammum and the extent of wiping",
+    "confidence": "High",
+    "question": "Must dry purification cover the whole body after major ritual impurity?",
+    "winner": "A limited wiping replaces the full washing in this case",
+    "loser": "The whole body must be covered with earth",
+    "independence": "The accounts through ʿAmmār and Zurārah give distinct demonstrations. They differ on detail while agreeing about extent.",
+    "history": "The full-body act appears as the initial misunderstanding in the account from ʿAmmār.",
+    "logic": "The substitute has its own specified actions. The original washing obligation cannot simply be transferred to dry soil.",
+    "challenge": "The wording about face and hands still permits disagreement about exactly which parts to wipe.",
+    "test": "A report requiring additional coverage in this specific case would test the limit. Differences about hand boundaries do not settle it.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "4:43 specifies face and hands when water is unavailable. 5:6 repeats the limited instruction."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr discusses the substitution in the absence of water. In Bukhārī 338 ʿAmmār’s full-body attempt is corrected with a brief demonstration."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān describes resort to clean ground. Al-Kāfī 3:1:40:1 describes the forehead and backs of the hands."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Bukhārī 338 and the report marked ṣaḥīḥ by al-Behbūdī at 1:205 both describe limited acts. Al-Majlisī uses a different grade at 13:171."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-dry-ablution",
+        "url": "https://quran.com/4:43/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 4:43",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-dry-ablution",
+        "url": "https://thaqalayn.com/quran/4/43",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 4:43",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "bukhari-338",
+        "url": "https://sunnah.com/bukhari:338",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 338",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kafi-3-1-40-1",
+        "url": "https://thaqalayn.com/hadith/3/1/40/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 3 · Book 1 · Chapter 40 · Report 1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "ed158db61c032aa7d5f572d4dcce35ba97fcc19a9e2f2b62ea54ff6b3e0f74cc",
+    "digest": "99d5b4af2b3c7f1c3c20d66641bd83a8593880f332a2ed298b92b39c936d7a7e"
+  },
+  {
+    "id": "combined-prayers",
+    "group": "Jurisprudence",
+    "verse": "17:78",
+    "also": [
+      "11:114"
+    ],
+    "name": "Combining prayers in Medina",
+    "confidence": "High",
+    "question": "Is fear or rain indispensable for every reported combination of prayers?",
+    "winner": "A combination without either condition is reported",
+    "loser": "Every combination requires fear or rain",
+    "independence": "Ibn ʿAbbās and the account through Zurārah offer separate lines. The latter makes ease an explicit purpose.",
+    "history": "The Medina setting matters. The possibility of one prayer near the end of its time and another near the start remains.",
+    "logic": "A single case without either stated condition defeats the absolute claim. Frequency and the boundaries of legal time remain separate.",
+    "challenge": "The reports may describe adjoining time windows rather than moving one prayer into the time of another.",
+    "test": "A version specifying the actual start and end of both prayers would distinguish these interpretations.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "17:78 gives a span from solar decline to darkness and mentions dawn. It supplies no list of conditions for joining prayers."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr identifies four prayers within the span. Muslim 705d explicitly describes prayer pairs in Medina without fear or rain."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān describes five prayers within the indicated periods. Al-Kāfī 3:4:9:1 reports both pairs together for ease."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Muslim 705d gives the counterexample by itself. Al-Majlisī’s muwaththaq grade at 15:51 falls outside this strict ṣaḥīḥ selection."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-combined-prayers",
+        "url": "https://quran.com/17:78/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 17:78",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-combined-prayers",
+        "url": "https://thaqalayn.com/quran/17/78",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 17:78",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-705d",
+        "url": "https://sunnah.com/muslim:705d",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 705d",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kafi-3-4-9-1",
+        "url": "https://thaqalayn.com/hadith/3/4/9/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 3 · Book 4 · Chapter 9 · Report 1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "0248597b95f1eadca2998fb2ba01938c62e2afff81b6995f02502a7583d6feb9",
+    "digest": "ed113a579cecc23c5cd6dec1e472ae8fee790741a8b64e10576977920afe48ef"
+  },
+  {
+    "id": "temporary-marriage",
+    "group": "Jurisprudence",
+    "verse": "4:24",
+    "also": [
+      "4:25"
+    ],
+    "name": "Mutʿah and the question of repeal",
+    "confidence": "Moderate",
+    "question": "Does 4:24 itself announce that an earlier permission for temporary marriage ended?",
+    "winner": "The case for repeal depends on evidence outside 4:24",
+    "loser": "The verse itself announces a later prohibition",
+    "independence": "A legal report cited within tafsir cannot receive a second vote because a commentator relies on it.",
+    "history": "Initial permission and a claimed later repeal require a sequence. The payment provision gives no such chronology.",
+    "logic": "Even accepting the prohibition report leaves its legal force dependent on a separate source. This finding does not decide present permissibility.",
+    "challenge": "If authenticated prophetic instruction can restrict an earlier permission, the final legal conclusion could differ from a reading of the verse alone.",
+    "test": "An independently dated repeal and a rule for its relation to the verse would settle more of the legal dispute.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "The verse regulates payment in a lawful relationship. It contains no date or statement rescinding an earlier permission."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr discusses the temporary reading and invokes prophetic prohibition. Muslim 1406d reports the prohibition as a later pronouncement."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān reads the phrase as applying to temporary marriage. Al-Kāfī 5:3:94:3 transmits a specified-term explanation. This is transmitted interpretation, separate from the Quran text."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "Muslim 1406d supports a continuing prohibition in that tradition. A hadith alone cannot answer what words appear in the verse. The al-Kāfī report has a ḥasan label and an unnamed link."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-temporary-marriage",
+        "url": "https://quran.com/4:24/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 4:24",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-temporary-marriage",
+        "url": "https://thaqalayn.com/quran/4/24",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 4:24",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-1406d",
+        "url": "https://sunnah.com/muslim:1406d",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 1406d",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kafi-5-3-94-3",
+        "url": "https://thaqalayn.com/hadith/5/3/94/3",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 5 · Book 3 · Chapter 94 · Report 3",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "d44bfb67606ff44b092ec4e71ecc5c4cb9b324f18c0db6c2c499bcf5978b0760",
+    "digest": "1a65fad20089416ef40de7510ec276f09a48d02d34e9a416f1df696b630366d8"
+  },
+  {
+    "id": "fasting-dawn",
+    "group": "Jurisprudence",
+    "verse": "2:187",
+    "also": [],
+    "name": "The white and black threads of dawn",
+    "confidence": "High",
+    "question": "Is a physical thread test required to begin the fast?",
+    "winner": "The contrast describes dawn against night",
+    "loser": "A person must distinguish two actual cords",
+    "independence": "The same anecdote in two commentaries remains one story. The qualification in the verse supplies a separate reason.",
+    "history": "The practical attempt precedes the clarification. Treating the attempt as the final rule reverses the sequence.",
+    "logic": "Daybreak explains the shared boundary of a public practice. Indoor lighting would make a cord test depend on the observer.",
+    "challenge": "A visible contrast might still be used as a teaching aid in explaining the metaphor.",
+    "test": "Evidence distinguishing types of dawn can refine the start time. It would take a separate instruction to require actual cords.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "The reference to dawn identifies the contrast in the sky. The same instruction sets the other limit at night."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr explains the appearance of dawn. In Bukhārī 1916 ʿAdī tries two strings and learns why that test fails."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān uses the contrast between daybreak and darkness and recounts the misunderstanding about threads."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Bukhārī 1916 preserves the participant’s failed experiment and the explanation he then received."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-fasting-dawn",
+        "url": "https://quran.com/2:187/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 2:187",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-fasting-dawn",
+        "url": "https://thaqalayn.com/quran/2/187",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 2:187",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "bukhari-1916",
+        "url": "https://sunnah.com/bukhari:1916",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 1916",
+        "tradition": "Sunni"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "4018ae4d243c505b6518408c03756bdf65c23f182fa32b00d7120aadb22899d4",
+    "digest": "af210c95c80f90f276e9fbcf62d77a6ecc5e8fa59cea6f5d21cf8cf72b6e6b43"
+  },
+  {
+    "id": "travel-prayer",
+    "group": "Jurisprudence",
+    "verse": "4:101",
+    "also": [
+      "4:102"
+    ],
+    "name": "Shortening prayer on a safe journey",
+    "confidence": "High",
+    "question": "Is fear of attack a necessary condition for shortening every travel prayer?",
+    "winner": "Safe travel can also qualify",
+    "loser": "Danger is indispensable",
+    "independence": "The later question provides evidence of practice beyond the wording. Its repetition in exegesis adds no new traveller.",
+    "history": "The report distinguishes a time of fear from later safety. That change makes the question meaningful.",
+    "logic": "The explanation of the safe case supplies what a strictly conditional reading leaves unresolved.",
+    "challenge": "The safe journey may still have involved hardship or other conditions that the report leaves implicit.",
+    "test": "A narrower explanation of the reported concession could limit which safe journeys qualify.",
+    "readings": {
+      "quran": {
+        "outcome": "reversed",
+        "reason": "Read in isolation, the fear clause in 4:101 and the danger setting of 4:102 favour a restriction. The text alone does not explain the safe case."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr treats danger as typical of travel in the original setting. Muslim 686a reports a question about safety and an answer preserving the concession."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān explicitly extends shortening beyond fear, explaining the reference to danger by usual travel conditions."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Muslim 686a addresses precisely the objection about safe journeys through the exchange with ʿUmar."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-travel-prayer",
+        "url": "https://quran.com/4:101/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 4:101",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-travel-prayer",
+        "url": "https://thaqalayn.com/quran/4/101",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 4:101",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-686a",
+        "url": "https://sunnah.com/muslim:686a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 686a",
+        "tradition": "Sunni"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "5a6128fb2fa4b5279f138efeaba0f82bb87c944fc8e14df796c3b3a1b3149570",
+    "digest": "a37283ec4ddc2a00ba2d34aed1e2854114543ffa511766ee03f6e57d088e70c2"
+  },
+  {
+    "id": "khums-gains",
+    "group": "Jurisprudence",
+    "verse": "8:41",
+    "also": [
+      "8:1"
+    ],
+    "name": "Khums and earnings beyond war booty",
+    "confidence": "Limited",
+    "question": "Does the context of Badr exclude every extension of khums to ordinary gains?",
+    "winner": "A broader application remains arguable",
+    "loser": "The wartime setting rules out any broader application",
+    "independence": "A later classification of profit is evidence for a legal interpretation. It is not independent evidence about what was collected at Badr.",
+    "history": "The division of wartime property and a later question about farming belong to different settings.",
+    "logic": "A first application does not necessarily exhaust a general term. The uncertain transmission prevents a confident inference about the full tax base.",
+    "challenge": "The sustained military context may narrow the technical meaning even if the root has a broader ordinary sense.",
+    "test": "An early, well-attested collection of a fifth specifically from commercial profit, with its calculation explained, would materially strengthen the extension.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "8:1 and 8:41 establish the immediate relevance of spoils. The breadth of the expression about gains still needs interpretation."
+      },
+      "sunni": {
+        "outcome": "open",
+        "reason": "Ibn Kathīr organizes the discussion around war booty and its distinction from property acquired without fighting. It offers no clear test of every later application."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān treats booty as one kind of gain. Al-Kāfī 1:4:130:12 discusses commercial and agricultural returns after expenses."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "Al-Majlisī marks the profit report majhūl at 6/273. No included ṣaḥīḥ report decides the extension to ordinary earnings."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-khums-gains",
+        "url": "https://quran.com/8:41/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 8:41",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-khums-gains",
+        "url": "https://thaqalayn.com/quran/8/41",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 8:41",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kafi-1-4-130-12",
+        "url": "https://thaqalayn.com/hadith/1/4/130/12",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 130 · Report 12",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "a55a2bd18bda823778cf936943f38a9c06e177a731006bb2ec9137615045eb41",
+    "digest": "53cff836584d8fded7a79d8e4cefe12b48554e35dccd176d5510c353859971ba"
+  },
+  {
+    "id": "food-scripture",
+    "group": "Jurisprudence",
+    "verse": "5:5",
+    "also": [
+      "5:3",
+      "6:121"
+    ],
+    "name": "Food of the People of the Book",
+    "confidence": "Moderate",
+    "question": "Is the permission in 5:5 textually limited to grain?",
+    "winner": "The term for food has broader scope subject to other restrictions",
+    "loser": "The verse itself restricts the term to grain",
+    "independence": "The commentator and a report using the same restriction need not represent independent evidence for it.",
+    "history": "The identity of the supplier matters. A question about recent converts cannot be silently transferred to a different community.",
+    "logic": "There is a difference between a general food term constrained by other rules and a word meaning only grain. The latter requires more evidence.",
+    "challenge": "A specific transmitted explanation could define the intended legal sense more narrowly than ordinary speech.",
+    "test": "A reliable direct explanation addressing grain, meat and invocation together would test the boundary.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "The permission names food in general. The neighbouring prohibitions in 5:3 still govern particular items."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr includes slaughtered animals. Bukhārī 5507 concerns recent Muslims and cannot by itself decide slaughter by Jews and Christians."
+      },
+      "shia": {
+        "outcome": "open",
+        "reason": "Nūr al-Qurʾān excludes their slaughtered meat and points to produce. Al-Kāfī 6:5:16:2 gives a grain interpretation. The two formulations differ on how narrowly to define produce."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "Bukhārī 5507 concerns uncertainty about invoking God’s name in another group. Al-Majlisī reports a weak grading under the common assessment at 22/60 for the grain account."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-food-scripture",
+        "url": "https://quran.com/5:5/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 5:5",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-food-scripture",
+        "url": "https://thaqalayn.com/quran/5/5",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 5:5",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kafi-6-5-16-2",
+        "url": "https://thaqalayn.com/hadith/6/5/16/2",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 6 · Book 5 · Chapter 16 · Report 2",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "bukhari-5507",
+        "url": "https://sunnah.com/bukhari:5507",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 5507",
+        "tradition": "Sunni"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "e5c451783a703aa26173f48b3b89469e41b9da3c2050c401b1e86b941997f551",
+    "digest": "face6959aa6f541b15aa98675413e2c7b44d8eb8c1134d22195fae5d6bfd6dc0"
+  },
+  {
+    "id": "divorce-home",
+    "group": "Jurisprudence",
+    "verse": "65:1",
+    "also": [
+      "65:6"
+    ],
+    "name": "Housing during the waiting period",
+    "confidence": "High",
+    "question": "Does a revocable divorce itself authorize immediate eviction?",
+    "winner": "The waiting period normally protects residence",
+    "loser": "The declaration alone ends any right to remain",
+    "independence": "The two commentaries rely on the same residence clause. Their agreement adds interpretation rather than a second enactment.",
+    "history": "The interval between pronouncement and expiry matters because reconciliation remains possible.",
+    "logic": "Automatic eviction would defeat the explicit restriction during that interval. Specific exceptions require separate examination.",
+    "challenge": "The finality of a particular divorce or serious misconduct can change the relevant rule.",
+    "test": "A report applying immediate removal to an ordinary revocable case without an exception would challenge this scope.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "65:1 restricts expulsion during the waiting period and identifies an exception. 65:6 also addresses lodging."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr describes a right to housing during the waiting period and discusses the distinct issue of a final divorce."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān treats remaining in the home as the ordinary rule and links it to the possibility of reconciliation."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "No separate authenticated housing report has been selected. The direct comparison is about the revocable case in the text."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-divorce-home",
+        "url": "https://quran.com/65:1/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 65:1",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-divorce-home",
+        "url": "https://thaqalayn.com/quran/65/1",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 65:1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "10b7d16106cf7688e5ff8ed7c587a82c9e359bc31fad7acf7acb7433b109736b",
+    "digest": "da6526d41d13ee8016494a9111125714242a02675635ae414abdd144b7afaf4f"
+  },
+  {
+    "id": "oath-expiation",
+    "group": "Jurisprudence",
+    "verse": "5:89",
+    "also": [],
+    "name": "The order of remedies for a broken oath",
+    "confidence": "High",
+    "question": "Is fasting a first-choice alternative for someone able to provide the other remedies?",
+    "winner": "Fasting is conditional on inability",
+    "loser": "Fasting is freely interchangeable with every initial option",
+    "independence": "The shared sequence is the evidence. The commentators do not supply independent financial thresholds.",
+    "history": "Ability is considered when the remedy is required. The passage gives no individual financial assessment.",
+    "logic": "Treating the final remedy as an unrestricted alternative would give the condition no operative role.",
+    "challenge": "Real inability may include barriers beyond the cash value of food or clothing.",
+    "test": "A directly applicable explanation of inability could change borderline cases even if the order remains intact.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "The text lists alternatives before adding a condition for three days of fasting."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr describes a choice among the first remedies and places fasting after inability to afford them."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān distinguishes deliberate from inadvertent oaths and presents the means test before fasting."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "The order is a question of the conditional clause. No separately assessed report is needed for this narrow finding."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-oath-expiation",
+        "url": "https://quran.com/5:89/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 5:89",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-oath-expiation",
+        "url": "https://thaqalayn.com/quran/5/89",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 5:89",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "90ee03e37ceef9555c3132514c7ae95ab9254db8de5790b1f761918a6395138b",
+    "digest": "4cd7c170aa68abf8b025050055911f65ca4c6d75fd3b3e83daed9b682c2d68b1"
+  },
+  {
+    "id": "kufa-letters",
+    "group": "Karbala and the Umayyads",
+    "verse": "49:6",
+    "also": [],
+    "name": "The letters from Kufa",
+    "confidence": "High",
+    "question": "Can the number of letters in one dispatch be used as an exact count of supporters?",
+    "winner": "The invitation is better established than its precise size",
+    "loser": "The figures give a reliable headcount of pledged supporters",
+    "independence": "The similar sequence and grouping of signatories suggest a possible shared tradition. The numbers differ materially.",
+    "history": "Several waves of messengers precede the journey. A count for one wave cannot stand for the total city.",
+    "logic": "A sheet is neither one voter nor one soldier. Even a settled reading of the numeral would not count people who later acted.",
+    "challenge": "The figures might concern different bundles or a copying variation in the numerals.",
+    "test": "Compare earlier manuscripts, named couriers and dated lists of signatories before estimating the scale of support.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "49:6 gives a reason to verify consequential news. It supplies no count of letters or senders."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Al-Ṭabarī 4:262 describes an invitation and one dispatch of roughly fifty-three sheets, some with several senders."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-Mufīd 2:38 gives about one hundred and fifty sheets at a comparable stage. At 2:72 al-Ḥusayn cites the Iraqi invitations in explaining his journey."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "Neither chronicle passage carries an individually verified ṣaḥīḥ grading in the selected editions."
+      }
+    },
+    "citations": [
+      {
+        "id": "tarikh-4-262",
+        "url": "https://ablibrary.net/book_content/b/6254/262",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 262",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "irshad-2-38",
+        "url": "https://ablibrary.net/book_content/b/4068/38?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 38",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "irshad-2-72",
+        "url": "https://ablibrary.net/book_content/b/4068/72?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 72",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "05fdf31957b38579d1e38b3ab379a246f216126a26ebc95b5752f59daef35ee4",
+    "digest": "f9617b481dd2eb774d86d0579e7ea621fd1c9befaa8af78ab06112bf46e04e97"
+  },
+  {
+    "id": "hurr-prayer",
+    "group": "Karbala and the Umayyads",
+    "verse": "4:102",
+    "also": [],
+    "name": "Prayer behind al-Ḥusayn on the road",
+    "confidence": "Moderate",
+    "question": "Did praying behind Imam al-Ḥusayn amount to a political pledge by al-Ḥurr’s force?",
+    "winner": "Shared prayer coexisted with opposing orders",
+    "loser": "The prayer itself transferred military allegiance",
+    "independence": "The near-identical dialogue in the two histories may reflect a common account. Its internal sequence matters more than the copy count.",
+    "history": "The obstruction occurs after the service. Al-Ḥurr’s later personal decision must be considered separately.",
+    "logic": "Continued enforcement of the governor’s orders is difficult to explain as an immediate transfer of command.",
+    "challenge": "Public religious deference may have indicated sympathy or a claim to moral leadership.",
+    "test": "A contemporaneous pledge or orders placing the unit under al-Ḥusayn immediately after prayer would alter the finding.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "4:102 illustrates leadership in worship during danger. It supplies no rule equating participation with an oath."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Al-Ṭabarī 4:303 has al-Ḥurr accept al-Ḥusayn’s leadership in worship. On p. 304 his force blocks departure."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-Mufīd 2:79–80 also pairs common prayer with an instruction to escort al-Ḥusayn to the governor."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "No individually graded report here establishes the political effect of the prayer."
+      }
+    },
+    "citations": [
+      {
+        "id": "tarikh-4-303",
+        "url": "https://ablibrary.net/book_content/b/6254/303",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 303",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tarikh-4-304",
+        "url": "https://ablibrary.net/book_content/b/6254/304",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 304",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "irshad-2-79",
+        "url": "https://ablibrary.net/book_content/b/4068/79?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 79",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "irshad-2-80",
+        "url": "https://ablibrary.net/book_content/b/4068/80?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 80",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "90d99588c4d59956d3410232793752be18658e6a1295347bffc8e85782cf0321",
+    "digest": "57379028d8f69bea17f604b6d006dfd6c7124bae58dbc6f5a5b12a6091286dfb"
+  },
+  {
+    "id": "route-blocked",
+    "group": "Karbala and the Umayyads",
+    "verse": "4:97",
+    "also": [],
+    "name": "Could the caravan turn back?",
+    "confidence": "Moderate",
+    "question": "Was the march after the encounter with al-Ḥurr entirely voluntary?",
+    "winner": "The caravan’s freedom of movement was restricted",
+    "loser": "The caravan remained free to withdraw at will",
+    "independence": "The same order of dialogue suggests literary overlap. Distinguish an offer to withdraw from evidence that an attempt was blocked.",
+    "history": "The initial journey in response to letters precedes the interception. Its voluntary beginning cannot decide later freedom.",
+    "logic": "Even if discussing a different route remained possible, preventing a requested departure contradicts unrestricted choice.",
+    "challenge": "The parties may still have had latitude to negotiate a route between the two desired destinations.",
+    "test": "A reliable record of safe passage actually offered and accessible at that point could change the assessment.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "4:97 makes ability to move relevant to responsibility. It cannot establish what happened on this route."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Al-Ṭabarī 4:303 records a conditional willingness to return. Page 304 describes troops interfering when the party tries to leave."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-Mufīd 2:80 reports the order to stay with the caravan until it reached Ibn Ziyād and the obstruction of its departure."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "The selected historical accounts lack separate ṣaḥīḥ assessments for this exchange."
+      }
+    },
+    "citations": [
+      {
+        "id": "tarikh-4-303",
+        "url": "https://ablibrary.net/book_content/b/6254/303",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 303",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tarikh-4-304",
+        "url": "https://ablibrary.net/book_content/b/6254/304",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 304",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "irshad-2-79",
+        "url": "https://ablibrary.net/book_content/b/4068/79?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 79",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "irshad-2-80",
+        "url": "https://ablibrary.net/book_content/b/4068/80?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 80",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "90d99588c4d59956d3410232793752be18658e6a1295347bffc8e85782cf0321",
+    "digest": "5214cb5cb2a8a79bab5a231f8d2b80ad2e1baf97660738a3869b5264b4991540"
+  },
+  {
+    "id": "yazid-pledge",
+    "group": "Karbala and the Umayyads",
+    "verse": "48:10",
+    "also": [],
+    "name": "The governor’s demand for allegiance",
+    "confidence": "Moderate",
+    "question": "Did the reported demand for a pledge to Yazīd guarantee safe passage in return?",
+    "winner": "The governor reserved a further decision",
+    "loser": "A pledge came with a definite guarantee of release",
+    "independence": "The histories may preserve one transmitted letter. Neither presents a surviving signed original.",
+    "history": "The reported demand follows ʿUmar ibn Saʿd’s account of a willingness to depart.",
+    "logic": "A precondition for considering a request does not guarantee the eventual decision. The wording leaves safety uncertain.",
+    "challenge": "A conventional expectation of protection after allegiance might have been understood without being written.",
+    "test": "An earlier letter or a clearly attested guarantee communicated to the caravan could establish additional terms.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "48:10 concerns a pledge to the Prophet. Its language cannot supply terms absent from a later governor’s message."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Al-Ṭabarī 4:311 reports a demand directed to al-Ḥusayn and his companions, with the next step left to the governor."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-Mufīd 2:86 likewise describes an instruction to obtain allegiance before the governor decides what follows."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "There is no independently graded promise of safe conduct in the admitted reports."
+      }
+    },
+    "citations": [
+      {
+        "id": "tarikh-4-311",
+        "url": "https://ablibrary.net/book_content/b/6254/311?lang=ar",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 311",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "irshad-2-86",
+        "url": "https://ablibrary.net/book_content/b/4068/86?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 86",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "6bea5107401a41627c13f5b643815ca883caaa9e55aaafd9f7799a4f424fd177",
+    "digest": "e42d840c8930d51162fa7dffc50b288ec9df26c8570002e5b34add154772507d"
+  },
+  {
+    "id": "water-order",
+    "group": "Karbala and the Umayyads",
+    "verse": "5:8",
+    "also": [],
+    "name": "The blockade of water at Karbala",
+    "confidence": "Moderate",
+    "question": "Do the accounts describe deliberate denial of access or an accidental shortage?",
+    "winner": "A force was assigned to prevent access",
+    "loser": "Thirst resulted solely from natural scarcity",
+    "independence": "Both histories give closely matching details. Agreement on the number of riders may derive from a single narrative.",
+    "history": "The deployment precedes the killing. Al-Ṭabarī also describes an effort to bring back filled water skins.",
+    "logic": "An attempt to obtain water through a guarded point fits deliberate restriction. It leaves open how much anyone could drink at each moment.",
+    "challenge": "Terrain and the logistics of supplying a camp could have aggravated thirst even under a blockade.",
+    "test": "An early order assigning a different purpose to the deployment, with independent evidence of free access, would challenge this conclusion.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "5:8 sets an ethical standard during hostility. It gives no historical account of the river or the orders."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Al-Ṭabarī 4:311–312 reports a written instruction attributed to Ibn Ziyād and the posting of ʿAmr ibn al-Ḥajjāj’s force at the water."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-Mufīd 2:86–87 describes the deployment at the watering place and a taunt about thirst."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "The operational order is preserved in histories. The selected records contain no independent ṣaḥīḥ certification of its wording."
+      }
+    },
+    "citations": [
+      {
+        "id": "tarikh-4-311",
+        "url": "https://ablibrary.net/book_content/b/6254/311?lang=ar",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 311",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tarikh-4-312",
+        "url": "https://ablibrary.net/book_content/b/6254/312",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 312",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "irshad-2-86",
+        "url": "https://ablibrary.net/book_content/b/4068/86?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 86",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "irshad-2-87",
+        "url": "https://ablibrary.net/book_content/b/4068/87?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 87",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "d69bbe7781ac7c4f81dbbad10a83b9a60a7e61fb2e5acb8094cc9ccf36e5cee7",
+    "digest": "a427c99de8d427149cc300b8e839c121a75236f59c1caef6c4bf914d3ce5acd9"
+  },
+  {
+    "id": "negotiation-terms",
+    "group": "Karbala and the Umayyads",
+    "verse": "49:6",
+    "also": [],
+    "name": "The alleged offer to meet Yazīd",
+    "confidence": "Limited",
+    "question": "Is a personal offer to place the matter in Yazīd’s hands securely established?",
+    "winner": "The reported offer remains disputed",
+    "loser": "The meeting terms are securely known",
+    "independence": "An officer’s description of a successful negotiation is different from the other party’s direct words. Later repetition may rely on that letter.",
+    "history": "The men spoke privately before the communication to the governor. Later discussion could incorporate inference or advocacy.",
+    "logic": "The specific denial and limits on who could hear outweigh confidence in an exact three-part offer. They do not establish that no negotiation took place.",
+    "challenge": "ʿUqbah’s close attendance does not ensure he heard every private exchange. The negotiator might have known more.",
+    "test": "An independent copy of terms authorized by al-Ḥusayn or testimony from someone present throughout the private discussion could resolve the conflict.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "The verification principle in 49:6 cannot recover a private conversation."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Al-Ṭabarī 4:312–313 notes that bystanders could not hear the talks, records a three-option account and transmits ʿUqbah ibn Simʿān’s denial of two options."
+      },
+      "shia": {
+        "outcome": "reversed",
+        "reason": "Al-Mufīd 2:87 attributes to ʿUmar ibn Saʿd a letter listing return, a frontier posting or going to Yazīd. Taken alone it favours the existence of that proposal, though the letter is mediated."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "No admitted ṣaḥīḥ record gives a transcript of the private meeting."
+      }
+    },
+    "citations": [
+      {
+        "id": "tarikh-4-312",
+        "url": "https://ablibrary.net/book_content/b/6254/312",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 312",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tarikh-4-313",
+        "url": "https://ablibrary.net/book_content/b/6254/313",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 313",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "irshad-2-87",
+        "url": "https://ablibrary.net/book_content/b/4068/87?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 87",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "777d4326a40ef59631619a63098387badaf90b36742148ae011c90d7b1b2b11d",
+    "digest": "af27a1529d5765cf2487fdfeacdf81c904afe4b3b6486b712b8033d1c33d0638"
+  },
+  {
+    "id": "ashura-eve",
+    "group": "Karbala and the Umayyads",
+    "verse": "73:20",
+    "also": [],
+    "name": "The requested night before Ashura",
+    "confidence": "Moderate",
+    "question": "Was the request for a night’s delay an acceptance of surrender?",
+    "winner": "The accounts distinguish time for worship from surrender",
+    "loser": "The request amounted to an agreement to submit",
+    "independence": "The accounts share a messenger sequence. Repetition adds less than the distinction between the two sides’ stated terms.",
+    "history": "The postponement and the assembly of companions take place before the last day of fighting.",
+    "logic": "A conditional threat for the morning presupposes a choice still open at night. It cannot itself record surrender.",
+    "challenge": "Extra time might also have allowed deliberation, rest or negotiations alongside worship.",
+    "test": "A dated acceptance conveyed that night would outweigh an inference from the request for time.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "73:20 gives a setting for night worship. It cannot establish the purpose of this particular delay."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Al-Ṭabarī 4:316 gives prayer and recitation as reasons for postponement. Page 317 leaves surrender as a condition still to be answered."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-Mufīd 2:91 places worship in the request carried by al-ʿAbbās and sets out a conditional message on the opposing side’s return."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "No separately graded record in this selection authenticates the exchange."
+      }
+    },
+    "citations": [
+      {
+        "id": "tarikh-4-316",
+        "url": "https://ablibrary.net/book_content/b/6254/316",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 316",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tarikh-4-317",
+        "url": "https://ablibrary.net/book_content/b/6254/317",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 317",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "irshad-2-91",
+        "url": "https://ablibrary.net/book_content/b/4068/91?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 91",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "01e32a7ec5b69bf4bb9ad9e47dd0e40394b6256939369dd3d2a30a87a3159847",
+    "digest": "76845deba905a87052d7d618536b9b5a9aab631093b81630df905824ba7c1938"
+  },
+  {
+    "id": "companions-choice",
+    "group": "Karbala and the Umayyads",
+    "verse": "33:23",
+    "also": [],
+    "name": "Release from obligation before Ashura",
+    "confidence": "Moderate",
+    "question": "Were companions reportedly free to leave al-Ḥusayn on the final night?",
+    "winner": "The accounts present continued loyalty as a renewed choice",
+    "loser": "Al-Ḥusayn ordered every companion to remain",
+    "independence": "The two compilations share wording. Al-Ṭabarī identifies lines through al-Ḍaḥḥāk and ʿAlī ibn al-Ḥusayn before presenting the assembly.",
+    "history": "The release precedes the professions of loyalty. The possibility of actually escaping the surrounding force is a different question.",
+    "logic": "Permission from a leader and practical safety are separate. The replies make sense as voluntary commitments even amid danger.",
+    "challenge": "A leader’s permission can coexist with strong family pressure and no safe route out.",
+    "test": "Evidence of a contrary order to a specific group could qualify who was released and under what conditions.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "33:23 praises fidelity. It does not identify those present at the camp or what was said to them."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Al-Ṭabarī 4:317–318 narrates permission to depart under cover of night followed by replies from the family and companions."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-Mufīd 2:91–92 records a general release and a particular offer to the sons of ʿAqīl, followed by refusals to leave."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "No individually authenticated text of this speech is included in the strict selection."
+      }
+    },
+    "citations": [
+      {
+        "id": "tarikh-4-317",
+        "url": "https://ablibrary.net/book_content/b/6254/317",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 317",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tarikh-4-318",
+        "url": "https://ablibrary.net/book_content/b/6254/318",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 318",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "irshad-2-91",
+        "url": "https://ablibrary.net/book_content/b/4068/91?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 91",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "irshad-2-92",
+        "url": "https://ablibrary.net/book_content/b/4068/92?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 92",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "fc59b925981170ef6a9919e81a43b135d534a7fe7e2d45b252ac95c854a31a2d",
+    "digest": "b4cb1402096340b00905d3e5a275987fae554f7da6cf7dd592c7f7f4a65f0702"
+  },
+  {
+    "id": "hurr-return",
+    "group": "Karbala and the Umayyads",
+    "verse": "39:53",
+    "also": [],
+    "name": "Al-Ḥurr’s change of allegiance",
+    "confidence": "Moderate",
+    "question": "Does the narrative of al-Ḥurr describe a change of side or continuous support?",
+    "winner": "An earlier obstruction is followed by a public change",
+    "loser": "Al-Ḥurr supported the caravan without interruption",
+    "independence": "Shared dramatic details may reflect a common account. Conduct before and after the reported apology is a separate test of its meaning.",
+    "history": "The question put to ʿUmar ibn Saʿd about fighting comes before the change of side in al-Mufīd.",
+    "logic": "An admission concerning the blocked road is hard to explain under uninterrupted support. The evidence concerns reported conduct, not final divine judgement.",
+    "challenge": "Earlier courtesy or sympathy could have existed while he carried out orders.",
+    "test": "Independent evidence that al-Ḥurr had already refused those orders before the interception would alter the chronology.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "39:53 holds out mercy after wrongdoing. It cannot identify the acts or inward state of al-Ḥurr."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Al-Ṭabarī 4:304 describes the attempted departure being blocked. Page 325 describes al-Ḥurr approaching al-Ḥusayn and asking about repentance."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-Mufīd 2:80 and 99–100 links the earlier restraint to al-Ḥurr’s admission and offer to fight on al-Ḥusayn’s side."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "These accounts of changed allegiance are historical narratives without a separately certified chain in this selection."
+      }
+    },
+    "citations": [
+      {
+        "id": "tarikh-4-304",
+        "url": "https://ablibrary.net/book_content/b/6254/304",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 304",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tarikh-4-325",
+        "url": "https://ablibrary.net/book_content/b/6254/325",
+        "work": "Al-Ṭabarī · Tārīkh",
+        "checked": "2026-12-26",
+        "edition": "Al-Aʿlamī · Beirut · Arabic",
+        "locator": "Vol. 4 · p. 325",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "irshad-2-80",
+        "url": "https://ablibrary.net/book_content/b/4068/80?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 80",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "irshad-2-99",
+        "url": "https://ablibrary.net/book_content/b/4068/99?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 99",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "irshad-2-100",
+        "url": "https://ablibrary.net/book_content/b/4068/100?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 100",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "a4ac1bcdf016e10ca09476d2bb95654daff1b9b8d976a57aa1750158bd24e576",
+    "digest": "da78903abf16f448ea49844632dc2cde064bff9c506c82d71cc8bf786fb09a2d"
+  },
+  {
+    "id": "kufa-court",
+    "group": "Karbala and the Umayyads",
+    "verse": "33:33",
+    "also": [],
+    "name": "Anas and Zayd at Ibn Ziyād’s court",
+    "confidence": "Moderate",
+    "question": "Can the responses to Ibn Ziyād be combined into a single eyewitness quotation?",
+    "winner": "The reports preserve different speakers and responses",
+    "loser": "One identical speech can be attributed to a single witness",
+    "independence": "The setting and rod overlap. The different speakers may represent two interventions or variants of one reported scene.",
+    "history": "The encounter occurs after the killing. It cannot establish the earlier chain of battlefield orders.",
+    "logic": "The names and substance differ. Preserving both attributions retains evidence that a single reconstructed speech would erase.",
+    "challenge": "Two people could have spoken at one sitting. That possibility supports a shared setting while leaving their statements distinct.",
+    "test": "An earlier account tracing both speakers and the order of their words could connect the reports without merging their voices.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "33:33 concerns the Household. It records no conversation in Kufa after Karbala."
+      },
+      "sunni": {
+        "outcome": "open",
+        "reason": "Bukhārī 3748 attributes to Anas a remark about resemblance to the Prophet when the head was brought before Ibn Ziyād. This account alone cannot establish a parallel speech."
+      },
+      "shia": {
+        "outcome": "open",
+        "reason": "Al-Mufīd 2:114–115 names Zayd ibn Arqam, who protests at the use of the rod and appeals to the Prophet’s affection. The passage attributes no combined quotation to Anas."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "Bukhārī 3748 preserves the account from Anas. The other speaker’s response is outside this strict selection."
+      }
+    },
+    "citations": [
+      {
+        "id": "bukhari-3748",
+        "url": "https://sunnah.com/bukhari:3748",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 3748",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "irshad-2-114",
+        "url": "https://ablibrary.net/book_content/b/4068/114?lang=ar",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 114",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "irshad-2-115",
+        "url": "https://ablibrary.net/book_content/b/4068/115",
+        "work": "Al-Mufīd · Al-Irshād",
+        "checked": "2026-12-26",
+        "edition": "Dār al-Mufīd · Beirut · Arabic",
+        "locator": "Vol. 2 · p. 115",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "ce948d1f3203563cdf699346d26799882546d3ebfa8b1503601b490f3c434ff0",
+    "digest": "9bab7a5e377936356a7fbcc205d14decf572b4996e2ba09fdcec964aeafbb540"
+  },
+  {
+    "id": "earth-inheritance",
+    "group": "Imam Mahdi and the end times",
+    "verse": "21:105",
+    "also": [
+      "24:55"
+    ],
+    "name": "Who inherits the earth?",
+    "confidence": "Moderate",
+    "question": "Does the promise of inheritance apply exclusively to the Mahdi’s followers?",
+    "winner": "The wording describes a wider class with room for a Mahdist application",
+    "loser": "Only a single later group can be meant",
+    "independence": "The two discussions differ on the referent of the land. Neither offers a second independent list of the heirs.",
+    "history": "A promise associated with earlier scriptures can be applied to a later fulfilment without exhausting its earlier meaning.",
+    "logic": "A leading instance of a promise is compatible with a wider description. Exclusivity needs a limiting phrase.",
+    "challenge": "An ultimate and complete inheritance could be reserved for a single final community.",
+    "test": "A traceable explanation excluding other righteous servants from the promise would change the scope.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "21:105 identifies righteous servants by quality. 24:55 also connects succession on earth to faith and action."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr reports a reading from Ibn ʿAbbās concerning the land of Paradise. The cited discussion gives no exclusive roster of the Mahdi’s followers."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān gives righteousness a broad scope and then presents traditions applying the promise to the Mahdi and his supporters."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "The applications embedded in the commentaries have no separate qualifying grade here."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-earth-inheritance",
+        "url": "https://quran.com/21:105/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 21:105",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-earth-inheritance",
+        "url": "https://thaqalayn.com/quran/21/105",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 21:105",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "279933267679879caf6858319a62f1dff31328a6f5d6a0f9622d4c777f82d168",
+    "digest": "29158892fd0aa67777744ca342730169f7210ff32a8ec12335c732e0146c5da9"
+  },
+  {
+    "id": "religion-promise",
+    "group": "Imam Mahdi and the end times",
+    "verse": "9:33",
+    "also": [
+      "61:9"
+    ],
+    "name": "The promised ascendancy of religion",
+    "confidence": "Moderate",
+    "question": "Does 9:33 name the agent of the promise’s final fulfilment?",
+    "winner": "Identifying the Mahdi requires an interpretive link",
+    "loser": "The verse explicitly names the Mahdi",
+    "independence": "Repeated Quranic wording strengthens the theme. It cannot independently verify the attribution of an explanatory report.",
+    "history": "Spread over time and complete fulfilment at a final stage are different historical claims.",
+    "logic": "The verse supports a promise of ascendancy. A proposed later agent can be defended from tradition while remaining unnamed in the text.",
+    "challenge": "An authoritative explanation could settle intended reference even without an explicit name in the verse.",
+    "test": "An early independently supported explanation tying the promise specifically to the Qāʾim would strengthen that application.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "The verse describes the Messenger’s mission and its intended reach. The repeated formulation in 61:9 gives no later personal name."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr cites traditions about the reach of the community and the spread of the message. These give a scale of fulfilment."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān connects complete fulfilment with the Qāʾim through a report attributed to Imam al-Ṣādiq. That connection is supplied by interpretation."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "The quoted accounts inside the commentaries have not been separately graded for this comparison."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-religion-promise",
+        "url": "https://quran.com/9:33/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 9:33",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-religion-promise",
+        "url": "https://thaqalayn.com/quran/9/33",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 9:33",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "ceb36a151eec5225a8c32d9b825f4e01ac216aa36445da6a17cf04a95a702966",
+    "digest": "788811bc2b7ff931cd320c47d574743e989f11967ac7cf99f193405a3abb7127"
+  },
+  {
+    "id": "selective-return",
+    "group": "Imam Mahdi and the end times",
+    "verse": "27:83",
+    "also": [
+      "18:47",
+      "27:87"
+    ],
+    "name": "Rajʿah and the selective gathering",
+    "confidence": "Limited",
+    "question": "Does gathering a group from every nation require a return to life before the final resurrection?",
+    "winner": "A stage of final judgement can explain the selection",
+    "loser": "A separate pre-resurrection return is required",
+    "independence": "The disagreement turns on how two passages fit together. Quoting the same contrast repeatedly adds no independent date.",
+    "history": "The order of description before the trumpet in 27:87 could indicate sequence or a change of scene.",
+    "logic": "Selecting a group and gathering everyone are compatible if one describes a stage within the other. That possibility weakens necessity while leaving rajʿah open.",
+    "challenge": "The repeated reference to a day and the later trumpet scene can favour a distinct earlier event.",
+    "test": "A reliable report explicitly dating this particular assembly before the general resurrection could reverse the preference.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "27:83 focuses on a group of deniers. A universal gathering in 18:47 can include a separate summons of some for questioning."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr places the assembly on the Day of Resurrection and follows the deniers into questioning."
+      },
+      "shia": {
+        "outcome": "reversed",
+        "reason": "Nūr al-Qurʾān presents the selective gathering as evidence for rajʿah. It contrasts a group summoned here with the universal character of the final resurrection."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "No separately authenticated chronology of the two gatherings is included."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-selective-return",
+        "url": "https://quran.com/27:83/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 27:83",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-selective-return",
+        "url": "https://thaqalayn.com/quran/27/83",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 27:83",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "b2c9fccb672e705f4a6fa0d2d02b783c3d45065836cbc7cd95b5648272112f24",
+    "digest": "34d47435223ef629d650fe0cd9a27ed8dccabecfc0ae2701b707215fae6081ff"
+  },
+  {
+    "id": "hour-knowledge",
+    "group": "Imam Mahdi and the end times",
+    "verse": "7:187",
+    "also": [
+      "33:63"
+    ],
+    "name": "Can the Hour be calculated?",
+    "confidence": "High",
+    "question": "Do the signs of the Hour give a humanly calculable date?",
+    "winner": "The exact time remains undisclosed",
+    "loser": "The signs provide a calendar calculation",
+    "independence": "33:63 reinforces the limit. An analogy to the Qāʾim adds no new measurement of time.",
+    "history": "Recognizing an event as a sign is different from knowing the interval between that event and the Hour.",
+    "logic": "A date needs a starting point and a fixed interval. The passages give neither to the questioner.",
+    "challenge": "An event could signal nearness without permitting a calendar prediction.",
+    "test": "A proposed calculation must identify a revealed interval and explain how it is compatible with the reservation of knowledge.",
+    "readings": {
+      "quran": {
+        "outcome": "same",
+        "reason": "7:187 reserves knowledge of the time to God. The question recurs in 33:63 with the same limit."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr distinguishes knowledge of portents from knowing when the Hour itself will come."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān applies the verse’s uncertainty by analogy to the reappearance of the Qāʾim. Its starting point is the hidden time of the Hour."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "No independently graded timetable is present. The comparison turns on the explicit limit in the verse."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-hour-knowledge",
+        "url": "https://quran.com/7:187/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 7:187",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-hour-knowledge",
+        "url": "https://thaqalayn.com/quran/7/187",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 7:187",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "66c6837b765d8488b74e820c8b856e941d2fe9d62b76cc32308f1fc653b09592",
+    "digest": "e9cdb4856cbdb161c9fe38d0e82b6eabc002682782c81dbdc978a725c8381019"
+  },
+  {
+    "id": "jesus-death",
+    "group": "Imam Mahdi and the end times",
+    "verse": "4:159",
+    "also": [
+      "4:157",
+      "4:158"
+    ],
+    "name": "Whose death in 4:159?",
+    "confidence": "Moderate",
+    "question": "Does belief before death refer more plausibly to Jesus’ death or to each person’s death?",
+    "winner": "Belief before the death of Jesus",
+    "loser": "Belief only at each individual’s own death",
+    "independence": "A narration about descent supplies a possible setting. Reusing it across commentaries cannot multiply evidence for a pronoun.",
+    "history": "One interpretation puts belief at many individual deaths. The other places it in a shared future period before Jesus dies.",
+    "logic": "The preceding focus on Jesus and the independent expectation of his return together favour the shared referent. The syntax still permits individual recognition.",
+    "challenge": "The distributive construction naturally directs attention to the fate of each member of the People of the Book.",
+    "test": "An early explanation giving an unambiguous antecedent and specifying who is alive when belief occurs could shift the balance.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "The preceding verses concern Jesus. The distributive wording about each person also offers a possible antecedent. Grammar alone leaves a real choice."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr favours the period after Jesus descends and before his death. Muslim 155a provides a separate tradition of his future activity as judge."
+      },
+      "shia": {
+        "outcome": "open",
+        "reason": "Nūr al-Qurʾān discusses both recognition at individual death and belief surrounding the return of Jesus. The two applications need not exclude each other."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "Muslim 155a supports descent but gives no direct grammatical explanation of the pronoun in 4:159."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-jesus-death",
+        "url": "https://quran.com/4:159/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 4:159",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-jesus-death",
+        "url": "https://thaqalayn.com/quran/4/159",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 4:159",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-155a",
+        "url": "https://sunnah.com/muslim:155a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 155a",
+        "tradition": "Sunni"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "9ff3d79829e7974ba184d2b058a2c5106e5064d4e3be02d1368cfc1575f410f4",
+    "digest": "730d7dabb9bc599f3d7ab5c78d8c2e951192aaa8f9b068add462091d55495b66"
+  },
+  {
+    "id": "jesus-sign",
+    "group": "Imam Mahdi and the end times",
+    "verse": "43:61",
+    "also": [
+      "43:57",
+      "4:159"
+    ],
+    "name": "Jesus as a sign of the Hour",
+    "confidence": "Moderate",
+    "question": "Is a future descent supported alongside the argument from Jesus’ extraordinary birth?",
+    "winner": "A future appearance has independent support",
+    "loser": "The sign can only concern past miracles",
+    "independence": "The descent tradition has relevance beyond the wording of the verse. The two commentaries may rely on related traditions.",
+    "history": "A past miracle can illustrate the possibility of resurrection while a future event signals its approach.",
+    "logic": "An exclusive past reading must account for the distinct expectation of future activity. The broader interpretation does so.",
+    "challenge": "A credible future event might still be unrelated to what this particular verse calls a sign.",
+    "test": "An early contextual gloss explicitly confining the sign to the birth would narrow the exegesis even if the descent tradition stood.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "The surrounding argument concerns Jesus. A sign can be evidence of divine power or a future event heralding judgement."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr favours the descent reading. Muslim 155a explicitly presents the son of Mary as a future judge."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān links the virgin birth to divine power over life and also describes a future descent. It accommodates both senses."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Muslim 155a supports an expected descent even without deciding the precise meaning of the pronoun in 43:61."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-jesus-sign",
+        "url": "https://quran.com/43:61/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 43:61",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-jesus-sign",
+        "url": "https://thaqalayn.com/quran/43/61",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 43:61",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-155a",
+        "url": "https://sunnah.com/muslim:155a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 155a",
+        "tradition": "Sunni"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "d9f6a62bd6064bfdc6edc0046727fd0f37701150b68b55f090f66c4fadc37285",
+    "digest": "2e04df1d6f019746240cc51cf1dc21c7b8a5ef29f29b341b7cd504796f7f6dd6"
+  },
+  {
+    "id": "mahdi-lineage",
+    "group": "Imam Mahdi and the end times",
+    "verse": "33:33",
+    "also": [],
+    "name": "The Mahdi’s lineage and identity",
+    "confidence": "High",
+    "question": "Does descent from Fāṭimah alone uniquely identify the Mahdi?",
+    "winner": "A lineage narrows the candidates without naming one",
+    "loser": "The family description alone identifies one individual",
+    "independence": "The attributed speakers and forms differ. A general family prediction cannot independently validate all members of a detailed succession list.",
+    "history": "A statement of ancestry concerns birth. Reappearance and public recognition require further evidence.",
+    "logic": "Even a true restriction to one family can admit many descendants. Unique identification needs another distinguishing premise.",
+    "challenge": "A community with established knowledge of a succession line may understand a general description as shorthand.",
+    "test": "An independently traced identification naming a specific parent and connecting the child to the same prediction would narrow the result.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "33:33 concerns the Household. It gives no genealogy of a future deliverer."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Abū Dāwūd 4284 specifies descent from Fāṭimah. Report 4285 adds features and a reign. Neither supplies an intervening sequence of ancestors."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-Kāfī 1:4:126:1 gives a sequence of custodians culminating in a descendant of al-Ḥasan whose personal name is withheld. That is additional information beyond family descent."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Al-Albānī grades 4284 ṣaḥīḥ. Al-Majlisī grades the more specific sequence ṣaḥīḥ at 6/203. Their levels of identification differ."
+      }
+    },
+    "citations": [
+      {
+        "id": "abudawud-4284",
+        "url": "https://sunnah.com/abudawud/38/6",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4284",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "abudawud-4285",
+        "url": "https://sunnah.com/abudawud:4285",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4285",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kafi-1-4-126-1",
+        "url": "https://thaqalayn.com/hadith/1/4/126/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 126 · Report 1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "d3459f523caa8c57ac5da045d8b7ae275a563eb7394660c334d179430d972ca4",
+    "digest": "496ee553231d177fea79991ea9b9999305228a36a35d72173196e9d4913c7f0d"
+  },
+  {
+    "id": "mahdi-name",
+    "group": "Imam Mahdi and the end times",
+    "verse": "33:5",
+    "also": [],
+    "name": "The disputed patronymic in the Mahdi reports",
+    "confidence": "High",
+    "question": "Is the father’s name specified uniformly in the cited versions?",
+    "winner": "The father’s name clause is absent from some versions",
+    "loser": "All versions require an identical paternal name",
+    "independence": "The versions in 4282 belong to one collected report. Their differences must remain visible before counting independent support.",
+    "history": "The compilation preserves variation in how an earlier prediction was transmitted. It cannot establish the birth record of a later claimant.",
+    "logic": "An explicit shorter version prevents claiming uniform wording. It does not establish that the longer clause is spurious.",
+    "challenge": "A transmitter may have abbreviated a genuine phrase understood by the audience.",
+    "test": "An early route comparison showing which narrators consistently include the additional clause would clarify its original standing.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "33:5 concerns truthful attribution to fathers. It cannot establish a future person’s patronymic."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Abū Dāwūd 4282 prints a father-name clause alongside Sufyān’s shorter version concerning the man’s own name. Report 4284 specifies descent without that clause."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Al-Kāfī 1:4:126:1 approaches identification through a sequence and the final father-son relationship. It supplies no matching-name rule."
+      },
+      "authenticated": {
+        "outcome": "open",
+        "reason": "The strict selection retains 4284 and al-Kāfī 126:1. The composite ḥasan ṣaḥīḥ label for 4282 is outside this deliberately narrow subset, leaving the variant comparison incomplete."
+      }
+    },
+    "citations": [
+      {
+        "id": "abudawud-4282",
+        "url": "https://sunnah.com/abudawud:4282",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4282",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "abudawud-4284",
+        "url": "https://sunnah.com/abudawud/38/6",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4284",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kafi-1-4-126-1",
+        "url": "https://thaqalayn.com/hadith/1/4/126/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 126 · Report 1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "69800bd38bc4f89543e65a3d8120b0ce59ff3d2ed0e8a0001b6b17a5b2cb68a6",
+    "digest": "091e947b4e418425f0a3a08f00a4cc32f8f37679092cd06e4809139cb71014e1"
+  },
+  {
+    "id": "absence-birth",
+    "group": "Imam Mahdi and the end times",
+    "verse": "28:5",
+    "also": [
+      "24:55"
+    ],
+    "name": "Does a prediction of absence prove a birth?",
+    "confidence": "Moderate",
+    "question": "Do the selected predictions independently prove the birth of a particular hidden Imam?",
+    "winner": "The birth claim still requires historical attestation",
+    "loser": "The predictions alone establish the historical birth",
+    "independence": "A prediction of doubt and the later existence of doubt cannot corroborate one another without secure dating and independence.",
+    "history": "One must date the prediction separately from any claimed observation of the child.",
+    "logic": "A tradition may identify whom to expect without reporting that a witness saw him born. This conclusion leaves the historical question open.",
+    "challenge": "A demonstrably early and unusually specific prediction could be strong indirect evidence when paired with independent family testimony.",
+    "test": "Dated correspondence or independent reports from people with access to the household at the relevant time could change the historical assessment.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "28:5 and 24:55 describe reversal and security. Neither records the birth of the individual in question."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Abū Dāwūd 4284 gives a family description. It makes no claim to have witnessed a birth."
+      },
+      "shia": {
+        "outcome": "open",
+        "reason": "Al-Kāfī 1:4:80:5 describes doubts about birth during an absence. Report 126:1 gives a family sequence. Together they support an identification within the tradition, subject to the chains."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Al-Majlisī accepts 126:1 but records uncertainty at 4/33 and 4/39 for the two disappearance reports. The retained lineage and succession reports are not birth testimony."
+      }
+    },
+    "citations": [
+      {
+        "id": "abudawud-4284",
+        "url": "https://sunnah.com/abudawud/38/6",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4284",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kafi-1-4-80-1",
+        "url": "https://thaqalayn.com/hadith/1/4/80/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 80 · Report 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kafi-1-4-80-5",
+        "url": "https://thaqalayn.com/hadith/1/4/80/5",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 80 · Report 5",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kafi-1-4-126-1",
+        "url": "https://thaqalayn.com/hadith/1/4/126/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 126 · Report 1",
+        "tradition": "Twelver Shia"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "9eb47f0fa39778516c2fd7234aad091bf92fb929c7c4a5ae0b9a077792bad23b",
+    "digest": "8995ef691f9d85e477f975c6fd94763b35ca854d4db039413ec98c587260965c"
+  },
+  {
+    "id": "reappearance-date",
+    "group": "Imam Mahdi and the end times",
+    "verse": "7:187",
+    "also": [
+      "13:39"
+    ],
+    "name": "Setting a date for the Qāʾim",
+    "confidence": "High",
+    "question": "Can the cited numbers establish a present date for the reappearance?",
+    "winner": "The reports supply no current deadline",
+    "loser": "A current deadline follows from the numbers",
+    "independence": "The account about revised timings and the report of a reign measure different things. Combining the numbers has no textual warrant.",
+    "history": "Earlier expectations in the report precede its statement that no new date is available. A reign would begin after the appearance.",
+    "logic": "Reusing an earlier interval assumes a recurrence rule that the report never provides.",
+    "challenge": "References to earlier dates could indicate that some timings were communicated under conditions that later changed.",
+    "test": "A reliable statement giving a new starting point, duration and permission to disclose them would be needed for a calendar claim.",
+    "readings": {
+      "quran": {
+        "outcome": "open",
+        "reason": "7:187 concerns the Hour. Extending that warning to the Qāʾim requires an analogy. The passage supplies no interval for the reappearance."
+      },
+      "sunni": {
+        "outcome": "same",
+        "reason": "Ibn Kathīr addresses the hidden time of the Hour. Abū Dāwūd 4285 describes the duration of a reign, which gives no date for its beginning."
+      },
+      "shia": {
+        "outcome": "same",
+        "reason": "Nūr al-Qurʾān applies the analogy to the Qāʾim. Al-Kāfī 1:4:82:1 reports earlier times and then expressly withdraws access to a further deadline."
+      },
+      "authenticated": {
+        "outcome": "same",
+        "reason": "Al-Majlisī grades al-Kāfī 1:4:82:1 ṣaḥīḥ at 4/170. Its concluding qualification prevents projecting the earlier numbers into a new timetable."
+      }
+    },
+    "citations": [
+      {
+        "id": "ibn-reappearance-date",
+        "url": "https://quran.com/7:187/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Tafsir",
+        "checked": "2026-12-26",
+        "edition": "Quran.com · English abridgement",
+        "locator": "Quran 7:187",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-reappearance-date",
+        "url": "https://thaqalayn.com/quran/7/187",
+        "work": "Nūr al-Qurʾān",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · English",
+        "locator": "Quran 7:187",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kafi-1-4-82-1",
+        "url": "https://thaqalayn.com/hadith/1/4/82/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-26",
+        "edition": "Thaqalayn · Arabic and English",
+        "locator": "Vol. 1 · Book 4 · Chapter 82 · Report 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "abudawud-4285",
+        "url": "https://sunnah.com/abudawud:4285",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-26",
+        "edition": "Sunnah.com · Arabic and English",
+        "locator": "Hadith 4285",
+        "tradition": "Sunni"
+      }
+    ],
+    "issued": "2026-12-26T19:10:47Z",
+    "evidence": "c7b49a36d0ae73d6c70e08c3fae21de0f8ce8c26253175841497a0521ddfdf74",
+    "digest": "1b5fea94dff722a290fe2329050dd057f748f4914a6ed0be0c9a917dfb8a477e"
+  }
+]

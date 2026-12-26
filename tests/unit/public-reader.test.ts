@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import catalogue from "../../research/editions/catalogue.json";
 import updates from "../../research/editions/updates.json";
+import { additionalAssessments } from "../../apps/web/lib/expanded";
 import assessments from "../../apps/web/lib/assessments.json";
 import { validUpdates } from "../../apps/web/lib/research-updates";
 import { chapters, findChapters } from "../../apps/web/lib/chapters";
@@ -37,7 +38,8 @@ test("each verdict requires the evaluated edition, both traditions and every cit
   })});
   assert.deepEqual(Object.keys(debates).sort(),topics.map(t=>t.id).sort());
   assert.equal(originals.size,16);
-  assert.deepEqual(assessments.map(a=>a.id).sort(),topics.map(t=>t.id).sort());
+  assert.equal(studies.length,100);
+  assert.deepEqual([...assessments,...additionalAssessments].map(a=>a.id).sort(),topics.map(t=>t.id).sort());
   for(const study of studies) {
     const expected = debates[study.id];
     assert.ok(study.edition);

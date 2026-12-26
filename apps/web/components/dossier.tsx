@@ -6,6 +6,8 @@ import { comparisonRules, coverageRules, scaleState } from "../lib/mizan";
 import type { VerseStudy } from "../lib/verse-study";
 
 import crossReadings from "../lib/cross-readings.json";
+import { evidenceFor, type EvidenceMode } from "../lib/evidence-views";
+import { EvidenceSwitch, FilteredSources, ExpandedComparison } from "./compare-evidence";
 import { debateFor } from "../lib/debates";
 
 export function TafsirComparison({study}:{study:VerseStudy}) {
@@ -27,11 +29,12 @@ export function TafsirComparison({study}:{study:VerseStudy}) {
   </section>;
 }
 
-export function Verdict({study}: {study:VerseStudy}) {
+export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode;select:(mode:EvidenceMode)=>void}) {
   const decision = debateFor(study);
   const parentId=crossReadings.find(r=>r.id===study.id)?.parent;
   const parent=parentId?topics.find(t=>t.id===parentId):null;
-  if (!decision) return <section id={study.id+"-matrix"} tabIndex={-1}>
+  const view = evidenceFor(study, mode, decision);
+  if (!decision || !view) return <section id={study.id+"-matrix"} tabIndex={-1}>
     <h2>{study.title}</h2>
     {study.edition && <><p className="eyebrow">Updated AI assessment · {study.edition.issued}</p>
       <p>{study.edition.answer}</p><h3>Objection</h3><p>{study.edition.challenge}</p>
@@ -40,6 +43,29 @@ export function Verdict({study}: {study:VerseStudy}) {
   </section>;
   const {question,winner,loser,review,why,objection,test,records,finding,assessment} = decision;
   return <section id={study.id+"-matrix"} className="verdict" tabIndex={-1}>
+    <h2>{question}</h2>
+    <EvidenceSwitch mode={mode} select={select}/>
+    {mode!=="all" ? <>
+      <div className="subset-result" aria-live="polite" data-outcome={view.outcome}>
+        <h3>{view.outcome==="open"?"Open on this evidence":view.outcome==="same"?"Verdict holds":"Verdict reverses"}</h3>
+        <p>{view.reason}</p>
+        <Scale state={view.outcome==="open" ? {label:"No clear winner",direction:"balanced"} :
+          view.outcome==="same" ? {label:"The first argument leads",direction:"left"} :
+          {label:"The second argument leads",direction:"right"}}/>
+        <dl className={"outcome "+view.outcome}>
+          <div><dt>{view.outcome==="open"?"Argument A":view.outcome==="same"?"Winner":"Loser"}</dt><dd>{winner}</dd></div>
+          <div><dt>{view.outcome==="open"?"Argument B":view.outcome==="same"?"Loser":"Winner"}</dt><dd>{loser}</dd></div>
+        </dl>
+      </div>
+      <FilteredSources mode={mode} records={view.records} verses={view.verses}/>
+      <button type="button" className="text-link" onClick={()=>{
+        select("all");
+        const all=document.querySelector<HTMLButtonElement>(".scope-buttons button");
+        all?.focus();
+        all?.scrollIntoView({block:"center"});
+      }}>Return to all evidence</button>
+    </> : <>
+    {study.id==="succession" && <Link className="review-index-link" href="/mizan/prophetic-choice/">Read the cumulative succession assessment →</Link>}
     {study.id==="fadak" && <section className="prior-title" aria-label="The lifetime gift">
       <p className="eyebrow">First question · Ownership</p>
       <h2>Did Fāṭimah already own Fadak?</h2>
@@ -49,14 +75,14 @@ export function Verdict({study}: {study:VerseStudy}) {
       <nav className="study-links"><Link href="/turath/history/#fadak">Compare the gift accounts →</Link><Link href="/quran/?ref=17:26">Quran 17:26</Link></nav>
       <p className="eyebrow">Second question · Inheritance</p>
     </section>}
-    <h2>{question}</h2>
-    <p className="decision-type">{review ? "Cumulative verdict · 26 December 2026" : "Verdict on interpretation"} · AI analysis</p>
+    <p className="decision-type">{review ? "Cumulative verdict · 26 December 2026" : decision.expansion ? decision.expansion.group : "Verdict on interpretation"} · AI analysis</p>
     {!review && <Scale state={{label:"Left pan · stronger argument. The angle does not measure certainty.",direction:"left"}}/>}
     {parent && <p className="credit">Read <Link href={"/quran/?ref="+parent.verse}>{parent.verse}</Link> alongside this verse. The other records give context for <Link href={"/mizan/"+parent.id+"/"}>{parent.name}</Link>. They may not discuss {study.surah}:{study.ayah} directly.</p>}
     <dl className="outcome">
       <div><dt>Winner</dt><dd>{winner}</dd></div>
       <div><dt>Loser</dt><dd>{loser}</dd></div>
     </dl>
+    {decision.expansion && <div className="decision-text"><h3>Why this argument wins</h3><p>{why}</p></div>}
     <details className="evidence-review" id={study.id+"-criteria"} tabIndex={-1}>
       <summary><strong>{assessment.confidence} confidence</strong><span>Weigh the five criteria</span></summary>
       <dl>
@@ -94,9 +120,9 @@ export function Verdict({study}: {study:VerseStudy}) {
           })}
         </nav>
       </section>
-    </> : <TafsirComparison study={study}/>}
+    </> : decision.expansion ? <ExpandedComparison entry={decision.expansion}/> : <TafsirComparison study={study}/>}
     <div className="decision-text">
-      {!review && <><h3>Why this argument wins</h3><p>{why}</p></>}
+      {!review && !decision.expansion && <><h3>Why this argument wins</h3><p>{why}</p></>}
       <h3>Strongest objection</h3><p>{objection}</p>
       <h3>What could change the verdict</h3><p>{test}</p>
     </div>
@@ -109,7 +135,8 @@ export function Verdict({study}: {study:VerseStudy}) {
         <a href={ref.url}>{ref.work} · {ref.locator}</a>
       </li>)}
     </ul>
-    <p className="credit">{review ? "OpenAI Codex · GPT-6" : "OpenAI Codex"} · {study.edition?.issued} · AI self-review · <Link href="/methodology/#scale-guide">How verdicts work</Link></p>
+    </>}
+    <p className="credit">{review || decision.expansion ? "OpenAI Codex · GPT-6" : "OpenAI Codex"} · {study.edition?.issued} · AI self-review · <Link href="/methodology/#scale-guide">How verdicts work</Link></p>
   </section>;
 }
 

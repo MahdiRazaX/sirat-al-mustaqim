@@ -26,14 +26,15 @@ test('public reading routes hydrate without errors and meet automated accessibil
 
 test('the reader has no login, contribution or AI paths', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('.topic-list li')).toHaveCount(50);
+  await expect(page.locator('.topic-list li')).toHaveCount(100);
   await expect(page.locator('a[href*="account"], a[href*="contribute"], a[href*="studio"]')).toHaveCount(0);
   for (const route of ['/api/auth/service-status/', '/api/session/', '/api/reviews/', '/api/submissions/', '/api/ai/']) {
     expect((await page.request.get(route)).status()).toBe(404);
   }
   expect((await page.request.post('/api/publish/')).status()).toBe(403);
   await page.goto('/search/?q=ghadir');
-  await expect(page.locator('.topic-list li')).toHaveCount(1);
+  await expect(page.locator('.topic-list a[href="/mizan/ghadir-khumm/"]')).toBeVisible();
+  await expect(page.locator('.topic-list a[href="/mizan/mawla-meaning/"]')).toBeVisible();
   await expect(page.locator('.ai-abstention')).toHaveCount(0);
 });
 
@@ -53,7 +54,7 @@ test("return from the archive, source comparison and legacy debate without losin
   await page.locator(".back-links").getByText("All source records").click();
   await expect(page.locator(".archive h2")).toBeVisible();
   await page.locator(".back-links a").first().click();
-  await expect(page.locator(".study-directory li")).toHaveCount(50);
+  await expect(page.locator(".study-directory li")).toHaveCount(100);
   await page.locator(".study-directory li h3 a").first().click();
   await expect(page.locator(".verse-study")).toBeVisible();
   await page.locator(".desktop-nav").getByText("Sources").click();

@@ -1,4 +1,5 @@
 import crossReadings from "./cross-readings.json";
+import {additionalEditions} from "./expanded";
 import snapshot from "./edition.json";
 import {createHash} from "node:crypto";
 import {validUpdates} from "./research-updates";
@@ -9,10 +10,13 @@ interface Edition {
   analysis:{answer:string;challenge:string;test:string;model:string;scope:string};
   citations:{id:string;locator:string;edition:string;work:string;tradition:string}[];
 }
-const {source,surahs,english,verses,editions}=snapshot as unknown as {
+const {source,surahs,english,verses,editions:baseline}=snapshot as unknown as {
   source:object;surahs:{number:number;ayahCount:number}[];english:Record<string,string>;verses:Verse[];editions:Edition[];
 };
-export const released=editions?.length===50 && verses?.length===6236;
+// The licensed snapshot stays byte-for-byte intact. New link-only studies are separate.
+const editions:Edition[]=[...(baseline ?? []),...additionalEditions];
+export const released=baseline?.length===50 && editions.length===100 &&
+  new Set(editions.map(e=>e.id)).size===100 && verses?.length===6236;
 function study(r:Edition){
   const [surah,ayah]=r.verse.split(":").map(Number);
   return {id:r.id,surah,ayah,title:r.question,scope:r.claim,comparison:r.analysis.answer,method:r.method,

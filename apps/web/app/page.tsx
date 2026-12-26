@@ -5,7 +5,7 @@ import { VerseJump } from "../components/verse-jump";
 export const metadata={alternates:{canonical:"/"}};
 const doors = [
   ["/quran/", "Read the Quran", "114 surahs in Arabic and English", "القرآن"],
-  ["/mizan/", "Compare debates", "16 verdicts and 34 related studies", "الميزان"],
+  ["/mizan/", "Compare debates", "100 studies · five evidence views", "الميزان"],
   ["/turath/#archive", "Explore sources", "Sunni and Twelver Shia texts", "التراث"],
 ];
 
@@ -32,6 +32,10 @@ export default function Home() {
         <div><Link href="/quran/1/">Al-Fātiḥah</Link><Link href="/quran/?ref=2:255">Ayat al-Kursi</Link><Link href="/mizan/ghadir-khumm/">Ghadir Khumm</Link></div>
       </div>
       <nav className="study-links" aria-label="More from Turath"><Link href="/turath/hadith/">Search hadith</Link><Link href="/turath/history/">Five historical comparisons</Link><Link href="/timeline/">Timeline and biographies</Link></nav>
+      <Link className="succession-feature" href="/mizan/prophetic-choice/">
+        <span><small>Succession · A cumulative assessment</small><strong>Who was to lead after the Prophet?</strong></span>
+        <span>Test the evidence →</span>
+      </Link>
       <section aria-labelledby="studies-title" className="front-topics">
         <p className="section-kicker">Mizan</p><h2 id="studies-title">Debates by topic</h2>
         <p>See which argument wins, why it wins and what could change the verdict.</p>

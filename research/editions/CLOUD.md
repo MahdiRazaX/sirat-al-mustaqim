@@ -1,10 +1,12 @@
 # Public research updates
 
-The reader at https://sirat-al-mustaqim.vercel.app/ uses the released catalogue for all fifty studies and checks this repository for documented revisions. The baseline is separate from private drafts and human endorsements. No database password or local workspace is required to read the catalogue. A scheduled GitHub Actions job verifies the site and its public projection hourly. AI research is a separate cloud schedule.
+The reader at https://sirat-al-mustaqim.vercel.app/ uses the released catalogue for all 100 studies and checks this repository for documented revisions. The baseline is separate from private drafts and human endorsements. No database password or local workspace is required to read the catalogue. A scheduled GitHub Actions job verifies the site and its public projection hourly. AI research is a separate cloud schedule.
 
 Only edit updates.json for online revisions. Preserve other entries, include at most one per study, and check the current main branch before writing. The evidence set and edition digest must match catalogue.json. The public reader checks the format, source identifiers and named traditions. When the feed is unavailable or invalid, it serves the bundled published assessments. Allow for caching. The database and historical Markdown remain baseline snapshots.
 
-For each of the 34 context studies, cite both direct commentary IDs (ibn- and nur- followed by the complete study id). Read the full passage in each edition. Distinguish these from the other records used for the related debate. Review the 17 thematic pair links in apps/web/lib/report-pairs.ts on rotation. Report provider or source corrections outside this feed separately.
+The first 50 editions come from the released snapshot. The next 50 are link-only studies in the public reader. The same catalogue and amendment format covers both. A changed assessment needs a separate review before a matching verdict or evidence view can appear. See [the publication method](../../docs/adr/0020-evidence-views.md). This does not extend the scope of any scheduled task.
+
+For each of the 34 context studies and any new study with a matching direct pair, cite both direct commentary IDs (ibn- and nur- followed by the complete study id). Read the full passage in each edition. Distinguish these from the other records used for the related debate. Review the 17 thematic pair links in apps/web/lib/report-pairs.ts on rotation. Report provider or source corrections outside this feed separately.
 
 Each entry has the following fields.
 

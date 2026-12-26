@@ -16,6 +16,7 @@ import crossReadings from "../lib/cross-readings.json";
 import { people, historicalLinks } from "../lib/history";
 import { reportPairs } from "../lib/report-pairs";
 import { topics } from "../lib/topics";
+import type { EvidenceMode } from "../lib/evidence-views";
 import { originals } from "../lib/debates";
 
 function subscribe(callback: () => void) {
@@ -34,7 +35,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   const pinned = fragment.startsWith("review~");
   const [,target,expected] = fragment.split("~");
   const hash = pinned ? target : fragment;
-  const topic = hash ? topics.find(t => hash === t.id || hash.startsWith(t.id + "-")) : undefined;
+  const topic = hash ? topics.filter(t => hash === t.id || hash.startsWith(t.id + "-")).sort((a,b)=>b.id.length-a.id.length)[0] : undefined;
   const sequence = mizan && topic && originals.has(topic.id) ? topics.filter(t=>originals.has(t.id)) : topics;
   const nextTopic = topic ? sequence[(sequence.indexOf(topic) + 1) % sequence.length] : undefined;
 
@@ -45,6 +46,8 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   const archive = !mizan && hash === "archive";
   const [studies, setStudies] = useState<VerseStudy[] | null>(()=>initial ? publishedStudies(initial) : null);
   const study = studies?.find(s => s.id === topic?.id && s.surah + ":" + s.ayah === topic.verse);
+  const [selection,setSelection]=useState<{id:string;mode:EvidenceMode}>({id:"",mode:"all"});
+  const mode=selection.id===study?.id ? selection.mode : "all";
   const [failure, setFailure] = useState(false);
   const [heritage, setHeritage] = useState<Heritage[]>([]);
   const version = study?.id === hash ? study.draftHash :
@@ -122,7 +125,8 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
       : <article className="verse-study" id={study.id} tabIndex={-1}>
         <div className="study-intro">
           <p className="section-kicker">{topic.name} · {topic.related ? "Related verse" : "Quran"} {topic.verse}</p>
-          {mizan && !study.guide ? <Verdict study={study}/> : <h2>{topic.name}</h2>}
+          {mizan && !study.guide ? <Verdict study={study} mode={mode} select={mode=>setSelection({id:study.id,mode})}/> : <h2>{topic.name}</h2>}
+          {mode==="all" && <>
           <div className="study-links">
             {!mizan && <Link href={readerURL(study.surah, study.ayah)}>Read Quran {topic.verse}</Link>}
             <a href={"#"+study.id+"-sources"}>All {study.references.length} sources</a>
@@ -144,7 +148,9 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
           </details>}
           {study.guide && mizan && <h3>{study.title}</h3>}
           {study.guide && <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>}
+          </>}
         </div>
+        {mode==="all" && <>
         {!mizan && heritage.filter(h => h.related===study.id).map(h =>
           <p key={h.id}><a href={"#heritage-"+h.id}>{h.collection} · {h.title}</a></p>)}
         {study.edition && relationships[study.id] && <section className="ai-edition" id={study.id+"-transmission"} tabIndex={-1}>
@@ -195,6 +201,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
           <Link className="text-link" href="/methodology/">Read the methodology</Link>
           <DraftVersion id={study.id} digest={study.draftHash}/>
         </aside></div>
+        </>}
         <nav className="study-links study-footer" aria-label="Continue reading">
           <a href={"#" + study.id}>Back to the study</a>
           {nextTopic && (mizan ? <Link href={"/mizan/"+nextTopic.id+"/"}>Next debate · {nextTopic.name}</Link> :
