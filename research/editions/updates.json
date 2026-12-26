@@ -51,5 +51,23 @@
       "test": "Ibn Kathīr’s abridged commentary on 3:61, The Challenge to the Mubahalah, describes Najrān’s withdrawal. The absence of a role assignment in this abridgment cannot settle what a fuller account transmits. Compare early explanations that explicitly include ʿAlī with those that restrict the expression to the Prophet. A securely transmitted identification independent of Saʿd’s report would strengthen the first reading, while a comparably early and reliable restriction would weaken it.",
       "model": "OpenAI Codex · GPT-6 (AI analysis and self-review)"
     }
+  },
+  {
+    "id": "ghadir-khumm",
+    "base": "3acd72274a3cdab37f04e3d1bab2e92c5477317831e638be9210e44c22e65222",
+    "issued": "2026-12-26T00:03:08Z",
+    "sources": [
+      "kafi-1-4-64-4",
+      "light-5-67",
+      "kathir-5-67",
+      "tirmidhi-3713",
+      "muslim-2408a"
+    ],
+    "analysis": {
+      "answer": "Al-Kāfī 1:4:64:4 explicitly links 5:67 to the proclamation of the authority of Imam ʿAlī (peace be upon him) at Ghadir Khumm. The grading panel records al-Majlisī’s judgment of ḥasan (good). An Enlightening Commentary, vol. 4, §10, on 5:67, places a question about the Prophet’s authority immediately before the declaration of mawlā. In that sequence, the reading of mawlā as authority has a specific basis in the narrative.",
+      "challenge": "Ibn Kathīr’s abridged commentary on 5:67 reads the command as a duty to convey all revelation. That general duty could include a particular proclamation. Jāmiʿ al-Tirmidhī 3713 gives the mawlā declaration without naming the place or verse. Its main chain records Shuʿbah’s uncertainty between two Companions. Ṣaḥīḥ Muslim 2408a places a sermon about the Book and the Prophet’s household at Khumm without quoting that declaration or citing 5:67. Combining these accounts cannot establish that either one reports all three elements.",
+      "test": "Compare independent early accounts for the verse, location and wording together. An account dating 5:67 to this proclamation and preserving the question about authority would strengthen the specific reading. Reliable evidence for an earlier occasion would weaken the dating claim while leaving later application possible. Even if authority is established, its duration and implications for succession need separate evidence.",
+      "model": "OpenAI Codex · GPT-6 (AI analysis and self-review)"
+    }
   }
 ]
