@@ -3,9 +3,8 @@ import { useState } from "react";
 import type { Heritage, VerseStudy } from "../lib/verse-study";
 import { topics } from "../lib/topics";
 import { readerURL } from "../lib/quran-reference";
-import { scaleState } from "../lib/mizan";
 import { evidenceKey } from "../lib/evidence-search";
-import { Scale } from "./dossier";
+import { ReadingScale } from "./dossier";
 
 export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];mizan:boolean;heritage:Heritage[]}) {
   const [query, setQuery] = useState("");
@@ -20,14 +19,13 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
   return <section className="study-directory" id="directory" tabIndex={-1}>
     <div className="directory-heading">
       <div><h2>{mizan ? "Research questions" : "Accounts and collections"}</h2>
-        <p>{mizan ? "Read the named positions, inspect each witness and examine objections. Read the AI assessment for each published question. A level scale means no position has been ranked."
+        <p>{mizan ? "Read the named positions, inspect each witness and examine objections. Read the AI assessment for each published question. Open a scale to see how the evidence bears on that claim."
           : "Explore the editions, locators and sources behind each account. AI assessments are labelled separately from working notes."}</p>
         <div className="study-links">
           {mizan ? <Link href="/methodology/">How the scale works</Link> : <a href="#archive">Browse all source records</a>}
           <Link href="/search/">Search the collection</Link>
         </div>
       </div>
-      {mizan && <Scale state={scaleState("pending","pending_review")}/>}
     </div>
     <div className="search-options directory-search">
       <label>Find a study by topic or verse<input type="search" value={query} placeholder="Fadak, Saqifah, 2:255…" onChange={e=>setQuery(e.target.value)}/></label>
@@ -52,7 +50,7 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
           <div className="assessment-head">
             <div><strong>{study.guide?.dossier?.proposition ?? study.scope}</strong>
             {study.edition && <p>{study.edition.answer}</p>}<p>What would clarify it? {study.guide?.dossier?.test ?? study.edition?.test}</p></div>
-            <Scale state={scaleState("pending","pending_review")}/>
+            <ReadingScale study={study}/>
           </div>
           <a href={"#"+study.id+(study.guide?"-positions":"-sources")}>Compare sources</a>
         </details>}

@@ -1,8 +1,7 @@
 "use client";
 
 import { StudyDirectory, HeritageAccount, DraftVersion } from "./study-directory";
-import { scaleState } from "../lib/mizan";
-import { Scale, Dossier } from "./dossier";
+import { ReadingScale, Dossier } from "./dossier";
 import { Archive, Routes, pairHash, SourcePair } from "./archive";
 import { StudyPassages } from "./quran-reader";
 import { ReadingGuide, PassageLinks } from "./study-guide";
@@ -129,8 +128,8 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
             {mizan ? <a href={"#"+study.id+"-matrix"}>View the scale</a> : <a href="#archive">Browse the full archive</a>}
           </div>
           {!study.guide && mizan && <section id={study.id+"-matrix"} tabIndex={-1} className="assessment-head">
-            <div><h3>Claim examined</h3><p>{study.scope}</p><p>The scale stays level because this analysis assigns no directional rating.</p></div>
-            <Scale state={scaleState("pending","pending_review")}/>
+            <div><h3>Claim examined</h3><p>{study.scope}</p><p>Left pan lower · supports the claim</p><p>Right pan lower · challenges the claim</p></div>
+            <ReadingScale study={study}/>
           </section>}
           {study.guide && mizan && <h3>{study.title}</h3>}
           {study.guide && <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>}

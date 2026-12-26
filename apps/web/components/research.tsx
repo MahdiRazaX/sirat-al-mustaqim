@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { VerseJump } from "./verse-jump";
-import { scaleLegend } from "../lib/mizan";
 import { ClassificationKey } from "./dossier";
 import { EnglishResults } from "./english-results";
 import { EvidenceResults } from "./evidence-results";
@@ -50,10 +49,13 @@ export function MethodologyPage() {
     <p>Each question compares particular texts from a Twelver Shia editorial perspective, with Sunni readings alongside them. The notes describe the arguments of the named sources. Published AI analyses are distinct from the working notes. Human review is optional.</p>
     <section id="scale-guide" tabIndex={-1}>
       <h3>How to read the scale</h3>
-      <p>The current AI editions evaluate the limits of each argument without assigning a directional rating. A lower pan would indicate the favoured position. A level beam has several possible meanings, so read the caption first.</p>
-      <dl className="scale-legend">{scaleLegend.map(item => <div key={item.label}>
-        <dt>{item.label}</dt><dd>{item.meaning}</dd>
-      </div>)}</dl>
+      <p>Each AI assessment weighs a single claim against its published answer, strongest objection and evidence test. A direct statement can support a reading even when independent confirmation is limited. A claim that the text proves something can fail if a necessary step is missing.</p>
+      <dl className="scale-legend">
+        <div><dt>Left lower · Leans in favour</dt><dd>The evidence supports the claim as worded.</dd></div>
+        <div><dt>Right lower · Leans against</dt><dd>The objection outweighs the argument as worded. A narrower claim may still hold.</dd></div>
+        <div><dt>Level · Unresolved</dt><dd>The available readings leave an important question open.</dd></div>
+        <div><dt>Level · No directional rating</dt><dd>The current edition awaits assessment. Revising the text retires its previous rating.</dd></div>
+      </dl>
       <p>The scale applies to one proposition. A shared citation can support different arguments. Neither the number of sources nor the angle of a beam gives a numerical score.</p>
       <p>AI comparison v1 publishes original analysis with source locators, an objection, a way to test the conclusion and a version record. The same AI drafts and critiques the analysis. Automated checks verify documentation structure. They cannot guarantee accuracy, neutrality or authenticity. A change to the underlying study hides its analysis until reassessed. Human endorsement follows a separate process.</p>
     </section>

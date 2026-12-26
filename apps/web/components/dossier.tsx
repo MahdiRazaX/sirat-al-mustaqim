@@ -5,7 +5,40 @@ import { topics } from "../lib/topics";
 import { comparisonRules, coverageRules, scaleState } from "../lib/mizan";
 import type { VerseStudy } from "../lib/verse-study";
 
-export function Scale({ state }: {state: ReturnType<typeof scaleState>}) {
+// AI readings of the published editions. A revision requires a fresh judgment.
+const readings: Record<string, [string, string, string]> = {
+  "ayat-al-kursi": ["9840416326c8412dbf8e8d15ee59e4d6e2f3a8f0938d5b5ca01555c0c8219368", "left", "The preservation language supports this possible reading even if the kursī also has a distinct referent."],
+  "divine-justice": ["b83b9282521e1d5a3b43c49b148ae87a0b3a746466526331ce3494b5002e1a71", "left", "Giving more than is owed does not deprive anyone of their due."],
+  "fadak": ["8551626dcc19b83272e789268436f5bb46f21ec87e4105d881f5ae5241b2abac", "level", "The kind of inheritance and the prior ownership of Fadak remain disputed."],
+  "ghadir-khumm": ["348888fc9241b1f6b615420c351e9ab340a886a98c66b4dad9f9aa906ab6445c", "left", "Al-Kāfī explicitly connects the verse and the proclamation. The cited Sunni accounts leave that connection unconfirmed."],
+  "imamate": ["a2c773ce37cfa47c8ee172885282380c4dd5f15eef16becc5f20ef6c77d07d38", "level", "The exclusion of wrongdoers does not specify how a past wrong affects eligibility."],
+  "infallibility": ["0bb54ccad07d83fbb764dff4e0165ccb47e957292f4cdd216bd8bbf752e93ec2", "level", "The scope of the speech protected in this passage remains disputed."],
+  "manzilah": ["96434765c8740fe2102cb666635ef63148322c7014e433535febc2f15a40d0c5", "right", "The comparison establishes trust. The exception concerns prophecy and gives no duration for the office."],
+  "mubahilah": ["a2a28ae57bd1591aeb8a419ec3e05a649f52c9dd482f7cad3d0ee7a44eb41b97", "left", "The composition of the group supports including ʿAlī. The shared report leaves individual roles implicit."],
+  "occultation": ["420867ec0476ced608fc03e5d36917cc27b8af26efdfb7cc8058550b90b0365e", "level", "A pattern of vindication alone cannot identify the intended later leader."],
+  "purification": ["251d878f044062b94206b2dd97f020f475405b5e1e851bafb347f1b4ed2d953d", "level", "The cloak reports support inclusion. The boundary of the group remains disputed."],
+  "saqifah": ["36a709f147487308a5cda50b32f3efcdb6338f8e41caf5f41005f7bcda611b34", "right", "The principle of consultation alone supplies no rule for who could authorize the initial pledge."],
+  "straight-path": ["1f2bb06febac95ced6cd86ce8e9530907ac673f3c3aeeaf7818e4e3870361956", "left", "A believer can seek continued guidance when facing new choices."],
+  "succession": ["38c11a0ebaad81401e7ea0e8524d0a744cd38dc1f19d4d8f7925c60454385920", "level", "The command to warn relatives leaves the wording of the reported appointment unresolved."],
+  "thaqalayn": ["c7fa54205524f2d835abf27aed1f0424f7c9497cc76d0605ebae457ea3da99a6", "level", "The obligation toward the Household depends on the wording of each version."],
+  "twelve-successors": ["c79ab9529feaf96180459f6ba7bf7d3cf3526d7f6c647ec4d284e981cf4a1a35", "level", "The number narrows the possibilities but leaves the rulers unnamed."],
+  "wilayah": ["f24034c31f5053930210ecacab3d9601755b8df320e111ee8eda325a8028c02a", "level", "An individual occasion can accompany a wider rule. Exclusive reference remains unresolved."],
+};
+
+export function ReadingScale({study}: {study: VerseStudy}) {
+  const reading = readings[study.id];
+  if (!study.edition || !reading || reading[0] !== study.edition.digest)
+    return <Scale state={scaleState("pending","pending_review")}/>;
+  const [,direction,reason] = reading;
+  const verdict = direction === "left" ? "Leans in favour" : direction === "right" ? "Leans against" : "Unresolved";
+  return <div className="reading-scale">
+    <Scale state={{direction,label:"AI assessment · "+verdict}}/>
+    <p>{reason}</p>
+    <Link href="/methodology/#scale-guide">How to read the scale</Link>
+  </div>;
+}
+
+export function Scale({ state }: {state: {label:string;direction:string}}) {
   const tilt = state.direction === "left" ? -6 : state.direction === "right" ? 6 : 0;
   return <figure className="balance">
     <svg viewBox="0 0 300 148" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round">
