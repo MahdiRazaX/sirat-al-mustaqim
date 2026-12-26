@@ -66,9 +66,16 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
       message?.scrollIntoView({block:"start"});
       return;
     }
-    if (hash === "directory" && studies) document.getElementById("directory")?.focus();
+    if (hash === "directory") {
+      document.getElementById("directory")?.focus({preventScroll:true});
+      document.getElementById("main-content")?.scrollIntoView({block:"start"});
+    }
     if (studies && hash.startsWith("heritage-")) document.getElementById(hash)?.focus();
-    if (archive && studies) document.getElementById("archive")?.focus();
+    if (archive && studies) {
+      const section = document.getElementById("archive");
+      section?.focus({preventScroll:true});
+      section?.scrollIntoView({block:"start"});
+    }
     if (study && hash && hash !== initialId) {
       const target = document.getElementById(hash) ?? document.getElementById(study.id);
       if (target instanceof HTMLDetailsElement) target.open = true;
@@ -83,7 +90,8 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
       <h1>{mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
     </header> : <>
       <nav className="study-links back-links" aria-label="Browse">
-        <Link href={mizan ? "/mizan/" : "/turath/"}>← {mizan ? "All debates" : "Sources by topic"}</Link>
+        {initialId ? <Link href="/mizan/">← All debates</Link>
+          : <a href="#directory">← {mizan ? "All debates" : "Sources by topic"}</a>}
         {!mizan && !archive && <a href="#archive">All source records</a>}
         {topic && <Link href={mizan ? "/turath/#"+topic.id+"-sources" : "/mizan/"+topic.id+"/"}>{mizan ? "Sources in Turath" : "Debate verdict"}</Link>}
       </nav>
@@ -95,7 +103,7 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
       : mismatch ? <div id="version-check" tabIndex={-1} className="notice" role="alert">
         <h2>Draft version unavailable</h2>
         <p>The link may be invalid, or this draft has changed or been withdrawn. The requested version cannot be verified.</p>
-        <Link href={mizan ? "/mizan/" : "/turath/"}>Browse current readings</Link>
+        {initialId ? <Link href="/mizan/">Browse current readings</Link> : <a href="#directory">Browse current readings</a>}
       </div>
       : directory ? <StudyDirectory studies={studies} mizan={mizan} heritage={heritage}/>
       : !mizan && hash.startsWith("heritage-") ? <HeritageAccount hash={hash} records={heritage}/>

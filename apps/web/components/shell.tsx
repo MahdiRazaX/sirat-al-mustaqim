@@ -10,9 +10,22 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
-  const links = navigation.map(([label, href]) => <Link key={href} href={href} aria-current={pathname.startsWith(href) ? "page" : undefined} onClick={() => setMenuOpen(false)}>{label}</Link>);
+  // Native fragments notify the archive and legacy debate reader on same-page navigation.
+  function indexLink(label:string, href:string) {
+    const section = pathname.replace(/\/$/,"");
+    const active = section === href || section.startsWith(href + "/");
+    if (section === href && (href === "/mizan" || href === "/turath"))
+      return <a key={href} href="#directory" aria-current="page" onClick={() => setMenuOpen(false)}>{label}</a>;
+    return <Link key={href} href={href} aria-current={active ? "page" : undefined} onClick={() => setMenuOpen(false)}>{label}</Link>;
+  }
+  const links = navigation.map(([label,href]) => indexLink(label,href));
   return <>
-    <a className="skip-link" href="#main-content">Skip to content</a>
+    <a className="skip-link" href="#main-content" onClick={event=>{
+      event.preventDefault();
+      const main = document.getElementById("main-content");
+      main?.focus({preventScroll:true});
+      main?.scrollIntoView({block:"start"});
+    }}>Skip to content</a>
     <header className="site-header" onBlur={e=>{
       if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setMenuOpen(false);
     }} onKeyDown={event=>{
@@ -26,6 +39,6 @@ export function Shell({ children }: { children: React.ReactNode }) {
       {menuOpen ? <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile primary">{links}<Link href="/methodology" onClick={() => setMenuOpen(false)}>Methodology</Link></nav> : null}
     </header>
     <main id="main-content" className="site-main" tabIndex={-1}>{children}</main>
-    <footer className="site-footer"><div className="page-container"><div className="footer-top"><div className="footer-brand"><Link href="/">Ṣirāṭ al-Mustaqīm</Link><p lang="ar" dir="rtl">الصراط المستقيم</p><p className="muted">Quran, debates and sources</p></div><div className="footer-links"><div><span className="eyebrow">The collection</span><Link href="/quran">Quran</Link><Link href="/mizan">Debates · Mizan</Link><Link href="/turath">Sources · Turath</Link></div><div><span className="eyebrow">About</span><Link href="/about">About the project</Link><Link href="/methodology">Methodology</Link><Link href="/licenses">Licenses & sources</Link></div></div></div><div className="footer-bottom"><span>Free public access · Twelver Shia perspective</span><span>Reading edition · 2026</span></div></div></footer>
+    <footer className="site-footer"><div className="page-container"><div className="footer-top"><div className="footer-brand"><Link href="/">Ṣirāṭ al-Mustaqīm</Link><p lang="ar" dir="rtl">الصراط المستقيم</p><p className="muted">Quran, debates and sources</p></div><div className="footer-links"><div><span className="eyebrow">The collection</span><Link href="/quran">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}</div><div><span className="eyebrow">About</span><Link href="/about">About the project</Link><Link href="/methodology">Methodology</Link><Link href="/licenses">Licenses & sources</Link></div></div></div><div className="footer-bottom"><span>Free public access · Twelver Shia perspective</span><span>Reading edition · 2026</span></div></div></footer>
   </>;
 }

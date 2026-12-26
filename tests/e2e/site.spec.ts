@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import catalogue from '../../research/editions/catalogue.json';
 import { mkdir, writeFile } from 'node:fs/promises';
 
 test('public reading routes hydrate without errors and meet automated accessibility checks', async ({ page }) => {
@@ -34,6 +35,32 @@ test('the reader has no login, contribution or AI paths', async ({ page }) => {
   await page.goto('/search/?q=ghadir');
   await expect(page.locator('.topic-list li')).toHaveCount(1);
   await expect(page.locator('.ai-abstention')).toHaveCount(0);
+});
+
+test("return from the archive, source comparison and legacy debate without losing navigation", async ({page})=>{
+  await page.setViewportSize({width:375,height:780});
+  const studies = catalogue.map(row=>{
+    const [surah,ayah] = row.verse.split(":").map(Number);
+    return {id:row.id,surah,ayah,review:"pending",title:row.question,scope:row.claim,method:row.method,
+      references:row.citations.map(r=>({...r,question:r.work}))};
+  });
+  await page.route("**/api/research/source-preview/**",route=>route.fulfill({
+    json:{status:"staged",studies,editions:catalogue,heritage:[]}
+  }));
+  await page.goto("/turath/#archive");
+  await page.locator(".archive").getByText("Compare sources",{exact:true}).first().click();
+  await expect(page.locator("#pair-heading")).toBeVisible();
+  await page.locator(".back-links").getByText("All source records").click();
+  await expect(page.locator(".archive h2")).toBeVisible();
+  await page.locator(".back-links a").first().click();
+  await expect(page.locator(".study-directory li")).toHaveCount(16);
+  await page.locator(".study-directory li h3 a").first().click();
+  await expect(page.locator(".verse-study")).toBeVisible();
+  await page.locator(".desktop-nav").getByText("Sources").click();
+  await expect(page.locator(".reader-title h1")).toContainText("Sources");
+  await page.goto("/mizan/#straight-path");
+  await page.locator(".back-links a").first().click();
+  await expect(page.locator(".reader-title h1")).toContainText("Debates");
 });
 
 test("mobile chapter directory filters Arabic, transliterations, numbers and references", async ({page}) => {
