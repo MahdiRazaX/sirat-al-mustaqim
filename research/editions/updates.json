@@ -155,7 +155,7 @@
   {
     "id": "fadak",
     "base": "8551626dcc19b83272e789268436f5bb46f21ec87e4105d881f5ae5241b2abac",
-    "issued": "2026-12-26T07:54:15Z",
+    "issued": "2026-12-26T17:55:31Z",
     "sources": [
       "kathir-fadak",
       "nur-fadak",
@@ -163,9 +163,9 @@
       "muslim-1759a"
     ],
     "analysis": {
-      "answer": "On inheritance, continued administration wins provisionally. Bukhārī 4240 and Muslim 1759a trace the claim and the specific charitable rule through ʿĀʾishah. They count as overlapping testimony. Even if Nūr al-Qurʾān on 27:16 is right about wealth against Ibn Kathīr, the general example does not explain away the reported rule for this estate. A completed lifetime gift would remove the property from this question.",
-      "challenge": "The refusal and Fāṭimah’s estrangement are part of the same account in Bukhārī 4240. The reported exception came from the official applying it. A dispute over its scope remains possible even if the rule itself is accepted.",
-      "test": "Independently dated records showing whether the land had been transferred before death, or evidence limiting the charitable rule to another property, could reverse the outcome. A proven gift would remove Fadak from the estate.",
+      "answer": "First ask who owned Fadak when the Prophet died. Bukhārī 4240 and Muslim 1759a describe an inheritance request covering several properties. They attest how Abū Bakr applied the charitable rule. A request concerning the estate does not settle whether one parcel had already been given away. If Fadak remained in the estate, continued administration has the better case under that specific rule.",
+      "challenge": "Nūr al-Qurʾān on 27:16 includes material inheritance. Ibn Kathīr limits it to kingship and prophethood, partly by invoking the very rule under dispute. Counting his interpretation as independent confirmation would be circular. Both accounts of the refusal go back to ʿĀʾishah, and Bukhārī 4240 records Fāṭimah’s continuing objection. The administrator’s application of the rule is itself contested.",
+      "test": "A dated transfer or an independent account identifying who controlled Fadak and in what capacity before the Prophet’s death could take it out of the estate. If it belonged to the estate, evidence restricting the charitable rule to other property could instead favour distribution.",
       "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
     }
   },

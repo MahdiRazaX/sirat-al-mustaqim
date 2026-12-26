@@ -51,6 +51,15 @@ export function MethodologyPage() {
         <li><strong>Cumulative evidence.</strong> Compare the relevant verses, variants and reports together. Give more weight to direct, independently supported statements. Trace common transmitters before treating two reports as corroboration. A related debate links to its evidence. Its verdict supplies no additional vote.</li>
         <li><strong>Consistency.</strong> Reverse the names and apply the same test. For instance, an intention to write about one candidate and public praise of another each require more evidence to establish a binding appointment. Check each explanation against the strongest contrary facts.</li>
       </ol>
+      <h3 id="confidence">Confidence in each finding</h3>
+      <p>All 50 studies use five questions. What does the Quran say in context? How secure is the relevant report? Do the accounts have independent support? Does the sequence of events fit? How much has to be assumed for the conclusion to follow?</p>
+      <p>We apply those questions to both arguments. A grammatical point can stand without a hadith. A historical claim may depend on a single vulnerable report. The decisive evidence varies by question, so we give reasons without adding up points.</p>
+      <ul>
+        <li><strong>High.</strong> The narrow finding still holds if a contested report or inference is set aside.</li>
+        <li><strong>Moderate.</strong> The balance favours one reading, but a plausible rival depends on how we interpret key wording or its setting.</li>
+        <li><strong>Limited.</strong> A disputed premise, uncertain transmission or unresolved question of scope could change the result.</li>
+      </ul>
+      <p>Confidence belongs to the comparison as phrased. A school, person or collection receives no rating. In Fadak, for instance, the inheritance finding applies only if the land still belonged to the estate.</p>
       <h3>What a winner means</h3>
       <p>The labels identify arguments. A reading can draw support from both Sunni and Twelver Shia witnesses. When the two commentaries agree, we test a stated alternative without attributing it to either community. A close judgment remains open to revision. Each page gives the strongest objection and the evidence that could reverse it.</p>
       <p>We distinguish a critic’s assessment of a chain from the meaning of its text. A favourable grade, an omission from another collection and an ungraded report are different facts. None alone settles the historical question. This review uses selected editions and does not claim a complete survey of every chain.</p>

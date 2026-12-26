@@ -1,7 +1,9 @@
 import crossReadings from "./cross-readings.json";
+import assessments from "./assessments.json";
 import comparisons from "./comparisons.json";
 import type { VerseStudy } from "./verse-study";
 
+const assessmentsByStudy = new Map(assessments.map(row=>[row.id,row]));
 export type Comparison = typeof comparisons[number];
 export const originals = new Map(comparisons.map(c=>[c.id,c]));
 
@@ -35,9 +37,11 @@ export function debateFor(study: VerseStudy) {
   const edition = study.edition;
   if (!debate || !edition || edition.id !== study.id || edition.verse !== study.surah+":"+study.ayah ||
       edition.digest !== debate.digest) return null;
+  const assessment = assessmentsByStudy.get(study.id);
+  if (!assessment || assessment.digest !== edition.digest) return null;
   const records = study.references.filter(ref => debate.references.includes(ref.id) && ref.url && ref.locator);
   if (!debate.references.every(id => records.some(r => r.id === id))
       || !["Sunni", "Twelver Shia"].every(tradition => records.some(r => r.tradition === tradition))) return null;
-  return { ...debate, records, objection:debate.objection ?? edition.challenge,
+  return { ...debate, assessment, records, objection:debate.objection ?? edition.challenge,
     test:debate.test ?? edition.test, finding:edition.answer };
 }

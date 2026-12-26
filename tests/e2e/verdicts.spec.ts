@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import AxeBuilder from "@axe-core/playwright";
 import catalogue from "../../research/editions/catalogue.json";
 import updates from "../../research/editions/updates.json";
+import assessments from "../../apps/web/lib/assessments.json";
 import reviews from "../../apps/web/lib/comparisons.json";
 import { validUpdates } from "../../apps/web/lib/research-updates";
 
@@ -44,6 +45,8 @@ test("the 16 verdicts, two readings and three tests are accessible from the phon
     }
     await expect(page.locator(".outcome dd")).toHaveText([item.winner,item.loser]);
     await expect(page.locator(".verdict .position-note")).toHaveText(item.alignment);
+    await page.locator(".evidence-review summary").tap();
+    await expect(page.locator(".evidence-review dt")).toHaveCount(5);
     await expect(page.locator(".two-readings section")).toHaveCount(2);
     await expect(page.locator(".comparison-panel h3")).toHaveCount(3);
     await expect(page.locator(".proof-list li")).toHaveCount(item.refs.length+1);
@@ -64,5 +67,48 @@ test("a revised study loses the former verdict until reviewed",async({page})=>{
   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions:changed,heritage:[]}}));
   await page.goto("/mizan/thaqalayn/");
   await expect(page.getByText(/Verdict pending for this edition/)).toBeVisible();
-  await expect(page.locator(".outcome,.comparison-panel")).toHaveCount(0);
+  await expect(page.locator(".outcome,.comparison-panel,.evidence-review")).toHaveCount(0);
+});
+
+test("phone filters open a scoped finding and connect both traditions to people and dates",async({page})=>{
+  test.setTimeout(75000);
+  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+  await page.goto("/mizan/");
+  await expect(page.locator(".verdict-confidence")).toHaveCount(50);
+  await page.getByLabel("Verdict confidence").selectOption("Limited");
+  await expect(page.locator(".verdict-confidence")).toHaveCount(assessments.filter(a=>a.confidence==="Limited").length);
+  await page.locator('a[href="/mizan/fadak/#fadak-criteria"]').tap();
+  await expect(page.locator(".evidence-review dd").first()).toBeVisible();
+  await expect(page.locator(".prior-title")).toContainText("Unresolved");
+  const audit=async()=>{
+    await page.evaluate(()=>document.fonts.ready);
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+    const a=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
+    expect(a.violations).toEqual([]);
+  };
+  await audit();
+  await page.locator(".prior-title a").first().tap();
+  await expect(page).toHaveURL(/turath\/history\/#fadak/);
+  await expect(page.locator(".historical-account")).toHaveCount(5);
+  await expect(page.locator(".history-readings section")).toHaveCount(10);
+  await expect(page.locator("#fadak .history-variants a")).toHaveCount(2);
+  await audit();
+  await page.locator('#fadak a[href="/people/fatima/"]').tap();
+  await expect(page.locator("h1")).toContainText("Fāṭimah");
+  await page.getByText("632 · The dispute over Fadak").tap();
+  await expect(page).toHaveURL(/timeline\/#event-fadak/);
+  await expect(page.locator(".timeline article")).toHaveCount(12);
+  await audit();
+});
+
+test("all related verse findings open individually at phone width",async({page})=>{
+  test.setTimeout(120000);
+  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+  for(const item of assessments.filter(a=>a.id.startsWith("context-"))){
+    await page.goto("/mizan/"+item.id+"/#"+item.id+"-criteria");
+    await expect(page.locator(".evidence-review summary")).toContainText(item.confidence);
+    await expect(page.locator(".evidence-review dd").last()).toBeVisible();
+    await expect(page.locator(".tafsir > div")).toHaveCount(2);
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth),item.id).toBeLessThanOrEqual(1);
+  }
 });

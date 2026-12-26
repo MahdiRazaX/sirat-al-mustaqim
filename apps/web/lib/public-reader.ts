@@ -48,8 +48,8 @@ export function publicLocate(hash:string){
 export async function publicResearch(){
   let current=editions;
   try{
-    // Keep the new reader's revalidation cache separate from the preceding four-revision release.
-    const response=await fetch("https://raw.githubusercontent.com/MahdiRazaX/sirat-al-mustaqim/main/research/editions/updates.json?reader=cumulative-v1",
+    // Use a fresh cache when the matching comparison and the Fadak edition ship together.
+    const response=await fetch("https://raw.githubusercontent.com/MahdiRazaX/sirat-al-mustaqim/main/research/editions/updates.json?reader=evidence-v2",
       {next:{revalidate:900},signal:AbortSignal.timeout(3000),redirect:"error"});
     if(response.ok){
       const changes=validUpdates(await response.json(),editions);

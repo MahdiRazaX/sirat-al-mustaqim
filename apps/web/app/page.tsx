@@ -31,7 +31,7 @@ export default function Home() {
       <div className="quick-find"><VerseJump id="home-search" label="Find a surah, verse or topic" topics/>
         <div><Link href="/quran/1/">Al-Fātiḥah</Link><Link href="/quran/?ref=2:255">Ayat al-Kursi</Link><Link href="/mizan/ghadir-khumm/">Ghadir Khumm</Link></div>
       </div>
-      <nav className="study-links" aria-label="More from Turath"><Link href="/turath/hadith/">Search hadith</Link><Link href="/timeline/">Timeline and biographies</Link></nav>
+      <nav className="study-links" aria-label="More from Turath"><Link href="/turath/hadith/">Search hadith</Link><Link href="/turath/history/">Five historical comparisons</Link><Link href="/timeline/">Timeline and biographies</Link></nav>
       <section aria-labelledby="studies-title" className="front-topics">
         <p className="section-kicker">Mizan</p><h2 id="studies-title">Debates by topic</h2>
         <p>See which argument wins, why it wins and what could change the verdict.</p>

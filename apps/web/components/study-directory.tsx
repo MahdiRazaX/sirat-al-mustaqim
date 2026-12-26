@@ -9,13 +9,14 @@ import { debateFor } from "../lib/debates";
 export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {originalsOnly?:boolean;studies:VerseStudy[];mizan:boolean;heritage:Heritage[]}) {
   const [query, setQuery] = useState("");
   const matches = (text:string) => evidenceKey(query).split(" ").every(word=>evidenceKey(text).includes(word));
+  const [confidence, setConfidence] = useState("");
   const [collection, setCollection] = useState("");
   const collections = Array.from(new Set([...studies.flatMap(s => s.guide?.dossier?.collections ?? []), ...heritage.map(h=>h.collection)])).sort();
   const records = mizan ? [] : heritage.filter(h=>(!collection || h.collection===collection) && matches([h.title,h.locator,h.collection].join(" ")));
   const available = topics.flatMap(topic => {
     const study = studies.find(s => s.id === topic.id && s.surah + ":" + s.ayah === topic.verse);
     const decision=study && debateFor(study);
-    return study && matches([topic.name,topic.verse,study.title,study.id,...topic.aliases,decision?.question,decision?.winner,decision?.loser,decision?.review?.alignment,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
+    return study && (!mizan || !confidence || decision?.assessment.confidence===confidence) && matches([topic.name,topic.verse,study.title,study.id,...topic.aliases,decision?.question,decision?.winner,decision?.loser,decision?.review?.alignment,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
   });
   return <section className="study-directory" id="directory" tabIndex={-1}>
     <div className="directory-heading">
@@ -31,6 +32,10 @@ export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {or
     </div>
     <div className="search-options directory-search">
       <label>Find a topic or verse<input type="search" value={query} placeholder="Fadak, Saqifah, 2:255…" onChange={e=>setQuery(e.target.value)}/></label>
+      {mizan && <label>Verdict confidence<select value={confidence} onChange={e=>setConfidence(e.target.value)}>
+        <option value="">All levels</option>
+        {["High","Moderate","Limited"].map(level=><option key={level}>{level}</option>)}
+      </select></label>}
       {query && <button type="button" className="text-link" onClick={()=>setQuery("")}>Clear search</button>}
     </div>
     {!mizan && collections.length>0 && <div className="collection-filters" role="group" aria-label="Filter accounts">
@@ -54,6 +59,7 @@ export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {or
           {verdict ? <div className="outcome-preview">
             <p><strong>Winner</strong> {verdict.winner}</p><p><strong>Loser</strong> {verdict.loser}</p>
           </div> : <p>{mizan ? "Verdict pending for this edition." : study.title}</p>}
+          {verdict && <p className="credit verdict-confidence">{verdict.assessment.confidence} confidence · <Link prefetch={false} href={href+"#"+study.id+"-criteria"}>Five criteria</Link></p>}
           {verdict && verdict.review && <p className="position-note">{verdict.review.alignment}</p>}
         </div>
         <div className="study-links">

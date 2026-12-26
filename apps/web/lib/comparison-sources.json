@@ -194,5 +194,40 @@
     "url": "https://thaqalayn.com/hadith/1/4/80/5",
     "tradition": "Twelver Shia",
     "edition": "Thaqalayn · Supplement"
+  },
+  "baladhuri-113-114": {
+    "work": "Al-Balādhurī · Futūḥ al-buldān",
+    "locator": "Vol. 1 · p. 35 · nos. 113–114 · named witnesses",
+    "url": "https://ablibrary.net/book_content/b/2660/75?lang=ar",
+    "tradition": "Early history",
+    "edition": "Al-Munajjid · Arabic · AB Library"
+  },
+  "baladhuri-116": {
+    "work": "Al-Balādhurī · Futūḥ al-buldān",
+    "locator": "Vol. 1 · p. 36 · no. 116 · ʿUmar II’s account",
+    "url": "https://ablibrary.net/book_content/b/2660/76?lang=ar",
+    "tradition": "Early history",
+    "edition": "Al-Munajjid · Arabic · AB Library"
+  },
+  "nahj-letter-45": {
+    "work": "Nahj al-balāghah",
+    "locator": "Letter 45 · To ʿUthmān ibn Ḥunayf · passage on Fadak",
+    "url": "https://al-islam.org/node/20873",
+    "tradition": "Twelver Shia",
+    "edition": "Al-Islam.org · English"
+  },
+  "kathir-fadak-gift": {
+    "work": "Ibn Kathīr",
+    "locator": "17:26 · report of al-Bazzār and dating objection",
+    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya26.html",
+    "tradition": "Sunni",
+    "edition": "King Saud University · Arabic"
+  },
+  "nur-fadak-gift": {
+    "work": "Nūr al-Qurʾān",
+    "locator": "17:26 · the right of relatives and Fadak",
+    "url": "https://thaqalayn.com/quran/17/26",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · English"
   }
 }

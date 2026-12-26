@@ -1,18 +1,32 @@
 import Link from "next/link";
-import {chronology,events,people} from "../../lib/history";
+import {events,people} from "../../lib/history";
 import {topics} from "../../lib/topics";
-export const metadata={title:"Early Islamic history · 622–680 CE",description:"From the migration to Medina through Karbala, explore ten moments, their sources and the lives connected to them.",alternates:{canonical:"/timeline/"}};
+import {eventCitations} from "../../lib/historical-accounts";
+import {HistoricalLinks} from "../../components/historical-links";
+
+export const metadata={
+  title:"Early Islamic history · 622–680 CE",
+  description:"Follow twelve events from the migration to Medina through Karbala and compare the people and sources connected to them.",
+  alternates:{canonical:"/timeline/"}
+};
+
 export default function Timeline(){
- return <div className="page-container library-page">
+ return <div className="page-container library-page timeline">
   <p className="section-kicker">Turath · 622–680 CE</p><h1>Early Islamic history</h1>
-  <p>Follow the people through ten events. Years follow the <a href={chronology}>Encyclopaedia Iranica chronology, part 1</a>. The linked debates explore related questions. They do not establish the dates.</p>
+  <p>Follow twelve events and the lives connected to them. The dates link to historical references. The related debates explore questions of meaning and authority.</p>
+  <Link className="history-entry" href="/turath/history/">Compare five events in Sunni and Twelver Shia sources →</Link>
+  <h2>Biographies</h2>
   <nav className="study-links" aria-label="Biographies">{people.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}</nav>
-  {events.map(([year,title,text,ids,study],i)=><article key={title} className="library-report" id={"event-"+i}>
-    <a className="eyebrow" href={chronology}>Iranica · {year} CE</a>
+  <p className="credit">One correction concerns 644. The general Iranica chronology names Hormozān as ʿUmar’s attacker. The two specialist biographies linked at <a href="#event-4">the 644 entry</a> distinguish the attacker from the man accused afterwards.</p>
+  {events.map(([year,title,text,ids,study,anchor,account])=><article key={anchor} className="library-report" id={anchor} tabIndex={-1}>
+    <p className="eyebrow">{year} CE</p>
     <h2>{title}</h2><p>{text}</p>
-    {study==="saqifah"&&<a href="https://sunnah.com/bukhari:7219">Ṣaḥīḥ al-Bukhārī · 7219</a>}
-    <nav className="study-links">{ids.map(id=><Link key={id} href={"/people/"+id+"/"}>{people.find(p=>p.id===id)?.short}</Link>)}
-    <Link href={"/mizan/"+study+"/"}>Debate · {topics.find(t=>t.id===study)?.name}</Link></nav>
+    {account && <Link className="history-entry" href={"/turath/history/#"+account}>Compare the accounts →</Link>}
+    <HistoricalLinks items={eventCitations(anchor,year)}/>
+    <nav className="study-links" aria-label={title+" · related pages"}>
+      {ids.map(id=><Link key={id} href={"/people/"+id+"/"}>{people.find(p=>p.id===id)?.short}</Link>)}
+      <Link href={"/mizan/"+study+"/"}>Debate · {topics.find(t=>t.id===study)?.name}</Link>
+    </nav>
   </article>)}
  </div>;
 }

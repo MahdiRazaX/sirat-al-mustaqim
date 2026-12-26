@@ -1,0 +1,502 @@
+[
+  {
+    "id": "straight-path",
+    "digest": "6dad50d21abadff5c7283276b95a126c0926057577a8d4c4dbdb47763cf2e7e1",
+    "confidence": "High",
+    "quran": "The speakers already worship in 1:5. In 1:6–7 they still need guidance on how to live.",
+    "reports": "Muslim 395a places the request in prayer. Maʿānī 1:22:3 gives a particular application. Neither requires a one-time act.",
+    "independence": "The prayer and 4:69 give separate textual reasons to expect more than one example of guidance.",
+    "history": "No disputed date or succession event is needed for a worshipper to renew this request.",
+    "logic": "Recognizing a guide can begin the journey. It cannot explain why those already worshipping still ask for direction."
+  },
+  {
+    "id": "ayat-al-kursi",
+    "digest": "339dc9b1e3fe4f1626b46c74b3af7c481b19249690881b181f26acd4ac035263",
+    "confidence": "High",
+    "quran": "In 2:255, knowledge, the extent of the kursī and effortless preservation form one argument about God’s power.",
+    "reports": "Ibn Kathīr distinguishes the footstool explanation attributed to Ibn ʿAbbās from a saying of the Prophet.",
+    "independence": "Al-Kāfī 8:1:143:1 and the Sunni account allow a created referent. Neither measures it independently.",
+    "history": "The passage supplies no human observation or date from which to reconstruct its dimensions.",
+    "logic": "The sovereignty reading explains the whole verse even if the kursī also has a physical referent."
+  },
+  {
+    "id": "wilayah",
+    "digest": "33ea91a1f34db9fa66ebafd462cb8f1684548ee607f0547632e2666fdb1d5843",
+    "confidence": "Moderate",
+    "quran": "The plural description in 5:55 leads into collective allegiance in 5:56. The bowing detail leaves room for a specific occasion.",
+    "reports": "Al-Ṭabarī preserves more than one reading. A report’s inclusion there does not authenticate the ring episode.",
+    "independence": "Al-Kāfī 1:4:64:4 joins the verse to the proclamation. That connection has to count only once.",
+    "history": "A gift during prayer could occasion a general instruction. The proclamation alone supplies no date for that gift.",
+    "logic": "A particular exemplar can fit a general description. Exclusive office requires a further restriction."
+  },
+  {
+    "id": "purification",
+    "digest": "5166cf85bd97560907bcef4ae328c32f17c0b0c833041f424743aafeef61163b",
+    "confidence": "Moderate",
+    "quran": "The wives are addressed on both sides of the shift in pronouns in 33:33. The shift allows more people to enter the address.",
+    "reports": "Muslim 2424 supports inclusion under the cloak. The additional reply to Umm Salamah needs its own assessment.",
+    "independence": "ʿĀʾishah and ʿUmar ibn Abī Salamah give distinct perspectives. The two routes in al-Kāfī converge at Abū Baṣīr.",
+    "history": "The household instructions and a particular gathering under the cloak can both be historical.",
+    "logic": "Selecting five for a prayer establishes their special standing. Exhaustive membership is a larger inference."
+  },
+  {
+    "id": "thaqalayn",
+    "digest": "5ec7ed015ab4653fc607779a7f5d93b46f7f6309e70614afc0a1c196921763e6",
+    "confidence": "Moderate",
+    "quran": "4:59 requires obedience and gives a way to resolve disputes. The verse leaves the identity of those in authority open.",
+    "reports": "Muslim 2408a clearly directs adherence to the Book. The stronger reading about guidance depends on additional wording in al-Tirmidhī.",
+    "independence": "The two Muslim versions meet at Zayd. Jābir in 3786 offers a different line, while 3788 partly overlaps Maʿānī.",
+    "history": "The reports place addresses at ʿArafah and Khumm. Wording from one cannot simply be inserted into the other.",
+    "logic": "Guidance explains why the family is paired with the Book. A binding office for every relative would require further evidence."
+  },
+  {
+    "id": "mubahilah",
+    "digest": "ca513e4e450fe26457a5f10202f1f49da66925608c61df6e99f0e37ccf0ac372",
+    "confidence": "Moderate",
+    "quran": "3:61 invites sons, women and selves. The category for ʿAlī follows by matching the participants to those groups.",
+    "reports": "Muslim 2404d and al-Tirmidhī 2999 report the summons. Neither explicitly assigns a grammatical role to each person.",
+    "independence": "Both reports trace the summons through Saʿd. The debate in ʿUyūn explains the wording from a later perspective.",
+    "history": "The invitation arose in a dispute over Jesus. It identified representatives for that challenge.",
+    "logic": "Including ʿAlī accounts for the full delegation. Representation in this act alone cannot establish equality in every respect."
+  },
+  {
+    "id": "ghadir-khumm",
+    "digest": "68b4f66557334f8d79f5933989fefd2de6b70a856223038cd209f0ce8303bfd3",
+    "confidence": "Moderate",
+    "quran": "5:67 insists on delivering the message. The person and content associated with this occasion depend on reports.",
+    "reports": "Darussalam grades al-Tirmidhī 3712 ḥasan and Ibn Mājah 116 weak. The latter carries limited weight for the link to authority.",
+    "independence": "The complaint account in Bukhārī 4350 gives separate context. It does not independently reproduce the Ghadir address.",
+    "history": "A response to grievances could prompt a lasting instruction. Dating the complaints cannot settle the duration of allegiance.",
+    "logic": "A continuing bond explains the language about every believer better than a temporary settlement. Its exact political force remains open."
+  },
+  {
+    "id": "manzilah",
+    "digest": "c8ab82e28a0e3d3b95fba88bde6a7eb8f808d30a5ad93716c61b040ce7fe06c1",
+    "confidence": "High",
+    "quran": "20:29 introduces Aaron as a helper. The comparison gains concrete force when a leader leaves someone in charge.",
+    "reports": "Bukhārī 4416 anchors the assignment at Tabuk. The extension after death in Maʿānī 1:30:1 is attributed to Jābir’s explanation.",
+    "independence": "The Tabuk versions return to Saʿd. Al-Tirmidhī 3712 independently addresses a standing relationship, a different claim.",
+    "history": "The Prophet’s departure and return give a clear duration for the immediate task. Death would begin a different situation.",
+    "logic": "The appointment explains the analogy on this occasion. Permanence cannot follow from the exception about prophecy alone."
+  },
+  {
+    "id": "saqifah",
+    "digest": "b49b393f956a06186ebf7de4623d8b252122b18bf09021e41e4c6b0466ba4772",
+    "confidence": "High",
+    "quran": "42:38 commends consultation. It gives no attendance list or constitutional procedure for Saqifah.",
+    "reports": "Bukhārī 6830 preserves ʿUmar’s retrospective account. His warning about repeating the process matters alongside his defence of it.",
+    "independence": "Anas in 7219 distinguishes the pledges. The account through ʿĀʾishah in 4240 separately preserves an objection.",
+    "history": "The meeting, the later public pledge and ʿAlī’s eventual assent belong to different moments.",
+    "logic": "The sequence explains both cooperation and exclusion. Later support cannot establish prior representation."
+  },
+  {
+    "id": "fadak",
+    "digest": "f91a7f1e96edfcde0af9333bf049e41a59bc6dc9ef57a313350c0d36358c3cfa",
+    "confidence": "Limited",
+    "quran": "4:7 protects the heirs’ shares. 27:16 describes Solomon inheriting. Neither verse identifies the legal owner of Fadak.",
+    "reports": "Al-Majlisī calls the chain of al-Kāfī 1:4:130:5 majhūl at 6/267. The inheritance accounts in the two Ṣaḥīḥs address a different claim.",
+    "independence": "Bukhārī 4240 and Muslim 1759a share ʿĀʾishah. Muslim 1757c supports the general rule in a different land dispute.",
+    "history": "A completed lifetime gift would precede any division. Reports of later administration cannot decide that earlier event.",
+    "logic": "The specific rule has an edge only if the land remained in the estate. Uncertain prior ownership sharply limits the result."
+  },
+  {
+    "id": "imamate",
+    "digest": "b6b74373e273cb464a26c0d4ce957f2e9d5a86a1872a32f84abb90aa675ca290",
+    "confidence": "Moderate",
+    "quran": "2:124 excludes wrongdoers from the covenant. It gives no explicit duration for the disqualification.",
+    "reports": "No report about a particular candidate determines the grammar of this promise to Abraham.",
+    "independence": "The readings of 25:70 agree that repentance matters. The parallel concerns moral change and does not independently confer office.",
+    "history": "Past conduct, repentance and the moment of appointment have to be distinguished.",
+    "logic": "A permanent bar needs a reason why a former description still applies after a genuine change. Fitness at appointment remains necessary."
+  },
+  {
+    "id": "succession",
+    "digest": "6f23005c18eab14392e089b4f2ef5fbe903a72335b3635afdd94465997a593c6",
+    "confidence": "Moderate",
+    "quran": "26:214 commands a warning to relatives. The extent of any appointment at the family meeting depends on its reported wording.",
+    "reports": "Darussalam grades Aḥmad 883 and 1371 weak. The stronger wording in al-Mufīd also needs a traceable route.",
+    "independence": "Al-Ṭabarī’s two versions share transmitters. Anas and ʿĀʾishah give different perspectives on the pledges that followed.",
+    "history": "The family gathering, Tabuk, Ghadir and Saqifah answer different questions about authority at different times.",
+    "logic": "A contested selection explains how power passed. That historical conclusion cannot by itself establish who had the better right."
+  },
+  {
+    "id": "twelve-successors",
+    "digest": "05f15fa3e5349de8f43d21c2f373b2510ac5095914ccd3e6eef32a31dfc91661",
+    "confidence": "Moderate",
+    "quran": "The twelve leaders in 5:12 belong to Israel’s covenant. The matching number alone cannot identify a later group.",
+    "reports": "Al-Majlisī grades al-Kāfī 1:4:126:1 ṣaḥīḥ at 6/203. That assessment applies to the more specific report in its own setting.",
+    "independence": "The Bukhārī and Muslim versions return to Jābir ibn Samurah. The al-Khiḍr account has a different speaker.",
+    "history": "The association with public strength in Muslim 1821d gives a historical test. The reports do not supply an agreed roster of rulers.",
+    "logic": "Leadership fits the public language. Identifying each person requires a link between the two accounts beyond the number."
+  },
+  {
+    "id": "divine-justice",
+    "digest": "2c9885453f138c751d1698866fdd2dd21dd81ef4ea1758912a41e3476b49425c",
+    "confidence": "High",
+    "quran": "4:40 both rules out the slightest wrong and allows a good deed to receive more than its equivalent.",
+    "reports": "Muslim 2577a and al-Kāfī 2:1:136:5 warn against injustice. No disputed grading is needed for the explicit contrast in 4:40.",
+    "independence": "The reports illustrate the duty from different settings. The verse itself supplies both sides of the argument.",
+    "history": "The conclusion applies to cases of deprivation and generosity without reconstructing a particular event.",
+    "logic": "A gift beyond what is due can coexist with justice as long as every claim of right is honoured."
+  },
+  {
+    "id": "infallibility",
+    "digest": "e37860db39205914a63f19fdd5bf6a74b8291ecb2f2e73fee78a05bb229c1c87",
+    "confidence": "Moderate",
+    "quran": "53:3–4 ties the message to revelation. The duty of explanation in 16:44 gives a reason to include religious instruction.",
+    "reports": "Abū Dāwūd 3646 supports recording speech. Muslim 2363 sets a practical limit in the case of farming advice.",
+    "independence": "The recording and pollination accounts concern different tasks. They test the boundary from different directions.",
+    "history": "The circumstances of religious teaching and a cultivator’s technical decision matter to the scope of each statement.",
+    "logic": "Reliable explanation makes revealed instruction usable. A guarantee covering every practical suggestion would exceed this evidence."
+  },
+  {
+    "id": "occultation",
+    "digest": "d627fa0c28a932edd1a794ace2125ea2d5fd4e85377c75e437c015f7fbf0a6df",
+    "confidence": "Limited",
+    "quran": "28:5 promises relief in the story of Pharaoh. The reversal in 24:55 makes a wider analogy possible.",
+    "reports": "Al-Majlisī flags chain uncertainty for al-Kāfī 1:4:80:1 and 5 at 4/33 and 4/39.",
+    "independence": "Abū Dāwūd 4284 supports descent from Fāṭimah. It gives no independent confirmation of the disappearance or its duration.",
+    "history": "Egypt supplies the initial setting. Applying the pattern to the Mahdi is a later interpretive step.",
+    "logic": "The analogy is defensible. Identifying one person across the lineage and absence accounts requires a stronger link."
+  },
+  {
+    "id": "context-1-5",
+    "digest": "35eb4cfbee439e0f2b27c5e132c127f88d7ec08c57fed6d192a2533cc01e0eec",
+    "confidence": "High",
+    "quran": "The exclusive address in 1:5 stands beside a command to cooperate in 5:2.",
+    "reports": "No disputed report about an individual guide is needed to establish ordinary cooperation.",
+    "independence": "5:2 supplies a practical counterexample to the claim that every kind of help is worship.",
+    "history": "The example concerns a living teacher. Appeals to someone absent raise a separate question.",
+    "logic": "Receiving instruction is compatible with reliance on God when the teacher has no independent divine power."
+  },
+  {
+    "id": "context-1-7",
+    "digest": "64c80c21adc56669332b7912993208f13049d31cf44c7949c30e33c3aee05ba4",
+    "confidence": "High",
+    "quran": "The prayer describes people by the favour they received. It gives no list of names.",
+    "reports": "Identifying an exemplar in a report would establish an instance. Exclusivity needs additional wording.",
+    "independence": "Both commentators draw on 4:69. Their agreement rests here on the same parallel.",
+    "history": "The examples in 4:69 include several kinds of people across time.",
+    "logic": "A description can distinguish paths without naming every person who follows one."
+  },
+  {
+    "id": "context-2-186",
+    "digest": "2c285a5f826ee16e2110f2cc918721cfdaffb22fadb1cb8824248866200d0018",
+    "confidence": "High",
+    "quran": "God’s response in 2:186 sits among instructions on fasting. In 16:44 the Messenger explains what was revealed.",
+    "reports": "The travel account in Ibn Kathīr illustrates divine hearing. Its grading cannot settle whether teachers are needed.",
+    "independence": "The fasting instructions and the explanatory duty in 16:44 supply different tests of the claim.",
+    "history": "The reported journey concerns the volume of prayer. It cannot rule out learning how to pray.",
+    "logic": "Direct access to God and learning a practice answer different needs."
+  },
+  {
+    "id": "context-20-109",
+    "digest": "0a0f88f555829e5b054110ed89cd5a50247e831a2f92aaaaaeeed8175431b03c",
+    "confidence": "High",
+    "quran": "Permission and approval restrict the benefit of intercession on the Day of Judgement.",
+    "reports": "Reports naming intercessors require separate verification. The condition stands even if a proposed name is disputed.",
+    "independence": "2:255 also requires permission. The approval language in 21:28 reinforces the limit.",
+    "history": "The verse looks to judgement. It gives no account of a particular present-day request.",
+    "logic": "Permission would lose its force if the person receiving it gained unlimited discretion."
+  },
+  {
+    "id": "context-42-11",
+    "digest": "a0dc5aca472a83c521d3a8f1bd5797a222574ce9115c18cbcafa2703c5ef5a70",
+    "confidence": "High",
+    "quran": "The verse denies likeness while affirming hearing and sight. A bodily mechanism is an extra premise.",
+    "reports": "The rival claims about physical location do not turn on a quoted description of an observed body.",
+    "independence": "112:4 reinforces uniqueness. The image in 2:255 supplies no independent coordinates.",
+    "history": "Human experiences of seeing and hearing cannot establish a history of how the Creator perceived something.",
+    "logic": "Affirming an attribute leaves its manner open. A spatial model needs its own evidence."
+  },
+  {
+    "id": "context-4-58",
+    "digest": "a151db3ca18101647245bbae93234984ce817bc5bf9c4cd180e1ad5369f1b04d",
+    "confidence": "High",
+    "quran": "The commands concern returning trusts and judging fairly. A procedure for choosing judges is absent.",
+    "reports": "The key-custody report in Ibn Kathīr illustrates restoration. The inference about duty survives uncertainty about the occasion.",
+    "independence": "Both commentaries use the same key episode. Repeating it adds no second witness.",
+    "history": "Restoring an existing trust presupposes an earlier entitlement. Selecting a new leader raises a different question.",
+    "logic": "A test of how someone exercises power cannot by itself identify who received it."
+  },
+  {
+    "id": "context-4-135",
+    "digest": "c53c5b87f2db3407d0dbe628e7d4390ca3f6288620c38bd541a07c6f533c8ba5",
+    "confidence": "High",
+    "quran": "The duty to testify extends expressly to cases against oneself, parents and relatives.",
+    "reports": "The force of the named examples does not depend on a report about a particular family.",
+    "independence": "5:8 tests the same fairness rule from the opposite direction, where the subject is an opponent.",
+    "history": "In a later dispute, kinship can create pressure on witnesses on either side. Each account still needs examination.",
+    "logic": "A family preference that settled credibility in advance would defeat the instruction to testify against close kin."
+  },
+  {
+    "id": "context-5-8",
+    "digest": "ef8daca7feb4638e4657637af012e4df655c453eedccdc64e43000181293d753",
+    "confidence": "High",
+    "quran": "The verse identifies enmity as a danger to fair judgement.",
+    "reports": "A report about a conflict could identify an example. It cannot remove the stated duty to be just.",
+    "independence": "4:135 tests partiality towards relatives. Together the passages cover both attraction and hostility.",
+    "history": "A grievance may explain why testimony is hostile. It cannot decide whether the testimony is true.",
+    "logic": "The warning makes sense precisely because the demands of fairness survive hostility."
+  },
+  {
+    "id": "context-2-177",
+    "digest": "85b8090ed16dffaf63a4a77511581bc7232b88202377681c607be846c265028a",
+    "confidence": "High",
+    "quran": "Prayer, almsgiving and fulfilment of promises form part of a wider account of righteousness.",
+    "reports": "No report about the donor in 5:55 is needed to test how widely these qualities apply in 2:177.",
+    "independence": "9:71 applies prayer and giving to a community of believing men and women.",
+    "history": "A particular act of charity and an enduring practice can share the same description.",
+    "logic": "The combination is compatible with multiple people. Whether bowing narrows 5:55 needs a separate argument."
+  },
+  {
+    "id": "context-19-6",
+    "digest": "65c83ae6cd5dc5928f447fc24942e0e47d9c86b995b795cc12612617dfe02cdf",
+    "confidence": "Moderate",
+    "quran": "The prayer concerns an heir to Zechariah and the house of Jacob. It leaves the precise object unstated.",
+    "reports": "Ibn Kathīr invokes a rule about prophetic estates. That rule needs assessment apart from the wording of this prayer.",
+    "independence": "27:16 also uses inheritance language. Its disputed meaning limits its value as an independent definition.",
+    "history": "Zechariah’s concern for those who come after him precedes the dispute about Fadak by a very long interval.",
+    "logic": "Concern for succession can involve religious responsibility. An exclusively financial reading requires another clue."
+  },
+  {
+    "id": "context-4-7",
+    "digest": "4439037ac1ef5b33df680b8a97ce5ea20a70e913cb59e96160b6d0e433b435a8",
+    "confidence": "High",
+    "quran": "Women and men have prescribed shares of what relatives leave. The phrase presupposes an estate.",
+    "reports": "The accounts of excluded heirs illustrate the injustice addressed. The explicit entitlement stands on the verse itself.",
+    "independence": "4:11–12 explain how to divide an estate. They offer no separate evidence of title to a parcel.",
+    "history": "A valid gift before death would change the holdings available for distribution afterwards.",
+    "logic": "Identifying heirs cannot settle which property belonged to the deceased."
+  },
+  {
+    "id": "context-33-6",
+    "digest": "7f3ebc52ecbfe3e99823975672a64dadd2d538c53011bbbb2f27d2e39f8f2114",
+    "confidence": "High",
+    "quran": "The wives’ maternal title appears alongside a distinction concerning blood ties.",
+    "reports": "A report establishing a household relationship would still have to specify the legal consequence in question.",
+    "independence": "33:53 independently addresses marriage to the wives. Ordinary kinship rules in 4:23 provide a comparison.",
+    "history": "The restriction after the Prophet’s death concerns marriage. Inheritance needs a separate basis.",
+    "logic": "A title may establish respect and a marriage restriction without transferring all the incidents of descent."
+  },
+  {
+    "id": "context-5-3",
+    "digest": "b772c1023ca1ddcb80ec437081ded35afc3cdefc874d8fbe35fb839f1335f25f",
+    "confidence": "High",
+    "quran": "The completion declaration refers to a day. It supplies neither a place name nor a list of participants.",
+    "reports": "Ibn Kathīr cites ʿUmar for ʿArafah. The Ghadir reading in Nūr al-Qurʾān requires its own dating evidence.",
+    "independence": "The command in 5:67 gives no independent date for the declaration in 5:3.",
+    "history": "ʿArafah and Ghadir are distinct moments on the pilgrimage journey. Connecting them requires a sequence of events.",
+    "logic": "A proposed event may explain why completion matters. That fit alone cannot date the words."
+  },
+  {
+    "id": "context-5-99",
+    "digest": "0682816327e96616998f61b7ff7181881a4a26a48a6bd4671a39c91eae7639f8",
+    "confidence": "High",
+    "quran": "The Messenger’s responsibility to convey the message stands beside a warning about what people conceal.",
+    "reports": "An account of a specific proclamation would need its own transmission evidence. The general duty can be read directly.",
+    "independence": "5:67 addresses delivery and 16:44 addresses explanation. Neither independently identifies the occasion here.",
+    "history": "A duty carried out over a lifetime can include a particular address on one journey.",
+    "logic": "A general command admits particular instances. It cannot establish or exclude a proposed instance by itself."
+  },
+  {
+    "id": "context-16-44",
+    "digest": "d7887955b9350309f5a51e65f6146b18a89e856d71f99ad092b5588cd3c13fe8",
+    "confidence": "High",
+    "quran": "The passage distinguishes receiving revelation from making it clear to others.",
+    "reports": "A report claiming a specific explanation needs authentication. The explanatory role itself appears in the verse.",
+    "independence": "16:64 adds the task of clarifying disagreements. That task tests what bare repetition can accomplish.",
+    "history": "A community may hear the same words and still disagree about their application.",
+    "logic": "Resolving an ambiguity can require instruction beyond recitation. The scope of any particular ruling remains open."
+  },
+  {
+    "id": "context-2-30",
+    "digest": "481daca25474a99b296de3c7370031c01466bf644c19c5a604b8815276efb43f",
+    "confidence": "High",
+    "quran": "The announcement to the angels introduces an earthly role in the account of Adam.",
+    "reports": "A later report about the appointment of a leader would need its own grounds for applying this passage.",
+    "independence": "6:165 speaks of successors in the plural. 38:26 addresses David individually.",
+    "history": "Adam, generations of people and David belong to different settings with different responsibilities.",
+    "logic": "A shared term cannot establish that every office has the same method of appointment."
+  },
+  {
+    "id": "context-21-73",
+    "digest": "dc7b614b2cb1d1328b2cf1c56ee523173a9a432124f38cf53c2141f2a2f86c54",
+    "confidence": "High",
+    "quran": "The leaders guide by divine command, with good works, prayer and giving specified alongside guidance.",
+    "reports": "A report about a ruler’s military success could establish control without establishing this kind of guidance.",
+    "independence": "32:24 links leadership to perseverance and conviction. Those criteria give a second way to test a political reading.",
+    "history": "The preceding verse names Isaac and Jacob. The focus is on prophetic exemplars.",
+    "logic": "Reducing guidance to political control leaves the stated acts of worship and example unexplained."
+  },
+  {
+    "id": "context-32-24",
+    "digest": "9c8e39bc6002e3654719a831614f1373be5ed673ffc0867dce00d79ea7b391c8",
+    "confidence": "High",
+    "quran": "God appoints leaders from among a group. The passage also describes their patience and conviction.",
+    "reports": "No report naming a later claimant is needed to separate these two statements.",
+    "independence": "21:73 likewise distinguishes the act of appointing from the work of those who guide.",
+    "history": "The setting concerns the Children of Israel. Extending the criteria to another community takes a further step.",
+    "logic": "Possessing a necessary qualification does not show that every qualified person received the office."
+  },
+  {
+    "id": "context-53-4",
+    "digest": "855ba1a0742860ea11f0e3d692cded64b3ba96180ab49ee104498fcd47d28066",
+    "confidence": "High",
+    "quran": "The pronoun follows the denial of speaking from desire. Its scope depends on what the preceding speech concerns.",
+    "reports": "Ibn Kathīr’s writing report can support a wider application if accepted. Its weight comes from outside the pronoun.",
+    "independence": "53:2–5 is one connected argument. The explanatory duty in 16:44 adds a different kind of evidence.",
+    "history": "The passage defends the reliability of the message. Applying it to an everyday remark requires that remark’s setting.",
+    "logic": "A short pronoun cannot on its own establish an unlimited class of utterances."
+  },
+  {
+    "id": "context-69-44",
+    "digest": "e1fab641c10aa6ca4b2c586eaf1dbc64b2d2f4afcb6eff4a2155a7cb3a8fb88b",
+    "confidence": "High",
+    "quran": "The conditional clause in 69:44 leads to threatened consequences in 69:45–47.",
+    "reports": "An allegation of fabrication would need evidence of an act. No such event follows from the conditional construction.",
+    "independence": "Both commentaries read the same warning. They supply no independent testimony that the condition occurred.",
+    "history": "The passage provides no date, audience or invented saying to identify a historical incident.",
+    "logic": "Describing what would happen if a claim were true leaves the claim unasserted."
+  },
+  {
+    "id": "context-20-30",
+    "digest": "f97f58c71faad7ed3e6177c3b72d2a9f5650f97a5a7dcc154fe6e576fc201a75",
+    "confidence": "High",
+    "quran": "Moses names his brother Aaron after asking for a helper from his family.",
+    "reports": "The Manzilah reports require a separate reading to determine which feature of the brothers’ relationship is invoked.",
+    "independence": "19:53 confirms Aaron’s prophetic status. The exception in the later analogy limits what can transfer.",
+    "history": "A request about Moses’ brother and the assignment at Tabuk involve different family relationships.",
+    "logic": "Service can be the common feature of an analogy without making every relation identical."
+  },
+  {
+    "id": "context-20-32",
+    "digest": "992e5e81da89d8358a06e7c26a58fb2fec7f7b751b2429af1ef1189378c92975",
+    "confidence": "High",
+    "quran": "Moses asks to share the task. The next verses describe joint remembrance of God.",
+    "reports": "A later succession report would have to supply timing beyond this request to share work.",
+    "independence": "20:42 sends both brothers on the mission. That instruction independently tests when participation could occur.",
+    "history": "The brothers can carry out the request while both are present and active.",
+    "logic": "A shared task during life supplies no automatic rule for who takes charge after a death."
+  },
+  {
+    "id": "context-7-142",
+    "digest": "a7b44678ae6bf6e91a0fb30f5b32de73f5d658f909df5b2074a84253c7269556",
+    "confidence": "High",
+    "quran": "Moses entrusts his people to Aaron during an appointed absence and gives directions for their welfare.",
+    "reports": "The scope of the later Tabuk analogy cannot determine how long the original charge lasted.",
+    "independence": "20:90 and 20:94 describe Aaron responding to the crisis. 7:150 records Moses’ return.",
+    "history": "The charge, the people’s conduct and the return give the delegation a clear historical sequence.",
+    "logic": "An actual temporary responsibility is sufficient to explain the command. A permanent office requires further grounds."
+  },
+  {
+    "id": "context-3-59",
+    "digest": "7ce90ccc03c638df0af9f052a1e4462aa6ff6d69b3e35ce94c386a71ce64c4bb",
+    "confidence": "High",
+    "quran": "The comparison of Jesus with Adam focuses on creation by divine command.",
+    "reports": "Reports about the disputants illuminate the question. The verse itself names the point of comparison.",
+    "independence": "3:47 separately raises the question of conception. It helps identify the issue tested by the analogy.",
+    "history": "Adam and Jesus have different birth histories. The comparison can function despite that difference.",
+    "logic": "One relevant similarity can answer the challenge without implying identity in every respect."
+  },
+  {
+    "id": "context-3-64",
+    "digest": "883928c4f8dec81008049d3f7f27dce6d453d968126bf01627336a5ec7fae5b3",
+    "confidence": "High",
+    "quran": "The invitation identifies common terms and anticipates the possibility of refusal.",
+    "reports": "The identity of the first recipients would add context. The invitation’s terms are explicit without a report.",
+    "independence": "3:59 and 3:61 preserve a disagreement and a challenge alongside the invitation.",
+    "history": "A proposal to meet on common ground can follow a dispute without resolving all its issues.",
+    "logic": "A specific offer of agreement leaves positions outside the offer open."
+  },
+  {
+    "id": "context-33-32",
+    "digest": "429227348a943240101259768a2e305feed5ebe24944dda20f6dbc174130bdd1",
+    "confidence": "Moderate",
+    "quran": "The verse directly addresses the wives. The instructions continue into the next verse.",
+    "reports": "The cloak reports matter to the membership question in 33:33. They do not erase the opening address.",
+    "independence": "33:34 resumes the address to the wives. These are two ends of one passage, with a shift between them.",
+    "history": "An instruction to the wives can frame a distinct gathering involving other relatives.",
+    "logic": "Continuity is a reasonable starting point. The changed pronouns still require an explanation."
+  },
+  {
+    "id": "context-33-34",
+    "digest": "410cab0b89185c66da407121b3af862288d3abcabd84cbbe9667218191f0585d",
+    "confidence": "Moderate",
+    "quran": "The instruction to remember what is recited in the homes returns to the wives.",
+    "reports": "The cloak accounts may identify a special group. Their scope has to be tested apart from the return to feminine forms.",
+    "independence": "33:32 and 33:34 support a continuous context. Agreement on the framing does not create a second witness to the gathering.",
+    "history": "The setting of instruction in the homes can coexist with a particular prayer for the family.",
+    "logic": "The return increases the case for inclusion but cannot settle whether the intervening clause widens the audience."
+  },
+  {
+    "id": "context-28-4",
+    "digest": "07adfd57a411241cbf292891ba09f53e9c678e63465367ab9f5af8547f09eae0",
+    "confidence": "High",
+    "quran": "Pharaoh divides the population and targets one group. The reversal in 28:5 follows directly.",
+    "reports": "Later reports of an oppressed community can support an analogy without replacing this immediate referent.",
+    "independence": "28:3 names Moses and Pharaoh. 28:6 brings Pharaoh back into the promised reversal.",
+    "history": "Both sides of the promise locate the first application in the story of Egypt.",
+    "logic": "A future application still needs a starting example. The preceding scene supplies it."
+  },
+  {
+    "id": "context-24-55",
+    "digest": "afef3e41a8a8d1af1aaeb32272a7b42972750ec523293defd8043f1580a73bc6",
+    "confidence": "High",
+    "quran": "Faith, conduct and a movement from fear to security define the promise. A calendar date is absent.",
+    "reports": "Accounts of fulfilment can illustrate a candidate period. Their dates come from those accounts.",
+    "independence": "28:5 offers another reversal of oppression. It supplies no independent timetable for 24:55.",
+    "history": "Insecurity after migration helps explain the promise. Its historical relevance need not exhaust later applications.",
+    "logic": "Conditions for fulfilment identify what to look for without determining when it must happen."
+  },
+  {
+    "id": "context-3-159",
+    "digest": "db2a60d6c25152bcf0790ac5fbd83555aae1e7d3762cfa46f32db9494d001164",
+    "confidence": "High",
+    "quran": "The instruction to consult precedes a separate direction about resolve and trust in God.",
+    "reports": "Accounts of how the Prophet consulted illustrate the practice. A binding vote rule needs more specific evidence.",
+    "independence": "42:38 commends consultation but adds no vote threshold or way to resolve a tie.",
+    "history": "The discussion after Uḥud concerns renewed participation after failure. Later succession presents different stakes.",
+    "logic": "Hearing advice and reaching a decision can both be duties without fixing a particular voting procedure."
+  },
+  {
+    "id": "context-26-215",
+    "digest": "d14535cc31cb1d72ac4655a5460c758516aa1f291db441e17c1d51d2d8503704",
+    "confidence": "High",
+    "quran": "The warning to relatives in 26:214 is followed by a direction concerning believers who follow the Messenger.",
+    "reports": "The Ṣafā and family gathering accounts differ in setting and wording. Titles in one require support on their own route.",
+    "independence": "Two summonses can illustrate the duty to warn. They do not independently attest the same appointment formula.",
+    "history": "The identity of those first addressed and their subsequent response are separate historical questions.",
+    "logic": "Being warned as a relative cannot alone establish authority over those who respond."
+  },
+  {
+    "id": "context-4-83",
+    "digest": "ce08ee4d50b6868c8ba81092102dfa8ad27f67e88a075ee7eb8fc9b06827a38e",
+    "confidence": "High",
+    "quran": "The verse specifies reports of safety or danger and the ability to draw conclusions from them.",
+    "reports": "The examples of circulating news in Ibn Kathīr illustrate the risk. The specified task is visible in the text.",
+    "independence": "49:6 adds a separate requirement to verify news. 4:59 raises the wider question of obedience.",
+    "history": "Crises require timely evaluation. Competence in that setting needs separate evidence before extension to other tasks.",
+    "logic": "A mandate to assess sensitive information establishes a real function with identifiable limits."
+  },
+  {
+    "id": "context-5-13",
+    "digest": "23db0080eb07a1a634834a4e12c1f66f6271ce0a071d1e62bcb52e99c336927d",
+    "confidence": "High",
+    "quran": "The breach follows the covenant and appointment of representatives described in 5:12.",
+    "reports": "Reports concerning twelve later leaders cannot settle whether this earlier community kept its commitments.",
+    "independence": "5:14 describes another failure to remember a commitment. It tests reliance on formal agreements alone.",
+    "history": "The covenant precedes the breach. The later conduct is the test of fidelity.",
+    "logic": "Representatives can be appointed and a community can still break its covenant. The number offers no guarantee."
+  },
+  {
+    "id": "context-5-56",
+    "digest": "5c13bfdd656efaa6cf76a941ad386f8bcea774480996bf948ff018f8f4d54579",
+    "confidence": "Moderate",
+    "quran": "The promise concerns the group aligned with God, the Messenger and believers. The naming question arises in 5:55.",
+    "reports": "The ring account may support a particular identification. This promise cannot independently authenticate that account.",
+    "independence": "5:55–56 form one sequence. 9:71 offers a separate example of mutual allegiance among believers.",
+    "history": "Later victory cannot by itself identify the intended officeholder at the time of the address.",
+    "logic": "An outcome for a group can follow allegiance to a leader without identifying that leader by name."
+  }
+]

@@ -79,3 +79,29 @@ test("each revised assessment binds both direct tafsirs and valid Quran parallel
     assert.throws(()=>validUpdates([{...update,sources:d.refs.slice(2)}],catalogue));
   }
 });
+
+import {accounts,eventCitations,biographyCitations} from "../../apps/web/lib/historical-accounts";
+
+test("event links retain their anchors and lead to both traditions",()=>{
+  assert.equal(events.length,12);
+  assert.deepEqual(events.map(e=>e[0]),events.map(e=>e[0]).sort());
+  assert.equal(new Set(events.map(e=>e[5])).size,events.length);
+  assert.equal(events.find(e=>e[5]==="event-6")?.[6],"siffin");
+  assert.deepEqual(events.flatMap(e=>e[6]?[e[6]]:[]),["saqifah","fadak","jamal","siffin","karbala"]);
+  for(const [year,,,,,anchor,id] of events){
+    assert.ok(eventCitations(anchor,year).length);
+    if(!id)continue;
+    const a=accounts[id];
+    assert.ok(a.sunni && a.shia && a.finding && a.test);
+    assert.ok(a.sunniLinks.length && a.shiaLinks.length);
+    for (const item of [...a.sunniLinks,...a.shiaLinks,...a.variantLinks??[]]){
+      assert.equal(new URL(item.url).protocol,"https:");
+      assert.ok(item.label.length>12);
+    }
+  }
+  for(const refs of [eventCitations("event-4","644"),biographyCitations("umar","644"),biographyCitations("uthman","644")]){
+    assert.ok(refs.some(r=>r.url.includes("abu-loloa")));
+    assert.ok(refs.some(r=>r.url.includes("/hormozan/")));
+    assert.ok(!refs.some(r=>r.url.includes("/chronology-")));
+  }
+});

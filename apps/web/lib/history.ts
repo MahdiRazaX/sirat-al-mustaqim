@@ -8,16 +8,24 @@ export const people=[
   {id:"hasan",name:"Imam al-Ḥasan ibn ʿAlī (peace be upon him)",short:"al-Ḥasan",bio:"The elder son of ʿAlī, al-Ḥasan appears in the account of the Prophet’s household. In 661 he relinquished his claim to rule in favour of Muʿāwiyah. The distinction between political rule and religious rank matters when reading these accounts together.",years:"661",topics:["purification","mubahilah"],muslim:"2424"},
   {id:"husayn",name:"Imam al-Ḥusayn ibn ʿAlī (peace be upon him)",short:"al-Ḥusayn",bio:"Al-Ḥusayn, son of ʿAlī, appears with al-Ḥasan in the account of the cloak. He was killed at Karbala in 680. The family report and the historical account address different questions about membership and succession.",years:"680",topics:["purification","mubahilah"],muslim:"2424"},
   {id:"muawiyah",name:"Muʿāwiyah ibn Abī Sufyān",short:"Muʿāwiyah",bio:"Muʿāwiyah opposed ʿAlī at Ṣiffīn. He assumed the caliphate in 661 and ruled until 680. The settlement with al-Ḥasan marks a change from the earlier military confrontation.",years:"657, 661, 680",topics:["imamate","succession"]},
+  {id:"fatima",name:"Fāṭimah al-Zahrāʾ (peace be upon her)",short:"Fāṭimah",bio:"The Prophet’s daughter and the wife of Imam ʿAlī, Fāṭimah challenged the treatment of property after her father’s death. The accounts of Fadak raise separate questions about possession during his life and inheritance after his death.",years:"632",topics:["fadak","purification","mubahilah"],report:"4240",muslim:"2424"},
+  {id:"aisha",name:"ʿĀʾishah bint Abī Bakr",short:"ʿĀʾishah",bio:"A wife of the Prophet and daughter of Abū Bakr, ʿĀʾishah transmits the account of Fāṭimah’s inheritance request. In 656 she travelled towards Basra with Ṭalḥah and al-Zubayr. The account of that journey in Bukhārī 7100 comes from Kufa.",years:"632, 656",topics:["fadak","purification","context-33-6"],report:"7100",muslim:"1759a"},
 ];
+
+// Keep existing public fragments stable when inserting events into the chronology.
 export const events=[
-  ["622","Migration to Medina","Abū Bakr accompanies the Prophet from Mecca to Medina.",["muhammad","abu-bakr"],"succession"],
-  ["632","Return from the Farewell Pilgrimage","The meaning of the declaration at Ghadir Khumm is contested. Compare what the reports establish about authority.",["muhammad","ali"],"ghadir-khumm"],
-  ["632","The succession question","The Prophet dies. Reports distinguish a pledge at Saqifah from the subsequent public pledge.",["muhammad","abu-bakr","umar"],"saqifah"],
-  ["634","Change of leadership","ʿUmar succeeds Abū Bakr as caliph.",["abu-bakr","umar"],"succession"],
-  ["644","The next caliphate","ʿUmar is assassinated. ʿUthmān’s caliphate begins.",["umar","uthman"],"succession"],
-  ["656","ʿAlī becomes caliph","Following the killing of ʿUthmān, ʿAlī is chosen as caliph.",["uthman","ali"],"imamate"],
-  ["657","Ṣiffīn","The armies of ʿAlī and Muʿāwiyah confront one another without a decisive military outcome.",["ali","muawiyah"],"imamate"],
-  ["658","Nahrawān","ʿAlī confronts the Khārijites at Nahrawān.",["ali"],"imamate"],
-  ["661","Kufa and the succession","ʿAlī is killed in Kufa. Al-Ḥasan relinquishes his claim and Muʿāwiyah takes office.",["ali","hasan","muawiyah"],"succession"],
-  ["680","Karbala","Muʿāwiyah’s rule ends. Yazīd succeeds him. Al-Ḥusayn is killed at Karbala.",["muawiyah","husayn"],"purification"],
+  ["622","Migration to Medina","Abū Bakr accompanies the Prophet from Mecca to Medina.",["muhammad","abu-bakr"],"succession","event-0",null],
+  ["632","Return from the Farewell Pilgrimage","The meaning of the declaration at Ghadir Khumm is contested. Compare what the reports establish about authority.",["muhammad","ali"],"ghadir-khumm","event-1",null],
+  ["632","Saqifah and the public pledge","The Prophet dies. Reports distinguish a pledge at Saqifah from the subsequent public pledge.",["muhammad","abu-bakr","umar","ali"],"saqifah","event-2","saqifah"],
+  ["632","The dispute over Fadak","After the Prophet’s death, Fāṭimah contests the administration of Fadak. Accounts of an earlier gift raise a separate question about who owned the land before his death.",["fatima","abu-bakr","ali","aisha","muhammad"],"fadak","event-fadak","fadak"],
+  ["634","Change of leadership","ʿUmar succeeds Abū Bakr as caliph.",["abu-bakr","umar"],"succession","event-3",null],
+  ["644","The next caliphate","Abū Luʾluʾa attacks ʿUmar, who dies of his wounds. The caliph’s son later kills Hormozān after accusing him of involvement. The accusation does not establish complicity. ʿUthmān succeeds ʿUmar.",["umar","uthman"],"succession","event-4",null],
+  ["656","ʿAlī becomes caliph","Following the killing of ʿUthmān, ʿAlī is chosen as caliph.",["uthman","ali"],"imamate","event-5",null],
+  ["656","Jamal · The Battle of the Camel","ʿĀʾishah, Ṭalḥah and al-Zubayr go to Basra. ʿAlī seeks support in Kufa. His forces prevail near Basra.",["ali","aisha","hasan"],"context-33-6","event-jamal","jamal"],
+  ["657","Ṣiffīn","The armies of ʿAlī and Muʿāwiyah confront one another without a decisive military outcome.",["ali","muawiyah"],"imamate","event-6","siffin"],
+  ["658","Nahrawān","ʿAlī confronts the Khārijites at Nahrawān.",["ali"],"imamate","event-7",null],
+  ["661","Kufa and the succession","ʿAlī is killed in Kufa. Al-Ḥasan relinquishes his claim and Muʿāwiyah takes office.",["ali","hasan","muawiyah"],"succession","event-8",null],
+  ["680","Karbala","Muʿāwiyah’s rule ends. Yazīd succeeds him. Al-Ḥusayn is killed at Karbala.",["muawiyah","husayn"],"purification","event-9","karbala"],
 ] as const;
+
+export const historicalLinks = (topic:string) => events.filter(e=>e[6] && e[4]===topic);

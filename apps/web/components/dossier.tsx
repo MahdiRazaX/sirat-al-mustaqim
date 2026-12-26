@@ -38,8 +38,17 @@ export function Verdict({study}: {study:VerseStudy}) {
       <h3>How to test it</h3><p>{study.edition.test}</p></>}
     <p>Verdict pending for this edition. You can still check the sources below.</p>
   </section>;
-  const {question,winner,loser,review,why,objection,test,records,finding} = decision;
+  const {question,winner,loser,review,why,objection,test,records,finding,assessment} = decision;
   return <section id={study.id+"-matrix"} className="verdict" tabIndex={-1}>
+    {study.id==="fadak" && <section className="prior-title" aria-label="The lifetime gift">
+      <p className="eyebrow">First question · Ownership</p>
+      <h2>Did Fāṭimah already own Fadak?</h2>
+      <p><strong>Unresolved.</strong> Al-Kāfī 1:4:130:5 describes acceptance and agents in possession while the Prophet was alive. Letter 45 in Nahj al-balāghah recalls family possession. It leaves the legal terms unstated.</p>
+      <p>Al-Balādhurī records two accounts of a gift claim with different witnesses in nos. 113–114. No. 116 preserves a contrary account through ʿUmar II. Both the transfer and the refusal need earlier confirmation.</p>
+      <p>Ibn Kathīr on 17:26 questions how a Meccan verse could have occasioned a gift of land acquired later. Nūr al-Qurʾān connects the command about relatives to Fāṭimah. A later application remains possible. The verse names no parcel.</p>
+      <nav className="study-links"><Link href="/turath/history/#fadak">Compare the gift accounts →</Link><Link href="/quran/?ref=17:26">Quran 17:26</Link></nav>
+      <p className="eyebrow">Second question · Inheritance</p>
+    </section>}
     <h2>{question}</h2>
     <p className="decision-type">{review ? "Cumulative verdict · 26 December 2026" : "Verdict on interpretation"} · AI analysis</p>
     {!review && <Scale state={{label:"Left pan · stronger argument. The angle does not measure certainty.",direction:"left"}}/>}
@@ -48,6 +57,19 @@ export function Verdict({study}: {study:VerseStudy}) {
       <div><dt>Winner</dt><dd>{winner}</dd></div>
       <div><dt>Loser</dt><dd>{loser}</dd></div>
     </dl>
+    <details className="evidence-review" id={study.id+"-criteria"} tabIndex={-1}>
+      <summary><strong>{assessment.confidence} confidence</strong><span>Weigh the five criteria</span></summary>
+      <dl>
+        {[
+          ["Quranic evidence",assessment.quran],
+          ["Hadith authenticity",assessment.reports],
+          ["Independent corroboration",assessment.independence],
+          ["Historical consistency",assessment.history],
+          ["Logical strength",assessment.logic],
+        ].map(([label,note])=><div key={label}><dt>{label}</dt><dd>{note}</dd></div>)}
+      </dl>
+      <Link href="/methodology/#confidence">How to read confidence</Link>
+    </details>
     {review ? <>
       <p className="position-note">{review.alignment}</p>
       <div className="decision-intro">

@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import catalogue from "../../research/editions/catalogue.json";
 import updates from "../../research/editions/updates.json";
+import assessments from "../../apps/web/lib/assessments.json";
 import { validUpdates } from "../../apps/web/lib/research-updates";
 import { chapters, findChapters } from "../../apps/web/lib/chapters";
 import { topics } from "../../apps/web/lib/topics";
@@ -36,6 +37,7 @@ test("each verdict requires the evaluated edition, both traditions and every cit
   })});
   assert.deepEqual(Object.keys(debates).sort(),topics.map(t=>t.id).sort());
   assert.equal(originals.size,16);
+  assert.deepEqual(assessments.map(a=>a.id).sort(),topics.map(t=>t.id).sort());
   for(const study of studies) {
     const expected = debates[study.id];
     assert.ok(study.edition);
@@ -45,6 +47,11 @@ test("each verdict requires the evaluated edition, both traditions and every cit
       continue;
     }
     assert.ok(current,study.id);
+    assert.equal(current.assessment.digest,study.edition.digest);
+    assert.ok(["High","Moderate","Limited"].includes(current.assessment.confidence));
+    for(const key of ["quran","reports","independence","history","logic"] as const){
+      assert.ok(current.assessment[key].length>=32,study.id+" · "+key);
+    }
     if (originals.has(study.id)) {
       const review = current.review;
       assert.ok(review && review.sunni && review.shia && review.alignment && review.why && review.consistency);

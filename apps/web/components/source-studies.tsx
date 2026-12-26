@@ -13,7 +13,7 @@ import { readHeritage, type Heritage, type VerseStudy } from "../lib/verse-study
 
 import { readingId } from "../lib/evidence-search";
 import crossReadings from "../lib/cross-readings.json";
-import { people } from "../lib/history";
+import { people, historicalLinks } from "../lib/history";
 import { reportPairs } from "../lib/report-pairs";
 import { topics } from "../lib/topics";
 import { originals } from "../lib/debates";
@@ -93,7 +93,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   }, [study, hash, archive, studies, pinned, initialId]);
 
   return <div className="page-container source-index">
-    {!mizan && <nav className="study-links" aria-label="Turath collections"><Link href="/turath/hadith/">Hadith library</Link><Link href="/timeline/">Timeline and biographies</Link></nav>}
+    {!mizan && <nav className="study-links" aria-label="Turath collections"><Link href="/turath/hadith/">Hadith library</Link><Link href="/turath/history/">Five historical comparisons</Link><Link href="/timeline/">Timeline and biographies</Link></nav>}
     {directory ? <header className="reader-title">
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
       <h1>{originalsOnly ? "16 cumulative verdicts" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
@@ -161,6 +161,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
         </nav>}
         {people.some(p=>p.topics.includes(study.id)) && <nav className="study-links" aria-label="Related biographies">
           <Link href="/timeline/">Historical timeline</Link>
+          {historicalLinks(study.id).map(([,title,,,,,key])=><Link key={key} href={"/turath/history/#"+key}>{title} · Compare accounts</Link>)}
           {people.filter(p=>p.topics.includes(study.id)).map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}
         </nav>}
         <StudyPassages key={study.id} study={study}/>
