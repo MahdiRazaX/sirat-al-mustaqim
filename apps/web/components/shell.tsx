@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const navigation = [["Quran", "/quran"], ["Debates", "/mizan"], ["Sources", "/turath"]] as const;
 
@@ -18,6 +18,14 @@ export function Shell({ children }: { children: React.ReactNode }) {
       return <a key={href} href="#directory" aria-current="page" onClick={() => setMenuOpen(false)}>{label}</a>;
     return <Link key={href} href={href} aria-current={active ? "page" : undefined} onClick={() => setMenuOpen(false)}>{label}</Link>;
   }
+  useEffect(()=>{
+    if(!menuOpen)return;
+    const close=(e:PointerEvent)=>{
+      if(e.target instanceof Node && !menuButton.current?.closest("header")?.contains(e.target))setMenuOpen(false);
+    };
+    document.addEventListener("pointerdown",close);
+    return ()=>document.removeEventListener("pointerdown",close);
+  },[menuOpen]);
   const links = navigation.map(([label,href]) => indexLink(label,href));
   return <>
     <a className="skip-link" href="#main-content" onClick={event=>{
@@ -36,7 +44,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
         <nav className="desktop-nav" aria-label="Primary">{links}</nav>
         <div className="header-actions"><Link href="/search" className="header-search" aria-label="Search Quran and sources"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Search</span></Link><button className="menu-toggle" ref={menuButton} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? "Close" : "Menu"}</button></div>
       </div>
-      {menuOpen ? <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile primary">{links}<Link href="/methodology" onClick={() => setMenuOpen(false)}>Methodology</Link></nav> : null}
+      {menuOpen ? <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile primary">{links}<Link href="/turath/hadith/" onClick={()=>setMenuOpen(false)}>Hadith library</Link><Link href="/timeline/" onClick={()=>setMenuOpen(false)}>History and people</Link><Link href="/methodology" onClick={() => setMenuOpen(false)}>Methodology</Link></nav> : null}
     </header>
     <main id="main-content" className="site-main" tabIndex={-1}>{children}</main>
     <footer className="site-footer"><div className="page-container"><div className="footer-top"><div className="footer-brand"><Link href="/">Ṣirāṭ al-Mustaqīm</Link><p lang="ar" dir="rtl">الصراط المستقيم</p><p className="muted">Quran, debates and sources</p></div><div className="footer-links"><div><span className="eyebrow">The collection</span><Link href="/quran">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}</div><div><span className="eyebrow">About</span><Link href="/about">About the project</Link><Link href="/methodology">Methodology</Link><Link href="/licenses">Licenses & sources</Link></div></div></div><div className="footer-bottom"><span>Free public access · Twelver Shia perspective</span><span>Reading edition · 2026</span></div></div></footer>

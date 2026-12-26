@@ -13,7 +13,9 @@ const routes: Record<string, string> = {
 };
 export const dynamicParams = false;
 export function generateStaticParams() { return Object.keys(routes).map(route => ({ segments: route.split("/") })); }
-export async function generateMetadata({ params }: { params: Promise<{ segments: string[] }> }): Promise<Metadata> { const { segments } = await params; return { title: routes[segments.join("/")] || "Page unavailable", ...(segments[0] === "search" ? { robots: {index:false} } : {}) }; }
+export async function generateMetadata({ params }: { params: Promise<{ segments: string[] }> }): Promise<Metadata> { const { segments } = await params; return { title: routes[segments.join("/")] || "Page unavailable",
+    alternates:{canonical:"/"+segments.join("/")+"/"},
+    description:({quran:"Browse 114 surahs in Arabic and English, search a translation or open a verse by number.",mizan:"Compare Twelver Shia and Sunni arguments, read objections and inspect the sources for each assessment.",turath:"Explore reports, narrators and editions alongside an Arabic and English hadith search."} as Record<string,string>)[segments[0]], ...(segments[0] === "search" ? { robots: {index:false} } : {}) }; }
 export default async function Page({ params }: { params: Promise<{ segments: string[] }> }) {
   const { segments } = await params;
   const route = segments.join("/");

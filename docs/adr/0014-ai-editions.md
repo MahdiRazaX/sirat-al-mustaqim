@@ -1,6 +1,6 @@
 # AI comparison v1 · December 25, 2026
 
-The owner authorized autonomous research, critique and publication for the 16 studies. This supersedes human-only publishing rules for this distinct collection. The existing endorsed collection and Quran reader retain their own controls.
+The owner authorized autonomous research, critique and publication for the original 16 studies. The December 26 extension covers 50 and linked history and biography entries under the same terms. This supersedes human-only publishing rules for this distinct collection. The existing endorsed collection and Quran reader retain their own controls.
 
 ## Research and review
 

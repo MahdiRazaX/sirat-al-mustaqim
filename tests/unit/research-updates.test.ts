@@ -4,8 +4,8 @@ import {validUpdates} from "../../apps/web/lib/research-updates";
 import catalogue from "../../research/editions/catalogue.json";
 import updates from "../../research/editions/updates.json";
 
-test("public catalogue has sixteen distinct releases with valid cloud amendments",()=>{
-  assert.equal(new Set(catalogue.map(e=>e.id)).size,16);
+test("public catalogue has fifty distinct releases with valid cloud amendments",()=>{
+  assert.equal(new Set(catalogue.map(e=>e.id)).size,50);
   assert.equal(validUpdates(updates,catalogue).length,updates.length);
 });
 test("reject stale, unreferenced, duplicated and incomplete cloud assessments",()=>{

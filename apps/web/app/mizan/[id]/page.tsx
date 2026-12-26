@@ -16,7 +16,7 @@ async function topicFor({params}: Props) {
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const topic = await topicFor(props);
-  return {title: topic.name + " · Mizan", description: "Compare the arguments about " + topic.name +
+  return {alternates:{canonical:"/mizan/"+topic.id+"/"},title: topic.name + " · Mizan", description: "Compare the arguments about " + topic.name +
     " with the Quran (" + topic.verse + "), Sunni and Twelver Shia sources."};
 }
 

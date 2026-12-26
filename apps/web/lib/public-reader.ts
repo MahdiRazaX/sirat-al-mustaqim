@@ -1,3 +1,4 @@
+import crossReadings from "./cross-readings.json";
 import snapshot from "./edition.json";
 import {createHash} from "node:crypto";
 import {validUpdates} from "./research-updates";
@@ -11,14 +12,19 @@ interface Edition {
 const {source,surahs,english,verses,editions}=snapshot as unknown as {
   source:object;surahs:{number:number;ayahCount:number}[];english:Record<string,string>;verses:Verse[];editions:Edition[];
 };
-export const released=editions?.length===16 && verses?.length===6236;
+export const released=editions?.length===50 && verses?.length===6236;
 function study(r:Edition){
   const [surah,ayah]=r.verse.split(":").map(Number);
   return {id:r.id,surah,ayah,title:r.question,scope:r.claim,comparison:r.analysis.answer,method:r.method,
     review:"pending",references:r.citations.map(c=>({...c,question:c.work+" · "+c.locator}))};
 }
 const normalize=(text:string):string[]=>text.toLowerCase().match(/[a-z0-9]+/g)??[];
-const index=verses?.map(v=>({v,tokens:normalize(v.en),studies:editions.filter(e=>e.verse===v.surah+":"+v.ayah).map(e=>e.id)}));
+const index=verses?.map(v=>{
+  const key=v.surah+":"+v.ayah;
+  const studies=editions.filter(e=>e.verse===key).map(e=>e.id);
+  const contexts=crossReadings.filter(c=>c.verse===key).map(c=>({study:c.parent,surah:v.surah,ayah:v.ayah,target:"related"}));
+  return {v,tokens:normalize(v.en),studies,contexts};
+});
 export function publicSearch(terms:string,phrase:boolean,scope:string,page:number,chapter:number|null){
   const words=normalize(terms);
   const matches=index.filter(({v,tokens})=>(!chapter||v.surah===chapter)&&words.length &&
@@ -26,12 +32,12 @@ export function publicSearch(terms:string,phrase:boolean,scope:string,page:numbe
   const linked=matches.filter(x=>x.studies.length);
   const selection=scope==="linked"?linked:scope==="all"?matches:[];
   return {...english,total:matches.length,linked:linked.length,manuscripts:0,
-    verses:selection.slice((page-1)*10,page*10).map(({v,studies})=>({surah:v.surah,ayah:v.ayah,text:v.en,studies,contexts:null,witnesses:null}))};
+    verses:selection.slice((page-1)*10,page*10).map(({v,studies,contexts})=>({surah:v.surah,ayah:v.ayah,text:v.en,studies,contexts,witnesses:null}))};
 }
 export function publicChapter(surah:number,ayah:number|null){
   const selected=verses.filter(v=>v.surah===surah&&(!ayah||v.ayah===ayah));
   if(!selected.length)return null;
-  return {configured:true,status:"staged",source,surahs,surah:surahs[surah-1],
+  return {configured:true,status:"staged",contexts:index.filter(x=>x.v.surah===surah&&(!ayah||x.v.ayah===ayah)).flatMap(x=>x.contexts),source,surahs,surah:surahs[surah-1],
     verses:selected.map(({surah,ayah,text,textSha256,locator})=>({surah,ayah,text,textSha256,locator})),
     english:{...english,verses:selected.map(v=>({surah,ayah:v.ayah,text:v.en}))},
     studies:editions.map(study).filter(s=>s.surah===surah&&(!ayah||s.ayah===ayah))};

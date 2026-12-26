@@ -76,3 +76,7 @@ The user supplied `Sirat-al-Mustaqim-Brand-Library-v1.zip` after asking for revi
 - D29: canonical design source moves to `design/brand`; compatible root entries are generated mirrors. Original PDF/PPTX and source ZIP are retained with provenance.
 
 These numeric choices are supplied implementation defaults, adjustable after browser proofing. The earlier 66ch/320px rail, 2px corners, 6–14% opacity and old secondary palette are superseded for design. Core research/AI/release controls are unchanged. Mizan's reserved strong tiers are not ratified findings; the display contract preserves the existing qualitative schema. “Multiple positions” is a display context. Source AI disclosure is normalized to the exact approved API wording. Public redistribution terms for imported design material remain per-source, not inherited from MIT.
+
+## December 26, 2026 · Linked research
+
+The owner extended autonomous publication to all 50 studies and linked historical entries, subject to documentation and rights checks. See [decision 0016](adr/0016-linked-readings.md).

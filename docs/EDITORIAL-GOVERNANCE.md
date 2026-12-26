@@ -2,7 +2,7 @@
 
 ## Authority
 
-AI comparison v1 is the default publication process for documented research on the 16 study topics. AI researches the question, compares the named readings, tests its reasoning against an objection and publishes a versioned edition. Review by a human is optional. The same model can perform the critique and must disclose that limitation. Follow [AI editions](adr/0014-ai-editions.md) for documentation, withdrawal and renewal.
+AI comparison v1 is the default publication process for documented research on the 50 studies and their linked historical and biographical entries. AI researches the question, compares the named readings, tests its reasoning against an objection and publishes a versioned edition. Review by a human is optional. The same model can perform the critique and must disclose that limitation. Follow [AI editions](adr/0014-ai-editions.md) for documentation, withdrawal and renewal.
 
 The roles and approval workflow below describe the separate human endorsement track. A missing endorsement does not prevent an AI edition from appearing. An AI cannot sign for a person, change a canonical witness, claim neutrality or convert reference access into redistribution rights.
 

@@ -1,3 +1,4 @@
+import crossReadings from "./cross-readings.json";
 import type { VerseStudy } from "./verse-study";
 
 interface Debate {
@@ -15,6 +16,10 @@ interface Debate {
 // Original AI analysis, OpenAI Codex, 2026-12-25. Each judgment is tied to the
 // exact edition examined, including its answer, objections and evidence tests.
 export const debates: Record<string, Debate> = {
+  ...Object.fromEntries(crossReadings.map(d=>[d.id,{
+    digest:d.digest,question:d.question,winner:d.winner,loser:d.loser,why:d.why,
+    objection:d.objection,test:d.test,kind:"Understanding" as const,references:d.refs
+  }])),
   "straight-path": {
     digest: "1f2bb06febac95ced6cd86ce8e9530907ac673f3c3aeeaf7818e4e3870361956",
     question: "Why do believers still ask for guidance?",

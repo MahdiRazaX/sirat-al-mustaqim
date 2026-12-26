@@ -1,3 +1,4 @@
+import {stageCrossReadings} from "./stage-cross-readings.mjs";
 import pg from "pg";
 import assert from "node:assert/strict";
 import {readFile,writeFile} from "node:fs/promises";
@@ -36,9 +37,9 @@ try{
   await db.connect();
   await migrateDatabase(db);
   await db.query("BEGIN");
-  const studies=(await db.query("SELECT sirat_sources.verse_study_preview(NULL,NULL,NULL) AS studies")).rows[0].studies;
+  const studies=await stageCrossReadings(db,notes);
   assert.equal(new Set(notes.map(n=>n.id)).size,notes.length);
-  assert.equal(notes.length,16);
+  assert.equal(notes.length,50);
   for(const n of notes){
     const row=studies.find(s=>s.id===n.id);
     assert.equal(versionDraft(row).draftHash,n.draftHash,"Study changed. Reassess its evidence.");
@@ -77,7 +78,11 @@ try{
   }
   const text=markdown(rows);
   await db.query(check?"ROLLBACK":"COMMIT");
-  if(!check) await writeFile(root+"README.md",text);
+  if(!check){
+    await writeFile(root+"README.md",text);
+    await writeFile(root+"reviews.json",JSON.stringify(notes,null,2)+"\n");
+    await writeFile(root+"catalogue.json",JSON.stringify(rows,null,2)+"\n");
+  }
   console.log({studies:rows.length,checks:check?6:5,mode:check?"rollback":"published"});
 }catch(e){
   console.error("Edition batch stopped",e.code??e.name,e.code==="42501"?e.message:"",e.code==="ERR_ASSERTION"?e.message.slice(0,70):"");

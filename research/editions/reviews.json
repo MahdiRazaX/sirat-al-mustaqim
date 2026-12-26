@@ -174,5 +174,379 @@
       "challenge": "Reading the final phrase as the timing of a particular gift narrows the possible referent. That supports a specific example more directly than it establishes exclusivity.",
       "test": "Compare the grammatical readings with the cited reports in al-Ṭabarī. Look for a separate reason to restrict the rule to the individual associated with the occasion."
     }
+  },
+  {
+    "id": "context-1-5",
+    "draftHash": "ea8208777c69a52611c8a68e776b4b5b957dc78e88d9ddfac29f322284aec3f7",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The speaker addresses God in 1:5 and asks for direction in 1:6. A teacher can be a means through which that prayer is answered. The passage identifies whom the worshipper petitions without specifying every means of help. Read 1:5 alongside 1:6. The secondary sources concern the related question. They need not comment directly on 1:5.",
+      "challenge": "A teacher treated as independently decisive would compete with the dependence expressed in the prayer.",
+      "test": "Distinguish a guide whose claims can be checked against revelation from one who claims an independent source of authority."
+    }
+  },
+  {
+    "id": "context-1-7",
+    "draftHash": "f4d03025f67322cc2231d29eba962961060a6cb6e9f965053125caec31b58055",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 1:7 describes people by the favour they receive. A commentary can illustrate that category with named exemplars, but the description alone supplies no names. Compare the different functions of the guidance petition and the identification of a guide in the 1:6 sources. Read 1:7 alongside 1:6. The secondary sources concern the related question. They need not comment directly on 1:7.",
+      "challenge": "A transmitted explanation might specify a group that readers cannot identify from the words alone.",
+      "test": "Look for language ruling out further examples in the identifying report, then assess how that restriction is transmitted."
+    }
+  },
+  {
+    "id": "context-2-186",
+    "draftHash": "27a7f933af3b69bfdca7d61675e64ba62ffacdcd1a2f90b4ad4e277453e1eb4a",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The two directions of response in 2:186 matter. God answers the caller and calls for a response from the person praying. Guidance can concern how to respond, even where access to God is direct. Read 2:186 alongside 1:6. The secondary sources concern the related question. They need not comment directly on 2:186.",
+      "challenge": "A reader may take the unmediated address as a warning against making access conditional on a teacher.",
+      "test": "Compare a claim about how to pray with a claim that prayer is impossible without an intermediary. Only the latter requires that additional condition."
+    }
+  },
+  {
+    "id": "context-20-109",
+    "draftHash": "a9362b07f3c5821e1bfffcc1652635c5098e74567bb661cb1668e3a16bebb513",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 2:255 makes permission a condition. Verse 20:109 also directs attention to approval of speech. Read together they distinguish whether intercession is possible from who controls its effect. Read 20:109 alongside 2:255. The secondary sources concern the related question. They need not comment directly on 20:109.",
+      "challenge": "A granted office might carry broad discretion even when it originates in a superior authority.",
+      "test": "Identify a text specifying the reach of the permission and whether approval concerns the speaker, the words, or the beneficiary."
+    }
+  },
+  {
+    "id": "context-42-11",
+    "draftHash": "b445eb6eb4a309e811c0c292af45a9665813f655fa1447c2c4043d26fbf7d987",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The denial of likeness in 42:11 sits alongside language of hearing and seeing. Applying that distinction to 2:255 allows a meaningful claim about divine rule without measuring God by a created object. Read 42:11 alongside 2:255. The secondary sources concern the related question. They need not comment directly on 42:11.",
+      "challenge": "A real created kursī could be affirmed without making God resemble a created body.",
+      "test": "Ask whether the source is describing a created object, the divine essence, or an aspect of authority. The first proposition need not entail the second."
+    }
+  },
+  {
+    "id": "context-4-58",
+    "draftHash": "9012b472053988d7910cfa79ad2fe59de520ea8868c96cb3275c20e423c818dc",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 4:58 joins returning trusts with fair judgment. That makes misuse of office open to criticism, but two candidates could satisfy the same standard. The covenant argument in 2:124 asks a further question about eligibility. Read 4:58 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 4:58.",
+      "challenge": "A source might construe the trust itself as a designated office owed to a specific recipient.",
+      "test": "Find an identification of the trust and its recipient that is independent of the disputed appointment."
+    }
+  },
+  {
+    "id": "context-4-135",
+    "draftHash": "33b767b298e047a8be71b577fd26cb5fe001071ff1c9ab41ae8f920f9208d072",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 4:135 explicitly brings self-interest and kinship into the test of testimony. A method that accepts favourable reports on a lower standard than adverse ones fails this test even if the preferred conclusion is true. Read 4:135 alongside 4:40. The secondary sources concern the related question. They need not comment directly on 4:135.",
+      "challenge": "Witnesses can have unequal access and reliability. Identical treatment of unequal witnesses could obscure that difference.",
+      "test": "Apply the same reliability criteria with the parties’ names concealed. Check whether changing the labels changes the result."
+    }
+  },
+  {
+    "id": "context-5-8",
+    "draftHash": "21a966df8f6a1f14b4d80d199b6e72cdb342e6b14b8d320fe311499f792a523d",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 5:8 treats enmity as a danger to the judgment of the witness. A history of conflict can explain caution about a report without settling whether its contents are true. Read 5:8 alongside 4:40. The secondary sources concern the related question. They need not comment directly on 5:8.",
+      "challenge": "Conflict can give a witness an actual motive to distort testimony.",
+      "test": "Identify evidence of distortion in wording or transmission independently of the witness’s group identity."
+    }
+  },
+  {
+    "id": "context-2-177",
+    "draftHash": "e718bbb464e2c94b522d43d7944d345b80b3254e074c49df5971414f812b6996",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 2:177 combines belief, giving and worship in a broad description of righteousness. Consequently those features alone cannot establish an exclusive individual in 5:55. The final clause about bowing does the additional argumentative work. Read 2:177 alongside 5:55. The secondary sources concern the related question. They need not comment directly on 2:177.",
+      "challenge": "Giving at the very moment of bowing could distinguish a particular occasion from the general pattern.",
+      "test": "Test the temporal reading of the final clause and then look for evidence that the occasion restricts the rule."
+    }
+  },
+  {
+    "id": "context-19-6",
+    "draftHash": "940ed47ec64f86015adf588b10802cee18139b09d28b0d0021a657b66de868d4",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 19:6 joins inheritance from a person to inheritance from a family. That combination permits a question about continuity of a family vocation. As in 27:16, identifying the heir is only one part of identifying the inheritance. Read 19:6 alongside 27:16. The secondary sources concern the related question. They need not comment directly on 19:6.",
+      "challenge": "An ordinary estate also passes through a family. A request for a worthy heir is compatible with concern about property.",
+      "test": "Compare the goods, responsibilities and qualifications named around 19:5–6 and 27:15–16 before importing a single sense into both passages."
+    }
+  },
+  {
+    "id": "context-4-7",
+    "draftHash": "e083c347a44b9233b92602222f070bb391e23f4c31f3a6063066a2bc97c008e7",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 4:7 includes women among those entitled to inherit. Applying the rule to a specified asset also requires showing that the asset belonged to the estate. This separates the general principle from the dispute recorded in the Fadak reports. Read 4:7 alongside 27:16. The secondary sources concern the related question. They need not comment directly on 4:7.",
+      "challenge": "An exception to a general entitlement needs a sufficient evidentiary basis. Merely asserting a different classification would be circular.",
+      "test": "Identify the document or report establishing the asset’s status, then test any exception independently of the claimant’s identity."
+    }
+  },
+  {
+    "id": "context-33-6",
+    "draftHash": "89c577a27d6cf8bbc35bfa693c3edf9b933e4f86499dc986878d329f3ed945d0",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 33:6 distinguishes the Prophet’s relation to believers, the wives’ maternal designation and claims of kinship. Those functions can differ. One title cannot settle the exact scope of the purification clause by itself. Read 33:6 alongside 33:33. The secondary sources concern the related question. They need not comment directly on 33:6.",
+      "challenge": "The surrounding address to the wives gives a stronger contextual reason for inclusion than the title alone.",
+      "test": "Read 33:32–34 as a unit, then compare the function of its address with the legal and social relationships in 33:6."
+    }
+  },
+  {
+    "id": "context-5-3",
+    "draftHash": "3e1dbde5bf3c52b8c5de03fb1e8c6e2a5da06d3b2d1b42d66f87dac51f37b4d2",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The language of completion in 5:3 can be related to the duty of proclamation in 5:67. That conceptual connection does not give a date or identify the subject of the proclamation. Chronology must be argued separately. Read 5:3 alongside 5:67. The secondary sources concern the related question. They need not comment directly on 5:3.",
+      "challenge": "A transmitted account could join the two passages to a single occasion, giving the connection historical force.",
+      "test": "Identify which account names the location and dates both passages. Separate its chain from reports that mention only the declaration."
+    }
+  },
+  {
+    "id": "context-5-99",
+    "draftHash": "83e4d92c83d69b46169142210d869d35d8b5fa7ea8ce7c8b5c2df5f55a33efd3",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 5:99 describes the task of conveying a message. A general duty and an instruction to fulfil it in one difficult instance can both hold. This removes one objection to a particular reading of 5:67 without proving that occasion. Read 5:99 alongside 5:67. The secondary sources concern the related question. They need not comment directly on 5:99.",
+      "challenge": "The broader duty already explains the command economically and may make an additional occasion unnecessary.",
+      "test": "Ask which details of the proposed occasion are independently attested and which are inferred from the force of the command."
+    }
+  },
+  {
+    "id": "context-16-44",
+    "draftHash": "ee4d3e559e15039848c8140451b10a318d971ccfc804f6e394a72adc4a9f1216",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 16:44 distinguishes revelation from the task of making it clear to the audience. This provides a reason to examine teaching as its own category when interpreting 53:3. It leaves the scope of protection from error a further issue. Read 16:44 alongside 53:3. The secondary sources concern the related question. They need not comment directly on 16:44.",
+      "challenge": "Delivering a text clearly can itself be a form of explanation without adding further doctrine.",
+      "test": "Compare a case of a practical explanation with a report that only records recitation. Identify what authority is claimed for each."
+    }
+  },
+  {
+    "id": "context-2-30",
+    "draftHash": "96de9975894dc8c419b237da352fed3d0aa2a70e4b64237cf9e5d5cc65850db7",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 2:30 presents an announcement to the angels. Verse 2:124 concerns a covenant and the question of descendants. Both involve divine initiative, but the subjects and conditions differ. A shared origin does not identify every later procedure. Read 2:30 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 2:30.",
+      "challenge": "A repeated pattern of divine initiative could count in favour of a general principle of designation.",
+      "test": "Specify which features remain constant between the two accounts and which text extends those features to a later community."
+    }
+  },
+  {
+    "id": "context-21-73",
+    "draftHash": "aca51d5269f16ad4cec12b1f41bde11a73d28df40970ea803a7864f2e909347d",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The description in 21:73 connects leadership with guidance, worship and good works. It offers a way to discuss an Imam’s function even when territorial rule is disputed. It does not specify every power of such a leader. Read 21:73 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 21:73.",
+      "challenge": "Public authority might be one means through which the stated duties are carried out.",
+      "test": "Look for wording that makes control of government a necessary condition of the guidance being described."
+    }
+  },
+  {
+    "id": "context-32-24",
+    "draftHash": "4e06b8ee44900adba8ca52103b742d54084900136734de719eac1e110c47167c",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "In 32:24 patience and certainty accompany the appointment of guides. The distinction between the agent appointing and the qualities of those appointed matters. Shared qualities need not imply shared office. Read 32:24 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 32:24.",
+      "challenge": "The qualities could provide a public means of recognizing a leader whose appointment is otherwise unknown.",
+      "test": "Ask whether two people could display the same patience and certainty. If so, identify what would distinguish their respective authority."
+    }
+  },
+  {
+    "id": "context-53-4",
+    "draftHash": "270a295b54208ef10aa0d2e892f7e13ca961127ea67a543816c267584ad34a44",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The assertion of revelation in 53:4 is emphatic. Its reach depends on what the preceding speech refers to. Confidence in the assertion and certainty about its scope are different questions. Read 53:4 alongside 53:3. The secondary sources concern the related question. They need not comment directly on 53:4.",
+      "challenge": "The lack of an explicit restriction in 53:3 may favour a broad reading when the verses are read continuously.",
+      "test": "Compare the nearest identifiable subject with the speech in the writing report. Does the report extend the same predicate to a different setting?"
+    }
+  },
+  {
+    "id": "context-69-44",
+    "draftHash": "5ecaa29d218ab912fa1a380c12dfeb021703556f1475d4e1939ab8f68428dcea",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The conditional sequence in 69:44–47 describes consequences on a stated supposition. A reader cannot infer that the condition was fulfilled simply because the consequences are severe. Read 69:44 alongside 53:3. The secondary sources concern the related question. They need not comment directly on 69:44.",
+      "challenge": "A meaningful warning may still be used to argue that the act was possible even if it never occurred.",
+      "test": "Distinguish occurrence, possibility and deliberate attribution. Determine which of the three the wider passage actually addresses."
+    }
+  },
+  {
+    "id": "context-20-30",
+    "draftHash": "7dc656159659d35c9eff754ca06d0084690eb67ad29002598f8d1fc462638402",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "In 20:29–30 the helper requested is a brother. A comparison built on the function of assistance can preserve closeness without repeating every feature of the original family relationship. That makes the scope of the comparison central. Read 20:30 alongside 20:29. The secondary sources concern the related question. They need not comment directly on 20:30.",
+      "challenge": "A relationship framed in family terms can deliberately express a rank stronger than ordinary assistance.",
+      "test": "List each shared and unshared feature before deciding which feature the wording in the Tabuk reports emphasizes."
+    }
+  },
+  {
+    "id": "context-20-32",
+    "draftHash": "4ef0bebd5893cd9f976655d73ad7b9035d1f66a02cd1ddb0d96e063b349470d9",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The request in 20:32 concerns participation in a task. Two people can carry a responsibility together before either leaves office. A posthumous succession argument therefore needs a premise about duration. Read 20:32 alongside 20:29. The secondary sources concern the related question. They need not comment directly on 20:32.",
+      "challenge": "Entrusting someone with a central role may prepare them for later leadership.",
+      "test": "Find evidence distinguishing preparation for an office from an actual designation to hold it after the principal’s death."
+    }
+  },
+  {
+    "id": "context-7-142",
+    "draftHash": "6611f709b1109fbda7376c3419b800a6d71d151b659168ab75e0778684dff012",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The period of absence in 7:142 gives Aaron a concrete responsibility while Moses is away. Delegation is substantive even when time-limited. This offers a comparison for the setting of the Tabuk reports. Read 7:142 alongside 20:29. The secondary sources concern the related question. They need not comment directly on 7:142.",
+      "challenge": "A trusted deputy could also be the intended permanent successor. The temporary appointment might form part of a cumulative case.",
+      "test": "Identify wording about authority after return or death rather than assuming the duration from the importance of the task."
+    }
+  },
+  {
+    "id": "context-3-59",
+    "draftHash": "b56d85dc1e64963fc8b45a549f84c38bac1c7ff9fc538bc5ee6a59ec44762b6a",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 3:59 draws a comparison in an argument about creation. Its explanatory force depends on a shared feature. This illustrates why a claim about rank in the nearby invitation to mutual invocation needs its own textual basis. Read 3:59 alongside 3:61. The secondary sources concern the related question. They need not comment directly on 3:59.",
+      "challenge": "A comparison can carry implications beyond its most explicit feature when the context supports them.",
+      "test": "Identify what objection the analogy answers and test whether a wider claim helps answer that objection."
+    }
+  },
+  {
+    "id": "context-3-64",
+    "draftHash": "a9763770e7bc20e1e5d331a71aba1ea99aca3d7cb649254d1312fcf8a2bbc49d",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The appeal in 3:64 identifies terms on which discussion can proceed. Read beside 3:61, it shows why a challenge and a proposal for common ground need not be mutually exclusive. Read 3:64 alongside 3:61. The secondary sources concern the related question. They need not comment directly on 3:64.",
+      "challenge": "The two appeals could address different audiences or moments. Their literary proximity cannot itself establish a sequence of negotiations.",
+      "test": "Check the addressees and source accounts of the discussions before reconstructing their historical order."
+    }
+  },
+  {
+    "id": "context-33-32",
+    "draftHash": "419828e4f10f7814141e69a7206d794ffdf3ec2b1b19199e16ca68618dbcb0b8",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The direct address in 33:32 establishes a starting audience. Readers proposing a change within the next verse must explain it. That expectation is evidence for continuity without making an intervening address impossible. Read 33:32 alongside 33:33. The secondary sources concern the related question. They need not comment directly on 33:32.",
+      "challenge": "A grammatical change and a report tied to the clause could supply exactly the evidence needed for an intervening address.",
+      "test": "Mark each change in pronoun and compare the scope it allows with the people named in the cloak reports."
+    }
+  },
+  {
+    "id": "context-33-34",
+    "draftHash": "d65f0df27854f9060bbc498374fadcd82f761ae2647975053a253d94a8cd7be7",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 33:34 refers to what is recited in the homes. This supports reading the surrounding instructions together. It still allows the possibility that a clause inside that sequence addresses an overlapping group. Read 33:34 alongside 33:33. The secondary sources concern the related question. They need not comment directly on 33:34.",
+      "challenge": "Introducing a second audience and returning to the first requires more explanation than a single continuous address.",
+      "test": "Compare the continuity reading and the parenthetical reading against every pronoun change in 33:32–34."
+    }
+  },
+  {
+    "id": "context-28-4",
+    "draftHash": "0641dd0cf3754751bc6912a4eab298a622bbc59f57bd632245ba715f5c9e7367",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 28:4 establishes a ruler, a divided population and a persecuted group. The next verse announces a reversal of weakness. Reading the two together identifies a historical setting before considering a later application. Read 28:4 alongside 28:5. The secondary sources concern the related question. They need not comment directly on 28:4.",
+      "challenge": "A later application can preserve the pattern even when it does not share the original participants.",
+      "test": "Distinguish a claim about the first audience from an argument that the same pattern can recur."
+    }
+  },
+  {
+    "id": "context-24-55",
+    "draftHash": "e54b2be528eb41e2fde4b650032310f5d1c358ac5e6ab4434aa3fc44ccdd7a57",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 24:55 describes believers, righteous conduct and the prospect of security. It does not name a date. The comparison with 28:5 may strengthen a theme of reversal without supplying a chronology. Read 24:55 alongside 28:5. The secondary sources concern the related question. They need not comment directly on 24:55.",
+      "challenge": "A separate report might connect the promise to a particular future leader or event.",
+      "test": "Evaluate the chain and wording of the dating evidence separately from the thematic comparison."
+    }
+  },
+  {
+    "id": "context-3-159",
+    "draftHash": "c6ac16fffe5771e226f85df5ddb4a791731c380a1c63d60c8e6c836c5e321b70",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 3:159 moves from pardon and consultation to resolve and trust. A duty to hear others does not itself tell readers how to count votes or define a quorum. The distinction matters when assessing Saqifah. Read 3:159 alongside 42:38. The secondary sources concern the related question. They need not comment directly on 3:159.",
+      "challenge": "The communal formulation in 42:38 may support stronger collective participation than the singular address in this passage.",
+      "test": "Compare who is addressed and who resolves the matter in each passage. Identify an additional rule if a voting procedure is claimed."
+    }
+  },
+  {
+    "id": "context-26-215",
+    "draftHash": "8480a768b6bc339c26d7510857345f602508e69a6c084c785e963565bde22f5b",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "After the instruction concerning relatives in 26:214, the next verse directs care toward believers who follow. The shift makes it difficult to infer a general right to office from kinship alone. Read 26:215 alongside 26:214. The secondary sources concern the related question. They need not comment directly on 26:215.",
+      "challenge": "A report could single out one relative because of a distinctive response to the summons.",
+      "test": "Separate the basis for gathering the family from the words allegedly assigning an office to one participant."
+    }
+  },
+  {
+    "id": "context-4-83",
+    "draftHash": "e83a41071cae2f1d5bf224754972ecf38a18e20c7d4ed9c835c47633dee6d934",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The setting in 4:83 is circulation of news about security or danger. The reference to those able to draw conclusions makes competence relevant. That function cannot by itself decide every question about obedience in 4:59. Read 4:83 alongside 4:59. The secondary sources concern the related question. They need not comment directly on 4:83.",
+      "challenge": "The recurrence of the authority expression may support identifying the same people in both verses.",
+      "test": "Compare the task and addressees in each verse, then ask which report identifies the officeholders and which powers it assigns."
+    }
+  },
+  {
+    "id": "context-5-13",
+    "draftHash": "e3340a4153a6827c4bf3e6f6815ec27d2b496195215ae6b15d7c2c5da9a9b0da",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 5:12 describes a covenant and twelve representatives. The next verse discusses breach. This prevents the presence of a representative structure from functioning as a guarantee of the entire community’s conduct. Read 5:13 alongside 5:12. The secondary sources concern the related question. They need not comment directly on 5:13.",
+      "challenge": "Collective breach would not establish that every representative failed. A claim about individual protection remains logically possible.",
+      "test": "Identify the subject of the breach and compare it with the persons whose conduct the argument seeks to establish."
+    }
+  },
+  {
+    "id": "context-5-56",
+    "draftHash": "8abe2407980981f380296e91c0c2952b545184272b7129c726aa8f4d445edf84",
+    "analysis": {
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 5:56 shifts attention to those who take the described allegiance and the prospect of victory. This helps explain the communal consequence of 5:55. It does not itself supply the proper name of a beneficiary. Read 5:56 alongside 5:55. The secondary sources concern the related question. They need not comment directly on 5:56.",
+      "challenge": "The preceding verse could have already established a specific referent, making repetition unnecessary.",
+      "test": "Read the two verses in sequence and identify whether the name comes from the grammar, the occasion report or a later explanation."
+    }
   }
 ]

@@ -17,7 +17,7 @@ async function getChapter({params}: Props) {
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const item = await getChapter(props);
-  return { title: "Surah " + item.number + " · " + item.name + " · " + item.arabic,
+  return { alternates:{canonical:"/quran/"+item.number+"/"},title: "Surah " + item.number + " · " + item.name + " · " + item.arabic,
     description: "Read all " + item.ayahCount + " verses of " + item.name + " in Arabic with Talal Itani’s English translation." };
 }
 

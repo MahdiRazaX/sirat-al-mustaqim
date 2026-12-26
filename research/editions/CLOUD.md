@@ -1,6 +1,6 @@
 # Public research updates
 
-The reader at https://sirat-al-mustaqim.vercel.app/ uses the released catalogue for all sixteen studies and checks this repository for documented revisions. The baseline is separate from private drafts and human endorsements. No database password or local workspace is required to read the catalogue. A scheduled GitHub Actions job verifies the site and its public projection hourly. AI research is a separate cloud schedule.
+The reader at https://sirat-al-mustaqim.vercel.app/ uses the released catalogue for all fifty studies and checks this repository for documented revisions. The baseline is separate from private drafts and human endorsements. No database password or local workspace is required to read the catalogue. A scheduled GitHub Actions job verifies the site and its public projection hourly. AI research is a separate cloud schedule.
 
 Only edit updates.json for online revisions. Preserve other entries, include at most one per study, and check the current main branch before writing. The evidence set and edition digest must match catalogue.json. The public reader checks the format, source identifiers and named traditions. When the feed is unavailable or invalid, it serves the bundled published assessments. Allow for caching. The database and historical Markdown remain baseline snapshots.
 

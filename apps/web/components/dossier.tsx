@@ -5,10 +5,13 @@ import { topics } from "../lib/topics";
 import { comparisonRules, coverageRules, scaleState } from "../lib/mizan";
 import type { VerseStudy } from "../lib/verse-study";
 
+import crossReadings from "../lib/cross-readings.json";
 import { debateFor } from "../lib/debates";
 
 export function Verdict({study}: {study:VerseStudy}) {
   const decision = debateFor(study);
+  const parentId=crossReadings.find(r=>r.id===study.id)?.parent;
+  const parent=parentId?topics.find(t=>t.id===parentId):null;
   if (!decision) return <section id={study.id+"-matrix"} tabIndex={-1}>
     <h2>{study.title}</h2><p>Verdict pending for this edition. You can still check the sources below.</p>
   </section>;
@@ -16,6 +19,8 @@ export function Verdict({study}: {study:VerseStudy}) {
   return <section id={study.id+"-matrix"} className="verdict" tabIndex={-1}>
     <h2>{question}</h2>
     <p className="decision-type">{kind==="Proof" ? "Verdict on the burden of proof" : "Verdict on interpretation"} · AI analysis</p>
+    <Scale state={{label:"Left pan · stronger argument. The angle does not measure certainty.",direction:"left"}}/>
+    {parent && <p className="credit">Read <Link href={"/quran/?ref="+parent.verse}>{parent.verse}</Link> alongside this verse. The secondary sources below address <Link href={"/mizan/"+parent.id+"/"}>{parent.name}</Link>. They may not discuss {study.surah}:{study.ayah} directly.</p>}
     <dl className="outcome">
       <div><dt>Winner</dt><dd>{winner}</dd></div>
       <div><dt>Loser</dt><dd>{loser}</dd></div>
@@ -33,7 +38,7 @@ export function Verdict({study}: {study:VerseStudy}) {
         <a href={ref.url}>{ref.work} · {ref.locator}</a>
       </li>)}
     </ul>
-    <p className="credit">OpenAI Codex · 25 December 2026 · AI self-review · <Link href="/methodology/#scale-guide">How verdicts work</Link></p>
+    <p className="credit">OpenAI Codex · {study.edition?.issued} · AI self-review · <Link href="/methodology/#scale-guide">How verdicts work</Link></p>
   </section>;
 }
 

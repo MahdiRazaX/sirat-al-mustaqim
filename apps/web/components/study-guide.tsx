@@ -53,9 +53,13 @@ export function ContextLinks({contexts, surah, ayah}: {contexts: unknown; surah:
   if (!Array.isArray(contexts)) return null;
   return contexts.map(item => {
     if (item?.surah !== surah || item.ayah !== ayah || typeof item.target !== "string"
-        || !/^(comparison-[1-9][0-9]*|chronology|kafi-[0-9-]+)$/.test(item.target)) return null;
+        || !/^(comparison-[1-9][0-9]*|chronology|related|kafi-[0-9-]+)$/.test(item.target)) return null;
     const topic = topics.find(t => t.id === item.study);
     if (!topic || topic.verse === surah+":"+ayah) return null;
+    if(item.target==="related")return <div className="study-links" key={topic.id}>
+      <span>Related · {topic.name}</span><Link href={"/mizan/"+topic.id+"/"}>Compare {topic.verse}</Link>
+      <Link href={"/turath/#"+topic.id+"-sources"}>Turath records</Link>
+    </div>;
     const comparison = item.target.startsWith("comparison-");
     const chronology = item.target === "chronology";
     const mizan = chronology ? "evidence" : item.target;

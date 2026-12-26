@@ -12,6 +12,8 @@ import { readerURL } from "../lib/quran-reference";
 import { readHeritage, type Heritage, type VerseStudy } from "../lib/verse-study";
 
 import { readingId } from "../lib/evidence-search";
+import crossReadings from "../lib/cross-readings.json";
+import { people } from "../lib/history";
 import { topics } from "../lib/topics";
 
 function subscribe(callback: () => void) {
@@ -85,6 +87,7 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
   }, [study, hash, archive, studies, pinned, initialId]);
 
   return <div className="page-container source-index">
+    {!mizan && <nav className="study-links" aria-label="Turath collections"><Link href="/turath/hadith/">Hadith library</Link><Link href="/timeline/">Timeline and biographies</Link></nav>}
     {directory ? <header className="reader-title">
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
       <h1>{mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
@@ -143,6 +146,15 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
           <p className="muted">The records identify supplementary readings and selected chains. Report grades follow the named critics. A sound chain alone cannot settle interpretation.</p>
           <div className="study-links"><a href={"#"+study.id+"-sources"}>Inspect the chains</a></div>
         </section>}
+        {!mizan && study.id.startsWith("context-") && <p>{study.edition?.answer}</p>}
+        {crossReadings.some(r=>r.parent===study.id) && <nav className="study-links" aria-label="Related Quran studies">
+          <strong>Related readings</strong>
+          {crossReadings.filter(r=>r.parent===study.id).map(r=><Link prefetch={false} key={r.id} href={"/mizan/"+r.id+"/"}>{r.verse} · {r.name}</Link>)}
+        </nav>}
+        {people.some(p=>p.topics.includes(study.id)) && <nav className="study-links" aria-label="Related biographies">
+          <Link href="/timeline/">Historical timeline</Link>
+          {people.filter(p=>p.topics.includes(study.id)).map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}
+        </nav>}
         <StudyPassages key={study.id} study={study}/>
         {!mizan && <SourcePair study={study} hash={hash}/>}
         <Dossier study={study} mizan={mizan} studies={studies} hash={hash}/>

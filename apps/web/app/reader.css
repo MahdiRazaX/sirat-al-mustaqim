@@ -120,3 +120,15 @@
   .outcome { margin: 16px 0 20px; }
   .outcome dd { font-size: 21px; }
 }
+.library-page { max-width: 860px; padding-block: clamp(30px,5vw,70px); line-height: 1.65; overflow-wrap: anywhere; }
+.library-page h1 { font-size: clamp(34px,4vw,58px); font-weight: normal; margin: 12px 0 24px; color: var(--emerald); }
+.library-page h2 { font-size: clamp(25px,3vw,33px); margin: 14px 0 8px; }
+.library-report { border-block-start: 1px solid var(--border); margin-top: 22px; padding-block: 23px 6px; }
+.library-report h3 { font-size: 19px; margin: 0; }
+.library-report p { white-space: pre-line; }
+.library-page input { min-width: 0; }
+.verdict .balance { max-width: 300px; margin: 18px auto; }
+.verdict .balance svg { width: 182px; }
+.verdict .balance figcaption { font-size: 16px; font-weight: normal; }
+.english-results .search-options label { min-width: 0; max-width: 100%; }
+.english-results .search-options select { max-width: 100%; min-width: 0; }

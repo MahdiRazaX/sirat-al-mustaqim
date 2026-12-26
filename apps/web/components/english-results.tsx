@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { readerURL } from "../lib/quran-reference";
+import { chapters } from "../lib/chapters";
 import { topics } from "../lib/topics";
 
 interface Match { witnesses:unknown; contexts: unknown; surah: number; ayah: number; text: string; studies: string[] | null }
@@ -69,7 +70,7 @@ export function EnglishResults({ params }: {params: string}) {
       </select></label>
       <label>Chapter <select value={options.get("surah") || ""} onChange={e => router.push(url("surah", e.target.value))}>
         <option value="">All surahs</option>
-        {Array.from({length:114}, (_,i) => <option key={i} value={i+1}>Surah {i+1}</option>)}
+        {chapters.map(c=><option key={c.number} value={c.number}>Surah {c.number} · {c.name}</option>)}
       </select></label>
     </div>
     {failed ? <p role="alert">English search is unavailable. <button className="text-link" onClick={() => { setFailed(false); retry(n => n+1); }}>Try again</button></p>
@@ -85,12 +86,16 @@ export function EnglishResults({ params }: {params: string}) {
           <ol start={10*(page-1)+1}>{results.verses.map(v => <li key={v.surah+":"+v.ayah}>
             <Link className="verse-number" href={readerURL(v.surah,v.ayah)}>Quran {v.surah}:{v.ayah}</Link>
             <p lang="en" translate="no"><SearchText text={v.text} query={options.get("q") ?? ""}/></p>
+            {!v.studies?.length && <details><summary>Explore related research</summary>
+              <p>No dedicated study for this verse yet. Search these words in the other collections.</p>
+              <div className="study-links"><a href="#research">Mizan and Turath matches</a><Link prefetch={false} href={"/turath/hadith/?q="+encodeURIComponent(options.get("q")??"")}>Hadith search</Link></div>
+            </details>}
             {v.studies?.map(id => {
               const topic = topics.find(t => t.id === id)!;
               return <div className="study-links" key={id}>
                 <strong>{topic.related ? "Related study · " : ""}{topic.name}</strong>
-                <Link href={"/mizan/#"+id}>Mizan</Link><Link href={"/turath/#"+id}>Turath</Link>
-                <Link href={"/mizan/#"+id+"-evidence"}>Evidence matrix</Link>
+                <Link href={"/mizan/"+id+"/"}>Mizan</Link><Link href={"/turath/#"+id}>Turath</Link>
+                <Link href={"/mizan/"+id+"/#"+id+"-matrix"}>View scale</Link>
                 <Link href={"/turath/#"+id+"-sources"}>Source records</Link>
               </div>;
             })}

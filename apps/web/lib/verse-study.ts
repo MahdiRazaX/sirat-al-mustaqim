@@ -51,7 +51,7 @@ export function readStudies(payload: unknown): VerseStudy[] {
     if (s.review !== "pending" || !Array.isArray(s.references) || !s.references.length
       || !Number.isInteger(s.surah) || Number(s.surah) < 1 || Number(s.surah) > 114
       || !Number.isInteger(s.ayah) || Number(s.ayah) < 1) throw new Error("The study’s references could not be verified.");
-    const guide = s.guide == null ? undefined : readGuide(s.guide, s.references.map(r => field(object(r), "id", slug)));
+    const guide = s.guide == null || (s.method==="AI cross-reading v1" && object(s.guide).type==="cross-reading") ? undefined : readGuide(s.guide, s.references.map(r => field(object(r), "id", slug)));
     const contexts = Array.isArray(s.contexts) ? s.contexts.map(rawContext => {
       const c = object(rawContext);
       const target = field(c,"target",slug);

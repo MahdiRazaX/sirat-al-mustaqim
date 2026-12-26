@@ -7,7 +7,7 @@
 
 An open-source Islamic research platform built around three permanent pillars: **Quran**, **Mizan**, and **Turath**. The project presents a disclosed Twelver Shia editorial perspective, with serious Sunni comparison, traceable sources, and room for scholarly challenge.
 
-The protected reading preview connects 6,236 Arabic and English verse pairs with sixteen studies. Study links cover 29 verses, including [context passages](docs/adr/0008-context-passages.md). The [manuscript filter](docs/adr/0010-manuscript-passages.md) covers 63 verses, five of which also have study links. Read Arabic and English alongside a study, compare interpretations in Mizan and inspect the source record in Turath. Vercel protects the deployment. The reader requires no separate account. [Read all 16 public AI assessments](research/editions/README.md). Each includes an objection, a test and a bibliography. Human endorsement is optional. [Publication method](docs/adr/0014-ai-editions.md). [Reading edition](docs/adr/0005-reading-edition.md).
+[Search the English Quran](https://sirat-al-mustaqim.vercel.app/search/?q=slumber) across 6,236 Arabic and English verse pairs. Follow linked verses to [Mizan](https://sirat-al-mustaqim.vercel.app/mizan/) for the competing readings and [Turath](https://sirat-al-mustaqim.vercel.app/turath/) for source records. The [50 AI editions](research/editions/README.md) include 16 original studies and 34 related verse readings. Human endorsement is optional. Explore [history and people](https://sirat-al-mustaqim.vercel.app/timeline/) or [search hadith](https://sirat-al-mustaqim.vercel.app/turath/hadith/). [Publication method](docs/adr/0014-ai-editions.md) · [Reading edition](docs/adr/0005-reading-edition.md).
 
 ## Run locally
 
@@ -34,7 +34,7 @@ The public source repository does not include a prebuilt export. Build it before
 ## Explore the preview
 
 - **Quran** opens a numbered reference, Ayat al-Kursi by name, or an exact pasted Arabic verse. Search all 6,236 English verses by words or phrase, with optional surah and linked-study filters. Read Tanzil Uthmani v1.1 with Talal Itani’s ClearQuran Allah Edition, hide English, or copy the original Arabic.
-- **Mizan** lets readers compare the citations of any two arguments or transmission notes within a study. It presents sixteen evidence matrices with non-directional scales, objections, shared chains, source links and reading guides.
+- **Mizan** lets readers compare the citations of any two arguments or transmission notes within a study. It presents fifty comparisons with qualitative scales, objections, shared chains, source links and reading guides.
 - **Turath** lists 80 records. These include 76 study sources and four independent heritage readings. Browse the catalogue by collection, tradition and attributed assessment. Compare two records from one study and share a link to that pair. Full report and tafsir texts stay with their respective editions.
 - The directory accepts numeric verse references and English or Arabic topic names. The older article and library links lead into the new reader.
 - The app omits sign-in, the editorial workspace, AI answers and demonstration screens. Earlier development components and database tests remain in the repository. Scholarly publication stays disabled.

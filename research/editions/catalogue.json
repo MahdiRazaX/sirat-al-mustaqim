@@ -73,6 +73,2119 @@
     ]
   },
   {
+    "id": "context-1-5",
+    "claim": "Dependence on God can include learning from people",
+    "verse": "1:5",
+    "digest": "0e4e7af2b399f68e3d644f1e9460efeaf83022924dba6e851bf220b1e11a4466",
+    "issued": "2026-12-26T05:19:24.5032+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Distinguish a guide whose claims can be checked against revelation from one who claims an independent source of authority.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The speaker addresses God in 1:5 and asks for direction in 1:6. A teacher can be a means through which that prayer is answered. The passage identifies whom the worshipper petitions without specifying every means of help. Read 1:5 alongside 1:6. The secondary sources concern the related question. They need not comment directly on 1:5.",
+      "challenge": "A teacher treated as independently decisive would compete with the dependence expressed in the prayer."
+    },
+    "evidence": "46c35fcbe75c359fb936a4edfea94eaf57d83e2f9a97d7098781d4fe4e4e137c",
+    "question": "Does asking God for help rule out every human guide?",
+    "citations": [
+      {
+        "id": "light-1-6",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/surah-al-fatiha-chapter-1",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 1 · Al-Fātiḥah · 1:6",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-1-6",
+        "url": "https://quran.com/1:6/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 1:6",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "maani-22-3",
+        "url": "https://thaqalayn.com/hadith/28/1/22/3",
+        "work": "Maʿānī al-akhbār",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Book 1 · chapter 22 · hadith 3",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "grammar-1-6",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=1&verse=6",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "1:6 · syntactic treebank · words 1–3",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-395a",
+        "url": "https://sunnah.com/muslim:395a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 395a · the final petition",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-1-7",
+    "claim": "The description supplies a criterion",
+    "verse": "1:7",
+    "digest": "a0a7b134499282ce08e7b451b0c43d3c46a21321cedfca4c292f82b6e285fcfb",
+    "issued": "2026-12-26T05:19:24.566776+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Look for language ruling out further examples in the identifying report, then assess how that restriction is transmitted.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 1:7 describes people by the favour they receive. A commentary can illustrate that category with named exemplars, but the description alone supplies no names. Compare the different functions of the guidance petition and the identification of a guide in the 1:6 sources. Read 1:7 alongside 1:6. The secondary sources concern the related question. They need not comment directly on 1:7.",
+      "challenge": "A transmitted explanation might specify a group that readers cannot identify from the words alone."
+    },
+    "evidence": "161b331fd5c04a80d9562b261e0f5e2d970c624fb0bd098030f127898cbaedc4",
+    "question": "Does the last verse of al-Fātiḥah name a closed group?",
+    "citations": [
+      {
+        "id": "light-1-6",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/surah-al-fatiha-chapter-1",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 1 · Al-Fātiḥah · 1:6",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-1-6",
+        "url": "https://quran.com/1:6/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 1:6",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "maani-22-3",
+        "url": "https://thaqalayn.com/hadith/28/1/22/3",
+        "work": "Maʿānī al-akhbār",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Book 1 · chapter 22 · hadith 3",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "grammar-1-6",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=1&verse=6",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "1:6 · syntactic treebank · words 1–3",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-395a",
+        "url": "https://sunnah.com/muslim:395a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 395a · the final petition",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-16-44",
+    "claim": "Explaining a message can involve more than repetition",
+    "verse": "16:44",
+    "digest": "08d08cd51e8d05ce16aa03b8b9318cd8dc0457c83cee9decd48eb3a2dc04f0cf",
+    "issued": "2026-12-26T05:19:25.330611+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Compare a case of a practical explanation with a report that only records recitation. Identify what authority is claimed for each.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 16:44 distinguishes revelation from the task of making it clear to the audience. This provides a reason to examine teaching as its own category when interpreting 53:3. It leaves the scope of protection from error a further issue. Read 16:44 alongside 53:3. The secondary sources concern the related question. They need not comment directly on 16:44.",
+      "challenge": "Delivering a text clearly can itself be a form of explanation without adding further doctrine."
+    },
+    "evidence": "ebb16e9e1f092ec0d29ce501eb26c6abe7895609679210f932dba576cbdb9321",
+    "question": "Can prophetic explanation have a teaching role beyond recitation?",
+    "citations": [
+      {
+        "id": "kathir-infallibility",
+        "url": "https://quran.com/53:3/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 53:3",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-infallibility",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=53&verse=3",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "53:3 · syntax",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "abudawud-3646",
+        "url": "https://sunnah.com/abudawud:3646",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 3646",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-infallibility",
+        "url": "https://thaqalayn.com/quran/53/3",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 53:3",
+        "tradition": "Twelver Shia"
+      }
+    ]
+  },
+  {
+    "id": "context-19-6",
+    "claim": "The request leaves the object of inheritance open",
+    "verse": "19:6",
+    "digest": "b8276f5e2df35d0d2ca71bb6fae2d5a3225a8a811cd58c6f3006b67ab15d8c98",
+    "issued": "2026-12-26T05:19:25.026784+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Compare the goods, responsibilities and qualifications named around 19:5–6 and 27:15–16 before importing a single sense into both passages.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 19:6 joins inheritance from a person to inheritance from a family. That combination permits a question about continuity of a family vocation. As in 27:16, identifying the heir is only one part of identifying the inheritance. Read 19:6 alongside 27:16. The secondary sources concern the related question. They need not comment directly on 19:6.",
+      "challenge": "An ordinary estate also passes through a family. A request for a worthy heir is compatible with concern about property."
+    },
+    "evidence": "b38edf42d18be8f4a2c944767197257b3dd0d24a5a28ce55d40e6bdca97598be",
+    "question": "Does asking for an heir determine what is inherited?",
+    "citations": [
+      {
+        "id": "kathir-fadak",
+        "url": "https://quran.com/27:16/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 27:16",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-fadak",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(27:16:1)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "27:16 · word 1",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-fadak",
+        "url": "https://thaqalayn.com/quran/27/16",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 27:16",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-1759a",
+        "url": "https://sunnah.com/muslim:1759a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 1759a",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4240",
+        "url": "https://sunnah.com/bukhari:4240",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 4240",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-2-177",
+    "claim": "The combination can describe a class",
+    "verse": "2:177",
+    "digest": "9ee1cab32d94c46d4174274470c4a5f0ab13b8c3ce61fc52c2b6af4e178e3986",
+    "issued": "2026-12-26T05:19:24.96701+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Test the temporal reading of the final clause and then look for evidence that the occasion restricts the rule.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 2:177 combines belief, giving and worship in a broad description of righteousness. Consequently those features alone cannot establish an exclusive individual in 5:55. The final clause about bowing does the additional argumentative work. Read 2:177 alongside 5:55. The secondary sources concern the related question. They need not comment directly on 2:177.",
+      "challenge": "Giving at the very moment of bowing could distinguish a particular occasion from the general pattern."
+    },
+    "evidence": "ca3723f46b5f00bfde794f2992e414c05444a0404f3b6e4f88addfcfaa87509f",
+    "question": "Does mentioning prayer and giving identify only one believer?",
+    "citations": [
+      {
+        "id": "kafi-1-4-64-4",
+        "url": "https://thaqalayn.com/hadith/1/4/64/4",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 1 · book 4 · chapter 64 · hadith 4, opening and grading panel",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "tabari-5-55",
+        "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya55.html",
+        "work": "Al-Ṭabarī · Jāmiʿ al-bayān",
+        "checked": "2026-12-14",
+        "edition": "King Saud University Arabic digital edition",
+        "locator": "5:55 · reports 12210–12214 and note 77",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "light-5-55",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-al-maidah-verses-51-56-relation-muslims-their-opponents",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 4 · Section 8 · 5:55",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-5-55",
+        "url": "https://quran.com/5:55/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 5:55",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kathir-ar-5-55",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya55.html",
+        "work": "Ibn Kathīr · Tafsīr al-Qurʾān al-ʿaẓīm",
+        "checked": "2026-12-14",
+        "edition": "King Saud University Arabic digital edition",
+        "locator": "5:55 · Ibn Mardawayh’s route via al-Ḍaḥḥāk and the following comment",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-5-55",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=5&verse=55",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "Syntactic treebank · 5:55 · words 1–13",
+        "tradition": "Arabic grammar"
+      }
+    ]
+  },
+  {
+    "id": "context-2-186",
+    "claim": "Direct prayer and instruction can coexist",
+    "verse": "2:186",
+    "digest": "626fbf863c2bfebba8df2000b21970c4c46611c5073af460e6efb71ea436d358",
+    "issued": "2026-12-26T05:19:24.622497+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Compare a claim about how to pray with a claim that prayer is impossible without an intermediary. Only the latter requires that additional condition.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The two directions of response in 2:186 matter. God answers the caller and calls for a response from the person praying. Guidance can concern how to respond, even where access to God is direct. Read 2:186 alongside 1:6. The secondary sources concern the related question. They need not comment directly on 2:186.",
+      "challenge": "A reader may take the unmediated address as a warning against making access conditional on a teacher."
+    },
+    "evidence": "5d5d9641b1816115ff9d47e11949639724459ee9a1511d8878a406dade8f6197",
+    "question": "Does divine nearness eliminate the need for instruction?",
+    "citations": [
+      {
+        "id": "light-1-6",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/surah-al-fatiha-chapter-1",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 1 · Al-Fātiḥah · 1:6",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-1-6",
+        "url": "https://quran.com/1:6/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 1:6",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "maani-22-3",
+        "url": "https://thaqalayn.com/hadith/28/1/22/3",
+        "work": "Maʿānī al-akhbār",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Book 1 · chapter 22 · hadith 3",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "grammar-1-6",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=1&verse=6",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "1:6 · syntactic treebank · words 1–3",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-395a",
+        "url": "https://sunnah.com/muslim:395a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 395a · the final petition",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-2-30",
+    "claim": "Different settings require a separate argument for transfer",
+    "verse": "2:30",
+    "digest": "9eb4e68489325775d704f56803e6ae0d42bf388fa975734ffcd174cae4bef252",
+    "issued": "2026-12-26T05:19:25.382003+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Specify which features remain constant between the two accounts and which text extends those features to a later community.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 2:30 presents an announcement to the angels. Verse 2:124 concerns a covenant and the question of descendants. Both involve divine initiative, but the subjects and conditions differ. A shared origin does not identify every later procedure. Read 2:30 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 2:30.",
+      "challenge": "A repeated pattern of divine initiative could count in favour of a general principle of designation."
+    },
+    "evidence": "2b95cf1e76060d98aa700e42413cb82a7937c161dc75fdaec7e0f9240f2eb026",
+    "question": "Does the term for a successor establish one universal appointment process?",
+    "citations": [
+      {
+        "id": "kathir-imamate",
+        "url": "https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 2:124",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-imamate",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=2&verse=124",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "2:124 · syntax",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-imamate",
+        "url": "https://thaqalayn.com/quran/2/124",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 2:124",
+        "tradition": "Twelver Shia"
+      }
+    ]
+  },
+  {
+    "id": "context-20-109",
+    "claim": "Intercession depends on divine authorization",
+    "verse": "20:109",
+    "digest": "ace16c6325e684c07f7b67ba62c6463b9b5bb3f04f6e1111e30a0f8911f125a3",
+    "issued": "2026-12-26T05:19:24.682744+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Identify a text specifying the reach of the permission and whether approval concerns the speaker, the words, or the beneficiary.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 2:255 makes permission a condition. Verse 20:109 also directs attention to approval of speech. Read together they distinguish whether intercession is possible from who controls its effect. Read 20:109 alongside 2:255. The secondary sources concern the related question. They need not comment directly on 20:109.",
+      "challenge": "A granted office might carry broad discretion even when it originates in a superior authority."
+    },
+    "evidence": "61d858d0c92d5694ef11ed676e00455e83deddfa3db7657c74d2e987bff9efc6",
+    "question": "Does permission establish a right to intercede independently?",
+    "citations": [
+      {
+        "id": "kafi-8-1-143-1",
+        "url": "https://thaqalayn.com/hadith/8/1/143/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 8, book 1, chapter 143, hadith 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-2-255",
+        "url": "https://quran.com/2:255/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 2:255",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "reflective-2-255",
+        "url": "https://al-islam.org/light-quran-analytical-reflective-tafsir-volume-3/commentary-2nd-chapter-verses-253-286",
+        "work": "Light of the Quran · Analytical and Reflective Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 3 · commentary on 2:253–286 · verse 255 · discussion of kursiyy",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "grammar-2-255",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=2&verse=255",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "2:255 · syntactic treebank · words 1–50",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "abudawud-1460",
+        "url": "https://sunnah.com/abudawud:1460",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 1460 · book 8, hadith 45",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-810",
+        "url": "https://sunnah.com/muslim:810",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 810 · book 6, hadith 313",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-20-30",
+    "claim": "An analogy can select a relationship of service",
+    "verse": "20:30",
+    "digest": "faca79544cbaf5b9e43c3ba07a0ecbc5bbf12c2216b1d0e87c2a08fc1b564985",
+    "issued": "2026-12-26T05:19:25.657149+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "List each shared and unshared feature before deciding which feature the wording in the Tabuk reports emphasizes.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "In 20:29–30 the helper requested is a brother. A comparison built on the function of assistance can preserve closeness without repeating every feature of the original family relationship. That makes the scope of the comparison central. Read 20:30 alongside 20:29. The secondary sources concern the related question. They need not comment directly on 20:30.",
+      "challenge": "A relationship framed in family terms can deliberately express a rank stronger than ordinary assistance."
+    },
+    "evidence": "5ba374142a600377575c9085bdebc3bfe6cde6e86a33f4449958e60ada873d92",
+    "question": "Does every attribute of Aaron transfer to the person compared with him?",
+    "citations": [
+      {
+        "id": "glimpses-manzilah",
+        "url": "https://al-islam.org/message-thaqalayn/vol-6-no-2-winter-2001/glimpses-shiism-musnad-hanbal-kazim-tabatabai/2-hadith-manzila",
+        "work": "Glimpses of Shiism in the Musnad of Ibn Hanbal",
+        "checked": "2026-12-19",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Message of Thaqalayn · vol. 6 no. 2 · section 2",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "grammar-20-29",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(20:29:3)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "20:29 · word 3",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2404a",
+        "url": "https://sunnah.com/muslim:2404a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2404a · report of Saʿd",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4416",
+        "url": "https://sunnah.com/bukhari:4416",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 4416 · expedition to Tabuk",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-20-32",
+    "claim": "Participation can occur during a mission",
+    "verse": "20:32",
+    "digest": "e1566fcc977ea413113400ae64e86ad112401131d13045d2e15667399baf403e",
+    "issued": "2026-12-26T05:19:25.754482+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Find evidence distinguishing preparation for an office from an actual designation to hold it after the principal’s death.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The request in 20:32 concerns participation in a task. Two people can carry a responsibility together before either leaves office. A posthumous succession argument therefore needs a premise about duration. Read 20:32 alongside 20:29. The secondary sources concern the related question. They need not comment directly on 20:32.",
+      "challenge": "Entrusting someone with a central role may prepare them for later leadership."
+    },
+    "evidence": "696c744f81935c192703736c796d58e72220fd61e447705cbe004dbc77ea028d",
+    "question": "Is sharing a task equivalent to inheriting the task?",
+    "citations": [
+      {
+        "id": "glimpses-manzilah",
+        "url": "https://al-islam.org/message-thaqalayn/vol-6-no-2-winter-2001/glimpses-shiism-musnad-hanbal-kazim-tabatabai/2-hadith-manzila",
+        "work": "Glimpses of Shiism in the Musnad of Ibn Hanbal",
+        "checked": "2026-12-19",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Message of Thaqalayn · vol. 6 no. 2 · section 2",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "grammar-20-29",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(20:29:3)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "20:29 · word 3",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2404a",
+        "url": "https://sunnah.com/muslim:2404a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2404a · report of Saʿd",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4416",
+        "url": "https://sunnah.com/bukhari:4416",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 4416 · expedition to Tabuk",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-21-73",
+    "claim": "Guidance has a distinct function",
+    "verse": "21:73",
+    "digest": "27ec4df9f1f680f1b9262d900a1983421232d7d51bce6ca9c5b517f61c59bebc",
+    "issued": "2026-12-26T05:19:25.438198+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Look for wording that makes control of government a necessary condition of the guidance being described.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The description in 21:73 connects leadership with guidance, worship and good works. It offers a way to discuss an Imam’s function even when territorial rule is disputed. It does not specify every power of such a leader. Read 21:73 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 21:73.",
+      "challenge": "Public authority might be one means through which the stated duties are carried out."
+    },
+    "evidence": "8dccd14608e8e882e1338b81acd8ec91916716e4324ae9ba490119a3f0a18bf2",
+    "question": "Is guiding by divine command equivalent to holding political power?",
+    "citations": [
+      {
+        "id": "kathir-imamate",
+        "url": "https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 2:124",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-imamate",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=2&verse=124",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "2:124 · syntax",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-imamate",
+        "url": "https://thaqalayn.com/quran/2/124",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 2:124",
+        "tradition": "Twelver Shia"
+      }
+    ]
+  },
+  {
+    "id": "context-24-55",
+    "claim": "The promise identifies conditions and a change of state",
+    "verse": "24:55",
+    "digest": "c4af787a66f691bac30b8c365a6a637d486d2c76eacb1ca50e14f1a457096a1b",
+    "issued": "2026-12-26T05:19:26.170435+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Evaluate the chain and wording of the dating evidence separately from the thematic comparison.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 24:55 describes believers, righteous conduct and the prospect of security. It does not name a date. The comparison with 28:5 may strengthen a theme of reversal without supplying a chronology. Read 24:55 alongside 28:5. The secondary sources concern the related question. They need not comment directly on 24:55.",
+      "challenge": "A separate report might connect the promise to a particular future leader or event."
+    },
+    "evidence": "d33727d0e41579f19d4b83006c1d1f0122c8796b36c56440e85fe38a655b4267",
+    "question": "Does a promise of security establish a timetable?",
+    "citations": [
+      {
+        "id": "kafi-80",
+        "url": "https://thaqalayn.com/hadith/1/4/80/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 1 · book 4 · chapter 80 · hadith 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-occultation",
+        "url": "https://quran.com/28:5/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 28:5",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-occultation",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(28:5:10)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "28:5 · word 10",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "abudawud-4284",
+        "url": "https://sunnah.com/abudawud:4284",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 4284",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-occultation",
+        "url": "https://thaqalayn.com/quran/28/5",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 28:5",
+        "tradition": "Twelver Shia"
+      }
+    ]
+  },
+  {
+    "id": "context-26-215",
+    "claim": "The response of believers matters alongside kinship",
+    "verse": "26:215",
+    "digest": "3c6ed183b32016fb245adee3bfb056e7ce5dd0ab62885d9115d74c19c5ccf41d",
+    "issued": "2026-12-26T05:19:26.282563+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Separate the basis for gathering the family from the words allegedly assigning an office to one participant.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "After the instruction concerning relatives in 26:214, the next verse directs care toward believers who follow. The shift makes it difficult to infer a general right to office from kinship alone. Read 26:215 alongside 26:214. The secondary sources concern the related question. They need not comment directly on 26:215.",
+      "challenge": "A report could single out one relative because of a distinctive response to the summons."
+    },
+    "evidence": "9ac6dd5a5d7bbe8369813d430c15465e497d54c0876dd0526837c8b51ad7fe86",
+    "question": "Does a warning to relatives imply authority for every relative?",
+    "citations": [
+      {
+        "id": "kathir-succession",
+        "url": "https://quran.com/26:214/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 26:214",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-succession",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(26:214:1)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "26:214 · word 1",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-succession",
+        "url": "https://thaqalayn.com/quran/26/214",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 26:214",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-2387",
+        "url": "https://sunnah.com/muslim:2387",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2387",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4770",
+        "url": "https://sunnah.com/bukhari:4770",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 4770",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-28-4",
+    "claim": "The persecuted people in the preceding scene",
+    "verse": "28:4",
+    "digest": "8d1e64d6f35bc25154a796261ba63064d5d82c94c13121ffa50fe1eef4937377",
+    "issued": "2026-12-26T05:19:26.110705+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Distinguish a claim about the first audience from an argument that the same pattern can recur.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 28:4 establishes a ruler, a divided population and a persecuted group. The next verse announces a reversal of weakness. Reading the two together identifies a historical setting before considering a later application. Read 28:4 alongside 28:5. The secondary sources concern the related question. They need not comment directly on 28:4.",
+      "challenge": "A later application can preserve the pattern even when it does not share the original participants."
+    },
+    "evidence": "ec1e71c4bae66643d7531aa2687dfb1bfcc6e6c4e04ccb7474a2ace5a07a768e",
+    "question": "Who is the immediate subject of the promise in 28:5?",
+    "citations": [
+      {
+        "id": "kafi-80",
+        "url": "https://thaqalayn.com/hadith/1/4/80/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 1 · book 4 · chapter 80 · hadith 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-occultation",
+        "url": "https://quran.com/28:5/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 28:5",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-occultation",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(28:5:10)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "28:5 · word 10",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "abudawud-4284",
+        "url": "https://sunnah.com/abudawud:4284",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 4284",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-occultation",
+        "url": "https://thaqalayn.com/quran/28/5",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 28:5",
+        "tradition": "Twelver Shia"
+      }
+    ]
+  },
+  {
+    "id": "context-3-159",
+    "claim": "Consultation and final resolve are distinct steps",
+    "verse": "3:159",
+    "digest": "279f9937468ffd19b7cd95a558eac89c827d2cda13b674c7e99aa74a53cfd950",
+    "issued": "2026-12-26T05:19:26.226434+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Compare who is addressed and who resolves the matter in each passage. Identify an additional rule if a voting procedure is claimed.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 3:159 moves from pardon and consultation to resolve and trust. A duty to hear others does not itself tell readers how to count votes or define a quorum. The distinction matters when assessing Saqifah. Read 3:159 alongside 42:38. The secondary sources concern the related question. They need not comment directly on 3:159.",
+      "challenge": "The communal formulation in 42:38 may support stronger collective participation than the singular address in this passage."
+    },
+    "evidence": "b3d85d2ae70c358e27e3470f949a2d65a2d3504a2cd94ec81e0dc00f49153d5a",
+    "question": "Does seeking counsel determine how a decision is counted?",
+    "citations": [
+      {
+        "id": "kathir-saqifah",
+        "url": "https://quran.com/42:38/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 42:38",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-saqifah",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(42:38:7)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "42:38 · word 7",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-saqifah",
+        "url": "https://thaqalayn.com/quran/42/38",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 42:38",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "bukhari-6830",
+        "url": "https://sunnah.com/bukhari:6830",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 6830",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-7218",
+        "url": "https://sunnah.com/bukhari:7218",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 7218",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-3-59",
+    "claim": "The analogy addresses the specified point of comparison",
+    "verse": "3:59",
+    "digest": "f2d45fe8bac9860b0432e2c295e2c1eb3d5ceb2792ee83fd325d218ae79bca7c",
+    "issued": "2026-12-26T05:19:25.870575+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Identify what objection the analogy answers and test whether a wider claim helps answer that objection.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 3:59 draws a comparison in an argument about creation. Its explanatory force depends on a shared feature. This illustrates why a claim about rank in the nearby invitation to mutual invocation needs its own textual basis. Read 3:59 alongside 3:61. The secondary sources concern the related question. They need not comment directly on 3:59.",
+      "challenge": "A comparison can carry implications beyond its most explicit feature when the context supports them."
+    },
+    "evidence": "f82584d881f2ec990337c420f7b39f1d20f40162f57776a3ddf8577a53b82d22",
+    "question": "Does the comparison of two creations make every attribute identical?",
+    "citations": [
+      {
+        "id": "light-3-61",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-6-surah-aal-imran-verses-55-64-promise-rescue-jesus",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 3 · Section 6 · 3:61",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-3-61",
+        "url": "https://quran.com/3:61/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 3:61",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-2999",
+        "url": "https://sunnah.com/tirmidhi:2999",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2999 · commentary on 3:61",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-3-61",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=3&verse=61",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "3:61 · syntactic treebank · words 1–25",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2404d",
+        "url": "https://sunnah.com/muslim:2404d",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2404d · third merit",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-3-64",
+    "claim": "Shared premises can coexist with disagreement",
+    "verse": "3:64",
+    "digest": "5d4fb3ad0bb84cc0ba801fd87cd633f02f1708fea986fd327b2455bb8c25b76d",
+    "issued": "2026-12-26T05:19:25.92629+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Check the addressees and source accounts of the discussions before reconstructing their historical order.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The appeal in 3:64 identifies terms on which discussion can proceed. Read beside 3:61, it shows why a challenge and a proposal for common ground need not be mutually exclusive. Read 3:64 alongside 3:61. The secondary sources concern the related question. They need not comment directly on 3:64.",
+      "challenge": "The two appeals could address different audiences or moments. Their literary proximity cannot itself establish a sequence of negotiations."
+    },
+    "evidence": "f6f49da77791fca2971394c5bca82094273bf2ba042d3aa368d2fef7af7dc557",
+    "question": "Does an invitation to shared terms erase the earlier dispute?",
+    "citations": [
+      {
+        "id": "light-3-61",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-6-surah-aal-imran-verses-55-64-promise-rescue-jesus",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 3 · Section 6 · 3:61",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-3-61",
+        "url": "https://quran.com/3:61/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 3:61",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-2999",
+        "url": "https://sunnah.com/tirmidhi:2999",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2999 · commentary on 3:61",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-3-61",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=3&verse=61",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "3:61 · syntactic treebank · words 1–25",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2404d",
+        "url": "https://sunnah.com/muslim:2404d",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2404d · third merit",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-32-24",
+    "claim": "Qualifications and appointment are distinguishable",
+    "verse": "32:24",
+    "digest": "8376c996d0cde5f708befce0e02a5f0120fbad437c2d1f8b47ddd72078f29772",
+    "issued": "2026-12-26T05:19:25.482072+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Ask whether two people could display the same patience and certainty. If so, identify what would distinguish their respective authority.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "In 32:24 patience and certainty accompany the appointment of guides. The distinction between the agent appointing and the qualities of those appointed matters. Shared qualities need not imply shared office. Read 32:24 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 32:24.",
+      "challenge": "The qualities could provide a public means of recognizing a leader whose appointment is otherwise unknown."
+    },
+    "evidence": "0fa6edea86ec9eeb2a08daff32f9403bc95f6bb02a32e90255fc5ef27ce9494f",
+    "question": "Does perseverance alone confer an office?",
+    "citations": [
+      {
+        "id": "kathir-imamate",
+        "url": "https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 2:124",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-imamate",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=2&verse=124",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "2:124 · syntax",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-imamate",
+        "url": "https://thaqalayn.com/quran/2/124",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 2:124",
+        "tradition": "Twelver Shia"
+      }
+    ]
+  },
+  {
+    "id": "context-33-32",
+    "claim": "It creates an initial expectation of continuity",
+    "verse": "33:32",
+    "digest": "bc0d78c69640b04dbd3f68f65c91cfbe4377a712916c7b438785f629a7988858",
+    "issued": "2026-12-26T05:19:25.988353+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Mark each change in pronoun and compare the scope it allows with the people named in the cloak reports.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The direct address in 33:32 establishes a starting audience. Readers proposing a change within the next verse must explain it. That expectation is evidence for continuity without making an intervening address impossible. Read 33:32 alongside 33:33. The secondary sources concern the related question. They need not comment directly on 33:32.",
+      "challenge": "A grammatical change and a report tied to the clause could supply exactly the evidence needed for an intervening address."
+    },
+    "evidence": "a1fde20864bf7315c47819547a32b96ed4d80b82c061c424c767e4ceffce0c79",
+    "question": "What weight does the opening address carry?",
+    "citations": [
+      {
+        "id": "kafi-1-4-64-1",
+        "url": "https://thaqalayn.com/hadith/1/4/64/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 1, book 4, chapter 64, hadith 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "light-33-33",
+        "url": "https://al-islam.org/node/29668",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 14 · Section 4 · 33:33",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-33-33",
+        "url": "https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 33:33",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3787",
+        "url": "https://sunnah.com/tirmidhi:3787",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 3787 · exchange with Umm Salamah",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-33-33",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(33:33:20)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "33:33 · word 20 · pronoun",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2424",
+        "url": "https://sunnah.com/muslim:2424",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2424",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-33-34",
+    "claim": "The return strengthens a contextual argument",
+    "verse": "33:34",
+    "digest": "6efff66a5729659888351cd9eed1512d9006f901dc426d9c1e236cf2cdec63f2",
+    "issued": "2026-12-26T05:19:26.054191+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Compare the continuity reading and the parenthetical reading against every pronoun change in 33:32–34.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 33:34 refers to what is recited in the homes. This supports reading the surrounding instructions together. It still allows the possibility that a clause inside that sequence addresses an overlapping group. Read 33:34 alongside 33:33. The secondary sources concern the related question. They need not comment directly on 33:34.",
+      "challenge": "Introducing a second audience and returning to the first requires more explanation than a single continuous address."
+    },
+    "evidence": "f877d5511e5fd29c4e4a41326c8a01d7e409fd98127a5e4e16e14cd2055a8007",
+    "question": "Does a return to the domestic setting decide the intervening clause?",
+    "citations": [
+      {
+        "id": "kafi-1-4-64-1",
+        "url": "https://thaqalayn.com/hadith/1/4/64/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 1, book 4, chapter 64, hadith 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "light-33-33",
+        "url": "https://al-islam.org/node/29668",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 14 · Section 4 · 33:33",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-33-33",
+        "url": "https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 33:33",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3787",
+        "url": "https://sunnah.com/tirmidhi:3787",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 3787 · exchange with Umm Salamah",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-33-33",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(33:33:20)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "33:33 · word 20 · pronoun",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2424",
+        "url": "https://sunnah.com/muslim:2424",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2424",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-33-6",
+    "claim": "A title can define one relationship without defining all others",
+    "verse": "33:6",
+    "digest": "48756373fc34c1756bd8651ac340fc9793908a1ae458fee9c36670e6a75c87e6",
+    "issued": "2026-12-26T05:19:25.154456+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Read 33:32–34 as a unit, then compare the function of its address with the legal and social relationships in 33:6.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 33:6 distinguishes the Prophet’s relation to believers, the wives’ maternal designation and claims of kinship. Those functions can differ. One title cannot settle the exact scope of the purification clause by itself. Read 33:6 alongside 33:33. The secondary sources concern the related question. They need not comment directly on 33:6.",
+      "challenge": "The surrounding address to the wives gives a stronger contextual reason for inclusion than the title alone."
+    },
+    "evidence": "95ea44e5e4eeac332a9e3dddbec2ef372bab38f2f3ca01737d1af73d44892dac",
+    "question": "Does an honorific determine every household category?",
+    "citations": [
+      {
+        "id": "kafi-1-4-64-1",
+        "url": "https://thaqalayn.com/hadith/1/4/64/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 1, book 4, chapter 64, hadith 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "light-33-33",
+        "url": "https://al-islam.org/node/29668",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 14 · Section 4 · 33:33",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-33-33",
+        "url": "https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 33:33",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3787",
+        "url": "https://sunnah.com/tirmidhi:3787",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 3787 · exchange with Umm Salamah",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-33-33",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(33:33:20)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "33:33 · word 20 · pronoun",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2424",
+        "url": "https://sunnah.com/muslim:2424",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2424",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-4-135",
+    "claim": "Justice can require evidence against one’s own side",
+    "verse": "4:135",
+    "digest": "867ade2128be1dd3a94cef3071b9768b7257df3269e9c98075641efb71a8c2ef",
+    "issued": "2026-12-26T05:19:24.854486+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Apply the same reliability criteria with the parties’ names concealed. Check whether changing the labels changes the result.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 4:135 explicitly brings self-interest and kinship into the test of testimony. A method that accepts favourable reports on a lower standard than adverse ones fails this test even if the preferred conclusion is true. Read 4:135 alongside 4:40. The secondary sources concern the related question. They need not comment directly on 4:135.",
+      "challenge": "Witnesses can have unequal access and reliability. Identical treatment of unequal witnesses could obscure that difference."
+    },
+    "evidence": "0c4e9e42f08568a7c47b4d9310af0be292d7e077167572b3862fff3c58216007",
+    "question": "Can family loyalty excuse adverse testimony?",
+    "citations": [
+      {
+        "id": "kathir-divine-justice",
+        "url": "https://quran.com/4:40/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 4:40",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-divine-justice",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=4&verse=40",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "4:40 · syntax",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-divine-justice",
+        "url": "https://thaqalayn.com/quran/4/40",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 4:40",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-2577a",
+        "url": "https://sunnah.com/muslim:2577a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2577a",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-4-58",
+    "claim": "A standard of conduct leaves appointment open",
+    "verse": "4:58",
+    "digest": "2902fba673ff6bd907c40bf452d4fb7020a04626b6e7795dcbb4843685303f85",
+    "issued": "2026-12-26T05:19:24.79795+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Find an identification of the trust and its recipient that is independent of the disputed appointment.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 4:58 joins returning trusts with fair judgment. That makes misuse of office open to criticism, but two candidates could satisfy the same standard. The covenant argument in 2:124 asks a further question about eligibility. Read 4:58 alongside 2:124. The secondary sources concern the related question. They need not comment directly on 4:58.",
+      "challenge": "A source might construe the trust itself as a designated office owed to a specific recipient."
+    },
+    "evidence": "b6074eb3ae70339321301e62b6869268cdfc349ad5e949efee137d8f234191fb",
+    "question": "Does a duty to judge justly identify the judge?",
+    "citations": [
+      {
+        "id": "kathir-imamate",
+        "url": "https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 2:124",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-imamate",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=2&verse=124",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "2:124 · syntax",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-imamate",
+        "url": "https://thaqalayn.com/quran/2/124",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 2:124",
+        "tradition": "Twelver Shia"
+      }
+    ]
+  },
+  {
+    "id": "context-4-7",
+    "claim": "Entitlement and estate classification are separate",
+    "verse": "4:7",
+    "digest": "92912e373bf237a0c0637bcb2fafd278d050033e6fdcdfedd2e0d07eeb253a84",
+    "issued": "2026-12-26T05:19:25.090796+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Identify the document or report establishing the asset’s status, then test any exception independently of the claimant’s identity.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 4:7 includes women among those entitled to inherit. Applying the rule to a specified asset also requires showing that the asset belonged to the estate. This separates the general principle from the dispute recorded in the Fadak reports. Read 4:7 alongside 27:16. The secondary sources concern the related question. They need not comment directly on 4:7.",
+      "challenge": "An exception to a general entitlement needs a sufficient evidentiary basis. Merely asserting a different classification would be circular."
+    },
+    "evidence": "dcb4702f634779a40289f6da428b56a3d71cf039539e1c9af7a3071c284af270",
+    "question": "Does a general inheritance share settle a disputed estate?",
+    "citations": [
+      {
+        "id": "kathir-fadak",
+        "url": "https://quran.com/27:16/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 27:16",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-fadak",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(27:16:1)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "27:16 · word 1",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-fadak",
+        "url": "https://thaqalayn.com/quran/27/16",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 27:16",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-1759a",
+        "url": "https://sunnah.com/muslim:1759a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 1759a",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4240",
+        "url": "https://sunnah.com/bukhari:4240",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 4240",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-4-83",
+    "claim": "Assessing reports is a specified exercise of authority",
+    "verse": "4:83",
+    "digest": "c57ffb3d7d1c999c7831e509da6d1ebb4733e59469e6ea1666c1ab5627c7134d",
+    "issued": "2026-12-26T05:19:26.338447+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Compare the task and addressees in each verse, then ask which report identifies the officeholders and which powers it assigns.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The setting in 4:83 is circulation of news about security or danger. The reference to those able to draw conclusions makes competence relevant. That function cannot by itself decide every question about obedience in 4:59. Read 4:83 alongside 4:59. The secondary sources concern the related question. They need not comment directly on 4:83.",
+      "challenge": "The recurrence of the authority expression may support identifying the same people in both verses."
+    },
+    "evidence": "bb8653c1752519c08e9f23d3812eb0eae161fd7b2f05ec49966268162c707d6a",
+    "question": "Is referring news for assessment the same as unconditional obedience?",
+    "citations": [
+      {
+        "id": "kafi-1-4-64-1",
+        "url": "https://thaqalayn.com/hadith/1/4/64/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 1, book 4, chapter 64, hadith 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-4-59",
+        "url": "https://quran.com/4:59/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 4:59",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3788",
+        "url": "https://sunnah.com/tirmidhi:3788",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 3788",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-4-59",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=4&verse=59",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "4:59 · syntactic treebank · words 1–28",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2408a",
+        "url": "https://sunnah.com/muslim:2408a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2408a",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-42-11",
+    "claim": "A bodily analogy needs additional justification",
+    "verse": "42:11",
+    "digest": "17d3ddf763aca4ebe84f9c2760b7bd61e6e1f158bd760420b3e0f8eddbefe477",
+    "issued": "2026-12-26T05:19:24.742457+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Ask whether the source is describing a created object, the divine essence, or an aspect of authority. The first proposition need not entail the second.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The denial of likeness in 42:11 sits alongside language of hearing and seeing. Applying that distinction to 2:255 allows a meaningful claim about divine rule without measuring God by a created object. Read 42:11 alongside 2:255. The secondary sources concern the related question. They need not comment directly on 42:11.",
+      "challenge": "A real created kursī could be affirmed without making God resemble a created body."
+    },
+    "evidence": "9e703c1f21908234a6a22a567832e7e47d17529417d146823735c2b3f8ed7ba2",
+    "question": "Must every image of divine rule be read spatially?",
+    "citations": [
+      {
+        "id": "kafi-8-1-143-1",
+        "url": "https://thaqalayn.com/hadith/8/1/143/1",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 8, book 1, chapter 143, hadith 1",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-2-255",
+        "url": "https://quran.com/2:255/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 2:255",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "reflective-2-255",
+        "url": "https://al-islam.org/light-quran-analytical-reflective-tafsir-volume-3/commentary-2nd-chapter-verses-253-286",
+        "work": "Light of the Quran · Analytical and Reflective Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 3 · commentary on 2:253–286 · verse 255 · discussion of kursiyy",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "grammar-2-255",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=2&verse=255",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "2:255 · syntactic treebank · words 1–50",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "abudawud-1460",
+        "url": "https://sunnah.com/abudawud:1460",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 1460 · book 8, hadith 45",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "muslim-810",
+        "url": "https://sunnah.com/muslim:810",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 810 · book 6, hadith 313",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-5-13",
+    "claim": "A covenant can be breached despite representation",
+    "verse": "5:13",
+    "digest": "0495a01846cce5a94f4704548fd5f4a3f328cf64be78e0ec27e23c7eff8a7561",
+    "issued": "2026-12-26T05:19:26.394416+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Identify the subject of the breach and compare it with the persons whose conduct the argument seeks to establish.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 5:12 describes a covenant and twelve representatives. The next verse discusses breach. This prevents the presence of a representative structure from functioning as a guarantee of the entire community’s conduct. Read 5:13 alongside 5:12. The secondary sources concern the related question. They need not comment directly on 5:13.",
+      "challenge": "Collective breach would not establish that every representative failed. A claim about individual protection remains logically possible."
+    },
+    "evidence": "ee53da76a2e0ff00ae3a9e2067f84022574215796ee3db41cfbae9e9db3bd7f7",
+    "question": "Does the appointment of representatives guarantee collective fidelity?",
+    "citations": [
+      {
+        "id": "kathir-twelve-successors",
+        "url": "https://quran.com/5:12/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 5:12",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-twelve-successors",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=5&verse=12",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "5:12 · syntax",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-twelve-successors",
+        "url": "https://thaqalayn.com/quran/5/12",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 5:12",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-1821a",
+        "url": "https://sunnah.com/muslim:1821a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 1821a",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-7222",
+        "url": "https://sunnah.com/bukhari:7222",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 7222",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-5-3",
+    "claim": "Dating the declaration needs an independent link",
+    "verse": "5:3",
+    "digest": "a8927530a15b9318483bb7eb6680de50523a9905bbe421062757d9860f3e707c",
+    "issued": "2026-12-26T05:19:25.21491+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Identify which account names the location and dates both passages. Separate its chain from reports that mention only the declaration.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The language of completion in 5:3 can be related to the duty of proclamation in 5:67. That conceptual connection does not give a date or identify the subject of the proclamation. Chronology must be argued separately. Read 5:3 alongside 5:67. The secondary sources concern the related question. They need not comment directly on 5:3.",
+      "challenge": "A transmitted account could join the two passages to a single occasion, giving the connection historical force."
+    },
+    "evidence": "3f69518cae4a8315d259102c2d838985c8ac4ea547a026238b47a82d7319cd98",
+    "question": "Does the declaration of completion identify a particular announcement?",
+    "citations": [
+      {
+        "id": "kafi-1-4-64-4",
+        "url": "https://thaqalayn.com/hadith/1/4/64/4",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 1 · book 4 · chapter 64 · hadith 4, opening and grading panel",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "light-5-67",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-10-surah-al-maidah-verses-67-77-christian-deviation-truth",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 4 · Section 10 · 5:67",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-5-67",
+        "url": "https://quran.com/5:67/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 5:67",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3713",
+        "url": "https://sunnah.com/tirmidhi:3713",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 3713",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-5-67",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=5&verse=67",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "5:67 · syntactic treebank · words 1–24",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2408a",
+        "url": "https://sunnah.com/muslim:2408a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2408a",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-5-56",
+    "claim": "The verse describes an alliance and its outcome",
+    "verse": "5:56",
+    "digest": "c927f491a8baadbb73636d4ea6b2c7dfac54723c46d42e5035ede8da539ce3ee",
+    "issued": "2026-12-26T05:19:26.45118+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Read the two verses in sequence and identify whether the name comes from the grammar, the occasion report or a later explanation.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 5:56 shifts attention to those who take the described allegiance and the prospect of victory. This helps explain the communal consequence of 5:55. It does not itself supply the proper name of a beneficiary. Read 5:56 alongside 5:55. The secondary sources concern the related question. They need not comment directly on 5:56.",
+      "challenge": "The preceding verse could have already established a specific referent, making repetition unnecessary."
+    },
+    "evidence": "f1e2cc477084eddfadf480719007fd1815dcc3df7919baa7855441d730a841d4",
+    "question": "Does the promise to a group specify a single officeholder?",
+    "citations": [
+      {
+        "id": "kafi-1-4-64-4",
+        "url": "https://thaqalayn.com/hadith/1/4/64/4",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 1 · book 4 · chapter 64 · hadith 4, opening and grading panel",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "tabari-5-55",
+        "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya55.html",
+        "work": "Al-Ṭabarī · Jāmiʿ al-bayān",
+        "checked": "2026-12-14",
+        "edition": "King Saud University Arabic digital edition",
+        "locator": "5:55 · reports 12210–12214 and note 77",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "light-5-55",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-al-maidah-verses-51-56-relation-muslims-their-opponents",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 4 · Section 8 · 5:55",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-5-55",
+        "url": "https://quran.com/5:55/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 5:55",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "kathir-ar-5-55",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya55.html",
+        "work": "Ibn Kathīr · Tafsīr al-Qurʾān al-ʿaẓīm",
+        "checked": "2026-12-14",
+        "edition": "King Saud University Arabic digital edition",
+        "locator": "5:55 · Ibn Mardawayh’s route via al-Ḍaḥḥāk and the following comment",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-5-55",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=5&verse=55",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "Syntactic treebank · 5:55 · words 1–13",
+        "tradition": "Arabic grammar"
+      }
+    ]
+  },
+  {
+    "id": "context-5-8",
+    "claim": "Hostility increases the need for a fairness check",
+    "verse": "5:8",
+    "digest": "fc31d7953378a359288bceec9e20ee99984ecbcd6d318503c06cd15c27f4ec5b",
+    "issued": "2026-12-26T05:19:24.910523+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Identify evidence of distortion in wording or transmission independently of the witness’s group identity.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 5:8 treats enmity as a danger to the judgment of the witness. A history of conflict can explain caution about a report without settling whether its contents are true. Read 5:8 alongside 4:40. The secondary sources concern the related question. They need not comment directly on 5:8.",
+      "challenge": "Conflict can give a witness an actual motive to distort testimony."
+    },
+    "evidence": "a0d149fd1bb4b092220599b7a949b1a8b57591ddf564d6767f7b0e723eda380e",
+    "question": "Does hostility disqualify a person from fair treatment?",
+    "citations": [
+      {
+        "id": "kathir-divine-justice",
+        "url": "https://quran.com/4:40/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 4:40",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-divine-justice",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=4&verse=40",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "4:40 · syntax",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "nur-divine-justice",
+        "url": "https://thaqalayn.com/quran/4/40",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 4:40",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "muslim-2577a",
+        "url": "https://sunnah.com/muslim:2577a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2577a",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-5-99",
+    "claim": "A general duty can include a special instruction",
+    "verse": "5:99",
+    "digest": "8975b35cd1d5c045009fe399ed06274d7c3b635fb7b57cde4575d19b5b7550a2",
+    "issued": "2026-12-26T05:19:25.27138+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Ask which details of the proposed occasion are independently attested and which are inferred from the force of the command.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "Verse 5:99 describes the task of conveying a message. A general duty and an instruction to fulfil it in one difficult instance can both hold. This removes one objection to a particular reading of 5:67 without proving that occasion. Read 5:99 alongside 5:67. The secondary sources concern the related question. They need not comment directly on 5:99.",
+      "challenge": "The broader duty already explains the command economically and may make an additional occasion unnecessary."
+    },
+    "evidence": "19fc0c3b6e321fd96534c3df363e5f07f201ae30c876eb94d6c5db15f9d75216",
+    "question": "Does a general mission exclude a particular urgent command?",
+    "citations": [
+      {
+        "id": "kafi-1-4-64-4",
+        "url": "https://thaqalayn.com/hadith/1/4/64/4",
+        "work": "Al-Kāfī",
+        "checked": "2026-12-14",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Volume 1 · book 4 · chapter 64 · hadith 4, opening and grading panel",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "light-5-67",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-10-surah-al-maidah-verses-67-77-christian-deviation-truth",
+        "work": "An Enlightening Commentary",
+        "checked": "2026-12-14",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Volume 4 · Section 10 · 5:67",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "kathir-5-67",
+        "url": "https://quran.com/5:67/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-14",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 5:67",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "tirmidhi-3713",
+        "url": "https://sunnah.com/tirmidhi:3713",
+        "work": "Jāmiʿ al-Tirmidhī",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 3713",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-5-67",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=5&verse=67",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-14",
+        "edition": "University of Leeds digital edition",
+        "locator": "5:67 · syntactic treebank · words 1–24",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2408a",
+        "url": "https://sunnah.com/muslim:2408a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-14",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2408a",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
+    "id": "context-53-4",
+    "claim": "Its referent must be established from context",
+    "verse": "53:4",
+    "digest": "ceae30af7ea2adc1940a3feb9fc9e5fd241c0975daa4fb7089507f4fbeaa1a9c",
+    "issued": "2026-12-26T05:19:25.538158+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Compare the nearest identifiable subject with the speech in the writing report. Does the report extend the same predicate to a different setting?",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The assertion of revelation in 53:4 is emphatic. Its reach depends on what the preceding speech refers to. Confidence in the assertion and certainty about its scope are different questions. Read 53:4 alongside 53:3. The secondary sources concern the related question. They need not comment directly on 53:4.",
+      "challenge": "The lack of an explicit restriction in 53:3 may favour a broad reading when the verses are read continuously."
+    },
+    "evidence": "8cf10b76a77678a13c546c00657db86b544abfb99182cbab97a00b7b694fb95d",
+    "question": "Does the pronoun in 53:4 decide which speech is protected?",
+    "citations": [
+      {
+        "id": "kathir-infallibility",
+        "url": "https://quran.com/53:3/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 53:3",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-infallibility",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=53&verse=3",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "53:3 · syntax",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "abudawud-3646",
+        "url": "https://sunnah.com/abudawud:3646",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 3646",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-infallibility",
+        "url": "https://thaqalayn.com/quran/53/3",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 53:3",
+        "tradition": "Twelver Shia"
+      }
+    ]
+  },
+  {
+    "id": "context-69-44",
+    "claim": "A hypothetical warning leaves the event unasserted",
+    "verse": "69:44",
+    "digest": "1d08ded7d13aadff16b38a31c5354a2f8dedee5b50ef51ac6419ba18922f538b",
+    "issued": "2026-12-26T05:19:25.594834+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Distinguish occurrence, possibility and deliberate attribution. Determine which of the three the wider passage actually addresses.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The conditional sequence in 69:44–47 describes consequences on a stated supposition. A reader cannot infer that the condition was fulfilled simply because the consequences are severe. Read 69:44 alongside 53:3. The secondary sources concern the related question. They need not comment directly on 69:44.",
+      "challenge": "A meaningful warning may still be used to argue that the act was possible even if it never occurred."
+    },
+    "evidence": "349b085ccdaddbc5140ecfa6ac8300e90c974c4158678cc2b9c9d07ac3aa724f",
+    "question": "Does a warning against fabrication imply that an error occurred?",
+    "citations": [
+      {
+        "id": "kathir-infallibility",
+        "url": "https://quran.com/53:3/tafsirs/en-tafisr-ibn-kathir",
+        "work": "Ibn Kathīr · Abridged Tafsir",
+        "checked": "2026-12-19",
+        "edition": "Quran.com digital edition",
+        "locator": "Commentary on 53:3",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "grammar-infallibility",
+        "url": "https://corpus.quran.com/treebank.jsp?chapter=53&verse=3",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "53:3 · syntax",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "abudawud-3646",
+        "url": "https://sunnah.com/abudawud:3646",
+        "work": "Sunan Abī Dāwūd",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 3646",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "nur-infallibility",
+        "url": "https://thaqalayn.com/quran/53/3",
+        "work": "Tafsīr Nūr al-Qurʾān",
+        "checked": "2026-12-19",
+        "edition": "Thaqalayn digital edition",
+        "locator": "Commentary on 53:3",
+        "tradition": "Twelver Shia"
+      }
+    ]
+  },
+  {
+    "id": "context-7-142",
+    "claim": "It establishes real delegated responsibility",
+    "verse": "7:142",
+    "digest": "3aaf1e4ccd2ee742467f010214aa5351d97e593a5f8e799de18eaec7168c56a6",
+    "issued": "2026-12-26T05:19:25.810196+00:00",
+    "method": "AI comparison v1",
+    "analysis": {
+      "test": "Identify wording about authority after return or death rather than assuming the duration from the importance of the task.",
+      "model": "OpenAI Codex · GPT-6",
+      "scope": "original-analysis-links-only",
+      "answer": "The period of absence in 7:142 gives Aaron a concrete responsibility while Moses is away. Delegation is substantive even when time-limited. This offers a comparison for the setting of the Tabuk reports. Read 7:142 alongside 20:29. The secondary sources concern the related question. They need not comment directly on 7:142.",
+      "challenge": "A trusted deputy could also be the intended permanent successor. The temporary appointment might form part of a cumulative case."
+    },
+    "evidence": "30e5718483a8d6f4c867c27a3329ed46070ed63f832a4dd047c2ceb6c86cf39e",
+    "question": "What can a temporary appointment establish?",
+    "citations": [
+      {
+        "id": "glimpses-manzilah",
+        "url": "https://al-islam.org/message-thaqalayn/vol-6-no-2-winter-2001/glimpses-shiism-musnad-hanbal-kazim-tabatabai/2-hadith-manzila",
+        "work": "Glimpses of Shiism in the Musnad of Ibn Hanbal",
+        "checked": "2026-12-19",
+        "edition": "Al-Islam.org digital edition",
+        "locator": "Message of Thaqalayn · vol. 6 no. 2 · section 2",
+        "tradition": "Twelver Shia"
+      },
+      {
+        "id": "grammar-20-29",
+        "url": "https://corpus.quran.com/wordmorphology.jsp?location=(20:29:3)",
+        "work": "Quranic Arabic Corpus",
+        "checked": "2026-12-19",
+        "edition": "University of Leeds digital edition",
+        "locator": "20:29 · word 3",
+        "tradition": "Arabic grammar"
+      },
+      {
+        "id": "muslim-2404a",
+        "url": "https://sunnah.com/muslim:2404a",
+        "work": "Ṣaḥīḥ Muslim",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 2404a · report of Saʿd",
+        "tradition": "Sunni"
+      },
+      {
+        "id": "bukhari-4416",
+        "url": "https://sunnah.com/bukhari:4416",
+        "work": "Ṣaḥīḥ al-Bukhārī",
+        "checked": "2026-12-19",
+        "edition": "Sunnah.com digital edition",
+        "locator": "Hadith 4416 · expedition to Tabuk",
+        "tradition": "Sunni"
+      }
+    ]
+  },
+  {
     "id": "divine-justice",
     "claim": "An increase beyond what a good deed earns is compatible with perfect justice.",
     "verse": "4:40",

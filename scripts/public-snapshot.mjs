@@ -13,7 +13,7 @@ try {
   await c.query("BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY");
   const editions=(await c.query("select sirat_editions.current_notes() notes")).rows[0].notes;
   const reviews=JSON.parse(await readFile("research/editions/reviews.json","utf8"));
-  assert.equal(editions.length,16);
+  assert.equal(editions.length,50);
   for(const r of editions) assert.deepEqual(r.analysis,reviews.find(x=>x.id===r.id).analysis);
   const chapters=(await c.query(`WITH chapters AS MATERIALIZED (
     SELECT n,sirat_sources.quran_source_preview(n,NULL) a FROM generate_series(1,114) n)

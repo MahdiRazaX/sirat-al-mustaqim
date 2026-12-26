@@ -1,0 +1,675 @@
+[
+  {
+    "id": "context-1-5",
+    "verse": "1:5",
+    "name": "Worship and help",
+    "question": "Does asking God for help rule out every human guide?",
+    "winner": "Dependence on God can include learning from people",
+    "loser": "Any human guide competes with God",
+    "why": "The speaker addresses God in 1:5 and asks for direction in 1:6. A teacher can be a means through which that prayer is answered. The passage identifies whom the worshipper petitions without specifying every means of help.",
+    "objection": "A teacher treated as independently decisive would compete with the dependence expressed in the prayer.",
+    "test": "Distinguish a guide whose claims can be checked against revelation from one who claims an independent source of authority.",
+    "parent": "straight-path",
+    "refs": [
+      "light-1-6",
+      "kathir-1-6",
+      "maani-22-3",
+      "grammar-1-6",
+      "muslim-395a"
+    ],
+    "digest": "0e4e7af2b399f68e3d644f1e9460efeaf83022924dba6e851bf220b1e11a4466"
+  },
+  {
+    "id": "context-1-7",
+    "verse": "1:7",
+    "name": "A path described through people",
+    "question": "Does the last verse of al-Fātiḥah name a closed group?",
+    "winner": "The description supplies a criterion",
+    "loser": "The description itself gives an exclusive list",
+    "why": "Verse 1:7 describes people by the favour they receive. A commentary can illustrate that category with named exemplars, but the description alone supplies no names. Compare the different functions of the guidance petition and the identification of a guide in the 1:6 sources.",
+    "objection": "A transmitted explanation might specify a group that readers cannot identify from the words alone.",
+    "test": "Look for language ruling out further examples in the identifying report, then assess how that restriction is transmitted.",
+    "parent": "straight-path",
+    "refs": [
+      "light-1-6",
+      "kathir-1-6",
+      "maani-22-3",
+      "grammar-1-6",
+      "muslim-395a"
+    ],
+    "digest": "a0a7b134499282ce08e7b451b0c43d3c46a21321cedfca4c292f82b6e285fcfb"
+  },
+  {
+    "id": "context-2-186",
+    "verse": "2:186",
+    "name": "Prayer and response",
+    "question": "Does divine nearness eliminate the need for instruction?",
+    "winner": "Direct prayer and instruction can coexist",
+    "loser": "Divine nearness makes all teaching redundant",
+    "why": "The two directions of response in 2:186 matter. God answers the caller and calls for a response from the person praying. Guidance can concern how to respond, even where access to God is direct.",
+    "objection": "A reader may take the unmediated address as a warning against making access conditional on a teacher.",
+    "test": "Compare a claim about how to pray with a claim that prayer is impossible without an intermediary. Only the latter requires that additional condition.",
+    "parent": "straight-path",
+    "refs": [
+      "light-1-6",
+      "kathir-1-6",
+      "maani-22-3",
+      "grammar-1-6",
+      "muslim-395a"
+    ],
+    "digest": "626fbf863c2bfebba8df2000b21970c4c46611c5073af460e6efb71ea436d358"
+  },
+  {
+    "id": "context-20-109",
+    "verse": "20:109",
+    "name": "Permission to intercede",
+    "question": "Does permission establish a right to intercede independently?",
+    "winner": "Intercession depends on divine authorization",
+    "loser": "Permission transfers independent discretion",
+    "why": "Verse 2:255 makes permission a condition. Verse 20:109 also directs attention to approval of speech. Read together they distinguish whether intercession is possible from who controls its effect.",
+    "objection": "A granted office might carry broad discretion even when it originates in a superior authority.",
+    "test": "Identify a text specifying the reach of the permission and whether approval concerns the speaker, the words, or the beneficiary.",
+    "parent": "ayat-al-kursi",
+    "refs": [
+      "kafi-8-1-143-1",
+      "kathir-2-255",
+      "reflective-2-255",
+      "grammar-2-255",
+      "abudawud-1460",
+      "muslim-810"
+    ],
+    "digest": "ace16c6325e684c07f7b67ba62c6463b9b5bb3f04f6e1111e30a0f8911f125a3"
+  },
+  {
+    "id": "context-42-11",
+    "verse": "42:11",
+    "name": "Divine incomparability",
+    "question": "Must every image of divine rule be read spatially?",
+    "winner": "A bodily analogy needs additional justification",
+    "loser": "The image alone locates God in space",
+    "why": "The denial of likeness in 42:11 sits alongside language of hearing and seeing. Applying that distinction to 2:255 allows a meaningful claim about divine rule without measuring God by a created object.",
+    "objection": "A real created kursī could be affirmed without making God resemble a created body.",
+    "test": "Ask whether the source is describing a created object, the divine essence, or an aspect of authority. The first proposition need not entail the second.",
+    "parent": "ayat-al-kursi",
+    "refs": [
+      "kafi-8-1-143-1",
+      "kathir-2-255",
+      "reflective-2-255",
+      "grammar-2-255",
+      "abudawud-1460",
+      "muslim-810"
+    ],
+    "digest": "17d3ddf763aca4ebe84f9c2760b7bd61e6e1f158bd760420b3e0f8eddbefe477"
+  },
+  {
+    "id": "context-4-58",
+    "verse": "4:58",
+    "name": "Trust and office",
+    "question": "Does a duty to judge justly identify the judge?",
+    "winner": "A standard of conduct leaves appointment open",
+    "loser": "A standard of conduct selects the officeholder",
+    "why": "Verse 4:58 joins returning trusts with fair judgment. That makes misuse of office open to criticism, but two candidates could satisfy the same standard. The covenant argument in 2:124 asks a further question about eligibility.",
+    "objection": "A source might construe the trust itself as a designated office owed to a specific recipient.",
+    "test": "Find an identification of the trust and its recipient that is independent of the disputed appointment.",
+    "parent": "imamate",
+    "refs": [
+      "kathir-imamate",
+      "grammar-imamate",
+      "nur-imamate"
+    ],
+    "digest": "2902fba673ff6bd907c40bf452d4fb7020a04626b6e7795dcbb4843685303f85"
+  },
+  {
+    "id": "context-4-135",
+    "verse": "4:135",
+    "name": "Witness against oneself",
+    "question": "Can family loyalty excuse adverse testimony?",
+    "winner": "Justice can require evidence against one’s own side",
+    "loser": "Family interest determines which testimony counts",
+    "why": "Verse 4:135 explicitly brings self-interest and kinship into the test of testimony. A method that accepts favourable reports on a lower standard than adverse ones fails this test even if the preferred conclusion is true.",
+    "objection": "Witnesses can have unequal access and reliability. Identical treatment of unequal witnesses could obscure that difference.",
+    "test": "Apply the same reliability criteria with the parties’ names concealed. Check whether changing the labels changes the result.",
+    "parent": "divine-justice",
+    "refs": [
+      "kathir-divine-justice",
+      "grammar-divine-justice",
+      "nur-divine-justice",
+      "muslim-2577a"
+    ],
+    "digest": "867ade2128be1dd3a94cef3071b9768b7257df3269e9c98075641efb71a8c2ef"
+  },
+  {
+    "id": "context-5-8",
+    "verse": "5:8",
+    "name": "Justice toward opponents",
+    "question": "Does hostility disqualify a person from fair treatment?",
+    "winner": "Hostility increases the need for a fairness check",
+    "loser": "Hostility removes the ordinary obligation of fairness",
+    "why": "Verse 5:8 treats enmity as a danger to the judgment of the witness. A history of conflict can explain caution about a report without settling whether its contents are true.",
+    "objection": "Conflict can give a witness an actual motive to distort testimony.",
+    "test": "Identify evidence of distortion in wording or transmission independently of the witness’s group identity.",
+    "parent": "divine-justice",
+    "refs": [
+      "kathir-divine-justice",
+      "grammar-divine-justice",
+      "nur-divine-justice",
+      "muslim-2577a"
+    ],
+    "digest": "fc31d7953378a359288bceec9e20ee99984ecbcd6d318503c06cd15c27f4ec5b"
+  },
+  {
+    "id": "context-2-177",
+    "verse": "2:177",
+    "name": "Giving and righteousness",
+    "question": "Does mentioning prayer and giving identify only one believer?",
+    "winner": "The combination can describe a class",
+    "loser": "The combination necessarily identifies one donor",
+    "why": "Verse 2:177 combines belief, giving and worship in a broad description of righteousness. Consequently those features alone cannot establish an exclusive individual in 5:55. The final clause about bowing does the additional argumentative work.",
+    "objection": "Giving at the very moment of bowing could distinguish a particular occasion from the general pattern.",
+    "test": "Test the temporal reading of the final clause and then look for evidence that the occasion restricts the rule.",
+    "parent": "wilayah",
+    "refs": [
+      "kafi-1-4-64-4",
+      "tabari-5-55",
+      "light-5-55",
+      "kathir-5-55",
+      "kathir-ar-5-55",
+      "grammar-5-55"
+    ],
+    "digest": "9ee1cab32d94c46d4174274470c4a5f0ab13b8c3ce61fc52c2b6af4e178e3986"
+  },
+  {
+    "id": "context-19-6",
+    "verse": "19:6",
+    "name": "Zechariah’s request",
+    "question": "Does asking for an heir determine what is inherited?",
+    "winner": "The request leaves the object of inheritance open",
+    "loser": "Every use of inheritance here must concern property alone",
+    "why": "Verse 19:6 joins inheritance from a person to inheritance from a family. That combination permits a question about continuity of a family vocation. As in 27:16, identifying the heir is only one part of identifying the inheritance.",
+    "objection": "An ordinary estate also passes through a family. A request for a worthy heir is compatible with concern about property.",
+    "test": "Compare the goods, responsibilities and qualifications named around 19:5–6 and 27:15–16 before importing a single sense into both passages.",
+    "parent": "fadak",
+    "refs": [
+      "kathir-fadak",
+      "grammar-fadak",
+      "nur-fadak",
+      "muslim-1759a",
+      "bukhari-4240"
+    ],
+    "digest": "b8276f5e2df35d0d2ca71bb6fae2d5a3225a8a811cd58c6f3006b67ab15d8c98"
+  },
+  {
+    "id": "context-4-7",
+    "verse": "4:7",
+    "name": "Women and estates",
+    "question": "Does a general inheritance share settle a disputed estate?",
+    "winner": "Entitlement and estate classification are separate",
+    "loser": "A general share settles ownership of any disputed asset",
+    "why": "Verse 4:7 includes women among those entitled to inherit. Applying the rule to a specified asset also requires showing that the asset belonged to the estate. This separates the general principle from the dispute recorded in the Fadak reports.",
+    "objection": "An exception to a general entitlement needs a sufficient evidentiary basis. Merely asserting a different classification would be circular.",
+    "test": "Identify the document or report establishing the asset’s status, then test any exception independently of the claimant’s identity.",
+    "parent": "fadak",
+    "refs": [
+      "kathir-fadak",
+      "grammar-fadak",
+      "nur-fadak",
+      "muslim-1759a",
+      "bukhari-4240"
+    ],
+    "digest": "92912e373bf237a0c0637bcb2fafd278d050033e6fdcdfedd2e0d07eeb253a84"
+  },
+  {
+    "id": "context-33-6",
+    "verse": "33:6",
+    "name": "Mothers of the believers",
+    "question": "Does an honorific determine every household category?",
+    "winner": "A title can define one relationship without defining all others",
+    "loser": "Every use of family language has identical membership",
+    "why": "Verse 33:6 distinguishes the Prophet’s relation to believers, the wives’ maternal designation and claims of kinship. Those functions can differ. One title cannot settle the exact scope of the purification clause by itself.",
+    "objection": "The surrounding address to the wives gives a stronger contextual reason for inclusion than the title alone.",
+    "test": "Read 33:32–34 as a unit, then compare the function of its address with the legal and social relationships in 33:6.",
+    "parent": "purification",
+    "refs": [
+      "kafi-1-4-64-1",
+      "light-33-33",
+      "kathir-33-33",
+      "tirmidhi-3787",
+      "grammar-33-33",
+      "muslim-2424"
+    ],
+    "digest": "48756373fc34c1756bd8651ac340fc9793908a1ae458fee9c36670e6a75c87e6"
+  },
+  {
+    "id": "context-5-3",
+    "verse": "5:3",
+    "name": "Completion and chronology",
+    "question": "Does the declaration of completion identify a particular announcement?",
+    "winner": "Dating the declaration needs an independent link",
+    "loser": "The concept of completion alone specifies Ghadir",
+    "why": "The language of completion in 5:3 can be related to the duty of proclamation in 5:67. That conceptual connection does not give a date or identify the subject of the proclamation. Chronology must be argued separately.",
+    "objection": "A transmitted account could join the two passages to a single occasion, giving the connection historical force.",
+    "test": "Identify which account names the location and dates both passages. Separate its chain from reports that mention only the declaration.",
+    "parent": "ghadir-khumm",
+    "refs": [
+      "kafi-1-4-64-4",
+      "light-5-67",
+      "kathir-5-67",
+      "tirmidhi-3713",
+      "grammar-5-67",
+      "muslim-2408a"
+    ],
+    "digest": "a8927530a15b9318483bb7eb6680de50523a9905bbe421062757d9860f3e707c"
+  },
+  {
+    "id": "context-5-99",
+    "verse": "5:99",
+    "name": "Scope of proclamation",
+    "question": "Does a general mission exclude a particular urgent command?",
+    "winner": "A general duty can include a special instruction",
+    "loser": "A universal command excludes a particular occasion",
+    "why": "Verse 5:99 describes the task of conveying a message. A general duty and an instruction to fulfil it in one difficult instance can both hold. This removes one objection to a particular reading of 5:67 without proving that occasion.",
+    "objection": "The broader duty already explains the command economically and may make an additional occasion unnecessary.",
+    "test": "Ask which details of the proposed occasion are independently attested and which are inferred from the force of the command.",
+    "parent": "ghadir-khumm",
+    "refs": [
+      "kafi-1-4-64-4",
+      "light-5-67",
+      "kathir-5-67",
+      "tirmidhi-3713",
+      "grammar-5-67",
+      "muslim-2408a"
+    ],
+    "digest": "8975b35cd1d5c045009fe399ed06274d7c3b635fb7b57cde4575d19b5b7550a2"
+  },
+  {
+    "id": "context-16-44",
+    "verse": "16:44",
+    "name": "Explanation and recitation",
+    "question": "Can prophetic explanation have a teaching role beyond recitation?",
+    "winner": "Explaining a message can involve more than repetition",
+    "loser": "Recitation exhausts the explanatory role",
+    "why": "Verse 16:44 distinguishes revelation from the task of making it clear to the audience. This provides a reason to examine teaching as its own category when interpreting 53:3. It leaves the scope of protection from error a further issue.",
+    "objection": "Delivering a text clearly can itself be a form of explanation without adding further doctrine.",
+    "test": "Compare a case of a practical explanation with a report that only records recitation. Identify what authority is claimed for each.",
+    "parent": "infallibility",
+    "refs": [
+      "kathir-infallibility",
+      "grammar-infallibility",
+      "abudawud-3646",
+      "nur-infallibility"
+    ],
+    "digest": "08d08cd51e8d05ce16aa03b8b9318cd8dc0457c83cee9decd48eb3a2dc04f0cf"
+  },
+  {
+    "id": "context-2-30",
+    "verse": "2:30",
+    "name": "Succession on earth",
+    "question": "Does the term for a successor establish one universal appointment process?",
+    "winner": "Different settings require a separate argument for transfer",
+    "loser": "One instance fixes the procedure for every later office",
+    "why": "Verse 2:30 presents an announcement to the angels. Verse 2:124 concerns a covenant and the question of descendants. Both involve divine initiative, but the subjects and conditions differ. A shared origin does not identify every later procedure.",
+    "objection": "A repeated pattern of divine initiative could count in favour of a general principle of designation.",
+    "test": "Specify which features remain constant between the two accounts and which text extends those features to a later community.",
+    "parent": "imamate",
+    "refs": [
+      "kathir-imamate",
+      "grammar-imamate",
+      "nur-imamate"
+    ],
+    "digest": "9eb4e68489325775d704f56803e6ae0d42bf388fa975734ffcd174cae4bef252"
+  },
+  {
+    "id": "context-21-73",
+    "verse": "21:73",
+    "name": "Leadership through guidance",
+    "question": "Is guiding by divine command equivalent to holding political power?",
+    "winner": "Guidance has a distinct function",
+    "loser": "Political control is the entire meaning of guidance",
+    "why": "The description in 21:73 connects leadership with guidance, worship and good works. It offers a way to discuss an Imam’s function even when territorial rule is disputed. It does not specify every power of such a leader.",
+    "objection": "Public authority might be one means through which the stated duties are carried out.",
+    "test": "Look for wording that makes control of government a necessary condition of the guidance being described.",
+    "parent": "imamate",
+    "refs": [
+      "kathir-imamate",
+      "grammar-imamate",
+      "nur-imamate"
+    ],
+    "digest": "27ec4df9f1f680f1b9262d900a1983421232d7d51bce6ca9c5b517f61c59bebc"
+  },
+  {
+    "id": "context-32-24",
+    "verse": "32:24",
+    "name": "Patience and leadership",
+    "question": "Does perseverance alone confer an office?",
+    "winner": "Qualifications and appointment are distinguishable",
+    "loser": "Possessing a qualification automatically confers authority",
+    "why": "In 32:24 patience and certainty accompany the appointment of guides. The distinction between the agent appointing and the qualities of those appointed matters. Shared qualities need not imply shared office.",
+    "objection": "The qualities could provide a public means of recognizing a leader whose appointment is otherwise unknown.",
+    "test": "Ask whether two people could display the same patience and certainty. If so, identify what would distinguish their respective authority.",
+    "parent": "imamate",
+    "refs": [
+      "kathir-imamate",
+      "grammar-imamate",
+      "nur-imamate"
+    ],
+    "digest": "8376c996d0cde5f708befce0e02a5f0120fbad437c2d1f8b47ddd72078f29772"
+  },
+  {
+    "id": "context-53-4",
+    "verse": "53:4",
+    "name": "The referent of revelation",
+    "question": "Does the pronoun in 53:4 decide which speech is protected?",
+    "winner": "Its referent must be established from context",
+    "loser": "The pronoun independently establishes unlimited scope",
+    "why": "The assertion of revelation in 53:4 is emphatic. Its reach depends on what the preceding speech refers to. Confidence in the assertion and certainty about its scope are different questions.",
+    "objection": "The lack of an explicit restriction in 53:3 may favour a broad reading when the verses are read continuously.",
+    "test": "Compare the nearest identifiable subject with the speech in the writing report. Does the report extend the same predicate to a different setting?",
+    "parent": "infallibility",
+    "refs": [
+      "kathir-infallibility",
+      "grammar-infallibility",
+      "abudawud-3646",
+      "nur-infallibility"
+    ],
+    "digest": "ceae30af7ea2adc1940a3feb9fc9e5fd241c0975daa4fb7089507f4fbeaa1a9c"
+  },
+  {
+    "id": "context-69-44",
+    "verse": "69:44",
+    "name": "Fabrication and mistake",
+    "question": "Does a warning against fabrication imply that an error occurred?",
+    "winner": "A hypothetical warning leaves the event unasserted",
+    "loser": "The warning records actual fabrication",
+    "why": "The conditional sequence in 69:44–47 describes consequences on a stated supposition. A reader cannot infer that the condition was fulfilled simply because the consequences are severe.",
+    "objection": "A meaningful warning may still be used to argue that the act was possible even if it never occurred.",
+    "test": "Distinguish occurrence, possibility and deliberate attribution. Determine which of the three the wider passage actually addresses.",
+    "parent": "infallibility",
+    "refs": [
+      "kathir-infallibility",
+      "grammar-infallibility",
+      "abudawud-3646",
+      "nur-infallibility"
+    ],
+    "digest": "1d08ded7d13aadff16b38a31c5354a2f8dedee5b50ef51ac6419ba18922f538b"
+  },
+  {
+    "id": "context-20-30",
+    "verse": "20:30",
+    "name": "Kinship in the analogy",
+    "question": "Does every attribute of Aaron transfer to the person compared with him?",
+    "winner": "An analogy can select a relationship of service",
+    "loser": "An analogy transfers every family relationship literally",
+    "why": "In 20:29–30 the helper requested is a brother. A comparison built on the function of assistance can preserve closeness without repeating every feature of the original family relationship. That makes the scope of the comparison central.",
+    "objection": "A relationship framed in family terms can deliberately express a rank stronger than ordinary assistance.",
+    "test": "List each shared and unshared feature before deciding which feature the wording in the Tabuk reports emphasizes.",
+    "parent": "manzilah",
+    "refs": [
+      "glimpses-manzilah",
+      "grammar-20-29",
+      "muslim-2404a",
+      "bukhari-4416"
+    ],
+    "digest": "faca79544cbaf5b9e43c3ba07a0ecbc5bbf12c2216b1d0e87c2a08fc1b564985"
+  },
+  {
+    "id": "context-20-32",
+    "verse": "20:32",
+    "name": "Sharing a mission",
+    "question": "Is sharing a task equivalent to inheriting the task?",
+    "winner": "Participation can occur during a mission",
+    "loser": "Participation alone determines later succession",
+    "why": "The request in 20:32 concerns participation in a task. Two people can carry a responsibility together before either leaves office. A posthumous succession argument therefore needs a premise about duration.",
+    "objection": "Entrusting someone with a central role may prepare them for later leadership.",
+    "test": "Find evidence distinguishing preparation for an office from an actual designation to hold it after the principal’s death.",
+    "parent": "manzilah",
+    "refs": [
+      "glimpses-manzilah",
+      "grammar-20-29",
+      "muslim-2404a",
+      "bukhari-4416"
+    ],
+    "digest": "e1566fcc977ea413113400ae64e86ad112401131d13045d2e15667399baf403e"
+  },
+  {
+    "id": "context-7-142",
+    "verse": "7:142",
+    "name": "Delegation during absence",
+    "question": "What can a temporary appointment establish?",
+    "winner": "It establishes real delegated responsibility",
+    "loser": "It automatically determines permanent succession",
+    "why": "The period of absence in 7:142 gives Aaron a concrete responsibility while Moses is away. Delegation is substantive even when time-limited. This offers a comparison for the setting of the Tabuk reports.",
+    "objection": "A trusted deputy could also be the intended permanent successor. The temporary appointment might form part of a cumulative case.",
+    "test": "Identify wording about authority after return or death rather than assuming the duration from the importance of the task.",
+    "parent": "manzilah",
+    "refs": [
+      "glimpses-manzilah",
+      "grammar-20-29",
+      "muslim-2404a",
+      "bukhari-4416"
+    ],
+    "digest": "3aaf1e4ccd2ee742467f010214aa5351d97e593a5f8e799de18eaec7168c56a6"
+  },
+  {
+    "id": "context-3-59",
+    "verse": "3:59",
+    "name": "Jesus and Adam",
+    "question": "Does the comparison of two creations make every attribute identical?",
+    "winner": "The analogy addresses the specified point of comparison",
+    "loser": "An analogy equates the subjects in every respect",
+    "why": "Verse 3:59 draws a comparison in an argument about creation. Its explanatory force depends on a shared feature. This illustrates why a claim about rank in the nearby invitation to mutual invocation needs its own textual basis.",
+    "objection": "A comparison can carry implications beyond its most explicit feature when the context supports them.",
+    "test": "Identify what objection the analogy answers and test whether a wider claim helps answer that objection.",
+    "parent": "mubahilah",
+    "refs": [
+      "light-3-61",
+      "kathir-3-61",
+      "tirmidhi-2999",
+      "grammar-3-61",
+      "muslim-2404d"
+    ],
+    "digest": "f2d45fe8bac9860b0432e2c295e2c1eb3d5ceb2792ee83fd325d218ae79bca7c"
+  },
+  {
+    "id": "context-3-64",
+    "verse": "3:64",
+    "name": "Common ground after disagreement",
+    "question": "Does an invitation to shared terms erase the earlier dispute?",
+    "winner": "Shared premises can coexist with disagreement",
+    "loser": "An invitation to agreement concedes all disputed claims",
+    "why": "The appeal in 3:64 identifies terms on which discussion can proceed. Read beside 3:61, it shows why a challenge and a proposal for common ground need not be mutually exclusive.",
+    "objection": "The two appeals could address different audiences or moments. Their literary proximity cannot itself establish a sequence of negotiations.",
+    "test": "Check the addressees and source accounts of the discussions before reconstructing their historical order.",
+    "parent": "mubahilah",
+    "refs": [
+      "light-3-61",
+      "kathir-3-61",
+      "tirmidhi-2999",
+      "grammar-3-61",
+      "muslim-2404d"
+    ],
+    "digest": "5d4fb3ad0bb84cc0ba801fd87cd633f02f1708fea986fd327b2455bb8c25b76d"
+  },
+  {
+    "id": "context-33-32",
+    "verse": "33:32",
+    "name": "Address to the wives",
+    "question": "What weight does the opening address carry?",
+    "winner": "It creates an initial expectation of continuity",
+    "loser": "It excludes every possible shift of audience",
+    "why": "The direct address in 33:32 establishes a starting audience. Readers proposing a change within the next verse must explain it. That expectation is evidence for continuity without making an intervening address impossible.",
+    "objection": "A grammatical change and a report tied to the clause could supply exactly the evidence needed for an intervening address.",
+    "test": "Mark each change in pronoun and compare the scope it allows with the people named in the cloak reports.",
+    "parent": "purification",
+    "refs": [
+      "kafi-1-4-64-1",
+      "light-33-33",
+      "kathir-33-33",
+      "tirmidhi-3787",
+      "grammar-33-33",
+      "muslim-2424"
+    ],
+    "digest": "bc0d78c69640b04dbd3f68f65c91cfbe4377a712916c7b438785f629a7988858"
+  },
+  {
+    "id": "context-33-34",
+    "verse": "33:34",
+    "name": "Revelation in the homes",
+    "question": "Does a return to the domestic setting decide the intervening clause?",
+    "winner": "The return strengthens a contextual argument",
+    "loser": "The return settles membership by itself",
+    "why": "Verse 33:34 refers to what is recited in the homes. This supports reading the surrounding instructions together. It still allows the possibility that a clause inside that sequence addresses an overlapping group.",
+    "objection": "Introducing a second audience and returning to the first requires more explanation than a single continuous address.",
+    "test": "Compare the continuity reading and the parenthetical reading against every pronoun change in 33:32–34.",
+    "parent": "purification",
+    "refs": [
+      "kafi-1-4-64-1",
+      "light-33-33",
+      "kathir-33-33",
+      "tirmidhi-3787",
+      "grammar-33-33",
+      "muslim-2424"
+    ],
+    "digest": "6efff66a5729659888351cd9eed1512d9006f901dc426d9c1e236cf2cdec63f2"
+  },
+  {
+    "id": "context-28-4",
+    "verse": "28:4",
+    "name": "Oppression before reversal",
+    "question": "Who is the immediate subject of the promise in 28:5?",
+    "winner": "The persecuted people in the preceding scene",
+    "loser": "The passage begins with an unidentified future group",
+    "why": "Verse 28:4 establishes a ruler, a divided population and a persecuted group. The next verse announces a reversal of weakness. Reading the two together identifies a historical setting before considering a later application.",
+    "objection": "A later application can preserve the pattern even when it does not share the original participants.",
+    "test": "Distinguish a claim about the first audience from an argument that the same pattern can recur.",
+    "parent": "occultation",
+    "refs": [
+      "kafi-80",
+      "kathir-occultation",
+      "grammar-occultation",
+      "abudawud-4284",
+      "nur-occultation"
+    ],
+    "digest": "8d1e64d6f35bc25154a796261ba63064d5d82c94c13121ffa50fe1eef4937377"
+  },
+  {
+    "id": "context-24-55",
+    "verse": "24:55",
+    "name": "Security after fear",
+    "question": "Does a promise of security establish a timetable?",
+    "winner": "The promise identifies conditions and a change of state",
+    "loser": "The promise alone specifies a calendar date",
+    "why": "Verse 24:55 describes believers, righteous conduct and the prospect of security. It does not name a date. The comparison with 28:5 may strengthen a theme of reversal without supplying a chronology.",
+    "objection": "A separate report might connect the promise to a particular future leader or event.",
+    "test": "Evaluate the chain and wording of the dating evidence separately from the thematic comparison.",
+    "parent": "occultation",
+    "refs": [
+      "kafi-80",
+      "kathir-occultation",
+      "grammar-occultation",
+      "abudawud-4284",
+      "nur-occultation"
+    ],
+    "digest": "c4af787a66f691bac30b8c365a6a637d486d2c76eacb1ca50e14f1a457096a1b"
+  },
+  {
+    "id": "context-3-159",
+    "verse": "3:159",
+    "name": "Consultation and decision",
+    "question": "Does seeking counsel determine how a decision is counted?",
+    "winner": "Consultation and final resolve are distinct steps",
+    "loser": "Consultation necessarily means a majority vote",
+    "why": "Verse 3:159 moves from pardon and consultation to resolve and trust. A duty to hear others does not itself tell readers how to count votes or define a quorum. The distinction matters when assessing Saqifah.",
+    "objection": "The communal formulation in 42:38 may support stronger collective participation than the singular address in this passage.",
+    "test": "Compare who is addressed and who resolves the matter in each passage. Identify an additional rule if a voting procedure is claimed.",
+    "parent": "saqifah",
+    "refs": [
+      "kathir-saqifah",
+      "grammar-saqifah",
+      "nur-saqifah",
+      "bukhari-6830",
+      "bukhari-7218"
+    ],
+    "digest": "279f9937468ffd19b7cd95a558eac89c827d2cda13b674c7e99aa74a53cfd950"
+  },
+  {
+    "id": "context-26-215",
+    "verse": "26:215",
+    "name": "Kinship and following",
+    "question": "Does a warning to relatives imply authority for every relative?",
+    "winner": "The response of believers matters alongside kinship",
+    "loser": "Kinship itself establishes authority",
+    "why": "After the instruction concerning relatives in 26:214, the next verse directs care toward believers who follow. The shift makes it difficult to infer a general right to office from kinship alone.",
+    "objection": "A report could single out one relative because of a distinctive response to the summons.",
+    "test": "Separate the basis for gathering the family from the words allegedly assigning an office to one participant.",
+    "parent": "succession",
+    "refs": [
+      "kathir-succession",
+      "grammar-succession",
+      "nur-succession",
+      "muslim-2387",
+      "bukhari-4770"
+    ],
+    "digest": "3c6ed183b32016fb245adee3bfb056e7ce5dd0ab62885d9115d74c19c5ccf41d"
+  },
+  {
+    "id": "context-4-83",
+    "verse": "4:83",
+    "name": "Authority and inference",
+    "question": "Is referring news for assessment the same as unconditional obedience?",
+    "winner": "Assessing reports is a specified exercise of authority",
+    "loser": "Expertise in one task establishes unrestricted authority",
+    "why": "The setting in 4:83 is circulation of news about security or danger. The reference to those able to draw conclusions makes competence relevant. That function cannot by itself decide every question about obedience in 4:59.",
+    "objection": "The recurrence of the authority expression may support identifying the same people in both verses.",
+    "test": "Compare the task and addressees in each verse, then ask which report identifies the officeholders and which powers it assigns.",
+    "parent": "thaqalayn",
+    "refs": [
+      "kafi-1-4-64-1",
+      "kathir-4-59",
+      "tirmidhi-3788",
+      "grammar-4-59",
+      "muslim-2408a"
+    ],
+    "digest": "c57ffb3d7d1c999c7831e509da6d1ebb4733e59469e6ea1666c1ab5627c7134d"
+  },
+  {
+    "id": "context-5-13",
+    "verse": "5:13",
+    "name": "Covenant and accountability",
+    "question": "Does the appointment of representatives guarantee collective fidelity?",
+    "winner": "A covenant can be breached despite representation",
+    "loser": "The number of representatives guarantees fidelity",
+    "why": "Verse 5:12 describes a covenant and twelve representatives. The next verse discusses breach. This prevents the presence of a representative structure from functioning as a guarantee of the entire community’s conduct.",
+    "objection": "Collective breach would not establish that every representative failed. A claim about individual protection remains logically possible.",
+    "test": "Identify the subject of the breach and compare it with the persons whose conduct the argument seeks to establish.",
+    "parent": "twelve-successors",
+    "refs": [
+      "kathir-twelve-successors",
+      "grammar-twelve-successors",
+      "nur-twelve-successors",
+      "muslim-1821a",
+      "bukhari-7222"
+    ],
+    "digest": "0495a01846cce5a94f4704548fd5f4a3f328cf64be78e0ec27e23c7eff8a7561"
+  },
+  {
+    "id": "context-5-56",
+    "verse": "5:56",
+    "name": "Allegiance and authority",
+    "question": "Does the promise to a group specify a single officeholder?",
+    "winner": "The verse describes an alliance and its outcome",
+    "loser": "The outcome alone identifies the officeholder",
+    "why": "Verse 5:56 shifts attention to those who take the described allegiance and the prospect of victory. This helps explain the communal consequence of 5:55. It does not itself supply the proper name of a beneficiary.",
+    "objection": "The preceding verse could have already established a specific referent, making repetition unnecessary.",
+    "test": "Read the two verses in sequence and identify whether the name comes from the grammar, the occasion report or a later explanation.",
+    "parent": "wilayah",
+    "refs": [
+      "kafi-1-4-64-4",
+      "tabari-5-55",
+      "light-5-55",
+      "kathir-5-55",
+      "kathir-ar-5-55",
+      "grammar-5-55"
+    ],
+    "digest": "c927f491a8baadbb73636d4ea6b2c7dfac54723c46d42e5035ede8da539ce3ee"
+  }
+]

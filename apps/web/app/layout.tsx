@@ -6,6 +6,7 @@ import "./reader.css";
 export const viewport: Viewport = { colorScheme: "only light", themeColor: "#F8F4E9" };
 
 export const metadata: Metadata = {
+  metadataBase:new URL(process.env.SIRAT_SITE_URL || "https://sirat-al-mustaqim.vercel.app"),
   title: { default: "Ṣirāṭ al-Mustaqīm — Quran, debates and sources", template: "%s · Ṣirāṭ al-Mustaqīm" },
   description: "Read all 114 surahs in Arabic and English. Compare arguments against the Quran, Sunni and Twelver Shia reports, and commentary.",
   robots: process.env.VERCEL_ENV === "preview" ? { index: false, follow: false } : { index: true, follow: true },

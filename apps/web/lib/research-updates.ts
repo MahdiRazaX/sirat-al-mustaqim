@@ -3,7 +3,7 @@ interface Update {
   analysis:{answer:string;challenge:string;test:string;model:string};
 }
 export function validUpdates(input:unknown,editions:{id:string;digest:string;citations:{id:string;tradition:string}[]}[]):Update[]{
-  if(!Array.isArray(input)||input.length>16)throw Error("Invalid batch");
+  if(!Array.isArray(input)||input.length>editions.length)throw Error("Invalid batch");
   const seen=new Set<string>();
   return input.map((u:Update)=>{
     const original=editions.find(r=>r.id===u.id&&r.digest===u.base);
