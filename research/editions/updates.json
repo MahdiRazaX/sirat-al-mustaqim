@@ -2,7 +2,7 @@
   {
     "id": "ayat-al-kursi",
     "base": "08726aa94feedeb1b86ea6175c07c3a9516800d142c52c81b07aeb22854284ac",
-    "issued": "2026-12-25T11:04:54Z",
+    "issued": "2026-12-26T00:00:16Z",
     "sources": [
       "kafi-8-1-143-1",
       "kathir-2-255",
@@ -12,9 +12,44 @@
     ],
     "analysis": {
       "answer": "A metaphorical reading is documented in Light of the Quran, commentary on 2:255, sections 8–9: kursī symbolizes power and authority sustaining creation. Ibn Kathīr, commentary on 2:255, sections 8–9, instead preserves Ibn ʿAbbās’s footstool reading while likewise connecting preservation to effortless divine sustaining. The evidence supports sustaining authority as a coherent Twelver reading, not the only early reading.",
-      "challenge": "Al-Kāfī 8:1:143:1 distinguishes kursī from ʿarsh and depicts both cosmologically, but al-Majlisī grades the chain majhūl and al-Behbūdī omits it from Ṣaḥīḥ al-Kāfī. It cannot establish a reliable or representative Twelver doctrine by citation alone. Ṣaḥīḥ Muslim 810 and Sunan Abī Dāwūd 1460 establish the verse’s excellence, not the referent of kursī.",
+      "challenge": "Al-Kāfī 8:1:143:1 distinguishes the kursī from the ʿarsh. Al-Majlisī calls report 143 majhūl (of uncertain standing) but allows it to be counted among the ḥasan (good) reports in Mirʾāt al-ʿuqūl, vol. 26, p. 5. The grading note records al-Behbūdī’s omission from Ṣaḥīḥ al-Kāfī without giving his reason. This account challenges an exclusively figurative reading, though one report cannot establish a consensus. Ṣaḥīḥ Muslim 810 and Sunan Abī Dāwūd 1460 address the verse’s excellence and leave the meaning of kursī open.",
       "test": "Reassess if a critically edited Imami source with a sound chain explicitly equates kursī with sustaining authority, or if early Sunni and Imami lexical evidence resolves whether the verse intends a distinct created referent, knowledge, dominion or a nonexclusive metaphor. Keep authenticity and interpretation separate.",
-      "model": "OpenAI Codex · GPT-5"
+      "model": "OpenAI Codex · GPT-6 (revision and self-review of GPT-5 analysis)"
+    }
+  },
+  {
+    "id": "manzilah",
+    "base": "239423e0f0de5b64cdebdaa45e1441d7bf58999be3e1057af4cc42c8833de8e1",
+    "issued": "2026-12-25T23:59:00Z",
+    "sources": [
+      "glimpses-manzilah",
+      "grammar-20-29",
+      "muslim-2404a",
+      "bukhari-4416"
+    ],
+    "analysis": {
+      "answer": "Ṣaḥīḥ al-Bukhārī 4416 places the appointment of Imam ʿAlī (peace be upon him) at the departure for Tabuk. Ṣaḥīḥ Muslim 2404a gives the comparison with Aaron without naming an occasion. Both Arabic texts use the phrase meaning “after me” in the clause excluding further prophecy. Neither specifies how long the appointment lasts. The comparison supports a position of trust. Succession after the Prophet’s death requires a further argument.",
+      "challenge": "Why single out prophecy as the exception unless the comparison extends beyond a temporary assignment? That is the strongest case for a continuing office. Yet ʿAlī’s question about being left behind in al-Bukhārī 4416 gives the comparison an immediate purpose. Al-Bukhārī and Muslim reach the same Companion, Saʿd, through his sons Muṣʿab and ʿĀmir respectively. The Twelver study Glimpses of Shiism in the Musnad of Ibn Hanbal, §2, note 2, cites another Tabuk account from Saʿd (Musnad 1600). These routes share a witness.",
+      "test": "The Quranic Arabic Corpus at 20:29, word 3, glosses wazīran as a minister. The term alone gives no duration. An independent early report explicitly extending the office beyond the Prophet’s death would strengthen the succession reading. An express restriction to the expedition would weaken it. Check whether any such qualification belongs to the Prophet’s reported words or to a later explanation.",
+      "model": "OpenAI Codex · GPT-6 (AI analysis and self-review)"
+    }
+  },
+  {
+    "id": "mubahilah",
+    "base": "10c8eca9d2aa1ef41ea2ec16e4cebadd6a7626f203d62bfda3604c93ef3781b3",
+    "issued": "2026-12-25T23:59:00Z",
+    "sources": [
+      "light-3-61",
+      "kathir-3-61",
+      "tirmidhi-2999",
+      "grammar-3-61",
+      "muslim-2404d"
+    ],
+    "analysis": {
+      "answer": "Ṣaḥīḥ Muslim 2404d, third merit, and Jāmiʿ al-Tirmidhī 2999 report that the Prophet summoned Imam ʿAlī, Fāṭimah, al-Ḥasan and al-Ḥusayn (peace be upon them) as his family. An Enlightening Commentary, vol. 3, §6, on 3:61, explanation 1, explicitly includes ʿAlī under anfusanā (ourselves). If the two boys and Fāṭimah account for the first two groups, ʿAlī is the remaining adult male summoned. This supports the Twelver interpretation.",
+      "challenge": "The two reports share a chain through Ḥātim ibn Ismāʿīl, Bukayr ibn Mismār and ʿĀmir ibn Saʿd from his father. They identify the family collectively. Neither assigns each name to a word in the verse. The Quranic Arabic Corpus at 3:61, word 17, marks a plural noun with a first-person plural suffix. The expression could refer collectively to the speaker’s side, so assigning a distinct role to everyone present is an inference.",
+      "test": "Ibn Kathīr’s abridged commentary on 3:61, The Challenge to the Mubahalah, describes Najrān’s withdrawal. The absence of a role assignment in this abridgment cannot settle what a fuller account transmits. Compare early explanations that explicitly include ʿAlī with those that restrict the expression to the Prophet. A securely transmitted identification independent of Saʿd’s report would strengthen the first reading, while a comparably early and reliable restriction would weaken it.",
+      "model": "OpenAI Codex · GPT-6 (AI analysis and self-review)"
     }
   }
 ]
