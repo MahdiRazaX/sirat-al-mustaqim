@@ -6,7 +6,7 @@ import { readerURL } from "../lib/quran-reference";
 import { evidenceKey } from "../lib/evidence-search";
 import { debateFor } from "../lib/debates";
 
-export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];mizan:boolean;heritage:Heritage[]}) {
+export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {originalsOnly?:boolean;studies:VerseStudy[];mizan:boolean;heritage:Heritage[]}) {
   const [query, setQuery] = useState("");
   const matches = (text:string) => evidenceKey(query).split(" ").every(word=>evidenceKey(text).includes(word));
   const [collection, setCollection] = useState("");
@@ -14,14 +14,16 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
   const records = mizan ? [] : heritage.filter(h=>(!collection || h.collection===collection) && matches([h.title,h.locator,h.collection].join(" ")));
   const available = topics.flatMap(topic => {
     const study = studies.find(s => s.id === topic.id && s.surah + ":" + s.ayah === topic.verse);
-    return study && matches([topic.name,topic.verse,study.title,study.id,...topic.aliases,debateFor(study)?.question,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
+    const decision=study && debateFor(study);
+    return study && matches([topic.name,topic.verse,study.title,study.id,...topic.aliases,decision?.question,decision?.winner,decision?.loser,decision?.review?.alignment,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
   });
   return <section className="study-directory" id="directory" tabIndex={-1}>
     <div className="directory-heading">
       <div>
-        <p>{mizan ? "Each AI verdict compares two arguments using the Quran, Sunni and Twelver Shia texts, and the reasoning behind each claim."
+        <p>{originalsOnly ? "Each AI verdict weighs the individual texts, the combined evidence and the consistency of both arguments. Open a question to see the Sunni and Twelver Shia cases side by side." : mizan ? "Compare the original debates and 34 related Quran studies. Winners and losers are arguments. Both traditions can support the same reading."
           : "Read Sunni and Twelver Shia sources by topic, compare two reports or explore how each report was transmitted."}</p>
         <div className="study-links">
+          {mizan && (originalsOnly ? <Link href="/mizan/">All 50 studies</Link> : <Link className="review-index-link" href="/mizan/verdicts/">16 cumulative verdicts →</Link>)}
           {mizan ? <Link href="/methodology/">How we decide</Link> : <a href="#archive">Browse all source records</a>}
           <Link href="/search/">Search the collection</Link>
         </div>
@@ -40,6 +42,7 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
       <p>Draft accounts and catalogue notes · No Mizan finding</p>
       {records.map(h=><p key={h.id}><a href={"#heritage-"+h.id}>{h.title}</a><br/><span className="muted">{h.collection} · {h.edition}</span></p>)}
     </section>}
+    {originalsOnly && <p className="credit">26 December 2026 · OpenAI Codex · AI self-review</p>}
     <ol>{available.map(({topic,study}) => {
       const verdict = mizan && debateFor(study);
       const href = "/mizan/"+study.id+"/";
@@ -51,6 +54,7 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
           {verdict ? <div className="outcome-preview">
             <p><strong>Winner</strong> {verdict.winner}</p><p><strong>Loser</strong> {verdict.loser}</p>
           </div> : <p>{mizan ? "Verdict pending for this edition." : study.title}</p>}
+          {verdict && verdict.review && <p className="position-note">{verdict.review.alignment}</p>}
         </div>
         <div className="study-links">
           {mizan ? <Link href={href} prefetch={false}>See reasoning →</Link> : <a href={"#"+study.id+"-sources"}>Open sources →</a>}

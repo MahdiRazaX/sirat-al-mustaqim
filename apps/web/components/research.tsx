@@ -44,18 +44,25 @@ export function MethodologyPage() {
     <h1>How we decide</h1>
     <p>Ṣirāṭ al-Mustaqīm approaches each question from a Twelver Shia perspective. We compare the strongest relevant readings we found in both Sunni and Twelver Shia sources. Each verdict judges two specific arguments. People and religious communities are outside the scope of the judgment.</p>
     <section id="scale-guide" tabIndex={-1}>
-      <h2>What a win means</h2><p>The 16 original studies compare named readings. The 34 related studies compare Ibn Kathīr and Nūr al-Qurʾān at each verse. A commentary may cover several verses together. Additional reports give context for the related debate. A constructed alternative is not necessarily a position held by a scholar. The lower pan marks the better-supported argument without assigning a percentage.</p>
-      <p>The winner explains more of the cited evidence with fewer unsupported assumptions. The losing argument has a specific gap or faces a stronger objection. The short labels summarize competing arguments in our own words. They do not attribute every point to a school.</p>
-      <h3>Two different questions</h3>
-      <p><strong>Interpretation.</strong> Which reading best explains the wording, context and reports? A documented interpretation can win here even when the history behind it remains uncertain.</p>
-      <p><strong>Burden of proof.</strong> Does the evidence establish the proposed conclusion? If an essential step is missing, the narrower argument wins. For example, a report naming several family members establishes inclusion. Excluding everyone else takes more evidence.</p>
+      <h2>How the 16 cumulative verdicts work</h2>
+      <p>Each page compares the strongest versions of two answers to one question. The winner explains more of the evidence while requiring fewer extra assumptions. A failure by one side earns the other side no credit by itself. Both need a positive case.</p>
+      <ol>
+        <li><strong>Individual evidence.</strong> Start with each text in context. Identify the speaker, the report’s setting and the words that bear on the question. Separate a narrator’s explanation from what the Prophet is reported to have said.</li>
+        <li><strong>Cumulative evidence.</strong> Compare the relevant verses, variants and reports together. Give more weight to direct, independently supported statements. Trace common transmitters before treating two reports as corroboration. A related debate links to its evidence. Its verdict supplies no additional vote.</li>
+        <li><strong>Consistency.</strong> Reverse the names and apply the same test. For instance, an intention to write about one candidate and public praise of another each require more evidence to establish a binding appointment. Check each explanation against the strongest contrary facts.</li>
+      </ol>
+      <h3>What a winner means</h3>
+      <p>The labels identify arguments. A reading can draw support from both Sunni and Twelver Shia witnesses. When the two commentaries agree, we test a stated alternative without attributing it to either community. A close judgment remains open to revision. Each page gives the strongest objection and the evidence that could reverse it.</p>
+      <p>We distinguish a critic’s assessment of a chain from the meaning of its text. A favourable grade, an omission from another collection and an ungraded report are different facts. None alone settles the historical question. This review uses selected editions and does not claim a complete survey of every chain.</p>
+      <p>The 34 related studies retain their separate verse-level comparisons of Ibn Kathīr and Nūr al-Qurʾān. A commentary can discuss several verses together. The scale illustrates the qualitative preference. Its angle carries no numerical weight.</p>
+      <Link href="/mizan/verdicts/">Read the 16 cumulative verdicts</Link>
       <h2>How to check a verdict</h2>
       <ol>
         <li>Read the verse and surrounding passage. A related verse supplies context, and may concern a different historical event.</li>
         <li>Follow the edition and locator in Turath. Separate the words attributed to a speaker from a later explanation. Reports in different books can share the same narrator.</li>
         <li>Compare the strongest objection with the reason for the win. Look for the missing premise, independent testimony or variant wording identified under each verdict.</li>
       </ol>
-      <p>An AI drafted and challenged these comparisons. Independent scholarly review is pending. A verdict can address a narrower question than the original assessment, which remains available on the debate page. When the underlying edition changes, its previous verdict is withheld until reassessed.</p>
+      <p>OpenAI Codex drafted and challenged the 16 comparisons on 26 December 2026. Independent scholarly review is pending. Each verdict is tied to a specific research revision and its cited records. A changed revision withholds the old verdict until reassessment.</p>
     </section>
     <h2>Reading the Quran</h2>
     <p>The reader preserves the Arabic edition and Talal Itani’s English translation. Commentary appears separately. <Link href="/licenses/">Check the editions, permissions and verification status.</Link></p>

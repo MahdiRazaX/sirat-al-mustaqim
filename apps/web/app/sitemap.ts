@@ -5,7 +5,7 @@ import { topics } from "../lib/topics";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    "", "timeline/", "turath/hadith/", ...people.map(p=>"people/"+p.id+"/"), "quran/", "mizan/", "turath/", "methodology/", "about/", "licenses/",
+    "", "timeline/", "turath/hadith/", ...people.map(p=>"people/"+p.id+"/"), "quran/", "mizan/", "mizan/verdicts/", "turath/", "methodology/", "about/", "licenses/",
     ...chapters.map(c => "quran/" + c.number + "/"),
     ...topics.map(t => "mizan/" + t.id + "/"),
   ].map(path => ({ url: new URL("/"+path, process.env.SIRAT_SITE_URL || "https://sirat-al-mustaqim.vercel.app").href }));

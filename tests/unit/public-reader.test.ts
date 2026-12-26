@@ -6,7 +6,7 @@ import updates from "../../research/editions/updates.json";
 import { validUpdates } from "../../apps/web/lib/research-updates";
 import { chapters, findChapters } from "../../apps/web/lib/chapters";
 import { topics } from "../../apps/web/lib/topics";
-import { debateFor, debates } from "../../apps/web/lib/debates";
+import { debateFor, debates, originals } from "../../apps/web/lib/debates";
 import { publishedStudies } from "../../apps/web/components/archive";
 
 test("the chapter directory is complete and searches both scripts", () => {
@@ -35,6 +35,7 @@ test("each verdict requires the evaluated edition, both traditions and every cit
       references:row.citations.map(r=>({...r,question:r.work}))};
   })});
   assert.deepEqual(Object.keys(debates).sort(),topics.map(t=>t.id).sort());
+  assert.equal(originals.size,16);
   for(const study of studies) {
     const expected = debates[study.id];
     assert.ok(study.edition);
@@ -44,6 +45,19 @@ test("each verdict requires the evaluated edition, both traditions and every cit
       continue;
     }
     assert.ok(current,study.id);
+    if (originals.has(study.id)) {
+      const review = current.review;
+      assert.ok(review && review.sunni && review.shia && review.alignment && review.why && review.consistency);
+      assert.equal(current.objection,study.edition.challenge);
+      assert.equal(current.test,study.edition.test);
+      assert.ok(review.links.length && review.links.every(id=>id!==study.id && topics.some(t=>t.id===id)));
+      assert.equal(new Set(current.records.map(r=>r.url)).size,review.refs.length);
+      assert.equal(debateFor({...study,edition:{...study.edition,id:"other"}}),null);
+      assert.equal(debateFor({...study,edition:{...study.edition,verse:"99:1"}}),null);
+      for (const id of review.refs) {
+        assert.equal(debateFor({...study,references:study.references.filter(r=>r.id!==id)}),null);
+      }
+    } else assert.equal(current.review,undefined);
     assert.ok(current.winner !== current.loser && current.why && current.test && current.objection);
     assert.ok(current.records.some(r=>r.tradition==="Twelver Shia"));
     assert.ok(current.records.some(r=>r.tradition==="Sunni"));

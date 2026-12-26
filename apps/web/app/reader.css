@@ -153,3 +153,22 @@
 @media (min-width: 768px) {
   .report-columns, .pair-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2.5rem; }
 }
+.study-directory li .position-note, .verdict .position-note { margin: 12px 0; padding-inline-start: 12px; border-inline-start: 2px solid var(--border); color: var(--secondary); max-width: 68ch; font-size: 17px; line-height: 1.45; }
+.review-index-link { display: inline-flex; align-items: center; min-height: 46px; margin: 12px 0; padding: 8px 16px; color: var(--paper); background: var(--emerald); text-decoration: none; }
+.review-index-link:hover { text-decoration: underline; }
+.decision-intro { display: grid; grid-template-columns: minmax(0,68ch) minmax(150px,1fr); gap: clamp(18px,3vw,48px); align-items: center; margin-bottom: 1.6rem; }
+.decision-intro .balance { margin-block: 0; }
+.comparison-panel { border-block: 1px solid #c4bca9; padding-bottom: 16px; }
+.comparison-panel .two-readings { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 16px; }
+.two-readings section { padding: clamp(14px,2vw,24px); border-top: 2px solid var(--emerald); background: #fffdf6; }
+.two-readings h4 { color: var(--deep); font-size: 21px; margin-bottom: 4px; }
+.two-readings p { font-size: 18px; line-height: 1.55; }
+.comparison-links { display: flex; flex-wrap: wrap; column-gap: 22px; margin-top: 12px; }
+.comparison-links a { min-height: 44px; display: inline-flex; align-items: center; font-size: 17px; }
+@media (max-width: 767px) {
+  .decision-intro, .comparison-panel .two-readings { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .decision-intro .balance svg { width: 132px; }
+  .comparison-panel h3 { text-wrap: pretty; }
+  .comparison-links { column-gap: 16px; }
+  .comparison-panel .two-readings section { padding: 14px 16px; }
+}

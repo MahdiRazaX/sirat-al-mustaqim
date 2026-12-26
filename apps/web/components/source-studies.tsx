@@ -16,6 +16,7 @@ import crossReadings from "../lib/cross-readings.json";
 import { people } from "../lib/history";
 import { reportPairs } from "../lib/report-pairs";
 import { topics } from "../lib/topics";
+import { originals } from "../lib/debates";
 
 function subscribe(callback: () => void) {
   window.addEventListener("hashchange", callback);
@@ -23,18 +24,19 @@ function subscribe(callback: () => void) {
 }
 
 type Initial = {studies: unknown; editions:unknown} | null;
-export function SourceStudies({ module, initialId = "", initial = null }: { module: "Mizan" | "Turath"; initialId?:string; initial?:Initial }) {
+export function SourceStudies({ module, initialId = "", initial = null, originalsOnly=false }: { originalsOnly?:boolean; module: "Mizan" | "Turath"; initialId?:string; initial?:Initial }) {
   const fragment = useSyncExternalStore(subscribe, () => location.hash.slice(1), () => "");
   const review = fragment.startsWith("review~");
-  return <ResearchView key={review ? fragment : initialId} initial={initial} initialId={initialId} fragment={fragment || initialId} mizan={module==="Mizan"}/>;
+  return <ResearchView originalsOnly={originalsOnly} key={review ? fragment : initialId} initial={initial} initialId={initialId} fragment={fragment || initialId} mizan={module==="Mizan"}/>;
 }
 
-function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan:boolean; initial:Initial; initialId:string}) {
+function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{originalsOnly:boolean; fragment:string; mizan:boolean; initial:Initial; initialId:string}) {
   const pinned = fragment.startsWith("review~");
   const [,target,expected] = fragment.split("~");
   const hash = pinned ? target : fragment;
   const topic = hash ? topics.find(t => hash === t.id || hash.startsWith(t.id + "-")) : undefined;
-  const nextTopic = topic ? topics[(topics.indexOf(topic) + 1) % topics.length] : undefined;
+  const sequence = mizan && topic && originals.has(topic.id) ? topics.filter(t=>originals.has(t.id)) : topics;
+  const nextTopic = topic ? sequence[(sequence.indexOf(topic) + 1) % sequence.length] : undefined;
 
   const comparisonTopic=crossReadings.find(r=>r.id===topic?.id)?.parent;
   const hadith=topic && (reportPairs().find(pair=>pair.topic.id===topic.id) ??
@@ -94,11 +96,12 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
     {!mizan && <nav className="study-links" aria-label="Turath collections"><Link href="/turath/hadith/">Hadith library</Link><Link href="/timeline/">Timeline and biographies</Link></nav>}
     {directory ? <header className="reader-title">
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
-      <h1>{mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
+      <h1>{originalsOnly ? "16 cumulative verdicts" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
     </header> : <>
       <nav className="study-links back-links" aria-label="Browse">
         {initialId ? <Link href="/mizan/">← All debates</Link>
           : <a href="#directory">← {mizan ? "All debates" : "Sources by topic"}</a>}
+        {mizan && topic && originals.has(topic.id) && <Link href="/mizan/verdicts/">All 16 verdicts</Link>}
         {!mizan && !archive && <a href="#archive">All source records</a>}
         {topic && <Link href={mizan ? "/turath/#"+topic.id+"-sources" : "/mizan/"+topic.id+"/"}>{mizan ? "Sources in Turath" : "Debate verdict"}</Link>}
       </nav>
@@ -112,7 +115,7 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
         <p>The link may be invalid, or this draft has changed or been withdrawn. The requested version cannot be verified.</p>
         {initialId ? <Link href="/mizan/">Browse current readings</Link> : <a href="#directory">Browse current readings</a>}
       </div>
-      : directory ? <StudyDirectory studies={studies} mizan={mizan} heritage={heritage}/>
+      : directory ? <StudyDirectory originalsOnly={originalsOnly} studies={originalsOnly ? studies.filter(s=>originals.has(s.id)) : studies} mizan={mizan} heritage={heritage}/>
       : !mizan && hash.startsWith("heritage-") ? <HeritageAccount hash={hash} records={heritage}/>
       : archive ? <Archive studies={studies} heritage={heritage}/>
       : !study || !topic ? <p className="notice">This study is unavailable. Choose another topic above.</p>
@@ -130,7 +133,7 @@ function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan
             {nextTopic && (mizan ? <Link href={"/mizan/"+nextTopic.id+"/"}>Next debate →</Link> : <a href={"#"+nextTopic.id}>Next topic →</a>)}
           </div>
           {study.edition && <details className="study-background" id={study.id+"-analysis"} tabIndex={-1}>
-            <summary>Original research question and assessment</summary>
+            <summary>{originals.has(study.id) ? "Research question and edition record" : "Original research question and assessment"}</summary>
             <p className="muted">AI analysis · {study.edition.issued}</p>
             <h3>{study.title}</h3>
             <p>{study.edition.answer}</p>

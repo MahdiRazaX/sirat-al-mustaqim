@@ -1,0 +1,413 @@
+[
+  {
+    "id": "straight-path",
+    "digest": "6dad50d21abadff5c7283276b95a126c0926057577a8d4c4dbdb47763cf2e7e1",
+    "question": "What guidance do believers seek in al-Fātiḥah?",
+    "winner": "Continuing guidance in faith and conduct",
+    "loser": "A single act of recognition completes the request",
+    "sunni": "Ibn Kathīr on 1:6 reads the path as Islam. Even a believer who knows the way needs help to remain on it. Muslim 395a places this request in a prayer addressed to God.",
+    "shia": "Maʿānī al-akhbār 1:22:3 identifies the path with knowing Imam ʿAlī (peace be upon him). On this reading, a divinely guided example gives the prayer a concrete direction.",
+    "alignment": "Both traditions allow ongoing guidance. Knowing a guide can be part of following the path.",
+    "why": "Read 1:5–7 as one prayer. Worship is already taking place. The request then names a path taken by people, so the person praying still has a course to follow. Both commentaries on 1:7 use 4:69 to identify several kinds of exemplars.",
+    "consistency": "A believer can already know Islam or recognize an Imam and still face a difficult choice. Each reading must explain why that person keeps asking. A continuing need for direction explains both cases.",
+    "refs": [
+      "kathir-1-6",
+      "muslim-395a",
+      "maani-22-3",
+      "light-1-6"
+    ],
+    "links": [
+      "context-1-5",
+      "context-1-7",
+      "context-2-186"
+    ]
+  },
+  {
+    "id": "ayat-al-kursi",
+    "digest": "339dc9b1e3fe4f1626b46c74b3af7c481b19249690881b181f26acd4ac035263",
+    "question": "What does the image of the kursī explain in 2:255?",
+    "winner": "God’s power to sustain everything in creation",
+    "loser": "Primarily the dimensions of a created object",
+    "sunni": "Ibn Kathīr reports a footstool interpretation from Ibn ʿAbbās and distinguishes that attribution from a prophetic statement. A real object of vast extent can illustrate divine greatness.",
+    "shia": "Light of the Quran, sections 8–9 on 2:255, reads the image as power and authority. Al-Kāfī 8:1:143:1 also places the kursī in an ordered account of creation. Twelver sources themselves allow more than one approach.",
+    "alignment": "The emphasis on authority follows the Twelver commentary. Both traditions also preserve descriptions of a created kursī.",
+    "why": "The verse connects three ideas. God knows what creatures cannot grasp, the kursī encompasses their world, and preserving it places no burden on God. The permission required for intercession in 20:109 fits that account of sovereignty. A measurement alone explains only the middle step.",
+    "consistency": "Apply the same rule to both cosmological reports. Neither a Companion’s explanation nor an Imam’s reported description establishes a bodily likeness. The limit in 42:11 still holds even if the kursī is a real creation.",
+    "refs": [
+      "kathir-2-255",
+      "reflective-2-255",
+      "kafi-8-1-143-1"
+    ],
+    "links": [
+      "context-20-109",
+      "context-42-11"
+    ]
+  },
+  {
+    "id": "wilayah",
+    "digest": "33ea91a1f34db9fa66ebafd462cb8f1684548ee607f0547632e2666fdb1d5843",
+    "question": "Does 5:55 give one person exclusive authority or describe a wider allegiance?",
+    "winner": "Allegiance to God, the Messenger and the community of believers",
+    "loser": "An exclusive grant of office to Imam ʿAlī through this description",
+    "sunni": "Al-Ṭabarī on 5:55 preserves both the general reading and reports about Imam ʿAlī (peace be upon him). Ibn Kathīr asks why giving while bowing would define the preferred way to give charity.",
+    "shia": "An Enlightening Commentary on 5:55 connects the bowing with the gift of a ring. Al-Kāfī 1:4:64:4 links the verse to the proclamation of ʿAlī’s authority. The unusual detail could identify a particular benefactor.",
+    "alignment": "The wider reading follows Ibn Kathīr and one strand in al-Ṭabarī. Al-Kāfī makes the strongest case for individual authority.",
+    "why": "The combination of prayer and giving also describes a class in 2:177. In 5:56 the allegiance produces a group. The mawlā declaration in al-Tirmidhī 3713 strengthens the personal reading, but al-Kāfī 1:4:64:4 is the same report connecting both passages. Counting that link twice would exaggerate its support.",
+    "consistency": "A plural can refer to a particular example, and a particular occasion can support a general rule. The wider reading wins because the surrounding verses positively describe collective allegiance. It still has to account for the distinctive bowing detail.",
+    "refs": [
+      "tabari-5-55",
+      "light-5-55",
+      "kathir-5-55",
+      "kafi-1-4-64-4",
+      "tirmidhi-3713"
+    ],
+    "links": [
+      "context-2-177",
+      "context-5-56",
+      "ghadir-khumm"
+    ]
+  },
+  {
+    "id": "purification",
+    "digest": "5166cf85bd97560907bcef4ae328c32f17c0b0c833041f424743aafeef61163b",
+    "question": "Who falls within the purification address in 33:33?",
+    "winner": "A wider Household including the wives, with the five singled out",
+    "loser": "Only the five under the cloak fall within the verse",
+    "sunni": "Ibn Kathīr reads the address to the wives across 33:32–34 as evidence of inclusion. Muslim 2424 also places the Prophet, Imam ʿAlī, Fāṭimah, al-Ḥasan and al-Ḥusayn (peace be upon them) under the cloak.",
+    "shia": "An Enlightening Commentary on 33:33 stresses the move from feminine to masculine plural pronouns. Al-Kāfī 1:4:64:1 identifies the special group through the cloak and reports a reply distinguishing Umm Salamah from those gathered.",
+    "alignment": "Ibn Kathīr’s wider reading prevails narrowly. Both traditions distinguish the five under the cloak.",
+    "why": "The report from ʿĀʾishah in Muslim 2424 and the account from ʿUmar ibn Abī Salamah in al-Tirmidhī 3787 give distinct perspectives on the cloak. Al-Kāfī’s two routes meet at Abū Baṣīr. A special prayer for the five explains the selection, while a wider address also explains the return to the wives in 33:34.",
+    "consistency": "The title given to the wives in 33:6 cannot settle every use of Household. Equally, a restricted group in one prayer need not define every use of the family name. The local sequence of speakers and addressees breaks the tie here.",
+    "refs": [
+      "kathir-33-33",
+      "light-33-33",
+      "muslim-2424",
+      "tirmidhi-3787",
+      "kafi-1-4-64-1"
+    ],
+    "links": [
+      "context-33-32",
+      "context-33-34",
+      "context-33-6",
+      "thaqalayn"
+    ]
+  },
+  {
+    "id": "thaqalayn",
+    "digest": "5ec7ed015ab4653fc607779a7f5d93b46f7f6309e70614afc0a1c196921763e6",
+    "question": "Do the two trusts call for guidance from the Household as well as the Book?",
+    "winner": "Seek guidance from the Book and the Prophet’s Household",
+    "loser": "The Household’s role ends with receiving care and respect",
+    "sunni": "In Muslim 2408a the explicit command to hold fast concerns the Book. The repeated reminder about the Household gives real support to a duty of care. Al-Tirmidhī 3788, also a Sunni witness, gives the family a stronger role.",
+    "shia": "Al-Kāfī 1:4:64:1 ties obedience in 4:59 to named members of the Household and treats prophetic explanation as essential. It supplies a model for learning how to follow the Book.",
+    "alignment": "The Twelver case for guidance also draws strong support from al-Tirmidhī’s Sunni collection.",
+    "why": "Al-Tirmidhī 3786 gives a parallel through Jābir at ʿArafah. That is a different setting from Khumm in Muslim 2408a. Muslim 2408a and 2408d share a route through Yazīd and Zayd. Maʿānī al-akhbār 1:33:1 supports inseparability, though its Abū Saʿīd route overlaps a branch in 3788. The case rests on what the different wordings explain together.",
+    "consistency": "Respect alone explains the reminders but falls short of the guidance language. Conversely, a duty to learn from the Household cannot by itself identify every authorized teacher or confer political office. Apply that limit equally to the authorities discussed in 4:59 and 4:83.",
+    "refs": [
+      "muslim-2408a",
+      "tirmidhi-3788",
+      "kafi-1-4-64-1",
+      "kathir-4-59",
+      "tirmidhi-3786",
+      "maani-33-1",
+      "muslim-2408d"
+    ],
+    "links": [
+      "context-4-83",
+      "purification"
+    ]
+  },
+  {
+    "id": "mubahilah",
+    "digest": "ca513e4e450fe26457a5f10202f1f49da66925608c61df6e99f0e37ccf0ac372",
+    "question": "Does “ourselves” in 3:61 include Imam ʿAlī?",
+    "winner": "Imam ʿAlī joins the Prophet under “ourselves”",
+    "loser": "“Ourselves” designates the Prophet alone",
+    "sunni": "Muslim 2404d and al-Tirmidhī 2999 report the four relatives summoned. They identify them as family without assigning each person to a phrase. Ibn Kathīr places the challenge in the dispute about Jesus. A collective invitation can leave individual roles implicit.",
+    "shia": "An Enlightening Commentary on 3:61 places Imam ʿAlī (peace be upon him) under “ourselves”. The reported response fits the verse’s categories of sons, women and selves.",
+    "alignment": "The Twelver interpretation gives a role to each relative named in Saʿd’s Sunni account.",
+    "why": "The debate attributed to Imam al-Riḍā in ʿUyūn, chapter 23, report 1, explicitly debates the Prophet-only answer. It interprets the event. It supplies no second eyewitness. The alternative can explain ʿAlī as accompanying family, but gives him no role in the invitation’s three-part structure.",
+    "consistency": "Both sides must explain why each participant was summoned. The reading that includes ʿAlī does so with one fewer unstated role. The comparison in 3:59 also cautions against extending a likeness beyond its point. Representation in this challenge does not make the participants equal in every respect.",
+    "refs": [
+      "muslim-2404d",
+      "tirmidhi-2999",
+      "light-3-61",
+      "kathir-3-61",
+      "uyun-23-1"
+    ],
+    "links": [
+      "context-3-59",
+      "context-3-64",
+      "purification"
+    ]
+  },
+  {
+    "id": "ghadir-khumm",
+    "digest": "68b4f66557334f8d79f5933989fefd2de6b70a856223038cd209f0ce8303bfd3",
+    "question": "What obligation did the declaration at Ghadir place on believers?",
+    "winner": "A continuing duty of allegiance to Imam ʿAlī",
+    "loser": "A call to end a particular grievance against ʿAlī",
+    "sunni": "Al-Tirmidhī 3713 gives the relationship of mawlā without an office or timetable. Muslim 2408a locates a sermon at Khumm and emphasizes the Household. Ibn Kathīr on 5:67 reads a general duty to convey revelation.",
+    "shia": "Al-Kāfī 1:4:64:4 connects 5:55, 5:67 and the announcement of Imam ʿAlī’s authority at Ghadir. An Enlightening Commentary on 5:67 takes the warning and protection as fitting a contested announcement.",
+    "alignment": "The Twelver emphasis on lasting allegiance has support in al-Tirmidhī. Exclusive succession is a separate question.",
+    "why": "Complaints about ʿAlī in Bukhārī 4350 make reconciliation plausible. But al-Tirmidhī 3712 places the relationship with every believer beyond the Prophet’s lifetime. Darussalam grades 3712 ḥasan. Its complaint setting illuminates the language without fixing where the Ghadir formula was spoken. Al-Amālī 26:2 expressly reads succession into the declaration. Ibn Mājah 116 links priority and loyalty, though Darussalam grades this route weak.",
+    "consistency": "A grievance can explain why a statement was made without setting its expiry date. Conversely, continuing allegiance leaves the form of government open. The dating of 5:3 at ʿArafah in Bukhārī 4606 challenges using that verse as an independent timestamp for Ghadir. It does not date 5:67.",
+    "refs": [
+      "kafi-1-4-64-4",
+      "light-5-67",
+      "kathir-5-67",
+      "tirmidhi-3713",
+      "muslim-2408a",
+      "ibnmajah-116",
+      "tirmidhi-3712",
+      "bukhari-4350",
+      "amali-26-2",
+      "bukhari-4606"
+    ],
+    "links": [
+      "context-5-3",
+      "context-5-99",
+      "wilayah",
+      "manzilah",
+      "thaqalayn",
+      "succession"
+    ]
+  },
+  {
+    "id": "manzilah",
+    "digest": "c8ab82e28a0e3d3b95fba88bde6a7eb8f808d30a5ad93716c61b040ce7fe06c1",
+    "question": "What office does the comparison with Aaron establish for Imam ʿAlī?",
+    "winner": "Real deputyship during the Prophet’s absence",
+    "loser": "An office that necessarily continues after the Prophet’s death",
+    "sunni": "Bukhārī 4416 places the comparison at Tabuk. Imam ʿAlī (peace be upon him) was entrusted with real responsibility when the Prophet departed. Muslim 2404a preserves the analogy and the exception concerning prophecy.",
+    "shia": "Glimpses of Shiism, section 2, assembles versions of the analogy. If prophecy alone is excepted, the remaining functions of Aaron, including leadership, could extend beyond the immediate assignment.",
+    "alignment": "The setting in al-Bukhārī favours delegation. The broader reading has support in Jābir’s explanation preserved by al-Ṣadūq.",
+    "why": "The Tabuk versions return to Saʿd. Maʿānī al-akhbār 1:30:1 attributes the extension after death to Jābir’s explanation. Al-Tirmidhī 3712 separately describes a continuing bond. Together with Ghadir this strengthens the case for lasting standing, but a lasting bond and an unbroken term as deputy are different claims.",
+    "consistency": "The temporary reading has to explain why the analogy is so emphatic. Aaron’s real responsibility in 7:142 gives it substantial content. The permanent reading has to explain where the term changes from an absence to a vacancy. Neither side may transfer every feature of the two men’s lives.",
+    "refs": [
+      "bukhari-4416",
+      "muslim-2404a",
+      "glimpses-manzilah",
+      "maani-30-1",
+      "tirmidhi-3712"
+    ],
+    "links": [
+      "context-7-142",
+      "context-20-30",
+      "context-20-32",
+      "ghadir-khumm",
+      "succession"
+    ]
+  },
+  {
+    "id": "saqifah",
+    "digest": "b49b393f956a06186ebf7de4623d8b252122b18bf09021e41e4c6b0466ba4772",
+    "question": "Was the first pledge at Saqifah already a representative decision?",
+    "winner": "An emergency agreement followed by wider public assent",
+    "loser": "A representative mandate already complete at the first meeting",
+    "sunni": "Ibn Kathīr on 42:38 treats consultation as a way to handle common affairs. In Bukhārī 6830, representatives debate alternatives and ʿUmar acts to prevent a split. Bukhārī 7218 also reports his view that the Prophet left the choice open.",
+    "shia": "Nūr al-Qurʾān on 42:38 distinguishes common affairs from a divinely assigned office. Even if the choice was open, a second issue remains. Whose participation made the initial decision binding on those absent?",
+    "alignment": "Sunni reports support the objection to treating the first pledge as fully representative. The question of divine appointment remains separate.",
+    "why": "Anas distinguishes the early oath from the public pledge in Bukhārī 7219. In Bukhārī 4240, Imam ʿAlī (peace be upon him) objects to exclusion from consultation and later pledges allegiance. That sequence explains both the early dispute and later cooperation. Evidence of later assent therefore matters, but it belongs to the second stage.",
+    "consistency": "Compare 3:159, where seeking counsel and resolving to act are distinct. An urgent decision can be prudent without being fully representative. Conversely, exclusion of one claimant is evidence about procedure. It does not establish that claimant’s divine appointment.",
+    "refs": [
+      "kathir-saqifah",
+      "nur-saqifah",
+      "bukhari-6830",
+      "bukhari-7218",
+      "bukhari-7219",
+      "bukhari-4240"
+    ],
+    "links": [
+      "context-3-159",
+      "ghadir-khumm",
+      "succession"
+    ]
+  },
+  {
+    "id": "fadak",
+    "digest": "4df0825c88145f40c68b9f601f278317e7195ab845822642eb053716dca29a8b",
+    "question": "Which claim has stronger support for Fadak as an inheritance?",
+    "winner": "Continued charitable administration of property left by the Prophet",
+    "loser": "Distribution of Fadak as an ordinary inherited estate",
+    "sunni": "Ibn Kathīr on 27:16 reads Solomon’s inheritance as kingship and prophethood. Bukhārī 4240 reports Abū Bakr invoking a particular rule for what the Prophet left and claiming to maintain the prior use of the property.",
+    "shia": "Nūr al-Qurʾān on 27:16 includes material wealth. Quran 4:7 gives women a binding share of an estate, and Muslim 1759a records the claim of Fāṭimah (peace be upon her). An exception needs positive support.",
+    "alignment": "The Sunni inheritance argument wins provisionally. Prior ownership by Fāṭimah remains an open question.",
+    "why": "Muslim 1757c gives a second setting, through Mālik ibn Aws, for the reported rule. It concerns the property of Banū al-Naḍīr, so it corroborates the rule rather than title to Fadak. Al-Kāfī 1:4:130:5 reports a gift and agents already in possession. Al-Majlisī marks its chain majhūl, or of uncertain standing, at 6/267. That leaves prior ownership unresolved.",
+    "consistency": "The same property test applies to both claims. An inheritance rule requires proof that the asset belonged to the estate. A gift claim needs evidence of a completed transfer. Neither the wealth reading in 27:16 nor the public treatment of other land decides that question.",
+    "refs": [
+      "kathir-fadak",
+      "nur-fadak",
+      "bukhari-4240",
+      "muslim-1759a",
+      "muslim-1757c",
+      "kafi-130-5"
+    ],
+    "links": [
+      "context-19-6",
+      "context-4-7",
+      "saqifah"
+    ]
+  },
+  {
+    "id": "imamate",
+    "digest": "b6b74373e273cb464a26c0d4ce957f2e9d5a86a1872a32f84abb90aa675ca290",
+    "question": "Does Abraham’s covenant permanently exclude everyone who has ever done wrong?",
+    "winner": "Justice is required when the covenant is granted",
+    "loser": "Every past wrong creates a permanent bar, even after repentance",
+    "sunni": "Ibn Kathīr on 2:124 treats Abraham as an example after trials and excludes unjust descendants from the promise. A qualification evaluated at appointment gives both the trials and the exclusion a function.",
+    "shia": "Nūr al-Qurʾān on 2:124 takes divine leadership to require an unbroken record of justice. Its strongest example is idolatry, which 31:13 calls a grave wrong. A uniquely trusted guide may require more than ordinary uprightness.",
+    "alignment": "The reading closest to Ibn Kathīr prevails over the lifelong exclusion argued in Nūr al-Qurʾān.",
+    "why": "Quran 21:73 describes leaders appointed to guide. In 32:24 perseverance and conviction help explain their appointment. Both commentaries on 25:70 allow repentance to change a person’s moral position. The combination favours assessing a person’s condition at the grant, while leaving room for continuing obligations.",
+    "consistency": "Forgiveness alone cannot qualify somebody for office. Equally, calling an act unjust does not fix a person’s eligibility forever. Both candidates for leadership would have to meet the same demanding standard. This ruling leaves the mode of succession open.",
+    "refs": [
+      "kathir-imamate",
+      "nur-imamate",
+      "kathir-25-70",
+      "nur-25-70"
+    ],
+    "links": [
+      "context-21-73",
+      "context-32-24",
+      "context-4-58",
+      "context-2-30",
+      "succession"
+    ]
+  },
+  {
+    "id": "succession",
+    "digest": "6f23005c18eab14392e089b4f2ef5fbe903a72335b3635afdd94465997a593c6",
+    "question": "Which explanation fits the succession better, selection or prior appointment?",
+    "winner": "Selection of Abū Bakr followed by a wider pledge",
+    "loser": "A binding appointment of Imam ʿAlī as the next ruler of the whole community",
+    "sunni": "Al-Ṭabarī’s History 2:62–63 reports an order to obey ʿAlī as successor among the relatives addressed. His commentary on 26:214 abbreviates the title in the same account. Musnad Aḥmad 883 concerns family obligations and 1371 describes companionship. Darussalam grades both reports weak. Their different wording leaves the full scope disputed.",
+    "shia": "Al-Mufīd, al-Irshād 1:49–50, expressly places Imam ʿAlī’s succession after the Prophet (peace be upon them). Nūr al-Qurʾān on 26:214 also gives him a command to be obeyed. Al-Kāfī 1:4:64:4 connects his authority with Ghadir. Al-Amālī 26:2 attributes a succession reading of that proclamation to Imam ʿAlī ibn al-Ḥusayn.",
+    "alignment": "The Sunni selection account wins narrowly. Both traditions preserve evidence for ʿAlī’s claim.",
+    "why": "The two accounts in al-Ṭabarī share the line through Ibn Isḥāq and al-Minhāl to ʿAlī. Al-Mufīd gives stronger wording, but the cited pages establish no independent chain for it. Al-Kāfī 1:4:126:1 attributes explicit succession testimony to al-Khiḍr. Deputyship in Bukhārī 4416 and guidance in al-Tirmidhī 3788 make continuity plausible. On the other side, ʿUmar treats succession as open in Bukhārī 7218. Anas distinguishes two pledges in 7219. In 4240, ʿAlī objects to exclusion from consultation, asserts a family claim and later gives allegiance. Contested selection best explains that sequence.",
+    "consistency": "Apply the same limits to everyone’s testimony. ʿUmar took part in the choice. Both Muslim 2387 and Bukhārī 4240 come through ʿĀʾishah, Abū Bakr’s daughter. They cannot serve as two independent witnesses to intent. Similarly, later explanations of Ghadir cannot count as fresh eyewitnesses to the meal. The evidence for what the community did is stronger than the evidence for what the Prophet intended.",
+    "refs": [
+      "kathir-succession",
+      "nur-succession",
+      "bukhari-4770",
+      "muslim-2387",
+      "kafi-1-4-64-4",
+      "amali-26-2",
+      "bukhari-4416",
+      "tirmidhi-3788",
+      "bukhari-7218",
+      "bukhari-7219",
+      "bukhari-4240",
+      "kafi-126-1",
+      "tarikh-2-62",
+      "tarikh-2-63",
+      "tabari-26-214",
+      "ahmad-883",
+      "ahmad-1371",
+      "irshad-1-50"
+    ],
+    "links": [
+      "context-26-215",
+      "ghadir-khumm",
+      "manzilah",
+      "thaqalayn",
+      "saqifah",
+      "twelve-successors"
+    ]
+  },
+  {
+    "id": "twelve-successors",
+    "digest": "05f15fa3e5349de8f43d21c2f373b2510ac5095914ccd3e6eef32a31dfc91661",
+    "question": "Whom does Jābir’s report of twelve rulers describe?",
+    "winner": "A succession of Qurayshī rulers exercising public leadership",
+    "loser": "A unique identification of the Twelve Imams by this report",
+    "sunni": "In Bukhārī 7222–23 and Muslim 1821a, Jābir ibn Samurah hears the number and asks his father about the lineage. The terms for rulers and caliphs favour an office exercised over a community.",
+    "shia": "Nūr al-Qurʾān on 5:12 connects the pattern of twelve leaders with traditions that identify the line from Imam ʿAlī to the Mahdi (peace be upon them). The number is part of a larger succession argument.",
+    "alignment": "The political reading fits Jābir’s wording better. The Twelver account supplies a clearer list of individuals.",
+    "why": "Muslim 1821d connects the period with Islam’s strength. Al-Kāfī 1:4:126:1 gives a much more specific sequence, ending with a descendant of al-Ḥasan whose name is withheld. Al-Majlisī grades that report ṣaḥīḥ at 6/203. Its narrative is attributed to al-Khiḍr, a different speaker and setting. The evidence supports a defined Twelver line more directly than it identifies the figures in Jābir’s report.",
+    "consistency": "Require the same match of number, kind of authority and sequence from every proposed list. A political reading fits the office language yet supplies no agreed list here. A named religious line fits the count yet requires a further argument that caliphate here means rightful authority independent of actual rule.",
+    "refs": [
+      "bukhari-7222",
+      "muslim-1821a",
+      "kathir-twelve-successors",
+      "nur-twelve-successors",
+      "muslim-1821d",
+      "kafi-126-1"
+    ],
+    "links": [
+      "context-5-13",
+      "imamate",
+      "succession",
+      "occultation"
+    ]
+  },
+  {
+    "id": "divine-justice",
+    "digest": "2c9885453f138c751d1698866fdd2dd21dd81ef4ea1758912a41e3476b49425c",
+    "question": "Can multiplied rewards be perfectly just?",
+    "winner": "Justice protects what is due and permits a further gift",
+    "loser": "Justice requires exact equivalence between deed and reward",
+    "sunni": "Ibn Kathīr on 4:40 reads even the smallest good deed as protected from loss and eligible for increase. In Muslim 2577a the prohibition of oppression accompanies the reckoning of deeds.",
+    "shia": "Nūr al-Qurʾān on 4:40 treats multiplication and a further reward from God as compatible with justice. The verse gives the recipient more while denying that anyone has been wronged.",
+    "alignment": "Both commentaries support the winner. Exact equivalence is a philosophical objection.",
+    "why": "The warning in al-Kāfī 2:1:136:5 about wronging someone with no other helper makes the test concrete. Ask who has been deprived of a right. Giving one person an additional benefit does not in itself reduce another person’s due. If both were promised the same benefit, withholding it would be a different case.",
+    "consistency": "Quran 4:135 and 5:8 require fairness even where loyalties pull the other way. Reverse the identities of the recipients. The entitlement test yields the same answer. The exact-equivalence alternative is a philosophical objection shared by neither commentary.",
+    "refs": [
+      "kathir-divine-justice",
+      "nur-divine-justice",
+      "muslim-2577a",
+      "kafi-136-5"
+    ],
+    "links": [
+      "context-4-135",
+      "context-5-8"
+    ]
+  },
+  {
+    "id": "infallibility",
+    "digest": "e37860db39205914a63f19fdd5bf6a74b8291ecb2f2e73fee78a05bb229c1c87",
+    "question": "Does protection extend to the Prophet’s explanation of revelation?",
+    "winner": "Protection includes authoritative religious instruction",
+    "loser": "Protection stops at reciting the Quran",
+    "sunni": "Ibn Kathīr on 53:3–4 emphasizes faithful delivery of the message. Abū Dāwūd 3646 reports permission to record the Prophet’s words even after a concern about speech in anger. That case extends beyond a simple recitation test.",
+    "shia": "Nūr al-Qurʾān on 53:3–4 reads the denial of desire as a broad guarantee of prophetic speech. The need to rely on explanation as well as recitation gives this reading its strongest practical argument.",
+    "alignment": "Both traditions support protection of religious teaching. Technical advice raises a different question.",
+    "why": "Muslim 2363 reports a practical judgment about pollinating palms followed by recognition of the cultivators’ expertise. That is a serious test of an unrestricted theory. Taken with 16:44 and the warning against inventing revelation in 69:44, the evidence fits a distinction between teaching religion and offering technical advice.",
+    "consistency": "Classify speech by its stated purpose before assessing the outcome. The same rule protects binding religious explanation regardless of who cites it and leaves a farming suggestion open to experience. The two commentaries overlap on the winning ground.",
+    "refs": [
+      "kathir-infallibility",
+      "nur-infallibility",
+      "abudawud-3646",
+      "muslim-2363"
+    ],
+    "links": [
+      "context-16-44",
+      "context-53-4",
+      "context-69-44",
+      "thaqalayn"
+    ]
+  },
+  {
+    "id": "occultation",
+    "digest": "d627fa0c28a932edd1a794ace2125ea2d5fd4e85377c75e437c015f7fbf0a6df",
+    "question": "Does 28:5 support a later application to the Mahdi?",
+    "winner": "Israel’s deliverance supplies a pattern later applied to the Mahdi",
+    "loser": "The Egyptian setting rules out a later application",
+    "sunni": "Ibn Kathīr on 28:5 places the promise among the Israelites oppressed by Pharaoh. Abū Dāwūd 4284 traces the Mahdi to Fāṭimah (peace be upon her) without identifying this verse as a prediction of him.",
+    "shia": "Nūr al-Qurʾān on 28:5 explicitly applies the reversal of oppression to the Mahdi (peace be upon him). Al-Kāfī 1:4:80:1 separately transmits a tradition of a leader’s disappearance and the difficulty of remaining faithful.",
+    "alignment": "The Twelver application to the Mahdi fits the pattern. The verse alone supplies no dates for his absence.",
+    "why": "The promise of a change from fear to security in 24:55 supports a wider pattern. Al-Kāfī 1:4:80:5 also describes absence and doubts about a birth. Al-Majlisī flags uncertainty in the chains of reports 1 and 5 in Mirʾāt al-ʿuqūl 4/33 and 4/39. Adding a lineage report to two reports of absence cannot establish that they independently identify the same individual.",
+    "consistency": "The historical reading wins on who was oppressed in the immediate scene. The question here is whether later application is justified. Rejecting a later analogy requires more than identifying the original people, while claiming a dated prediction requires more than a resemblance.",
+    "refs": [
+      "kathir-occultation",
+      "nur-occultation",
+      "kafi-80",
+      "abudawud-4284",
+      "kafi-80-5"
+    ],
+    "links": [
+      "context-28-4",
+      "context-24-55",
+      "twelve-successors"
+    ]
+  }
+]

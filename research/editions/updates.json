@@ -2,60 +2,56 @@
   {
     "id": "ayat-al-kursi",
     "base": "08726aa94feedeb1b86ea6175c07c3a9516800d142c52c81b07aeb22854284ac",
-    "issued": "2026-12-26T00:00:16Z",
+    "issued": "2026-12-26T07:54:15Z",
     "sources": [
-      "kafi-8-1-143-1",
       "kathir-2-255",
       "reflective-2-255",
-      "abudawud-1460",
-      "muslim-810"
+      "kafi-8-1-143-1"
     ],
     "analysis": {
-      "answer": "A metaphorical reading is documented in Light of the Quran, commentary on 2:255, sections 8–9: kursī symbolizes power and authority sustaining creation. Ibn Kathīr, commentary on 2:255, sections 8–9, instead preserves Ibn ʿAbbās’s footstool reading while likewise connecting preservation to effortless divine sustaining. The evidence supports sustaining authority as a coherent Twelver reading, not the only early reading.",
-      "challenge": "Al-Kāfī 8:1:143:1 distinguishes the kursī from the ʿarsh. Al-Majlisī calls report 143 majhūl (of uncertain standing) but allows it to be counted among the ḥasan (good) reports in Mirʾāt al-ʿuqūl, vol. 26, p. 5. The grading note records al-Behbūdī’s omission from Ṣaḥīḥ al-Kāfī without giving his reason. This account challenges an exclusively figurative reading, though one report cannot establish a consensus. Ṣaḥīḥ Muslim 810 and Sunan Abī Dāwūd 1460 address the verse’s excellence and leave the meaning of kursī open.",
-      "test": "Reassess if a critically edited Imami source with a sound chain explicitly equates kursī with sustaining authority, or if early Sunni and Imami lexical evidence resolves whether the verse intends a distinct created referent, knowledge, dominion or a nonexclusive metaphor. Keep authenticity and interpretation separate.",
-      "model": "OpenAI Codex · GPT-6 (revision and self-review of GPT-5 analysis)"
+      "answer": "The sustaining-power reading wins on explanatory reach. The image in 2:255 follows the account of divine knowledge and leads into effortless preservation. Light of the Quran, sections 8–9, explains that connection directly. The footstool account in Ibn Kathīr and the cosmology of al-Kāfī 8:1:143:1 support a distinct referent but do not require physical extent to be the main point.",
+      "challenge": "The object reading has support across traditions. A tangible example of scale may itself convey sovereignty, so the winning interpretation leaves the existence and nature of the kursī open.",
+      "test": "A reliable early explanation making the spatial description the point of the preservation clause would shift the balance. Compare the speaker and transmission of each version before combining them.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
     }
   },
   {
     "id": "manzilah",
     "base": "239423e0f0de5b64cdebdaa45e1441d7bf58999be3e1057af4cc42c8833de8e1",
-    "issued": "2026-12-25T23:59:00Z",
+    "issued": "2026-12-26T07:54:15Z",
     "sources": [
-      "glimpses-manzilah",
-      "grammar-20-29",
+      "bukhari-4416",
       "muslim-2404a",
-      "bukhari-4416"
+      "glimpses-manzilah"
     ],
     "analysis": {
-      "answer": "Ṣaḥīḥ al-Bukhārī 4416 places the appointment of Imam ʿAlī (peace be upon him) at the departure for Tabuk. Ṣaḥīḥ Muslim 2404a gives the comparison with Aaron without naming an occasion. Both Arabic texts use the phrase meaning “after me” in the clause excluding further prophecy. Neither specifies how long the appointment lasts. The comparison supports a position of trust. Succession after the Prophet’s death requires a further argument.",
-      "challenge": "Why single out prophecy as the exception unless the comparison extends beyond a temporary assignment? That is the strongest case for a continuing office. Yet ʿAlī’s question about being left behind in al-Bukhārī 4416 gives the comparison an immediate purpose. Al-Bukhārī and Muslim reach the same Companion, Saʿd, through his sons Muṣʿab and ʿĀmir respectively. The Twelver study Glimpses of Shiism in the Musnad of Ibn Hanbal, §2, note 2, cites another Tabuk account from Saʿd (Musnad 1600). These routes share a witness.",
-      "test": "The Quranic Arabic Corpus at 20:29, word 3, glosses wazīran as a minister. The term alone gives no duration. An independent early report explicitly extending the office beyond the Prophet’s death would strengthen the succession reading. An express restriction to the expedition would weaken it. Check whether any such qualification belongs to the Prophet’s reported words or to a later explanation.",
-      "model": "OpenAI Codex · GPT-6 (AI analysis and self-review)"
+      "answer": "Delegation during absence wins on the terms of the comparison. Bukhārī 4416 supplies an appointment at departure. Muslim 2404a explicitly excludes prophecy. Glimpses of Shiism, section 2, supports a wider reading, but 20:29–32 and 7:142 supply positive parallels for shared service and government during an absence. A permanent term requires a further premise about which functions transfer.",
+      "challenge": "Singling out prophecy as the exception invites a broad comparison. The shorter wording in Muslim 2404a gives this argument force even outside the expedition. The remaining difficulty is proving that duration was among the features compared.",
+      "test": "A sound independent version in which the Prophet explicitly transfers the authority of this deputyship beyond his death would reverse the result. Distinguish that wording from a narrator’s explanation.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
     }
   },
   {
     "id": "mubahilah",
     "base": "10c8eca9d2aa1ef41ea2ec16e4cebadd6a7626f203d62bfda3604c93ef3781b3",
-    "issued": "2026-12-25T23:59:00Z",
+    "issued": "2026-12-26T07:54:15Z",
     "sources": [
-      "light-3-61",
-      "kathir-3-61",
+      "muslim-2404d",
       "tirmidhi-2999",
-      "grammar-3-61",
-      "muslim-2404d"
+      "light-3-61",
+      "kathir-3-61"
     ],
     "analysis": {
-      "answer": "Ṣaḥīḥ Muslim 2404d, third merit, and Jāmiʿ al-Tirmidhī 2999 report that the Prophet summoned Imam ʿAlī, Fāṭimah, al-Ḥasan and al-Ḥusayn (peace be upon them) as his family. An Enlightening Commentary, vol. 3, §6, on 3:61, explanation 1, explicitly includes ʿAlī under anfusanā (ourselves). If the two boys and Fāṭimah account for the first two groups, ʿAlī is the remaining adult male summoned. This supports the Twelver interpretation.",
-      "challenge": "The two reports share a chain through Ḥātim ibn Ismāʿīl, Bukayr ibn Mismār and ʿĀmir ibn Saʿd from his father. They identify the family collectively. Neither assigns each name to a word in the verse. The Quranic Arabic Corpus at 3:61, word 17, marks a plural noun with a first-person plural suffix. The expression could refer collectively to the speaker’s side, so assigning a distinct role to everyone present is an inference.",
-      "test": "Ibn Kathīr’s abridged commentary on 3:61, The Challenge to the Mubahalah, describes Najrān’s withdrawal. The absence of a role assignment in this abridgment cannot settle what a fuller account transmits. Compare early explanations that explicitly include ʿAlī with those that restrict the expression to the Prophet. A securely transmitted identification independent of Saʿd’s report would strengthen the first reading, while a comparably early and reliable restriction would weaken it.",
-      "model": "OpenAI Codex · GPT-6 (AI analysis and self-review)"
+      "answer": "Inclusion wins. In Muslim 2404d and al-Tirmidhī 2999 the two sons and Fāṭimah account for the first two groups. ʿAlī is the other adult man summoned. An Enlightening Commentary on 3:61 explains his participation under the remaining category. The two Sunni texts share Saʿd’s report, so the fit between verse and participants carries more weight than the number of books.",
+      "challenge": "A plural can identify the party making an invitation, with additional family present as witnesses. Neither report from Saʿd labels each participant, so the decisive assignment remains an inference.",
+      "test": "An independent account distinguishing those who took part in the invocation from those who simply attended, especially one explaining ʿAlī’s role, could overturn the mapping.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
     }
   },
   {
     "id": "ghadir-khumm",
     "base": "3acd72274a3cdab37f04e3d1bab2e92c5477317831e638be9210e44c22e65222",
-    "issued": "2026-12-26T00:03:08Z",
+    "issued": "2026-12-26T07:54:15Z",
     "sources": [
       "kafi-1-4-64-4",
       "light-5-67",
@@ -64,10 +60,211 @@
       "muslim-2408a"
     ],
     "analysis": {
-      "answer": "Al-Kāfī 1:4:64:4 explicitly links 5:67 to the proclamation of the authority of Imam ʿAlī (peace be upon him) at Ghadir Khumm. The grading panel records al-Majlisī’s judgment of ḥasan (good). An Enlightening Commentary, vol. 4, §10, on 5:67, places a question about the Prophet’s authority immediately before the declaration of mawlā. In that sequence, the reading of mawlā as authority has a specific basis in the narrative.",
-      "challenge": "Ibn Kathīr’s abridged commentary on 5:67 reads the command as a duty to convey all revelation. That general duty could include a particular proclamation. Jāmiʿ al-Tirmidhī 3713 gives the mawlā declaration without naming the place or verse. Its main chain records Shuʿbah’s uncertainty between two Companions. Ṣaḥīḥ Muslim 2408a places a sermon about the Book and the Prophet’s household at Khumm without quoting that declaration or citing 5:67. Combining these accounts cannot establish that either one reports all three elements.",
-      "test": "Compare independent early accounts for the verse, location and wording together. An account dating 5:67 to this proclamation and preserving the question about authority would strengthen the specific reading. Reliable evidence for an earlier occasion would weaken the dating claim while leaving later application possible. Even if authority is established, its duration and implications for succession need separate evidence.",
-      "model": "OpenAI Codex · GPT-6 (AI analysis and self-review)"
+      "answer": "An enduring obligation to ʿAlī fits the general scope of al-Tirmidhī 3713 and the specific proclamation in al-Kāfī 1:4:64:4 better than a one-time appeal. Muslim 2408a corroborates a Household address at Khumm without reproducing the mawlā formula. Ibn Kathīr’s reading of 5:67 accommodates a particular proclamation within the general obligation. Exclusive succession requires a further argument.",
+      "challenge": "The word mawlā can express protection or alliance. Al-Kāfī supplies several links in a single narrative, while Muslim 2408a gives a different account of the address. A continuing bond is easier to defend than an exclusive political appointment.",
+      "test": "A well-supported account joining the occasion, the governing words and the duration of any office could establish succession. Explicit evidence that the obligation expired with a particular dispute would favour the narrower reading.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "straight-path",
+    "base": "1f2bb06febac95ced6cd86ce8e9530907ac673f3c3aeeaf7818e4e3870361956",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "kathir-1-6",
+      "muslim-395a",
+      "maani-22-3",
+      "light-1-6"
+    ],
+    "analysis": {
+      "answer": "Continued guidance wins. The worshippers of 1:5 already profess devotion. The petition in 1:6 leads to the examples of 1:7. Ibn Kathīr on 1:6 and Muslim 395a explain why believers keep asking. Maʿānī al-akhbār 1:22:3 gives a personal application that can guide continuing obedience. Treating initial recognition as the entire request leaves the repeated petition unexplained.",
+      "challenge": "An authoritative guide may be indispensable to finding the right path. That gives the personal reading weight, while leaving open whether recognition completes the task. The narrower alternative tests that inference. It describes no school as a whole.",
+      "test": "An early explanation saying that the petition is fulfilled once a particular guide is recognized, and accounting for its repetition by believers, would favour the narrower reading.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "wilayah",
+    "base": "f24034c31f5053930210ecacab3d9601755b8df320e111ee8eda325a8028c02a",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "tabari-5-55",
+      "light-5-55",
+      "kathir-5-55",
+      "kafi-1-4-64-4"
+    ],
+    "analysis": {
+      "answer": "The wider allegiance reading wins. Al-Ṭabarī on 5:55, reports 12210–12214, allows a connection to ʿAlī within a description of believers. The plural continues in 5:56. The ring account in An Enlightening Commentary and the leadership interpretation in al-Kāfī 1:4:64:4 give the personal reading explanatory force, but the general reading accounts for both the example and the surrounding group language.",
+      "challenge": "Restrictive wording and the ring story together could signal a specific guardian. A wider rule can include ʿAlī, yet inclusion alone may fail to capture the force of singling out this action.",
+      "test": "An independent early report explicitly explaining why the plural restricts authority to one officeholder, or evidence that the bowing phrase was a conventional collective description, would materially change the comparison.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "purification",
+    "base": "251d878f044062b94206b2dd97f020f475405b5e1e851bafb347f1b4ed2d953d",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "kathir-33-33",
+      "light-33-33",
+      "muslim-2424",
+      "tirmidhi-3787",
+      "kafi-1-4-64-1"
+    ],
+    "analysis": {
+      "answer": "The wider address wins narrowly. The directions to the wives on both sides of 33:33 give a positive reason to include them, as Ibn Kathīr argues. Muslim 2424 and al-Tirmidhī 3787 identify a special group within the family. Al-Kāfī 1:4:64:1 gives the strongest restrictive reply. The shift in address fits adding men to the group as well as changing groups entirely.",
+      "challenge": "Al-Tirmidhī 3787 keeps Umm Salamah in her place, and al-Kāfī draws a sharp distinction. If the reply defines who receives purification rather than who joins the prayer, the restrictive interpretation becomes stronger.",
+      "test": "Compare independent versions of the answer to Umm Salamah. A well-supported reply explicitly excluding the wives from the purification clause itself would reverse this judgment.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "thaqalayn",
+    "base": "c7fa54205524f2d835abf27aed1f0424f7c9497cc76d0605ebae457ea3da99a6",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "muslim-2408a",
+      "tirmidhi-3788",
+      "kafi-1-4-64-1",
+      "kathir-4-59"
+    ],
+    "analysis": {
+      "answer": "Guidance through both wins across the versions. Al-Tirmidhī 3788 links adherence and protection from error to the two together. Muslim 2408a distinguishes the command about the Book from reminders concerning the Household. Al-Kāfī 1:4:64:1 explains how the Household can transmit guidance. A duty of care remains, but care alone leaves the joint protection from error unexplained.",
+      "challenge": "Muslim 2408a could preserve a more precise distinction of duties. The combined transmission in al-Tirmidhī 3788 complicates attribution of the exact wording to each branch. The ruling concerns the collected reports, without assigning one formula to every occasion.",
+      "test": "Trace the wording about avoiding error through each route separately. A strong demonstration that its application to both trusts entered through a shared later insertion would favour the care-only reading.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "saqifah",
+    "base": "36a709f147487308a5cda50b32f3efcdb6338f8e41caf5f41005f7bcda611b34",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "kathir-saqifah",
+      "nur-saqifah",
+      "bukhari-6830",
+      "bukhari-7218"
+    ],
+    "analysis": {
+      "answer": "The two-stage account wins. Bukhārī 6830 reports real debate, fear of division and ʿUmar’s warning about pledges without consultation. His description in Bukhārī 7218 leaves room for a community decision. The consultation principle in Ibn Kathīr on 42:38 supports deliberation, while Nūr al-Qurʾān disputes its jurisdiction. Neither establishes that the first gathering represented everyone.",
+      "challenge": "Deliberation among those present might have been sufficient under an accepted rule of representation, with later assent confirming the choice. A demand for every individual to attend would impose a standard the verse itself does not prescribe.",
+      "test": "An early, independently attested rule authorizing these participants to bind the absent parties, together with evidence that the rule was followed, would favour the first-meeting mandate.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "fadak",
+    "base": "8551626dcc19b83272e789268436f5bb46f21ec87e4105d881f5ae5241b2abac",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "kathir-fadak",
+      "nur-fadak",
+      "bukhari-4240",
+      "muslim-1759a"
+    ],
+    "analysis": {
+      "answer": "On inheritance, continued administration wins provisionally. Bukhārī 4240 and Muslim 1759a trace the claim and the specific charitable rule through ʿĀʾishah. They count as overlapping testimony. Even if Nūr al-Qurʾān on 27:16 is right about wealth against Ibn Kathīr, the general example does not explain away the reported rule for this estate. A completed lifetime gift would remove the property from this question.",
+      "challenge": "The refusal and Fāṭimah’s estrangement are part of the same account in Bukhārī 4240. The reported exception came from the official applying it. A dispute over its scope remains possible even if the rule itself is accepted.",
+      "test": "Independently dated records showing whether the land had been transferred before death, or evidence limiting the charitable rule to another property, could reverse the outcome. A proven gift would remove Fadak from the estate.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "imamate",
+    "base": "a2c773ce37cfa47c8ee172885282380c4dd5f15eef16becc5f20ef6c77d07d38",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "kathir-imamate",
+      "nur-imamate"
+    ],
+    "analysis": {
+      "answer": "Justice at appointment wins as the better reading of the time condition. In 2:124 the trials precede the grant, and descent cannot secure it. Ibn Kathīr explains the exclusion of wrongdoers. Nūr al-Qurʾān supplies a serious reason to demand lifelong purity, but the further claim that past conduct always fixes present status needs a rule for the person who repents.",
+      "challenge": "Abraham can reasonably be understood as asking about worthy descendants in the first place. On that reading, excluding wrongdoers may add a stricter lifetime condition. The verse never explicitly describes his assumption.",
+      "test": "A reliable interpretation applying this covenant to a named person who repented before appointment, or explicitly distinguishing a previous wrong from an ongoing one, would decide the time question more directly.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "succession",
+    "base": "38c11a0ebaad81401e7ea0e8524d0a744cd38dc1f19d4d8f7925c60454385920",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "kathir-succession",
+      "nur-succession",
+      "bukhari-4770",
+      "muslim-2387"
+    ],
+    "analysis": {
+      "answer": "Selection has a narrow advantage. Bukhārī 4770 concerns the warning at Ṣafā and cannot disprove a separate family meal. Nūr al-Qurʾān on 26:214 reports explicit designation at the meal. Whether that command settled leadership of the entire community is disputed. In Muslim 2387, ʿĀʾishah reports an intention to write about Abū Bakr. That supports preference. Neither the intention nor a later pledge establishes a completed prophetic appointment.",
+      "challenge": "If the order to obey ʿAlī extended to everyone, the accounts of Ghadir, deputyship and the Household’s teaching role reinforce an appointment. A later selection could have disregarded a binding order, and an eventual pledge could have served unity.",
+      "test": "An independently supported version extending the meal’s succession order to the whole community, or an explicit public instruction identifying either man as sole ruler after the Prophet’s death, could overturn this result. The fairness of the first pledge is a separate question.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "twelve-successors",
+    "base": "c79ab9529feaf96180459f6ba7bf7d3cf3526d7f6c647ec4d284e981cf4a1a35",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "bukhari-7222",
+      "muslim-1821a",
+      "kathir-twelve-successors",
+      "nur-twelve-successors"
+    ],
+    "analysis": {
+      "answer": "The public-leadership reading wins for Jābir’s wording. Bukhārī 7222 and Muslim 1821a reflect one witness and his father’s clarification. Their language concerns rule and the caliphate. The Twelver identification in Nūr al-Qurʾān on 5:12 supplies names from additional traditions. The earlier Israelite parallel helps explain the number, but cannot select a single later list.",
+      "challenge": "A rightful caliph may be denied power. The Twelver sequence has a precision the political interpretation lacks. If the report concerns legitimate authority, a list of actual rulers could be a poor test.",
+      "test": "An early version naming members of the sequence or defining the office independent of political power could change the winner. A rival political list must also justify its start, exclusions and order without selecting names merely to reach twelve.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "divine-justice",
+    "base": "b83b9282521e1d5a3b43c49b148ae87a0b3a746466526331ce3494b5002e1a71",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "kathir-divine-justice",
+      "nur-divine-justice",
+      "muslim-2577a"
+    ],
+    "analysis": {
+      "answer": "The shared reading wins. The two clauses of 4:40 deny even the smallest injustice and affirm an increase for good. Ibn Kathīr and Nūr al-Qurʾān preserve both. Muslim 2577a reinforces the point about oppression. Exact equivalence would make the increase itself unjust and leave the verse at odds with its own assurance.",
+      "challenge": "Two people doing identical work may have a fair claim to equal treatment. The distinction between a right and a gift fails if the extra amount was promised on equal terms or came at the other person’s expense.",
+      "test": "Evidence of an equal prior entitlement, a broken promise or a loss imposed on another would defeat the gift argument for that case. Compare what the text actually promises before assuming the size of the reward.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "infallibility",
+    "base": "0bb54ccad07d83fbb764dff4e0165ccb47e957292f4cdd216bd8bbf752e93ec2",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "kathir-infallibility",
+      "nur-infallibility",
+      "abudawud-3646"
+    ],
+    "analysis": {
+      "answer": "Authoritative explanation wins over recitation alone. Quran 53:3–4 links speech with revelation, and 16:44 assigns the Prophet the task of explaining it. Ibn Kathīr stresses faithful delivery, Nūr al-Qurʾān gives a wider reading, and Abū Dāwūd 3646 concerns recording speech. Together they explain why religious teaching can be trusted beyond the act of reciting.",
+      "challenge": "Trustworthy instruction and immediate revelation are different categories. Permission to record a statement supports reliance on it, but cannot alone determine the divine origin of every word or settle all aspects of infallibility.",
+      "test": "Evidence that the permission to write was confined to Quranic recitation would weaken the extension. A securely documented error in explicitly binding religious instruction would be stronger counterevidence than a technical suggestion.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+    }
+  },
+  {
+    "id": "occultation",
+    "base": "420867ec0476ced608fc03e5d36917cc27b8af26efdfb7cc8058550b90b0365e",
+    "issued": "2026-12-26T07:54:15Z",
+    "sources": [
+      "kathir-occultation",
+      "nur-occultation",
+      "kafi-80",
+      "abudawud-4284"
+    ],
+    "analysis": {
+      "answer": "The later application wins as interpretation. Ibn Kathīr explains the first referent through Pharaoh’s oppression in 28:4. Nūr al-Qurʾān explicitly applies the pattern to the Mahdi. A historical referent is compatible with a recurring pattern of deliverance. Abū Dāwūd 4284 concerns lineage, and al-Kāfī 1:4:80:1 concerns absence. Neither establishes the chronology of occultation from this passage.",
+      "challenge": "A thematic similarity can be drawn too freely. The Mahdi’s name, the timing of his birth and a period of concealment are absent from the wording of 28:5. The narrower historical reading is sufficient for the immediate narrative.",
+      "test": "An early interpretation limiting the promise to that single event would weaken the later application. A reliable report explicitly joining the verse, a named leader and his absence would support a stronger historical claim.",
+      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
     }
   }
 ]

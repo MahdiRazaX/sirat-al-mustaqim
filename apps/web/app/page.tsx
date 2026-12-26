@@ -5,7 +5,7 @@ import { VerseJump } from "../components/verse-jump";
 export const metadata={alternates:{canonical:"/"}};
 const doors = [
   ["/quran/", "Read the Quran", "114 surahs in Arabic and English", "القرآن"],
-  ["/mizan/", "Compare debates", "50 studies with evidence", "الميزان"],
+  ["/mizan/", "Compare debates", "16 verdicts and 34 related studies", "الميزان"],
   ["/turath/#archive", "Explore sources", "Sunni and Twelver Shia texts", "التراث"],
 ];
 
@@ -35,6 +35,7 @@ export default function Home() {
       <section aria-labelledby="studies-title" className="front-topics">
         <p className="section-kicker">Mizan</p><h2 id="studies-title">Debates by topic</h2>
         <p>See which argument wins, why it wins and what could change the verdict.</p>
+        <Link className="review-index-link" href="/mizan/verdicts/">Read the 16 cumulative verdicts →</Link>
         <TopicList/>
       </section>
       <aside className="perspective-note">

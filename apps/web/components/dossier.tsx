@@ -38,23 +38,48 @@ export function Verdict({study}: {study:VerseStudy}) {
       <h3>How to test it</h3><p>{study.edition.test}</p></>}
     <p>Verdict pending for this edition. You can still check the sources below.</p>
   </section>;
-  const {question,winner,loser,kind,why,objection,test,records} = decision;
+  const {question,winner,loser,review,why,objection,test,records,finding} = decision;
   return <section id={study.id+"-matrix"} className="verdict" tabIndex={-1}>
     <h2>{question}</h2>
-    <p className="decision-type">{kind==="Proof" ? "Verdict on the burden of proof" : "Verdict on interpretation"} · AI analysis</p>
-    <Scale state={{label:"Left pan · stronger argument. The angle does not measure certainty.",direction:"left"}}/>
+    <p className="decision-type">{review ? "Cumulative verdict · 26 December 2026" : "Verdict on interpretation"} · AI analysis</p>
+    {!review && <Scale state={{label:"Left pan · stronger argument. The angle does not measure certainty.",direction:"left"}}/>}
     {parent && <p className="credit">Read <Link href={"/quran/?ref="+parent.verse}>{parent.verse}</Link> alongside this verse. The other records give context for <Link href={"/mizan/"+parent.id+"/"}>{parent.name}</Link>. They may not discuss {study.surah}:{study.ayah} directly.</p>}
     <dl className="outcome">
       <div><dt>Winner</dt><dd>{winner}</dd></div>
       <div><dt>Loser</dt><dd>{loser}</dd></div>
     </dl>
-    <TafsirComparison study={study}/>
+    {review ? <>
+      <p className="position-note">{review.alignment}</p>
+      <div className="decision-intro">
+        <p>{finding}</p>
+        <Scale state={{label:"Lower pan · winning argument",direction:"left"}}/>
+      </div>
+      <section className="comparison-panel" aria-label="Three tests for both arguments">
+        <h3>1. What each source says</h3>
+        <div className="two-readings">
+          <section><h4>Sunni evidence</h4><p>{review.sunni}</p></section>
+          <section><h4>Twelver Shia evidence</h4><p>{review.shia}</p></section>
+        </div>
+        <div className="decision-text">
+          <h3>2. What the evidence shows together</h3><p>{why}</p>
+          <h3>3. Does the same reasoning work both ways?</h3><p>{review.consistency}</p>
+        </div>
+        <nav className="comparison-links" aria-label="Follow the evidence">
+          {review.links.map(id=>{
+            const topic=topics.find(t=>t.id===id);
+            return topic && <Link key={id} prefetch={false} href={"/mizan/"+id+"/"}>
+              {id.startsWith("context-") ? "Quran "+topic.verse : topic.name} →</Link>;
+          })}
+        </nav>
+      </section>
+    </> : <TafsirComparison study={study}/>}
     <div className="decision-text">
-      <h3>Why this argument wins</h3><p>{why}</p>
+      {!review && <><h3>Why this argument wins</h3><p>{why}</p></>}
       <h3>Strongest objection</h3><p>{objection}</p>
       <h3>What could change the verdict</h3><p>{test}</p>
     </div>
     <h3>Check the evidence</h3>
+    {review && <p className="credit">The source labels identify where each account appears. Both traditions can support the same argument.</p>}
     <ul className="proof-list">
       <li><span>Quran</span><Link href={"/quran/?ref="+study.surah+":"+study.ayah}>Read {study.surah}:{study.ayah} in Arabic and English</Link></li>
       {records.filter(ref=>!parent || ![ "ibn-"+study.id,"nur-"+study.id ].includes(ref.id)).map(ref => <li key={ref.id}>
@@ -62,7 +87,7 @@ export function Verdict({study}: {study:VerseStudy}) {
         <a href={ref.url}>{ref.work} · {ref.locator}</a>
       </li>)}
     </ul>
-    <p className="credit">OpenAI Codex · {study.edition?.issued} · AI self-review · <Link href="/methodology/#scale-guide">How verdicts work</Link></p>
+    <p className="credit">{review ? "OpenAI Codex · GPT-6" : "OpenAI Codex"} · {study.edition?.issued} · AI self-review · <Link href="/methodology/#scale-guide">How verdicts work</Link></p>
   </section>;
 }
 

@@ -2,6 +2,8 @@ import Link from "next/link";
 import { useState } from "react";
 import { readEdition, readStudies, type Heritage, type VerseStudy } from "../lib/verse-study";
 import crossReadings from "../lib/cross-readings.json";
+import { originals } from "../lib/debates";
+import comparisonSources from "../lib/comparison-sources.json";
 import { topics } from "../lib/topics";
 import { evidenceKey } from "../lib/evidence-search";
 
@@ -107,6 +109,16 @@ export function enrich(study: VerseStudy) {
     const shia=url.startsWith("https://thaqalayn.com/");
     study.references.push({id,work,locator,url,checked,question:work,tradition:shia?"Twelver Shia":"Sunni",edition:shia?"Thaqalayn · Supplement":"Sunnah.com · Supplement"});
   }
+  // Add individually inspected cross-study records to the reader only.
+  // No supplementary witness changes the original catalogue or its permissions.
+  const decision=originals.get(study.id);
+  if (decision?.digest===study.edition.digest) {
+    for (const [id,reference] of Object.entries(comparisonSources)) {
+      if (decision.refs.includes(id) && !study.references.some(r=>r.id===id || r.url===reference.url)) {
+        study.references.push({id,...reference,question:reference.work,checked:"2026-12-26"});
+      }
+    }
+  }
   const reading=crossReadings.find(d=>d.id===study.id && d.digest===study.edition?.digest);
   for (const ref of study.references) {
     if(reading && ref.id===reading.refs[0])ref.note=reading.sunni;
@@ -126,6 +138,11 @@ export function enrich(study: VerseStudy) {
       ref.url = "https://sunnah.com/muslim/44/50";
       ref.checked = checked;
     }
+    if (ref.id === "bukhari-7222" && ref.url === "https://sunnah.com/bukhari:7222") {
+      ref.url = "https://sunnah.com/bukhari/93/82";
+      ref.locator = "Hadith 7222–7223 · Book 93 · Report 82";
+      ref.checked = "2026-12-26";
+    }
     const row=supplements.find(r=>r[1]===ref.id);
     const info=row?.slice(5) ?? routes[ref.id];
     if(info) ref.transmission={routes:info[0].split(";").map(s=>s.split("|")),note:info[1],checked};
@@ -142,7 +159,16 @@ export function publishedStudies(data: {studies:unknown; editions?:unknown}) {
 }
 
 export function grade(id:string) {
-  return routes[id]?.[2] ?? supplements.find(r=>r[1]===id)?.[7];
+  const extra:Record<string,string>={
+    "ahmad-883":"Darussalam grades the family succession report weak in this edition.",
+    "ahmad-1371":"Darussalam grades this report weak, citing the unknown standing of Rabīʿah ibn Nājidh.",
+    "kafi-126-1":"Al-Majlisī, Mirʾāt al-ʿuqūl 6/203, grades it ṣaḥīḥ. Al-Behbūdī’s omission gives no reason here.",
+    "kafi-130-5":"Al-Majlisī, Mirʾāt al-ʿuqūl 6/267, grades it majhūl (uncertain standing).",
+    "kafi-80":"Al-Majlisī, Mirʾāt al-ʿuqūl 4/33, reports an uncertain or weak chain according to the common view.",
+    "kafi-80-5":"Al-Majlisī, Mirʾāt al-ʿuqūl 4/39, grades it majhūl (uncertain standing).",
+    "tirmidhi-3712":"Darussalam grades this report ḥasan in the linked edition.",
+  };
+  return extra[id] ?? routes[id]?.[2] ?? supplements.find(r=>r[1]===id)?.[7];
 }
 
 export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Heritage[]}) {
