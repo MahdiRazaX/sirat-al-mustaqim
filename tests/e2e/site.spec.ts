@@ -68,11 +68,18 @@ test('legacy synthetic word links never fall through to real source verses', asy
 test('mobile menu, reduced motion, a fixed cream palette and reflow across key widths', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
+  const primary = page.getByRole('navigation', { name: 'Primary', exact: true });
+  for (const name of ['Quran', 'Mizan', 'Turath']) {
+    await expect(primary.getByRole('link', { name, exact: true })).toBeVisible();
+  }
   await page.getByRole('button', { name: 'Menu', exact: true }).click();
   const menu = page.getByRole('navigation', { name: 'Mobile primary' });
+  await expect(primary).toBeHidden();
+  await expect(menu.getByRole('link', { name: 'Methodology' })).toBeVisible();
   await menu.getByRole('link', { name: 'Quran', exact: true }).focus();
   await page.keyboard.press('Escape');
   await expect(menu).not.toBeVisible();
+  await expect(primary).toBeVisible();
   await expect(page.getByRole('button', { name: 'Menu', exact: true })).toBeFocused();
   await expect(page.getByRole('button', {name: 'Switch color theme'})).toHaveCount(0);
   for (const colorScheme of ['dark', 'light'] as const) {

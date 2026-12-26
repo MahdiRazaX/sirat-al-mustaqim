@@ -876,3 +876,52 @@ button.text-link { background: transparent; border: 0; padding: 8px 0; min-heigh
 .ai-edition summary { cursor: pointer; color: var(--link); padding-block: 10px; }
 .ai-edition code { overflow-wrap: anywhere; font-size: 14px; }
 .edition-links { display: flex; gap: 8px 22px; flex-wrap: wrap; margin-top: 10px; } .edition-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Keep the three reading destinations visible on phone-sized screens. */
+@media screen and (max-width: 767px) {
+  html { scroll-padding-top: 16px; }
+  .site-header { position: relative; }
+  .header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 4px 12px;
+    padding-block: 8px 0;
+  }
+  .preview-banner { text-wrap: balance; }
+  .brand-link { grid-area: 1 / 1; justify-self: start; min-width: 0; }
+  .header-actions { grid-area: 1 / 2; gap: 6px; }
+  .header-actions .header-search { width: 44px; min-width: 44px; min-height: 44px; }
+  .header-inner:has(.menu-toggle[aria-expanded="true"]) .desktop-nav { display: none; }
+  .desktop-nav {
+    grid-area: 2 / 1 / 3 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    border-block-start: 1px solid var(--border);
+  }
+  .desktop-nav a { justify-content: center; min-height: 48px; }
+  .hero-lockup { padding-top: 22px; }
+  .hero-name { font-size: clamp(30px, 8vw, 50px); }
+  .hero-search { margin-block: 22px 8px; }
+  .search-suggestions a, .study-links a, .home-studies .topic-list li div a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .quran-reader-controls input, .quran-reader-controls select,
+  .search-box input, .matrix-controls select, .source-pair select {
+    font-size: max(16px, 1em);
+  }
+  .quran-reader-controls > *, .matrix-controls > *, .reading-pair > * {
+    min-width: 0;
+  }
+}
+@media screen and (max-width: 419px) {
+  .search-box { flex-direction: column; }
+  .search-box input { flex: auto; min-height: 48px; }
+  .search-box button {
+    min-height: 46px;
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--border);
+  }
+}
