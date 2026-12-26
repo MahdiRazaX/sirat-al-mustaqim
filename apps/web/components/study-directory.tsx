@@ -4,7 +4,7 @@ import type { Heritage, VerseStudy } from "../lib/verse-study";
 import { topics } from "../lib/topics";
 import { readerURL } from "../lib/quran-reference";
 import { evidenceKey } from "../lib/evidence-search";
-import { ReadingScale } from "./dossier";
+import { debateFor } from "../lib/debates";
 
 export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];mizan:boolean;heritage:Heritage[]}) {
   const [query, setQuery] = useState("");
@@ -14,53 +14,52 @@ export function StudyDirectory({studies,mizan,heritage}: {studies:VerseStudy[];m
   const records = mizan ? [] : heritage.filter(h=>(!collection || h.collection===collection) && matches([h.title,h.locator,h.collection].join(" ")));
   const available = topics.flatMap(topic => {
     const study = studies.find(s => s.id === topic.id && s.surah + ":" + s.ayah === topic.verse);
-    return study && matches([topic.name,topic.verse,study.title,study.id,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
+    return study && matches([topic.name,topic.verse,study.title,study.id,...topic.aliases,debateFor(study)?.question,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
   });
   return <section className="study-directory" id="directory" tabIndex={-1}>
     <div className="directory-heading">
-      <div><h2>{mizan ? "Research questions" : "Accounts and collections"}</h2>
-        <p>{mizan ? "Read the named positions, inspect each witness and examine objections. Read the AI assessment for each published question. Open a scale to see how the evidence bears on that claim."
-          : "Explore the editions, locators and sources behind each account. AI assessments are labelled separately from working notes."}</p>
+      <div>
+        <p>{mizan ? "Each AI verdict compares two arguments using the Quran, Sunni and Twelver Shia texts, and the reasoning behind each claim."
+          : "Read Sunni and Twelver Shia sources by topic, compare two reports or explore how each report was transmitted."}</p>
         <div className="study-links">
-          {mizan ? <Link href="/methodology/">How the scale works</Link> : <a href="#archive">Browse all source records</a>}
+          {mizan ? <Link href="/methodology/">How we decide</Link> : <a href="#archive">Browse all source records</a>}
           <Link href="/search/">Search the collection</Link>
         </div>
       </div>
     </div>
     <div className="search-options directory-search">
-      <label>Find a study by topic or verse<input type="search" value={query} placeholder="Fadak, Saqifah, 2:255…" onChange={e=>setQuery(e.target.value)}/></label>
+      <label>Find a topic or verse<input type="search" value={query} placeholder="Fadak, Saqifah, 2:255…" onChange={e=>setQuery(e.target.value)}/></label>
       {query && <button type="button" className="text-link" onClick={()=>setQuery("")}>Clear search</button>}
     </div>
     {!mizan && collections.length>0 && <div className="collection-filters" role="group" aria-label="Filter accounts">
       {["", ...collections].map(c => <button key={c} aria-pressed={c===collection} onClick={()=>setCollection(c)}>{c || "All accounts"}</button>)}
     </div>}
-    <p className="muted" role="status">{available.length} of {studies.length} studies{!mizan && heritage.length>0 && " · "+records.length+" of "+heritage.length+" independent records"}</p>
+    <p className="muted" role="status">{available.length} of {studies.length} {mizan ? "debates" : "topics"}{!mizan && heritage.length>0 && " · "+records.length+" of "+heritage.length+" independent records"}</p>
     {records.length>0 && <section className="heritage-index">
       <h3>Heritage readings</h3>
       <p>Draft accounts and catalogue notes · No Mizan finding</p>
       {records.map(h=><p key={h.id}><a href={"#heritage-"+h.id}>{h.title}</a><br/><span className="muted">{h.collection} · {h.edition}</span></p>)}
     </section>}
-    <ol>{available.map(({topic,study}) => <li key={study.id}>
-      <div>
-        <p className="eyebrow">{mizan ? (study.edition ? "Published AI analysis" : "Working notes") : study.guide?.dossier?.collections.join(" · ")}</p>
-        <h3><a href={"#"+study.id}>{topic.name}</a></h3>
-        <p>{mizan ? study.title : study.guide?.dossier?.setting ?? study.scope}</p>
-        {mizan && (study.guide?.dossier || study.edition) && <details className="scale-preview">
-          <summary>Inspect the scale</summary>
-          <div className="assessment-head">
-            <div><strong>{study.guide?.dossier?.proposition ?? study.scope}</strong>
-            {study.edition && <p>{study.edition.answer}</p>}<p>What would clarify it? {study.guide?.dossier?.test ?? study.edition?.test}</p></div>
-            <ReadingScale study={study}/>
-          </div>
-          <a href={"#"+study.id+(study.guide?"-positions":"-sources")}>Compare sources</a>
-        </details>}
-      </div>
-      <div className="study-links">
-        <Link href={readerURL(study.surah,study.ayah)}>{topic.related ? "Related verse" : "Quran"} {topic.verse}</Link>
-        <a href={"#"+study.id+(mizan ? "-matrix" : "-sources")}>{mizan ? "Weigh the evidence" : "Source records"} ({study.references.length})</a>
-        <Link href={mizan ? "/turath/#"+study.id : "/mizan/#"+study.id}>{mizan ? "Turath" : "Mizan"}</Link>
-      </div>
-    </li>)}</ol>
+    <ol>{available.map(({topic,study}) => {
+      const verdict = mizan && debateFor(study);
+      const href = "/mizan/"+study.id+"/";
+      return <li key={study.id}>
+        <div>
+          <p className="eyebrow">{mizan ? topic.name : study.references.length + " source records"}</p>
+          <h3>{mizan ? <Link href={href} prefetch={false}>{verdict ? verdict.question : study.title}</Link>
+            : <a href={"#"+study.id}>{topic.name}</a>}</h3>
+          {verdict ? <div className="outcome-preview">
+            <p><strong>Winner</strong> {verdict.winner}</p><p><strong>Loser</strong> {verdict.loser}</p>
+          </div> : <p>{mizan ? "Verdict pending for this edition." : study.title}</p>}
+        </div>
+        <div className="study-links">
+          {mizan ? <Link href={href} prefetch={false}>See reasoning →</Link> : <a href={"#"+study.id+"-sources"}>Open sources →</a>}
+          <Link href={readerURL(study.surah,study.ayah)}>{topic.related ? "Related verse" : "Quran"} {topic.verse}</Link>
+          {mizan ? <Link href={"/turath/#"+study.id+"-sources"}>{study.references.length} sources</Link>
+            : <Link href={href} prefetch={false}>Debate verdict</Link>}
+        </div>
+      </li>;
+    })}</ol>
   </section>;
 }
 

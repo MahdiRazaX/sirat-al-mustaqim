@@ -1,13 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import { Shell } from "../components/shell";
 import "./globals.css";
+import "./reader.css";
 
 export const viewport: Viewport = { colorScheme: "only light", themeColor: "#F8F4E9" };
 
 export const metadata: Metadata = {
-  title: { default: "Ṣirāṭ al-Mustaqīm — The Islamic Encyclopedia", template: "%s · Ṣirāṭ al-Mustaqīm" },
-  description: "Quran, evidence and the historical record. A source-led Islamic encyclopedia from a disclosed Twelver Shia perspective. Development preview; scholarly collection in preparation.",
-  robots: { index: false, follow: false },
+  title: { default: "Ṣirāṭ al-Mustaqīm — Quran, debates and sources", template: "%s · Ṣirāṭ al-Mustaqīm" },
+  description: "Read all 114 surahs in Arabic and English. Compare arguments against the Quran, Sunni and Twelver Shia reports, and commentary.",
+  robots: process.env.VERCEL_ENV === "preview" ? { index: false, follow: false } : { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

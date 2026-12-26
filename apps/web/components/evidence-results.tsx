@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { findEvidence } from "../lib/evidence-search";
-import { readHeritage, type Heritage, readStudies, type VerseStudy } from "../lib/verse-study";
+import { publishedStudies } from "./archive";
+import { readHeritage, type Heritage, type VerseStudy } from "../lib/verse-study";
 
 export function EvidenceResults({ query }: { query: string }) {
   const [data, setData] = useState<VerseStudy[] | null>(null);
@@ -16,7 +17,7 @@ export function EvidenceResults({ query }: { query: string }) {
         if (!response.ok) throw new Error();
         const payload = await response.json();
         if (payload.status !== "staged") throw new Error();
-        const studies = readStudies(payload.studies);
+        const studies = publishedStudies(payload);
         if (!request.signal.aborted) { setHeritage(readHeritage(payload.heritage)); setData(studies); }
       } catch {
         if (!request.signal.aborted) setFailed(true);

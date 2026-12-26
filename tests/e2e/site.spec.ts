@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { mkdir, writeFile } from 'node:fs/promises';
 
-test('published preview routes hydrate without errors and meet automated accessibility checks', async ({ page }) => {
+test('public reading routes hydrate without errors and meet automated accessibility checks', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(`${page.url()}: ${error.message}`));
   const reports = [];
@@ -36,9 +36,28 @@ test('the reader has no login, contribution or AI paths', async ({ page }) => {
   await expect(page.locator('.ai-abstention')).toHaveCount(0);
 });
 
+test("mobile chapter directory filters Arabic, transliterations, numbers and references", async ({page}) => {
+  await page.setViewportSize({ width: 320, height: 720 });
+  await page.goto("/quran/");
+  const input = page.locator("#surah-query");
+  const links = page.locator(".surah-list a");
+  await expect(links).toHaveCount(114);
+  for (const [query, chapter] of [["البقرة", "2"], ["Yaseen", "36"], ["١١٤", "114"]]) {
+    await input.fill(query);
+    await expect(links).toHaveCount(1);
+    await expect(links).toHaveAttribute("href", "/quran/"+chapter+"/");
+  }
+  await input.fill("٢:٢٥٥");
+  await expect(page.locator(".filter-info a")).toHaveAttribute("href", "/quran/?surah=2&ayah=255");
+  await input.fill("2:287");
+  await expect(page.locator(".filter-info")).toContainText("286 verses");
+  await page.getByRole("button", {name:"Clear", exact:true}).click();
+  await expect(links).toHaveCount(114);
+});
+
 test('Quran source reader shows an honest unavailable state without substitute text', async ({ page }) => {
   await page.route('**/api/quran/source-preview/**', route => route.fulfill({ status: 503, contentType: 'application/json', body: JSON.stringify({ configured: false, status: 'unavailable', error: 'SOURCE_PREVIEW_UNAVAILABLE', message: 'The source text is not connected in this test environment.' }) }));
-  await page.goto('/quran/');
+  await page.goto('/quran/?surah=1');
   await expect(page.getByRole('heading', { name: 'The source text is unavailable.' })).toBeVisible();
   await expect(page.getByText('No demonstration verse or generated text is substituted.', { exact: true })).toBeVisible();
   await expect(page.locator('.quran-source-arabic')).toHaveCount(0);
@@ -69,7 +88,7 @@ test('mobile menu, reduced motion, a fixed cream palette and reflow across key w
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
   const primary = page.getByRole('navigation', { name: 'Primary', exact: true });
-  for (const name of ['Quran', 'Mizan', 'Turath']) {
+  for (const name of ['Quran', 'Debates', 'Sources']) {
     await expect(primary.getByRole('link', { name, exact: true })).toBeVisible();
   }
   await page.getByRole('button', { name: 'Menu', exact: true }).click();

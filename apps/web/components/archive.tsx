@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { useState } from "react";
-import type { Heritage, VerseStudy } from "../lib/verse-study";
+import { readEdition, readStudies, type Heritage, type VerseStudy } from "../lib/verse-study";
 import { topics } from "../lib/topics";
 import { evidenceKey } from "../lib/evidence-search";
 
@@ -107,11 +107,36 @@ export function enrich(study: VerseStudy) {
     study.references.push({id,work,locator,url,checked,question:work,tradition:shia?"Twelver Shia":"Sunni",edition:shia?"Thaqalayn · Supplement":"Sunnah.com · Supplement"});
   }
   for (const ref of study.references) {
+    // Verified alternate locators in the same editions. Preserve the published catalogue
+    // and its digest. The treebank endpoint for 53:3 currently opens 1:1.
+    if (ref.id === "grammar-infallibility" && ref.url === "https://corpus.quran.com/treebank.jsp?chapter=53&verse=3") {
+      ref.url = "https://corpus.quran.com/grammar.jsp?chapter=53&verse=3";
+      ref.locator = "53:3 · Grammar (إعراب)";
+      ref.checked = checked;
+    }
+    if (ref.id === "muslim-1759a" && ref.url === "https://sunnah.com/muslim:1759a") {
+      ref.url = "https://sunnah.com/muslim/32/61";
+      ref.checked = checked;
+    }
+    if (ref.id === "muslim-2404d" && ref.url === "https://sunnah.com/muslim:2404d") {
+      ref.url = "https://sunnah.com/muslim/44/50";
+      ref.checked = checked;
+    }
     const row=supplements.find(r=>r[1]===ref.id);
     const info=row?.slice(5) ?? routes[ref.id];
     if(info) ref.transmission={routes:info[0].split(";").map(s=>s.split("|")),note:info[1],checked};
   }
 }
+export function publishedStudies(data: {studies:unknown; editions?:unknown}) {
+  const index = readStudies(data.studies);
+  const notes = Array.isArray(data.editions) ? data.editions.map(readEdition) : [];
+  for (const s of index) {
+    s.edition = notes.find(e => e.id === s.id && e.verse === s.surah+":"+s.ayah);
+    enrich(s);
+  }
+  return index;
+}
+
 export function grade(id:string) {
   return routes[id]?.[2] ?? supplements.find(r=>r[1]===id)?.[7];
 }
@@ -142,7 +167,7 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
   return <section className="archive" id="archive" tabIndex={-1}>
     <p className="eyebrow">Turath · Source catalogue</p>
     <h2>Browse the archive</h2>
-    <p>Supplementary records link to original editions and are separate from the evidence used for the scales. Open a study to compare its sources.</p>
+    <p>Open a source to check its edition, follow a chain of narrators or compare two accounts. Each verdict lists the records it uses.</p>
     <div className="search-options">
       <label>Work or locator{collections.length>0 && ", or narrator"}<input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="e.g. Muslim 2408a"/></label>
       {collections.length>0 && <label>Collection<select value={collection} onChange={e=>setCollection(e.target.value)}><option value="">All collections</option>
@@ -171,7 +196,7 @@ export function Archive({studies,heritage}: {studies:VerseStudy[];heritage:Herit
           {assessment && <p>{assessment}</p>}
           <div className="study-links"><a href={"#"+study.id+"-"+ref.id}>{topics.find(t=>t.id===study.id)?.name ?? study.title}</a>
             {study.references.length > 1 && <a href={pairHash(study,ref.id)!}>Compare sources</a>}
-            <Link href={"/mizan/#"+study.id+"-matrix"}>Compare in Mizan</Link></div>
+            <Link prefetch={false} href={"/mizan/"+study.id+"/"}>See verdict</Link></div>
         </div>)}
       </li>;
     })}</ul>
@@ -216,7 +241,7 @@ export function SourcePair({study, hash}: {study: VerseStudy; hash: string}) {
           </label>
           <h4><a href={ref.url}>{ref.work}</a></h4>
           <p>{ref.locator}<br/>{ref.tradition} · {ref.edition}</p>
-          <p>{ref.note ?? ref.question}</p><Routes record={ref}/>
+          {(ref.note || study.guide) && <p>{ref.note ?? ref.question}</p>}<Routes record={ref}/>
           <p><strong>Attributed assessment</strong> · {witness?.assessment ?? grade(ref.id) ?? "Not assessed here"}</p>
           {witness && <p><strong>Relevance</strong> · {witness.reason}</p>}
           <div className="study-links">
@@ -230,7 +255,7 @@ export function SourcePair({study, hash}: {study: VerseStudy; hash: string}) {
     <p>{dossier?.dependence ?? relationships[study.id] ?? "Check each chain before treating two reports as independent."}</p>
     <p className="muted">These AI notes summarize the linked editions. Assessments follow their cited methods. A missing assessment leaves the question open.</p>
     <div className="study-links"><a href={"#"+study.id+"-sources"}>Source records</a>
-      <Link href={"/mizan/#"+study.id+"-matrix"}>View Mizan</Link></div>
+      <Link href={"/mizan/"+study.id+"/"}>See verdict</Link></div>
   </section>;
 }
 

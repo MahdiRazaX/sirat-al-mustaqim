@@ -1,15 +1,15 @@
 "use client";
 
 import { StudyDirectory, HeritageAccount, DraftVersion } from "./study-directory";
-import { ReadingScale, Dossier } from "./dossier";
-import { enrich, grade, relationships, Archive, Routes, pairHash, SourcePair } from "./archive";
+import { Verdict, Dossier } from "./dossier";
+import { publishedStudies, grade, relationships, Archive, Routes, pairHash, SourcePair } from "./archive";
 import { StudyPassages } from "./quran-reader";
 import { ReadingGuide, PassageLinks } from "./study-guide";
 
 import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { readerURL } from "../lib/quran-reference";
-import { readEdition, readHeritage, type Heritage, readStudies, type VerseStudy } from "../lib/verse-study";
+import { readHeritage, type Heritage, type VerseStudy } from "../lib/verse-study";
 
 import { readingId } from "../lib/evidence-search";
 import { topics } from "../lib/topics";
@@ -19,13 +19,14 @@ function subscribe(callback: () => void) {
   return () => window.removeEventListener("hashchange", callback);
 }
 
-export function SourceStudies({ module }: { module: "Mizan" | "Turath" }) {
+type Initial = {studies: unknown; editions:unknown} | null;
+export function SourceStudies({ module, initialId = "", initial = null }: { module: "Mizan" | "Turath"; initialId?:string; initial?:Initial }) {
   const fragment = useSyncExternalStore(subscribe, () => location.hash.slice(1), () => "");
   const review = fragment.startsWith("review~");
-  return <ResearchView key={review ? fragment : "reader"} fragment={fragment} mizan={module==="Mizan"}/>;
+  return <ResearchView key={review ? fragment : initialId} initial={initial} initialId={initialId} fragment={fragment || initialId} mizan={module==="Mizan"}/>;
 }
 
-function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
+function ResearchView({fragment,mizan,initial,initialId}:{fragment:string; mizan:boolean; initial:Initial; initialId:string}) {
   const pinned = fragment.startsWith("review~");
   const [,target,expected] = fragment.split("~");
   const hash = pinned ? target : fragment;
@@ -34,7 +35,7 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
 
   const directory = !hash || hash === "directory";
   const archive = !mizan && hash === "archive";
-  const [studies, setStudies] = useState<VerseStudy[] | null>(null);
+  const [studies, setStudies] = useState<VerseStudy[] | null>(()=>initial ? publishedStudies(initial) : null);
   const study = studies?.find(s => s.id === topic?.id && s.surah + ":" + s.ayah === topic.verse);
   const [failure, setFailure] = useState(false);
   const [heritage, setHeritage] = useState<Heritage[]>([]);
@@ -43,6 +44,7 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
   const mismatch = pinned && (!version || expected!==version || fragment.split("~").length!==3);
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
+    if (initial) return;
     const controller = new AbortController();
     async function fetchStudies() {
       try {
@@ -50,16 +52,13 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
         if (!response.ok) throw new Error();
         const data = await response.json();
         if (data.status !== "staged") throw new Error();
-        const index = readStudies(data.studies);
-        const notes = (Array.isArray(data.editions) ? data.editions as unknown[] : []).map(readEdition);
-        for (const s of index) s.edition=notes.find(e=>e.id===s.id && e.verse===s.surah+":"+s.ayah);
-        index.forEach(enrich);
+        const index = publishedStudies(data);
         if (!controller.signal.aborted) { setHeritage(readHeritage(data.heritage)); setStudies(index); }
       } catch { if (!controller.signal.aborted) setFailure(true); }
     }
     void fetchStudies();
     return () => controller.abort();
-  }, [attempt]);
+  }, [attempt, initial]);
   useEffect(() => {
     if (pinned && studies) {
       const message = document.getElementById("version-check");
@@ -70,32 +69,33 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
     if (hash === "directory" && studies) document.getElementById("directory")?.focus();
     if (studies && hash.startsWith("heritage-")) document.getElementById(hash)?.focus();
     if (archive && studies) document.getElementById("archive")?.focus();
-    if (study && hash) {
+    if (study && hash && hash !== initialId) {
       const target = document.getElementById(hash) ?? document.getElementById(study.id);
+      if (target instanceof HTMLDetailsElement) target.open = true;
       if (target?.matches(".source-pair, .matrix") && target.contains(document.activeElement)) return;
       if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: "start" }); }
     }
-  }, [study, hash, archive, studies, pinned]);
+  }, [study, hash, archive, studies, pinned, initialId]);
 
   return <div className="page-container source-index">
-    <header className="study-header">
-      <p className="eyebrow">Ṣirāṭ al-Mustaqīm</p>
-      <h1>{mizan ? "Mizan" : "Turath"} <span className="study-wordmark" lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
-      <p className="eyebrow">{mizan ? "The weight of evidence" : "The heritage archive"}</p>
-    </header>
-    {!directory && <nav className="study-nav" aria-label="Study topics">
-      <a href="#directory">{mizan ? "All questions" : "All accounts"}</a>
-      {!mizan && <a href="#archive" aria-current={archive ? "page" : undefined}>All source records</a>}
-      {topics.map(item =>
-      <a key={item.id} href={"#" + item.id} aria-current={topic?.id === item.id ? "page" : undefined}>{item.name}</a>
-    )}</nav>}
+    {directory ? <header className="reader-title">
+      <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
+      <h1>{mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
+    </header> : <>
+      <nav className="study-links back-links" aria-label="Browse">
+        <Link href={mizan ? "/mizan/" : "/turath/"}>← {mizan ? "All debates" : "Sources by topic"}</Link>
+        {!mizan && !archive && <a href="#archive">All source records</a>}
+        {topic && <Link href={mizan ? "/turath/#"+topic.id+"-sources" : "/mizan/"+topic.id+"/"}>{mizan ? "Sources in Turath" : "Debate verdict"}</Link>}
+      </nav>
+      <h1 className="sr-only">{topic?.name ?? (mizan ? "Mizan" : "Turath")}</h1>
+    </>}
     {studies && pinned && !mismatch && <p id="version-check" tabIndex={-1} className="notice" role="status">Draft version matches the review link. Human endorsement is separate.</p>}
     {failure ? <div role="alert" className="notice"><p>The source index is unavailable. Please try again.</p><button className="text-link" onClick={() => { setFailure(false); setAttempt(value => value + 1); }}>Retry source index</button></div>
       : !studies ? <p role="status">Loading source references…</p>
       : mismatch ? <div id="version-check" tabIndex={-1} className="notice" role="alert">
         <h2>Draft version unavailable</h2>
         <p>The link may be invalid, or this draft has changed or been withdrawn. The requested version cannot be verified.</p>
-        <a href="#directory">Browse current drafts</a>
+        <Link href={mizan ? "/mizan/" : "/turath/"}>Browse current readings</Link>
       </div>
       : directory ? <StudyDirectory studies={studies} mizan={mizan} heritage={heritage}/>
       : !mizan && hash.startsWith("heritage-") ? <HeritageAccount hash={hash} records={heritage}/>
@@ -103,35 +103,26 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
       : !study || !topic ? <p className="notice">This study is unavailable. Choose another topic above.</p>
       : <article className="verse-study" id={study.id} tabIndex={-1}>
         <div className="study-intro">
-          <p className="section-kicker">{mizan ? "Mizan" : "Turath"} · {topic.related ? "Related verse" : "Quran"} {topic.verse}</p>
-          <h2>{topic.name}</h2>
-          {study.edition && <section className="ai-edition" id={study.id+"-analysis"} tabIndex={-1}>
-            <p className="eyebrow">Published AI analysis · {study.edition.issued}</p>
-            <h3>{study.title}</h3>
-            <p>{study.edition.answer}</p>
-            <details><summary>Counterargument and evidence test</summary>
-              <p>{study.edition.challenge}</p><p><strong>How to test it</strong> · {study.edition.test}</p>
-              <p className="muted">{study.edition.model} · AI comparison v1 · The same AI wrote and reviewed this analysis. No human endorsement claimed.</p>
-              <code>{study.edition.digest}</code>
-            </details>
-            <div className="edition-links"><a href={"#"+study.id+"-sources"}>Browse sources and supplements</a>
-            <Link href={"/mizan/#"+study.id+"-evidence"}>Inspect evidence</Link></div>
-          </section>}
+          <p className="section-kicker">{topic.name} · {topic.related ? "Related verse" : "Quran"} {topic.verse}</p>
+          {mizan && !study.guide ? <Verdict study={study}/> : <h2>{topic.name}</h2>}
           <div className="study-links">
-            <Link href={readerURL(study.surah, study.ayah)}>Read Quran {topic.verse}</Link>
-            <Link href={`/${mizan ? "turath" : "mizan"}/#${study.id}`}>{mizan ? "Browse these sources in Turath" : "Compare these sources in Mizan"}</Link>
-          </div>
-          <div className="study-links">
+            {!mizan && <Link href={readerURL(study.surah, study.ayah)}>Read Quran {topic.verse}</Link>}
+            <a href={"#"+study.id+"-sources"}>All {study.references.length} sources</a>
             {study.references.length > 1 && (mizan
               ? <Link href={"/turath/"+pairHash(study)}>Compare two sources</Link>
               : <a href={pairHash(study)!}>Compare two sources</a>)}
-            <a href="#directory">{mizan ? "All questions" : "All accounts"}</a>
-            {mizan ? <a href={"#"+study.id+"-matrix"}>View the scale</a> : <a href="#archive">Browse the full archive</a>}
+            {nextTopic && (mizan ? <Link href={"/mizan/"+nextTopic.id+"/"}>Next debate →</Link> : <a href={"#"+nextTopic.id}>Next topic →</a>)}
           </div>
-          {!study.guide && mizan && <section id={study.id+"-matrix"} tabIndex={-1} className="assessment-head">
-            <div><h3>Claim examined</h3><p>{study.scope}</p><p>Left pan lower · supports the claim</p><p>Right pan lower · challenges the claim</p></div>
-            <ReadingScale study={study}/>
-          </section>}
+          {study.edition && <details className="study-background" id={study.id+"-analysis"} tabIndex={-1}>
+            <summary>Original research question and assessment</summary>
+            <p className="muted">AI analysis · {study.edition.issued}</p>
+            <h3>{study.title}</h3>
+            <p>{study.edition.answer}</p>
+            <p><strong>Objection</strong> · {study.edition.challenge}</p>
+            <p><strong>How to test it</strong> · {study.edition.test}</p>
+            <p className="muted">{study.edition.model} · AI self-review · No human endorsement</p>
+            <code>{study.edition.digest}</code>
+          </details>}
           {study.guide && mizan && <h3>{study.title}</h3>}
           {study.guide && <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>}
         </div>
@@ -141,7 +132,7 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
           <p className="eyebrow">AI research · Transmission</p>
           <h3>How independent are the reports?</h3>
           <p>{relationships[study.id]}</p>
-          <p className="muted">Selected chains and supplementary readings are shown separately from the rated edition. Report grades follow the named critics. A sound chain alone cannot settle interpretation.</p>
+          <p className="muted">The records identify supplementary readings and selected chains. Report grades follow the named critics. A sound chain alone cannot settle interpretation.</p>
           <div className="study-links"><a href={"#"+study.id+"-sources"}>Inspect the chains</a></div>
         </section>}
         <StudyPassages key={study.id} study={study}/>
@@ -169,7 +160,7 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
               </>}
           </li>)}</ul>
         </section><aside className="study-review">
-          <h3>Optional human review</h3>
+          <h3>How to check this debate</h3>
           <p>{study.method}</p>
           <p>These notes describe selected sources. Transmission, contrary evidence and interpretation remain open for review.</p>
           <Link className="text-link" href="/methodology/">Read the methodology</Link>
@@ -177,8 +168,8 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
         </aside></div>
         <nav className="study-links study-footer" aria-label="Continue reading">
           <a href={"#" + study.id}>Back to the study</a>
-          {nextTopic && studies.some(s => s.id === nextTopic.id) &&
-            <a href={"#" + nextTopic.id}>Next study · {nextTopic.name}</a>}
+          {nextTopic && (mizan ? <Link href={"/mizan/"+nextTopic.id+"/"}>Next debate · {nextTopic.name}</Link> :
+            <a href={"#"+nextTopic.id}>Next topic · {nextTopic.name}</a>)}
         </nav>
       </article>}
   </div>;

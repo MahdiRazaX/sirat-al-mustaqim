@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { chapters, findChapters } from "../lib/chapters";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type SubmitEvent } from "react";
 import { readerURL, verseReference, westernDigits, type VerseReference } from "../lib/quran-reference";
@@ -40,7 +41,7 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
     if (!query) return;
     const ref = verseReference(query);
     if (ref) {
-      const chapter = catalogue.find(item => item.number === ref.surah);
+      const chapter = catalogue.find(item => item.number === ref.surah) ?? chapters[ref.surah - 1];
       if (chapter && ref.ayah > chapter.ayahCount) {
         setMessage(`Surah ${ref.surah} has ${chapter.ayahCount} verses in this source. Choose a verse within that range.`);
       } else open(ref);
@@ -53,9 +54,14 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
     if (topics && (id !== "search-query" || /\p{Script=Arabic}/u.test(query))) {
       const results = matchingTopics(query, true);
       if (results.length === 1 && !/^straight path$/iu.test(query)) {
-        router.push(`/mizan/#${results[0].id}`);
+        router.push(`/mizan/${results[0].id}/`);
         return;
       }
+    }
+    const found = findChapters(query);
+    if (found.length === 1 && (id !== "search-query" || /^\d+$/.test(westernDigits(query)) || /\p{Script=Arabic}/u.test(query))) {
+      router.push("/quran/" + found[0].number + "/");
+      return;
     }
     if (/\p{Script=Arabic}/u.test(westernDigits(query))) {
       const request = new AbortController();
@@ -90,7 +96,7 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
     <label htmlFor={id}>{label}{onOpen && <span aria-hidden="true" className="reader-hint"> or search in English</span>}</label>
     <div className="search-box">
       <input id={id} type="text" name={topics ? "q" : "ref"} dir="auto" autoComplete="off" enterKeyHint={topics ? "search" : "go"}
-        placeholder={topics ? "Verse, English words or report" : "2:255, Arabic or English words"} maxLength={4096}
+        placeholder={topics ? "2:255, Al-Baqarah, Fadak…" : "2:255, Arabic or English words"} maxLength={4096}
         defaultValue={initial} required onChange={event => {reset(); setEnglish(/[a-z]/i.test(event.target.value));}} aria-describedby={message ? id + "-status" : undefined}/>
       <button type="submit">{topics || english ? "Search" : "Open verse"}</button>
     </div>
