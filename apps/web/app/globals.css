@@ -887,10 +887,11 @@ button.text-link { background: transparent; border: 0; padding: 8px 0; min-heigh
     gap: 4px 12px;
     padding-block: 8px 0;
   }
-  .brand-link { grid-area: 1 / 1; min-width: 0; }
-  .header-actions { grid-area: 1 / 2; }
+  .preview-banner { text-wrap: balance; }
+  .brand-link { grid-area: 1 / 1; justify-self: start; min-width: 0; }
+  .header-actions { grid-area: 1 / 2; gap: 6px; }
   .header-actions .header-search { width: 44px; min-width: 44px; min-height: 44px; }
-  .menu-toggle, .mobile-nav { display: none; }
+  .header-inner:has(.menu-toggle[aria-expanded="true"]) .desktop-nav { display: none; }
   .desktop-nav {
     grid-area: 2 / 1 / 3 / -1;
     display: grid;
@@ -913,5 +914,14 @@ button.text-link { background: transparent; border: 0; padding: 8px 0; min-heigh
   }
   .quran-reader-controls > *, .matrix-controls > *, .reading-pair > * {
     min-width: 0;
+  }
+}
+@media screen and (max-width: 419px) {
+  .search-box { flex-direction: column; }
+  .search-box input { flex: auto; min-height: 48px; }
+  .search-box button {
+    min-height: 46px;
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--border);
   }
 }
