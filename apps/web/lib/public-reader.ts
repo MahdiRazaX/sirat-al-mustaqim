@@ -48,8 +48,8 @@ export function publicLocate(hash:string){
 export async function publicResearch(){
   let current=editions;
   try{
-    // Use a fresh cache when the matching comparison and the Fadak edition ship together.
-    const response=await fetch("https://raw.githubusercontent.com/MahdiRazaX/sirat-al-mustaqim/main/research/editions/updates.json?reader=evidence-v2",
+    // Use the unambiguous branch ref and isolate this release from earlier cached feed responses.
+    const response=await fetch("https://raw.githubusercontent.com/MahdiRazaX/sirat-al-mustaqim/refs/heads/main/research/editions/updates.json?reader=2cf646d35635",
       {next:{revalidate:900},signal:AbortSignal.timeout(3000),redirect:"error"});
     if(response.ok){
       const changes=validUpdates(await response.json(),editions);
