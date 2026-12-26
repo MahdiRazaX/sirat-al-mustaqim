@@ -2,7 +2,7 @@
 
 import { StudyDirectory, HeritageAccount, DraftVersion } from "./study-directory";
 import { ReadingScale, Dossier } from "./dossier";
-import { Archive, Routes, pairHash, SourcePair } from "./archive";
+import { enrich, grade, relationships, Archive, Routes, pairHash, SourcePair } from "./archive";
 import { StudyPassages } from "./quran-reader";
 import { ReadingGuide, PassageLinks } from "./study-guide";
 
@@ -53,6 +53,7 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
         const index = readStudies(data.studies);
         const notes = (Array.isArray(data.editions) ? data.editions as unknown[] : []).map(readEdition);
         for (const s of index) s.edition=notes.find(e=>e.id===s.id && e.verse===s.surah+":"+s.ayah);
+        index.forEach(enrich);
         if (!controller.signal.aborted) { setHeritage(readHeritage(data.heritage)); setStudies(index); }
       } catch { if (!controller.signal.aborted) setFailure(true); }
     }
@@ -113,7 +114,7 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
               <p className="muted">{study.edition.model} · AI comparison v1 · The same AI wrote and reviewed this analysis. No human endorsement claimed.</p>
               <code>{study.edition.digest}</code>
             </details>
-            <div className="edition-links"><a href={"#"+study.id+"-sources"}>Check {study.references.length} sources</a>
+            <div className="edition-links"><a href={"#"+study.id+"-sources"}>Browse sources and supplements</a>
             <Link href={"/mizan/#"+study.id+"-evidence"}>Inspect evidence</Link></div>
           </section>}
           <div className="study-links">
@@ -121,7 +122,7 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
             <Link href={`/${mizan ? "turath" : "mizan"}/#${study.id}`}>{mizan ? "Browse these sources in Turath" : "Compare these sources in Mizan"}</Link>
           </div>
           <div className="study-links">
-            {study.guide?.dossier && study.references.length > 1 && (mizan
+            {study.references.length > 1 && (mizan
               ? <Link href={"/turath/"+pairHash(study)}>Compare two sources</Link>
               : <a href={pairHash(study)!}>Compare two sources</a>)}
             <a href="#directory">{mizan ? "All questions" : "All accounts"}</a>
@@ -136,6 +137,13 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
         </div>
         {!mizan && heritage.filter(h => h.related===study.id).map(h =>
           <p key={h.id}><a href={"#heritage-"+h.id}>{h.collection} · {h.title}</a></p>)}
+        {study.edition && relationships[study.id] && <section className="ai-edition" id={study.id+"-transmission"} tabIndex={-1}>
+          <p className="eyebrow">AI research · Transmission</p>
+          <h3>How independent are the reports?</h3>
+          <p>{relationships[study.id]}</p>
+          <p className="muted">Selected chains and supplementary readings are shown separately from the rated edition. Report grades follow the named critics. A sound chain alone cannot settle interpretation.</p>
+          <div className="study-links"><a href={"#"+study.id+"-sources"}>Inspect the chains</a></div>
+        </section>}
         <StudyPassages key={study.id} study={study}/>
         {!mizan && <SourcePair study={study} hash={hash}/>}
         <Dossier study={study} mizan={mizan} studies={studies} hash={hash}/>
@@ -149,10 +157,11 @@ function ResearchView({fragment,mizan}:{fragment:string; mizan:boolean}) {
             {study.guide && <p>{ref.note ?? ref.question}</p>}
             <PassageLinks study={study} target={ref.id}/>
             <CitationLinks study={study} source={ref.id} mizan={mizan}/>
-            {!mizan && <Routes record={ref}/>}
+            {(!mizan || study.edition) && <Routes record={ref}/>}
+            {mizan && grade(ref.id) && <p><strong>Attributed assessment</strong> · {grade(ref.id)}</p>}
             {mizan ? <Link className="text-link" href={`/turath/#${study.id}-${ref.id}`}>View archive record</Link>
               : <>
-                <p><strong>Attributed assessment</strong> · {study.guide?.dossier?.witnesses.find(w => w.id === ref.id)?.assessment ?? "Not assessed here"}</p>
+                <p><strong>Attributed assessment</strong> · {grade(ref.id) ?? study.guide?.dossier?.witnesses.find(w => w.id === ref.id)?.assessment ?? "Not assessed here"}</p>
                 <p className="muted">Reference checked <time dateTime={ref.checked}>{ref.checked}</time></p>
                 <a className="text-link" href={ref.url}>Read the original source</a>
                 {studies.filter(other => other.id !== study.id && other.references.some(item => item.id === ref.id)).map(other =>
