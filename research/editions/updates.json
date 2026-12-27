@@ -103,7 +103,7 @@
   {
     "id": "purification",
     "base": "251d878f044062b94206b2dd97f020f475405b5e1e851bafb347f1b4ed2d953d",
-    "issued": "2026-12-26T07:54:15Z",
+    "issued": "2026-12-27T11:04:38Z",
     "sources": [
       "kathir-33-33",
       "light-33-33",
@@ -112,10 +112,10 @@
       "kafi-1-4-64-1"
     ],
     "analysis": {
-      "answer": "The wider address wins narrowly. The directions to the wives on both sides of 33:33 give a positive reason to include them, as Ibn Kathīr argues. Muslim 2424 and al-Tirmidhī 3787 identify a special group within the family. Al-Kāfī 1:4:64:1 gives the strongest restrictive reply. The shift in address fits adding men to the group as well as changing groups entirely.",
-      "challenge": "Al-Tirmidhī 3787 keeps Umm Salamah in her place, and al-Kāfī draws a sharp distinction. If the reply defines who receives purification rather than who joins the prayer, the restrictive interpretation becomes stronger.",
-      "test": "Compare independent versions of the answer to Umm Salamah. A well-supported reply explicitly excluding the wives from the purification clause itself would reverse this judgment.",
-      "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
+      "answer": "Open. Quran 33:32–34 directly addresses the Prophet’s wives, so Ibn Kathīr’s contextual inclusion has real force. Muslim 2424 separately reports that the Prophet gathered ʿAlī, Fāṭimah, al-Ḥasan and al-Ḥusayn and recited 33:33. Al-Tirmidhī 3787 records Umm Salamah asking to join and receiving a positive reply that leaves her outside the gathered group. Al-Kāfī 1:4:64:1 explicitly connects the named five with the Household and the two trusts. These witnesses establish the five as intended recipients. They do not, with equal clarity, settle whether the purification clause excludes every wife.",
+      "challenge": "The restrictive reading has more than a pronoun shift: the deliberate gathering, recitation and reply to Umm Salamah define a selected group, and al-Kāfī treats that selection as clarification of the verse. The wider reading must explain why the Prophet marked out these five if the surrounding address already resolved the referents. Conversely, the report wordings do not all use an explicit formula excluding the wives from the clause.",
+      "test": "Compare all early routes of Umm Salamah’s question, preserving whether she asked to enter the cloak, join those gathered or belong to the Household, and grade each route separately. An independently supported explicit inclusion or exclusion from the purification clause itself would resolve the boundary.",
+      "model": "OpenAI Codex · GPT-5.6 · cumulative comparison and AI self-review"
     }
   },
   {
