@@ -186,7 +186,7 @@ function EvidencePanel({study,decision,pane,data}:{study:VerseStudy;decision:Dec
     }
     if(mubahilah){
       for(const item of items){
-        if(item.title.startsWith("Ibn Kathīr"))item.body="Ibn Kathīr places the invitation in the delegation’s dispute about Jesus (peace be upon him).";
+        if(item.title.startsWith("Ibn Kathīr") && item.href.includes("en-tafisr"))item.body="Ibn Kathīr places the invitation in the delegation’s dispute about Jesus (peace be upon him).";
         if(item.title==="An Enlightening Commentary")item.body="This commentary places Imam ʿAlī (peace be upon him) under “ourselves” in the invitation.";
       }
     }

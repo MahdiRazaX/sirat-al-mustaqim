@@ -2,7 +2,7 @@ import locations from "./report-register.json";
 import { readings } from "./report-notes";
 import { evidenceKey } from "./evidence-search";
 import { topics } from "./topics";
-import { verseReference } from "./quran-reference";
+import { verseReference, westernDigits } from "./quran-reference";
 
 const byStudy=new Map(topics.map(topic=>[topic.id,topic]));
 export const reports=locations.map(record=>{
@@ -18,9 +18,13 @@ export type ReportPage=typeof reports[number];
 export const byId=new Map(reports.map(r=>[r.id,r]));
 export function findReports(text:string,tradition:string,study:string,level:string){
   const ref=verseReference(text);
+  const pointer=/^([0-9]+\/[0-9]+\/[0-9]+\/[0-9]+)\/?$/.exec(westernDigits(text.trim()));
+  const number=/^\d+[a-z]?$/.test(westernDigits(text.trim()).toLowerCase());
   const terms=evidenceKey(text).split(" ").filter(Boolean);
   return reports.filter(r=>(!tradition||tradition===r.tradition) &&
     (!study||r.links.some(l=>l.topic.id===study)) &&
     (level!=="notes"||r.reading) && (level!=="chains"||r.routes.length) &&
-    (ref?r.links.some(l=>l.topic.verse===ref.surah+":"+ref.ayah):terms.every(t=>r.key.includes(t))));
+    (pointer?r.id==="thaqalayn-"+pointer[1].replaceAll("/","-"):
+      number?r.id.endsWith("-"+terms[0]):
+      ref?r.links.some(l=>l.topic.verse===ref.surah+":"+ref.ayah):terms.every(t=>r.key.includes(t))));
 }

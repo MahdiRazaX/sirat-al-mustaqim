@@ -35,6 +35,7 @@ test("Arabic numerals, distinct passages, narrator search and study filtering",(
   assert.ok(findReports("٣:٦١","","","notes").some(x=>x.id==="muslim-2404d"));
   assert.ok(findReports("3:61","","","").every(r=>r.links.some(l=>l.topic.verse==="3:61")));
   assert.ok(findReports("الكساء","Twelver Shia","purification","chains").length);
+  assert.deepEqual(findReports("١/٤/٢/٢","","","").map(r=>r.id),["thaqalayn-1-4-2-2"]);
   assert.equal(findReports("Bukayr ibn Mismar","","","notes").length,2);
   assert.equal(findReports("","","not-a-study","").length,0);
   assert.ok(findReports("","","context-1-5","").every(r=>r.links.find(l=>l.topic.id==="context-1-5")?.role==="Thematic link"));
