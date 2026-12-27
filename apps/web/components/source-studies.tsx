@@ -16,6 +16,7 @@ import crossReadings from "../lib/cross-readings.json";
 import { people, historicalLinks } from "../lib/history";
 import { reportPairs } from "../lib/report-pairs";
 import { topics } from "../lib/topics";
+import { CommunityNotes } from "./community-notes";
 import { studies as themes } from "../lib/theme-studies";
 import type { EvidenceMode } from "../lib/evidence-views";
 import { debateFor, originals } from "../lib/debates";
@@ -188,6 +189,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
           {historicalLinks(study.id).map(([,title,,,,,key])=><Link key={key} href={"/turath/history/#"+key}>{title} · Compare accounts</Link>)}
           {people.filter(p=>p.topics.includes(study.id)).map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}
         </nav>}
+        <CommunityNotes key={"community-"+study.id} study={study.id}/>
         <StudyPassages key={study.id} study={study}/>
         {!mizan && <SourcePair study={study} hash={hash}/>}
         <Dossier study={study} mizan={mizan} studies={studies} hash={hash}/>

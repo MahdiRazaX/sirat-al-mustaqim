@@ -31,3 +31,31 @@
 @media (max-width: 560px) {
   .draft-fields { grid-template-columns: 1fr; }
 }
+.draft-page .draft-layout { grid-template-columns: minmax(0,1fr) minmax(260px,29%); }
+.draft-layout :is(input,textarea,select,button,fieldset,aside) { scroll-margin-top: 96px; }
+.draft-layout .draft-privacy { overflow-wrap: anywhere; }
+.draft-access { margin-top: 20px; border-top: 1px solid #b9bfaa; padding-top: 16px; }
+.draft-access .button { width: 100%; margin-top: 16px; }
+.draft-privacy .text-link { display: block; padding: 8px 0; font-size: 17px; }
+.draft-receipts { padding: 0; list-style: none; margin: 8px 0; max-height: 50vh; overflow-y: auto; }
+.draft-receipts li { border-block-end: 1px solid #b9bfaa; padding: 10px 4px 14px 0; font-size: 17px; line-height: 1.35; }
+.draft-receipts :is(strong,small,time) { display: block; }
+.draft-receipts strong { color: var(--deep); }
+.draft-receipts time, .draft-receipts small { color: #4d5244; font-size: 15px; }
+.draft-receipts small { margin-top: 8px; }
+.draft-kind { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin-top: 17px; }
+.draft-layout .draft-kind label, .draft-layout .draft-terms label { display: flex; gap: 10px; cursor: pointer; line-height: 1.45; }
+.draft-layout .draft-kind label { padding: 11px; align-items: center; border: 1px solid #b8aa8e; margin: 0; }
+.draft-kind label:has(:checked) { background: #e8ecdf; border-color: var(--emerald); color: var(--deep); }
+.draft-layout input:is([type=radio],[type=checkbox]) { display: inline-block; flex: 0 0 19px; width: 19px; height: 19px; min-height: 19px; margin: 0; padding: 0; accent-color: var(--emerald); }
+.draft-layout input[type=checkbox] { margin-top: 3px; }
+.draft-layout .draft-invite { font-size: 18px; margin-top: 18px; border-block-start: 1px solid #b8aa8e; padding-top: 18px; }
+.draft-page .draft-layout fieldset.draft-review { margin-top: 32px; }
+.draft-terms { background: #eeeee1; padding: clamp(14px,2.3vw,26px); margin-top: 16px; overflow-wrap: anywhere; }
+.draft-terms h2 { font-size: 24px; font-weight: normal; color: var(--deep); }
+.draft-terms .button { margin-top: 16px; }
+.draft-layout p[role=alert] { color: #763318; font-size: 17px; }
+.draft-layout .draft-terms p[role=status] { color: var(--deep); }
+@media (max-width: 400px) {
+  .draft-layout .draft-kind label { font-size: 16px; gap: 6px; padding: 8px 6px; min-height: 46px; }
+}

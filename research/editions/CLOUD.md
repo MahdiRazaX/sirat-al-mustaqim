@@ -28,3 +28,9 @@ Read [decision 0021](../../docs/adr/0021-reassessment.md) and compare the study 
 ## Connected readings and history
 
 Read [decision 0022](../../docs/adr/0022-connected-readings.md). Rotate through the readings in apps/web/lib/theme-studies.ts and passages in apps/web/lib/stories.ts. Verify a specific report or commentary in context, seek parallel witnesses and record dates, exact locators, contrary readings and gaps. Compare the Arabic, translator notes and distinct editions before attributing a change. Include relevant Twelver tafsir, maqtal and accounts of the Ahlul Bayt. Treat word matches, generated lookup routes and the report index as discovery aids. Report candidates and corrections outside the 100-study feed separately. The scope and permissions of updates.json stay unchanged.
+
+## Community submissions
+
+[Decision 0023](../../docs/adr/0023-community-review.md) separates community submissions from autonomous research. Never access the private queue, use reviewer credentials or publish community material via the AI feed. Keep the production-only variables and canonical origin intact when shipping a new reader. The public check verifies published fields and anonymous denials without submitting content.
+
+Before uploading an archive, verify that every path in outputs/VERCEL-READER-SOURCE.json still exists in the prepared directory and that every source hash matches except the separately verified edition.json. Pass `--archive=tgz` to Vercel to transmit the complete staged sources together. Never point this command at the working tree. If the build fails, keep the last working deployment on the public domain.

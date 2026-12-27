@@ -39,6 +39,8 @@ assert.equal(q.english.verses.length,1);
 const search=await get("/api/quran/search/?q=slumber&scope=linked");
 assert.ok(search.verses.some(v=>v.studies.includes("ayat-al-kursi")));
 for(const [path,marker] of [
+  ["/contribute/?study=mubahilah","Prepare a contribution"],
+  ["/review/","Review contributions"],
   ["/explore/?ref=24:35","Words in this verse"],
   ["/explore/?view=pairs","8,842"],
   ["/explore/light/","24:35"],
@@ -53,4 +55,18 @@ for(const [path,marker] of [
 ]){
   assert.ok((await get(path)).includes(marker),path+" missing "+marker);
 }
+for(const study of ["mubahilah","reading-trusts"]){
+ const notes=await get("/api/community/published/?study="+study);
+ const allowed=new Set(["id","study","withdrawn","reason","published","kind","claim","objection","title","author","edition","locator","url"]);
+ assert.ok(Array.isArray(notes)&&notes.every(n=>n.study===study&&Object.keys(n).every(k=>allowed.has(k))&&(!n.withdrawn||!("claim" in n))));
+}
+async function anonymous(action){
+ return fetch(origin+"/api/community/"+action+"/",{method:"POST",headers:{Origin:origin,"Content-Type":"application/json"},body:"{}",redirect:"error",signal:AbortSignal.timeout(25000)});
+}
+const access=await anonymous("me");
+assert.equal(access.status,200);
+assert.match(access.headers.get("cache-control")||"",/no-store/);
+assert.deepEqual(await access.json(),{enabled:true,signedIn:false,role:null,receipts:[]});
+for(const action of ["queue","submit","decide"])assert.equal((await anonymous(action)).status,401);
+console.log("Community verification passed · access controls · public projection");
 console.log("Public site verified · 100 editions · 6,236 verses · English search · word index · reports · history · Mizan");

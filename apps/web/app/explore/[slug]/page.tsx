@@ -1,4 +1,5 @@
 import Link from "next/link";
+import {CommunityNotes} from "../../../components/community-notes";
 import {notFound} from "next/navigation";
 import {studies} from "../../../lib/theme-studies";
 import {PrimaryVerse,SourceCredit,qlink} from "../../../components/verse-lens";
@@ -50,8 +51,9 @@ export default async function Page(props:Props){
   <aside><h2>Continue in Mizan</h2><RelatedMizan ids={s.related}/>
    {account&&<Link className="fw-more" href={"/turath/stories/"+account+"/"}>Read the historical account →</Link>}
    {next.length>0&&<><h3>Related readings</h3><nav className="fw-back">{next.map(t=><Link key={t.id} href={"/explore/"+t.id+"/"}>{t.title} →</Link>)}</nav></>}
-   <Link href={"/contribute/?study="+s.related[0]}>Prepare a source note</Link>
+
   </aside>
+  <CommunityNotes key={s.id} study={"reading-"+s.id}/>
   <SourceCredit/>
  </article>;
 }

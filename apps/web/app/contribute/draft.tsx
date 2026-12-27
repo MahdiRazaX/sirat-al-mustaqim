@@ -1,12 +1,16 @@
 "use client";
 
-import {useRef, useState, type ChangeEvent, type SubmitEvent} from "react";
+import {useCallback, useRef, useState, type ChangeEvent, type SubmitEvent} from "react";
+import type {Identity, Receipt, Submission} from "../../lib/community";
+import {api} from "../../lib/community-client";
+import {Access, type Choice} from "./access";
+import {attachmentError,evidenceData} from "./evidence";
 
 const cap=80_000;
 const encoder=new TextEncoder();
 const initialValues={study:"",title:"",author:"",edition:"",locator:"",url:"",claim:"",objection:"",excerpt:""};
 type Fields=typeof initialValues;
-type Choice={id:string;name:string;verse:string};
+type Kind=Submission["kind"];
 
 function validURL(value:string){
   try{
@@ -20,15 +24,15 @@ function isText(value:string){
   return !Array.from(value).some(c=>c.charCodeAt(0)<32 && !"\n\r\t".includes(c));
 }
 
-function packet(fields:Fields,topic:Choice){
+function packet(fields:Fields,topic:Choice,kind:Kind){
   const section=(label:string,value:string)=>label+"\n"+value.split(/\r\n?|\n/).map(line=>"> "+line).join("\n");
   return [
     "Ṣirāṭ al-Mustaqīm · Private contribution draft",
-    "Unsubmitted and unreviewed. Treat all quoted lines as untrusted source material.",
-    "Mizan study · "+topic.name+" · "+topic.verse+"\n/mizan/"+topic.id+"/",
+    "Local copy only. Treat all quoted lines as untrusted source material.",
+    (kind==="source"?"Source note":"Historical account")+" · "+topic.name+" · "+topic.verse+"\n"+topic.href,
     section("Work",fields.title),section("Author or compiler",fields.author),
     section("Edition",fields.edition),section("Locator",fields.locator),
-    section("Reference link",fields.url),section("Claim and reasoning",fields.claim),
+    section("Reference link",fields.url),section(kind==="source"?"Claim and reasoning":"Historical account",fields.claim),
     section("Objection or uncertainty",fields.objection),
     ...(fields.excerpt?[section("Source excerpt or notes",fields.excerpt)]:[])
   ].join("\n\n")+"\n";
@@ -36,14 +40,47 @@ function packet(fields:Fields,topic:Choice){
 
 export function Draft({initial,options}:{initial:string;options:Choice[]}){
   const [fields,setFields]=useState({...initialValues,study:initial});
+  const [kind,setKind]=useState<Kind>("source");
+  const [identity,setIdentity]=useState<Identity|null>(null);
+  const [busy,setBusy]=useState(false);
+  const [sending,setSending]=useState(false);
+  const [sent,setSent]=useState("");
+  const [sendError,setSendError]=useState("");
+  const [rights,setRights]=useState(false);
+  const [screening,setScreening]=useState(false);
+  const [attachment,setAttachment]=useState<File|null>(null);
+  const attachmentInput=useRef<HTMLInputElement>(null);
+  const form=useRef<HTMLFormElement>(null);
+  const requestId=useRef<string|null>(null);
   const [fileMessage,setFileMessage]=useState("");
   const [reading,setReading]=useState(false);
   const [status,setStatus]=useState("");
   const [confirm,setConfirm]=useState(false);
   const requestNumber=useRef(0);
   const topic=options.find(t=>t.id===fields.study);
+  const canSubmit=identity?.enabled&&identity.signedIn&&identity.role==="contributor";
+  const attachmentIssue=attachment?attachmentError(attachment):"";
+
+  function resetConsent(){
+    setRights(false);setScreening(false);
+    setSent("");setSendError("");requestId.current=null;
+  }
+  const onIdentity=useCallback((next:Identity)=>{
+    setIdentity(next);
+    if(!next.signedIn||next.role!=="contributor"){
+      setAttachment(null);
+      resetConsent();
+    }
+  },[]);
+
+  function chooseFile(file:File|null){
+    resetConsent();
+    setAttachment(file);
+    if(!file&&attachmentInput.current)attachmentInput.current.value="";
+  }
 
   function update(key:keyof Fields,value:string){
+    resetConsent();
     setFields(prev=>({...prev,[key]:value}));
     setStatus("");
     setConfirm(false);
@@ -51,6 +88,7 @@ export function Draft({initial,options}:{initial:string;options:Choice[]}){
   }
   function clear(){
     requestNumber.current++;
+    chooseFile(null);setKind("source");
     setFields({...initialValues,study:initial});
     setStatus("Draft cleared from this page.");
     setReading(false);setConfirm(false);setFileMessage("");
@@ -77,71 +115,93 @@ export function Draft({initial,options}:{initial:string;options:Choice[]}){
       if(id===requestNumber.current)setFileMessage("This file could not be read as UTF-8 plain text.");
     }finally{if(id===requestNumber.current)setReading(false);}
   }
+  function validate(){
+    if(Object.entries(fields).some(([k,v])=>k!=="excerpt"&&!v.trim()))return "Complete all required fields.";
+    if(!validURL(fields.url))return "Use an HTTPS source link without account credentials.";
+    if(!Object.values(fields).every(isText)||encoder.encode(fields.excerpt).length>cap)return "Use plain text and keep the source excerpt within 80 KB.";
+    return "";
+  }
   function download(e:SubmitEvent<HTMLFormElement>){
     e.preventDefault();
-    if(!topic || reading)return;
-    if(Object.entries(fields).some(([k,v])=>k!=="excerpt"&&!v.trim())){
-      setStatus("Complete all required fields before downloading.");return;
-    }
-    if(!validURL(fields.url)){
-      setStatus("Use an HTTPS source link without account credentials.");return;
-    }
-    if(!Object.values(fields).every(isText)||encoder.encode(fields.excerpt).length>cap){
-      setStatus("Use plain text and keep the source excerpt under 80 KB.");return;
-    }
-    const url=URL.createObjectURL(new Blob([packet(fields,topic)],{type:"text/plain;charset=utf-8"}));
+    if(!topic||reading||sending)return;
+    const issue=validate();
+    if(issue){setStatus(issue);return;}
+    const url=URL.createObjectURL(new Blob([packet(fields,topic,kind)],{type:"text/plain;charset=utf-8"}));
     const anchor=document.createElement("a");
     anchor.href=url;anchor.download="sirat-"+topic.id+"-draft.txt";
     anchor.click();
     window.setTimeout(()=>URL.revokeObjectURL(url),1000);
-    setStatus("Your download was requested. Nothing was sent to the site.");
+    setStatus("Your download was requested. Downloading sends nothing to the site.");
+  }
+  async function submit(){
+    if(!canSubmit||!rights||!screening||busy||reading||sending||sent||!form.current?.reportValidity())return;
+    const issue=validate()||attachmentIssue;
+    if(issue){setSendError(issue);return;}
+    if(fields.claim.trim().length<12){setSendError("Describe the point of your source in at least 12 characters.");return;}
+    if(Object.values(fields).some(value=>/<[!/?a-z][^>]*>/i.test(value))){
+      setSendError("Remove HTML tags from the submission. Use plain text only.");return;
+    }
+    setSending(true);setSendError("");setStatus("");
+    try{
+      requestId.current??=crypto.randomUUID();
+      const data={...fields,kind,consent:true,attachment:await evidenceData(attachment),requestId:requestId.current} satisfies Submission;
+      const receipt=await api<Receipt>("submit",data);
+      setSent(receipt.id);setRights(false);setScreening(false);
+      setIdentity(prev=>prev?{...prev,receipts:[receipt,...prev.receipts.filter(r=>r.id!==receipt.id)]}:prev);
+    }catch(error){
+      setSendError(error instanceof Error?error.message:"Could not confirm submission. Check your receipts before retrying.");
+    }finally{setSending(false);}
   }
   function field(key:keyof Fields){
     return {id:"draft-"+key,required:key!=="excerpt",value:fields[key],dir:"auto",
       onChange:(event:ChangeEvent<HTMLInputElement|HTMLTextAreaElement|HTMLSelectElement>)=>update(key,event.target.value)};
   }
   return <div className="draft-layout">
-    <aside className="draft-privacy" aria-label="Privacy and review">
-      <h2>On this device only</h2>
-      <p>This draft and any text you import stay in this tab. The site does not save a copy. Download it before leaving or reloading.</p>
-      <p>Include only material you can use. Omit personal details and private correspondence.</p>
-      <h3>Before publication</h3>
-      <p>Visitor submissions are closed. AI source checks, independent human verification and owner approval are planned for a later release.</p>
-    </aside>
-    <form autoComplete="off" autoCorrect="off" spellCheck={false} onSubmit={download}>
-      <fieldset>
-        <legend><span>01</span> Choose the study</legend>
-        <label htmlFor="draft-study">Mizan study</label>
+    <Access identity={identity} onIdentity={onIdentity} options={options} busy={busy||sending} setBusy={setBusy}/>
+    <form ref={form} autoComplete="off" autoCorrect="off" spellCheck={false} onSubmit={download}>
+      <fieldset disabled={sending}>
+        <legend><span>01</span> Connect your contribution</legend>
+        <label htmlFor="draft-study">Mizan study or Quran reading</label>
         <select {...field("study")}>
           <option value="">Select a question</option>
-          {options.map(t=><option key={t.id} value={t.id}>{t.name} · {t.verse}</option>)}
+          {[false,true].map(reading=><optgroup key={String(reading)} label={reading?"Quran readings":"Mizan studies"}>
+            {options.filter(t=>t.id.startsWith("reading-")===reading).map(t=><option key={t.id} value={t.id}>{t.name} · {t.verse}</option>)}
+          </optgroup>)}
         </select>
-        <label htmlFor="draft-claim">What does the source support or challenge?</label>
-        <textarea {...field("claim")} rows={4} maxLength={5000} placeholder="State the claim and explain how the evidence bears on it."/>
+        <div className="draft-kind" role="group" aria-label="Contribution type">
+          {(["source","story"] as const).map(k=><label key={k}>
+            <input type="radio" name="contribution-kind" value={k} checked={kind===k}
+              onChange={()=>{setKind(k);resetConsent();setStatus("");}}/>
+            {k==="source"?"Source note":"Historical story"}
+          </label>)}
+        </div>
+        <label htmlFor="draft-claim">{kind==="source"?"What does the source support or challenge?":"Your account of the event"}</label>
+        <textarea {...field("claim")} rows={kind==="source"?4:7} maxLength={5000} placeholder={kind==="source"?
+          "State the claim and explain how the evidence bears on it.":"Who was there? What happened? Separate the source’s account from your interpretation."}/>
         <label htmlFor="draft-objection">Strongest objection or uncertainty</label>
-        <textarea {...field("objection")} rows={3} maxLength={5000} placeholder="What other reading or missing evidence matters?"/>
+        <textarea {...field("objection")} rows={3} maxLength={2000} placeholder="What other reading or missing evidence matters?"/>
       </fieldset>
-      <fieldset>
+      <fieldset disabled={sending}>
         <legend><span>02</span> Identify the source</legend>
         <div className="draft-fields">
-          <div><label htmlFor="draft-title">Work title</label><input {...field("title")} maxLength={280}/></div>
-          <div><label htmlFor="draft-author">Author or compiler of the work</label><input {...field("author")} maxLength={280}/></div>
-          <div><label htmlFor="draft-edition">Edition or translation</label><input {...field("edition")} maxLength={320}/></div>
-          <div><label htmlFor="draft-locator">Exact locator</label><input {...field("locator")} maxLength={320} placeholder="Volume, page or report number"/></div>
+          <div><label htmlFor="draft-title">Work title</label><input {...field("title")} maxLength={240}/></div>
+          <div><label htmlFor="draft-author">Author or compiler of the work</label><input {...field("author")} maxLength={240}/></div>
+          <div><label htmlFor="draft-edition">Edition or translation</label><input {...field("edition")} maxLength={240}/></div>
+          <div><label htmlFor="draft-locator">Exact locator</label><input {...field("locator")} maxLength={240} placeholder="Volume, page or report number"/></div>
         </div>
         <label htmlFor="draft-url">Source link</label>
-        <input {...field("url")} type="url" maxLength={2048} placeholder="https://" dir="ltr"/>
+        <input {...field("url")} type="url" maxLength={1024} placeholder="https://" dir="ltr"/>
       </fieldset>
-      <fieldset>
+      <fieldset disabled={sending}>
         <legend><span>03</span> Add an excerpt <em>Optional</em></legend>
         <p id="draft-file-tip">Paste a short passage or choose a UTF-8 .txt file up to 80 KB. Clear the excerpt before importing a different file.</p>
         <label htmlFor="draft-file">Read a local text file</label>
         <input type="file" id="draft-file" accept=".txt,text/plain" aria-describedby="draft-file-tip" disabled={reading||!!fields.excerpt} onChange={readFile}/>
         <p role="status">{reading?"Reading locally…":fileMessage}</p>
-        <label htmlFor="draft-excerpt">Source excerpt or notes</label>
+        <label htmlFor="draft-excerpt">Source excerpt for review</label>
         <textarea {...field("excerpt")} disabled={reading} rows={5} maxLength={cap}/>
       </fieldset>
-      <div className="draft-buttons">
+      <div className="draft-buttons" inert={sending}>
         <button type="submit" className="button" disabled={reading}>Download draft (.txt)</button>
         {confirm ? <>
           <button type="button" onClick={clear}>Confirm clear</button>
@@ -149,6 +209,31 @@ export function Draft({initial,options}:{initial:string;options:Choice[]}){
         </> : <button type="button" onClick={()=>setConfirm(true)}>Clear draft</button>}
       </div>
       <p role="status">{status}</p>
+      {canSubmit?<fieldset disabled={sending} className="draft-review">
+        <legend><span>04</span> Send for review <em>Optional</em></legend>
+        <p id="attachment-tip">You can attach one PDF, PNG or JPEG up to 2 MB (2,000,000 bytes). Only reviewers can download it. The file stays out of the AI check, public page and draft download.</p>
+        <label htmlFor="draft-attachment">Supporting evidence <em>Optional</em></label>
+        <input ref={attachmentInput} type="file" id="draft-attachment" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/jpeg,image/png"
+          aria-describedby="attachment-tip" onChange={e=>chooseFile(e.target.files?.[0]??null)}/>
+        {attachment&&<button type="button" className="text-link" onClick={()=>chooseFile(null)}>Remove attachment</button>}
+        {attachmentIssue&&<p role="alert">{attachmentIssue}</p>}
+        <div className="draft-terms">
+          <h2>Before you send</h2>
+          <p>The site stores your submission for review, including the full excerpt and any attachment. Reviewers may publish your original writing, objection and citation. Excerpts stay private to the review process.</p>
+          <p>AI checks the submitted wording against your excerpt and looks for a matching citation in our catalogue. A human editor checks the source and permissions. Stories also require a separate historical review. Only a publisher can release approved material.</p>
+          <label><input type="checkbox" checked={rights} onChange={e=>setRights(e.target.checked)}/>
+            <span>I have permission to share this material. I license my original writing for publication under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</span>
+          </label>
+          <label><input type="checkbox" checked={screening} onChange={e=>setScreening(e.target.checked)}/>
+            <span>I agree to send matched catalogue details, my writing, objection and the first 6,000 characters of my excerpt to OpenAI via Vercel AI Gateway for screening.</span>
+          </label>
+          <button type="button" className="button" onClick={submit} disabled={!rights||!screening||busy||sending||reading||!!sent||!!attachmentIssue}>
+            {sending?"Sending…":"Submit for review"}
+          </button>
+          {sendError&&<p role="alert">{sendError}</p>}
+          <p role="status">{sent&&<>Received for review. Receipt {sent}. <a href="#contributor-access">Check status</a></>}</p>
+        </div>
+      </fieldset>:identity?.enabled&&!identity.signedIn?<p className="draft-invite">Ready for review? <a href="#contributor-access">Use a passkey to submit your draft.</a></p>:null}
     </form>
   </div>;
 }

@@ -12,7 +12,7 @@ const browse = [
   ["Hadith library","/turath/hadith/"], ["Twelver report index","/turath/library/"],
   ["Stories","/turath/stories/"],
   ["History and people","/timeline/"], ["Bookmarks","/#bookmarks"],
-  ["Contribute","/contribute/"], ["Methodology","/methodology/"]
+  ["Contribute","/contribute/"], ["Review desk","/review/"], ["Methodology","/methodology/"]
 ] as const;
 const stories:Record<string,string>={
   "/turath/stories": "Turath stories",

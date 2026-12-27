@@ -103,6 +103,10 @@ def main():
             try: ET.fromstring(s)
             except ET.ParseError as e: errors.append(rel+': '+str(e))
         if p.suffix=='.md':
+            # build_master.py embeds non-Markdown files in six-backtick blocks.
+            # A regexp or array expression in one of these is not a Markdown link.
+            if p.name=='MASTER-SPECIFICATION.md':
+                s=re.sub(r'(?ms)^`{6}[a-z]+\n.*?^`{6}$', '', s)
             for m in re.finditer(r'(?<!!)\[[^\]]+\]\(([^)]+)\)',s):
                 target=m.group(1)
                 if re.match(r'^[A-Za-z][A-Za-z0-9+.-]*:',target) or target.startswith('#'): continue

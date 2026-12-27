@@ -207,13 +207,19 @@ test("the opening keeps bookmarks private to the browser and navigates directly 
 
 test("private contribution drafts validate local text, keep it inert and download without submission",async({page})=>{
   await page.setViewportSize({width:360,height:810});
+  await page.route("**/api/community/me/",route=>route.abort("internetdisconnected"));
   const writes:string[]=[];
   page.on("request",request=>{
-    if(request.method()!=="GET"&&request.method()!=="HEAD")writes.push(request.method());
-    if(request.url().includes("private_marker"))writes.push("draft in URL");
+    const session=new URL(request.url()).pathname==="/api/community/me/";
+    if(!session&&!["GET","HEAD"].includes(request.method()))writes.push(request.method());
+    if(request.url().includes("private_marker")||request.postData()?.includes("private_marker"))writes.push("draft in request");
   });
   await page.goto("/contribute/?study=mubahilah");
+  await expect(page.getByRole("heading",{name:"Private drafts only"})).toBeVisible();
+  await expect(page.getByRole("button",{name:"Submit for review"})).toHaveCount(0);
   await expect(page.locator("#draft-study")).toHaveValue("mubahilah");
+  await expect(page.locator("#draft-study optgroup option")).toHaveCount(116);
+  await expect(page.locator('#draft-study option[value="reading-light"]')).toHaveCount(1);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content",/noindex/);
   const file=page.locator("#draft-file");
   await file.setInputFiles({name:"large.txt",mimeType:"text/plain",buffer:Buffer.alloc(80001,65)});
