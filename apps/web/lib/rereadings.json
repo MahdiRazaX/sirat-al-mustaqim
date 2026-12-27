@@ -1,0 +1,1239 @@
+[
+  {
+    "id": "ayat-al-kursi",
+    "base": "339dc9b1e3fe4f1626b46c74b3af7c481b19249690881b181f26acd4ac035263",
+    "area": "Quran and guidance",
+    "section": "Prayer and guidance",
+    "reason": "The closing words of 2:255 link the Kursī to preserving the heavens and earth. The intercession report collected in al-Burhān concerns divine leave. It reinforces dependence on God without giving a measurement for the Kursī.",
+    "outcome": "same",
+    "refs": [
+      "almizan-2-255",
+      "burhan-255"
+    ],
+    "revision": "7f2b38734e183d69372955cd10666a8bb8998e05abfb0b0b4ce9ab4f5391f817"
+  },
+  {
+    "id": "context-1-5",
+    "base": "35eb4cfbee439e0f2b27c5e132c127f88d7ec08c57fed6d192a2533cc01e0eec",
+    "area": "Quran and guidance",
+    "section": "Prayer and guidance",
+    "reason": "Read the verbs together. A teacher may help a worshipper understand a duty without becoming the object of worship. The request in 1:6 would make little sense if the worshipper already possessed every means of guidance.",
+    "outcome": "same",
+    "refs": [
+      "almizan-1-5"
+    ],
+    "revision": "92e54827da46c21ea572f3570c6efab7b0393a20d6e5d029e5dfa39316e02835"
+  },
+  {
+    "id": "context-1-7",
+    "base": "64c80c21adc56669332b7912993208f13049d31cf44c7949c30e33c3aee05ba4",
+    "area": "Quran and guidance",
+    "section": "Prayer and guidance",
+    "reason": "The classes named in 4:69 explain how a path can be known through people. Recognising the Ahlul Bayt as exemplary guides and proving that every other exemplar is excluded require different evidence.",
+    "outcome": "same",
+    "refs": [
+      "almizan-1-7"
+    ],
+    "revision": "fe8c0d019debc88e0f7ca9c5d4289b17ad65ba70fd18acdb15e8ab3b60a2ae85"
+  },
+  {
+    "id": "context-16-44",
+    "base": "d7887955b9350309f5a51e65f6146b18a89e856d71f99ad092b5588cd3c13fe8",
+    "area": "Quran and guidance",
+    "section": "Revelation and teaching",
+    "reason": "Teaching by example can resolve a question that repetition leaves open. Compare the physical demonstration of wiping in the wuḍūʾ study. The commission to explain in 16:44 still requires a reliable link to each reported lesson.",
+    "outcome": "same",
+    "refs": [
+      "almizan-16-44"
+    ],
+    "revision": "ad0a46a1eafb636fec62a2c4c345a6b499974f20d2913e9c543e53f227328985"
+  },
+  {
+    "id": "context-19-6",
+    "base": "65c83ae6cd5dc5928f447fc24942e0e47d9c86b995b795cc12612617dfe02cdf",
+    "area": "Ahlul Bayt",
+    "section": "Fadak and inheritance",
+    "reason": "The prayer links two inheritances to the same heir. A family legacy could include property and teaching together. Zakariyyā’s request cannot identify what the owner of Fadak had transferred before death.",
+    "outcome": "same",
+    "refs": [
+      "majma-19-6"
+    ],
+    "revision": "c2bb5b42bfc6dab8a7e33bda44f4451d3c2138c74a37c536c29243ca93b0d225"
+  },
+  {
+    "id": "context-2-177",
+    "base": "85b8090ed16dffaf63a4a77511581bc7232b88202377681c607be846c265028a",
+    "area": "Leadership",
+    "section": "Allegiance and authority",
+    "reason": "The change from a single model of righteousness to a plural judgement makes this a useful control for 5:55. Prayer and giving recur. The timing of the gift while bowing is the detail a personal reading needs to explain.",
+    "outcome": "same",
+    "refs": [
+      "almizan-2-177"
+    ],
+    "revision": "17cc1703cecb0b101b32cdc47496f116f3066e4347a4d3af7f66c5c40c29d422"
+  },
+  {
+    "id": "context-2-186",
+    "base": "2c285a5f826ee16e2110f2cc918721cfdaffb22fadb1cb8824248866200d0018",
+    "area": "Quran and guidance",
+    "section": "Prayer and guidance",
+    "reason": "The question reaches the Messenger while the response comes in God’s own voice. This is a model for learning a prayer through the Household while directing the petition to God.",
+    "outcome": "same",
+    "refs": [
+      "almizan-2-186"
+    ],
+    "revision": "7677072a289928065bc2a72b0565b184bede044e40b3e8223e5166331f401a2b"
+  },
+  {
+    "id": "context-2-30",
+    "base": "481daca25474a99b296de3c7370031c01466bf644c19c5a604b8815276efb43f",
+    "area": "Leadership",
+    "section": "Divine appointment",
+    "reason": "The angels ask about the consequences of human action. In 2:124 the issue becomes eligibility for a particular covenant. Divine initiative is common to both passages, but the task being assigned changes.",
+    "outcome": "same",
+    "refs": [
+      "almizan-2-30",
+      "burhan-124"
+    ],
+    "revision": "ab117e3845639a5aea7a4df8889466d5e20bef4df5699fe0eb64ea6082eea139"
+  },
+  {
+    "id": "context-20-109",
+    "base": "0a0f88f555829e5b054110ed89cd5a50247e831a2f92aaaaaeeed8175431b03c",
+    "area": "Quran and guidance",
+    "section": "Prayer and guidance",
+    "reason": "Al-Burhān’s report at 2:255 reads intercession through permission. The additional requirement of acceptable speech here means that identifying an intercessor alone would leave the conditions of benefit unsettled.",
+    "outcome": "same",
+    "refs": [
+      "almizan-20-109",
+      "burhan-255"
+    ],
+    "revision": "b4378b33235f684def408bbeb96752c8b2b4ac4d300eed83f016806ae28fe2b8"
+  },
+  {
+    "id": "context-20-30",
+    "base": "f97f58c71faad7ed3e6177c3b72d2a9f5650f97a5a7dcc154fe6e576fc201a75",
+    "area": "Leadership",
+    "section": "Aaron and deputyship",
+    "reason": "The petition names Aaron after describing the help sought. Identifying a brother explains the relationship of trust. A claim about how long a deputy serves must also reckon with the separate commission in 7:142.",
+    "outcome": "same",
+    "refs": [
+      "almizan-20-30"
+    ],
+    "revision": "1854e9da720a8602723bffc9926cfdf6a5b29735619f1db61442283992cb120a"
+  },
+  {
+    "id": "context-20-32",
+    "base": "992e5e81da89d8358a06e7c26a58fb2fec7f7b751b2429af1ef1189378c92975",
+    "area": "Leadership",
+    "section": "Aaron and deputyship",
+    "reason": "A shared mission is already being exercised when the two brothers go together in 20:42. A later comparison can therefore establish a real partnership without yet fixing its succession terms.",
+    "outcome": "same",
+    "refs": [
+      "almizan-20-32"
+    ],
+    "revision": "a1685eaf34b385cd75c7afbf1617e4a4d70f8b3de0e6cba94e8aeccdeaf7d3c5"
+  },
+  {
+    "id": "context-21-73",
+    "base": "dc7b614b2cb1d1328b2cf1c56ee523173a9a432124f38cf53c2141f2a2f86c54",
+    "area": "Leadership",
+    "section": "Divine appointment",
+    "reason": "The appointment is divine and its effects include prayer and giving. Those duties give guidance a public dimension. Political control is a separate variable, especially when applying the passage to an Imam denied power.",
+    "outcome": "same",
+    "refs": [
+      "almizan-21-73",
+      "burhan-124"
+    ],
+    "revision": "ecf47f1ec04080ea78f1b8dfe57eafe5910d81f1d1b29476ac198fac6d2eea31"
+  },
+  {
+    "id": "context-24-55",
+    "base": "aa476673180e395183a4f7b9fd59b71ead1aee9ccfde09feba81f816aefac53b",
+    "area": "The Imams and the future",
+    "section": "The promised future",
+    "reason": "Ibn Kathīr’s early fulfilment and Nūr al-Qurʾān’s later culmination can both explain a movement from insecurity to security. The verse supplies conditions against which to test each proposal, without giving a date.",
+    "outcome": "same",
+    "refs": [
+      "almizan-24-55"
+    ],
+    "revision": "ebad3978055aeaa5e2c1165ffc6a9f500021f56c20b9822fa0007a65ca94d087"
+  },
+  {
+    "id": "context-26-215",
+    "base": "d14535cc31cb1d72ac4655a5460c758516aa1f291db441e17c1d51d2d8503704",
+    "area": "Leadership",
+    "section": "The family summons",
+    "reason": "Kinship determines who receives the warning first. Following determines who receives the gentle response. To establish an office for one relative, the decisive evidence would be the reported designation at the gathering.",
+    "outcome": "same",
+    "refs": [
+      "almizan-26-215"
+    ],
+    "revision": "c9fc51eed7b8fc2b649d22e4b2da6989bba1ebe72e0f83deb791b060e6ca0346"
+  },
+  {
+    "id": "context-28-4",
+    "base": "07adfd57a411241cbf292891ba09f53e9c678e63465367ab9f5af8547f09eae0",
+    "area": "The Imams and the future",
+    "section": "The promised future",
+    "reason": "The reversal in 28:5 answers a specific policy of persecution in 28:4. A later application to the Mahdi draws on that reversal. It does not require moving the first audience out of the story of Moses.",
+    "outcome": "same",
+    "refs": [
+      "almizan-28-4"
+    ],
+    "revision": "7c170973ba30078fe7943419aaac09dc5a617a007a30dee94575bd824345ce9e"
+  },
+  {
+    "id": "context-3-159",
+    "base": "db2a60d6c25152bcf0790ac5fbd83555aae1e7d3762cfa46f32db9494d001164",
+    "area": "Leadership",
+    "section": "Consultation and allegiance",
+    "reason": "A leader consults people even after their failure at Uḥud. This is evidence against treating counsel as disposable. It gives no rule by which a subset of those people could bind everyone else at the first pledge.",
+    "outcome": "same",
+    "refs": [
+      "almizan-3-159"
+    ],
+    "revision": "e8491da35384a877e1aeecd6918efe321b4666a8dbe91a3d03030eff022121c6"
+  },
+  {
+    "id": "context-3-59",
+    "base": "7ce90ccc03c638df0af9f052a1e4462aa6ff6d69b3e35ce94c386a71ce64c4bb",
+    "area": "Ahlul Bayt",
+    "section": "Mubahilah",
+    "reason": "Adam is an effective counterexample to the argument from a fatherless birth precisely because the births differ. A comparison can do real argumentative work without transferring every attribute to both parties.",
+    "outcome": "same",
+    "refs": [
+      "majma-3-59"
+    ],
+    "revision": "3c60eb2b919a7a01d35194af4d2e9e4214718afee5d6cbf5647e4efb810bdfef"
+  },
+  {
+    "id": "context-3-64",
+    "base": "883928c4f8dec81008049d3f7f27dce6d453d968126bf01627336a5ec7fae5b3",
+    "area": "Ahlul Bayt",
+    "section": "Mubahilah",
+    "reason": "The invitation specifies the worship that could ground a shared conversation. Its provision for refusal preserves the disagreement. Parallel language in two traditions should likewise begin an inquiry into practice.",
+    "outcome": "same",
+    "refs": [
+      "majma-3-64"
+    ],
+    "revision": "9424b8358714ef4f267e91760de5ecb20f87359b16b68637847eae51ed060cd2"
+  },
+  {
+    "id": "context-32-24",
+    "base": "9c8e39bc6002e3654719a831614f1373be5ed673ffc0867dce00d79ea7b391c8",
+    "area": "Leadership",
+    "section": "Divine appointment",
+    "reason": "Perseverance and certainty describe those selected. The passage credits God with making the leaders. A claim that qualification alone creates the office would have to explain why that separate act is stated.",
+    "outcome": "same",
+    "refs": [
+      "almizan-32-24",
+      "burhan-124"
+    ],
+    "revision": "faa1c31ce1fc2a5aafa485a3ba7eb83218e2178be5cc99bc4aea4157865b5820"
+  },
+  {
+    "id": "context-33-32",
+    "base": "429227348a943240101259768a2e305feed5ebe24944dda20f6dbc174130bdd1",
+    "area": "Ahlul Bayt",
+    "section": "The cloak and the Household",
+    "reason": "The wives are addressed directly about speech. This gives continuity real weight. It also makes the changed forms of address in the next verse more conspicuous, so the cloak reports have a precise grammatical question to answer.",
+    "outcome": "same",
+    "refs": [
+      "majma-33-32"
+    ],
+    "revision": "bda5a08610f733b8cab10cc9ea086404d3b1e3f02dae425dbf2b9ff8d17e0756"
+  },
+  {
+    "id": "context-33-34",
+    "base": "f67431f0c110f53c85cd3472f22f81a0230891595b485087ecf8fef858495343",
+    "area": "Ahlul Bayt",
+    "section": "The cloak and the Household",
+    "reason": "Both readings account for the wives hearing revelation at home. A return to the feminine form fits either continuous inclusion or a return from a narrower address. The named gathering must carry the argument about the intervening clause.",
+    "outcome": "same",
+    "refs": [
+      "majma-33-34"
+    ],
+    "revision": "ca8e8229d648d6b34d9e11fd8585c0964a871b38ad4932e6666c5d9b60ee47e2"
+  },
+  {
+    "id": "context-33-6",
+    "base": "7f3ebc52ecbfe3e99823975672a64dadd2d538c53011bbbb2f27d2e39f8f2114",
+    "area": "Ahlul Bayt",
+    "section": "The cloak and the Household",
+    "reason": "The maternal title has consequences for marriage in 33:53. It does not give every believer a child’s inheritance. The same distinction between relationships makes a separate inquiry into the cloak necessary.",
+    "outcome": "same",
+    "refs": [
+      "majma-33-6"
+    ],
+    "revision": "0728c404cb3cbbaabb4e8e2cd3479ad11e89e75c585e23d40bccf94256df96d3"
+  },
+  {
+    "id": "context-4-135",
+    "base": "c53c5b87f2db3407d0dbe628e7d4390ca3f6288620c38bd541a07c6f533c8ba5",
+    "area": "Quran and guidance",
+    "section": "Justice and testimony",
+    "reason": "A witness may have unusually good access because of kinship. This verse makes the cost of adverse testimony a reason to scrutinise its suppression. It gives no automatic priority to a partisan or an outsider.",
+    "outcome": "same",
+    "refs": [
+      "almizan-4-135"
+    ],
+    "revision": "377dbf76667d99753bcb5fce1c2926729a3f2395a034594c1415c285d8b48823"
+  },
+  {
+    "id": "context-4-58",
+    "base": "7adcaff75aef6eaa4369a98c2127207a822f69f1b96692f0c753d42e4823734b",
+    "area": "Leadership",
+    "section": "Allegiance and authority",
+    "reason": "The return of a key illustrates restoration to an identifiable holder. Nūr al-Qurʾān extends that pattern to leadership. The important question becomes which testimony establishes who was entrusted with authority in the first place.",
+    "outcome": "same",
+    "refs": [
+      "almizan-4-58",
+      "ayyashi-59"
+    ],
+    "revision": "736146099a4528eb2e340c94704e64331edc3509499c8fa4569183d5fbf1e02a"
+  },
+  {
+    "id": "context-4-7",
+    "base": "4439037ac1ef5b33df680b8a97ce5ea20a70e913cb59e96160b6d0e433b435a8",
+    "area": "Ahlul Bayt",
+    "section": "Fadak and inheritance",
+    "reason": "The parallel provision for men and women sets the baseline. A party asserting that one particular property falls outside distribution must establish both an exception and its application to that property.",
+    "outcome": "same",
+    "refs": [
+      "majma-4-7"
+    ],
+    "revision": "55eb1f4ea6a589aaa9be6eaaac10f9eb4b445a37f30c5c8f50c7782f2c3e3733"
+  },
+  {
+    "id": "context-4-83",
+    "base": "ce08ee4d50b6868c8ba81092102dfa8ad27f67e88a075ee7eb8fc9b06827a38e",
+    "area": "Leadership",
+    "section": "Allegiance and authority",
+    "reason": "News of danger can be accurate and still dangerous to disclose. The skill required to infer its significance explains referral to authority. Identifying every holder of that authority requires evidence beyond this example.",
+    "outcome": "same",
+    "refs": [
+      "almizan-4-83",
+      "ayyashi-59"
+    ],
+    "revision": "b2dd4b590ac702d0abd601869ab98ec5aae01b6a7ff111df1164ee25a9a3ad6c"
+  },
+  {
+    "id": "context-42-11",
+    "base": "a0dc5aca472a83c521d3a8f1bd5797a222574ce9115c18cbcafa2703c5ef5a70",
+    "area": "Quran and guidance",
+    "section": "Prayer and guidance",
+    "reason": "Hearing and sight are affirmed in the same verse that denies likeness. The joint reading blocks an inference from a familiar human word to a necessary bodily mechanism. It leaves the nature of the Kursī for separate inquiry.",
+    "outcome": "same",
+    "refs": [
+      "almizan-42-11"
+    ],
+    "revision": "ce9844ee8a0a60fa5327048a64a06ad4c6f99f16716996f19f50dd090501054c"
+  },
+  {
+    "id": "context-5-13",
+    "base": "23db0080eb07a1a634834a4e12c1f66f6271ce0a071d1e62bcb52e99c336927d",
+    "area": "The Imams and the future",
+    "section": "The Twelve Imams",
+    "reason": "The covenant can fail at the level of communal response even if the representatives were properly appointed. A broken pledge therefore cannot by itself invalidate an office or identify the twelve in a later report.",
+    "outcome": "same",
+    "refs": [
+      "almizan-5-13"
+    ],
+    "revision": "41c20de0213d6ddc1635e506e16eb9baa13c20ef2d773f8291f5178bbeade1cb"
+  },
+  {
+    "id": "context-5-3",
+    "base": "b772c1023ca1ddcb80ec437081ded35afc3cdefc874d8fbe35fb839f1335f25f",
+    "area": "Leadership",
+    "section": "Ghadir and allegiance",
+    "reason": "The date of a declaration and the date when a verse was first revealed must be checked independently. The ʿArafah and Ghadir readings make different historical claims even when both describe completion.",
+    "outcome": "same",
+    "refs": [
+      "majma-5-3"
+    ],
+    "revision": "59fa2a038fc92f5850a498d95739b29511b941251228aa7f40f6a8ea653d9d1c"
+  },
+  {
+    "id": "context-5-56",
+    "base": "fc0efe65c8c742fc0a7b1eb279b6fc1d119fb0773baf90bf5b87f6ab2de9ab31",
+    "area": "Leadership",
+    "section": "Allegiance and authority",
+    "reason": "Nūr al-Qurʾān connects a coordinated party with governance. That gives the political reading explanatory force. The collective result can still follow allegiance to one guide or to an organised community.",
+    "outcome": "same",
+    "refs": [
+      "majma-5-56",
+      "qummi-55"
+    ],
+    "revision": "2d64ad33e93f8692ce3100dcd467a845e07a8c5c2a04ed36b592098d6e833c08"
+  },
+  {
+    "id": "context-5-8",
+    "base": "ef8daca7feb4638e4657637af012e4df655c453eedccdc64e43000181293d753",
+    "area": "Quran and guidance",
+    "section": "Justice and testimony",
+    "reason": "The strongest test is to exchange the community labels on two reports. A judgement that changes without a change in transmission or context gives hostility the role this verse warns against.",
+    "outcome": "same",
+    "refs": [
+      "almizan-5-8"
+    ],
+    "revision": "344db635c23bca5ac7edbb430ee9fca5847af379ddaa665ee975003e7ac25845"
+  },
+  {
+    "id": "context-5-99",
+    "base": "0682816327e96616998f61b7ff7181881a4a26a48a6bd4671a39c91eae7639f8",
+    "area": "Leadership",
+    "section": "Ghadir and allegiance",
+    "reason": "The question of compulsion in 5:99 differs from the urgency of a command in 5:67. A messenger can be obliged to make a declaration even where those hearing it remain free to disregard it.",
+    "outcome": "same",
+    "refs": [
+      "majma-5-99"
+    ],
+    "revision": "9ecc53eb68d60fbe4abfdeed46b41ba9e9854a8e3cd6be6f5f926a5194fbf2a7"
+  },
+  {
+    "id": "context-53-4",
+    "base": "855ba1a0742860ea11f0e3d692cded64b3ba96180ab49ee104498fcd47d28066",
+    "area": "Quran and guidance",
+    "section": "Revelation and teaching",
+    "reason": "The reference to teaching in 53:5 anchors the immediate argument. The licence to record speech in Abū Dāwūd 3646 supplies separate evidence of reliability. Truthful instruction need not be identical to verbatim revelation.",
+    "outcome": "same",
+    "refs": [
+      "almizan-53-4"
+    ],
+    "revision": "2e337245ec3746d705522905d3ca5b84d8ca5be7632e1e0f99b735270d1a5c78"
+  },
+  {
+    "id": "context-69-44",
+    "base": "e1fab641c10aa6ca4b2c586eaf1dbc64b2d2f4afcb6eff4a2155a7cb3a8fb88b",
+    "area": "Quran and guidance",
+    "section": "Revelation and teaching",
+    "reason": "A threatened consequence can secure trust in a message. Turning the opening condition into an admission of fabrication would leave the consequences in 69:45–47 without their logical function.",
+    "outcome": "same",
+    "refs": [
+      "almizan-69-44"
+    ],
+    "revision": "c13b0a37a8540fd4921b1503a4626a89ecbe4db592dccec5ccd7956c1edf10ea"
+  },
+  {
+    "id": "context-7-142",
+    "base": "a7b44678ae6bf6e91a0fb30f5b32de73f5d658f909df5b2074a84253c7269556",
+    "area": "Leadership",
+    "section": "Aaron and deputyship",
+    "reason": "The report of Aaron’s intervention in 20:90 gives the delegation practical content. His concern over division in 20:94 explains restraint without showing that he had surrendered the charge.",
+    "outcome": "same",
+    "refs": [
+      "almizan-7-142"
+    ],
+    "revision": "756686edf419d83590bb56f16006916faf86bfbafb90efe5c0dfd79063a46991"
+  },
+  {
+    "id": "divine-justice",
+    "base": "2c9885453f138c751d1698866fdd2dd21dd81ef4ea1758912a41e3476b49425c",
+    "area": "Quran and guidance",
+    "section": "Justice and testimony",
+    "reason": "The injustice test asks whose due has been taken away. In 4:40 an increase comes after the denial of even tiny injustice. The warning in al-Kāfī against exploiting the defenceless makes that distinction concrete.",
+    "outcome": "same",
+    "refs": [
+      "almizan-4-40"
+    ],
+    "revision": "705fdda7c7b02143f47462d55bb2ee22fdbab3cec5e9427111e4dc13adc6b883"
+  },
+  {
+    "id": "fadak",
+    "base": "f91a7f1e96edfcde0af9333bf049e41a59bc6dc9ef57a313350c0d36358c3cfa",
+    "area": "Ahlul Bayt",
+    "section": "Fadak and inheritance",
+    "reason": "Bukhārī 3714 gives moral weight to the anger recorded in 4240. It calls for an explanation of how Lady Fāṭimah (peace be upon her) was treated. The estate argument still turns on the scope of the reported exception. Its limited conclusion cannot settle the separate claim of an earlier gift.",
+    "outcome": "same",
+    "refs": [
+      "majma-27-16",
+      "bukhari-3714"
+    ],
+    "revision": "4ed89c93322718911dc5f2ecc7a3589731323eaeadca8b8e7f808cf3c3836b4d"
+  },
+  {
+    "id": "ghadir-khumm",
+    "base": "68b4f66557334f8d79f5933989fefd2de6b70a856223038cd209f0ce8303bfd3",
+    "area": "Leadership",
+    "section": "Ghadir and allegiance",
+    "reason": "Read Tirmidhī 3713 beside 3712. The latter extends the relationship beyond the immediate grievance. Al-Amālī 26:2 interprets it as leadership. That combination favours an enduring obligation and leaves the precise mechanics of transfer for the succession question.",
+    "outcome": "same",
+    "refs": [
+      "majma-5-67",
+      "qummi-55",
+      "ayyashi-59"
+    ],
+    "revision": "948bdb575cbc855889c460b61d1837587b6207aa27b5ccd328348f78f61a64dd"
+  },
+  {
+    "id": "imamate",
+    "base": "b6b74373e273cb464a26c0d4ce957f2e9d5a86a1872a32f84abb90aa675ca290",
+    "area": "Leadership",
+    "section": "Divine appointment",
+    "reason": "Al-Mīzān distinguishes fitness for divine leadership from forgiveness of sin. Al-Burhān 613 explicitly addresses prior idolatry. A pardon in 25:70 does not by itself confer office. The report’s specific disqualification also cannot settle every kind of past wrong. Neither universal test is secure.",
+    "outcome": "open",
+    "refs": [
+      "almizan-2-124",
+      "burhan-124"
+    ],
+    "revision": "eafc7d5b9a5e10a7006824b92f180b3af52fbee045d885c82cc69b6b4664aca5"
+  },
+  {
+    "id": "infallibility",
+    "base": "e37860db39205914a63f19fdd5bf6a74b8291ecb2f2e73fee78a05bb229c1c87",
+    "area": "Quran and guidance",
+    "section": "Revelation and teaching",
+    "reason": "The duty to explain in 16:44 and permission to write in Abū Dāwūd 3646 converge on the reliability of instruction. The agricultural example in Muslim 2363 tests the boundary of that category rather than the reliability of transmitting a religious obligation.",
+    "outcome": "same",
+    "refs": [
+      "almizan-53-3"
+    ],
+    "revision": "2e13a0672feb1af56306c12a0a14f094bf3cd5785fcf8e034f4cb579cb0886a3"
+  },
+  {
+    "id": "manzilah",
+    "base": "c8ab82e28a0e3d3b95fba88bde6a7eb8f808d30a5ad93716c61b040ce7fe06c1",
+    "area": "Leadership",
+    "section": "Aaron and deputyship",
+    "reason": "Bukhārī 4416 supplies the setting of absence. Maʿānī 30:1 preserves an interpretation extending beyond death. The first establishes actual delegation. The second needs an argument about why that interpretation binds the later community.",
+    "outcome": "same",
+    "refs": [
+      "almizan-20-29"
+    ],
+    "revision": "928c1048e5d3e1a29e42e5d694331865118c9367b06f73b16d1311d421f8f626"
+  },
+  {
+    "id": "mubahilah",
+    "base": "ca513e4e450fe26457a5f10202f1f49da66925608c61df6e99f0e37ccf0ac372",
+    "area": "Ahlul Bayt",
+    "section": "Mubahilah",
+    "reason": "Muslim 2404d names the people summoned. The explanation in ʿUyūn identifies the place of Imam ʿAlī (peace be upon him) in that delegation. This makes representation under “ourselves” a serious textual argument without transferring prophethood.",
+    "outcome": "same",
+    "refs": [
+      "majma-3-61"
+    ],
+    "revision": "7d4c4412508a243b94af0be1d73bd2e176d39b01862170fce6bc37f7cf726653"
+  },
+  {
+    "id": "occultation",
+    "base": "d627fa0c28a932edd1a794ace2125ea2d5fd4e85377c75e437c015f7fbf0a6df",
+    "area": "The Imams and the future",
+    "section": "The promised future",
+    "reason": "The fate of the Israelites explains the immediate reversal. Nūr al-Qurʾān’s application to a later deliverance adds a second horizon. Its force depends on accepting the transmitted interpretation, while the first horizon survives either judgement.",
+    "outcome": "same",
+    "refs": [
+      "almizan-28-5"
+    ],
+    "revision": "06eff8c98a54464fdbb711158ec8766150fc0f8a5c608e5fb4e7a7a0c966a97b"
+  },
+  {
+    "id": "purification",
+    "base": "5166cf85bd97560907bcef4ae328c32f17c0b0c833041f424743aafeef61163b",
+    "area": "Ahlul Bayt",
+    "section": "The cloak and the Household",
+    "reason": "Muslim 2424 and Tirmidhī 3787 give the five a concrete place in the interpretation. Majmaʿ al-Bayān argues that the intended purification is effective, singling out those protected. That premise supports restriction. The domestic frame supports inclusion. A report naming those gathered cannot alone resolve the outer boundary.",
+    "outcome": "open",
+    "refs": [
+      "majma-33-33",
+      "kamil-11"
+    ],
+    "revision": "c450379ea461ae8609eaf738e6b346d7aecca57390a477638794f8c44506ada7"
+  },
+  {
+    "id": "saqifah",
+    "base": "b49b393f956a06186ebf7de4623d8b252122b18bf09021e41e4c6b0466ba4772",
+    "area": "Leadership",
+    "section": "Consultation and allegiance",
+    "reason": "Bukhārī 6830 describes the pressure to act. Bukhārī 4240 preserves a complaint about exclusion. Later assent can explain how government became possible without retroactively giving the absent participants a voice at the meeting.",
+    "outcome": "same",
+    "refs": [
+      "almizan-42-38"
+    ],
+    "revision": "004faa7df08e5055b8124c2d83ec10204034fb022d3ef41798f96ce6b8320571"
+  },
+  {
+    "id": "straight-path",
+    "base": "6dad50d21abadff5c7283276b95a126c0926057577a8d4c4dbdb47763cf2e7e1",
+    "area": "Quran and guidance",
+    "section": "Prayer and guidance",
+    "reason": "Muslim 395a places the petition in recurring worship. Maʿānī 22:3 gives the path a personal application. A guide can show how to live the next decision even after a worshipper has recognised the guide.",
+    "outcome": "same",
+    "refs": [
+      "almizan-1-6"
+    ],
+    "revision": "a4b76740729d24e93ae415971741332215bfa37823b79ea3ba8974f010a7b800"
+  },
+  {
+    "id": "succession",
+    "base": "6f23005c18eab14392e089b4f2ef5fbe903a72335b3635afdd94465997a593c6",
+    "area": "Leadership",
+    "section": "The family summons",
+    "reason": "The family report is one part of the Twelver argument. The combination of Ghadir, the Household’s teaching role and the Aaron comparison is stronger than any one analogy. The later pledge documents political selection. Treating it as proof that no prior obligation existed would assume obedience to the very obligation under dispute.",
+    "outcome": "open",
+    "refs": [
+      "almizan-26-214",
+      "ayyashi-59",
+      "burhan-124"
+    ],
+    "revision": "4ca1343b28c5d440591ec2b1a1ab422b78803bc23665f34e0304a903786fd1b4"
+  },
+  {
+    "id": "thaqalayn",
+    "base": "5ec7ed015ab4653fc607779a7f5d93b46f7f6309e70614afc0a1c196921763e6",
+    "area": "Ahlul Bayt",
+    "section": "The two trusts",
+    "reason": "Tirmidhī 3788 joins the Book and the Household in a charge about guidance. Muslim 2408a separately emphasises the Book and responsibility toward the family. Mālik 46:3 transmits the Sunnah wording without listing the intervening chain there. Taking the Household as teachers of the Sunnah explains why the two duties can coexist.",
+    "outcome": "same",
+    "refs": [
+      "almizan-4-59",
+      "malik-46-3",
+      "ayyashi-59"
+    ],
+    "revision": "bc587da041ce06472b7d8495a34318612fb525fd2387ee631ef82f1e0e234a2b"
+  },
+  {
+    "id": "twelve-successors",
+    "base": "05f15fa3e5349de8f43d21c2f373b2510ac5095914ccd3e6eef32a31dfc91661",
+    "area": "The Imams and the future",
+    "section": "The Twelve Imams",
+    "reason": "Muslim 1821a identifies a number and Qurayshī affiliation. The names in al-Kāfī supply a much more specific claim. Establishing that the two lists refer to the same office requires showing what counts as exercising that office without political power.",
+    "outcome": "same",
+    "refs": [
+      "almizan-5-12",
+      "ayyashi-59"
+    ],
+    "revision": "b9f261052362b633e1d7f09df38c018c47a514e3e8233fd53a1754ff2f0ea7e4"
+  },
+  {
+    "id": "wilayah",
+    "base": "33ea91a1f34db9fa66ebafd462cb8f1684548ee607f0547632e2666fdb1d5843",
+    "area": "Leadership",
+    "section": "Allegiance and authority",
+    "reason": "Al-Qummī’s account identifies Imam ʿAlī (peace be upon him) through the petitioner. This explains the unusual circumstance better than a bare list of virtues. A named occasion and wider application can coexist. The old alternatives conflate identifying an exemplar with proving the exclusive scope of an office.",
+    "outcome": "open",
+    "refs": [
+      "majma-5-55",
+      "qummi-55"
+    ],
+    "revision": "fd4ff65712b74b442d7a268323d4579117beb9d339b0dcefe891c45bb2b6ab5b"
+  },
+  {
+    "id": "prophetic-choice",
+    "base": "f8f538d18a98b75c6bc67abfa4382e72ab75f313d0a3949baa33076afd07e906",
+    "area": "Leadership",
+    "section": "The family summons",
+    "reason": "Tirmidhī 3712 describes a relationship that continues after the Prophet (peace and blessings be upon him and his family). Al-ʿAyyāshī applies 4:59 to named Imams. Read together, they give prior designation a basis distinct from later political success. Bukhārī 7218 records a participant’s contrary understanding. His account alone cannot turn an actual choice into permission to choose. The exact office at the first vacancy remains contested.",
+    "outcome": "open",
+    "refs": [
+      "almizan-4-59",
+      "ayyashi-59",
+      "qummi-55",
+      "burhan-124"
+    ],
+    "revision": "1652ba01e8632a4ebf1814e3b208a5c132045810e6c1598e8fedd1c770b798ac"
+  },
+  {
+    "id": "prayer-leadership",
+    "base": "359ad9ee7dc0f46f717ed0ceca1fe69a9b555f5ec7960d9f4ca61851677aa9cd",
+    "area": "Leadership",
+    "section": "The family summons",
+    "reason": "Muslim 418a describes a change in who follows whom during prayer. A person can lead the congregation and then yield to another leader within a single service. That makes trust a stronger inference than a permanent transfer of government.",
+    "outcome": "same",
+    "refs": [
+      "almizan-4-102"
+    ],
+    "revision": "e94b91a26acc3eb1d1755d5ba9dbbe8036af3c64393c55d852cf611327e354de"
+  },
+  {
+    "id": "last-document",
+    "base": "ab06f814e7efd11204d88987604497b8039a3a6b51fb40fb51b1f814e752045a",
+    "area": "Leadership",
+    "section": "The family summons",
+    "reason": "Read Bukhārī 4431 for the failed request and Muslim 2387 for the intention reported in another account. A list of successors transmitted in al-Kāfī is evidence for a separate claim. None gives the words of the unwritten document.",
+    "outcome": "same",
+    "refs": [
+      "almizan-2-282"
+    ],
+    "revision": "11ed537d555cacb73c66ac71706fa93f1d25172a7790298d188cb47f9b1de7c9"
+  },
+  {
+    "id": "obedience-scope",
+    "base": "f87dd8910d4adfa5ea61f48f0cea39886cd5dc159378a79b30ba78549aebf0e6",
+    "area": "Leadership",
+    "section": "Allegiance and authority",
+    "reason": "Al-Mīzān asks how an unrestricted command could bind a believer to follow error. Al-ʿAyyāshī supplies names through a report. This is a coherent route to the Twelver position and also shows exactly what the verse alone leaves unstated.",
+    "outcome": "same",
+    "refs": [
+      "almizan-4-59",
+      "ayyashi-59"
+    ],
+    "revision": "db9c45c36b0eb15a7989a0c4777ba6a5b5aa517a6d3903914386be84ab6657f1"
+  },
+  {
+    "id": "mawla-meaning",
+    "base": "869da795220ca4e3d4a4b1e511d3c47115919a67c65dad8733169e350fb58370",
+    "area": "Leadership",
+    "section": "Ghadir and allegiance",
+    "reason": "Compare the short formula in Tirmidhī 3713 with the time marker in 3712. The added phrase strengthens continuity. Al-Amālī then supplies an interpretation of office. Keeping those three steps visible avoids putting the last step into every version.",
+    "outcome": "same",
+    "refs": [
+      "majma-5-67",
+      "qummi-55"
+    ],
+    "revision": "9624932807f7f4fe510f8121f5f4a7b760dd89ab455fd5b2b62d0142e8f868b5"
+  },
+  {
+    "id": "two-trusts-words",
+    "base": "a7f16cc313f6e03e7d3c3f97a66e6e895fd1213a4da713dc5e15679707b25b16",
+    "area": "Ahlul Bayt",
+    "section": "The two trusts",
+    "reason": "Muslim 2408a, Tirmidhī 3788 and the report reaching Mālik give different instructions. Tirmidhī directly supports turning to the family for guidance. Mālik’s entry does not list a complete chain there. The practical question is who faithfully teaches prophetic practice, even when its authority is shared ground.",
+    "outcome": "same",
+    "refs": [
+      "almizan-3-103",
+      "malik-46-3"
+    ],
+    "revision": "50637c1b212c784417d80e30f8062a6a6dfc69f13fda3680b5f377344a646e57"
+  },
+  {
+    "id": "household-heirs",
+    "base": "f6004c66d07abf0f57e87aa5c18e1e5f22bad45ca41e86bf184bd844d940c7b8",
+    "area": "Ahlul Bayt",
+    "section": "The cloak and the Household",
+    "reason": "The answer about alms in Muslim 2408a serves a legal question. The gathering in Muslim 2424 is an act of recognition. Substituting one membership list for the other would erase the reason each list was given.",
+    "outcome": "same",
+    "refs": [
+      "majma-33-6"
+    ],
+    "revision": "6d300afa2bf8d35648cd808f20af505fffd50def997551498715f3ea1d868b6a"
+  },
+  {
+    "id": "aaron-exception",
+    "base": "c644bf9bd8ac156c588d44a48f829421a736beff1e9c1a6b09673c6875c86e7c",
+    "area": "Leadership",
+    "section": "Aaron and deputyship",
+    "reason": "Explicitly excluding prophecy is meaningful evidence that a serious comparison was intended. Still, Aaron was a biological brother. The analogy must select some properties, and a claim about permanent rule must identify why duration belongs among them.",
+    "outcome": "same",
+    "refs": [
+      "almizan-7-142"
+    ],
+    "revision": "eb49e7af60a0f19da073675c96fa123eefcb6232f2049c831a3ffdc0830c0814"
+  },
+  {
+    "id": "delegation-rank",
+    "base": "6b6dbfa502518a19064349542404ae04b4ba84efe728b88bd43fe205d9c4dade",
+    "area": "Ahlul Bayt",
+    "section": "Mubahilah",
+    "reason": "Being summoned in Muslim 2404d establishes participation. ʿUyūn explains why being named under “ourselves” matters for rank. The representative’s distinction can be affirmed without transferring every function of the one represented.",
+    "outcome": "same",
+    "refs": [
+      "majma-3-61"
+    ],
+    "revision": "3e38f1a2f38197f6716cab8fca7b8b62de5fbfd4087e67cacbdd658b1c45febf"
+  },
+  {
+    "id": "pledge-kinship",
+    "base": "0520c23a0ebfca503813aaa07697f67448658cd9f82072641e1a2a9b3ef24fed",
+    "area": "Leadership",
+    "section": "Consultation and allegiance",
+    "reason": "Sermon 67 challenges the consistency of the kinship argument. If proximity carries weight against another tribe, the closer family deserves an answer. That objection can succeed before a separate case for divine designation has been established.",
+    "outcome": "same",
+    "refs": [
+      "almizan-42-38"
+    ],
+    "revision": "8f1014ec3e00a8fa9090ea0bb1014f0655be8f39202c7ea7e921ed2c39c6c341"
+  },
+  {
+    "id": "uhud-pardon",
+    "base": "00597fbb017f7120cf13860a5081b3f177f47c24077a097df97e01876c9e6e49",
+    "area": "Early history",
+    "section": "Conduct and accountability",
+    "reason": "The pardon in 3:155 takes the retreat as its object. Erasing the action would also erase what the passage forgives. The verse permits memory of a failure while limiting claims about its lasting consequences.",
+    "outcome": "same",
+    "refs": [
+      "almizan-3-155"
+    ],
+    "revision": "9429c581be701e1d91a8797a2df52609a0b7db3a73185fbb01d517aecd0e66c4"
+  },
+  {
+    "id": "hidden-hypocrisy",
+    "base": "be7733ed5f5aec401c8c5c008c27602709351911f0eb230dc995669628a3f833",
+    "area": "Early history",
+    "section": "Conduct and accountability",
+    "reason": "The warning in 9:101 prevents a blanket inference from outward companionship to inner fidelity. It also withholds individual names. A charge against one named person needs evidence specific to that person.",
+    "outcome": "same",
+    "refs": [
+      "almizan-9-101"
+    ],
+    "revision": "b8fe4fd7196b34d5a57d609e5c6ea45750a3fd4501cabce986df1f0bff352bf3"
+  },
+  {
+    "id": "civil-conflict",
+    "base": "f95e765d4db43ace6cbcffa2c7fe5b3db80d3f8a1d641a551c1ea41cd90590fc",
+    "area": "Early history",
+    "section": "Conduct and accountability",
+    "reason": "Quran 49:9 orders resistance to aggression while continuing to address the parties as believers. Bukhārī 2704 places Imam al-Ḥasan (peace be upon him) in the work of reconciliation. Making peace need not imply equal responsibility.",
+    "outcome": "same",
+    "refs": [
+      "almizan-49-9"
+    ],
+    "revision": "ac8de2616099cdd93b2d88b3cf5d9920930b38c356d179bd0c2d83407c4dad37"
+  },
+  {
+    "id": "later-believers",
+    "base": "a2ea9a98ca8497dcce0bd268f5e8108cc1bbf739597b920132c5aca516193f33",
+    "area": "Early history",
+    "section": "Conduct and accountability",
+    "reason": "Prayer for predecessors in 59:10 disciplines the motive for investigating them. It cannot determine which of two conflicting reports about an action is better supported. Goodwill and accountability answer different questions.",
+    "outcome": "same",
+    "refs": [
+      "almizan-59-10"
+    ],
+    "revision": "797a8d8cff1a04fb9c04b73c53263ea9cffe03b49063e1b3cc0b7acf2a81e0dc"
+  },
+  {
+    "id": "hatib-letter",
+    "base": "1ff8077ce0d37ea1fea782700504e173805ea5d88e9f2cc4ecea24aa4e874ae5",
+    "area": "Early history",
+    "section": "Conduct and accountability",
+    "reason": "Bukhārī 4890 preserves an explanation of the letter alongside the discovery of the act. A method that values a participant’s explanation here should hear similarly inconvenient explanations from members of the Household.",
+    "outcome": "same",
+    "refs": [
+      "almizan-60-1"
+    ],
+    "revision": "b417b3fa2830ae1f4f8f6fd6f7974e2d1bac2249543dd13c044da6a28ad3bca3"
+  },
+  {
+    "id": "slander-burden",
+    "base": "f8445f9cabf2d92cc3ed2e047f83750f97cd76747522baf1973e404774dd65ab",
+    "area": "Early history",
+    "section": "Conduct and accountability",
+    "reason": "The allocation of responsibility in 24:11 distinguishes the initiator’s burden from that of other participants. Recovering who repeated which allegation matters even after the allegation itself has been rejected.",
+    "outcome": "same",
+    "refs": [
+      "almizan-24-11"
+    ],
+    "revision": "75a14f77b7e916c9488c8aadefd585c960f609a36e019417753487de8f1cf68e"
+  },
+  {
+    "id": "basra-authority",
+    "base": "401d1df9a098572a724bfd9334b5636185d5fb5999eab4e0b419aa859ca1f1fa",
+    "area": "Early history",
+    "section": "Conflict and reconciliation",
+    "reason": "Bukhārī 7100 preserves recognition of the maternal title together with a challenge about whom to obey. That is a concrete counterexample to treating reverence for a person as an obligation to follow every political decision.",
+    "outcome": "same",
+    "refs": [
+      "majma-33-6"
+    ],
+    "revision": "baf3d886f4ce08cea1125fc0374d339b821ab0fcf5f1bd7924983ab82b333479"
+  },
+  {
+    "id": "siffin-responsibility",
+    "base": "fbb80794a94493aa7645bd851e7ba7b959ea48b7e18f18b6727d42d598ceb94b",
+    "area": "Early history",
+    "section": "Conflict and reconciliation",
+    "reason": "The report about ʿAmmār in Muslim 2916a matters for identifying the force responsible. Letter 58 gives the conflict a further political setting. Neither reconstructs what each soldier knew or intended when he joined.",
+    "outcome": "same",
+    "refs": [
+      "almizan-49-9"
+    ],
+    "revision": "46373833956220be80eaab52a87d2367aa382ce685ba028da909b36d594f6e3f"
+  },
+  {
+    "id": "delayed-pledge",
+    "base": "33dba3b3fda63b3a300c17ade0c754694382e9bf02100ed5094af0379d8a44aa",
+    "area": "Leadership",
+    "section": "Consultation and allegiance",
+    "reason": "Bukhārī 4240 records an earlier grievance and a later pledge. Letter 62 offers a reason to help preserve the community despite a dispute over leadership. Cooperation is therefore weak evidence of prior consent.",
+    "outcome": "same",
+    "refs": [
+      "almizan-42-38"
+    ],
+    "revision": "d6edc19eaf1fa0cd074aca23f9d1784feeb1d3daabc02e4eaa37f4b2ff75572a"
+  },
+  {
+    "id": "successor-precedents",
+    "base": "f6f035facd5b4ad8b9d1715f8ff982bcd6ccffd05c17a9f759abdc5ee00951e6",
+    "area": "Leadership",
+    "section": "Consultation and allegiance",
+    "reason": "Bukhārī 7218 records a comparison of precedents. It establishes how ʿUmar presented his options. A participant’s understanding of what happened cannot alone decide whether a prophetic designation had already bound the community.",
+    "outcome": "same",
+    "refs": [
+      "almizan-42-38"
+    ],
+    "revision": "701c99274bb7d07483d26aa145b5905e8d63fa325c9a21e37e03284be88a891a"
+  },
+  {
+    "id": "wudu-feet",
+    "base": "2bbe9c6164558eb7056dbc147a80ee1a945cd24870a6ddde74af859d535f5c3e",
+    "area": "Law and practice",
+    "section": "Purification and worship",
+    "reason": "Al-Tibyān’s grammatical argument is matched by a sequence in al-Faqīh and a physical demonstration in Tahdhīb. Al-Istibṣār and Wasāʾil arrange related material under legal headings. Their agreement is meaningful evidence of reception. Repetition by compilers cannot turn one route into several eyewitnesses.",
+    "outcome": "same",
+    "refs": [
+      "tebyan-5-6",
+      "faqih-wudu",
+      "tahdhib-28",
+      "istibsar-37",
+      "wasail-25"
+    ],
+    "revision": "562f0e40ecb89b48e8b2c0964064a8b13d8467df6619da0cb03ba5d7cee331fd"
+  },
+  {
+    "id": "dry-ablution",
+    "base": "99d5b4af2b3c7f1c3c20d66641bd83a8593880f332a2ed298b92b39c936d7a7e",
+    "area": "Law and practice",
+    "section": "Purification and worship",
+    "reason": "Al-Faqīh preserves a question about why only part is wiped. Compare the limited bodily actions in Bukhārī 338 and al-Kāfī 3:1:40:1. Agreement against covering the whole body is stronger than agreement on every boundary of the hands.",
+    "outcome": "same",
+    "refs": [
+      "tebyan-4-43",
+      "faqih-dry"
+    ],
+    "revision": "26eddaaffb116cdad0d341bea4533d16bd35a984869057b10aa09ee9dd7aa6e6"
+  },
+  {
+    "id": "combined-prayers",
+    "base": "ed113a579cecc23c5cd6dec1e472ae8fee790741a8b64e10576977920afe48ef",
+    "area": "Law and practice",
+    "section": "Purification and worship",
+    "reason": "Muslim 705d removes fear and rain as necessary explanations in the case described. Al-Kāfī also preserves the paired practice. A shared example establishes possibility while leaving frequency and preferred circumstances for a separate inquiry.",
+    "outcome": "same",
+    "refs": [
+      "tebyan-17-78"
+    ],
+    "revision": "3ff15a367244ef69026dc0f6db28924dd101cbd9ac7c87918ac316ce499d8ccb"
+  },
+  {
+    "id": "temporary-marriage",
+    "base": "1a65fad20089416ef40de7510ec276f09a48d02d34e9a416f1df696b630366d8",
+    "area": "Law and practice",
+    "section": "Family and property",
+    "reason": "A reading of 4:24 allowing a specified term and a report of subsequent prohibition can both exist. The historical claim of repeal turns on dating and transmission. Reading it back into the words of this verse would skip that test.",
+    "outcome": "same",
+    "refs": [
+      "tebyan-4-24"
+    ],
+    "revision": "695c60a04e27090a2d2f1f58121a07789a106075c0d4c2f919f22dd4959c2eac"
+  },
+  {
+    "id": "fasting-dawn",
+    "base": "af210c95c80f90f276e9fbcf62d77a6ecc5e8fa59cea6f5d21cf8cf72b6e6b43",
+    "area": "Law and practice",
+    "section": "Purification and worship",
+    "reason": "The explanation in Bukhārī 1916 resolves a practical misunderstanding by identifying the two colours with conditions in the sky. A physical cord would vary with the lighting in a room, while dawn supplies a shared reference.",
+    "outcome": "same",
+    "refs": [
+      "tebyan-2-187"
+    ],
+    "revision": "de284c380aa7e805ef5eee126f4889788f20091be3ea938dec346252fb5bbd07"
+  },
+  {
+    "id": "travel-prayer",
+    "base": "a37283ec4ddc2a00ba2d34aed1e2854114543ffa511766ee03f6e57d088e70c2",
+    "area": "Law and practice",
+    "section": "Purification and worship",
+    "reason": "In al-Faqīh the travellers ask how permissive language can ground a binding practice. Muslim 686a also addresses the absence of danger. Their overlap concerns the possibility of shortening in safety. The force of the obligation remains a separate question.",
+    "outcome": "same",
+    "refs": [
+      "tebyan-4-101",
+      "faqih-travel"
+    ],
+    "revision": "55197b2d1dfe61f6b508067db8d743575daf0e96fbd717cd6ee9c66202a07587"
+  },
+  {
+    "id": "khums-gains",
+    "base": "53cff836584d8fded7a79d8e4cefe12b48554e35dccd176d5510c353859971ba",
+    "area": "Law and practice",
+    "section": "Family and property",
+    "reason": "Al-Kāfī 1:4:130:12 raises cases of income beyond the battlefield. This gives the broad reading an actual application to explain. The original setting still matters when distinguishing a general principle from the later details of collection.",
+    "outcome": "same",
+    "refs": [
+      "tebyan-8-41"
+    ],
+    "revision": "10fe9a6627a40409c795633637ff224a2926769e435020c2f4cd4de7aba7c6b3"
+  },
+  {
+    "id": "food-scripture",
+    "base": "face6959aa6f541b15aa98675413e2c7b44d8eb8c1134d22195fae5d6bfd6dc0",
+    "area": "Law and practice",
+    "section": "Family and property",
+    "reason": "The grain interpretation in al-Kāfī gives practical content to the Twelver reading. It is additional transmitted evidence. A reader cannot infer that lexical restriction from the word for food in 5:5 alone.",
+    "outcome": "same",
+    "refs": [
+      "tebyan-5-5"
+    ],
+    "revision": "cb752bf1e49a6b387ef143a52a1565671246c3a02e6d8aa59b78a4f71b0f3962"
+  },
+  {
+    "id": "divorce-home",
+    "base": "da6526d41d13ee8016494a9111125714242a02675635ae414abdd144b7afaf4f",
+    "area": "Law and practice",
+    "section": "Family and property",
+    "reason": "A period of residence after the declaration has a purpose if reconciliation remains possible. Reading the declaration as an immediate loss of home would make the instruction governing that period difficult to explain.",
+    "outcome": "same",
+    "refs": [
+      "tebyan-65-1"
+    ],
+    "revision": "d3c4ac95c8335be0863d482e1fa7a64ce30d13dfe4641c103c3c0193f00616d3"
+  },
+  {
+    "id": "oath-expiation",
+    "base": "4cd7c170aa68abf8b025050055911f65ca4c6d75fd3b3e83daed9b682c2d68b1",
+    "area": "Law and practice",
+    "section": "Family and property",
+    "reason": "The inability condition changes which remedies are available. An interpretation treating all remedies as freely interchangeable leaves the condition without a function. Particular cases still require an assessment of means.",
+    "outcome": "same",
+    "refs": [
+      "tebyan-5-89"
+    ],
+    "revision": "c7596889af3e246cbb9ca241d64362458143edc279f47f44dfa1378ba1a30a4b"
+  },
+  {
+    "id": "kufa-letters",
+    "base": "f9617b481dd2eb774d86d0579e7ea621fd1c9befaa8af78ab06112bf46e04e97",
+    "area": "Karbala",
+    "section": "Journey to Karbala",
+    "reason": "Compare al-Ṭabarī’s account of the letters with al-Irshād’s account of the response. A letter can speak for others, carry multiple names or repeat an earlier appeal. Counting documents cannot supply an exact number of committed supporters.",
+    "outcome": "same",
+    "refs": [
+      "almizan-49-6"
+    ],
+    "revision": "1cd8281d59efa668a017980c07401bd0d877bb0d8c9a671e2a365a9f981cf4c9"
+  },
+  {
+    "id": "hurr-prayer",
+    "base": "57379028d8f69bea17f604b6d006dfd6c7124bae58dbc6f5a5b12a6091286dfb",
+    "area": "Karbala",
+    "section": "Journey to Karbala",
+    "reason": "The accounts place prayer and the continued execution of orders side by side. Recognising Imam al-Ḥusayn (peace be upon him) as prayer leader did not by itself transfer the command of the force. Apply that distinction consistently to the final illness reports.",
+    "outcome": "same",
+    "refs": [
+      "almizan-4-102"
+    ],
+    "revision": "ce3b902002e7498879ddb320e332e1a57d75f3c7079287fad1f8a50a17d80284"
+  },
+  {
+    "id": "route-blocked",
+    "base": "5214cb5cb2a8a79bab5a231f8d2b80ad2e1baf97660738a3869b5264b4991540",
+    "area": "Karbala",
+    "section": "Journey to Karbala",
+    "reason": "The ability to discuss another route leaves open whether the caravan could take its chosen road. The orders and response recorded on both sides support a constraint on movement without requiring complete physical confinement.",
+    "outcome": "same",
+    "refs": [
+      "almizan-4-97"
+    ],
+    "revision": "a3b2c9a11ee02112c47cab0cbaa989d29a045b9a481760d9a4a8e70dfbf78101"
+  },
+  {
+    "id": "yazid-pledge",
+    "base": "e42d840c8930d51162fa7dffc50b288ec9df26c8570002e5b34add154772507d",
+    "area": "Karbala",
+    "section": "Journey to Karbala",
+    "reason": "A demand for allegiance before a decision reserves the power to decide afterwards. Treating that demand as a guarantee of safety would add a commitment the cited communications do not establish.",
+    "outcome": "same",
+    "refs": [
+      "almizan-48-10"
+    ],
+    "revision": "b61892eb5ca3cede0ea340fbb60f58f66bff195e8ba69c0a98b3fdb16661b97b"
+  },
+  {
+    "id": "water-order",
+    "base": "a427c99de8d427149cc300b8e839c121a75236f59c1caef6c4bf914d3ce5acd9",
+    "area": "Karbala",
+    "section": "Ashura and its aftermath",
+    "reason": "An order and a force assigned to enforce it are evidence of agency. The shared injunction of 5:8 makes the treatment of an adversary a test of justice. The reports about love of Imam al-Ḥusayn (peace be upon him) deepen that moral question. The historical accounts establish the restriction itself.",
+    "outcome": "same",
+    "refs": [
+      "almizan-5-8",
+      "tirmidhi-3775",
+      "kamil-11",
+      "bihar-261"
+    ],
+    "revision": "2ad2f44efb9d44bb2bb30ab8459349115548afd6481fed392bf3de8f76179f52"
+  },
+  {
+    "id": "negotiation-terms",
+    "base": "af27a1529d5765cf2487fdfeacdf81c904afe4b3b6486b712b8033d1c33d0638",
+    "area": "Karbala",
+    "section": "Journey to Karbala",
+    "reason": "A proposal attributed to a private conversation must be weighed against the access of the person reporting it. Preserve the express denial alongside the proposed terms. Agreement that negotiations occurred cannot authenticate their wording.",
+    "outcome": "same",
+    "refs": [
+      "almizan-49-6"
+    ],
+    "revision": "eb283d0125e6f14e8776bcb0bebd67306c4c69e54bc4d18bcd247f97dba63e00"
+  },
+  {
+    "id": "ashura-eve",
+    "base": "76845deba905a87052d7d618536b9b5a9aab631093b81630df905824ba7c1938",
+    "area": "Karbala",
+    "section": "Ashura and its aftermath",
+    "reason": "The request for a night of worship and the remaining threat for the morning fit together. Prayer under pressure is an action from which a reader can take guidance without converting the request for time into consent to the demand.",
+    "outcome": "same",
+    "refs": [
+      "almizan-73-20"
+    ],
+    "revision": "9d14455f27cc806a94ea620f25f6eb026e8a9aac13242358701bf6e8d7c47806"
+  },
+  {
+    "id": "companions-choice",
+    "base": "b4cb1402096340b00905d3e5a275987fae554f7da6cf7dd592c7f7f4a65f0702",
+    "area": "Karbala",
+    "section": "Ashura and its aftermath",
+    "reason": "A leader can release companions from a personal obligation even when the surrounding danger remains. Their reported answers then matter as decisions of conscience. Practical escape and moral permission are separate issues.",
+    "outcome": "same",
+    "refs": [
+      "almizan-33-23"
+    ],
+    "revision": "2570131b18ceb3fb36cfbd9da74ffedb38afe3e16ba92cbd798462653c2768f3"
+  },
+  {
+    "id": "hurr-return",
+    "base": "da78903abf16f448ea49844632dc2cde064bff9c506c82d71cc8bf786fb09a2d",
+    "area": "Karbala",
+    "section": "Ashura and its aftermath",
+    "reason": "The account of al-Ḥurr’s return gains its moral force from the earlier obstruction. Removing that responsibility would weaken the example of repentance. Read the possibility of return in 39:53 alongside the concrete change of action.",
+    "outcome": "same",
+    "refs": [
+      "almizan-39-53"
+    ],
+    "revision": "ff5425888c696710daecad18c1338d083dc21aa5bd72381b74438b84848e4a85"
+  },
+  {
+    "id": "kufa-court",
+    "base": "9bab7a5e377936356a7fbcc205d14decf572b4996e2ba09fdcec964aeafbb540",
+    "area": "Karbala",
+    "section": "Ashura and its aftermath",
+    "reason": "Bukhārī 3748 and al-Irshād preserve different details of the court response. The shared Yaʿlā report about love for Imam al-Ḥusayn (peace be upon him) helps explain the moral injury. It cannot identify the speaker of a disputed sentence in Kufa.",
+    "outcome": "same",
+    "refs": [
+      "majma-33-33",
+      "tirmidhi-3775",
+      "kamil-11",
+      "bihar-261"
+    ],
+    "revision": "24d40a1e1e76dee6a2d3d2b1e3325b15fc31822832805a73125e3496a6d48ce2"
+  },
+  {
+    "id": "earth-inheritance",
+    "base": "29158892fd0aa67777744ca342730169f7210ff32a8ec12335c732e0146c5da9",
+    "area": "The Imams and the future",
+    "section": "The promised future",
+    "reason": "The description in 21:105 can include a community under the Mahdi without being exhausted by that application. To limit the promise to one generation requires an identifying condition absent from the description itself.",
+    "outcome": "same",
+    "refs": [
+      "almizan-21-105"
+    ],
+    "revision": "eb64eabf3b93b659cf8069a4278a24d3ae7d79dc69da6ac0f4d28c50f62d14d1"
+  },
+  {
+    "id": "religion-promise",
+    "base": "788811bc2b7ff931cd320c47d574743e989f11967ac7cf99f193405a3abb7127",
+    "area": "The Imams and the future",
+    "section": "The promised future",
+    "reason": "An outcome can be promised without its final human agent being named. The Twelver application becomes a question about the authority of an interpretation. A name supplied by a report should remain visibly attached to that report.",
+    "outcome": "same",
+    "refs": [
+      "almizan-9-33"
+    ],
+    "revision": "bfe677f2d478f7c786be68279651d4ec08576811eb37894e3640ed04cab31128"
+  },
+  {
+    "id": "selective-return",
+    "base": "34d47435223ef629d650fe0cd9a27ed8dccabecfc0ae2701b707215fae6081ff",
+    "area": "The Imams and the future",
+    "section": "Return and resurrection",
+    "reason": "Al-Mīzān gives the return reading a concrete argument by contrasting a group in 27:83 with the universal gathering in 18:47. A selection within a larger event remains possible. A distinct return is a supported interpretation, while the claim that grammar alone requires it goes further.",
+    "outcome": "same",
+    "refs": [
+      "almizan-27-83"
+    ],
+    "revision": "6be90d593b9920df1f9841985b5150ae203008cb8022c5064e1d08b09c13d68c"
+  },
+  {
+    "id": "hour-knowledge",
+    "base": "e9cdb4856cbdb161c9fe38d0e82b6eabc002682782c81dbdc978a725c8381019",
+    "area": "The Imams and the future",
+    "section": "Return and resurrection",
+    "reason": "The person asking when the Hour will come receives a statement about who possesses that knowledge. Neither the question nor the answer supplies a starting point from which to compute a date.",
+    "outcome": "same",
+    "refs": [
+      "almizan-7-187"
+    ],
+    "revision": "b48d184fa8f7e09f87c5e96cfdb73f9dcca80c9db3221e3b7869d466681bcec0"
+  },
+  {
+    "id": "jesus-death",
+    "base": "730d7dabb9bc599f3d7ab5c78d8c2e951192aaa8f9b068add462091d55495b66",
+    "area": "The Imams and the future",
+    "section": "Return and resurrection",
+    "reason": "The antecedent in the surrounding account favours a reference to Jesus. Muslim 155a adds a reason to take a future event seriously. It cannot alone resolve the pronoun, which is why the alternative individual reading still matters.",
+    "outcome": "same",
+    "refs": [
+      "almizan-4-159"
+    ],
+    "revision": "0fe112277cdacd438b14ed77c448bec27c02124a69f1bcd5128b3a1971273f22"
+  },
+  {
+    "id": "jesus-sign",
+    "base": "2e04df1d6f019746240cc51cf1dc21c7b8a5ef29f29b341b7cd504796f7f6dd6",
+    "area": "The Imams and the future",
+    "section": "Return and resurrection",
+    "reason": "An extraordinary birth can function as a sign while a future appearance remains possible. Muslim 155a supplies independent narrative content for the latter. A reading confined to the past must explain why that evidence should be set aside.",
+    "outcome": "same",
+    "refs": [
+      "almizan-43-61"
+    ],
+    "revision": "37b66c468a543d5fab3c56220941e1c09e3621204bde3c1d7f6f3e22d5a3248a"
+  },
+  {
+    "id": "mahdi-lineage",
+    "base": "496ee553231d177fea79991ea9b9999305228a36a35d72173196e9d4913c7f0d",
+    "area": "The Imams and the future",
+    "section": "The Twelve Imams",
+    "reason": "The descent report in Abū Dāwūd narrows the family. A named line in al-Kāfī does a different job. An identification using both depends on the second report as well as the first, even where descent is common ground.",
+    "outcome": "same",
+    "refs": [
+      "majma-33-33"
+    ],
+    "revision": "646411ace5b0569fe1111ed51ad529dbf4a025dcfa528c10cc5f6c83911040b1"
+  },
+  {
+    "id": "mahdi-name",
+    "base": "091e947b4e418425f0a3a08f00a4cc32f8f37679092cd06e4809139cb71014e1",
+    "area": "The Imams and the future",
+    "section": "The Twelve Imams",
+    "reason": "Compare the naming clauses separately from the claims about justice and descent. A shorter version defeats a claim of uniform wording. It does not by itself prove deliberate alteration in the longer version.",
+    "outcome": "same",
+    "refs": [
+      "almizan-33-5"
+    ],
+    "revision": "74c795bef2d96ec8cd8f5e9534db18ec8f3255f198c6dbcd362c71cc00e3eade"
+  },
+  {
+    "id": "absence-birth",
+    "base": "8995ef691f9d85e477f975c6fd94763b35ca854d4db039413ec98c587260965c",
+    "area": "The Imams and the future",
+    "section": "The Twelve Imams",
+    "reason": "An expectation that an Imam will be absent can precede the birth of the person to whom it is later applied. A dated witness to a birth would contribute a different kind of evidence from a prediction of concealment.",
+    "outcome": "same",
+    "refs": [
+      "almizan-28-5"
+    ],
+    "revision": "a70a2edbd2958e223a518640027c7e9f4856c8525e7e1cb002426b8ef04d01bc"
+  },
+  {
+    "id": "reappearance-date",
+    "base": "1b5fea94dff722a290fe2329050dd057f748f4914a6ed0be0c9a917dfb8a477e",
+    "area": "The Imams and the future",
+    "section": "Return and resurrection",
+    "reason": "The warning about fixing times in al-Kāfī supplies a direct reason for caution. A numerical interval in a separate report cannot be carried into the present without evidence identifying its beginning and authorising its reuse.",
+    "outcome": "same",
+    "refs": [
+      "almizan-7-187"
+    ],
+    "revision": "18a498d44e3f7dbbcc99bfe73039a7fca62d0b0f897e867626b4a0a8a85c29e3"
+  }
+]

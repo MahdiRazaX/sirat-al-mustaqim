@@ -41,13 +41,14 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
       <h3>How to test it</h3><p>{study.edition.test}</p></>}
     <p>Verdict pending for this edition. You can still check the sources below.</p>
   </section>;
-  const {question,winner,loser,review,why,objection,test,records,finding,assessment} = decision;
+  const {question,winner,loser,review,why,objection,test,records,finding,assessment,open,reassessment,further} = decision;
   return <section id={study.id+"-matrix"} className="verdict" tabIndex={-1}>
     <h2>{question}</h2>
+    <p className="study-category">{reassessment.area} · {reassessment.section}</p>
     <EvidenceSwitch mode={mode} select={select}/>
     {mode!=="all" ? <>
       <div className="subset-result" aria-live="polite" data-outcome={view.outcome}>
-        <h3>{view.outcome==="open"?"Open on this evidence":view.outcome==="same"?"Verdict holds":"Verdict reverses"}</h3>
+        <h3>{view.outcome==="open"?"Open on this evidence":view.outcome==="same"?(open?"Argument A leads":"Verdict holds"):(open?"Argument B leads":"Verdict reverses")}</h3>
         <p>{view.reason}</p>
         <Scale state={view.outcome==="open" ? {label:"No clear winner",direction:"balanced"} :
           view.outcome==="same" ? {label:"The first argument leads",direction:"left"} :
@@ -75,14 +76,33 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
       <nav className="study-links"><Link href="/turath/history/#fadak">Compare the gift accounts →</Link><Link href="/quran/?ref=17:26">Quran 17:26</Link></nav>
       <p className="eyebrow">Second question · Inheritance</p>
     </section>}
-    <p className="decision-type">{review ? "Cumulative verdict · 26 December 2026" : decision.expansion ? decision.expansion.group : "Verdict on interpretation"} · AI analysis</p>
-    {!review && <Scale state={{label:"Left pan · stronger argument. The angle does not measure certainty.",direction:"left"}}/>}
+    <section className="reassessment" aria-label="Reassessment">
+      <p className="eyebrow">Twelver Shia perspective · AI review · 27 December 2026</p>
+      <h3>{open?"Open on the combined evidence":"Why the finding holds"}</h3>
+      <p>{reassessment.reason}</p>
+      <nav className="study-links" aria-label="Trace the argument">
+        <Link href={"/quran/?ref="+study.surah+":"+study.ayah}>Quran {study.surah}:{study.ayah}</Link>
+        <a href={further[0].url}>{further[0].work}</a>
+        <Link href={"/turath/#"+study.id+"-sources"}>Source records</Link>
+        {["thaqalayn","two-trusts-words","prophetic-choice"].includes(study.id) && <Link href="/turath/readings/#trusts">The two trusts</Link>}
+        {reassessment.area==="Karbala" && <Link href="/turath/readings/#husayn">The Prophet and al-Ḥusayn</Link>}
+        {["wudu-feet","dry-ablution"].includes(study.id) && <Link href="/turath/readings/#practice">Ablution in practice</Link>}
+        <Link href="/turath/readings/#books">Explore the books</Link>
+      </nav>
+      <details><summary>New reading and references ({further.length})</summary>
+        {further.map(r=><p key={r.id}><a href={r.url}>{r.work} · {r.locator}</a><br/>{r.note}</p>)}
+        <p className="credit">Original analysis and bibliographic links · AI self-review. A commentary link may cover several verses. References to later compilers do not count as additional eyewitnesses.</p>
+        <code>{reassessment.revision}</code>
+      </details>
+    </section>
+    <Scale state={open?{label:"Neither argument resolves the whole question.",direction:"balanced"}:{label:"Lower pan · the better supported reading. The tilt does not measure certainty.",direction:"left"}}/>
+
     {parent && <p className="credit">Read <Link href={"/quran/?ref="+parent.verse}>{parent.verse}</Link> alongside this verse. The other records give context for <Link href={"/mizan/"+parent.id+"/"}>{parent.name}</Link>. They may not discuss {study.surah}:{study.ayah} directly.</p>}
-    <dl className="outcome">
-      <div><dt>Winner</dt><dd>{winner}</dd></div>
-      <div><dt>Loser</dt><dd>{loser}</dd></div>
+    <dl className={open?"outcome open":"outcome"}>
+      <div><dt>{open?"Argument A":"Winner"}</dt><dd>{winner}</dd></div>
+      <div><dt>{open?"Argument B":"Loser"}</dt><dd>{loser}</dd></div>
     </dl>
-    {decision.expansion && <div className="decision-text"><h3>Why this argument wins</h3><p>{why}</p></div>}
+    {decision.expansion && !open && <div className="decision-text"><h3>Evidence for this reading</h3><p>{why}</p></div>}
     <details className="evidence-review" id={study.id+"-criteria"} tabIndex={-1}>
       <summary><strong>{assessment.confidence} confidence</strong><span>Weigh the five criteria</span></summary>
       <dl>
@@ -97,11 +117,8 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
       <Link href="/methodology/#confidence">How to read confidence</Link>
     </details>
     {review ? <>
-      <p className="position-note">{review.alignment}</p>
-      <div className="decision-intro">
-        <p>{finding}</p>
-        <Scale state={{label:"Lower pan · winning argument",direction:"left"}}/>
-      </div>
+      {!open && <><p className="position-note">{review.alignment}</p>
+      <div className="decision-intro"><p>{finding}</p></div></>}
       <section className="comparison-panel" aria-label="Three tests for both arguments">
         <h3>1. What each source says</h3>
         <div className="two-readings">
@@ -109,8 +126,8 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
           <section><h4>Twelver Shia evidence</h4><p>{review.shia}</p></section>
         </div>
         <div className="decision-text">
-          <h3>2. What the evidence shows together</h3><p>{why}</p>
-          <h3>3. Does the same reasoning work both ways?</h3><p>{review.consistency}</p>
+          <h3>2. What the evidence shows together</h3><p>{open?reassessment.reason:why}</p>
+          <h3>3. Does the same reasoning work both ways?</h3><p>{open?test:review.consistency}</p>
         </div>
         <nav className="comparison-links" aria-label="Follow the evidence">
           {review.links.map(id=>{
@@ -124,8 +141,12 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
     <div className="decision-text">
       {!review && !decision.expansion && <><h3>Why this argument wins</h3><p>{why}</p></>}
       <h3>Strongest objection</h3><p>{objection}</p>
-      <h3>What could change the verdict</h3><p>{test}</p>
+      {!(open&&review)&&<><h3>What could change the verdict</h3><p>{test}</p></>}
     </div>
+    {open && <details className="earlier-finding"><summary>Previous assessment · superseded</summary>
+      <p className="position-note">{review?.alignment??winner}</p><p>{why}</p>{review&&<p>{review.consistency}</p>}
+      <p>The new assessment leaves this comparison open. The two arguments retain their original order.</p>
+    </details>}
     <h3>Check the evidence</h3>
     {review && <p className="credit">The source labels identify where each account appears. Both traditions can support the same argument.</p>}
     <ul className="proof-list">

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { readEdition, readStudies, type Heritage, type VerseStudy } from "../lib/verse-study";
 import crossReadings from "../lib/cross-readings.json";
+import {studySources} from "../lib/reassessment";
 import { originals } from "../lib/debates";
 import comparisonSources from "../lib/comparison-sources.json";
 import { topics } from "../lib/topics";
@@ -104,6 +105,9 @@ export const relationships: Record<string,string> = {
 const checked = "2026-12-25";
 export function enrich(study: VerseStudy) {
   if (!study.edition || study.guide) return;
+  for(const ref of studySources(study.id,study.edition.digest)){
+    if(!study.references.some(r=>r.id===ref.id))study.references.push(ref);
+  }
   for (const [topic,id,work,locator,url] of supplements) {
     if (topic!==study.id || study.references.some(r=>r.id===id||r.url===url)) continue;
     const shia=url.startsWith("https://thaqalayn.com/");

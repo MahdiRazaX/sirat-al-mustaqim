@@ -8,6 +8,7 @@ import assessments from "../../apps/web/lib/assessments.json";
 import reviews from "../../apps/web/lib/comparisons.json";
 import { validUpdates } from "../../apps/web/lib/research-updates";
 
+import {reassessments} from "../../apps/web/lib/reassessment";
 const changes = validUpdates(updates,catalogue);
 const editions = catalogue.map(row=>{
   const u = changes.find(item=>item.id===row.id);
@@ -77,7 +78,7 @@ test("phone filters open a scoped finding and connect both traditions to people 
   await page.goto("/mizan/");
   await expect(page.locator(".verdict-confidence")).toHaveCount(100);
   await page.getByLabel("Verdict confidence").selectOption("Limited");
-  await expect(page.locator(".verdict-confidence")).toHaveCount([...assessments,...additionalAssessments].filter(a=>a.confidence==="Limited").length);
+  await expect(page.locator(".verdict-confidence")).toHaveCount([...assessments,...additionalAssessments].filter(a=>a.confidence==="Limited"||reassessments.get(a.id)?.outcome==="open").length);
   await page.locator('a[href="/mizan/fadak/#fadak-criteria"]').tap();
   await expect(page.locator(".evidence-review dd").first()).toBeVisible();
   await expect(page.locator(".prior-title")).toContainText("Unresolved");
@@ -146,10 +147,38 @@ test("five study areas and every succession evidence view work by touch",async({
   const a=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
   expect(a.violations).toEqual([]);
   await page.getByRole("button",{name:"Return to all evidence"}).tap();
-  await expect(page.locator(".outcome dt").first()).toHaveText("Winner");
+  await expect(page.locator(".outcome dt").first()).toHaveText("Argument A");
   await expect(page.locator(".scope-buttons button").first()).toBeFocused();
   await page.goto("/mizan/negotiation-terms/");
   await expect(page.locator(".two-readings h4")).toHaveCount(2);
   await expect(page.locator('a[href="/turath/history/#karbala"]')).toBeVisible();
   await fits();
+});
+
+test("phone users can narrow by subject, follow Husayn, and search the book index in both scripts",async({page})=>{
+  await page.setViewportSize({width:360,height:800});
+  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+  await page.goto("/mizan/");
+  await page.getByRole("button",{name:/^Karbala /}).tap();
+  await expect(page.locator(".study-directory li")).toHaveCount(10);
+  await page.getByRole("button",{name:"Ashura and its aftermath"}).tap();
+  await expect(page.locator(".study-directory li")).toHaveCount(5);
+  await expect(page.locator(".outcome-preview").first()).toBeHidden();
+  await page.getByRole("button",{name:"Show argument summaries"}).tap();
+  await expect(page.locator(".outcome-preview").first()).toBeVisible();
+  await page.locator('.study-directory h3 a[href="/mizan/water-order/"]').tap();
+  await page.locator('.reassessment a[href="/turath/readings/#husayn"]').tap();
+  await expect(page.locator('#husayn a[href="https://sunnah.com/tirmidhi:3775"]')).toBeVisible();
+  await expect(page.locator('#husayn a[href="https://thaqalayn.com/hadith/24/2/14/11"]')).toBeVisible();
+  const input=page.getByLabel("Book, topic or verse");
+  await expect(page.locator("#books details")).toHaveCount(15);
+  await input.fill("الميزان ٢:٢٥٥");
+  await expect(page.locator("#books details")).toHaveCount(1);
+  await expect(page.locator("#books article h3")).toHaveText(/2:255/);
+  await input.fill("Tirmidhi 3775");
+  await expect(page.locator("#books article")).toHaveCount(2);
+  await expect(page.locator('#books article:has(a[href="https://sunnah.com/tirmidhi:3775"]) a[href="/mizan/kufa-court/"]')).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+  const a=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
+  expect(a.violations).toEqual([]);
 });

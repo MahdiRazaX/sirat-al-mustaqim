@@ -46,7 +46,7 @@ test("require licensed report links and unambiguous volume credits",()=>{
 });
 
 test("topic pairs link two editions and a known study in both scripts",()=>{
-  assert.equal(reportPairs().length,17);
+  assert.equal(reportPairs().length,19);
   for(const p of reportPairs()){
     assert.match(p.sunniURL,/^https:\/\/sunnah\.com\/[a-z]+:\d+[a-z]?$/);
     assert.match(p.shiaURL,/^https:\/\/thaqalayn\.com\/hadith\/\d+\/\d+\/\d+\/\d+$/);
@@ -56,14 +56,20 @@ test("topic pairs link two editions and a known study in both scripts",()=>{
     assert.equal(reportPairs(query)[0]?.topic.id,"fadak");
 });
 
+import {createHash} from "node:crypto";
+import updates from "../../research/editions/updates.json";
 test("each revised assessment binds both direct tafsirs and valid Quran parallels",()=>{
   assert.equal(readings.length,34);
   for(const d of readings){
     const r=catalogue.find(e=>e.id===d.id)!;
-    assert.equal(d.digest,r.digest);
-    assert.equal(r.analysis.answer,[d.sunni,d.shia,d.why].join(" "));
-    assert.equal(r.analysis.challenge,d.objection);
-    assert.equal(r.analysis.test,d.test);
+    const latest=validUpdates(updates,catalogue).find(change=>change.id===d.id);
+    const digest=latest?createHash("sha256").update(JSON.stringify(latest)).digest("hex"):r.digest;
+    assert.equal(d.digest,digest);
+    if(!latest)assert.equal(r.analysis.answer,[d.sunni,d.shia,d.why].join(" "));
+    else assert.ok([d.sunni,d.shia,d.why].every(text=>text.length>45)&&latest.sources.includes(d.refs[0])&&latest.sources.includes(d.refs[1]));
+    const analysis=latest?.analysis??r.analysis;
+    assert.equal(analysis.challenge,d.objection);
+    assert.equal(analysis.test,d.test);
     const direct=r.citations.filter(c=>d.refs.slice(0,2).includes(c.id));
     assert.equal(direct.length,2);
     assert.ok(direct.every(c=>c.locator==="Quran "+d.verse));

@@ -8,7 +8,8 @@ import {additionalEditions,extended,groups} from "../../apps/web/lib/expanded";
 import {authentication,evidenceFor,evidenceOptions} from "../../apps/web/lib/evidence-views";
 import {publishedStudies} from "../../apps/web/components/archive";
 import {chapters} from "../../apps/web/lib/chapters";
-import {debates} from "../../apps/web/lib/debates";
+import {reassessments,sourcesById,works,areas,sections,supplement} from "../../apps/web/lib/reassessment";
+import {debateFor,debates} from "../../apps/web/lib/debates";
 
 const hash=(obj:unknown)=>createHash("sha256").update(JSON.stringify(obj)).digest("hex");
 
@@ -47,6 +48,14 @@ test("all 500 reviewed views use the right scope and disappear on a new edition"
   assert.equal(evidenceOptions.length,5);
   for(const study of studies){
     assert.ok(study.edition);
+    const decision=debateFor(study);
+    if(study.edition.digest===debates[study.id].digest){
+      assert.ok(decision,study.id);
+      const first=decision.further[0];
+      assert.equal(debateFor({...study,references:study.references.filter(r=>r.id!==first.id)}),null);
+      assert.equal(debateFor({...study,references:study.references.map(r=>r.id===first.id?{...r,locator:"changed"}:r)}),null);
+      for(const r of editions.find(e=>e.id===study.id)!.citations)assert.ok(study.references.some(ref=>ref.id===r.id&&ref.tradition===r.tradition&&ref.work===r.work),study.id+" "+r.id+" "+r.url);
+    }
     for(const [mode] of evidenceOptions){
       const view=evidenceFor(study,mode);
       if(study.edition.digest!==debates[study.id].digest){
@@ -67,12 +76,31 @@ test("all 500 reviewed views use the right scope and disappear on a new edition"
       if(mode==="quran")assert.deepEqual(view.records,[]);
       if(mode==="sunni"||mode==="shia"){
         assert.ok(view.records.length>0 && view.records.every(c=>c.tradition===(mode==="sunni"?"Sunni":"Twelver Shia")),key);
-        if(study.id.startsWith("context-"))assert.deepEqual(view.records.map(c=>c.id),[(mode==="sunni"?"ibn-":"nur-")+study.id]);
+        if(study.id.startsWith("context-"))assert.deepEqual(view.records.map(c=>c.id),[
+          (mode==="sunni"?"ibn-":"nur-")+study.id,...decision!.further.filter(r=>r.tradition===(mode==="sunni"?"Sunni":"Twelver Shia")).map(r=>r.id)]);
       }
       if(mode==="authenticated"){
         assert.ok(view.records.every(c=>authentication(c)),key);
         if(!view.records.length)assert.equal(view.outcome,"open",key);
       }
     }
+  }
+});
+
+test("100 distinct reassessments commit to the source records and their underlying editions",()=>{
+  assert.deepEqual([reassessments.size,areas.length,sections.length,works.length,sourcesById.size],[100,7,22,15,97]);
+  const rows=[...reassessments.values()];
+  assert.equal(new Set(rows.map(a=>a.reason)).size,100);
+  assert.equal(new Set(rows.flatMap(a=>a.refs)).size,97);
+  assert.deepEqual(rows.filter(a=>a.outcome==="open").map(a=>a.id).sort(),["imamate","prophetic-choice","purification","succession","wilayah"]);
+  assert.equal(rows.filter(a=>a.outcome==="same").length,95);
+  for(const {revision,...r} of rows){
+    assert.ok(r.reason.length>75&&r.refs.length);
+    const material=supplement(r.id,r.base)!;
+    assert.equal(r.base,debates[r.id].digest);
+    assert.equal(supplement(r.id,"000"),null);
+    assert.equal(hash([r,material.further]),revision,r.id);
+    assert.ok(material.further.some(s=>s.kind==="Tafsir"&&s.tradition==="Twelver Shia"));
+    assert.ok(material.further.every(s=>s.edition&&s.note&&s.checked&&new URL(s.url).protocol==="https:"));
   }
 });

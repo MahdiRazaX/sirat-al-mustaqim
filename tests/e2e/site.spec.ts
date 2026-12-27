@@ -173,7 +173,7 @@ test("history connects profiles to events and the hadith form accepts both scrip
 test("hadith pair directory and collection filters work without a live provider",async({page})=>{
   await page.setViewportSize({width:390,height:844});
   await page.goto("/turath/hadith/");
-  await expect(page.locator(".topic-pair")).toHaveCount(17);
+  await expect(page.locator(".topic-pair")).toHaveCount(19);
   await page.getByRole("radio",{name:"Twelver Shia"}).check();
   await expect(page.getByRole("radio",{name:"Sunni"})).not.toBeChecked();
   const pair=page.locator("#pair-fadak");

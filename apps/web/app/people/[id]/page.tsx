@@ -20,6 +20,7 @@ export default async function Profile(props:Props){
  return <article className="page-container library-page">
    <Link href="/timeline/">← History and people</Link>
    <h1>{p.name}</h1><p>{p.bio}</p>
+   {p.id==="husayn"&&<Link href="/turath/readings/#husayn">The Prophet’s words about al-Ḥusayn in two collections →</Link>}
    <HistoricalLinks items={biographyCitations(p.id,p.years)}/>
    <div className="study-links">
     {p.report&&<a href={"https://sunnah.com/bukhari:"+p.report}>Ṣaḥīḥ al-Bukhārī · {p.report}</a>}

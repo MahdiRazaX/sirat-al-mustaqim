@@ -84,3 +84,7 @@ The owner extended autonomous publication to all 50 studies and linked historica
 ## December 26, 2026 · Direct commentary
 
 The owner requested deeper study of all 34 readings and Sunni and Shia library search. [Decision 0017](adr/0017-direct-commentaries.md) records the paired locators and provider permissions.
+
+## December 27, 2026 · Reassessment of the 100 studies
+
+The owner requested expanded Twelver commentary and hadith coverage, retention of Sunni sources, reassessment of all the studies and easier navigation. [Decision 0021](adr/0021-reassessment.md) documents the method, evidence limits and release controls.

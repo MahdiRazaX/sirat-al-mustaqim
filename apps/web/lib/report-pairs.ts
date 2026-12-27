@@ -1,7 +1,7 @@
 import {evidenceKey} from "./evidence-search";
 import {topics} from "./topics";
 
-// Selected edition locators, checked 2026-12-26. These are thematic links,
+// Selected edition locators, checked 2026-12-26 and 2026-12-27. These are thematic links,
 // not an assertion that both records transmit a single underlying report.
 const pairs=[
   ["Intention","intentions deeds actions النية نية الأعمال","bukhari:1","Al-Kāfī","2/1/43/1","context-2-177"],
@@ -20,6 +20,8 @@ const pairs=[
   ["The position of Aaron","manzilah moses Ali Tabuk المنزلة هارون","bukhari:4416","Maʿānī al-Akhbār","28/1/30/1","manzilah"],
   ["Fadak","Fatima inheritance فدك فاطمة الميراث","bukhari:4240","Al-Kāfī","1/4/130/5","fadak"],
   ["Twelve leaders","successors imams caliphs اثنا عشر الأئمة","muslim:1821a","Al-Kāfī","1/4/126/18","twelve-successors"],
+  ["The Prophet and al-Ḥusayn","Hussein Husain Husayn Karbala الحسين حسين كربلاء","tirmidhi:3775","Kāmil al-Ziyārāt","24/2/14/11","kufa-court"],
+  ["Ablution and the feet","wudu washing wiping الوضوء المسح","bukhari:159","Tahdhīb al-aḥkām","41/1/4/28","wudu-feet"],
   ["The Mahdi","occultation ghayba المهدي الغيبة","abudawud:4284","Al-Kāfī","1/4/80/1","occultation"]
 ] as const;
 const names:Record<string,string>={bukhari:"Ṣaḥīḥ al-Bukhārī",muslim:"Ṣaḥīḥ Muslim",abudawud:"Sunan Abī Dāwūd",tirmidhi:"Jāmiʿ al-Tirmidhī"};

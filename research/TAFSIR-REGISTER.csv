@@ -7,3 +7,9 @@ TAF-005,SRC-KSU-TABARI,Jāmiʿ al-bayān,Al-Ṭabarī,Sunni,King Saud University
 TAF-006,SRC-KSU-KATHIR,Tafsīr al-Qurʾān al-ʿaẓīm,Ibn Kathīr,Sunni,King Saud University Arabic,links_only,5:55 · separate from abridged English,2026-12-14
 TAF-007,SRC-ALISLAM,Light of the Quran · Analytical and Reflective Tafsir,Muhammad Sobhanie,Twelver Shia,Al-Islam.org digital edition,links_only,Volume 3 commentary on 2:255,2026-12-14
 TAF-008,SRC-QCOM-IK,Abridged Tafsir,Ibn Kathīr,Sunni,Quran.com English digital edition,links_only,Do not conflate with the longer Arabic edition,2026-12-14
+TAF-009,SRC-READ-QUMMI,Tafsīr al-Qummī,Attributed to ʿAlī ibn Ibrāhīm al-Qummī,Twelver Shia,www.islambook.com · digital edition,links_only,1 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+TAF-010,SRC-READ-AYYASHI,Tafsīr al-ʿAyyāshī,Al-ʿAyyāshī,Twelver Shia,books.rafed.net · digital edition,links_only,1 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+TAF-011,SRC-READ-BURHAN,Al-Baḥrānī · al-Burhān,Al-Baḥrānī,Twelver Shia,books.rafed.net · digital edition,links_only,2 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+TAF-012,SRC-READ-ALMIZAN,Al-Ṭabāṭabāʾī · al-Mīzān,Al-Ṭabāṭabāʾī,Twelver Shia,holyquran.net · digital edition,links_only,57 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+TAF-013,SRC-READ-MAJMA,Al-Ṭabrisī · Majmaʿ al-Bayān,Al-Ṭabrisī,Twelver Shia,holyquran.net · digital edition,links_only,15 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+TAF-014,SRC-READ-TEBYAN,Al-Ṭūsī · al-Tibyān,Al-Ṭūsī,Twelver Shia,holyquran.net · digital edition,links_only,10 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27

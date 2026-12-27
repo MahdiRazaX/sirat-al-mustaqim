@@ -1,3 +1,4 @@
+import {supplement} from "./reassessment";
 import crossReadings from "./cross-readings.json";
 import {additionalAssessments,extended} from "./expanded";
 import assessments from "./assessments.json";
@@ -50,6 +51,13 @@ export function debateFor(study: VerseStudy) {
   const expansion=extended.get(study.id);
   if(expansion && !expansion.citations.every(c=>records.some(r=>r.id===c.id&&r.url===new URL(c.url).href&&
       r.locator===c.locator&&r.tradition===c.tradition&&r.work===c.work&&r.edition===c.edition)))return null;
-  return { ...debate, assessment, records, expansion, objection:debate.objection ?? edition.challenge,
+  const update=supplement(study.id,edition.digest);
+  if(!update || !update.further.every(source=>study.references.some(r=>
+    r.id===source.id && r.work===source.work && r.edition===source.edition && r.tradition===source.tradition &&
+    r.url===source.url && r.locator===source.locator && r.checked===source.checked)))return null;
+  const reassessment=update.review;
+  const open=reassessment.outcome==="open";
+  const revised={...assessment,confidence:open?"Limited":assessment.confidence,logic:reassessment.reason};
+  return { ...debate, assessment:revised, reassessment, further:update.further,open,records, expansion, objection:debate.objection ?? edition.challenge,
     test:debate.test ?? edition.test, finding:edition.answer };
 }

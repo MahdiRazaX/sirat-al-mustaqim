@@ -96,7 +96,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   }, [study, hash, archive, studies, pinned, initialId]);
 
   return <div className="page-container source-index">
-    {!mizan && <nav className="study-links" aria-label="Turath collections"><Link href="/turath/hadith/">Hadith library</Link><Link href="/turath/history/">Five historical comparisons</Link><Link href="/timeline/">Timeline and biographies</Link></nav>}
+    {!mizan && <nav className="study-links" aria-label="Turath collections"><Link href="/turath/readings/">Books and reports</Link><Link href="/turath/hadith/">Hadith library</Link><Link href="/turath/history/">Five historical comparisons</Link><Link href="/timeline/">Timeline and biographies</Link></nav>}
     {directory ? <header className="reader-title">
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
       <h1>{originalsOnly ? "16 cumulative verdicts" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
@@ -180,7 +180,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
             <p className="eyebrow">{ref.tradition} · {ref.edition}</p>
             <h4><a href={ref.url}>{ref.work}</a></h4>
             <p className="report-locator">{ref.locator}</p>
-            {study.guide && <p>{ref.note ?? ref.question}</p>}
+            {(study.guide || ref.note) && <p>{ref.note ?? ref.question}</p>}
             <PassageLinks study={study} target={ref.id}/>
             <CitationLinks study={study} source={ref.id} mizan={mizan}/>
             {(!mizan || study.edition) && <Routes record={ref}/>}

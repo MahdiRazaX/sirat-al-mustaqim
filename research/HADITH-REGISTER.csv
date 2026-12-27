@@ -8,3 +8,12 @@ HAD-006,SRC-ALISLAM,Nahj al-Balagha,Compiled by al-Sharif al-Radi,Twelver Shia r
 HAD-007,SRC-THAQALAYN,Maʿānī al-akhbār,Al-Ṣadūq,Twelver Shia,Thaqalayn digital edition,links_only,Book 1 chapter 22 hadith 3,2026-12-14
 HAD-008,SRC-SUNNAH,Jāmiʿ al-Tirmidhī,Al-Tirmidhī,Sunni,Sunnah.com digital edition,links_only,Keep compiler terminology separate from Darussalam grades,2026-12-14
 HAD-009,SRC-SUNNAH,Sunan Abī Dāwūd,Abū Dāwūd,Sunni,Sunnah.com digital edition,links_only,Hadith 1460 and attributed grading,2026-12-14
+HAD-010,SRC-READ-FAQIH,Man lā yaḥḍuruhu al-Faqīh,Al-Ṣadūq,Twelver Shia,thaqalayn.com · digital edition,links_only,3 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+HAD-011,SRC-READ-TAHDHIB,Tahdhīb al-aḥkām,Al-Ṭūsī,Twelver Shia,thaqalayn.com · digital edition,links_only,1 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+HAD-012,SRC-READ-KAMIL,Kāmil al-Ziyārāt,Ibn Qūlawayh,Twelver Shia,thaqalayn.com · digital edition,links_only,1 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+HAD-013,SRC-READ-ISTIBSAR,Al-Ṭūsī · al-Istibṣār,Al-Ṭūsī,Twelver Shia,library.misbah-inc.com · digital edition,links_only,1 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+HAD-014,SRC-READ-WASAIL,Al-Ḥurr al-ʿĀmilī · Wasāʾil al-Shīʿa,Al-Ḥurr al-ʿĀmilī,Twelver Shia,books.rafed.net · digital edition,links_only,1 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+HAD-015,SRC-READ-BIHAR,Al-Majlisī · Biḥār al-anwār,Al-Majlisī,Twelver Shia,library.misbah-inc.com · digital edition,links_only,1 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+HAD-016,SRC-READ-TIRMIDHI,Jāmiʿ al-Tirmidhī,Al-Tirmidhī,Sunni,sunnah.com · digital edition,links_only,1 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+HAD-017,SRC-READ-MALIK,Muwaṭṭaʾ Mālik,Mālik ibn Anas,Sunni,sunnah.com · digital edition,links_only,1 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27
+HAD-018,SRC-READ-BUKHARI,Ṣaḥīḥ al-Bukhārī,Al-Bukhārī,Sunni,sunnah.com · digital edition,links_only,1 selected reference(s) in apps/web/lib/supplemental-sources.json,2026-12-27

@@ -1,3 +1,4 @@
+import {studySources} from "./reassessment";
 import crossReadings from "./cross-readings.json";
 import {additionalEditions} from "./expanded";
 import snapshot from "./edition.json";
@@ -20,7 +21,7 @@ export const released=baseline?.length===50 && editions.length===100 &&
 function study(r:Edition){
   const [surah,ayah]=r.verse.split(":").map(Number);
   return {id:r.id,surah,ayah,title:r.question,scope:r.claim,comparison:r.analysis.answer,method:r.method,
-    review:"pending",references:r.citations.map(c=>({...c,question:c.work+" · "+c.locator}))};
+    review:"pending",references:[...r.citations.map(c=>({...c,question:c.work+" · "+c.locator})),...studySources(r.id,r.digest)]};
 }
 const normalize=(text:string):string[]=>text.toLowerCase().match(/[a-z0-9]+/g)??[];
 const index=verses?.map(v=>{

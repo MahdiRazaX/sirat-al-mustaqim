@@ -6,7 +6,7 @@ Only edit updates.json for online revisions. Preserve other entries, include at 
 
 The first 50 editions come from the released snapshot. The next 50 are link-only studies in the public reader. The same catalogue and amendment format covers both. A changed assessment needs a separate review before a matching verdict or evidence view can appear. See [the publication method](../../docs/adr/0020-evidence-views.md). This does not extend the scope of any scheduled task.
 
-For each of the 34 context studies and any new study with a matching direct pair, cite both direct commentary IDs (ibn- and nur- followed by the complete study id). Read the full passage in each edition. Distinguish these from the other records used for the related debate. Review the 17 thematic pair links in apps/web/lib/report-pairs.ts on rotation. Report provider or source corrections outside this feed separately.
+For each of the 34 context studies and any new study with a matching direct pair, cite both direct commentary IDs (ibn- and nur- followed by the complete study id). Read the full passage in each edition. Distinguish these from the other records used for the related debate. Review the 19 thematic pair links in apps/web/lib/report-pairs.ts on rotation. Report provider or source corrections outside this feed separately.
 
 Each entry has the following fields.
 
@@ -20,3 +20,7 @@ Publish only material, documented corrections or improvements. Review the origin
 ## Deployment maintenance
 
 Run the source-only preparation script, then run scripts/public-snapshot.mjs with the restricted reader environment before deploying the temporary directory. The snapshot includes verified Arabic and English editions with source notices and the public study projection. Keep the repository placeholder empty. Never deploy the development database credentials. A code-only build lacks the public data. Use a staged production build, test it and promote the tested deployment. Verify with node scripts/check-public.mjs from Node 24.
+
+## Twelver commentary and hadith review
+
+Read [decision 0021](../../docs/adr/0021-reassessment.md) and compare the study with its note in apps/web/lib/rereadings.json. Follow its identifiers into apps/web/lib/supplemental-sources.json. Rotate close reading of the original passages. Distinguish a located section from a verified interpretation, and check parallel Sunni reports and relevant actions of the Ahlul Bayt. Report any change needed in the book index or Mizan separately. New identifiers cannot be added through the online amendment feed. Flag any withheld scale after a revision.

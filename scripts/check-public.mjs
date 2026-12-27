@@ -3,13 +3,15 @@ import assert from "node:assert/strict";
 import {validUpdates} from "../apps/web/lib/research-updates.ts";
 const origin="https://sirat-al-mustaqim.vercel.app";
 const catalogue=JSON.parse(await readFile("research/editions/catalogue.json","utf8"));
+const readings=JSON.parse(await readFile("apps/web/lib/rereadings.json","utf8"));
+const sources=JSON.parse(await readFile("apps/web/lib/supplemental-sources.json","utf8"));
 const changes=validUpdates(JSON.parse(await readFile("research/editions/updates.json","utf8")),catalogue);
 async function get(path){
   const response=await fetch(origin+path,{redirect:"error",signal:AbortSignal.timeout(25000)});
   assert.ok(response.ok,path+" failed with "+response.status);
   return path.startsWith("/api/")?response.json():response.text();
 }
-for(const path of ["/","/mizan/","/turath/","/quran/","/search/"])assert.match(await get(path),/Ṣirāṭ/);
+for(const path of ["/","/mizan/","/turath/","/quran/","/search/","/turath/readings/"])assert.match(await get(path),/Ṣirāṭ/);
 const {editions,studies,heritage}=await get("/api/research/source-preview/");
 assert.equal(editions.length,100);
 assert.equal(studies.length,100);
@@ -20,7 +22,16 @@ for(const r of catalogue){
   assert.deepEqual(item.citations,r.citations);
   if(!latest)assert.equal(item.digest,r.digest);
   assert.equal(item.analysis.answer,latest?.analysis.answer??r.analysis.answer);
-  assert.ok(!studies.find(s=>s.id===r.id).guide);
+  const study=studies.find(s=>s.id===r.id);
+  assert.ok(!study.guide);
+  const review=readings.find(a=>a.id===r.id);
+  const ids=review.base===item.digest?review.refs:[];
+  const additional=study.references.filter(ref=>!item.citations.some(c=>c.id===ref.id));
+  assert.deepEqual(additional.map(ref=>ref.id),ids,r.id);
+  for(const ref of additional){
+    const original=sources.find(s=>s.id===ref.id);
+    assert.deepEqual(ref,{...original,question:original.note},r.id+" "+ref.id);
+  }
 }
 const q=await get("/api/quran/source-preview/?surah=2&ayah=255");
 assert.equal(q.surahs.reduce((n,s)=>n+s.ayahCount,0),6236);

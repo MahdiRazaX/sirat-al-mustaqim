@@ -150,8 +150,8 @@
     "winner": "A standard of conduct leaves appointment open",
     "loser": "A standard of conduct selects the officeholder",
     "why": "A key has to be returned to someone. The instruction therefore presupposes a way to recognise the rightful custodian. The next clause sets a standard for decisions between people. Neither clause names a successor. Compare 2:124, where an appointment is actually addressed to a person and the covenant is discussed explicitly.",
-    "objection": "Leadership could itself be the trust. If a transmitted explanation identifies its recipients, restoration might have consequences for succession.",
-    "test": "Test the proposed identification against both clauses. Does the evidence name a recipient, establish a right of succession and explain how that right is conveyed? An analogy to custody alone supplies only the first step.",
+    "objection": "A command can bind its audience to known officeholders without repeating their names. If the Prophet had already designated a recipient, returning the trust could require recognizing that person. The key episode itself presupposes a known custodian. Citing the story twice does not establish two independent witnesses.",
+    "test": "Examine the routes behind Nūr al-Qurʾān on 4:58, note 3. Do they identify a specific recipient and an obligation to transfer the office, or apply a general duty to leaders? A reliable early instruction naming the next holder would strengthen the succession argument. The number of reports cited gives no measure of their independence.",
     "parent": "imamate",
     "refs": [
       "ibn-context-4-58",
@@ -160,13 +160,13 @@
       "grammar-imamate",
       "nur-imamate"
     ],
-    "digest": "a151db3ca18101647245bbae93234984ce817bc5bf9c4cd180e1ad5369f1b04d",
+    "digest": "7adcaff75aef6eaa4369a98c2127207a822f69f1b96692f0c753d42e4823734b",
     "also": [
       "4:59",
       "2:124"
     ],
     "sunni": "Ibn Kathīr treats the duty to restore trusts generally and transmits an account concerning custody of the Kaʿbah key.",
-    "shia": "Nūr al-Qurʾān uses the return of the key to explore why the standing of an office cannot justify taking it from its proper holder."
+    "shia": "Nūr al-Qurʾān moves from custody of the key to reports applying the trust to the leadership of the Ahlul Bayt. See the final paragraph and note 3."
   },
   {
     "id": "context-4-135",
@@ -745,8 +745,8 @@
     "winner": "The return strengthens a contextual argument",
     "loser": "The return settles membership by itself",
     "why": "The possessive form in “your homes” brings the wives back into unmistakable focus. That strengthens the domestic frame of 33:32–34. It can also mark a return from a shorter address to another group. The same endpoint fits both structures. The decisive evidence must explain the transition into the purification clause as well as the return from it.",
-    "objection": "Where no explicit change of scene appears, a continuous audience may be the simpler explanation. A proposed insertion should account for its placement in this sequence.",
-    "test": "Mark the pronouns on each side of the clause. Compare a reading that expands the audience with one that replaces it, then check which difference the reports actually resolve.",
+    "objection": "The address could widen to include men while retaining the wives. Muslim 2424 describes the gathering and recitation without ruling on anyone outside the cloak. In al-Tirmidhī 3787, Umm Salamah asks whether she is with those gathered. In al-Kāfī 1:4:64:1, she asks about family membership. Al-Kāfī introduces the scene as an explanation of 33:33, giving the restrictive reading a stronger basis than the act of gathering alone.",
+    "test": "Trace the wording of the question and reply separately in each transmission. An independently supported reply explicitly including or excluding the wives from the purification clause would carry more weight than the return to feminine forms. A commentary repeating a report adds no new witness.",
     "parent": "purification",
     "refs": [
       "ibn-context-33-34",
@@ -758,14 +758,14 @@
       "grammar-33-33",
       "muslim-2424"
     ],
-    "digest": "410cab0b89185c66da407121b3af862288d3abcabd84cbbe9667218191f0585d",
+    "digest": "f67431f0c110f53c85cd3472f22f81a0230891595b485087ecf8fef858495343",
     "also": [
       "33:32",
       "33:33",
       "4:113"
     ],
     "sunni": "Ibn Kathīr reads the wisdom recited in the homes as the Sunnah and treats the wives’ access to that instruction as a special favour.",
-    "shia": "Nūr al-Qurʾān highlights the educational privilege of living where revelation is received and discusses how wisdom relates to the revealed signs."
+    "shia": "Nūr al-Qurʾān addresses the wives here, then reads the change of pronouns and the cloak accounts as restricting the purification clause to the five. See its discussion of purification, point 2."
   },
   {
     "id": "context-28-4",
@@ -804,8 +804,8 @@
     "winner": "The promise identifies conditions and a change of state",
     "loser": "The promise alone specifies a calendar date",
     "why": "Succession, establishment of religion and the change from fear to security are related promises. The verse also speaks about worship and fidelity. A date assigned by counting reigns would require a starting event, an interval and a rule for counting. None is given here. This leaves the extent of fulfilment open to historical argument.",
-    "objection": "If a later period fits all the conditions more closely than an earlier one, it might be a stronger candidate for full fulfilment. The absence of a date does not settle that comparison.",
-    "test": "Define the community, the duration of security and the sense of establishment before comparing historical periods. A specific forecast requires additional dated evidence.",
+    "objection": "Ibn Kathīr cites ʿAdī ibn Ḥātim recalling that a woman could travel from al-Ḥīrah to the Sacred House without needing protection. Such a sign can identify fulfilment after the event. Nūr al-Qurʾān, section 2, cites a report that even a single remaining day could be extended for the promised ruler. This assures the event even under that condition. It gives no means to identify the day in advance.",
+    "test": "Compare what each account means by security and whom it covers. A reliable early explanation tying 24:55 to a recognizable starting event and a fixed interval would support a calculable prediction. The reports repeated in these commentaries still need independent transmission checks.",
     "parent": "occultation",
     "refs": [
       "ibn-context-24-55",
@@ -816,14 +816,14 @@
       "abudawud-4284",
       "nur-occultation"
     ],
-    "digest": "afef3e41a8a8d1af1aaeb32272a7b42972750ec523293defd8043f1580a73bc6",
+    "digest": "aa476673180e395183a4f7b9fd59b71ead1aee9ccfde09feba81f816aefac53b",
     "also": [
       "24:54",
       "24:56",
       "28:5"
     ],
     "sunni": "Ibn Kathīr reads the promise in the history of the Prophet’s community and relates its fulfilment to the exercise of rule.",
-    "shia": "Nūr al-Qurʾān considers the insecurity of the believers following migration to Medina. The promise of safety addresses a practical fear in that setting."
+    "shia": "Nūr al-Qurʾān includes early believers and reads the rule of Imam al-Mahdi (peace be upon him) as a fuller realization of the promise."
   },
   {
     "id": "context-3-159",
@@ -948,8 +948,8 @@
     "winner": "The verse describes an alliance and its outcome",
     "loser": "The outcome alone identifies the officeholder",
     "why": "The conditional opening makes the person who enters the relationship the subject of interest. The conclusion describes the success of a group. A group can form around a particular leader or through mutual allegiance. The outcome in 5:56 therefore cannot by itself decide which sense of authority or which individual was intended in 5:55.",
-    "objection": "The repeated sequence of God, Messenger and believers makes a close semantic connection likely. If 5:55 identifies one guardian, that finding would shape the next verse.",
-    "test": "Compare the adjacent uses in 5:55–57 and the reciprocal relation in 9:71. Decide what evidence singles out a guardian before using the promise of victory to support that identification.",
+    "objection": "Al-Kāfī 1:4:64:4 connects 5:55 with the authority of Imam ʿAlī (peace be upon him). Its opening quotation ends at zakat, before the words about bowing. It supports the authority reading without independently describing a ring. In al-Ṭabarī on 5:55, report 12210 combines the ring episode with a general reading. Report 12214 singles out ʿAlī, though the edition’s note 77 criticizes a transmitter on that route.",
+    "test": "A plural group can follow a single guardian. To test that claim, look for an independent early explanation carrying the identification in 5:55 into the repeated list in 5:56 and requiring obedience to that individual. A weakness in one route to the story cannot settle the other routes.",
     "parent": "wilayah",
     "refs": [
       "ibn-context-5-56",
@@ -961,13 +961,13 @@
       "kathir-ar-5-55",
       "grammar-5-55"
     ],
-    "digest": "5c13bfdd656efaa6cf76a941ad386f8bcea774480996bf948ff018f8f4d54579",
+    "digest": "fc0efe65c8c742fc0a7b1eb279b6fc1d119fb0773baf90bf5b87f6ab2de9ab31",
     "also": [
       "5:55",
       "5:57",
       "9:71"
     ],
     "sunni": "Ibn Kathīr reads the closing promise through allegiance to God, the Messenger and believers, with the surrounding discussion of alliances in view.",
-    "shia": "Nūr al-Qurʾān treats the verse as completing the preceding statement on guardianship. It reads the victorious group in light of that relationship."
+    "shia": "Nūr al-Qurʾān argues from the organization of the victorious party to government and guardianship. That bears on the kind of allegiance involved."
   }
 ]

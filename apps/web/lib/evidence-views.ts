@@ -48,13 +48,17 @@ export function evidenceFor(study:VerseStudy,mode:EvidenceMode,decision:Decision
   const row=decision.expansion;
   if(!row && previous?.digest!==decision.digest)return null;
   const verses=[study.surah+":"+study.ayah,...(row?.also??previous.also)];
-  if(mode==="all")return {outcome:"same",reason:decision.why,records:decision.records,verses};
+  const additions=decision.further.map(s=>({...s,question:s.note}));
+  if(mode==="all")return {outcome:decision.reassessment.outcome,reason:decision.reassessment.reason,records:[...decision.records,...additions],verses};
   const scoped=study.id.startsWith("context-") ? decision.records.filter(ref=>
     ref.id==="ibn-"+study.id || ref.id==="nur-"+study.id) : decision.records;
-  const records=scoped.filter(source=>mode==="authenticated" ? Boolean(authentication(source)) :
+  const records:Source[]=[...scoped,...additions].filter(source=>mode==="authenticated" ? Boolean(authentication(source)) :
     mode==="sunni" ? source.tradition==="Sunni" : mode==="shia" && source.tradition==="Twelver Shia");
   const view=(row?.readings??previous)[mode];
   if(!view || !["same","open","reversed"].includes(view.outcome))return null;
   if(mode!=="quran"&&!records.length && view.outcome!=="open")return null;
-  return {...view,records,verses:mode==="quran"?verses:[]};
+  // Only directly relevant evidence can change a single-tradition reading.
+  const direct=additions.filter(s=>records.some(r=>r.id===s.id) && !s.note.startsWith("Verse locator"));
+  const extra=direct.map(s=>s.note).join(" ");
+  return {...view,reason:extra?view.reason+" "+extra:view.reason,records,verses:mode==="quran"?verses:[]};
 }
