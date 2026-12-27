@@ -59,7 +59,7 @@ test("the 16 verdicts, two readings and three tests are accessible from the phon
     expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth),item.id).toBeLessThanOrEqual(1);
     if(item.id==="succession")await verify();
   }
-  await page.getByRole("link",{name:"All 16 verdicts",exact:true}).tap();
+  await page.getByRole("link",{name:"Original debates",exact:true}).tap();
   await expect(page.locator(".study-directory li")).toHaveCount(16);
   expect(problems).toEqual([]);
 });
@@ -77,9 +77,13 @@ test("phone filters open a scoped finding and connect both traditions to people 
   test.setTimeout(75000);
   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
   await page.goto("/mizan/");
+  await page.getByRole("button",{name:"Show all 100 studies"}).tap();
   await expect(page.locator(".verdict-confidence")).toHaveCount(100);
+  await page.locator(".dl-filter summary").tap();
   await page.getByLabel("Verdict confidence").selectOption("Limited");
-  await expect(page.locator(".verdict-confidence")).toHaveCount([...assessments,...additionalAssessments].filter(a=>a.confidence==="Limited"||reassessments.get(a.id)?.outcome==="open").length);
+  const limited=[...assessments,...additionalAssessments].filter(a=>a.confidence==="Limited"||reassessments.get(a.id)?.outcome==="open").length;
+  if(limited>20)await page.getByRole("button",{name:"Show all "+limited+" studies"}).tap();
+  await expect(page.locator(".verdict-confidence")).toHaveCount(limited);
   await page.locator('a[href="/mizan/fadak/#fadak-criteria"]').tap();
   await expect(page.locator(".evidence-review dd").first()).toBeVisible();
   await expect(page.locator(".prior-title")).toContainText("Unresolved");
@@ -122,6 +126,7 @@ test("five study areas and every succession evidence view work by touch",async({
   const fits=async()=>expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
   for(const section of ["turath","mizan"]){
     await page.goto("/"+section+"/");
+    await page.locator(".dl-filter summary").tap();
     for(const group of groups){
       await page.getByLabel("Study area").selectOption(group);
       await expect(page.locator(".study-directory li")).toHaveCount(10);
@@ -160,7 +165,7 @@ test("phone users can narrow by subject, follow Husayn, and search the book inde
   await page.setViewportSize({width:360,height:800});
   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
   await page.goto("/mizan/");
-  await page.getByRole("button",{name:/^Karbala /}).tap();
+  await page.getByLabel("Subject",{exact:true}).selectOption("Karbala");
   await expect(page.locator(".study-directory li")).toHaveCount(10);
   await page.getByRole("button",{name:"Ashura and its aftermath"}).tap();
   await expect(page.locator(".study-directory li")).toHaveCount(5);

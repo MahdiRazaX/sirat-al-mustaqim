@@ -8,11 +8,9 @@ import { readerURL } from "../lib/quran-reference";
 
 const navigation = [["Quran", "/quran"], ["Mizan", "/mizan"], ["Turath", "/turath"]] as const;
 const browse = [
-  ["Search the collection","/search/"], ["Research index", "/explore/"],
-  ["Hadith library","/turath/hadith/"], ["Twelver report index","/turath/library/"],
-  ["Stories","/turath/stories/"],
-  ["History and people","/timeline/"], ["Bookmarks","/#bookmarks"],
-  ["Contribute","/contribute/"], ["Review desk","/review/"], ["Methodology","/methodology/"]
+  ["Read", [["Search the collection","/search/"],["Bookmarks","/#bookmarks"],["Stories","/turath/stories/"],["History and people","/timeline/"]]],
+  ["Research", [["Dalālah · Word studies","/dalalah/"],["Research index","/explore/"],["Hadith library","/turath/hadith/"],["Twelver report index","/turath/library/"]]],
+  ["Project", [["Methodology","/methodology/"],["Contribute","/contribute/"],["Review desk","/review/"]]]
 ] as const;
 const stories:Record<string,string>={
   "/turath/stories": "Turath stories",
@@ -91,7 +89,10 @@ export function Shell({children}:{children:React.ReactNode}) {
       </div>
       {menuOpen&&<nav id="mobile-navigation" className="sirat-panel" aria-label="Explore the site">
         <div>{links}</div>
-        {browse.map(([label,href])=><Link key={href} href={href} onClick={closeMenu}>{label}</Link>)}
+        {browse.map(([label,items])=><section className="dl-menu" key={label}>
+          <p className="eyebrow">{label}</p>
+          {items.map(([name,href])=><Link key={href} href={href} onClick={closeMenu}>{name}</Link>)}
+        </section>)}
       </nav>}
     </header>
     <OpeningVerse.Provider value={{ayah,select}}>
@@ -105,7 +106,7 @@ export function Shell({children}:{children:React.ReactNode}) {
           <p className="muted"><i>Guide us to the Straight Path.</i><br/><Link href={readerURL(1,6)}>Al-Fātiḥah · 1:6</Link></p>
         </div>
         <div className="footer-links">
-          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/explore/">Research index</Link></div>
+          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/explore/">Research index</Link><Link href="/dalalah/">Dalālah</Link></div>
           <div><span className="eyebrow">About</span><Link href="/about/">About the project</Link><Link href="/methodology/">Methodology</Link><Link href="/licenses/">Licenses &amp; sources</Link><Link href="/#bookmarks">Bookmarks</Link></div>
         </div>
       </div>

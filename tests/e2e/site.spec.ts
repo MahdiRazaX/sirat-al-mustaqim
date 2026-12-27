@@ -26,6 +26,9 @@ test('public reading routes hydrate without errors and meet automated accessibil
 
 test('the public reader keeps local contribution drafts separate from private APIs', async ({ page }) => {
   await page.goto('/');
+  await expect(page.locator('.dl-start a[href="/mizan/"]')).toHaveText("All 100 Mizan studies");
+  await expect(page.locator('a[href*="account"], a[href*="studio"]')).toHaveCount(0);
+  await page.goto('/search/');
   await expect(page.locator('.topic-list li')).toHaveCount(100);
   await expect(page.locator('a[href*="account"], a[href*="studio"]')).toHaveCount(0);
   for (const route of ['/api/auth/service-status/', '/api/session/', '/api/reviews/', '/api/submissions/', '/api/ai/']) {
@@ -54,6 +57,7 @@ test("return from the archive, source comparison and legacy debate without losin
   await page.locator(".back-links").getByText("All source records").click();
   await expect(page.locator(".archive h2")).toBeVisible();
   await page.locator(".back-links a").first().click();
+  await page.getByRole("button",{name:"Show all 100 topics"}).click();
   await expect(page.locator(".study-directory li")).toHaveCount(100);
   await page.locator(".study-directory li h3 a").first().click();
   await expect(page.locator(".verse-study")).toBeVisible();

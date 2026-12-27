@@ -1,4 +1,5 @@
 import Link from "next/link";
+import {notesById,primaryFor,termPath} from "../lib/words";
 import {topics} from "../lib/topics";
 import {readerURL} from "../lib/quran-reference";
 import {studies,readingsFor} from "../lib/theme-studies";
@@ -31,9 +32,21 @@ export function Commentaries({verse}:{verse:string}){
   <p>These links request the passage from each publisher. Some editions discuss several verses together. A link alone makes no claim about the author’s interpretation.</p>
  </div>;
 }
+export function WordLinks({verse}:{verse:string}){
+ const focus=primaryFor(verse).map(([k])=>k);
+ const studyNotes=topics.filter(t=>t.verse===verse&&notesById.has(t.id));
+ const keys=focus.length?focus:studyNotes.slice(0,1).map(t=>t.id);
+ const more=studyNotes.filter(t=>!keys.includes(t.id));
+ return <>{keys.map(k=><Link prefetch={false} key={k} href={termPath(k)}>Dalālah · <bdi lang="ar" dir="rtl">{notesById.get(k)?.form}</bdi> · {notesById.get(k)?.gloss} →</Link>)}
+   {more.length>0&&<details className="dl-fold"><summary>More on {verse} · {more.length} {more.length===1?"note":"notes"}</summary>
+     <div className="dl-links">{more.map(t=><Link prefetch={false} key={t.id} href={termPath(t.id)}>{t.name} · {notesById.get(t.id)?.gloss} →</Link>)}</div>
+   </details>}
+ </>;
+}
 export function StudyEntry({refKey,expand}:{refKey:string;expand:boolean}){
  const matches=readingsFor(refKey);
  return <div className="verse-study-access">
+  <WordLinks verse={refKey}/>
   {matches.map(item=><Link key={item.id} prefetch={false} href={themeIndex+item.id+"/"}>{item.title} →</Link>)}
   <Link prefetch={false} href={themeIndex+"?ref="+refKey}>{expand?"Explore words, letters and parallel verses":"Study "+refKey} →</Link>
   {expand&&<details><summary>Compare six commentaries</summary><Commentaries verse={refKey}/></details>}
