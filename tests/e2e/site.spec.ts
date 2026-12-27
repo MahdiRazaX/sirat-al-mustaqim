@@ -26,6 +26,9 @@ test('public reading routes hydrate without errors and meet automated accessibil
 
 test('the public reader keeps local contribution drafts separate from private APIs', async ({ page }) => {
   await page.goto('/');
+  await expect(page.locator('.dl-start a[href="/mizan/"]')).toHaveText("All 100 Mizan studies");
+  await expect(page.locator('a[href*="account"], a[href*="studio"]')).toHaveCount(0);
+  await page.goto('/search/');
   await expect(page.locator('.topic-list li')).toHaveCount(100);
   await expect(page.locator('a[href*="account"], a[href*="studio"]')).toHaveCount(0);
   for (const route of ['/api/auth/service-status/', '/api/session/', '/api/reviews/', '/api/submissions/', '/api/ai/']) {
@@ -54,11 +57,12 @@ test("return from the archive, source comparison and legacy debate without losin
   await page.locator(".back-links").getByText("All source records").click();
   await expect(page.locator(".archive h2")).toBeVisible();
   await page.locator(".back-links a").first().click();
+  await page.getByRole("button",{name:"Show all 100 topics"}).click();
   await expect(page.locator(".study-directory li")).toHaveCount(100);
   await page.locator(".study-directory li h3 a").first().click();
   await expect(page.locator(".verse-study")).toBeVisible();
   await page.getByRole("button",{name:"Menu",exact:true}).click();
-  await page.getByRole("navigation",{name:"Explore the site"}).getByText("Turath",{exact:true}).click();
+  await page.getByRole("navigation",{name:"Explore the site"}).getByText("Find sources",{exact:true}).click();
   await expect(page.locator(".reader-title h1")).toContainText("Sources");
   await page.goto("/mizan/#straight-path");
   await page.locator(".back-links a").first().click();
@@ -126,7 +130,7 @@ test('mobile menu, reduced motion, a fixed cream palette and reflow across key w
     await expect(menu.getByRole('link', { name, exact: true })).toBeVisible();
   }
   await expect(menu.getByRole('link', { name: 'Methodology' })).toBeVisible();
-  await menu.getByRole('link', { name: 'Quran', exact: true }).focus();
+  await menu.getByRole('link', { name: 'Read Quran', exact: true }).focus();
   await page.keyboard.press('Escape');
   await expect(menu).not.toBeVisible();
   await expect(primary).toBeVisible();

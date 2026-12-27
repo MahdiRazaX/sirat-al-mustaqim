@@ -1,0 +1,963 @@
+{
+  "mubahilah": {
+    "verse": "3:61",
+    "form": "وَأَنْفُسَنَا",
+    "root": "نفس",
+    "gloss": "Our selves",
+    "grammar": "Wa joins this phrase to the previous two. Anfus is the broken plural of nafs. The suffix nā means “our”.",
+    "parallel": "7:23",
+    "reading": "The invitation sets two parties opposite one another. Identifying the people summoned requires the account of the encounter. The plural alone supplies no names.",
+    "deep": "mubahilah"
+  },
+  "wilayah": {
+    "verse": "5:55",
+    "form": "وَلِيُّكُمُ",
+    "root": "ولي",
+    "gloss": "Your guardian or ally",
+    "grammar": "A singular noun with a plural “your” suffix. Compare the plural description of believers later in the verse.",
+    "parallel": "9:71",
+    "reading": "A particular act may exemplify a continuing rule. Ask whether the evidence limits the authority to one person or describes what believers owe one another.",
+    "deep": "wilayah"
+  },
+  "imamate": {
+    "verse": "2:124",
+    "form": "إِمَامًا",
+    "root": "أمم",
+    "gloss": "A leader",
+    "grammar": "An indefinite noun describes the role given to Abraham after his trials. The phrase “for the people” specifies whom he leads.",
+    "parallel": "21:73",
+    "reading": "The grant comes from God. The reply about wrongdoers limits descent as a claim. The timing and reach of the exclusion still require argument.",
+    "deep": "imamate"
+  },
+  "purification": {
+    "verse": "33:33",
+    "form": "أَهْلَ الْبَيْتِ",
+    "root": "أهل",
+    "gloss": "People of the house",
+    "grammar": "Ahl is a collective noun linked to al-bayt, the house. The surrounding pronoun shifts to a masculine plural that can include a mixed group.",
+    "parallel": "11:73",
+    "reading": "Ask separately who belongs to the family, whom the immediate passage addresses and whom the cloak report singles out.",
+    "deep": "purification"
+  },
+  "saqifah": {
+    "verse": "42:38",
+    "form": "شُورَىٰ",
+    "root": "شور",
+    "gloss": "Consultation",
+    "grammar": "An abstract noun describes how a shared affair is conducted. Baynahum locates the consultation among the participants.",
+    "parallel": "3:159",
+    "reading": "Consultation is commended. To judge a particular pledge we need to know whom the decision affected and who had a chance to take part.",
+    "deep": "saqifah"
+  },
+  "obedience-scope": {
+    "verse": "4:59",
+    "form": "وَأُولِي الْأَمْرِ",
+    "root": "أمر",
+    "gloss": "Holders of authority",
+    "grammar": "Ulī means possessors. The root shown belongs to amr, the matter or command. The phrase follows the second instruction to obey.",
+    "parallel": "4:83",
+    "reading": "The object of obedience is described by office. The names and qualifications of its holders have to be established separately.",
+    "deep": "obedience-scope"
+  },
+  "context-2-30": {
+    "verse": "2:30",
+    "form": "خَلِيفَةً",
+    "root": "خلف",
+    "gloss": "A successor or deputy",
+    "grammar": "The singular noun names a role on earth. The speaker describes what He is about to establish.",
+    "parallel": "38:26",
+    "reading": "The same noun is applied to David with a duty to judge. The question is how much of that commission can be carried into another setting.",
+    "deep": "context-2-30"
+  },
+  "jaail": {
+    "verse": "2:30",
+    "form": "جَاعِلٌ",
+    "root": "جعل",
+    "gloss": "One who appoints or places",
+    "grammar": "The active participle identifies the agent. Its objects and the surrounding clauses identify what is being made or placed.",
+    "parallel": "2:124",
+    "reading": "Follow the speaker and the object. God names a role in one passage and addresses a particular person in another. An appointment rule for a later office requires an additional premise.",
+    "deep": "jaail"
+  },
+  "rijs": {
+    "verse": "33:33",
+    "form": "الرِّجْسَ",
+    "root": "رجس",
+    "gloss": "Impurity",
+    "grammar": "A definite noun is the object of the verb of removal. The following verb of purification is reinforced by a verbal noun.",
+    "parallel": "5:90",
+    "reading": "The force of the purification clause depends on the divine intention expressed here, its recipients and its scope. The noun alone supplies no duration.",
+    "deep": "rijs"
+  },
+  "mawla": {
+    "verse": "47:11",
+    "form": "مَوْلَىٰ",
+    "root": "ولي",
+    "gloss": "Protector or patron",
+    "grammar": "A relational noun. The same verse affirms a relationship for one group and denies it for another.",
+    "parallel": "8:40",
+    "reading": "Protection is prominent here. A report applying this word to a human being requires its own context before assigning a specific office.",
+    "deep": "mawla"
+  },
+  "straight-path": {
+    "verse": "1:6",
+    "form": "الْمُسْتَقِيمَ",
+    "root": "قوم",
+    "gloss": "Straight or upright",
+    "grammar": "The adjective agrees with the definite noun for path.",
+    "parallel": "6:153",
+    "reading": "The description characterizes the way. A personal example of guidance can illustrate it, while identifying a unique guide requires another source."
+  },
+  "ayat-al-kursi": {
+    "verse": "2:255",
+    "form": "كُرْسِيُّهُ",
+    "root": "كرس",
+    "gloss": "His kursī",
+    "grammar": "The attached pronoun links the noun to God. The following words describe its reach.",
+    "parallel": "42:11",
+    "reading": "The image conveys immense scope. A reading that assigns bodily dimensions must account for the denial of likeness in the parallel verse."
+  },
+  "thaqalayn": {
+    "verse": "4:59",
+    "form": "أَطِيعُوا",
+    "root": "طوع",
+    "gloss": "Obey",
+    "grammar": "The plural imperative occurs twice, before God and before the Messenger. A third object follows by conjunction.",
+    "parallel": "4:80",
+    "reading": "The verse establishes obedience. Compare the actual instructions about the Book and the family in each version of the report before treating their wording as identical.",
+    "deep": "obedience-scope"
+  },
+  "ghadir-khumm": {
+    "verse": "5:67",
+    "form": "بَلِّغْ",
+    "root": "بلغ",
+    "gloss": "Convey",
+    "grammar": "An intensive verb in the singular imperative addresses the Messenger.",
+    "parallel": "5:99",
+    "reading": "The command is emphatic, but its object is described as what was revealed. We need reports to connect this command to the occasion and the wording of Ghadīr.",
+    "deep": "mawla"
+  },
+  "manzilah": {
+    "verse": "20:29",
+    "form": "وَزِيرًا",
+    "root": "وزر",
+    "gloss": "A supporting minister",
+    "grammar": "The noun describes a role Moses asks God to create for him. The next verse names Aaron.",
+    "parallel": "20:32",
+    "reading": "Assistance and participation clarify the analogy. The duration of a commission and succession after death are separate questions."
+  },
+  "succession": {
+    "verse": "26:214",
+    "form": "وَأَنْذِرْ",
+    "root": "نذر",
+    "gloss": "And warn",
+    "grammar": "A singular command directs a warning to close kin.",
+    "parallel": "26:215",
+    "reading": "The command identifies the first audience. An appointment at that gathering would have to be established from the reported speech."
+  },
+  "twelve-successors": {
+    "verse": "5:12",
+    "form": "نَقِيبًا",
+    "root": "نقب",
+    "gloss": "A representative",
+    "grammar": "The singular noun follows the number twelve. The covenant concerns the Children of Israel.",
+    "parallel": "7:160",
+    "reading": "A shared number makes comparison possible. It cannot identify later leaders without evidence connecting the two groups."
+  },
+  "fadak": {
+    "verse": "27:16",
+    "form": "وَوَرِثَ",
+    "root": "ورث",
+    "gloss": "And inherited",
+    "grammar": "The completed verb names Solomon as heir and David as predecessor. What passed between them is left unstated.",
+    "parallel": "19:6",
+    "reading": "The same root can raise a question about family property or an inherited role. The legal status of a particular estate needs its own evidence."
+  },
+  "divine-justice": {
+    "verse": "4:40",
+    "form": "يَظْلِمُ",
+    "root": "ظلم",
+    "gloss": "Does injustice",
+    "grammar": "The negation applies to the verb. A tiny measure emphasizes the extent of the denial.",
+    "parallel": "6:160",
+    "reading": "Compare the minimum owed with the extra reward granted. Giving more than is owed need not mean another person receives less."
+  },
+  "infallibility": {
+    "verse": "53:3",
+    "form": "يَنْطِقُ",
+    "root": "نطق",
+    "gloss": "Speaks",
+    "grammar": "A negated present verb is qualified by the phrase about desire.",
+    "parallel": "53:4",
+    "reading": "The following pronoun carries the argument. Identify the speech in view before extending its protection to every possible action."
+  },
+  "occultation": {
+    "verse": "28:5",
+    "form": "اسْتُضْعِفُوا",
+    "root": "ضعف",
+    "gloss": "Were oppressed",
+    "grammar": "This passive plural verb identifies the oppressed by what was done to them.",
+    "parallel": "28:4",
+    "reading": "The preceding narrative supplies a historical group. A later application to the Mahdī calls for a report connecting the two."
+  },
+  "context-1-5": {
+    "verse": "1:5",
+    "form": "نَسْتَعِينُ",
+    "root": "عون",
+    "gloss": "We seek help",
+    "grammar": "The first-person plural verb follows a fronted object, emphasizing the one addressed.",
+    "parallel": "5:2",
+    "reading": "The prayer directs reliance to God. A command to help one another elsewhere tests whether reliance excludes all human assistance."
+  },
+  "context-1-7": {
+    "verse": "1:7",
+    "form": "أَنْعَمْتَ",
+    "root": "نعم",
+    "gloss": "You bestowed favour",
+    "grammar": "The verb addresses God and describes a group through a favour received.",
+    "parallel": "4:69",
+    "reading": "The parallel passage gives several examples of recipients. An example of the favoured path need not exhaust that description."
+  },
+  "context-16-44": {
+    "verse": "16:44",
+    "form": "لِتُبَيِّنَ",
+    "root": "بين",
+    "gloss": "So that you explain",
+    "grammar": "The prefixed lām introduces a purpose. The singular verb addresses the Messenger.",
+    "parallel": "16:64",
+    "reading": "The parallel specifies disagreement as a setting for explanation. Identifying a later interpreter requires further evidence."
+  },
+  "context-19-6": {
+    "verse": "19:6",
+    "form": "يَرِثُنِي",
+    "root": "ورث",
+    "gloss": "He will inherit from me",
+    "grammar": "The suffix refers to the speaker. A second verb brings the family of Jacob into view.",
+    "parallel": "27:16",
+    "reading": "Two lines of inheritance appear together. Ask what could pass through each before assuming that both concern only property."
+  },
+  "context-2-177": {
+    "verse": "2:177",
+    "form": "الْبِرَّ",
+    "root": "برر",
+    "gloss": "Righteousness",
+    "grammar": "An abstract noun frames a description of beliefs and actions.",
+    "parallel": "5:55",
+    "reading": "Prayer and giving occur in descriptions of many faithful people. An exclusive identification depends on the more specific wording and occasion."
+  },
+  "context-2-186": {
+    "verse": "2:186",
+    "form": "قَرِيبٌ",
+    "root": "قرب",
+    "gloss": "Near",
+    "grammar": "The adjective follows the divine first-person declaration in an answer about prayer.",
+    "parallel": "16:44",
+    "reading": "A direct reply about God’s nearness can coexist with the Messenger’s duty to teach. Each passage addresses a different need."
+  },
+  "context-20-109": {
+    "verse": "20:109",
+    "form": "أَذِنَ",
+    "root": "أذن",
+    "gloss": "Gave permission",
+    "grammar": "The verb occurs after an exception and names the Merciful as the one granting permission.",
+    "parallel": "2:255",
+    "reading": "Both passages make permission decisive. A claim about a particular intercessor still needs identification."
+  },
+  "context-20-30": {
+    "verse": "20:30",
+    "form": "أَخِي",
+    "root": "أخو",
+    "gloss": "My brother",
+    "grammar": "The suffix marks the speaker’s relationship to Aaron, who is named immediately before it.",
+    "parallel": "20:29",
+    "reading": "Kinship identifies the man in Moses’ request. An analogy elsewhere can transfer a duty without transferring a biological relationship."
+  },
+  "context-20-32": {
+    "verse": "20:32",
+    "form": "وَأَشْرِكْهُ",
+    "root": "شرك",
+    "gloss": "Let him share",
+    "grammar": "A request with a singular object asks for another person to take part in the speaker’s task.",
+    "parallel": "7:142",
+    "reading": "Sharing a task alongside Moses and acting in his absence are distinct arrangements. Neither expression tells us what happens after death."
+  },
+  "context-21-73": {
+    "verse": "21:73",
+    "form": "يَهْدُونَ",
+    "root": "هدي",
+    "gloss": "They guide",
+    "grammar": "A plural verb describes what the appointed leaders do, qualified by the divine command.",
+    "parallel": "32:24",
+    "reading": "The parallel adds patience and conviction. To infer political control, identify a passage or report assigning that power.",
+    "deep": "imamate"
+  },
+  "context-24-55": {
+    "verse": "24:55",
+    "form": "لَيَسْتَخْلِفَنَّهُمْ",
+    "root": "خلف",
+    "gloss": "He will surely grant them succession",
+    "grammar": "An emphatic verb with a plural object expresses the strength of a promise.",
+    "parallel": "10:14",
+    "reading": "Read the promise alongside its conditions of faith and good works. Emphasis establishes certainty without supplying a calendar date.",
+    "deep": "context-2-30"
+  },
+  "context-26-215": {
+    "verse": "26:215",
+    "form": "وَاخْفِضْ",
+    "root": "خفض",
+    "gloss": "Lower",
+    "grammar": "The command introduces the image of lowering a wing toward the believers who follow.",
+    "parallel": "26:214",
+    "reading": "Compare the audience of the warning with the recipients of gentleness. Following and kinship are different qualifications."
+  },
+  "context-28-4": {
+    "verse": "28:4",
+    "form": "يَسْتَضْعِفُ",
+    "root": "ضعف",
+    "gloss": "He oppresses",
+    "grammar": "An active verb identifies what Pharaoh does to one group. The next verse presents that group in the passive.",
+    "parallel": "28:5",
+    "reading": "The shift from oppressor to oppressed connects the promise to the narrative. Applying the pattern later is a further interpretive step."
+  },
+  "context-3-159": {
+    "verse": "3:159",
+    "form": "وَشَاوِرْهُمْ",
+    "root": "شور",
+    "gloss": "Consult them",
+    "grammar": "A singular command takes a plural object. The following decision is addressed to the singular leader.",
+    "parallel": "42:38",
+    "reading": "Hearing counsel has a clear place. Neither a ballot threshold nor a rule for filling a vacancy is specified here.",
+    "deep": "saqifah"
+  },
+  "context-3-59": {
+    "verse": "3:59",
+    "form": "كَمَثَلِ",
+    "root": "مثل",
+    "gloss": "Like the example of",
+    "grammar": "The prefixed kāf marks comparison. The verse pairs the creation of Jesus with that of Adam.",
+    "parallel": "3:61",
+    "reading": "The comparison has a defined purpose. Use that discipline when assessing how far a shared description in the invitation extends.",
+    "deep": "mubahilah"
+  },
+  "context-3-64": {
+    "verse": "3:64",
+    "form": "سَوَاءٍ",
+    "root": "سوي",
+    "gloss": "Shared or equitable",
+    "grammar": "The qualifier follows the invitation to a common word. The following clauses explain that common ground.",
+    "parallel": "3:61",
+    "reading": "An invitation can seek agreement on worship after a dispute. It does not establish agreement on every disputed point."
+  },
+  "context-32-24": {
+    "verse": "32:24",
+    "form": "صَبَرُوا",
+    "root": "صبر",
+    "gloss": "They persevered",
+    "grammar": "The plural verb describes perseverance alongside conviction and God’s act of appointment.",
+    "parallel": "21:73",
+    "reading": "A quality of those chosen is different from a guarantee that every person with that quality receives the office.",
+    "deep": "imamate"
+  },
+  "context-33-32": {
+    "verse": "33:32",
+    "form": "نِسَاءَ النَّبِيِّ",
+    "root": "نسو",
+    "gloss": "Wives of the Prophet",
+    "grammar": "A direct address to the wives introduces a sequence of feminine plural forms.",
+    "parallel": "33:33",
+    "reading": "The audience is explicit here. The shift in the next verse needs an explanation that accounts for both grammar and setting.",
+    "deep": "purification"
+  },
+  "context-33-34": {
+    "verse": "33:34",
+    "form": "وَاذْكُرْنَ",
+    "root": "ذكر",
+    "gloss": "And remember",
+    "grammar": "This imperative addresses a feminine plural group in connection with their homes.",
+    "parallel": "33:32",
+    "reading": "Compare the return to the wives with the intervening change of pronoun. Continuity supplies evidence about context while leaving the precise group in dispute.",
+    "deep": "purification"
+  },
+  "context-33-6": {
+    "verse": "33:6",
+    "form": "أُمَّهَاتُهُمْ",
+    "root": "أمم",
+    "gloss": "Their mothers",
+    "grammar": "The possessive suffix refers to believers. The phrase relates the Prophet’s wives to them.",
+    "parallel": "4:23",
+    "reading": "A kinship title can carry specific consequences. Each proposed legal extension requires evidence that it follows from this particular relationship."
+  },
+  "context-4-135": {
+    "verse": "4:135",
+    "form": "بِالْقِسْطِ",
+    "root": "قسط",
+    "gloss": "With justice",
+    "grammar": "The prepositional phrase qualifies the duty to uphold justice, even against self or relatives.",
+    "parallel": "5:8",
+    "reading": "Read adverse testimony about kin alongside fairness toward opponents. Loyalty cannot substitute for the same evidentiary standard."
+  },
+  "context-4-58": {
+    "verse": "4:58",
+    "form": "تَحْكُمُوا",
+    "root": "حكم",
+    "gloss": "You judge",
+    "grammar": "The plural verb is qualified by the instruction to act justly between people.",
+    "parallel": "4:59",
+    "reading": "The rule tells judges how to act. Identifying the holders of authority in the following verse is a separate question.",
+    "deep": "obedience-scope"
+  },
+  "context-4-7": {
+    "verse": "4:7",
+    "form": "نَصِيبٌ",
+    "root": "نصب",
+    "gloss": "A share",
+    "grammar": "The repeated noun assigns a share to both men and women in what relatives leave.",
+    "parallel": "4:11",
+    "reading": "The legal principle is broad. Whether a disputed asset belonged to an estate must be established before division."
+  },
+  "context-4-83": {
+    "verse": "4:83",
+    "form": "يَسْتَنْبِطُونَهُ",
+    "root": "نبط",
+    "gloss": "They draw it out",
+    "grammar": "The object suffix refers to the matter under discussion. The verb points to people capable of extracting its significance.",
+    "parallel": "4:59",
+    "reading": "Assessing reports of security or danger is one task. Compare the scope of that task with the command to obey.",
+    "deep": "obedience-scope"
+  },
+  "context-42-11": {
+    "verse": "42:11",
+    "form": "كَمِثْلِهِ",
+    "root": "مثل",
+    "gloss": "Like Him",
+    "grammar": "The comparison occurs under a negation. The verse also affirms hearing and sight.",
+    "parallel": "2:255",
+    "reading": "Read the denial of likeness alongside divine attributes. Human bodily analogies require justification."
+  },
+  "context-5-13": {
+    "verse": "5:13",
+    "form": "نَقْضِهِمْ",
+    "root": "نقض",
+    "gloss": "Their breaking",
+    "grammar": "A verbal noun with a possessive suffix assigns responsibility for violating a covenant.",
+    "parallel": "5:12",
+    "reading": "A breach after a covenant shows that appointing representatives and guaranteeing the conduct of everyone represented are different claims."
+  },
+  "context-5-3": {
+    "verse": "5:3",
+    "form": "أَكْمَلْتُ",
+    "root": "كمل",
+    "gloss": "I completed",
+    "grammar": "The first-person verb makes religion its object and places completion on a particular day.",
+    "parallel": "5:67",
+    "reading": "The time marker matters. To equate that day with a specific proclamation, compare the settings reported for both passages."
+  },
+  "context-5-56": {
+    "verse": "5:56",
+    "form": "يَتَوَلَّ",
+    "root": "ولي",
+    "gloss": "Takes as an ally",
+    "grammar": "The conditional verb is followed by God, the Messenger and the believers.",
+    "parallel": "5:55",
+    "reading": "The repeated root connects allegiance to the preceding verse. The question is whether a general duty and a specific instance can coexist.",
+    "deep": "wilayah"
+  },
+  "context-5-8": {
+    "verse": "5:8",
+    "form": "تَعْدِلُوا",
+    "root": "عدل",
+    "gloss": "You act justly",
+    "grammar": "A negated clause warns against abandoning justice under pressure from hostility.",
+    "parallel": "4:135",
+    "reading": "Hostility and attachment can both distort judgment. A disputed account still needs its own evidence even when it concerns an opponent."
+  },
+  "context-5-99": {
+    "verse": "5:99",
+    "form": "الْبَلَاغُ",
+    "root": "بلغ",
+    "gloss": "The delivery of the message",
+    "grammar": "The noun occurs in a restrictive construction about the Messenger’s charge.",
+    "parallel": "5:67",
+    "reading": "A general duty to communicate allows a particular urgent instruction. It cannot determine which occasion prompted that instruction."
+  },
+  "context-53-4": {
+    "verse": "53:4",
+    "form": "يُوحَىٰ",
+    "root": "وحي",
+    "gloss": "Is revealed",
+    "grammar": "The passive verb qualifies the revelation mentioned in the same clause.",
+    "parallel": "53:3",
+    "reading": "Trace the pronoun to the preceding speech. The wider the proposed protection, the more precisely that speech must be identified."
+  },
+  "context-69-44": {
+    "verse": "69:44",
+    "form": "تَقَوَّلَ",
+    "root": "قول",
+    "gloss": "He fabricated",
+    "grammar": "The verb occurs inside a conditional warning about attributing words to God.",
+    "parallel": "69:45",
+    "reading": "The consequence gives the warning force. Treating the condition as a report of an actual fabrication would reverse the argument."
+  },
+  "context-7-142": {
+    "verse": "7:142",
+    "form": "اخْلُفْنِي",
+    "root": "خلف",
+    "gloss": "Take my place",
+    "grammar": "The imperative addresses Aaron during Moses’ appointed absence. The suffix refers back to Moses.",
+    "parallel": "20:32",
+    "reading": "Delegated responsibility is explicit. A permanent transfer would require evidence beyond this period of absence.",
+    "deep": "context-2-30"
+  },
+  "prophetic-choice": {
+    "verse": "4:59",
+    "form": "الْأَمْرِ",
+    "root": "أمر",
+    "gloss": "The command or affair",
+    "grammar": "The noun is governed by the word for possessors. It describes a sphere of authority.",
+    "parallel": "42:38",
+    "reading": "Compare a duty to obey with consultation about shared affairs. Which matters are already settled by a prophetic direction is the point to establish.",
+    "deep": "obedience-scope"
+  },
+  "prayer-leadership": {
+    "verse": "4:102",
+    "form": "الصَّلَاةَ",
+    "root": "صلو",
+    "gloss": "The prayer",
+    "grammar": "The singular noun identifies the act for which the Messenger arranges a group in a dangerous setting.",
+    "parallel": "4:101",
+    "reading": "Leading worship carries real responsibility. To extend it to succession after an illness, look for a separate statement connecting those duties."
+  },
+  "last-document": {
+    "verse": "2:282",
+    "form": "فَاكْتُبُوهُ",
+    "root": "كتب",
+    "gloss": "Then write it down",
+    "grammar": "The plural imperative refers back to a debt for a fixed term.",
+    "parallel": "2:283",
+    "reading": "The subject here is documenting an obligation. The value of writing things down cannot recover the contents of an unwritten document."
+  },
+  "mawla-meaning": {
+    "verse": "5:67",
+    "form": "بَلِّغْ",
+    "root": "بلغ",
+    "gloss": "Convey",
+    "grammar": "The verse commands delivery. The disputed title mawlā occurs in a report and has a different root.",
+    "parallel": "47:11",
+    "reading": "Compare the Quranic use of mawlā with the words attributed to the Prophet at Ghadīr. A translation must explain what relationship the report asks the audience to recognize.",
+    "deep": "mawla"
+  },
+  "two-trusts-words": {
+    "verse": "3:103",
+    "form": "وَاعْتَصِمُوا",
+    "root": "عصم",
+    "gloss": "Hold fast together",
+    "grammar": "The plural command takes the rope of God as its complement and is reinforced by a warning against division.",
+    "parallel": "3:101",
+    "reading": "The image helps explain an appeal to unity. Compare each report’s objects and verbs before combining separate instructions."
+  },
+  "household-heirs": {
+    "verse": "33:6",
+    "form": "الْأَرْحَامِ",
+    "root": "رحم",
+    "gloss": "Blood relationships",
+    "grammar": "The plural in the expression for relatives accompanies a statement of priority.",
+    "parallel": "8:75",
+    "reading": "Priority between kin and membership in a specially addressed household answer different legal questions. Compare the rules attached to each.",
+    "deep": "purification"
+  },
+  "aaron-exception": {
+    "verse": "7:142",
+    "form": "اخْلُفْنِي",
+    "root": "خلف",
+    "gloss": "Represent me",
+    "grammar": "The imperative is addressed to a named brother in a defined interval.",
+    "parallel": "20:30",
+    "reading": "A shared role supports a meaningful comparison. Excluding prophecy in a later report does not by itself specify the duration of every other role.",
+    "deep": "context-2-30"
+  },
+  "delegation-rank": {
+    "verse": "3:61",
+    "form": "وَأَنْفُسَنَا",
+    "root": "نفس",
+    "gloss": "And our selves",
+    "grammar": "The collective expression is mirrored by “your selves” on the opposite side.",
+    "parallel": "3:59",
+    "reading": "Representation in a solemn encounter has weight. Establishing equality in every office would require a reason to extend that representation beyond the encounter.",
+    "deep": "mubahilah"
+  },
+  "pledge-kinship": {
+    "verse": "42:38",
+    "form": "وَأَمْرُهُمْ",
+    "root": "أمر",
+    "gloss": "And their affair",
+    "grammar": "A plural possessive suffix ties the affair to a community.",
+    "parallel": "33:6",
+    "reading": "If the affair belongs to a community, identify who was entitled to take part. A claim based on kinship calls for a separate test.",
+    "deep": "saqifah"
+  },
+  "uhud-pardon": {
+    "verse": "3:155",
+    "form": "عَفَا",
+    "root": "عفو",
+    "gloss": "He pardoned",
+    "grammar": "The completed verb follows the description of people turning away.",
+    "parallel": "3:152",
+    "reading": "Distinguish an account of conduct from the subsequent pardon. The second can change its consequences while leaving the first intact."
+  },
+  "hidden-hypocrisy": {
+    "verse": "9:101",
+    "form": "تَعْلَمُهُمْ",
+    "root": "علم",
+    "gloss": "You know them",
+    "grammar": "The negative before this singular verb contrasts human knowledge of the group with divine knowledge.",
+    "parallel": "9:100",
+    "reading": "A warning about hidden individuals gives no personal list. Naming a particular individual calls for independent evidence."
+  },
+  "civil-conflict": {
+    "verse": "49:9",
+    "form": "الْمُؤْمِنِينَ",
+    "root": "أمن",
+    "gloss": "The believers",
+    "grammar": "The phrase introduces two fighting groups as belonging to the believers.",
+    "parallel": "49:10",
+    "reading": "The next verse still speaks of brotherhood. Continued membership leaves room for a finding of aggression against one side."
+  },
+  "later-believers": {
+    "verse": "59:10",
+    "form": "سَبَقُونَا",
+    "root": "سبق",
+    "gloss": "They preceded us",
+    "grammar": "The relative clause specifies precedence in faith and follows a request for forgiveness.",
+    "parallel": "4:135",
+    "reading": "Asking forgiveness for predecessors and evaluating a particular act are distinct practices. Consider how the testimony rule applies to people one honours."
+  },
+  "hatib-letter": {
+    "verse": "60:1",
+    "form": "بِالْمَوَدَّةِ",
+    "root": "ودد",
+    "gloss": "With affection",
+    "grammar": "The preposition introduces a relationship expressed toward opponents.",
+    "parallel": "60:8",
+    "reading": "The neighbouring distinction between hostile and peaceful parties matters. Establishing a writer’s inner motive requires the report of the incident."
+  },
+  "slander-burden": {
+    "verse": "24:11",
+    "form": "اكْتَسَبَ",
+    "root": "كسب",
+    "gloss": "Earned",
+    "grammar": "The singular verb follows a phrase assigning a share to each person.",
+    "parallel": "24:15",
+    "reading": "Passing on a rumour can carry responsibility. The separate reference to its chief burden cautions against assigning the same role to everyone."
+  },
+  "basra-authority": {
+    "verse": "33:6",
+    "form": "أُمَّهَاتُهُمْ",
+    "root": "أمم",
+    "gloss": "Their mothers",
+    "grammar": "A plural kinship title describes the Prophet’s wives in relation to the believers.",
+    "parallel": "33:53",
+    "reading": "The text confers a distinctive status. Moving from that status to a military command needs evidence about the authority of the person in that setting."
+  },
+  "siffin-responsibility": {
+    "verse": "49:9",
+    "form": "بَغَتْ",
+    "root": "بغي",
+    "gloss": "It transgressed",
+    "grammar": "The verb refers to one of the two groups, grammatically feminine singular.",
+    "parallel": "6:164",
+    "reading": "A collective action and each participant’s knowledge are different questions. A report identifying a force cannot establish every individual intention."
+  },
+  "delayed-pledge": {
+    "verse": "42:38",
+    "form": "بَيْنَهُمْ",
+    "root": "بين",
+    "gloss": "Among them",
+    "grammar": "A relational expression with a plural suffix locates consultation within the group.",
+    "parallel": "48:10",
+    "reading": "Separate the moment of consultation from a later act of allegiance. A later pledge can establish cooperation without resolving earlier objections.",
+    "deep": "saqifah"
+  },
+  "successor-precedents": {
+    "verse": "42:38",
+    "form": "شُورَىٰ",
+    "root": "شور",
+    "gloss": "Mutual counsel",
+    "grammar": "An abstract noun describes a practice without naming the person who initiates it.",
+    "parallel": "3:159",
+    "reading": "Compare a nomination made after consultation with a decision delegated to a council. Whether either became exclusive must be tested historically.",
+    "deep": "saqifah"
+  },
+  "wudu-feet": {
+    "verse": "5:6",
+    "form": "وَأَرْجُلَكُمْ",
+    "root": "رجل",
+    "gloss": "And your feet",
+    "grammar": "The conjunction links a plural noun to the preceding instructions. The case ending matters when deciding which verb governs it.",
+    "parallel": "4:43",
+    "reading": "Compare the commands to wash and wipe. A search that drops vowel marks cannot adjudicate different recitations or the legal effect of the syntax."
+  },
+  "dry-ablution": {
+    "verse": "4:43",
+    "form": "فَتَيَمَّمُوا",
+    "root": "يمم",
+    "gloss": "Then seek or resort to",
+    "grammar": "The plural imperative introduces an alternative when water is unavailable.",
+    "parallel": "5:6",
+    "reading": "Compare the surfaces named after the command in each passage. The scope of the substitute act need not reproduce every movement of washing."
+  },
+  "combined-prayers": {
+    "verse": "17:78",
+    "form": "لِدُلُوكِ",
+    "root": "دلك",
+    "gloss": "At the sun’s decline",
+    "grammar": "The preposition introduces a time expression, followed by a second boundary associated with night.",
+    "parallel": "11:114",
+    "reading": "A time range describes when prayer belongs. Compare the reports of actual combinations before deriving a rule for each circumstance."
+  },
+  "temporary-marriage": {
+    "verse": "4:24",
+    "form": "اسْتَمْتَعْتُمْ",
+    "root": "متع",
+    "gloss": "You enjoyed or benefited",
+    "grammar": "A second-person plural verb appears in a clause followed by an obligation of payment.",
+    "parallel": "4:25",
+    "reading": "The legal sense of the construction is disputed. A claim of later prohibition also needs chronological evidence beyond the verb."
+  },
+  "fasting-dawn": {
+    "verse": "2:187",
+    "form": "الْخَيْطُ",
+    "root": "خيط",
+    "gloss": "The thread",
+    "grammar": "The noun is contrasted with a dark thread and the clause identifies dawn.",
+    "parallel": "97:5",
+    "reading": "The time marker explains the visible contrast. Reading the image as a test with objects would require a reason to separate it from dawn."
+  },
+  "travel-prayer": {
+    "verse": "4:101",
+    "form": "تَقْصُرُوا",
+    "root": "قصر",
+    "gloss": "You shorten",
+    "grammar": "A plural verb concerns prayer on a journey. A conditional clause mentions fear.",
+    "parallel": "4:102",
+    "reading": "The next verse describes danger in detail. Whether permission survives outside that situation must be tested against the travel reports."
+  },
+  "khums-gains": {
+    "verse": "8:41",
+    "form": "غَنِمْتُمْ",
+    "root": "غنم",
+    "gloss": "You acquired as gain",
+    "grammar": "The verb is followed by a broad expression for what is gained, within a passage on conflict.",
+    "parallel": "8:1",
+    "reading": "Distinguish the range of things captured in a setting from the range of settings to which the rule applies. Ordinary income needs an argument for extension."
+  },
+  "food-scripture": {
+    "verse": "5:5",
+    "form": "وَطَعَامُ",
+    "root": "طعم",
+    "gloss": "And the food",
+    "grammar": "The collective noun is linked to the people given scripture.",
+    "parallel": "5:3",
+    "reading": "Read the permission alongside named prohibitions. A restriction to one kind of food needs evidence beyond the general noun."
+  },
+  "divorce-home": {
+    "verse": "65:1",
+    "form": "تُخْرِجُوهُنَّ",
+    "root": "خرج",
+    "gloss": "You expel them",
+    "grammar": "A prohibition addresses those who could remove women from their homes during the waiting period.",
+    "parallel": "65:6",
+    "reading": "The accommodation instruction sharpens the rule. Consider the expressly stated exception before suggesting an automatic right of eviction."
+  },
+  "oath-expiation": {
+    "verse": "5:89",
+    "form": "يَجِدْ",
+    "root": "وجد",
+    "gloss": "Finds or has the means",
+    "grammar": "A negative conditional phrase introduces the provision for fasting.",
+    "parallel": "58:4",
+    "reading": "Compare how inability triggers a later remedy in another passage. The sequence of conditions matters more than the mere presence of fasting on a list."
+  },
+  "kufa-letters": {
+    "verse": "49:6",
+    "form": "فَتَبَيَّنُوا",
+    "root": "بين",
+    "gloss": "Verify",
+    "grammar": "The plural command follows a condition about the arrival of news.",
+    "parallel": "4:83",
+    "reading": "Count documents, signatures and supporters separately when testing a report. A rule of verification supplies no historical total."
+  },
+  "hurr-prayer": {
+    "verse": "4:102",
+    "form": "فَلْتَقُمْ",
+    "root": "قوم",
+    "gloss": "Let a group stand",
+    "grammar": "The command is followed by a group praying with a leader while taking precautions.",
+    "parallel": "48:10",
+    "reading": "Standing behind a prayer leader and giving a pledge are described by different actions. A political commitment needs evidence of intent or a distinct act."
+  },
+  "route-blocked": {
+    "verse": "4:97",
+    "form": "مُسْتَضْعَفِينَ",
+    "root": "ضعف",
+    "gloss": "Under constraint",
+    "grammar": "A passive participle occurs in an answer about circumstances on earth.",
+    "parallel": "4:98",
+    "reading": "The next verse asks about practical means and an available path. To assess a blocked march, establish what routes remained open from the historical testimony."
+  },
+  "yazid-pledge": {
+    "verse": "48:10",
+    "form": "يُبَايِعُونَكَ",
+    "root": "بيع",
+    "gloss": "They pledge to you",
+    "grammar": "The singular suffix identifies the person receiving a specific pledge.",
+    "parallel": "48:18",
+    "reading": "The parallel identifies an occasion. The status of this pledge cannot guarantee the terms of a later demand made by another ruler."
+  },
+  "water-order": {
+    "verse": "5:8",
+    "form": "شَنَآنُ",
+    "root": "شنأ",
+    "gloss": "Hostility",
+    "grammar": "An expression of hostility is followed by a warning about injustice.",
+    "parallel": "5:2",
+    "reading": "The ethical standard controls how to judge opponents. An order to deny access to water must be established from accounts of the event."
+  },
+  "negotiation-terms": {
+    "verse": "49:6",
+    "form": "بِنَبَإٍ",
+    "root": "نبأ",
+    "gloss": "With news",
+    "grammar": "An indefinite noun identifies what a messenger brings. The instruction that follows concerns checking it.",
+    "parallel": "24:15",
+    "reading": "Distinguish a report about an offer from words heard directly from the speaker. Identify which witness was present for the alleged terms."
+  },
+  "ashura-eve": {
+    "verse": "73:20",
+    "form": "اللَّيْلِ",
+    "root": "ليل",
+    "gloss": "The night",
+    "grammar": "The noun occurs in a description of time spent standing in worship.",
+    "parallel": "73:2",
+    "reading": "The passage supplies a devotional comparison. A request for time to worship has to be distinguished from an offer of surrender by its reported terms."
+  },
+  "companions-choice": {
+    "verse": "33:23",
+    "form": "صَدَقُوا",
+    "root": "صدق",
+    "gloss": "They were true",
+    "grammar": "A plural verb describes fidelity to a covenant.",
+    "parallel": "48:10",
+    "reading": "The verse provides a measure of fidelity. Whether the companions were free to leave on a particular night depends on the words and circumstances reported."
+  },
+  "hurr-return": {
+    "verse": "39:53",
+    "form": "تَقْنَطُوا",
+    "root": "قنط",
+    "gloss": "You despair",
+    "grammar": "The prohibition addresses those who have wronged themselves.",
+    "parallel": "39:54",
+    "reading": "The following invitation to return makes a reversal intelligible. The historical question is whether the reports describe a change of conduct."
+  },
+  "kufa-court": {
+    "verse": "33:33",
+    "form": "الْبَيْتِ",
+    "root": "بيت",
+    "gloss": "The house",
+    "grammar": "The definite noun completes a phrase identifying a household.",
+    "parallel": "11:73",
+    "reading": "Family identity helps explain a claim of standing. It cannot establish that reports from separate audiences preserve one uninterrupted speech.",
+    "deep": "purification"
+  },
+  "earth-inheritance": {
+    "verse": "21:105",
+    "form": "يَرِثُهَا",
+    "root": "ورث",
+    "gloss": "Will inherit it",
+    "grammar": "The object suffix points back to the earth. The subject is described by righteousness.",
+    "parallel": "28:5",
+    "reading": "Compare the promise to the oppressed. Identifying a future fulfilment is a different claim from restricting every application to that event."
+  },
+  "religion-promise": {
+    "verse": "9:33",
+    "form": "لِيُظْهِرَهُ",
+    "root": "ظهر",
+    "gloss": "To make it prevail",
+    "grammar": "A purpose clause refers back to the religion of truth.",
+    "parallel": "61:9",
+    "reading": "The parallel repeats the purpose. Neither repetition supplies a personal name for the agent of a future fulfilment."
+  },
+  "selective-return": {
+    "verse": "27:83",
+    "form": "فَوْجًا",
+    "root": "فوج",
+    "gloss": "A group",
+    "grammar": "An indefinite collective noun is qualified by the phrase about every community.",
+    "parallel": "18:47",
+    "reading": "Compare a selected gathering with the scene in which no one is left behind. A difference in scope raises the question of sequence without settling it."
+  },
+  "hour-knowledge": {
+    "verse": "7:187",
+    "form": "عِلْمُهَا",
+    "root": "علم",
+    "gloss": "Knowledge of it",
+    "grammar": "The feminine suffix refers to the Hour. The verse places knowledge of its time with God.",
+    "parallel": "31:34",
+    "reading": "Recognizing signs and knowing the time are different kinds of knowledge. A calculation needs a warrant for crossing that distinction."
+  },
+  "jesus-death": {
+    "verse": "4:159",
+    "form": "مَوْتِهِ",
+    "root": "موت",
+    "gloss": "His death",
+    "grammar": "The masculine singular suffix leaves the interpreter to identify its antecedent.",
+    "parallel": "4:158",
+    "reading": "Test the preceding reference to Jesus against a reading centred on each individual believer. The suffix is compatible with more than one proposed referent."
+  },
+  "jesus-sign": {
+    "verse": "43:61",
+    "form": "لِلسَّاعَةِ",
+    "root": "سوع",
+    "gloss": "For the Hour",
+    "grammar": "The preposition relates the preceding expression to the Hour. The earlier pronoun requires an antecedent.",
+    "parallel": "43:57",
+    "reading": "The surrounding discussion concerns Jesus. To infer a future event, distinguish what the context suggests from what a report adds."
+  },
+  "mahdi-lineage": {
+    "verse": "33:33",
+    "form": "أَهْلَ الْبَيْتِ",
+    "root": "أهل",
+    "gloss": "The household",
+    "grammar": "The phrase identifies a family collectively. It contains no individual name.",
+    "parallel": "11:73",
+    "reading": "Even if a report narrows descent to one branch of a family, identifying a particular descendant requires a further distinguishing feature.",
+    "deep": "purification"
+  },
+  "mahdi-name": {
+    "verse": "33:5",
+    "form": "لِآبَائِهِمْ",
+    "root": "أبو",
+    "gloss": "By their fathers",
+    "grammar": "A plural kinship noun carries a possessive suffix and follows a command about attribution.",
+    "parallel": "33:4",
+    "reading": "The instruction explains why accurate attribution matters. Compare the actual transmitted wordings before supplying a father’s name in a report."
+  },
+  "absence-birth": {
+    "verse": "28:5",
+    "form": "وَنَجْعَلَهُمْ",
+    "root": "جعل",
+    "gloss": "And make them",
+    "grammar": "The plural object refers to people previously described as oppressed.",
+    "parallel": "28:4",
+    "reading": "A promise of reversal can be applied to a future leader. A birth is a datable historical claim that requires testimony of its own.",
+    "deep": "jaail"
+  },
+  "reappearance-date": {
+    "verse": "7:187",
+    "form": "بَغْتَةً",
+    "root": "بغت",
+    "gloss": "Suddenly",
+    "grammar": "The expression describes the manner of arrival of the Hour.",
+    "parallel": "7:188",
+    "reading": "Before transferring a timing rule, establish that the Hour and the reappearance under discussion are the same event. Separate reports are needed to date either claim."
+  }
+}

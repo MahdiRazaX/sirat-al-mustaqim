@@ -1,24 +1,52 @@
 import Link from "next/link";
-import { useState } from "react";
+import {wordLabels} from "./word-finder";
+import {useSearchParams} from "next/navigation";
+import { Suspense, useState } from "react";
 import type { Heritage, VerseStudy } from "../lib/verse-study";
 import { topics } from "../lib/topics";
 import { readerURL } from "../lib/quran-reference";
 import { evidenceKey } from "../lib/evidence-search";
 import { extended, groups } from "../lib/expanded";
 import {areas,sections,reassessments} from "../lib/reassessment";
-import { debateFor } from "../lib/debates";
+import { debateFor, originals } from "../lib/debates";
 
-export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {originalsOnly?:boolean;studies:VerseStudy[];mizan:boolean;heritage:Heritage[]}) {
-  const [subject,setSubject]=useState("");
-  const [section,setSection]=useState("");
-  const [compact,setCompact]=useState(true);
-  const options=Array.from(reassessments.values()).filter(r=>!originalsOnly||studies.some(s=>s.id===r.id));
+type DirectoryProps={originalsOnly?:boolean;studies:VerseStudy[];mizan:boolean;heritage:Heritage[]};
+export function StudyDirectory(props:DirectoryProps){
+  return <Suspense fallback={<p>Preparing the index…</p>}><Directory {...props}/></Suspense>;
+}
+function Directory({studies,mizan,heritage,originalsOnly=false}:DirectoryProps) {
+  const params=useSearchParams();
+  const read=(key:string)=>params.get(key)?.slice(0,120)??"";
+  function filter(changes:Record<string,string>){
+    const url=new URL(window.location.href);
+    for(const [k,v] of Object.entries({show:"",...changes})){
+      if(v)url.searchParams.set(k,v);else url.searchParams.delete(k);
+    }
+    window.history.replaceState(null,"",url);
+  }
+  const showAll=read("show")==="all";
+  const result=mizan?read("finding"):"";
+  const outcomes=new Map(studies.map(s=>[s.id,debateFor(s)]));
+  const states=Array.from(outcomes.values());
+  const tally=[
+    ["","All",studies.length],
+    ["finding","Findings",states.filter(s=>s&&!s.open).length],
+    ["open","Open",states.filter(s=>s?.open).length],
+    ["pending","Pending",states.filter(s=>!s).length]
+  ] as const;
+  const options=Array.from(reassessments.values()).filter(r=>outcomes.has(r.id));
+  const subjects=areas.filter(name=>options.some(r=>r.area===name));
+  const subject=subjects.includes(read("subject"))?read("subject"):"";
   const branches=sections.filter(name=>options.some(s=>s.section===name&&s.area===subject));
-  const [query, setQuery] = useState("");
-  const matches = (text:string) => evidenceKey(query).split(" ").every(word=>evidenceKey(text).includes(word));
-  const [area,setArea]=useState("");
-  const [confidence, setConfidence] = useState("");
-  const [collection, setCollection] = useState("");
+  const section=branches.includes(read("section"))?read("section"):"";
+  const compact=read("display")!=="summary";
+  const [query,setQuery]=useState(read("q"));
+  const matches=(text:string)=>evidenceKey(query).split(" ").every(word=>evidenceKey(text).includes(word));
+  const area=originalsOnly?"":read("series");
+  const confidence=mizan?read("confidence"):"";
+  const collection=mizan?"":read("collection");
+  const verseCount=topics.filter(t=>t.id.startsWith("context-")).length;
+  const advanced=!!(area||confidence||collection);
   const collections = Array.from(new Set([...studies.flatMap(s => s.guide?.dossier?.collections ?? []), ...heritage.map(h=>h.collection)])).sort();
   const records = mizan || area || subject ? [] : heritage.filter(h=>(!collection || h.collection===collection) && matches([h.title,h.locator,h.collection].join(" ")));
   const available = topics.flatMap(topic => {
@@ -26,69 +54,91 @@ export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {or
     if(subject && classification?.area!==subject)return [];
     if(section && classification?.section!==section)return [];
     const group=extended.get(topic.id)?.group ?? (topic.id.startsWith("context-")?"Verse studies":"Original debates");
-    if (area && area!==group) return [];
+    if (area==="Additional questions" ? !extended.has(topic.id) : area && area!==group) return [];
     const study = studies.find(s => s.id === topic.id && s.surah + ":" + s.ayah === topic.verse);
-    const decision=study && debateFor(study);
-    return study && (!mizan || !confidence || decision?.assessment.confidence===confidence) && matches([topic.name,topic.verse,study.title,study.id,classification?.area,classification?.section,...topic.aliases,decision?.question,decision?.winner,decision?.loser,decision?.review?.alignment,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
+    const decision=outcomes.get(topic.id);
+    if(result&&result!==(!decision?"pending":decision.open?"open":"finding"))return [];
+    return study && (!mizan || !confidence || decision?.assessment.confidence===confidence) && matches([topic.name,topic.verse,wordLabels(topic.id),study.title,study.id,classification?.area,classification?.section,...topic.aliases,decision?.question,decision?.winner,decision?.loser,decision?.review?.alignment,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
   });
   function changeSubject(value:string){
-    setSubject(value);setSection("");setArea("");setCollection("");
+    filter({subject:value,section:"",collection:""});
   }
-  return <section className="study-directory" id="directory" tabIndex={-1}>
+  const filtered=!!(query||subject||advanced||result);
+  const list=showAll?available:available.slice(0,20);
+  return <section className="study-directory study-layout" id="directory" tabIndex={-1}>
     <div className="directory-heading">
-      <div>
-        <p>{originalsOnly ? "Each AI verdict weighs the individual texts, the combined evidence and the consistency of both arguments. Open a question to see the Sunni and Twelver Shia cases side by side." : mizan ? "Choose a subject, then narrow it to a question. Each scale compares two arguments. A level scale means the evidence leaves the question open."
-          : "Read Sunni and Twelver Shia sources by topic, compare two reports or explore how each report was transmitted."}</p>
-        <div className="study-links">
-          {mizan && <Link href="/mizan/prophetic-choice/">Who was to lead after the Prophet? →</Link>}
-          {mizan && (originalsOnly ? <Link href="/mizan/">All 100 studies</Link> : <Link className="review-index-link" href="/mizan/verdicts/">16 cumulative verdicts →</Link>)}
-          {mizan ? <Link href="/methodology/">How we decide</Link> : <a href="#archive">Browse all source records</a>}
-          <Link href="/turath/readings/">The Household in Quran and practice</Link>
-          <Link href="/turath/readings/#books">Browse the new books</Link>
-          <Link href="/search/">Search the collection</Link>
-        </div>
+      {mizan?<><nav className="study-links" aria-label="Study tools">
+        {originalsOnly&&<Link href="/mizan/">← All {topics.length} studies</Link>}
+        <Link href="/dalalah/">Dalālah · Word studies</Link><Link href="/methodology/">How we decide</Link>
+      </nav>
+      {originalsOnly&&<p>The first {studies.length} questions are one collection within Mizan. Counts reflect the current edition.</p>}
+      <div className="dl-counts" role="group" aria-label="Filter by finding">
+        {tally.map(([key,label,count])=>key==="pending"&&!count?null:
+          <button type="button" key={key} aria-pressed={key===result} onClick={()=>filter({finding:key})}>
+            <strong>{count}</strong> {label}
+          </button>)}
       </div>
+      {!originalsOnly&&<details className="dl-fold dl-scope">
+        <summary>How do the {originals.size} original debates fit in?</summary>
+        <p>The collection began with {originals.size} debates. We added {verseCount} verse studies and {extended.size} further questions. Each of the {topics.length} studies weighs one claim. A finding favours an argument on that claim. An open question has no clear winner.</p>
+        <Link href="/mizan/verdicts/">Browse the original debates →</Link>
+      </details>}
+      </>:<a href="#archive">Browse all source records →</a>}
     </div>
+    <div className="dl-catalogue">
     <div className="topic-shelf">
+      <p className="eyebrow">Subjects</p>
       <div className="topic-areas" role="group" aria-label="Browse by subject">
-        {["",...areas.filter(name=>options.some(r=>r.area===name))].map(name=>
+        {["",...subjects].map(name=>
           <button key={name} type="button" aria-pressed={subject===name} onClick={()=>changeSubject(name)}>
             {name||"All subjects"} <span>{name?options.filter(r=>r.area===name).length:options.length}</span>
           </button>)}
       </div>
-      {subject&&<div className="topic-sections" role="group" aria-label="Subcategories">
-        {["",...branches].map(name=><button type="button" key={name} aria-pressed={section===name}
-          onClick={()=>setSection(name)}>{name||"All in "+subject}</button>)}
-      </div>}
     </div>
+    <div className="dl-results">
     <div className="search-options directory-search">
-      <label>Find a topic or verse<input type="search" value={query} placeholder="Fadak, Saqifah, 2:255…" onChange={e=>setQuery(e.target.value)}/></label>
-      {!originalsOnly && <label>Study area<select value={area} onChange={e=>{setSubject("");setSection("");setArea(e.target.value);setCollection("")}}>
-        <option value="">All studies</option>
-        {["Original debates","Verse studies",...groups].map(name=><option key={name}>{name}</option>)}
-      </select></label>}
-      {mizan && <label>Verdict confidence<select value={confidence} onChange={e=>setConfidence(e.target.value)}>
-        <option value="">All levels</option>
-        {["High","Moderate","Limited"].map(level=><option key={level}>{level}</option>)}
-      </select></label>}
-      {query && <button type="button" className="text-link" onClick={()=>setQuery("")}>Clear search</button>}
+      <label>Find a topic or verse<input type="search" dir="auto" maxLength={120} value={query} placeholder="Mubāhalah, 3:61, نفس…" onChange={e=>{setQuery(e.target.value);filter({q:e.target.value})}}/></label>
+      <label className="dl-mobile">Subject<select aria-label="Subject" value={subject} onChange={e=>changeSubject(e.target.value)}>
+        <option value="">All subjects</option>
+        {subjects.map(name=><option key={name} value={name}>{name} ({options.filter(o=>o.area===name).length})</option>)}
+      </select></label>
+      <details className="dl-filter" open={advanced||undefined}>
+        <summary>Filters{advanced?" · on":""}</summary>
+        <div>
+        {!originalsOnly && <label>Study area<select value={area} onChange={e=>filter({series:e.target.value,collection:""})}>
+          <option value="">All studies</option>
+          <option value="Original debates">Original debates ({originals.size})</option>
+          <option value="Verse studies">Verse studies ({verseCount})</option>
+          <option value="Additional questions">Additional questions ({extended.size})</option>
+          <optgroup label="Within additional questions">{groups.map(name=><option key={name}>{name}</option>)}</optgroup>
+        </select></label>}
+        {mizan && <label>Verdict confidence<select value={confidence} onChange={e=>filter({confidence:e.target.value})}>
+          <option value="">All levels</option>
+          {["High","Moderate","Limited"].map(level=><option key={level}>{level}</option>)}
+        </select></label>}
+        </div>
+      </details>
     </div>
-    {!mizan && !area && collections.length>0 && <div className="collection-filters" role="group" aria-label="Filter accounts">
-      {["", ...collections].map(c => <button key={c} aria-pressed={c===collection} onClick={()=>setCollection(c)}>{c || "All accounts"}</button>)}
+    {subject&&<div className="topic-sections" role="group" aria-label="Subcategories">
+      {["",...branches].map(name=><button type="button" key={name} aria-pressed={section===name}
+        onClick={()=>filter({section:name})}>{name||"All in "+subject}</button>)}
     </div>}
-    <p className="muted" role="status">{available.length} of {studies.length} {mizan ? "debates" : "topics"}{!mizan && !area && !subject && heritage.length>0 && " · "+records.length+" of "+heritage.length+" independent records"}</p>
+    {!mizan && !area && !subject && collections.length>0 && <div className="collection-filters" role="group" aria-label="Filter accounts">
+      {["", ...collections].map(c => <button key={c} aria-pressed={c===collection} onClick={()=>filter({collection:c})}>{c || "All accounts"}</button>)}
+    </div>}
+    <div className="directory-actions">
+      <p className="muted" role="status">Showing {list.length} of {available.length} {mizan?"studies":"topics"}{!mizan && !area && !subject && heritage.length>0 && " · "+records.length+" of "+heritage.length+" independent records"}</p>
+      {mizan&&!!list.length&&<button className="text-link" type="button" onClick={()=>filter({display:compact?"summary":"",show:showAll?"all":""})}>{compact?"Show argument summaries":"Show questions only"}</button>}
+      {filtered&&<button className="text-link" type="button" onClick={()=>{setQuery("");filter({subject:"",q:"",section:"",confidence:"",series:"",finding:"",collection:""})}}>Clear filters</button>}
+    </div>
+    {!available.length&&!records.length&&<p>No results. Clear a filter or try a different word.</p>}
     {records.length>0 && <section className="heritage-index">
       <h3>Heritage readings</h3>
       <p>Draft accounts and catalogue notes · No Mizan finding</p>
       {records.map(h=><p key={h.id}><a href={"#heritage-"+h.id}>{h.title}</a><br/><span className="muted">{h.collection} · {h.edition}</span></p>)}
     </section>}
-    {originalsOnly && <p className="credit">26 December 2026 · OpenAI Codex · AI self-review</p>}
-    <div className="directory-actions">
-      <button className="text-link" type="button" onClick={()=>setCompact(!compact)}>{compact?"Show argument summaries":"Show questions only"}</button>
-      {(area||query||confidence||subject||collection)&&<button className="text-link" type="button" onClick={()=>{changeSubject("");setQuery("");setConfidence("")}}>Clear filters</button>}
-    </div>
-    <ol className={compact?"questions-only":""}>{available.map(({topic,study}) => {
-      const verdict = mizan && debateFor(study);
+    <ol className={compact?"questions-only":""}>{list.map(({topic,study}) => {
+      const verdict = mizan && outcomes.get(study.id);
       const href = "/mizan/"+study.id+"/";
       return <li key={study.id}>
         <div>
@@ -101,7 +151,7 @@ export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {or
           {verdict && <p className="credit verdict-confidence">{verdict.open?"Open · ":null}{verdict.assessment.confidence} confidence · <Link prefetch={false} href={href+"#"+study.id+"-criteria"}>Five criteria</Link></p>}
           {verdict && !verdict.open && verdict.review && <p className="position-note">{verdict.review.alignment}</p>}
         </div>
-        <div className="study-links">
+        <div className="study-links dl-row-links">
           {mizan ? <Link href={href} prefetch={false}>Read assessment →</Link> : <a href={"#"+study.id+"-sources"}>Open sources →</a>}
           <Link href={readerURL(study.surah,study.ayah)}>{topic.related ? "Related verse" : "Quran"} {topic.verse}</Link>
           {mizan ? <Link href={"/turath/#"+study.id+"-sources"}>{study.references.length} sources</Link>
@@ -109,6 +159,8 @@ export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {or
         </div>
       </li>;
     })}</ol>
+    {available.length>20&&<button type="button" className="dl-more" onClick={()=>{filter({show:showAll?"":"all"});if(showAll)document.getElementById("directory")?.focus()}}>{showAll?"Show first 20":"Show all "+available.length+(mizan?" studies":" topics")}</button>}
+    </div></div>
   </section>;
 }
 

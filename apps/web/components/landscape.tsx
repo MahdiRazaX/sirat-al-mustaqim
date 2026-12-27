@@ -259,17 +259,14 @@ function paint(el: HTMLCanvasElement, scene: Scene) {
             }
             last = pts;
         }
-        const wash = c.createRadialGradient(W * .5, H * .34, H * .25, W * .5, H * .3, W * .54 + H * .22);
+        const wash = c.createRadialGradient(W * .5, H * .39, H * .12, W * .5, H * .39, Math.max(W * .29, H * .46));
         wash.addColorStop(0, '#fbf7ebf2');
         wash.addColorStop(.37, '#fbf7ebcc');
         wash.addColorStop(.83, '#fbf7eb21');
         wash.addColorStop(1, '#fbf7eb00');
         c.fillStyle = wash;
         c.fillRect(0, 0, W, H);
-        if (small) {
-            c.fillStyle = gradient(0, H, ['#fbf7ebd6', '#fbf7ebd7', '#fbf7eb00']);
-            c.fillRect(0, 0, W, H);
-        }
+
     }
     for (let j = 0; j < 6; j++) {
         const x = W * (desert ? .53 : .15) + R() * W * .12, y = H * (desert ? .18 : .24) + R() * 26, s = 2 + R() * 4;

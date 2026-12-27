@@ -39,7 +39,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   const [,target,expected] = fragment.split("~");
   const hash = pinned ? target : fragment;
   const topic = hash ? topics.filter(t => hash === t.id || hash.startsWith(t.id + "-")).sort((a,b)=>b.id.length-a.id.length)[0] : undefined;
-  const sequence = mizan && topic && originals.has(topic.id) ? topics.filter(t=>originals.has(t.id)) : topics;
+  const sequence = mizan && originalsOnly ? topics.filter(t=>originals.has(t.id)) : topics;
   const nextTopic = topic ? sequence[(sequence.indexOf(topic) + 1) % sequence.length] : undefined;
 
   const comparisonTopic=crossReadings.find(r=>r.id===topic?.id)?.parent;
@@ -103,23 +103,27 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   const backLinks=<nav className="study-links back-links" aria-label="Browse">
     {initialId ? <Link href="/mizan/">← All debates</Link>
       : <a href="#directory">← {mizan ? "All debates" : "Sources by topic"}</a>}
-    {mizan && topic && originals.has(topic.id) && <Link href="/mizan/verdicts/">All 16 verdicts</Link>}
+    {mizan && topic && originals.has(topic.id) && <Link href="/mizan/verdicts/">Original debates</Link>}
     {!mizan && !archive && <a href="#archive">All source records</a>}
     {topic && <Link href={mizan ? "/turath/#"+topic.id+"-sources" : "/mizan/"+topic.id+"/"}>{mizan ? "Sources in Turath" : "Debate verdict"}</Link>}
   </nav>;
   const body=<>
-    {!mizan && <nav className="study-links" aria-label="Turath collections">
-      <Link href="/turath/stories/">Living history</Link>
-      <Link href="/turath/library/">Browse hadith by book</Link>
-      <Link href="/turath/hadith/">Hadith search</Link>
-      <Link href="/explore/">Quran studies</Link>
-      <Link href="/turath/readings/">Books and reports</Link>
-      <Link href="/turath/history/">Five historical comparisons</Link>
-      <Link href="/timeline/">Timeline and biographies</Link>
-    </nav>}
     {directory ? <header className="reader-title">
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
-      <h1>{originalsOnly ? "16 cumulative verdicts" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
+      <h1>{originalsOnly ? "Original debates" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
+      {!mizan && <nav className="turath-start" aria-label="Find sources">
+        <Link href="/turath/hadith/">Search hadith<small>Search Sunni and Twelver Shia collections</small></Link>
+        <Link href="/turath/library/">Browse books<small>Find a Twelver Shia work or numbered report</small></Link>
+        <Link href="/timeline/">Explore history and people<small>Read the timeline and biographies</small></Link>
+      </nav>}
+      {!mizan && <details className="dl-fold"><summary>More reading collections</summary>
+        <nav className="study-links" aria-label="Reading collections">
+          <Link href="/turath/stories/">Illustrated stories</Link>
+          <Link href="/turath/history/">Historical comparisons</Link>
+          <Link href="/turath/readings/">Books and reports</Link>
+          <Link href="/explore/">Quran studies</Link>
+        </nav>
+      </details>}
     </header> : !desk && <>
       {backLinks}
       <h1 className="sr-only">{topic?.name ?? (mizan ? "Mizan" : "Turath")}</h1>
