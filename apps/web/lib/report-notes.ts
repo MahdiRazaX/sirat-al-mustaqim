@@ -143,5 +143,91 @@ export const readings=new Map<string,Reading>([
     finding:"A report through al-Bāqir connects adherence to ʿAlī with the image of the rope and locates the Mahdi among al-Ḥusayn’s descendants. This is more specific than a statement of Fāṭimid descent.",
     limit:"The next report follows another route and only speaks of affection. The Arabic and English displays here also differ on Abī Muskān versus Ibn Muskān. Verify the name and grade independently.",
     routes:[["Zakariyyā al-Muʾmin","Abī Muskān (Arabic display)","Zayd, client of Ibn Hubayrah","Imam al-Bāqir"]],parallels:[love,"abudawud-4284"]
+  }],
+  ["muslim-2725a",{
+    title:"A prayer taught to ʿAlī",focus:"Guidance",terms:"اهدني سددني علي straight path arrow",
+    finding:"ʿAlī reports being taught to ask for guidance and accuracy. The road and the flight of an arrow give two images for staying on course.",
+    limit:"The report supplies a living example of a guide who also seeks guidance. It does not identify a single referent for the path in 1:6.",
+    routes:[["Ibn Idrīs","ʿĀṣim ibn Kulayb","Abū Burdah","ʿAlī"]],
+    grade:"Muslim · included in his Ṣaḥīḥ",parallels:["muslim-395a","thaqalayn-28-1-22-3"]
+  }],
+  ["bukhari-6491",{
+    title:"When an intention becomes a deed",focus:"Divine justice",terms:"حسنات سيئات ابن عباس reward",
+    finding:"Ibn ʿAbbās attributes a distinction to the Prophet between intending good and performing it. A completed good deed can receive many times its value. The completed wrong is entered once.",
+    limit:"The comparison illustrates asymmetric accounting. It does not specify a uniform multiplier for every person or resolve all cases of abandoned intentions.",
+    routes:[["ʿAbd al-Wārith","Jaʿd Abū ʿUthmān","Abū Rajāʾ al-ʿUṭāridī","Ibn ʿAbbās"]],
+    grade:"Al-Bukhārī · included in his Ṣaḥīḥ",parallels:["muslim-2577a","thaqalayn-2-1-136-5"]
+  }],
+  ["muslim-1825",{
+    title:"Abū Dharr asks for office",focus:"Fitness to govern",terms:"أمانة أبو ذر authority trust appointment",
+    finding:"In Abū Dharr’s account the Prophet answers a personal request for appointment by questioning his capacity and stressing accountability. Personal merit and fitness for a particular office can come apart.",
+    limit:"An administrative appointment is an analogy here. This answer neither interprets Abraham’s covenant in 2:124 nor supplies a rule for every person who once did wrong.",
+    routes:[["Bakr ibn ʿAmr","Al-Ḥārith ibn Yazīd al-Ḥaḍramī","Ibn Ḥujayrah al-Akbar","Abū Dharr"]],
+    grade:"Muslim · included in his Ṣaḥīḥ",parallels:["thaqalayn-1-4-2-4","bukhari-3455"]
+  }],
+  ["thaqalayn-8-1-341-1",{
+    title:"Who was brought to the pledge?",focus:"Saqīfah and its aftermath",terms:"سلمان بيعة مكرها فبايع سلمان المقداد",
+    finding:"The account attributed to al-Bāqir names al-Miqdād, Abū Dharr and Salmān as holdouts. The Arabic moves from a plural refusal to a singular description of the Commander of the Faithful being brought under compulsion and then pledging.",
+    limit:"The displayed English shifts the pledge under threat to a plural subject. This is a translation problem. The account gives no date for that scene. Compare the later reconciliation in Bukhārī 4240 before equating the two episodes. The displayed chain begins with Ḥanān.",
+    routes:[["Ḥanān","His father","Abū Jaʿfar al-Bāqir"]],
+    grade:"Thaqalayn cites al-Majlisī, Mirʾāt al-ʿuqūl 16/213, as ḥasan or muwaththaq. Al-Behbūdī’s non-inclusion gives no reason here.",
+    parallels:["bukhari-4240","bukhari-7219"]
+  }],
+  ["bukhari-3455",{
+    title:"Which pledge has priority?",focus:"Succession",terms:"بيعة خلفاء بني إسرائيل Abu Hurayrah caliphs",
+    finding:"Abū Hurayrah contrasts a succession of prophets in Israel with multiple caliphs after the final prophet. The instruction gives priority to the earlier pledge and holds rulers accountable to God.",
+    limit:"The priority rule can order rival claims once a valid pledge exists. The report leaves the validity conditions of the first pledge unstated. It does not name a successor or resolve a claim of prior designation.",
+    routes:[["Shuʿbah","Furāt al-Qazzāz","Abū Ḥāzim","Abū Hurayrah"]],
+    grade:"Al-Bukhārī · included in his Ṣaḥīḥ",parallels:["bukhari-7219","thaqalayn-1-4-64-4"]
+  }],
+  ["thaqalayn-1-4-52-1",{
+    title:"What authority was entrusted to the Prophet?",focus:"Religious instruction",terms:"فوض علي أطيعوا إسحاق authority delegation",
+    finding:"The first route attributes to al-Ṣādiq an argument from the Prophet’s character and the duty to obey him. The Arabic goes on to name ʿAlī as entrusted. The English makes a wider reference to the Imams explicit.",
+    limit:"The character passage is 68:4. The displayed English cites 64:4, which concerns divine knowledge. The appended route ends at al-Bāqir and reports similarity without repeating the text. It cannot confirm each word of the first route.",
+    routes:[["Ṣafwān ibn Yaḥyā","ʿĀṣim ibn Ḥumayd","Abū Isḥāq al-Naḥwī","Imam al-Ṣādiq"],["Ibn Abī Najrān","ʿĀṣim ibn Ḥumayd","Abū Isḥāq","Imam al-Bāqir"]],
+    shared:["ʿĀṣim ibn Ḥumayd"],grade:"Thaqalayn lists non-inclusion by al-Behbūdī without a reason. No positive grade assigned here.",
+    parallels:["muslim-2363","abudawud-3646"]
+  }],
+  ["thaqalayn-8-1-143-1",{
+    title:"The ring and the desert",focus:"Kursī",terms:"كرسي عرش زينب chair throne",
+    finding:"In the closing comparisons the report attributed to al-Ṣādiq puts the Kursī above the veils and then compares it with the Throne. Read the references to 2:255 and 20:5 in sequence.",
+    limit:"The English rendering uses throne language for both. The sequence distinguishes the two terms, but the analogy offers no physical units. A short closing variant changes the placement of the veils.",
+    routes:[["Ṣafwān","Khalaf ibn Ḥammād","Al-Ḥusayn ibn Zayd al-Hāshimī","Imam al-Ṣādiq"]],
+    grade:"The displayed al-Majlisī entry begins majhūl. The rest of the text and the volume reference need a print check.",parallels:["muslim-810"]
+  }],
+  ["thaqalayn-1-4-126-1",{
+    title:"Who gives the list of successors?",focus:"Twelve leaders",terms:"الخضر أبو جعفر الثاني اثنا عشر twelve",
+    finding:"In the account related by Imam al-Jawād, a visitor identifies a succession through the family and describes the last figure by descent while withholding his name. The testimony occurs inside the narrative.",
+    limit:"The chain to the Imam and the earlier meeting narrated by him are distinct questions. Reading this sequence into Jābir’s report of a number requires an argument that both speakers describe the same office.",
+    routes:[["A group of the compiler’s teachers","Aḥmad ibn Muḥammad al-Barqī","Abū Hāshim Dāwūd al-Jaʿfarī","Imam al-Jawād"]],
+    grade:"Al-Majlisī · ṣaḥīḥ · Mirʾāt al-ʿuqūl 6/203, as recorded by Thaqalayn.",parallels:["bukhari-7222","muslim-1821a"]
+  }],
+  ["thaqalayn-1-4-80-5",{
+    title:"Absence and a disputed birth",focus:"Occultation",terms:"غيبة زرارة ولادة المنتظر",
+    finding:"Zurārah reports a prediction of absence before the rising and conflicting claims about a birth. The account also addresses how the believer should respond to uncertainty.",
+    limit:"This is a description of expected doubt. Establishing a particular birth needs historical evidence beyond the prediction. The report does not identify the original audience of 28:5.",
+    routes:[["ʿAbd Allāh ibn Mūsā","ʿAbd Allāh ibn Bukayr","Zurārah","Imam al-Ṣādiq"]],
+    grade:"Al-Majlisī · majhūl · Mirʾāt al-ʿuqūl 4/39, as displayed by Thaqalayn.",parallels:["thaqalayn-1-4-80-1","abudawud-4284"]
+  }],
+  ["thaqalayn-1-4-130-5",{
+    title:"A grant during the Prophet’s lifetime",focus:"Fadak",terms:"فدك موسى المهدي gift",
+    finding:"The account sets Mūsā al-Kāẓim before the Abbasid al-Mahdī. Its argument depends on Fāṭimah receiving Fadak while the Prophet was alive. If that transfer was complete, the inheritance dispute starts from the wrong premise.",
+    limit:"The transmitter tentatively identifies an intermediary as al-Sayyārī. The account presents the earlier transaction through a later exchange. It is not a surviving deed of conveyance.",
+    routes:[["ʿAlī ibn Muḥammad ibn ʿAbd Allāh","Uncertain intermediary, possibly al-Sayyārī","ʿAlī ibn Asbāṭ"]],
+    grade:"Al-Majlisī · majhūl · Mirʾāt al-ʿuqūl 6/267, as displayed by Thaqalayn.",parallels:["bukhari-4240","muslim-1759a"]
+  }],
+  ["thaqalayn-28-1-30-2",{
+    title:"A quotation inside an argument",focus:"Manzilah",terms:"هارون موسى سعد المنزلة",
+    finding:"The response attributed to Imam ʿAlī ibn al-Ḥusayn appeals to Saʿīd ibn al-Musayyib’s citation from Saʿd. Aaron’s exceptional position becomes the basis of an argument about rank.",
+    limit:"The displayed route below concerns the conversation. Its embedded appeal goes back to Saʿd, also a witness in the Sunni material. A new argumentative setting adds reception history without automatically adding an eyewitness.",
+    routes:[["Jaʿfar ibn Muḥammad ibn ʿUmārah","His father","Abū Khālid al-Kābulī"]],
+    parallels:["bukhari-4416","muslim-2404a","thaqalayn-28-1-30-1"]
+  }],
+  ["tirmidhi-3788",{
+    title:"How many voices support the wording?",focus:"Thaqalayn",terms:"عترة تمسكتم الأعمش حبيب عطية",
+    finding:"The Arabic joins an Abū Saʿīd branch to a Zayd branch before giving the wording about holding fast and the two remaining together. Both pass through al-Aʿmash. The English introduction foregrounds Zayd.",
+    limit:"A common text after two routes cannot establish that each branch separately preserved every clause. Compare the distinct charge concerning the family in Muslim 2408a.",
+    shared:["Al-Aʿmash"],routes:[["Al-Aʿmash","ʿAṭiyyah","Abū Saʿīd"],["Al-Aʿmash","Ḥabīb ibn Abī Thābit","Zayd ibn Arqam"]],
+    grade:"Al-Tirmidhī · ḥasan gharīb. Darussalam · ṣaḥīḥ, as displayed on Sunnah.com.",parallels:["muslim-2408a","muslim-2408d","thaqalayn-28-1-33-1"]
   }]
 ]);

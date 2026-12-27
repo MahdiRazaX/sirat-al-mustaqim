@@ -292,6 +292,23 @@
     "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
   },
   {
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "3455 · Book 60 · 122",
+    "edition": "Sunnah.com · digital edition · checked 27 December 2026",
+    "tradition": "Sunni",
+    "url": "https://sunnah.com/bukhari:3455",
+    "id": "bukhari-3455",
+    "links": [
+      {
+        "study": "succession",
+        "role": "Dossier comparison"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
     "id": "bukhari-3706",
     "url": "https://sunnah.com/bukhari:3706",
     "work": "Ṣaḥīḥ al-Bukhārī",
@@ -570,6 +587,23 @@
       {
         "study": "divine-justice",
         "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "6491 · Book 81 · 80",
+    "edition": "Sunnah.com · digital edition · checked 27 December 2026",
+    "tradition": "Sunni",
+    "url": "https://sunnah.com/bukhari:6491",
+    "id": "bukhari-6491",
+    "links": [
+      {
+        "study": "divine-justice",
+        "role": "Dossier comparison"
       }
     ],
     "routes": [],
@@ -969,6 +1003,23 @@
     "assessment": "Muslim · included in his Ṣaḥīḥ"
   },
   {
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "1825 · Book 33 · 19",
+    "edition": "Sunnah.com · digital edition · checked 27 December 2026",
+    "tradition": "Sunni",
+    "url": "https://sunnah.com/muslim:1825",
+    "id": "muslim-1825",
+    "links": [
+      {
+        "study": "imamate",
+        "role": "Dossier comparison"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
     "id": "muslim-2363",
     "url": "https://sunnah.com/muslim:2363",
     "work": "Ṣaḥīḥ Muslim",
@@ -1214,6 +1265,23 @@
       {
         "study": "context-16-44",
         "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "2725a · Book 48 · 104",
+    "edition": "Sunnah.com · digital edition · checked 27 December 2026",
+    "tradition": "Sunni",
+    "url": "https://sunnah.com/muslim:2725a",
+    "id": "muslim-2725a",
+    "links": [
+      {
+        "study": "straight-path",
+        "role": "Dossier comparison"
       }
     ],
     "routes": [],
@@ -1467,6 +1535,23 @@
     ],
     "routes": [],
     "note": "The attribution to al-Bāqir repeats the sequence and the covenant clause. The edition records non-inclusion by al-Behbūdī. That alone gives no grade.",
+    "assessment": ""
+  },
+  {
+    "work": "Al-Kāfī",
+    "locator": "Vol. 1 · Book 4 · chapter 52 · report 1 · 1/4/52/1",
+    "edition": "Thaqalayn · digital edition · checked 27 December 2026",
+    "tradition": "Twelver Shia",
+    "url": "https://thaqalayn.com/hadith/1/4/52/1",
+    "id": "thaqalayn-1-4-52-1",
+    "links": [
+      {
+        "study": "infallibility",
+        "role": "Dossier comparison"
+      }
+    ],
+    "routes": [],
+    "note": "",
     "assessment": ""
   },
   {
@@ -2081,6 +2166,23 @@
       {
         "study": "ayat-al-kursi",
         "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "work": "Al-Kāfī",
+    "locator": "Vol. 8 · report 341 · 8/1/341/1",
+    "edition": "Thaqalayn · digital edition · checked 27 December 2026",
+    "tradition": "Twelver Shia",
+    "url": "https://thaqalayn.com/hadith/8/1/341/1",
+    "id": "thaqalayn-8-1-341-1",
+    "links": [
+      {
+        "study": "saqifah",
+        "role": "Dossier comparison"
       }
     ],
     "routes": [],

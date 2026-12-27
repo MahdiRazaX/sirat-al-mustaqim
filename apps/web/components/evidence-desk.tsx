@@ -260,6 +260,9 @@ export function EvidenceDesk({study,topic,decision,mode,children}:{
           {data.reports.length>0 && !study.id.startsWith("context-") && <nav className="study-links" aria-label="Report research">
             <Link prefetch={false} href={"/turath/reports/?study="+study.id}>Explore hadith and transmission routes →</Link>
           </nav>}
+          {decision.review&&<nav className="study-links" aria-label="Evidence dossier">
+            <Link prefetch={false} href={"/turath/dossiers/"+study.id+"/"}>Read the evidence dossier →</Link>
+          </nav>}
           <div className="desk-credit">
             <span>AI analysis · Source comparison</span>
             <BookmarkButton label={topic.name} href={"/mizan/"+study.id+"/"}/>

@@ -47,12 +47,12 @@ export default async function Report({params}:Props){
       {parallel.map(p=>{
         const overlap=marks.filter(n=>p.reading?.shared?.includes(n));
         return <details key={p.id}><summary>{p.label}</summary>
-          <p>{p.reading?.finding??p.note}</p>
+          {(p.reading?.finding||p.note)&&<p>{p.reading?.finding??p.note}</p>}
           {!!p.routes.length&&<Chain row={p} marks={overlap}/>}
           <Link href={reportPath(p.id)}>Read this record →</Link></details>;
       })}</section>}
     <section><h2>Related studies</h2>
-      <p>Links reflect the 27 December 2026 review. A thematic link is a reading suggestion. Check each current scale for its evidence.</p>
+      <p>Links reflect the 27 December 2026 review. A thematic link is a reading suggestion. Dossier comparisons are supplementary. Check each current scale for its evidence.</p>
       {r.links.map(({topic,role})=>{
         const [s,a]=topic.verse.split(":").map(Number);
         return <div key={topic.id} className="rr-study">

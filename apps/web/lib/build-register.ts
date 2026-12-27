@@ -1,3 +1,4 @@
+import {dossierReports} from "./dossier-reports";
 import {publishedStudies, grade} from "./archive-records";
 import {reportKey} from "./report-path";
 import {reportPairs} from "./report-pairs";
@@ -35,6 +36,11 @@ export function register(data:{studies:unknown;editions:unknown}){
         links:[],routes:ref.transmission?.routes??[],note:ref.transmission?.note??source?.note??"",
         assessment:grade(ref.id)??authentication(ref)??""},s.id,selected?"Comparison record":"Further reading");
     }
+  }
+  for(const {study,...source} of dossierReports){
+    const id=reportKey(source.url);
+    if(!id)throw new Error("Invalid dossier locator "+source.url);
+    attach({...source,id,links:[],routes:[],note:"",assessment:""},study,"Dossier comparison");
   }
   for(const p of reportPairs()){
     for(const [url,label,tradition] of [[p.sunniURL,p.sunni,"Sunni"],[p.shiaURL,p.shia,"Twelver Shia"]]){
