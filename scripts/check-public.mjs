@@ -38,4 +38,15 @@ assert.equal(q.surahs.reduce((n,s)=>n+s.ayahCount,0),6236);
 assert.equal(q.english.verses.length,1);
 const search=await get("/api/quran/search/?q=slumber&scope=linked");
 assert.ok(search.verses.some(v=>v.studies.includes("ayat-al-kursi")));
-console.log("Public site verified · 100 editions · 6,236 verse inventory · English search and research links");
+for(const [path,marker] of [
+  ["/explore/?ref=24:35","Words in this verse"],
+  ["/explore/?view=pairs","8,842"],
+  ["/explore/light/","24:35"],
+  ["/turath/library/","40,496"],
+  ["/turath/library/?q=1%2F4%2F13%2F5","https://thaqalayn.com/hadith/1/4/13/5"],
+  ["/turath/stories/karbala/","Karbala"],
+  ["/mizan/mubahilah/","3:61"],
+]){
+  assert.ok((await get(path)).includes(marker),path+" missing "+marker);
+}
+console.log("Public site verified · 100 editions · 6,236 verses · English search · word index · reports · history · Mizan");

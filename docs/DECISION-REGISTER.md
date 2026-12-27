@@ -88,3 +88,7 @@ The owner requested deeper study of all 34 readings and Sunni and Shia library s
 ## December 27, 2026 · Reassessment of the 100 studies
 
 The owner requested expanded Twelver commentary and hadith coverage, retention of Sunni sources, reassessment of all the studies and easier navigation. [Decision 0021](adr/0021-reassessment.md) documents the method, evidence limits and release controls.
+
+## Connected reader · 27 December 2026
+
+[Decision 0022](adr/0022-connected-readings.md) joins the Quran entrance, Mizan evidence desk and Turath narrative reader. Separate the 100 Mizan editions, 12 new source readings, 44 narrative passages, computed phrase comparisons and provider report identifiers in every coverage claim. Preserve the limits of each witness. A visitor’s source draft stays on their device until a separately governed submission service exists.

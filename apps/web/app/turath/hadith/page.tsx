@@ -33,7 +33,7 @@ export default async function Page({searchParams}:Props){
     shia?searchShia(q,language,shiaPage).catch(()=>null):null
   ]);
   return <article className="page-container library-page">
-    <nav className="study-links"><Link href="/turath/">← Turath</Link><Link href="/turath/readings/">Books and reports</Link><Link href="/turath/#archive">Source index</Link><Link href="/timeline/">History and people</Link></nav>
+    <nav className="study-links"><Link href="/turath/">← Turath</Link><Link href="/turath/library/">Twelver Shia report index</Link><Link href="/turath/readings/">Books and reports</Link><Link href="/turath/stories/">Living history</Link><Link href="/turath/#archive">Source index</Link><Link href="/timeline/">History and people</Link></nav>
     <p className="section-kicker">Turath · التراث</p><h1>Hadith library</h1>
     <form action={route} role="search" key={source+":"+q}>
       <label htmlFor="hadith-query">Search in English or Arabic</label>

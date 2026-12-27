@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Shell } from "../components/shell";
 import "./globals.css";
 import "./reader.css";
+import "./entrance.css";
 
 export const viewport: Viewport = { colorScheme: "only light", themeColor: "#F8F4E9" };
 

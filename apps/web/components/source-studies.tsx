@@ -16,8 +16,10 @@ import crossReadings from "../lib/cross-readings.json";
 import { people, historicalLinks } from "../lib/history";
 import { reportPairs } from "../lib/report-pairs";
 import { topics } from "../lib/topics";
+import { studies as themes } from "../lib/theme-studies";
 import type { EvidenceMode } from "../lib/evidence-views";
-import { originals } from "../lib/debates";
+import { debateFor, originals } from "../lib/debates";
+import { EvidenceDesk } from "./evidence-desk";
 
 function subscribe(callback: () => void) {
   window.addEventListener("hashchange", callback);
@@ -95,19 +97,30 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
     }
   }, [study, hash, archive, studies, pinned, initialId]);
 
-  return <div className="page-container source-index">
-    {!mizan && <nav className="study-links" aria-label="Turath collections"><Link href="/turath/readings/">Books and reports</Link><Link href="/turath/hadith/">Hadith library</Link><Link href="/turath/history/">Five historical comparisons</Link><Link href="/timeline/">Timeline and biographies</Link></nav>}
+  const desk=mizan&&study&&topic&&!study.guide&&!mismatch&&!failure ? debateFor(study) : null;
+  const relatedThemes=study?themes.filter(t=>t.related.includes(study.id)||t.verses.includes(study.surah+":"+study.ayah)):[];
+  const backLinks=<nav className="study-links back-links" aria-label="Browse">
+    {initialId ? <Link href="/mizan/">← All debates</Link>
+      : <a href="#directory">← {mizan ? "All debates" : "Sources by topic"}</a>}
+    {mizan && topic && originals.has(topic.id) && <Link href="/mizan/verdicts/">All 16 verdicts</Link>}
+    {!mizan && !archive && <a href="#archive">All source records</a>}
+    {topic && <Link href={mizan ? "/turath/#"+topic.id+"-sources" : "/mizan/"+topic.id+"/"}>{mizan ? "Sources in Turath" : "Debate verdict"}</Link>}
+  </nav>;
+  const body=<>
+    {!mizan && <nav className="study-links" aria-label="Turath collections">
+      <Link href="/turath/stories/">Living history</Link>
+      <Link href="/turath/library/">Browse hadith by book</Link>
+      <Link href="/turath/hadith/">Hadith search</Link>
+      <Link href="/explore/">Quran studies</Link>
+      <Link href="/turath/readings/">Books and reports</Link>
+      <Link href="/turath/history/">Five historical comparisons</Link>
+      <Link href="/timeline/">Timeline and biographies</Link>
+    </nav>}
     {directory ? <header className="reader-title">
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
       <h1>{originalsOnly ? "16 cumulative verdicts" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
-    </header> : <>
-      <nav className="study-links back-links" aria-label="Browse">
-        {initialId ? <Link href="/mizan/">← All debates</Link>
-          : <a href="#directory">← {mizan ? "All debates" : "Sources by topic"}</a>}
-        {mizan && topic && originals.has(topic.id) && <Link href="/mizan/verdicts/">All 16 verdicts</Link>}
-        {!mizan && !archive && <a href="#archive">All source records</a>}
-        {topic && <Link href={mizan ? "/turath/#"+topic.id+"-sources" : "/mizan/"+topic.id+"/"}>{mizan ? "Sources in Turath" : "Debate verdict"}</Link>}
-      </nav>
+    </header> : !desk && <>
+      {backLinks}
       <h1 className="sr-only">{topic?.name ?? (mizan ? "Mizan" : "Turath")}</h1>
     </>}
     {studies && pinned && !mismatch && <p id="version-check" tabIndex={-1} className="notice" role="status">Draft version matches the review link. Human endorsement is separate.</p>}
@@ -122,10 +135,11 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
       : !mizan && hash.startsWith("heritage-") ? <HeritageAccount hash={hash} records={heritage}/>
       : archive ? <Archive studies={studies} heritage={heritage}/>
       : !study || !topic ? <p className="notice">This study is unavailable. Choose another topic above.</p>
-      : <article className="verse-study" id={study.id} tabIndex={-1}>
+      : <article className="verse-study" id={desk ? undefined : study.id} tabIndex={-1}>
         <div className="study-intro">
-          <p className="section-kicker">{topic.name} · {topic.related ? "Related verse" : "Quran"} {topic.verse}</p>
+          {!desk&&<p className="section-kicker">{topic.name} · {topic.related ? "Related verse" : "Quran"} {topic.verse}</p>}
           {mizan && !study.guide ? <Verdict study={study} mode={mode} select={mode=>setSelection({id:study.id,mode})}/> : <h2>{topic.name}</h2>}
+          {desk&&backLinks}
           {mode==="all" && <>
           <div className="study-links">
             {!mizan && <Link href={readerURL(study.surah, study.ayah)}>Read Quran {topic.verse}</Link>}
@@ -164,6 +178,10 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
         {crossReadings.some(r=>r.parent===study.id) && <nav className="study-links" aria-label="Related Quran studies">
           <strong>Related readings</strong>
           {crossReadings.filter(r=>r.parent===study.id).map(r=><Link prefetch={false} key={r.id} href={"/mizan/"+r.id+"/"}>{r.verse} · {r.name}</Link>)}
+        </nav>}
+        {relatedThemes.length>0&&<nav className="study-links" aria-label="Themes in Quran and hadith">
+          <strong>Quran and hadith</strong>
+          {relatedThemes.map(t=><Link key={t.id} prefetch={false} href={"/explore/"+t.id+"/"}>{t.title}</Link>)}
         </nav>}
         {people.some(p=>p.topics.includes(study.id)) && <nav className="study-links" aria-label="Related biographies">
           <Link href="/timeline/">Historical timeline</Link>
@@ -208,7 +226,10 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
             <a href={"#"+nextTopic.id}>Next topic · {nextTopic.name}</a>)}
         </nav>
       </article>}
-  </div>;
+  </>;
+  return desk&&study&&topic
+    ? <EvidenceDesk key={study.id} study={study} topic={topic} decision={desk} mode={mode}>{body}</EvidenceDesk>
+    : <div className="page-container source-index">{body}</div>;
 }
 
 function CitationLinks({study, source, mizan}: {study: VerseStudy; source: string; mizan: boolean}) {

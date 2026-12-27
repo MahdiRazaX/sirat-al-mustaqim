@@ -13,11 +13,12 @@ interface Props {
   label: string;
   initial?: string;
   topics?: boolean;
+  cover?: boolean;
   catalogue?: { number: number; ayahCount: number }[];
   onOpen?: (surah: number, ayah: number) => void;
 }
 
-export function VerseJump({ id, label, initial = "", topics = false, catalogue = [], onOpen }: Props) {
+export function VerseJump({ id, label, initial = "", topics = false, cover = false, catalogue = [], onOpen }: Props) {
   const router = useRouter();
   const active = useRef<AbortController | null>(null);
   const [english, setEnglish] = useState(false);
@@ -39,6 +40,12 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
     const query = String(new FormData(event.currentTarget).get(topics ? "q" : "ref") || "").trim();
     reset();
     if (!query) return;
+    // Longer slash paths are Thaqalayn references. Two parts remain Quran lookups.
+    const pointer=westernDigits(query).replaceAll(" ","");
+    if (topics && /^\d{1,4}(\/\d{1,4}){2,3}$/.test(pointer)) {
+      router.push("/turath/library/?q="+encodeURIComponent(pointer));
+      return;
+    }
     const ref = verseReference(query);
     if (ref) {
       const chapter = catalogue.find(item => item.number === ref.surah) ?? chapters[ref.surah - 1];
@@ -77,6 +84,11 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
         if (!Array.isArray(result.matches) || result.matches.some(ref => !Number.isInteger(ref.surah) || !Number.isInteger(ref.ayah))) throw new Error();
         if (result.matches.length === 1) { setMessage(""); open(result.matches[0]); return; }
         if (result.matches.length > 1) { setMessage("This wording occurs in several verses. Choose a reference."); setMatches(result.matches); return; }
+        if (topics && query.length<=80 && query.split(/\s+/u).length<=6) {
+          setMessage("");
+          router.push("/search/?q="+encodeURIComponent(query));
+          return;
+        }
         setMessage("No exact verse matched. Paste one complete verse with its original marks, or enter a reference such as 2:255.");
         return;
       } catch {
@@ -93,12 +105,17 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
   }
 
   return <form className={topics ? "verse-jump" : "verse-jump reader-jump"} action={topics ? "/search/" : "/quran/"} method="get" onSubmit={submit}>
-    <label htmlFor={id}>{label}{onOpen && <span aria-hidden="true" className="reader-hint"> or search in English</span>}</label>
+    <label className={cover ? "sr-only" : undefined} htmlFor={id}>{label}{onOpen && <span aria-hidden="true" className="reader-hint"> or search in English</span>}</label>
     <div className="search-box">
+      {cover && <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+        <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>
+      </svg>}
       <input id={id} type="text" name={topics ? "q" : "ref"} dir="auto" autoComplete="off" enterKeyHint={topics ? "search" : "go"}
-        placeholder={topics ? "2:255, Al-Baqarah, Fadak…" : "2:255, Arabic or English words"} maxLength={4096}
+        placeholder={cover ? "Search a verse, topic or hadith" : topics ? "2:255, Al-Baqarah, Fadak…" : "2:255, Arabic or English words"} maxLength={4096}
         defaultValue={initial} required onChange={event => {reset(); setEnglish(/[a-z]/i.test(event.target.value));}} aria-describedby={message ? id + "-status" : undefined}/>
-      <button type="submit">{topics || english ? "Search" : "Open verse"}</button>
+      <button type="submit">{cover ? <><span className="sr-only">Search</span>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+      </> : topics || english ? "Search" : "Open verse"}</button>
     </div>
     <p className="quran-reference-error" id={id + "-status"} role="status">{message}</p>
     {matches.length > 0 && <ul className="verse-matches" aria-label="Matching verses">{matches.map(ref =>

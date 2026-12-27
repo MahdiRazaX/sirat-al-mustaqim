@@ -24,3 +24,7 @@ Run the source-only preparation script, then run scripts/public-snapshot.mjs wit
 ## Twelver commentary and hadith review
 
 Read [decision 0021](../../docs/adr/0021-reassessment.md) and compare the study with its note in apps/web/lib/rereadings.json. Follow its identifiers into apps/web/lib/supplemental-sources.json. Rotate close reading of the original passages. Distinguish a located section from a verified interpretation, and check parallel Sunni reports and relevant actions of the Ahlul Bayt. Report any change needed in the book index or Mizan separately. New identifiers cannot be added through the online amendment feed. Flag any withheld scale after a revision.
+
+## Connected readings and history
+
+Read [decision 0022](../../docs/adr/0022-connected-readings.md). Rotate through the readings in apps/web/lib/theme-studies.ts and passages in apps/web/lib/stories.ts. Verify a specific report or commentary in context, seek parallel witnesses and record dates, exact locators, contrary readings and gaps. Compare the Arabic, translator notes and distinct editions before attributing a change. Include relevant Twelver tafsir, maqtal and accounts of the Ahlul Bayt. Treat word matches, generated lookup routes and the report index as discovery aids. Report candidates and corrections outside the 100-study feed separately. The scope and permissions of updates.json stay unchanged.

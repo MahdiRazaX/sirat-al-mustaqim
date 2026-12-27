@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import catalogue from '../../research/editions/catalogue.json';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
 test('public reading routes hydrate without errors and meet automated accessibility checks', async ({ page }) => {
   const errors: string[] = [];
@@ -24,10 +24,10 @@ test('public reading routes hydrate without errors and meet automated accessibil
   expect(errors).toEqual([]);
 });
 
-test('the reader has no login, contribution or AI paths', async ({ page }) => {
+test('the public reader keeps local contribution drafts separate from private APIs', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('.topic-list li')).toHaveCount(100);
-  await expect(page.locator('a[href*="account"], a[href*="contribute"], a[href*="studio"]')).toHaveCount(0);
+  await expect(page.locator('a[href*="account"], a[href*="studio"]')).toHaveCount(0);
   for (const route of ['/api/auth/service-status/', '/api/session/', '/api/reviews/', '/api/submissions/', '/api/ai/']) {
     expect((await page.request.get(route)).status()).toBe(404);
   }
@@ -57,7 +57,8 @@ test("return from the archive, source comparison and legacy debate without losin
   await expect(page.locator(".study-directory li")).toHaveCount(100);
   await page.locator(".study-directory li h3 a").first().click();
   await expect(page.locator(".verse-study")).toBeVisible();
-  await page.locator(".desktop-nav").getByText("Sources").click();
+  await page.getByRole("button",{name:"Menu",exact:true}).click();
+  await page.getByRole("navigation",{name:"Explore the site"}).getByText("Turath",{exact:true}).click();
   await expect(page.locator(".reader-title h1")).toContainText("Sources");
   await page.goto("/mizan/#straight-path");
   await page.locator(".back-links a").first().click();
@@ -115,13 +116,15 @@ test('legacy synthetic word links never fall through to real source verses', asy
 test('mobile menu, reduced motion, a fixed cream palette and reflow across key widths', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
-  const primary = page.getByRole('navigation', { name: 'Primary', exact: true });
-  for (const name of ['Quran', 'Debates', 'Sources']) {
-    await expect(primary.getByRole('link', { name, exact: true })).toBeVisible();
+  const primary = page.getByRole('navigation', { name: 'Start here', exact: true });
+  for (const label of ['Quran', 'Mizan', 'Turath']) {
+    await expect(primary.getByRole('link', { name: new RegExp(label) })).toBeVisible();
   }
   await page.getByRole('button', { name: 'Menu', exact: true }).click();
-  const menu = page.getByRole('navigation', { name: 'Mobile primary' });
-  await expect(primary).toBeHidden();
+  const menu = page.getByRole('navigation', { name: 'Explore the site' });
+  for (const name of ['Quran', 'Mizan', 'Turath', 'Research index', 'Stories', 'Contribute', 'Bookmarks']) {
+    await expect(menu.getByRole('link', { name, exact: true })).toBeVisible();
+  }
   await expect(menu.getByRole('link', { name: 'Methodology' })).toBeVisible();
   await menu.getByRole('link', { name: 'Quran', exact: true }).focus();
   await page.keyboard.press('Escape');
@@ -181,4 +184,66 @@ test("hadith pair directory and collection filters work without a live provider"
   await expect(pair.locator(".pair-links a").last()).toHaveAttribute("href","https://thaqalayn.com/hadith/1/4/130/5");
   await pair.getByRole("link",{name:"Mizan · Fadak"}).click();
   await expect(page).toHaveURL(/mizan\/fadak\//);
+});
+
+
+test("the opening keeps bookmarks private to the browser and navigates directly to a verse",async({ page })=>{
+  await page.goto("/");
+  const bookmark=page.getByRole("button",{name:"Bookmark Al-Fātiḥah · 1:6"});
+  await expect(bookmark).toHaveAttribute("aria-pressed","false");
+  await bookmark.click();
+  await expect(bookmark).toHaveAttribute("aria-pressed","true");
+  await page.reload();
+  await expect(bookmark).toHaveAttribute("aria-pressed","true");
+  await page.getByRole("button",{name:"Menu",exact:true}).click();
+  await page.getByRole("navigation",{name:"Explore the site"}).getByText("Bookmarks").click();
+  await expect(page.locator("#bookmarks li a")).toHaveAttribute("href","/quran/?surah=1&ayah=6");
+  await page.locator("#bookmarks li button").click();
+  await expect(bookmark).toHaveAttribute("aria-pressed","false");
+  await page.locator("#home-search").fill("٢:٢٥٥");
+  await page.locator("#home-search").press("Enter");
+  await expect(page).toHaveURL(/quran\/[?]surah=2&ayah=255/);
+});
+
+test("private contribution drafts validate local text, keep it inert and download without submission",async({page})=>{
+  await page.setViewportSize({width:360,height:810});
+  const writes:string[]=[];
+  page.on("request",request=>{
+    if(request.method()!=="GET"&&request.method()!=="HEAD")writes.push(request.method());
+    if(request.url().includes("private_marker"))writes.push("draft in URL");
+  });
+  await page.goto("/contribute/?study=mubahilah");
+  await expect(page.locator("#draft-study")).toHaveValue("mubahilah");
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content",/noindex/);
+  const file=page.locator("#draft-file");
+  await file.setInputFiles({name:"large.txt",mimeType:"text/plain",buffer:Buffer.alloc(80001,65)});
+  await expect(page.locator(".draft-layout fieldset [role=status]")).toContainText("80 KB");
+  await file.setInputFiles({name:"binary.txt",mimeType:"text/plain",buffer:Buffer.from([0,1,2])});
+  await expect(page.locator(".draft-layout fieldset [role=status]")).toContainText("UTF-8");
+  const content="Synthetic private_marker · المباهلة\n<b id=\"fake-heading\">Untrusted</b>";
+  await file.setInputFiles({name:"example.txt",mimeType:"text/plain",buffer:Buffer.from(content)});
+  await expect(page.locator("#draft-excerpt")).toHaveValue(content);
+  await expect(page.locator("#fake-heading")).toHaveCount(0);
+  for (const key of ["title","author","edition","locator","claim","objection"]) {
+    await page.locator("#draft-"+key).fill("Synthetic "+key);
+  }
+  await page.locator("#draft-url").fill("http://example.org/private_marker");
+  const save=page.getByRole("button",{name:"Download draft (.txt)"});
+  await save.click();
+  await expect(page.locator(".draft-layout form > [role=status]")).toContainText("HTTPS");
+  await page.locator("#draft-url").fill("https://example.org/private_marker");
+  const ready=page.waitForEvent("download");
+  await save.click();
+  const download=await ready;
+  expect(download.suggestedFilename()).toBe("sirat-mubahilah-draft.txt");
+  const record=await readFile(await download.path(),"utf8");
+  expect(record).toContain("/mizan/mubahilah/");
+  expect(record).toContain("> Synthetic private_marker · المباهلة");
+  await download.delete();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
+  expect(await page.evaluate(()=>JSON.stringify([localStorage,sessionStorage]).includes("private_marker"))).toBe(false);
+  await page.reload();
+  await expect(page.locator("#draft-excerpt")).toHaveValue("");
+  await expect(page.locator("#draft-claim")).toHaveValue("");
+  expect(writes).toEqual([]);
 });

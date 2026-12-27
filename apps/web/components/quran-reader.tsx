@@ -3,6 +3,7 @@
 import { ManuscriptLinks, ContextLinks, WordNotes } from "./study-guide";
 
 import Link from "next/link";
+import {StudyEntry} from "./explore-entry";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
@@ -254,6 +255,7 @@ function Reader({ requested, legacyWordLink = false, initial }: { requested: Req
               <strong>{topics.find(topic => topic.id === study.id)?.name}</strong>
               <Link href={`/mizan/${study.id}/`}>See debate verdict</Link><Link href={`/turath/#${study.id}`}>View sources in Turath</Link>
             </nav>{ayah !== null && <WordNotes study={study} verse={verse}/>}</div>)}
+          <StudyEntry refKey={verse.surah+":"+verse.ayah} expand={ayah!==null}/>
           <ManuscriptLinks witnesses={data.witnesses} surah={verse.surah} ayah={verse.ayah}/>
           <ContextLinks contexts={data.contexts} surah={verse.surah} ayah={verse.ayah}/>
           {ayah !== null ? <details className="quran-verse-provenance"><summary>Verse source locator and checksum</summary><dl className="definition-list"><div><dt>Locator</dt><dd>{verse.locator}</dd></div><div><dt>Text SHA-256</dt><dd className="quran-checksum">{verse.textSha256}</dd></div></dl></details> : null}
@@ -274,7 +276,7 @@ function Reader({ requested, legacyWordLink = false, initial }: { requested: Req
   </div>;
 }
 
-function StudyVerse({surah, ayah, studyId}: {surah:number; ayah:number; studyId:string}) {
+export function StudyVerse({surah, ayah, studyId}: {surah:number; ayah:number; studyId:string}) {
   const [result, setResult] = useState<SourcePreview | "failed" | null>(null);
   useEffect(() => {
     const controller = new AbortController();

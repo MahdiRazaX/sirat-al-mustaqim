@@ -70,6 +70,7 @@ test("a revised study loses the former verdict until reviewed",async({page})=>{
   await page.goto("/mizan/thaqalayn/");
   await expect(page.getByText(/Verdict pending for this edition/)).toBeVisible();
   await expect(page.locator(".outcome,.comparison-panel,.evidence-review")).toHaveCount(0);
+  await expect(page.locator(".evidence-desk")).toHaveCount(0);
 });
 
 test("phone filters open a scoped finding and connect both traditions to people and dates",async({page})=>{
@@ -179,6 +180,44 @@ test("phone users can narrow by subject, follow Husayn, and search the book inde
   await expect(page.locator("#books article")).toHaveCount(2);
   await expect(page.locator('#books article:has(a[href="https://sunnah.com/tirmidhi:3775"]) a[href="/mizan/kufa-court/"]')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+  const a=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
+  expect(a.violations).toEqual([]);
+});
+
+test("Mubahilah desk links both occasions, the four biographies and the verified assessment",async({page})=>{
+  await page.route("**/api/research/source-preview/**",route=>route.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+  await page.goto("/mizan/mubahilah/");
+  const desk=page.locator(".evidence-desk");
+  const group=desk.getByRole("group",{name:"Study material"});
+  const reading=page.locator("#desk-reading");
+  await expect(desk.getByRole("heading",{level:1})).toContainText("Mubāhalah");
+  await expect(group.locator('[aria-pressed="true"]')).toHaveText("Hadith");
+  await expect(reading.locator('a[href="https://sunnah.com/muslim/44/50"]')).toBeVisible();
+  await expect(reading.locator('a[href="https://thaqalayn.com/hadith/1/4/64/1"]')).toBeVisible();
+  await expect(desk.locator('.desk-credit a')).toHaveAttribute("href","/contribute/?study=mubahilah");
+  await expect(desk.locator(".desk-insight")).toHaveAttribute("href","/turath/stories/mubahilah/#argument");
+  await expect(desk.locator('a[href="/explore/cloak/"]')).toBeVisible();
+  await group.getByRole("button",{name:"Tafsir"}).tap();
+  await expect(reading).toContainText("Ibn Kathīr");
+  await expect(reading).toContainText("An Enlightening Commentary");
+  await group.getByRole("button",{name:"Lives"}).tap();
+  for(const id of ["muhammad","ali","fatima","hasan","husayn"]){
+    await expect(reading.locator('a[href="/people/'+id+'/"]')).toBeVisible();
+  }
+  await expect(reading.locator('a[href="/turath/stories/mubahilah/"]')).toBeVisible();
+  await group.getByRole("button",{name:"Quran"}).tap();
+  await expect(reading.locator('a[href="/explore/?ref=3:61"]')).toBeVisible();
+  await group.getByRole("button",{name:"Mizan"}).tap();
+  await reading.getByText("Test the evidence").tap();
+  await expect(page).toHaveURL(/mubahilah\/#mubahilah-matrix$/);
+  await expect(desk.locator(".verdict")).toBeInViewport();
+  await page.setViewportSize({width:1180,height:880});
+  await expect(page.locator(".site-header")).toBeHidden();
+  const rail=page.locator(".desk-rail");
+  await expect(rail.locator("details")).toHaveCount(7);
+  await expect(rail.locator("details a")).toHaveCount(100);
+  await rail.locator("summary.current-subject").tap();
+  await expect(rail.locator('[aria-current="page"]')).toHaveAttribute("href","/mizan/mubahilah/");
   const a=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
   expect(a.violations).toEqual([]);
 });

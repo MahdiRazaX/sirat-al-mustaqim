@@ -293,3 +293,12 @@
   .reading-index .search-options { flex-direction: column; align-items: stretch; }
   .reading-index .search-options label { flex: none; width: 100%; }
 }
+.verse-study-access { display:flex; flex-wrap:wrap; align-items:center; column-gap:22px; margin-top:10px; font-size:17px; }
+.verse-study-access>a,.verse-study-access summary,.exegetes a { padding-block:8px; min-height:42px; color:var(--emerald); }
+.verse-study-access summary { cursor:pointer; }
+.verse-study-access details[open] { flex-basis: 100%; }
+.exegetes { margin-block:9px; font-size:17px; }
+.exegetes nav { display:flex; align-items:center; column-gap:18px; flex-wrap:wrap; }
+.exegetes strong { font-size:16px; color:var(--secondary); }
+.exegetes a { display:inline-flex; align-items:center; }
+.exegetes p { font-size:16px; color:var(--secondary); margin:6px 0 12px; }

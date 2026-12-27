@@ -3,50 +3,113 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { BookmarkButton, OpeningVerse } from "./bookmarks";
+import { readerURL } from "../lib/quran-reference";
 
-const navigation = [["Quran", "/quran"], ["Debates", "/mizan"], ["Sources", "/turath"]] as const;
+const navigation = [["Quran", "/quran"], ["Mizan", "/mizan"], ["Turath", "/turath"]] as const;
+const browse = [
+  ["Search the collection","/search/"], ["Research index", "/explore/"],
+  ["Hadith library","/turath/hadith/"], ["Twelver report index","/turath/library/"],
+  ["Stories","/turath/stories/"],
+  ["History and people","/timeline/"], ["Bookmarks","/#bookmarks"],
+  ["Contribute","/contribute/"], ["Methodology","/methodology/"]
+] as const;
+const stories:Record<string,string>={
+  "/turath/stories": "Turath stories",
+  "/turath/stories/mubahilah": "Mubāhalah",
+  "/turath/stories/karbala": "Karbala",
+  "/turath/stories/prophet": "The life of the Prophet"
+};
 
-export function Shell({ children }: { children: React.ReactNode }) {
-  const pathname = usePathname();
-  const [menuOpen, setMenuOpen] = useState(false);
-  const menuButton = useRef<HTMLButtonElement>(null);
-  // Native fragments notify the archive and legacy debate reader on same-page navigation.
-  function indexLink(label:string, href:string) {
-    const section = pathname.replace(/\/$/,"");
-    const active = section === href || section.startsWith(href + "/");
-    if (section === href && (href === "/mizan" || href === "/turath"))
-      return <a key={href} href="#directory" aria-current="page" onClick={() => setMenuOpen(false)}>{label}</a>;
-    return <Link key={href} href={href} aria-current={active ? "page" : undefined} onClick={() => setMenuOpen(false)}>{label}</Link>;
+export function Shell({children}:{children:React.ReactNode}) {
+  const pathname=usePathname();
+  const section=pathname.replace(/\/$/,"");
+  const home=section==="";
+  const narrative=section==="/turath/stories" || section.startsWith("/turath/stories/");
+  const [menuOpen,setMenuOpen]=useState(false);
+  const [ayah,select]=useState(6);
+  const menuButton=useRef<HTMLButtonElement>(null);
+  const closeMenu=()=>setMenuOpen(false);
+  function indexLink(label:string,href:string) {
+    const active=section===href || section.startsWith(href+"/");
+    // The study directory and the archive listen for same-page fragment changes.
+    if (section===href && (href==="/mizan" || href==="/turath"))
+      return <a key={href} href="#directory" aria-current="page" onClick={closeMenu}>{label}</a>;
+    return <Link key={href} href={href+"/"} aria-current={active?"page":undefined} onClick={closeMenu}>{label}</Link>;
   }
   useEffect(()=>{
     if(!menuOpen)return;
-    const close=(e:PointerEvent)=>{
+    function outside(e:PointerEvent){
       if(e.target instanceof Node && !menuButton.current?.closest("header")?.contains(e.target))setMenuOpen(false);
+    }
+    document.addEventListener("pointerdown",outside);
+    window.addEventListener("popstate",closeMenu);
+    return ()=>{
+      document.removeEventListener("pointerdown",outside);
+      window.removeEventListener("popstate",closeMenu);
     };
-    document.addEventListener("pointerdown",close);
-    return ()=>document.removeEventListener("pointerdown",close);
   },[menuOpen]);
-  const links = navigation.map(([label,href]) => indexLink(label,href));
+
+  const links=navigation.map(([label,href])=>indexLink(label,href));
+  const toggle=<button type="button" className="sirat-menu" ref={menuButton}
+    aria-label={menuOpen?"Close":narrative?"Explore":"Menu"} aria-expanded={menuOpen}
+    aria-controls={menuOpen?"mobile-navigation":undefined} onClick={()=>setMenuOpen(!menuOpen)}>
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">
+      <path d={menuOpen?"M5 5l14 14M5 19 19 5":"M2 7.5h20M2 15.5h20"}/>
+    </svg>
+    {narrative&&<span>{menuOpen?"Close":"Explore"}</span>}
+  </button>;
   return <>
     <a className="skip-link" href="#main-content" onClick={event=>{
       event.preventDefault();
-      const main = document.getElementById("main-content");
+      const main=document.getElementById("main-content");
       main?.focus({preventScroll:true});
       main?.scrollIntoView({block:"start"});
     }}>Skip to content</a>
-    <header className="site-header" onBlur={e=>{
-      if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setMenuOpen(false);
+    <header className={"site-header sirat-header"+(narrative?" story-masthead":home?" home-masthead":"")} onBlur={e=>{
+      if(e.relatedTarget && !e.currentTarget.contains(e.relatedTarget))closeMenu();
     }} onKeyDown={event=>{
-      if (menuOpen && event.key === "Escape") { setMenuOpen(false); menuButton.current?.focus(); }
+      if(menuOpen && event.key==="Escape"){closeMenu();menuButton.current?.focus();}
     }}>
-      <div className="header-inner">
-        <Link className="brand-link" href="/" aria-label="Ṣirāṭ al-Mustaqīm home"><strong>Ṣirāṭ al-Mustaqīm</strong><span lang="ar" dir="rtl">الصراط المستقيم</span></Link>
-        <nav className="desktop-nav" aria-label="Primary">{links}</nav>
-        <div className="header-actions"><Link href="/search" className="header-search" aria-label="Search Quran and sources"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Search</span></Link><button className="menu-toggle" ref={menuButton} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? "Close" : "Menu"}</button></div>
+      <div className="sirat-bar">
+        {narrative&&toggle}
+        <Link href="/" className="sirat-wordmark" aria-label="Ṣirāṭ al-Mustaqīm home" onClick={closeMenu}>
+          <strong>Ṣirāṭ al-Mustaqīm</strong>
+          <span lang="ar" dir="rtl">الصراط المستقيم</span>
+        </Link>
+        {!narrative&&<nav className="sirat-primary" aria-label="Primary">{links}</nav>}
+        <div className="sirat-actions">
+          {!home&&<Link href="/search/" aria-label="Search Quran and sources" onClick={closeMenu}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>
+            </svg>
+          </Link>}
+          {home&&<BookmarkButton href={readerURL(1,ayah)} label={"Al-Fātiḥah · 1:"+ayah}/>}
+          {narrative&&<BookmarkButton href={section+"/"} label={stories[section]??"Turath · "+section.split("/").pop()?.replaceAll("-"," ")}/>}
+          {!narrative&&toggle}
+        </div>
       </div>
-      {menuOpen ? <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile primary">{links}<Link href="/turath/hadith/" onClick={()=>setMenuOpen(false)}>Hadith library</Link><Link href="/timeline/" onClick={()=>setMenuOpen(false)}>History and people</Link><Link href="/methodology" onClick={() => setMenuOpen(false)}>Methodology</Link></nav> : null}
+      {menuOpen&&<nav id="mobile-navigation" className="sirat-panel" aria-label="Explore the site">
+        <div>{links}</div>
+        {browse.map(([label,href])=><Link key={href} href={href} onClick={closeMenu}>{label}</Link>)}
+      </nav>}
     </header>
-    <main id="main-content" className="site-main" tabIndex={-1}>{children}</main>
-    <footer className="site-footer"><div className="page-container"><div className="footer-top"><div className="footer-brand"><Link href="/">Ṣirāṭ al-Mustaqīm</Link><p lang="ar" dir="rtl">الصراط المستقيم</p><p className="muted">Quran, debates and sources</p></div><div className="footer-links"><div><span className="eyebrow">The collection</span><Link href="/quran">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}</div><div><span className="eyebrow">About</span><Link href="/about">About the project</Link><Link href="/methodology">Methodology</Link><Link href="/licenses">Licenses & sources</Link></div></div></div><div className="footer-bottom"><span>Free public access · Twelver Shia perspective</span><span>Reading edition · 2026</span></div></div></footer>
+    <OpeningVerse.Provider value={{ayah,select}}>
+      <main id="main-content" className="site-main" tabIndex={-1}>{children}</main>
+    </OpeningVerse.Provider>
+    <footer className="site-footer"><div className="page-container">
+      <div className="footer-top">
+        <div className="footer-brand">
+          <Link href="/">Ṣirāṭ al-Mustaqīm</Link>
+          <p lang="ar" dir="rtl">الصراط المستقيم</p>
+          <p className="muted"><i>Guide us to the Straight Path.</i><br/><Link href={readerURL(1,6)}>Al-Fātiḥah · 1:6</Link></p>
+        </div>
+        <div className="footer-links">
+          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/explore/">Research index</Link></div>
+          <div><span className="eyebrow">About</span><Link href="/about/">About the project</Link><Link href="/methodology/">Methodology</Link><Link href="/licenses/">Licenses &amp; sources</Link><Link href="/#bookmarks">Bookmarks</Link></div>
+        </div>
+      </div>
+      <div className="footer-bottom"><span>Free public access · Twelver Shia perspective</span><span>Reading edition · 2026</span></div>
+    </div></footer>
   </>;
 }

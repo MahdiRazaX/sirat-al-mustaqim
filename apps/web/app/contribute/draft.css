@@ -1,0 +1,33 @@
+.draft-page { max-width: 1190px; padding-block: clamp(26px,4.8vw,68px); color: #182f27; }
+.draft-page header { max-width: 65ch; margin-bottom: 28px; }
+.draft-page .eyebrow, .draft-page legend span { color: #75562d; }
+.draft-page h1 { font-size: clamp(36px,4.7vw,64px); letter-spacing: -.036em; color: var(--deep); margin: 9px 0 15px; }
+.draft-layout { display: grid; grid-template-columns: minmax(0,1fr) 280px; gap: clamp(28px,5vw,64px); align-items: start; }
+.draft-privacy { grid-column: 2; grid-row: 1; padding: 20px; background: #e8ecdf; border-inline-start: 2px solid var(--emerald); }
+.draft-privacy h2 { font-size: 24px; font-weight: normal; color: var(--emerald); }
+.draft-privacy h3 { font-size: 17px; margin-top: 24px; }
+.draft-privacy p, .draft-layout fieldset p, .draft-layout p[role=status] { font-size: 17px; line-height: 1.42; margin-top: 8px; }
+.draft-layout form { min-width: 0; grid-column: 1; grid-row: 1; }
+.draft-page .draft-layout fieldset { border: none; border-top: 1px solid #b8aa8e; margin: 0 0 25px; padding: 4px 0 0; min-width: 0; }
+.draft-layout legend { font-size: clamp(22px,2.4vw,28px); color: var(--deep); padding: 0 14px 0 0; line-height: 1.25; }
+.draft-layout legend span { font-size: 17px; font-style: italic; margin-inline-end: 8px; }
+.draft-layout legend em { font-size: 15px; color: #655a43; margin-inline-start: 7px; }
+.draft-layout label { display: block; font-size: 17px; margin: 13px 0 5px; }
+.draft-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 18px; align-items: end; }
+.draft-layout :is(input,textarea,select) { width: 100%; min-width: 0; min-height: 46px; display: block; padding: 9px 12px; background: #fffdf6; color: var(--ink); border: 1px solid #8d826a; font-size: 17px; line-height: 1.45; }
+.draft-layout :is(input,textarea)::placeholder { color: #675e51; opacity: 1; }
+.draft-layout input[type=file] { background: var(--paper-inset); border-style: dashed; min-width: 0; white-space: normal; }
+.draft-layout input::file-selector-button { font: inherit; background: transparent; color: var(--emerald); border: 0; text-decoration: underline; }
+.draft-layout textarea { resize: vertical; }
+.draft-buttons { display: flex; gap: 8px 20px; flex-wrap: wrap; }
+.draft-buttons button:not(.button) { color: var(--emerald); text-decoration: underline; background: none; border: 0; min-height: 44px; }
+.draft-layout p[role=status]:empty { display: none; }
+@media (max-width: 835px) {
+  .draft-layout { display: flex; flex-direction: column; gap: 22px; }
+  .draft-layout form { width: 100%; }
+  .draft-privacy { padding-block: 15px; width: 100%; }
+  .draft-privacy h3 { margin-top: 12px; }
+}
+@media (max-width: 560px) {
+  .draft-fields { grid-template-columns: 1fr; }
+}

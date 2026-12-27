@@ -6,6 +6,7 @@ import { VerseJump } from "./verse-jump";
 import { EnglishResults } from "./english-results";
 import { EvidenceResults } from "./evidence-results";
 import { matchingTopics } from "../lib/topics";
+import {matchingReadings} from "./explore-entry";
 import { TopicList } from "./topic-list";
 
 export function SearchPage() {
@@ -18,6 +19,7 @@ export function SearchPage() {
   }
   const english = /[a-z]/iu.test(query);
   const params = options.toString();
+  const readings=query?matchingReadings(query):[];
   return <div className="page-container home-studies">
     <h1>Search</h1>
     <div className="search-form"><VerseJump key={query} id="search-query" label="Search the collection" initial={query} topics/></div>
@@ -26,6 +28,15 @@ export function SearchPage() {
         <Link key={term} href={"/search/?q=" + encodeURIComponent(term)}>{term}</Link>)}
     </nav>
     {query && <h2 className="search-heading">Results for “<bdi>{query}</bdi>”</h2>}
+    <nav className="study-links" aria-label="Research tools">
+      <Link href={"/explore/"+(query?"?q="+encodeURIComponent(query):"")}>Explore Quran words and themes</Link>
+      <Link href="/turath/stories/">Living history</Link>
+      {query&&<Link prefetch={false} href={"/turath/library/?q="+encodeURIComponent(query)}>Find a work or report number</Link>}
+      {!english&&<Link prefetch={false} href={"/turath/hadith/"+(query?"?q="+encodeURIComponent(query):"")}>Search hadith</Link>}
+    </nav>
+    {readings.length>0&&<section><h2 className="search-heading">Related readings</h2><nav className="study-links">
+      {readings.map(r=><Link key={r.id} href={"/explore/"+r.id+"/"}>{r.title} · {r.verses[0]}</Link>)}
+    </nav></section>}
     {english && <>
       <nav className="study-links search-jumps" aria-label="Jump to results"><a href="#english">Quran</a><a href="#research">Mizan &amp; Turath</a><Link prefetch={false} href={"/turath/hadith/?q="+encodeURIComponent(query)}>Search hadith</Link></nav>
       <EnglishResults key={params} params={params}/>

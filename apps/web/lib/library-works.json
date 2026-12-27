@@ -1,0 +1,386 @@
+{
+  "provider": "Thaqalayn (Stichting Thaqalayn)",
+  "license": "CC BY 4.0",
+  "checked": "2026-12-27",
+  "count": 40496,
+  "checksum": "33aa18a98552c53bd5447c184c34ee5d45c491c6bc9df93fb2ac7f93ba00d55e",
+  "verseChecksum": "ab06946a4d8d737c2fac6291a06108d358be165d85803dadf6b362e390f0791e",
+  "works": [
+    {
+      "title": "Al-Kāfi",
+      "arabic": "الكافي",
+      "author": "Shaykh Muḥammad b. Yaʿqūb al-Kulaynī",
+      "translator": "Muhammad Sarwar",
+      "url": "https://thaqalayn.com/book/1",
+      "volumes": [
+        {
+          "pointer": 1,
+          "number": 1
+        },
+        {
+          "pointer": 2,
+          "number": 2
+        },
+        {
+          "pointer": 3,
+          "number": 3
+        },
+        {
+          "pointer": 4,
+          "number": 4
+        },
+        {
+          "pointer": 5,
+          "number": 5
+        },
+        {
+          "pointer": 6,
+          "number": 6
+        },
+        {
+          "pointer": 7,
+          "number": 7
+        },
+        {
+          "pointer": 8,
+          "number": 8
+        }
+      ]
+    },
+    {
+      "title": "Man Lā Yaḥḍuruh al-Faqīh",
+      "arabic": "من لا يحضره الفقيه",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Bab Ul Qaim Publications",
+      "url": "https://thaqalayn.com/book/34",
+      "volumes": [
+        {
+          "pointer": 34,
+          "number": 1
+        },
+        {
+          "pointer": 35,
+          "number": 2
+        },
+        {
+          "pointer": 36,
+          "number": 3
+        },
+        {
+          "pointer": 37,
+          "number": 4
+        },
+        {
+          "pointer": 38,
+          "number": 5
+        }
+      ]
+    },
+    {
+      "title": "Tahdhīb al-Aḥkām",
+      "arabic": "تهذيب الأحكام",
+      "author": "Shaykh Muḥammad b. al-Ḥasan al-Ṭūsī",
+      "translator": "Haydar Ali Shaykh ibn Muhammad",
+      "url": "https://thaqalayn.com/book/41",
+      "volumes": [
+        {
+          "pointer": 41,
+          "number": 1
+        },
+        {
+          "pointer": 42,
+          "number": 2
+        },
+        {
+          "pointer": 43,
+          "number": 3
+        },
+        {
+          "pointer": 44,
+          "number": 4
+        },
+        {
+          "pointer": 45,
+          "number": 5
+        }
+      ]
+    },
+    {
+      "title": "ʿUyūn akhbār al-Riḍā",
+      "arabic": "عيون أخبار الرضا",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Dr. Ali Peiravi",
+      "url": "https://thaqalayn.com/book/11",
+      "volumes": [
+        {
+          "pointer": 11,
+          "number": 1
+        },
+        {
+          "pointer": 12,
+          "number": 2
+        }
+      ]
+    },
+    {
+      "title": "Al-Tawḥīd",
+      "arabic": "التوحيد",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Sayed Ali Raza Rizvi",
+      "url": "https://thaqalayn.com/book/14",
+      "volumes": [
+        {
+          "pointer": 14,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Kāmil al-Ziyārāt",
+      "arabic": "كامل الزيارات",
+      "author": "Shaykh Jaʿfar b. Muḥammad al-Qummī",
+      "translator": "Sayyid Mohsen Al-Husayni Al-Milani",
+      "url": "https://thaqalayn.com/book/24",
+      "volumes": [
+        {
+          "pointer": 24,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Al-Khiṣāl",
+      "arabic": "الخصال",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Dr. Ali Peiravi",
+      "url": "https://thaqalayn.com/book/10",
+      "volumes": [
+        {
+          "pointer": 10,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Thawāb al-Aʿmāl wa ʿiqāb al-Aʿmāl",
+      "arabic": "ثواب الأعمال وعقاب الأعمال",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Sayed Athar Husain Rizvi & Sayed Maqsood Athar",
+      "url": "https://thaqalayn.com/book/23",
+      "volumes": [
+        {
+          "pointer": 23,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Maʿānī al-ʾAkhbār",
+      "arabic": "معاني الأخبار",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Basel Kadem",
+      "url": "https://thaqalayn.com/book/28",
+      "volumes": [
+        {
+          "pointer": 28,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Al-Amālī",
+      "arabic": "الأمالي",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Bilal Muhammad",
+      "url": "https://thaqalayn.com/book/29",
+      "volumes": [
+        {
+          "pointer": 29,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Al-Amālī",
+      "arabic": "الأمالي",
+      "author": "Shaykh Muḥammad b. Muḥammad al-Mufīd",
+      "translator": "Mulla Asgharali M M Jaffer",
+      "url": "https://thaqalayn.com/book/13",
+      "volumes": [
+        {
+          "pointer": 13,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Kamāl al-Dīn wa Tamām al-Niʿma",
+      "arabic": "كمال الدين وتمام النعمة",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Sayyid Athar Husain S. H. Rizvi",
+      "url": "https://thaqalayn.com/book/39",
+      "volumes": [
+        {
+          "pointer": 39,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Kitāb al-Ghayba",
+      "arabic": "كتاب الغيبة",
+      "author": "Shaykh Muḥammad b. al-Ḥasan al-Ṭūsī",
+      "translator": "Sayyid Athar Husain S. H. Rizvi",
+      "url": "https://thaqalayn.com/book/27",
+      "volumes": [
+        {
+          "pointer": 27,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Kitāb al-Ghayba",
+      "arabic": "كتاب الغيبة",
+      "author": "Abū ʿAbd Allah Muḥammad b. Ibrāhīm al-Nuʿmānī",
+      "translator": "Abdullah al-Shahin",
+      "url": "https://thaqalayn.com/book/22",
+      "volumes": [
+        {
+          "pointer": 22,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Muʿjam al-Aḥādīth al-Muʿtabara",
+      "arabic": "معجم الأحاديث المعتبرة",
+      "author": "Shaykh Muḥammad Āṣif al-Muḥsinī",
+      "translator": "Ammaar Muslim",
+      "url": "https://thaqalayn.com/book/9",
+      "volumes": [
+        {
+          "pointer": 9,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Nahj al-Balāgha",
+      "arabic": "نهج البلاغة",
+      "author": "al-Sharīf al-Raḍī",
+      "translator": "Sayed Ali Raza",
+      "url": "https://thaqalayn.com/book/32",
+      "volumes": [
+        {
+          "pointer": 32,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Risālat al-Ḥuqūq",
+      "arabic": "رسالة الحقوق",
+      "author": "attributed to Imam Zayn al-ʿĀbidīn (a.s)",
+      "translator": "William C. Chittick",
+      "url": "https://thaqalayn.com/book/33",
+      "volumes": [
+        {
+          "pointer": 33,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Kitāb al-Ḍuʿafāʾ",
+      "arabic": "كتاب الضعفاء",
+      "author": "Abū al-Ḥusayn Aḥmad b. al-Ḥusayn al-Ghaḍā'irī",
+      "translator": "Tashayyu",
+      "url": "https://thaqalayn.com/book/17",
+      "volumes": [
+        {
+          "pointer": 17,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Kitāb al-Muʾmin",
+      "arabic": "كتاب المؤمن",
+      "author": "Ḥusayn b. Saʿīd al-Ahwāzī",
+      "translator": "Muhajir b. Ali",
+      "url": "https://thaqalayn.com/book/30",
+      "volumes": [
+        {
+          "pointer": 30,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Kitāb al-Zuhd",
+      "arabic": "كتاب الزهد",
+      "author": "Ḥusayn b. Saʿīd al-Ahwāzī",
+      "translator": "Shaykh Tahir Ridha Jaffer",
+      "url": "https://thaqalayn.com/book/31",
+      "volumes": [
+        {
+          "pointer": 31,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Faḍaʾil al-Shīʿa",
+      "arabic": "فضائل الشيعة",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Badr Shahin",
+      "url": "https://thaqalayn.com/book/25",
+      "volumes": [
+        {
+          "pointer": 25,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Ṣifāt al-Shīʿa",
+      "arabic": "صفات الشيعة",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Badr Shahin",
+      "url": "https://thaqalayn.com/book/26",
+      "volumes": [
+        {
+          "pointer": 26,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Faḍāʾil al-Ashhur al-Thalātha",
+      "arabic": "فضائل الأشهر الثلاثة",
+      "author": "Shaykh Muḥammad b. ʿAlī al-Ṣaduq",
+      "translator": "Haseeb Hassan",
+      "url": "https://thaqalayn.com/book/40",
+      "volumes": [
+        {
+          "pointer": 40,
+          "number": 1
+        }
+      ]
+    },
+    {
+      "title": "Al-Imāma wa’l-Tabṣira min al-Ḥayra",
+      "arabic": "الإمامة والتبصرة من الحيرة",
+      "author": "ʿAlī ibn Bābawayh",
+      "translator": "Haseeb Hassan",
+      "url": "https://thaqalayn.com/book/49",
+      "volumes": [
+        {
+          "pointer": 49,
+          "number": 1
+        }
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import crossReadings from "../lib/cross-readings.json";
 import { evidenceFor, type EvidenceMode } from "../lib/evidence-views";
 import { EvidenceSwitch, FilteredSources, ExpandedComparison } from "./compare-evidence";
 import { debateFor } from "../lib/debates";
+import { EvidenceBalance } from "./evidence-balance";
 
 export function TafsirComparison({study}:{study:VerseStudy}) {
   const entry=crossReadings.find(r=>r.id===study.id && r.digest===study.edition?.digest);
@@ -162,21 +163,8 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
 }
 
 export function Scale({ state }: {state: {label:string;direction:string}}) {
-  const tilt = state.direction === "left" ? -6 : state.direction === "right" ? 6 : 0;
   return <figure className="balance">
-    <svg viewBox="0 0 300 148" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round">
-      <path d="M107 136H193M119 131H181L160 124H140Z M145 124L150 14L155 124 M136 119H164"/>
-      <g transform={`rotate(${tilt} 150 34)`}>
-        <path d="M35 34H265M44 34Q75 23 115 29L150 22L185 29Q225 23 256 34"/>
-        {[56,244].map(x => <g key={x} transform={`translate(${x} 34) rotate(${-tilt})`}>
-          <circle r="3" fill="currentColor"/>
-          <path d="M-41 64L0 4L41 64M0 4V64" strokeWidth="1"/>
-          <path d="M-44 64H44Q33 82 0 82T-44 64Z" fill="currentColor" fillOpacity=".08"/>
-          <path d="M-35 71H35" strokeWidth=".8"/>
-        </g>)}
-      </g>
-      <circle cx="150" cy="34" r="8" fill="var(--canvas)"/><circle cx="150" cy="34" r="3" fill="currentColor"/>
-    </svg>
+    <EvidenceBalance direction={state.direction==="left"?"left":state.direction==="right"?"right":"balanced"}/>
     <figcaption>{state.label}</figcaption>
   </figure>;
 }

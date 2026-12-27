@@ -1,0 +1,50 @@
+import Link from "next/link";
+import {notFound} from "next/navigation";
+import {studies} from "../../../lib/theme-studies";
+import {PrimaryVerse,SourceCredit,qlink} from "../../../components/verse-lens";
+import {RelatedMizan} from "../../../components/explore-entry";
+import "../../fieldwork.css";
+type Props={params:Promise<{slug:string}>};
+export const dynamicParams=false;
+export const generateStaticParams=()=>studies.map(s=>({slug:s.id}));
+async function lookup(props:Props){
+ const {slug}=await props.params;
+ return studies.find(s=>s.id===slug)??notFound();
+}
+export async function generateMetadata(props:Props){
+ const s=await lookup(props);
+ return {title:s.title,description:s.scene,alternates:{canonical:"/explore/"+s.id+"/"}};
+}
+export default async function Page(props:Props){
+ const s=await lookup(props);
+ const next=studies.filter(t=>t!==s&&(t.category===s.category||t.verses.some(v=>s.verses.includes(v)))).slice(0,4);
+ const account=s.id==="love"?"karbala":["descendants","cloak"].includes(s.id)?"mubahilah":null;
+ return <article className="fieldwork fw-article">
+  <nav className="fw-back"><Link href="/explore/">← All readings</Link><Link href="#texts">Sources</Link><Link href="#conclusion">The argument</Link></nav>
+  <header className="fw-heading"><div className="fw-label">{s.category} · Quran {s.verses[0]}</div><h1>{s.title}</h1>
+    <p>{s.scene}</p></header>
+  <div className="fw-muted">Twelver Shia perspective · AI research and self-review · OpenAI Codex · 27 December 2026</div>
+  <PrimaryVerse verse={s.verses[0]}/>
+  <nav className="fw-back"><strong>Read alongside</strong>{s.verses.slice(1).map(v=><Link key={v} href={qlink(v)}>{v}</Link>)}</nav>
+  {s.id==="openings"&&<Link className="fw-more" href="/explore/?view=letters">Compare all 29 openings →</Link>}
+  <div className="fw-parallel"><section><h2>Twelver Shia sources</h2><p>{s.shia}</p></section>
+    <section><h2>Sunni sources</h2><p>{s.sunni}</p></section></div>
+  <section className="fw-text" id="conclusion">
+    <h2>How the evidence fits</h2><p>{s.argument}</p>
+    <h3>Where the argument stops</h3><p>{s.limit}</p>
+  </section>
+  <section className="fw-text" id="texts"><h2>Check the sources</h2>
+   <ol>{s.sources.map(([label,url])=>{
+     const pointer=/^https:\/\/thaqalayn\.com\/hadith\/(\d+\/\d+\/\d+\/\d+)$/.exec(url)?.[1];
+     return <li key={label}><a href={url}>{label} ↗</a>{pointer&&<Link prefetch={false} className="fw-alt" href={"/turath/library/?q="+pointer}>Arabic and English</Link>}</li>;
+   })}</ol>
+   <p className="fw-muted">Original analysis of the linked editions. Attributed reports and named critics’ grades are distinct from an independent chain review.</p>
+  </section>
+  <aside><h2>Continue in Mizan</h2><RelatedMizan ids={s.related}/>
+   {account&&<Link className="fw-more" href={"/turath/stories/"+account+"/"}>Read the historical account →</Link>}
+   {next.length>0&&<><h3>Related readings</h3><nav className="fw-back">{next.map(t=><Link key={t.id} href={"/explore/"+t.id+"/"}>{t.title} →</Link>)}</nav></>}
+   <Link href={"/contribute/?study="+s.related[0]}>Prepare a source note</Link>
+  </aside>
+  <SourceCredit/>
+ </article>;
+}
