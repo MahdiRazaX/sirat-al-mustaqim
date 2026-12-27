@@ -91,4 +91,4 @@ The owner requested expanded Twelver commentary and hadith coverage, retention o
 
 ## Connected reader · 27 December 2026
 
-[Decision 0022](adr/0022-connected-readings.md) joins the Quran entrance, Mizan evidence desk and Turath narrative reader. Separate the 100 Mizan editions, 12 new source readings, 44 narrative passages, computed phrase comparisons and provider report identifiers in every coverage claim. Preserve the limits of each witness. A visitor’s source draft stays on their device until a separately governed submission service exists.
+[Decision 0022](adr/0022-connected-readings.md) joins the Quran entrance, Mizan evidence desk and Turath narrative reader. Separate the 100 Mizan editions, 16 new source readings, 44 narrative passages, computed phrase comparisons and provider report identifiers in every coverage claim. Preserve the limits of each witness. A visitor’s source draft stays on their device until a separately governed submission service exists.

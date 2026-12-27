@@ -16,6 +16,11 @@ export async function generateMetadata({searchParams}:Props){
  return {title:"Quran research index · Words, tafsir and reports",description:"Study the parables of light, the bee, the unseen and the opening letters with Sunni and Twelver Shia readings.",...(Object.keys(await searchParams).length?{robots:{index:false,follow:true}}:{alternates:{canonical:route}})};
 }
 
+const sections=[
+  {key:"images",title:"Parables, belief and letters",items:studies.filter(s=>["Parables","Belief","Letters"].includes(s.category))},
+  {key:"household",title:"The Ahlul Bayt",items:studies.filter(s=>s.category==="Ahlul Bayt")},
+  {key:"witnesses",title:"Textual comparisons",items:studies.filter(s=>s.category==="Textual comparison")},
+];
 function Themes({items}:{items:ThemeStudy[]}){
  return <div className="fw-themes">{items.map(s=>
    <Link key={s.id} href={route+s.id+"/"}>
@@ -145,10 +150,13 @@ export default async function Index({searchParams}:Props){
   </form>
   <nav className="fw-back fw-quick"><Link href={qlink("24:35")}>24:35</Link><Link href={route+"?q=نور"} lang="ar" dir="rtl">نور</Link><Link href={route+"?view=letters"}>Opening letters</Link><Link href={route+"?view=pairs"}>Shared phrases</Link><Link href={plink("على نور")}>Compare “upon light”</Link></nav>
   <div id="results">{active?(data?<Results index={data.index} params={params}/>:<p role="status">The verified Quran snapshot is unavailable. <Link href={route}>Read the source studies</Link></p>):<>
-   <section><h2>Read the interpretations</h2>
-    <p>Twelve studies follow Quranic language through Twelver and Sunni sources. Each identifies what the reports add and where the evidence runs out.</p>
-    <Themes items={studies}/>
-   </section>
+   <p>{studies.length} studies follow Quranic language through Twelver and Sunni sources. Each identifies what the reports add and where the evidence runs out.</p>
+   <nav className="fw-back" aria-label="Reading sections">{sections.map(s=>
+    <a href={"#"+s.key} key={s.key}>{s.title} · {s.items.length} ↓</a>)}</nav>
+   {sections.map(s=><section key={s.key} id={s.key}><h2>{s.title}</h2>
+    {s.key==="witnesses"&&<p>Follow each account back to its speaker. Compare the wording, the route of transmission and the reference in each edition.</p>}
+    <Themes items={s.items}/>
+   </section>)}
    {data&&<section><h2>Compare the wording</h2>
     <p>{format(data.index.rows.length)} verse records · {format(data.index.pairs.length)} recurring two-word forms. These comparisons are computed from the Arabic text. They are separate from the authored readings and Mizan assessments.</p>
     <PhraseIndex pairs={data.index.pairs.slice(0,6)}/><Link className="fw-more" href={route+"?view=pairs"}>All phrase comparisons →</Link></section>}

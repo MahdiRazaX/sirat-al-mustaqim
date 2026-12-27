@@ -20,12 +20,19 @@ export default async function Page(props:Props){
  const next=studies.filter(t=>t!==s&&(t.category===s.category||t.verses.some(v=>s.verses.includes(v)))).slice(0,4);
  const account=s.id==="love"?"karbala":["descendants","cloak"].includes(s.id)?"mubahilah":null;
  return <article className="fieldwork fw-article">
-  <nav className="fw-back"><Link href="/explore/">← All readings</Link><Link href="#texts">Sources</Link><Link href="#conclusion">The argument</Link></nav>
+  <nav className="fw-back"><Link href="/explore/">← All readings</Link>{s.comparison&&<Link href="#compare">Compare reports</Link>}<Link href="#texts">Sources</Link><Link href="#conclusion">The argument</Link></nav>
   <header className="fw-heading"><div className="fw-label">{s.category} · Quran {s.verses[0]}</div><h1>{s.title}</h1>
     <p>{s.scene}</p></header>
   <div className="fw-muted">Twelver Shia perspective · AI research and self-review · OpenAI Codex · 27 December 2026</div>
   <PrimaryVerse verse={s.verses[0]}/>
-  <nav className="fw-back"><strong>Read alongside</strong>{s.verses.slice(1).map(v=><Link key={v} href={qlink(v)}>{v}</Link>)}</nav>
+  {s.verses.length>1&&<nav className="fw-back"><strong>Read alongside</strong>{s.verses.slice(1).map(v=><Link key={v} href={qlink(v)}>{v}</Link>)}</nav>}
+  {s.comparison&&<section id="compare" className="fw-inference">
+   <div className="fw-label">In the sources · summaries</div>
+   <h2>{s.comparison.question}</h2>
+   <div className="fw-parallel">{s.comparison.entries.map(([url,note])=>
+    <section key={url}><h3><a href={url}>{s.sources.find(pair=>pair[1]===url)?.[0]} ↗</a></h3><p>{note}</p></section>)}</div>
+   <p className="fw-muted">{s.comparison.method}</p>
+  </section>}
   {s.id==="openings"&&<Link className="fw-more" href="/explore/?view=letters">Compare all 29 openings →</Link>}
   <div className="fw-parallel"><section><h2>Twelver Shia sources</h2><p>{s.shia}</p></section>
     <section><h2>Sunni sources</h2><p>{s.sunni}</p></section></div>

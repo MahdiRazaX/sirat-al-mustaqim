@@ -2,6 +2,7 @@
 export type ReadingSource=[string,string];
 export interface ThemeStudy {
   id:string;title:string;word:string;category:string;verses:string[];search:string;related:string[];
+  comparison?:{question:string;entries:[[string,string],[string,string]];method:string};
   scene:string;shia:string;sunni:string;argument:string;limit:string;sources:ReadingSource[];
 }
 const th=(key:string,title:string):ReadingSource=>[title+" · "+key,"https://thaqalayn.com/hadith/"+key];
@@ -57,6 +58,70 @@ export const studies:ThemeStudy[]=[
   argument:"The material shared by speaker and hearer can itself make a point about revelation. A reading about the divine name asks a different question about who knows its meaning. Reading the six Alif Lām Mīm openings together allows both questions to be kept in view.",
   limit:"Counting letters describes this specific written text under a stated convention. It cannot validate a decoding key, date a future event or decide which transmitted explanation is authentic.",
   sources:[["Nūr al-Qurʾān · 2:1, discussion of the abbreviated letters","https://thaqalayn.com/quran/2/1"],ik("2:1")]
+ },
+ {
+  id:"trusts",
+  category:"Textual comparison",
+  word:"أطيعوا",
+  title:"Quran and Sunnah or Quran and Ahlul Bayt?",
+  verses:["4:59","3:103","33:21","33:33"],
+  search:"Quran and Sunnah Sunna Quran and Ahlul Bayt Thaqalayn two weighty things Itrah family household Malik Muwatta balagh Tirmidhi Jabir Arafah Khumm عترتي أهل بيتي سنة نبيه الثقلين",
+  related:["two-trusts-words","thaqalayn","imamate"],
+  scene:"Quran 4:59 directs believers to refer disputes to God and His Messenger. How can they do that after the death of the Prophet Muḥammad (peace and blessings be upon him and his family)? Start with a smaller question. When the reports describe what he left behind, what do they pair with the Book?",
+  comparison:{"question":"What accompanies the Book?","entries":[["https://sunnah.com/malik/46/3","The Prophet’s Sunnah. Mālik says the report reached him. This entry leaves the intervening transmitters unnamed."],["https://sunnah.com/tirmidhi:3786","The Prophet’s kindred, identified as his household. Jābir places the address at ʿArafah."]],"method":"Compare the wording first. The two records do not establish that one was edited into the other."},
+  shia:"In Maʿānī al-Akhbār 28/1/33/1, the Prophet pairs the Book with his kindred and says the two will remain together until they meet him at the Pool. A listener then asks who the kindred are. It is Abū Saʿīd al-Khudrī who answers that they are the Household. Al-Kāfī 1/4/64/1 goes further. Imam Jaʿfar al-Ṣādiq (peace be upon him) is reported to apply 4:59 to ʿAlī, al-Ḥasan and al-Ḥusayn (peace be upon them). Asked why the verse gives no names, he points to prayer. The Prophet taught its number of units. He could likewise explain whom to obey.",
+  sunni:"Mālik’s Muwaṭṭaʾ 46/3 pairs the Book with the Prophet’s Sunnah. Mālik introduces this as a balāgh, a report that reached him, without naming the transmitters between him and the Prophet. In al-Tirmidhī 3786, Jābir recalls a sermon at ʿArafah pairing the Book with the Prophet’s kindred. Here the identification of the kindred as the Household appears inside the reported speech. Al-Tirmidhī 3788 adds the image of a rope and the promise that the two remain together until the Pool. Muslim 2408a locates a sermon at Khumm and distinguishes an appeal to hold to the Book from repeated reminders about duties to the family.",
+  argument:"Ibn Kathīr reads obedience to the Messenger in 4:59 as following his Sunnah. The Twelver question is who can teach that Sunnah when believers disagree. Al-Tirmidhī’s accounts put the Household alongside the Book in a promise of protection from error. That gives a reason to seek their teaching. The account in al-Kāfī makes the further case for the authority of particular teachers.",
+  limit:"Compare the Arabic chains. One branch of al-Tirmidhī 3788 and the report in Maʿānī both run through ʿAṭiyyah from Abū Saʿīd. Counting the books as wholly independent witnesses would overstate the evidence. The gap in Mālik’s entry concerns that route alone. These differences neither establish deliberate replacement of a phrase nor settle whether the Household alone has authority to interpret the Sunnah.",
+  sources:[["Quran 4:59 · disputes and obedience","https://quran.com/4/59"],["Mālik · al-Muwaṭṭaʾ · book 46, report 3","https://sunnah.com/malik/46/3"],["Al-Tirmidhī 3786 · Jābir at ʿArafah","https://sunnah.com/tirmidhi:3786"],["Al-Tirmidhī 3788 · Arabic routes through Abū Saʿīd and Zayd","https://sunnah.com/tirmidhi:3788"],["Muslim 2408a · Zayd’s account of Khumm","https://sunnah.com/muslim:2408a"],["Al-Ṣadūq · Maʿānī al-Akhbār · 28/1/33/1","https://thaqalayn.com/hadith/28/1/33/1"],["Al-Kulaynī · al-Kāfī · 1/4/64/1","https://thaqalayn.com/hadith/1/4/64/1"],["Ibn Kathīr · abridged English commentary on 4:59","https://quran.com/4:59/tafsirs/en-tafisr-ibn-kathir"]]
+ },
+ {
+  id:"household",
+  category:"Textual comparison",
+  word:"البيت",
+  title:"Who answered the question about the wives?",
+  verses:["33:33","33:32","33:34","4:59"],
+  search:"Zayd ibn Arqam Khumm wives Umm Salama charity zakat sadaqa Banu Hashim family أهل البيت أزواج النبي زيد",
+  related:["thaqalayn","purification","ghadir-khumm"],
+  scene:"The Prophet Muhammad (peace and blessings be upon him and his family) speaks at Khumm. Later, visitors ask Zayd ibn Arqam whom the Prophet meant by his household. In the two accounts below, keep track of when the sermon ends and Zayd begins to answer.",
+  comparison:{"question":"How does Zayd answer?","entries":[["https://sunnah.com/muslim:2408a","Through Abū Ḥayyān, Zayd first includes the wives in the household. He then distinguishes the kin subject to the restriction on charity."],["https://sunnah.com/muslim:2408d","Through Saʿīd ibn Masrūq, Zayd answers in the negative. He reasons from the possibility of divorce and stresses enduring kinship."]],"method":"Follow both routes back to Yazīd ibn Ḥayyān. The sermon and the visitors’ later questions have different speakers."},
+  shia:"In al-Kāfī 1/4/64/1, Imam Jaʿfar al-Ṣādiq (peace be upon him) is asked about obedience in 4:59. His answer describes the Prophet drawing ʿAlī, Fāṭimah, al-Ḥasan and al-Ḥusayn (peace be upon them) under a cloak. Umm Salamah receives reassurance while the Prophet singles out the four. The report uses that act to explain who can interpret and carry forward his guidance.",
+  sunni:"Muslim 2424 also names the four under the cloak. In his commentary on 33:33, Ibn Kathīr includes the wives on the basis of the surrounding address. In Muslim 2408a, Zayd names the families of ʿAlī, ʿAqīl, Jaʿfar and al-ʿAbbās when he discusses the restriction on receiving charity. That is a wider group than the four under the cloak.",
+  argument:"Ask a different question of each passage. Who is addressed in the surrounding verses? Who is gathered for the prayer? Which kin are subject to a rule about charity? The strongest point for a distinct role for the four is the Prophet’s deliberate action. The Twelver report connects it to authority through 4:59. The rule about charity alone cannot do that work.",
+  limit:"Both versions in Muslim pass through Yazīd ibn Ḥayyān from Zayd. The answers about wives belong to Zayd’s conversation with his visitors. The two routes preserve different wording within one collection. To show that a later editor altered either route would require dated copies of that same route.",
+  sources:[["Muslim 2408a · Book 44, report 55","https://sunnah.com/muslim:2408a"],["Muslim 2408d · Book 44, report 58","https://sunnah.com/muslim:2408d"],["Al-Kāfī · 1/4/64/1","https://thaqalayn.com/hadith/1/4/64/1"],["Muslim 2424 · account of ʿĀʾishah","https://sunnah.com/muslim:2424"],["Ibn Kathīr · 33:33 · abridged English","https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir"]]
+ },
+ {
+  id:"paper",
+  category:"Textual comparison",
+  word:"كتاب",
+  title:"The Thursday request · Who said what?",
+  verses:["4:59"],
+  search:"Thursday pen paper ink document will calamity writing illness succession Ibn Abbas Umar Abu Bakr Ali Aisha dispute قرطاس رزية الخميس حسبنا كتاب الله",
+  related:["last-document","thaqalayn"],
+  scene:"During his final illness, the Prophet Muḥammad (peace and blessings be upon him and his family) asked to write something that would keep his hearers from going astray. Ibn ʿAbbās remembered the dispute that followed as a calamity. Read 4:59 alongside the scene. Where does the verse direct believers when they disagree?",
+  comparison:{"question":"Which objection is attributed to a named speaker?","entries":[["https://sunnah.com/bukhari:5669","ʿUmar is named in connection with the Prophet’s pain and the sufficiency of the Book. The people present disagree over what to do."],["https://sunnah.com/bukhari:4431","The words questioning lucidity are reported in the plural. Ibn ʿAbbās does not name an individual speaker here."]],"method":"A name from one version cannot simply be attached to a different sentence in the other."},
+  shia:"A Twelver reader can ask how an appeal to the Quran could settle a dispute while the Messenger himself was giving a direction. Al-Kāfī 1/4/126/1 offers a reason to consider succession. In a separate encounter at the Sacred Mosque, a visitor identified as al-Khiḍr (peace be upon him) testifies that Imam ʿAlī (peace be upon him) is the Prophet’s executor and traces the line of Imams. Al-Majlisī grades this report ṣaḥīḥ in Mirʾāt al-ʿUqūl 6/203. It gives no account of Thursday.",
+  sunni:"Follow the two routes from Ibn ʿAbbās. Through ʿUbayd Allāh ibn ʿAbd Allāh, Bukhārī 114 and 5669 and Muslim 1637c name ʿUmar as saying the Prophet was in severe pain and the Book of God sufficed. Through Saʿīd ibn Jubayr, Bukhārī 4431 and Muslim 1637a report a question about the Prophet’s lucidity. Muslim 1637b gives a statement instead. These three versions use the plural “they” without identifying a speaker.",
+  argument:"The named objection can be examined on its own. Attributing the words about lucidity to ʿUmar requires another link. The two routes also lead back to one narrator, Ibn ʿAbbās. Counting each appearance in a collection as a separate witness would inflate the evidence.",
+  limit:"Muslim 2387 gives a serious alternative. ʿĀʾishah recalls a request to summon Abū Bakr and her brother for a document concerning rival claims. She gives no Thursday date. Identifying the two requests as one event requires further evidence. Neither that account nor the testimony in al-Kāfī recovers the intended wording. The differences between reports alone cannot establish deliberate editing.",
+  sources:[["Al-Kāfī · 1/4/126/1 · report and grading","https://thaqalayn.com/hadith/1/4/126/1"],["Bukhārī 114 · writing knowledge","https://sunnah.com/bukhari:114"],["Bukhārī 5669 · disagreement in the room","https://sunnah.com/bukhari:5669"],["Muslim 1637c · named objection","https://sunnah.com/muslim:1637c"],["Bukhārī 4431 · Thursday","https://sunnah.com/bukhari:4431"],["Muslim 1637a · question","https://sunnah.com/muslim:1637a"],["Muslim 1637b · statement","https://sunnah.com/muslim:1637b"],["Muslim 2387 · account of ʿĀʾishah","https://sunnah.com/muslim:2387"]]
+ },
+ {
+  id:"fatima",
+  category:"Textual comparison",
+  word:"يؤذون",
+  title:"Whose hurt does the Prophet share?",
+  verses:["33:57","17:26"],
+  search:"Fatima Fatimah anger distress hurt displeasure Fadak gift inheritance Abu Bakr marriage ʿAli غضب فاطمة فدك أذى",
+  related:["fadak","purification"],
+  scene:"Quran 33:57 warns against harming God and His Messenger. The verb yuʾdhūna shares its root with yuʾdhīnī, “hurts me”, in Muslim 2449b. There the Prophet Muḥammad (peace and blessings be upon him and his family) describes how deeply he shares the hurt of Lady Fāṭimah (peace be upon her). How far does that bond reach?",
+  comparison:{"question":"What changes when the same root appears in a second account?","entries":[["https://sunnah.com/bukhari:3714","Aghḍabahā describes someone causing Fāṭimah’s anger. The Prophet connects her anger with his own."],["https://sunnah.com/bukhari:3092","Fa-ghaḍibat describes her reaction when the inheritance claim is refused. The speaker reporting her response is ʿĀʾishah."]],"method":"The root gh–ḍ–b connects a general saying with a reported event. Applying one to the other requires a further argument."},
+  shia:"Al-Mufīd records a report through Saʿd ibn Abī Waqqāṣ that goes in both directions. Those who bring her joy bring the Prophet joy, and those who distress her distress him. In al-Ṣadūq’s account, the Prophet addresses Imam ʿAlī (peace be upon him) in a family gathering and asks him to care for her after his death.",
+  sunni:"In Bukhārī 3714, al-Miswar ibn Makhramah relates a brief saying connecting her anger to the Prophet’s. In Bukhārī 5230 and Muslim 2449a, the same narrator places the language of shared hurt in a pulpit address about a proposed second marriage for ʿAlī. Muslim 2449b gives the bond in a single sentence without that setting.",
+  argument:"A Twelver argument about Fadak can begin within Bukhārī itself. Compare aghḍabahā, “made her angry”, in 3714 with fa-ghaḍibat, “she became angry”, in 3092–93. In the latter, ʿĀʾishah describes Fāṭimah’s reaction when Abū Bakr refused her inheritance claim. The parallel account in 4240–41 uses a different verb, wajadat ʿalā, for her displeasure. If the Prophet’s warning applies generally, how should that sustained grievance weigh in judging the refusal?",
+  limit:"Abū Bakr appeals to a prophetic rule treating the estate as charity. A lifetime gift would raise a different legal question. Al-Kāfī links such a grant to 17:26, though al-Majlisī grades this report majhūl (unknown). The verbal parallel alone cannot establish ownership, intent or whether the warning in 33:57 applies to a particular person.",
+  sources:[["Quran · 33:57","https://quran.com/33/57"],["Quran · 17:26","https://quran.com/17/26"],["Al-Mufīd · Al-Amālī · 13/31/2/1","https://thaqalayn.com/hadith/13/31/2/1"],["Al-Ṣadūq · Al-Amālī · 29/1/73/18","https://thaqalayn.com/hadith/29/1/73/18"],["Al-Bukhārī 3714 · anger","https://sunnah.com/bukhari:3714"],["Al-Bukhārī 5230 · pulpit address","https://sunnah.com/bukhari:5230"],["Muslim 2449a · marriage proposal","https://sunnah.com/muslim:2449a"],["Muslim 2449b · brief form","https://sunnah.com/muslim:2449b"],["Al-Bukhārī 3092–93 · inheritance","https://sunnah.com/bukhari:3092"],["Al-Bukhārī 4240–41 · Fadak","https://sunnah.com/bukhari:4240"],["Al-Kāfī · 1/4/130/5 · lifetime gift","https://thaqalayn.com/hadith/1/4/130/5"],["Al-Majlisī · Mirʾāt al-ʿuqūl 6/267 · grade under report 5","https://thaqalayn.com/ar/hadith/1/4/130/5"]]
  },
  {
   id:"sent-light",category:"Textual comparison",word:"النور",title:"A verse number that needs checking",

@@ -93,3 +93,9 @@
  .fw-books article .fw-label,.fw-themes>a .fw-label{font-size:12px}
  .fw-context{gap:13px}
 }
+
+#compare h2{margin-top:8px}
+#compare .fw-parallel{margin:20px 0 10px}
+#compare .fw-parallel h3{line-height:1.3}
+#compare .fw-parallel h3 a{color:var(--deep);text-decoration-thickness:1px;text-underline-offset:4px}
+#compare p{max-width:unset}

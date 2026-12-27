@@ -44,3 +44,16 @@ test("the report index accepts encoded pointers and Arabic digits and declines m
   await expect(page.getByRole("status")).toContainText("No report at this location");
   await expect(page.locator(".fw-reports article")).toHaveCount(0);
 });
+
+test("readers can distinguish the two named witnesses before following a citation", async ({page})=>{
+  await page.goto("/explore/");
+  await page.getByRole("link",{name:/Textual comparisons · 6/}).click();
+  await page.locator('#witnesses [href="/explore/trusts/"]').click();
+  await page.getByRole("link",{name:"Compare reports"}).click();
+  const pair=page.locator("#compare");
+  await expect(pair.locator("section")).toHaveCount(2);
+  await expect(pair.getByRole("link",{name:/Mālik/})).toHaveAttribute("href","https://sunnah.com/malik/46/3");
+  await expect(pair.getByRole("link",{name:/3786/})).toHaveAttribute("href","https://sunnah.com/tirmidhi:3786");
+  await expect(pair).toContainText("intervening transmitters");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
