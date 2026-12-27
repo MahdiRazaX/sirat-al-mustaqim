@@ -299,5 +299,37 @@
       "test": "Trace the wording of the question and reply separately in each transmission. An independently supported reply explicitly including or excluding the wives from the purification clause would carry more weight than the return to feminine forms. A commentary repeating a report adds no new witness.",
       "model": "OpenAI Codex · GPT-6 · comparative analysis and AI self-review"
     }
+  },
+  {
+    "id": "context-4-58",
+    "base": "a151db3ca18101647245bbae93234984ce817bc5bf9c4cd180e1ad5369f1b04d",
+    "issued": "2026-12-27T01:11:46Z",
+    "sources": [
+      "ibn-context-4-58",
+      "nur-context-4-58"
+    ],
+    "analysis": {
+      "answer": "Quran 4:58 directs people to restore trusts to their rightful holders and to judge fairly. Ibn Kathīr on 4:58 treats the first duty as general and reports that the Prophet returned the Kaʿbah key to ʿUthmān ibn Ṭalḥah. Under the command to judge justly he records an interpretation directed to those in authority. Nūr al-Qurʾān on 4:58 recounts the key episode too. Its final paragraph and note 3 cite traditions applying the trust to leadership and identifying the Ahl al-Bayt as its holders. The command sets a standard for exercising authority. The identification of a particular holder depends on further evidence.",
+      "challenge": "A command can bind its audience to known officeholders without repeating their names. If the Prophet had already designated a recipient, returning the trust could require recognizing that person. The key episode itself presupposes a known custodian. Citing the story twice does not establish two independent witnesses.",
+      "test": "Examine the routes behind Nūr al-Qurʾān on 4:58, note 3. Do they identify a specific recipient and an obligation to transfer the office, or apply a general duty to leaders? A reliable early instruction naming the next holder would strengthen the succession argument. The number of reports cited gives no measure of their independence.",
+      "model": "OpenAI Codex · GPT-6 · comparative analysis and AI self-review"
+    }
+  },
+  {
+    "id": "context-5-56",
+    "base": "5c13bfdd656efaa6cf76a941ad386f8bcea774480996bf948ff018f8f4d54579",
+    "issued": "2026-12-27T01:11:46Z",
+    "sources": [
+      "ibn-context-5-56",
+      "nur-context-5-56",
+      "tabari-5-55",
+      "kafi-1-4-64-4"
+    ],
+    "analysis": {
+      "answer": "Quran 5:56 promises victory to a group. What kind of bond unites it, and who leads it? Ibn Kathīr on 5:56 reads allegiance to God, the Messenger and faithful believers in light of 58:21–22, with success in this life and the next. Nūr al-Qurʾān on 5:56 argues from the group’s organization and common purpose to government and guardianship. This gives a reason to question a reading confined to private friendship. A community organized for a common purpose could still have several leaders. Identifying one officeholder requires a further argument from 5:55 and its interpretation.",
+      "challenge": "Al-Kāfī 1:4:64:4 connects 5:55 with the authority of Imam ʿAlī (peace be upon him). Its opening quotation ends at zakat, before the words about bowing. It supports the authority reading without independently describing a ring. In al-Ṭabarī on 5:55, report 12210 combines the ring episode with a general reading. Report 12214 singles out ʿAlī, though the edition’s note 77 criticizes a transmitter on that route.",
+      "test": "A plural group can follow a single guardian. To test that claim, look for an independent early explanation carrying the identification in 5:55 into the repeated list in 5:56 and requiring obedience to that individual. A weakness in one route to the story cannot settle the other routes.",
+      "model": "OpenAI Codex · GPT-6 · comparative analysis and AI self-review"
+    }
   }
 ]
