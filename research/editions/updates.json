@@ -266,5 +266,38 @@
       "test": "An early interpretation limiting the promise to that single event would weaken the later application. A reliable report explicitly joining the verse, a named leader and his absence would support a stronger historical claim.",
       "model": "OpenAI Codex · GPT-6 · cumulative comparison and AI self-review"
     }
+  },
+  {
+    "id": "context-24-55",
+    "base": "afef3e41a8a8d1af1aaeb32272a7b42972750ec523293defd8043f1580a73bc6",
+    "issued": "2026-12-27T01:08:34Z",
+    "sources": [
+      "ibn-context-24-55",
+      "nur-context-24-55"
+    ],
+    "analysis": {
+      "answer": "Quran 24:55 promises that believers who act rightly will succeed to power, see their religion established and gain security after fear. Verses 54 and 56 frame that promise with duties of obedience. Ibn Kathīr on 24:55 sees fulfilment in the Prophet’s victories and the early caliphates. He also transmits Abū al-ʿĀliyah’s account of fear returning after a period of safety. Nūr al-Qurʾān on 24:55, section 2, includes the first Muslims and identifies the fullest realization with the rule of Imam al-Mahdi (peace be upon him). A historical instance and a future culmination can coexist in this reading. The verse gives no date for that culmination.",
+      "challenge": "Ibn Kathīr cites ʿAdī ibn Ḥātim recalling that a woman could travel from al-Ḥīrah to the Sacred House without needing protection. Such a sign can identify fulfilment after the event. Nūr al-Qurʾān, section 2, cites a report that even a single remaining day could be extended for the promised ruler. This assures the event even under that condition. It gives no means to identify the day in advance.",
+      "test": "Compare what each account means by security and whom it covers. A reliable early explanation tying 24:55 to a recognizable starting event and a fixed interval would support a calculable prediction. The reports repeated in these commentaries still need independent transmission checks.",
+      "model": "OpenAI Codex · GPT-6 · comparative analysis and AI self-review"
+    }
+  },
+  {
+    "id": "context-33-34",
+    "base": "410cab0b89185c66da407121b3af862288d3abcabd84cbbe9667218191f0585d",
+    "issued": "2026-12-27T01:08:34Z",
+    "sources": [
+      "ibn-context-33-34",
+      "nur-context-33-34",
+      "muslim-2424",
+      "tirmidhi-3787",
+      "kafi-1-4-64-1"
+    ],
+    "analysis": {
+      "answer": "The feminine plural command and possessive in Quran 33:34 address the Prophet’s wives. Whether the preceding purification clause includes them is a separate question. In the section on following the Quran and Sunnah at 33:34, Ibn Kathīr uses the domestic setting to include the wives and sees an even stronger claim for the Prophet’s relatives. Nūr al-Qurʾān also addresses the wives at 33:34. In its discussion of purification there, point 2, it uses the change of pronouns and cloak reports to restrict the clause in 33:33 to the Prophet, ʿAlī, Fāṭimah, al-Ḥasan and al-Ḥusayn (peace be upon them). Both readings explain the feminine forms in 33:34. Those forms alone cannot settle the dispute.",
+      "challenge": "The address could widen to include men while retaining the wives. Muslim 2424 describes the gathering and recitation without ruling on anyone outside the cloak. In al-Tirmidhī 3787, Umm Salamah asks whether she is with those gathered. In al-Kāfī 1:4:64:1, she asks about family membership. Al-Kāfī introduces the scene as an explanation of 33:33, giving the restrictive reading a stronger basis than the act of gathering alone.",
+      "test": "Trace the wording of the question and reply separately in each transmission. An independently supported reply explicitly including or excluding the wives from the purification clause would carry more weight than the return to feminine forms. A commentary repeating a report adds no new witness.",
+      "model": "OpenAI Codex · GPT-6 · comparative analysis and AI self-review"
+    }
   }
 ]
