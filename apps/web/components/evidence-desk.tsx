@@ -257,6 +257,9 @@ export function EvidenceDesk({study,topic,decision,mode,children}:{
               {data.mubahilah?"Why does the choice of these four matter for guidance after the Prophet?":decision.reassessment.outcome==="open"?"Why does the combined evidence leave this question open?":"How do the sources support this finding?"}</span>
             <Icon name="arrow"/>
           </Link>
+          {data.reports.length>0 && !study.id.startsWith("context-") && <nav className="study-links" aria-label="Report research">
+            <Link prefetch={false} href={"/turath/reports/?study="+study.id}>Explore hadith and transmission routes →</Link>
+          </nav>}
           <div className="desk-credit">
             <span>AI analysis · Source comparison</span>
             <BookmarkButton label={topic.name} href={"/mizan/"+study.id+"/"}/>

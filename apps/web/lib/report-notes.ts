@@ -1,0 +1,140 @@
+// Original AI reading notes. Arrows run from a later transmitter toward the attributed source.
+// Only explicitly compared segments are marked as shared. An omitted link is not a grade.
+export type Reading={
+  title:string; focus:string; finding:string; limit:string; routes?:string[][];
+  grade?:string; terms:string; parallels:string[]; shared?:string[];
+};
+const sad=["Ḥātim ibn Ismāʿīl","Bukayr ibn Mismār","ʿĀmir ibn Saʿd","Saʿd ibn Abī Waqqāṣ"];
+const umar=["Hishām ibn ʿUrwah","ʿUrwah","Ibn ʿUmar"];
+const sharedLove=["Yaʿlā ibn Murrah"];
+const love="thaqalayn-24-2-14-11", family="thaqalayn-1-4-64-1", office="thaqalayn-1-4-64-4";
+const uyun="thaqalayn-11-2-23-1", amali="thaqalayn-29-1-26-2";
+export const readings=new Map<string,Reading>([
+  ["thaqalayn-1-4-2-2",{
+    title:"When was Abraham made an Imam?",focus:"Divine appointment",terms:"إبراهيم الإمامة عهد Abraham Ibrahim",
+    finding:"Al-Ṣādiq is reported to place Abraham’s imamate after his earlier honours, including prophethood and friendship with God. This supports a distinct appointment in 2:124.",
+    limit:"The Arabic preserves the covenant clause before a gloss about leadership. The English display compresses the two. Compare report 4 before attributing the gloss to the Quran. The sequence supplies no name for a successor to Muḥammad.",
+    routes:[["Muḥammad ibn al-Ḥasan","Unnamed intermediary","Muḥammad ibn Khālid","Muḥammad ibn Sinān","Zayd al-Shaḥḥām","Imam al-Ṣādiq"]],
+    grade:"Al-Majlisī · weak · Mirʾāt al-ʿuqūl 2/285, as shown by Thaqalayn.",
+    parallels:["thaqalayn-1-4-2-4",office]
+  }],
+  ["thaqalayn-1-4-2-4",{
+    title:"The covenant and Abraham’s descendants",focus:"Divine appointment",terms:"إبراهيم الإمامة الظالمين",
+    finding:"The account attributed to al-Bāqir also distinguishes the stages of Abraham’s calling. The reply to his question about descendants places a condition on the covenant.",
+    limit:"The displayed Arabic has Muḥammad ibn al-Ḥusayn where the English renders al-Hassan. A printed witness is needed to resolve the name. Similar teaching through different attributions still requires a dependence check.",
+    routes:[["ʿAlī ibn Muḥammad","Sahl ibn Ziyād","Muḥammad ibn al-Ḥusayn","Isḥāq ibn ʿAbd al-ʿAzīz","Jābir","Imam al-Bāqir"]],
+    grade:"The edition records al-Behbūdī’s non-inclusion. Its reason is unspecified.",parallels:["thaqalayn-1-4-2-2",office]
+  }],
+  ["muslim-2404d",{
+    title:"The four summoned for Mubāhalah",focus:"Mubāhalah",terms:"مباهلة أنفسنا علي mubahila mubahala ourselves",
+    finding:"In the third merit recalled by Saʿd, the Prophet calls ʿAlī, Fāṭimah, al-Ḥasan and al-Ḥusayn and identifies them as family.",
+    limit:"The list makes the Twelver reading of “ourselves” plausible by elimination. Saʿd does not explicitly distribute the names across the three grammatical categories. Tirmidhī 2999 shares this route.",
+    routes:[sad],shared:sad,parallels:["tirmidhi-2999",uyun,"muslim-2424"]
+  }],
+  ["tirmidhi-2999",{
+    title:"One witness in two collections",focus:"Mubāhalah",terms:"أنفسنا أهل البيت مباهلة mubahila ourselves",
+    finding:"This shorter account preserves the summons and family identification also found in Muslim 2404d. The shared segment reaches the same Companion through his son.",
+    limit:"The two records document circulation of Saʿd’s account. Counting them as two eyewitnesses would overstate the evidence. The Arabic commentary’s Jābir attribution requires separate scrutiny.",
+    routes:[["Qutaybah",...sad]],shared:sad,parallels:["muslim-2404d",uyun]
+  }],
+  [uyun,{
+    title:"Who is included in “ourselves”?",focus:"Mubāhalah",terms:"أنفسنا الرضا مباهلة mubahila ourselves",
+    finding:"In the third verse discussed at the court, the interlocutors identify the Prophet alone. The reply attributed to Imam al-Riḍā expressly assigns ʿAlī a place under “ourselves”.",
+    limit:"This is an argument preserved in a later debate. It gives an interpretation of the summons, separate from the participant list and from any claim that every office transfers.",
+    parallels:["muslim-2404d","tirmidhi-2999"]
+  }],
+  ["tirmidhi-3713",{
+    title:"What does the short mawlā formula say?",focus:"Ghadir",terms:"غدير مولى علي mawla",
+    finding:"The same relationship expressed by mawlā is applied to ʿAlī. Shuʿbah is unsure which Companion is named in the principal route. The compiler also mentions a route through Maymūn.",
+    limit:"An alternative name in one route cannot be counted as two witnesses. The short wording leaves both political scope and timing to further argument.",
+    grade:"Al-Tirmidhī · ḥasan gharīb. Darussalam · ṣaḥīḥ.",parallels:["ibnmajah-116","tirmidhi-3712",amali,office]
+  }],
+  ["tirmidhi-3712",{
+    title:"What does “after me” add?",focus:"Ghadir",terms:"ولي بعدي علي ولاية",
+    finding:"ʿImrān’s account answers complaints following an expedition with a statement about ʿAlī’s relationship to every believer after the Prophet. The timing strengthens the case for an enduring duty.",
+    limit:"The immediate controversy also supports a defence of ʿAlī. Establish the kind of authority intended before treating the statement as a transfer of political office. The scene is distinct from the short mawlā account.",
+    routes:[["Qutaybah","Jaʿfar ibn Sulaymān","Yazīd al-Rishk","Muṭarrif ibn ʿAbd Allāh","ʿImrān ibn Ḥuṣayn"]],
+    grade:"Al-Tirmidhī · ḥasan gharīb. Darussalam · ḥasan.",parallels:["tirmidhi-3713",amali]
+  }],
+  ["ibnmajah-116",{
+    title:"The question that precedes the declaration",focus:"Ghadir",terms:"أولى بالمؤمنين علي غدير",
+    finding:"Al-Barāʾ’s account puts the Prophet’s priority over believers before his declaration concerning ʿAlī. Their proximity supports an authority reading.",
+    limit:"The reliability of this route matters precisely because the preface carries the extra premise. The short version in Tirmidhī 3713 cannot by itself confirm that preface.",
+    parallels:["tirmidhi-3713",amali]
+  }],
+  [amali,{
+    title:"An Imam interprets mawlā",focus:"Ghadir",terms:"الإمام بعده غدير علي",
+    finding:"Abū Isḥāq asks ʿAlī ibn al-Ḥusayn about the declaration. The reply interprets it as imamate after the Prophet.",
+    limit:"The succession reading is explicit in the attributed explanation. Keeping the explanation separate from the words it interprets lets readers test both the chain and the inference.",
+    routes:[["Zāfir ibn Sulaymān","Sharīk","Abū Isḥāq","Imam ʿAlī ibn al-Ḥusayn"]],parallels:["tirmidhi-3713","tirmidhi-3712",office]
+  }],
+  [office,{
+    title:"Why was authority explained publicly?",focus:"Divine appointment",terms:"غدير ولاية علي الولاية",
+    finding:"Al-Bāqir is reported to connect the instruction about ʿAlī’s authority with the duty of explanation and the announcement at Khumm. This supplies a bridge between the verses and the event within the Twelver argument.",
+    limit:"Six student names are grouped by Ibn Udhaynah. The two selected branches below illustrate that convergence. Establishing six separate accounts of the occasion would require much more.",
+    shared:["Ibn Abī ʿUmayr","ʿUmar ibn Udhaynah","Abū Jaʿfar"],parallels:["tirmidhi-3713",amali,"thaqalayn-1-4-2-2"]
+  }],
+  ["muslim-2424",{
+    title:"Who gathered under the cloak?",focus:"Purification",terms:"الكساء التطهير أهل البيت",
+    finding:"ʿĀʾishah describes the Prophet gathering the four and reciting the purification clause. The action is strong evidence of inclusion.",
+    limit:"This account gives no exchange with Umm Salamah. Use a separately identified witness for her question and distinguish joining the cloak from the wider address.",
+    routes:[["Muṣʿab ibn Shaybah","Ṣafiyyah bint Shaybah","ʿĀʾishah"]],parallels:["tirmidhi-3787",family]
+  }],
+  ["tirmidhi-3787",{
+    title:"What did Umm Salamah ask?",focus:"Purification",terms:"أم سلمة الكساء التطهير",
+    finding:"ʿUmar ibn Abī Salamah places the gathering in his mother’s house. She asks about being with them. The response affirms her standing while distinguishing her place.",
+    limit:"The wording makes selection significant. A request about joining those present differs from a question about every possible referent of the verse.",
+    routes:[["Yaḥyā ibn ʿUbayd","ʿAṭāʾ ibn Abī Rabāḥ","ʿUmar ibn Abī Salamah"]],
+    grade:"Al-Tirmidhī describes this route as gharīb. Darussalam grades the report ṣaḥīḥ.",parallels:[family,"muslim-2424"]
+  }],
+  [family,{
+    title:"The cloak as an explanation of authority",focus:"Purification",terms:"أهل البيت الكساء الطاعة",
+    finding:"In the account attributed to al-Ṣādiq, the Prophet’s selection of his household clarifies who is meant. Umm Salamah asks about family membership. The report also connects this group to the two trusts.",
+    limit:"The two displayed routes converge at Abū Baṣīr. The later route refers back to similar content. Exact identity of each clause across the two routes remains uncertain.",
+    shared:["Abū Baṣīr","Abū ʿAbd Allāh"],parallels:["muslim-2424","tirmidhi-3787",office]
+  }],
+  ["bukhari-7218",{
+    title:"Two precedents for succession",focus:"Succession",terms:"استخلف عمر خليفة",
+    finding:"Ibn ʿUmar recounts his father contrasting nomination by Abū Bakr with the option he attributes to the Prophet. This is substantial evidence for how ʿUmar understood the precedent.",
+    limit:"A retrospective account of the precedent is distinct from an instruction issued by the Prophet. Muslim 1823 shares the same family transmission.",
+    routes:[["Sufyān",...umar]],shared:umar,parallels:["muslim-1823","bukhari-7219",office]
+  }],
+  ["muslim-1823",{
+    title:"What the son inferred from his father’s reply",focus:"Succession",terms:"استخلف عمر خلافة",
+    finding:"In the setting of ʿUmar’s injury, his son describes his own expectation after hearing two precedents. Distinguishing that inference from the reply matters for the question of nomination.",
+    limit:"Muslim and Bukhārī transmit the exchange through Hishām and his father. They preserve one son’s testimony about the same decision.",
+    routes:[["Abū Usāmah",...umar]],shared:umar,parallels:["bukhari-7218","bukhari-7219"]
+  }],
+  ["bukhari-7219",{
+    title:"A pledge at the pulpit",focus:"Succession",terms:"بيعة السقيفة أنس",
+    finding:"Anas describes the public pledge following the earlier meeting at Saqifah. The account distinguishes two stages in the consolidation of authority.",
+    limit:"A later public pledge cannot tell us who was consulted at the earlier gathering or whether a prior designation bound them.",parallels:["bukhari-7218","muslim-1823"]
+  }],
+  ["ibnmajah-144",{
+    title:"The Prophet and al-Ḥusayn in the street",focus:"Al-Ḥusayn",terms:"حسين مني الحسين karbala hussein",
+    finding:"Yaʿlā describes play, an embrace and a declaration of affection. The narrative setting gives the saying a concrete example of conduct.",
+    limit:"Yaʿlā also appears in Tirmidhī 3775 and Kāmil 2/14/11. Neither that shared witness nor the added scene supplies evidence about who spoke in Kufa.",
+    routes:[["Yaḥyā ibn Sulaym","ʿAbd Allāh ibn ʿUthmān ibn Khuthaym","Saʿīd ibn Abī Rāshid",...sharedLove]],
+    grade:"The displayed English entry marks the narration ḥasan.",shared:sharedLove,parallels:["tirmidhi-3775",love]
+  }],
+  ["tirmidhi-3775",{
+    title:"How many witnesses describe this bond?",focus:"Al-Ḥusayn",terms:"حسين سبط الحسين hussein",
+    finding:"Yaʿlā transmits the saying linking love of al-Ḥusayn with divine love. The explanation of descendants in the English brackets belongs to the commentary.",
+    limit:"This edition reads Saʿīd ibn Rāshid where Ibn Mājah 144 has ibn Abī Rāshid. The name difference needs checking against other witnesses before merging the intermediaries.",
+    routes:[["Ismāʿīl ibn ʿAyyāsh","ʿAbd Allāh ibn ʿUthmān ibn Khuthaym","Saʿīd ibn Rāshid",...sharedLove]],
+    grade:"Al-Tirmidhī and Darussalam · ḥasan.",shared:sharedLove,parallels:["ibnmajah-144",love]
+  }],
+  [love,{
+    title:"Affection in Kāmil al-Ziyārāt",focus:"Al-Ḥusayn",terms:"حسين مني الحسين كربلاء",
+    finding:"The saying about love of al-Ḥusayn also appears in a Twelver collection through Yaʿlā. The final word sibṭ receives a different English rendering here.",
+    limit:"The displayed Arabic names differ at points from the Sunni entries. Shared testimony about love cannot authenticate report 10 on leadership.",
+    routes:[["Yaḥyā ibn Sulaymān","ʿAbd Allāh ibn ʿUthmān ibn Khaytham","Saʿīd ibn Abī Rāshid",...sharedLove]],
+    shared:sharedLove,parallels:["ibnmajah-144","tirmidhi-3775","thaqalayn-24-2-14-10"]
+  }],
+  ["thaqalayn-24-2-14-10",{
+    title:"Guidance and the line of al-Ḥusayn",focus:"Al-Ḥusayn",terms:"القائم المهدي الأئمة الحسين",
+    finding:"A report through al-Bāqir connects adherence to ʿAlī with the image of the rope and locates the Mahdi among al-Ḥusayn’s descendants. This is more specific than a statement of Fāṭimid descent.",
+    limit:"The next report follows another route and only speaks of affection. The Arabic and English displays here also differ on Abī Muskān versus Ibn Muskān. Verify the name and grade independently.",
+    routes:[["Zakariyyā al-Muʾmin","Abī Muskān (Arabic display)","Zayd, client of Ibn Hubayrah","Imam al-Bāqir"]],parallels:[love,"abudawud-4284"]
+  }]
+]);

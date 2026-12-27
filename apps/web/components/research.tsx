@@ -54,7 +54,7 @@ export function SearchPage() {
       {readings.map(r=><Link key={r.id} href={"/explore/"+r.id+"/"}>{r.title} · {r.verses[0]}</Link>)}
     </nav></section>}
     {english && <>
-      <nav className="study-links search-jumps" aria-label="Jump to results"><a href="#english">Quran</a><a href="#research">Mizan &amp; Turath</a><Link prefetch={false} href={"/turath/hadith/?q="+encodeURIComponent(query)}>Search hadith</Link></nav>
+      <nav className="study-links search-jumps" aria-label="Jump to results"><Link prefetch={false} href={"/turath/reports/?q="+encodeURIComponent(query)}>Report records</Link><a href="#english">Quran</a><a href="#research">Mizan &amp; Turath</a><Link prefetch={false} href={"/turath/hadith/?q="+encodeURIComponent(query)}>Search hadith</Link></nav>
       <EnglishResults key={params} params={params}/>
     </>}
     {query && !exact && <div id="research" tabIndex={-1}><EvidenceResults key={query} query={query}/></div>}

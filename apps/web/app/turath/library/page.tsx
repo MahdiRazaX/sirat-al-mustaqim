@@ -34,7 +34,7 @@ export default async function Library({searchParams}:Props){
  const books=pointer.length?[]:findWorks(query);
  const result=selection?listVolume(pointer,page):null;
  return <div className="fieldwork">
-   <nav className="fw-back"><Link href="/turath/hadith/">← Hadith search</Link><Link href="/explore/">Quran studies</Link><Link href="/turath/stories/">Living history</Link></nav>
+   <nav className="fw-back"><Link href="/turath/hadith/">← Hadith search</Link><Link href="/turath/reports/">Hadith records</Link><Link href="/explore/">Quran studies</Link><Link href="/turath/stories/">Living history</Link></nav>
    <header className="fw-heading">
      <p className="fw-label">Turath · Twelver Shia collections</p>
      <h1>Report index <span lang="ar" dir="rtl">التراث</span></h1>

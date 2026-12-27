@@ -6,6 +6,7 @@ import { publishedStudies, grade, relationships, Archive, Routes, pairHash, Sour
 import { StudyPassages } from "./quran-reader";
 import { ReadingGuide, PassageLinks } from "./study-guide";
 
+import {reportKey,reportPath} from "../lib/report-path";
 import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { readerURL } from "../lib/quran-reference";
@@ -112,6 +113,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
       <h1>{originalsOnly ? "Original debates" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
       {!mizan && <nav className="turath-start" aria-label="Find sources">
+        <Link href="/turath/reports/">Hadith records<small>Trace narrators and compare accounts</small></Link>
         <Link href="/turath/hadith/">Search hadith<small>Search Sunni and Twelver Shia collections</small></Link>
         <Link href="/turath/library/">Browse books<small>Find a Twelver Shia work or numbered report</small></Link>
         <Link href="/timeline/">Explore history and people<small>Read the timeline and biographies</small></Link>
@@ -204,6 +206,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
             <p className="eyebrow">{ref.tradition} · {ref.edition}</p>
             <h4><a href={ref.url}>{ref.work}</a></h4>
             <p className="report-locator">{ref.locator}</p>
+            {study.edition && reportKey(ref.url) && <Link prefetch={false} href={reportPath(reportKey(ref.url)!)}>Report details and study links →</Link>}
             {(study.guide || ref.note) && <p>{ref.note ?? ref.question}</p>}
             <PassageLinks study={study} target={ref.id}/>
             <CitationLinks study={study} source={ref.id} mizan={mizan}/>

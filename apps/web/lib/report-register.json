@@ -1,0 +1,2304 @@
+[
+  {
+    "id": "abudawud-1460",
+    "url": "https://sunnah.com/abudawud:1460",
+    "work": "Sunan Abī Dāwūd",
+    "locator": "Hadith 1460 · book 8, hadith 45",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "ayat-al-kursi",
+        "role": "Further reading"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "abudawud-3646",
+    "url": "https://sunnah.com/abudawud:3646",
+    "work": "Sunan Abī Dāwūd",
+    "locator": "Hadith 3646",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "infallibility",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Albānī · ṣaḥīḥ"
+  },
+  {
+    "id": "abudawud-4282",
+    "url": "https://sunnah.com/abudawud:4282",
+    "work": "Sunan Abī Dāwūd",
+    "locator": "Hadith 4282",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "mahdi-name",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "abudawud-4284",
+    "url": "https://sunnah.com/abudawud:4284",
+    "work": "Sunan Abī Dāwūd",
+    "locator": "Hadith 4284",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "occultation",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Albānī · ṣaḥīḥ"
+  },
+  {
+    "id": "abudawud-4285",
+    "url": "https://sunnah.com/abudawud:4285",
+    "work": "Sunan Abī Dāwūd",
+    "locator": "Hadith 4285",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "mahdi-lineage",
+        "role": "Comparison record"
+      },
+      {
+        "study": "reappearance-date",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "ahmad-1371",
+    "url": "https://sunnah.com/ahmad:1371",
+    "work": "Musnad Aḥmad",
+    "locator": "Musnad of ʿAlī · Hadith 1371",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Darussalam grading",
+    "links": [
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Darussalam grades this report weak, citing the unknown standing of Rabīʿah ibn Nājidh."
+  },
+  {
+    "id": "ahmad-883",
+    "url": "https://sunnah.com/ahmad:883",
+    "work": "Musnad Aḥmad",
+    "locator": "Musnad of ʿAlī · Hadith 883",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Darussalam grading",
+    "links": [
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Darussalam grades the family succession report weak in this edition."
+  },
+  {
+    "id": "bihar-43-261",
+    "url": "https://library.misbah-inc.com/bihar/43/261/",
+    "work": "Al-Majlisī · Biḥār al-anwār",
+    "locator": "Vol. 43 · p. 261 · report 1",
+    "tradition": "Twelver Shia",
+    "edition": "library.misbah-inc.com · digital edition",
+    "links": [
+      {
+        "study": "water-order",
+        "role": "Comparison record"
+      },
+      {
+        "study": "kufa-court",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "The report names Yaʿlā ibn Murrah. A later compilation preserves the wording without creating an additional eyewitness.",
+    "assessment": ""
+  },
+  {
+    "id": "bukhari-1",
+    "url": "https://sunnah.com/bukhari:1",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "1",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "context-2-177",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "bukhari-1145",
+    "url": "https://sunnah.com/bukhari:1145",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "1145",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "context-2-186",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "bukhari-1417",
+    "url": "https://sunnah.com/bukhari:1417",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "1417",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "context-2-177",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "bukhari-159",
+    "url": "https://sunnah.com/bukhari:159",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 159",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "wudu-feet",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-1916",
+    "url": "https://sunnah.com/bukhari:1916",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 1916",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "fasting-dawn",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-2704",
+    "url": "https://sunnah.com/bukhari:2704",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 2704",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "civil-conflict",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-3181",
+    "url": "https://sunnah.com/bukhari:3181",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 3181",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "siffin-responsibility",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-338",
+    "url": "https://sunnah.com/bukhari:338",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 338",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "dry-ablution",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-3706",
+    "url": "https://sunnah.com/bukhari:3706",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 3706",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "manzilah",
+        "role": "Further reading"
+      }
+    ],
+    "routes": [
+      [
+        "Shuʿbah",
+        "Saʿd",
+        "Ibrāhīm ibn Saʿd",
+        "Saʿd ibn Abī Waqqāṣ"
+      ]
+    ],
+    "note": "This short form preserves the analogy without specifying the expedition or the exception. Silence in a shorter version cannot disprove the longer wording.",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-3714",
+    "url": "https://sunnah.com/bukhari:3714",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 3714",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "fadak",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "Consider the connection between anger directed at Lady Fāṭimah (peace be upon her) and harm to the Prophet. Distinguish this principle from the evidence for title to specific land.",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-3748",
+    "url": "https://sunnah.com/bukhari:3748",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 3748",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "kufa-court",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-4240",
+    "url": "https://sunnah.com/bukhari:4240",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 4240",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "fadak",
+        "role": "Comparison record"
+      },
+      {
+        "study": "saqifah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "pledge-kinship",
+        "role": "Comparison record"
+      },
+      {
+        "study": "delayed-pledge",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-4350",
+    "url": "https://sunnah.com/bukhari:4350",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 4350",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "ghadir-khumm",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "mawla-meaning",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-4416",
+    "url": "https://sunnah.com/bukhari:4416",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 4416 · expedition to Tabuk",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "manzilah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "aaron-exception",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-4431",
+    "url": "https://sunnah.com/bukhari:4431",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 4431",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "last-document",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-447",
+    "url": "https://sunnah.com/bukhari:447",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 447",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "siffin-responsibility",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-4606",
+    "url": "https://sunnah.com/bukhari:4606",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 4606",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "ghadir-khumm",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-4750",
+    "url": "https://sunnah.com/bukhari:4750",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 4750",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "slander-burden",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-4770",
+    "url": "https://sunnah.com/bukhari:4770",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 4770",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-4890",
+    "url": "https://sunnah.com/bukhari:4890",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 4890",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "hatib-letter",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-5507",
+    "url": "https://sunnah.com/bukhari:5507",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 5507",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "food-scripture",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-6013",
+    "url": "https://sunnah.com/bukhari:6013",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "6013",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "divine-justice",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "bukhari-678",
+    "url": "https://sunnah.com/bukhari:678",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 678",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prayer-leadership",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-6830",
+    "url": "https://sunnah.com/bukhari:6830",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 6830",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "saqifah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "pledge-kinship",
+        "role": "Comparison record"
+      },
+      {
+        "study": "successor-precedents",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-687",
+    "url": "https://sunnah.com/bukhari:687",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 687",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prayer-leadership",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-7100",
+    "url": "https://sunnah.com/bukhari:7100",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 7100",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "basra-authority",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-7218",
+    "url": "https://sunnah.com/bukhari:7218",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 7218",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "saqifah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "successor-precedents",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-7219",
+    "url": "https://sunnah.com/bukhari:7219",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 7219",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "saqifah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "successor-precedents",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Maʿmar",
+        "al-Zuhrī",
+        "Anas ibn Mālik"
+      ]
+    ],
+    "note": "Anas distinguishes a pledge at Saqīfah from a public pledge at the pulpit. The latter cannot tell us who had a voice in the first meeting.",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-7222",
+    "url": "https://sunnah.com/bukhari/93/82",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "Hadith 7222–7223 · Book 93 · Report 82",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "twelve-successors",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "bukhari-8",
+    "url": "https://sunnah.com/bukhari:8",
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "8",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "context-1-5",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "ibnmajah-116",
+    "url": "https://sunnah.com/ibnmajah:116",
+    "work": "Sunan Ibn Mājah",
+    "locator": "Introduction · Hadith 116",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "ghadir-khumm",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Ḥammād ibn Salamah",
+        "ʿAlī ibn Zayd ibn Judʿān",
+        "ʿAdī ibn Thābit",
+        "al-Barāʾ ibn ʿĀzib"
+      ]
+    ],
+    "note": "The question about priority precedes the declaration. This version names neither 5:67 nor Khumm. Abū Ḥātim would record Ibn Judʿān’s reports but would not rely on him alone.",
+    "assessment": "Darussalam grades this report weak (ḍaʿīf)."
+  },
+  {
+    "id": "ibnmajah-144",
+    "url": "https://sunnah.com/ibnmajah:144",
+    "work": "Sunan Ibn Mājah",
+    "locator": "Introduction · Hadith 144",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "kufa-court",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "Yaʿlā recalls the Prophet playing with and embracing al-Ḥusayn. This supplies moral context and shares a witness with Tirmidhī 3775. It cannot identify a speaker in Kufa.",
+    "assessment": ""
+  },
+  {
+    "id": "istibsar-1-64",
+    "url": "https://library.misbah-inc.com/istibsar/1/64/",
+    "work": "Al-Ṭūsī · al-Istibṣār",
+    "locator": "Vol. 1 · p. 64 · chapter 37",
+    "tradition": "Twelver Shia",
+    "edition": "library.misbah-inc.com · digital edition",
+    "links": [
+      {
+        "study": "wudu-feet",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "The compilation groups reports about wiping the feet. Compare al-Ṭūsī’s treatment in Tahdhīb before counting independent witnesses.",
+    "assessment": ""
+  },
+  {
+    "id": "malik-46-3",
+    "url": "https://sunnah.com/malik/46/3",
+    "work": "Muwaṭṭaʾ Mālik",
+    "locator": "Book 46 · report 3",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "thaqalayn",
+        "role": "Comparison record"
+      },
+      {
+        "study": "two-trusts-words",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "Mālik introduces the Book and Sunnah wording as a report that reached him. The entry does not supply a continuous chain back to the Prophet.",
+    "assessment": ""
+  },
+  {
+    "id": "muslim-1406d",
+    "url": "https://sunnah.com/muslim:1406d",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 1406d",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "temporary-marriage",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-155a",
+    "url": "https://sunnah.com/muslim:155a",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 155a",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "jesus-death",
+        "role": "Comparison record"
+      },
+      {
+        "study": "jesus-sign",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-1757c",
+    "url": "https://sunnah.com/muslim:1757c",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 1757c",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "fadak",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-1759a",
+    "url": "https://sunnah.com/muslim/32/61",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 1759a",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "fadak",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-1821a",
+    "url": "https://sunnah.com/muslim:1821a",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 1821a",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "twelve-successors",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-1821d",
+    "url": "https://sunnah.com/muslim:1821d",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 1821d",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "twelve-successors",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-1823",
+    "url": "https://sunnah.com/muslim:1823",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 1823 · response to a request for a successor",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "successor-precedents",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "Ibn ʿUmar distinguishes his father’s reply from his own prediction. The route shares Hishām, ʿUrwah and Ibn ʿUmar with Bukhārī 7218.",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-2363",
+    "url": "https://sunnah.com/muslim:2363",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 2363",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "infallibility",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-2387",
+    "url": "https://sunnah.com/muslim:2387",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 2387",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "last-document",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-2404a",
+    "url": "https://sunnah.com/muslim:2404a",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 2404a · report of Saʿd",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "manzilah",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-2404b",
+    "url": "https://sunnah.com/muslim:2404b",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 2404b",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "manzilah",
+        "role": "Further reading"
+      }
+    ],
+    "routes": [
+      [
+        "Shuʿbah",
+        "al-Ḥakam",
+        "Muṣʿab ibn Saʿd",
+        "Saʿd ibn Abī Waqqāṣ"
+      ]
+    ],
+    "note": "Tabuk and the exception concerning prophecy occur together. Different sons transmitting from Saʿd still represent one Companion.",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-2404d",
+    "url": "https://sunnah.com/muslim/44/50",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 2404d · third merit",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "mubahilah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "aaron-exception",
+        "role": "Comparison record"
+      },
+      {
+        "study": "delegation-rank",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Ḥātim ibn Ismāʿīl",
+        "Bukayr ibn Mismār",
+        "ʿĀmir ibn Saʿd",
+        "Saʿd ibn Abī Waqqāṣ"
+      ]
+    ],
+    "note": "The third merit identifies the family as a group.",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-2408a",
+    "url": "https://sunnah.com/muslim:2408a",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 2408a",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "ghadir-khumm",
+        "role": "Comparison record"
+      },
+      {
+        "study": "thaqalayn",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "two-trusts-words",
+        "role": "Comparison record"
+      },
+      {
+        "study": "household-heirs",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Abū Ḥayyān",
+        "Yazīd ibn Ḥayyān",
+        "Zayd ibn Arqam"
+      ]
+    ],
+    "note": "Compare the command concerning the Book with the reminder about duties toward the family.",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-2408d",
+    "url": "https://sunnah.com/muslim:2408d",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 2408d",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "thaqalayn",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "two-trusts-words",
+        "role": "Comparison record"
+      },
+      {
+        "study": "household-heirs",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Saʿīd ibn Masrūq",
+        "Yazīd ibn Ḥayyān",
+        "Zayd ibn Arqam"
+      ]
+    ],
+    "note": "This variant stresses the Book and gives a narrower answer about household membership. The answer to the visitors belongs to Zayd.",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-2424",
+    "url": "https://sunnah.com/muslim:2424",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 2424",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "purification",
+        "role": "Comparison record"
+      },
+      {
+        "study": "household-heirs",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-2577a",
+    "url": "https://sunnah.com/muslim:2577a",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 2577a",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "divine-justice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "context-4-135",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-2699a",
+    "url": "https://sunnah.com/muslim:2699a",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "2699a",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "context-16-44",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "muslim-2916a",
+    "url": "https://sunnah.com/muslim:2916a",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 2916a",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "siffin-responsibility",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-395a",
+    "url": "https://sunnah.com/muslim:395a",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 395a · the final petition",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "straight-path",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-418a",
+    "url": "https://sunnah.com/muslim:418a",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 418a",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prayer-leadership",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-686a",
+    "url": "https://sunnah.com/muslim:686a",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 686a",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "travel-prayer",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-705d",
+    "url": "https://sunnah.com/muslim:705d",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 705d",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Arabic and English",
+    "links": [
+      {
+        "study": "combined-prayers",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "muslim-810",
+    "url": "https://sunnah.com/muslim:810",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 810 · book 6, hadith 313",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "ayat-al-kursi",
+        "role": "Further reading"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Muslim · included in his Ṣaḥīḥ"
+  },
+  {
+    "id": "thaqalayn-1-2-1-1",
+    "url": "https://thaqalayn.com/hadith/1/2/1/1",
+    "work": "Al-Kāfī",
+    "locator": "1/2/1/1",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "context-16-44",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-1-4-126-1",
+    "url": "https://thaqalayn.com/hadith/1/4/126/1",
+    "work": "Al-Kāfī",
+    "locator": "Volume 1 · Book 4 · Chapter 126 · Report 1",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Supplement",
+    "links": [
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      },
+      {
+        "study": "twelve-successors",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "last-document",
+        "role": "Comparison record"
+      },
+      {
+        "study": "mahdi-lineage",
+        "role": "Comparison record"
+      },
+      {
+        "study": "mahdi-name",
+        "role": "Comparison record"
+      },
+      {
+        "study": "absence-birth",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Majlisī, Mirʾāt al-ʿuqūl 6/203, grades it ṣaḥīḥ. Al-Behbūdī’s omission gives no reason here."
+  },
+  {
+    "id": "thaqalayn-1-4-126-18",
+    "url": "https://thaqalayn.com/hadith/1/4/126/18",
+    "work": "Al-Kāfī",
+    "locator": "1/4/126/18",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "twelve-successors",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-1-4-130-12",
+    "url": "https://thaqalayn.com/hadith/1/4/130/12",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 1 · Book 4 · Chapter 130 · Report 12",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Arabic and English",
+    "links": [
+      {
+        "study": "khums-gains",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-1-4-130-5",
+    "url": "https://thaqalayn.com/hadith/1/4/130/5",
+    "work": "Al-Kāfī",
+    "locator": "Volume 1 · Book 4 · Chapter 130 · Report 5",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Supplement",
+    "links": [
+      {
+        "study": "fadak",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Majlisī, Mirʾāt al-ʿuqūl 6/267, grades it majhūl (uncertain standing)."
+  },
+  {
+    "id": "thaqalayn-1-4-2-2",
+    "url": "https://thaqalayn.com/hadith/1/4/2/2",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 1 · book 4 · chapter 2 · report 2",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "imamate",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "The report through Zayd al-Shaḥḥām places Abraham’s imamate after friendship with God. An intermediary is unnamed. Al-Majlisī grades it weak in Mirʾāt 2/285.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-1-4-2-4",
+    "url": "https://thaqalayn.com/hadith/1/4/2/4",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 1 · book 4 · chapter 2 · report 4",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "imamate",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "The attribution to al-Bāqir repeats the sequence and the covenant clause. The edition records non-inclusion by al-Behbūdī. That alone gives no grade.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-1-4-64-1",
+    "url": "https://thaqalayn.com/hadith/1/4/64/1",
+    "work": "Al-Kāfī",
+    "locator": "Volume 1, book 4, chapter 64, hadith 1",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn digital edition",
+    "links": [
+      {
+        "study": "purification",
+        "role": "Comparison record"
+      },
+      {
+        "study": "thaqalayn",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "obedience-scope",
+        "role": "Comparison record"
+      },
+      {
+        "study": "household-heirs",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Yūnus",
+        "Ibn Muskān",
+        "Abū Baṣīr",
+        "Abū ʿAbd Allāh"
+      ],
+      [
+        "Yaḥyā ibn ʿImrān al-Ḥalabī",
+        "Ayyūb ibn al-Ḥurr",
+        "Abū Baṣīr",
+        "Abū ʿAbd Allāh"
+      ]
+    ],
+    "note": "Both paths converge at Abū Baṣīr. The second refers back to the first text, limiting word-by-word comparison.",
+    "assessment": "Al-Majlisī grades both chains ṣaḥīḥ in Mirʾāt al-ʿuqūl 3/213. Al-Behbūdī also records it as ṣaḥīḥ."
+  },
+  {
+    "id": "thaqalayn-1-4-64-4",
+    "url": "https://thaqalayn.com/hadith/1/4/64/4",
+    "work": "Al-Kāfī",
+    "locator": "Volume 1 · book 4 · chapter 64 · hadith 4, opening and grading panel",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn digital edition",
+    "links": [
+      {
+        "study": "ghadir-khumm",
+        "role": "Comparison record"
+      },
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      },
+      {
+        "study": "wilayah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "mawla-meaning",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Ibn Abī ʿUmayr",
+        "ʿUmar ibn Udhaynah",
+        "Zurārah",
+        "Abū Jaʿfar"
+      ],
+      [
+        "Ibn Abī ʿUmayr",
+        "ʿUmar ibn Udhaynah",
+        "al-Fuḍayl ibn Yasār",
+        "Abū Jaʿfar"
+      ]
+    ],
+    "note": "Two of six named branches are shown. Ibn Udhaynah gathers these accounts from students of the same Imam.",
+    "assessment": "Al-Majlisī, Mirʾāt al-ʿuqūl 3/250, grades it ḥasan. Al-Behbūdī omits it without a reason here."
+  },
+  {
+    "id": "thaqalayn-1-4-80-1",
+    "url": "https://thaqalayn.com/hadith/1/4/80/1",
+    "work": "Al-Kāfī",
+    "locator": "Volume 1 · book 4 · chapter 80 · hadith 1",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn digital edition",
+    "links": [
+      {
+        "study": "occultation",
+        "role": "Comparison record"
+      },
+      {
+        "study": "absence-birth",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Majlisī, Mirʾāt al-ʿuqūl 4/33, reports an uncertain or weak chain according to the common view."
+  },
+  {
+    "id": "thaqalayn-1-4-80-5",
+    "url": "https://thaqalayn.com/hadith/1/4/80/5",
+    "work": "Al-Kāfī",
+    "locator": "Volume 1 · Book 4 · Chapter 80 · Report 5",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Supplement",
+    "links": [
+      {
+        "study": "occultation",
+        "role": "Comparison record"
+      },
+      {
+        "study": "absence-birth",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Majlisī, Mirʾāt al-ʿuqūl 4/39, grades it majhūl (uncertain standing)."
+  },
+  {
+    "id": "thaqalayn-1-4-82-1",
+    "url": "https://thaqalayn.com/hadith/1/4/82/1",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 1 · Book 4 · Chapter 82 · Report 1",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Arabic and English",
+    "links": [
+      {
+        "study": "reappearance-date",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Majlisī · ṣaḥīḥ · Mirʾāt 4/170"
+  },
+  {
+    "id": "thaqalayn-11-2-23-1",
+    "url": "https://thaqalayn.com/hadith/11/2/23/1",
+    "work": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā",
+    "locator": "Volume 1 · Book 2 · Chapter 23 · Report 1 · Third verse",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Supplement",
+    "links": [
+      {
+        "study": "mubahilah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "delegation-rank",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Muḥammad ibn ʿAbd Allāh al-Ḥimyarī",
+        "his father",
+        "al-Rayyān ibn al-Ṣalt"
+      ]
+    ],
+    "note": "The debate attributes the identification of ʿAlī to Imam al-Riḍā (peace be upon him). His interlocutors take the term to mean the Prophet himself. This preserves an interpretive dispute.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-2-1-136-5",
+    "url": "https://thaqalayn.com/hadith/2/1/136/5",
+    "work": "Al-Kāfī",
+    "locator": "Volume 2 · Book 1 · Chapter 136 · Report 5",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Supplement",
+    "links": [
+      {
+        "study": "divine-justice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "context-4-135",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-2-1-34-1",
+    "url": "https://thaqalayn.com/hadith/2/1/34/1",
+    "work": "Al-Kāfī",
+    "locator": "2/1/34/1",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "divine-justice",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-2-1-43-1",
+    "url": "https://thaqalayn.com/hadith/2/1/43/1",
+    "work": "Al-Kāfī",
+    "locator": "2/1/43/1",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "context-2-177",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-2-2-59-2",
+    "url": "https://thaqalayn.com/hadith/2/2/59/2",
+    "work": "Al-Kāfī",
+    "locator": "2/2/59/2",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "context-2-186",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-24-2-14-10",
+    "url": "https://thaqalayn.com/hadith/24/2/14/10",
+    "work": "Kāmil al-Ziyārāt",
+    "locator": "Book 2 · chapter 14 · report 10",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "mahdi-lineage",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "This report through al-Bāqir places the Mahdi among al-Ḥusayn’s descendants. The next report concerns affection and has another chain. The first chain requires its own assessment.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-24-2-14-11",
+    "url": "https://thaqalayn.com/hadith/24/2/14/11",
+    "work": "Kāmil al-Ziyārāt",
+    "locator": "Book 2 · chapter 14 · report 11",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "water-order",
+        "role": "Comparison record"
+      },
+      {
+        "study": "kufa-court",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "The narration through Yaʿlā ibn Murrah associates love of Imam al-Ḥusayn (peace be upon him) with divine love. Its route overlaps with al-Tirmidhī 3775.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-28-1-22-3",
+    "url": "https://thaqalayn.com/hadith/28/1/22/3",
+    "work": "Maʿānī al-akhbār",
+    "locator": "Book 1 · chapter 22 · hadith 3",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn digital edition",
+    "links": [
+      {
+        "study": "straight-path",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-28-1-30-1",
+    "url": "https://thaqalayn.com/hadith/28/1/30/1",
+    "work": "Al-Ṣadūq · Maʿānī al-akhbār",
+    "locator": "Book 1 · Chapter 30 · Report 1",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Supplement",
+    "links": [
+      {
+        "study": "manzilah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "aaron-exception",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Yaḥyā ibn Kathīr",
+        "his father",
+        "Abū Hārūn al-ʿAbdī",
+        "Jābir ibn ʿAbd Allāh"
+      ]
+    ],
+    "note": "Jābir is asked what the analogy means. The extension beyond death belongs to his attributed answer. The quoted prophetic wording ends earlier.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-28-1-30-2",
+    "url": "https://thaqalayn.com/hadith/28/1/30/2",
+    "work": "Al-Ṣadūq · Maʿānī al-akhbār",
+    "locator": "Book 1 · Chapter 30 · Report 2",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Supplement",
+    "links": [
+      {
+        "study": "manzilah",
+        "role": "Further reading"
+      }
+    ],
+    "routes": [
+      [
+        "Jaʿfar ibn Muḥammad ibn ʿUmārah",
+        "his father",
+        "Abū Khālid al-Kābulī"
+      ]
+    ],
+    "note": "The response attributed to Imam ʿAlī ibn al-Ḥusayn (peace be upon him) cites Saʿīd ibn al-Musayyib from Saʿd. That embedded citation returns to the Companion in the Sunni versions.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-28-1-33-1",
+    "url": "https://thaqalayn.com/hadith/28/1/33/1",
+    "work": "Al-Ṣadūq · Maʿānī al-akhbār",
+    "locator": "Book 1 · Chapter 33 · Report 1",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Supplement",
+    "links": [
+      {
+        "study": "thaqalayn",
+        "role": "Comparison record"
+      },
+      {
+        "study": "two-trusts-words",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-29-1-26-2",
+    "url": "https://thaqalayn.com/hadith/29/1/26/2",
+    "work": "Al-Ṣadūq · Al-Amālī",
+    "locator": "Assembly 26 · Report 2",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Supplement",
+    "links": [
+      {
+        "study": "ghadir-khumm",
+        "role": "Comparison record"
+      },
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "mawla-meaning",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-3-1-19-8",
+    "url": "https://thaqalayn.com/hadith/3/1/19/8",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 3 · Book 1 · Chapter 19 · Report 8",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Arabic and English",
+    "links": [
+      {
+        "study": "wudu-feet",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Behbūdī · ṣaḥīḥ · 1:187. Al-Majlisī gives a ḥasan grade."
+  },
+  {
+    "id": "thaqalayn-3-1-40-1",
+    "url": "https://thaqalayn.com/hadith/3/1/40/1",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 3 · Book 1 · Chapter 40 · Report 1",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Arabic and English",
+    "links": [
+      {
+        "study": "dry-ablution",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Al-Behbūdī · ṣaḥīḥ · 1:205. Al-Majlisī gives ḥasan or muwaththaq."
+  },
+  {
+    "id": "thaqalayn-3-4-1-1",
+    "url": "https://thaqalayn.com/hadith/3/4/1/1",
+    "work": "Al-Kāfī",
+    "locator": "3/4/1/1",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "context-1-5",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-3-4-9-1",
+    "url": "https://thaqalayn.com/hadith/3/4/9/1",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 3 · Book 4 · Chapter 9 · Report 1",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Arabic and English",
+    "links": [
+      {
+        "study": "combined-prayers",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-3-5-1-1",
+    "url": "https://thaqalayn.com/hadith/3/5/1/1",
+    "work": "Al-Kāfī",
+    "locator": "3/5/1/1",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "context-2-177",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-34-1-11-2",
+    "url": "https://thaqalayn.com/hadith/34/1/11/2",
+    "work": "Man lā yaḥḍuruhu al-Faqīh",
+    "locator": "1 · 1 · 11 · 2",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "wudu-feet",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "A report about sequence distinguishes washing the arms from wiping the head and feet.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-34-1-22-1",
+    "url": "https://thaqalayn.com/hadith/34/1/22/1",
+    "work": "Man lā yaḥḍuruhu al-Faqīh",
+    "locator": "1 · 1 · 22 · 1",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "dry-ablution",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "Zurārah asks for the textual basis of limited wiping. Compare the account of dry purification.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-34-1-59-1",
+    "url": "https://thaqalayn.com/hadith/34/1/59/1",
+    "work": "Man lā yaḥḍuruhu al-Faqīh",
+    "locator": "1 · 1 · 59 · 1",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "travel-prayer",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "A question about the force of permission in the travel verse tests the relationship of text to practice.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-41-1-4-28",
+    "url": "https://thaqalayn.com/hadith/41/1/4/28",
+    "work": "Tahdhīb al-aḥkām",
+    "locator": "1 · 1 · 4 · 28",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "wudu-feet",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "The narrator asks how to wipe. The answer includes a demonstration from the toes toward the ankles.",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-5-3-94-3",
+    "url": "https://thaqalayn.com/hadith/5/3/94/3",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 5 · Book 3 · Chapter 94 · Report 3",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Arabic and English",
+    "links": [
+      {
+        "study": "temporary-marriage",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-6-5-16-2",
+    "url": "https://thaqalayn.com/hadith/6/5/16/2",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 6 · Book 5 · Chapter 16 · Report 2",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn · Arabic and English",
+    "links": [
+      {
+        "study": "food-scripture",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-8-1-143-1",
+    "url": "https://thaqalayn.com/hadith/8/1/143/1",
+    "work": "Al-Kāfī",
+    "locator": "Volume 8, book 1, chapter 143, hadith 1",
+    "tradition": "Twelver Shia",
+    "edition": "Thaqalayn digital edition",
+    "links": [
+      {
+        "study": "ayat-al-kursi",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "thaqalayn-9-2-5-12",
+    "url": "https://thaqalayn.com/hadith/9/2/5/12",
+    "work": "Muʿjam al-Aḥādīth al-Muʿtabara",
+    "locator": "9/2/5/12",
+    "tradition": "Twelver Shia",
+    "edition": "thaqalayn.com · digital edition",
+    "links": [
+      {
+        "study": "thaqalayn",
+        "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "id": "tirmidhi-2999",
+    "url": "https://sunnah.com/tirmidhi:2999",
+    "work": "Jāmiʿ al-Tirmidhī",
+    "locator": "Hadith 2999 · commentary on 3:61",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "mubahilah",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Ḥātim ibn Ismāʿīl",
+        "Bukayr ibn Mismār",
+        "ʿĀmir ibn Saʿd",
+        "Saʿd ibn Abī Waqqāṣ"
+      ]
+    ],
+    "note": "The Arabic chain describes Bukayr as trustworthy (thiqah). That appraisal concerns one transmitter.",
+    "assessment": "Al-Tirmidhī calls the report ḥasan gharīb ṣaḥīḥ in the concluding notice."
+  },
+  {
+    "id": "tirmidhi-3712",
+    "url": "https://sunnah.com/tirmidhi:3712",
+    "work": "Jāmiʿ al-Tirmidhī",
+    "locator": "Hadith 3712",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "ghadir-khumm",
+        "role": "Comparison record"
+      },
+      {
+        "study": "manzilah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "mawla-meaning",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Darussalam grades this report ḥasan in the linked edition."
+  },
+  {
+    "id": "tirmidhi-3713",
+    "url": "https://sunnah.com/tirmidhi:3713",
+    "work": "Jāmiʿ al-Tirmidhī",
+    "locator": "Hadith 3713",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "ghadir-khumm",
+        "role": "Comparison record"
+      },
+      {
+        "study": "wilayah",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "mawla-meaning",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "Shuʿbah",
+        "Salamah ibn Kuhayl",
+        "Abū al-Ṭufayl",
+        "Abū Sarīḥah or Zayd ibn Arqam"
+      ]
+    ],
+    "note": "Shuʿbah is uncertain which Companion was named in this route. Treat the alternatives as a single attribution.",
+    "assessment": "Darussalam · ṣaḥīḥ"
+  },
+  {
+    "id": "tirmidhi-3775",
+    "url": "https://sunnah.com/tirmidhi:3775",
+    "work": "Jāmiʿ al-Tirmidhī",
+    "locator": "Hadith 3775",
+    "tradition": "Sunni",
+    "edition": "sunnah.com · digital edition",
+    "links": [
+      {
+        "study": "water-order",
+        "role": "Comparison record"
+      },
+      {
+        "study": "kufa-court",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "A report attributed to Yaʿlā ibn Murrah about the Prophet’s bond with Imam al-Ḥusayn (peace be upon him).",
+    "assessment": ""
+  },
+  {
+    "id": "tirmidhi-3786",
+    "url": "https://sunnah.com/tirmidhi:3786",
+    "work": "Jāmiʿ al-Tirmidhī",
+    "locator": "Hadith 3786",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "thaqalayn",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "two-trusts-words",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Darussalam · ṣaḥīḥ"
+  },
+  {
+    "id": "tirmidhi-3787",
+    "url": "https://sunnah.com/tirmidhi:3787",
+    "work": "Jāmiʿ al-Tirmidhī",
+    "locator": "Hadith 3787 · exchange with Umm Salamah",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com digital edition",
+    "links": [
+      {
+        "study": "purification",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": "Darussalam · ṣaḥīḥ"
+  },
+  {
+    "id": "tirmidhi-3788",
+    "url": "https://sunnah.com/tirmidhi:3788",
+    "work": "Jāmiʿ al-Tirmidhī",
+    "locator": "Hadith 3788",
+    "tradition": "Sunni",
+    "edition": "Sunnah.com · Supplement",
+    "links": [
+      {
+        "study": "succession",
+        "role": "Comparison record"
+      },
+      {
+        "study": "thaqalayn",
+        "role": "Comparison record"
+      },
+      {
+        "study": "prophetic-choice",
+        "role": "Comparison record"
+      },
+      {
+        "study": "two-trusts-words",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [
+      [
+        "al-Aʿmash",
+        "ʿAṭiyyah",
+        "Abū Saʿīd"
+      ],
+      [
+        "al-Aʿmash",
+        "Ḥabīb ibn Abī Thābit",
+        "Zayd ibn Arqam"
+      ]
+    ],
+    "note": "Two Companion lines pass through al-Aʿmash. The combined presentation leaves the exact wording of each branch uncertain.",
+    "assessment": "Al-Tirmidhī calls it ḥasan gharīb. Darussalam grades it ṣaḥīḥ."
+  },
+  {
+    "id": "wasail-1-418",
+    "url": "https://books.rafed.net/view/280/page/418",
+    "work": "Al-Ḥurr al-ʿĀmilī · Wasāʾil al-Shīʿa",
+    "locator": "Vol. 1 · p. 418 · chapters on wuḍūʾ 25 · no. 1088",
+    "tradition": "Twelver Shia",
+    "edition": "books.rafed.net · digital edition",
+    "links": [
+      {
+        "study": "wudu-feet",
+        "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "Compare the legal heading with the report transmitted via al-Kulaynī. The editor’s heading is a judgement about the material.",
+    "assessment": ""
+  }
+]
