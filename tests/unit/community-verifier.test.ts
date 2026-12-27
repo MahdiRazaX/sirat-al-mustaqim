@@ -8,7 +8,7 @@ import { studySources } from "../../apps/web/lib/reassessment";
 
 // Synthetic prose only. Stub the network in every test before invoking the verifier.
 const submission:Submission={
-  study:"mubahilah",kind:"story",claim:"The example names four participants.",
+  study:"mubahilah",kind:"source",claim:"The example names four participants.",
   objection:"The order of their arrival is unclear.",excerpt:"This synthetic example names four participants.",
   title:"private title",author:"private author",edition:"private edition",
   locator:"Hadith 2404d",url:"https://sunnah.com/muslim:2404d",
@@ -128,4 +128,33 @@ test("rejections, timeouts, malformed results and publication directives fail wi
   for(let n=0;n<failures.length;n++) {
     await assert.rejects(verifyContribution(submission),{message:"AI verification unavailable."});
   }
+});
+
+test("a story requires distinct editorial and historical calls and neither relies on the other",async t=>{
+ let n=0;
+ const req=gateway(t,()=>answer({...review,summary:++n===1?"Editorial concern.":"Unclear chronology.",verdict:n===1?"supported":"uncertain"}));
+ const r=await verifyContribution({...submission,kind:"story"});
+ assert.equal(req.length,2);
+ assert.equal(r.version,2);
+ assert.equal(r.historian?.summary,"Unclear chronology.");
+ assert.equal(r.summary,"Editorial concern.");
+ assert.match(String(req[1].init.body),/historical reviewer/);
+ assert.doesNotMatch(String(req[1].init.body),/Editorial concern/);
+});
+test("a failed historian pass blocks the entire review",async t=>{
+ let n=0;
+ gateway(t,()=>++n===1?answer():new Response("",{status:429}));
+ await assert.rejects(verifyContribution({...submission,kind:"story"}),/unavailable/);
+});
+
+test("a linked devotional citation requires the matching locator for support",async t=>{
+  gateway(t);
+  const {researchGuides}=await import("../../apps/web/lib/turath-paths");
+  const guide=researchGuides.find(e=>e.id==="dua-kumayl")!;
+  const found=await verifyContribution({...submission,url:guide.url,locator:guide.locator});
+  assert.equal(found.verdict,"supported");
+  assert.ok(found.evidence.includes(guide.url));
+  const wrong=await verifyContribution({...submission,url:guide.url,locator:"Unrelated introduction"});
+  assert.equal(wrong.verdict,"uncertain");
+  assert.deepEqual(wrong.evidence,[]);
 });

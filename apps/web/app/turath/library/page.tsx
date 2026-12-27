@@ -1,3 +1,4 @@
+import {cardURL,devotionalReports} from "../../../lib/turath-paths";
 import Link from "next/link";
 import {library,atVolume,parsePointer,listVolume,findWorks,sizeOf} from "../../../lib/library";
 import {topics} from "../../../lib/topics";
@@ -19,6 +20,7 @@ function connect(source:string,href:string,title:string){
   if(!source.startsWith("https://thaqalayn.com/hadith/"))return;
   const links=related.get(source)??new Map<string,string>();links.set(href,title);related.set(source,links);
 }
+for(const e of devotionalReports)connect(e.url,cardURL(e),e.title);
 for(const story of stories)for(const chapter of story.chapters)for(const entry of chapter.entries)for(const key of entry.sources)
   connect(storySources[key].url,"/turath/stories/"+story.id+"/#"+entry.id,entry.title);
 for(const pair of reportPairs())connect(pair.shiaURL,"/mizan/"+pair.topic.id+"/",pair.topic.name);
@@ -34,7 +36,7 @@ export default async function Library({searchParams}:Props){
  const books=pointer.length?[]:findWorks(query);
  const result=selection?listVolume(pointer,page):null;
  return <div className="fieldwork">
-   <nav className="fw-back"><Link href="/turath/hadith/">← Hadith search</Link><Link href="/explore/">Quran studies</Link><Link href="/turath/stories/">Living history</Link></nav>
+   <nav className="fw-back"><Link href="/turath/hadith/">← Hadith search</Link><Link href="/turath/books/">Books</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link><Link href="/explore/">Quran studies</Link><Link href="/turath/stories/">Living history</Link></nav>
    <header className="fw-heading">
      <p className="fw-label">Turath · Twelver Shia collections</p>
      <h1>Report index <span lang="ar" dir="rtl">التراث</span></h1>

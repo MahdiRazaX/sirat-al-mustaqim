@@ -7,7 +7,7 @@ import type { Action, Identity, ReviewItem, communityStudies } from "../../lib/c
 import { ReviewRecord } from "./review-record";
 
 type StudyList = { studies: typeof communityStudies };
-const filters = { pending:"Pending", approved:"Approved", published:"Published", closed:"Closed", all:"All" };
+const filters = { pending:"Awaiting your decision", published:"Published", closed:"Closed", all:"All" };
 type Filter = keyof typeof filters;
 const completed: Record<Action, string> = {
   approve:"Approval recorded. A publisher must release the note after all required reviews.",
@@ -36,11 +36,11 @@ function StaffEntry({ onSignIn }: { onSignIn: (user: Identity) => void }) {
 
   return <div className="rv-access">
     <section>
-      <h2>Staff sign in</h2>
+      <h2>Publisher sign in</h2>
       <p>Use your registered passkey to open the private review queue.</p>
       <button type="button" className="button" onClick={()=>enter()} disabled={busy}>Sign in with a passkey</button>
       <details>
-        <summary>Accept a staff invitation</summary>
+        <summary>Accept a publisher invitation</summary>
         <form onSubmit={event=>{
           event.preventDefault();
           const invite = String(new FormData(event.currentTarget).get("invite") ?? "").trim();
@@ -57,7 +57,7 @@ function StaffEntry({ onSignIn }: { onSignIn: (user: Identity) => void }) {
     </section>
     <aside>
       <p className="eyebrow">The review process</p>
-      <p>An editor checks every source. A historian also reviews each historical account. A separate publisher releases the approved text.</p>
+      <p>AI checks every submission as an editor and runs a second historical check on stories. The publisher reviews both the evidence and the exact text before anything appears publicly.</p>
       <p>Contributing a source? <Link href="/contribute/">Open the contribution desk</Link>.</p>
     </aside>
   </div>;
@@ -107,11 +107,11 @@ export function ReviewDesk({ studies }: StudyList) {
       <button type="button" className="rv-link" disabled={leaving || saving} onClick={logout}>{leaving ? "Signing out…" : "Sign out"}</button>
     </div>
     {error && <p role="alert">{error}</p>}
-    {!leaving && (role === "editor" || role === "historian" || role === "publisher"
+    {!leaving && (role === "publisher"
       ? <Queue studies={studies} publisher={role==="publisher"} saving={saving} setSaving={setSaving}/>
       : <div className="rv-notice">
-        <h2>Staff access required</h2>
-        <p>You can <Link href="/contribute/#contributor-access">check your contributions</Link> with this account. Sign out to use a staff passkey.</p>
+        <h2>Publisher access required</h2>
+        <p>You can <Link href="/contribute/#contributor-access">check your contributions</Link> with this account. Sign out to use your publisher passkey.</p>
       </div>)}
   </>;
 }
@@ -119,7 +119,7 @@ export function ReviewDesk({ studies }: StudyList) {
 type QueueProps = StudyList & { publisher: boolean; saving: boolean; setSaving: (saving: boolean)=>void };
 
 function Queue({ studies, publisher, saving, setSaving }: QueueProps) {
-  const [query, setQuery] = useState<{status: Filter; page: number}>({status:publisher ? "approved" : "pending", page:1});
+  const [query, setQuery] = useState<{status: Filter; page: number}>({status:"pending", page:1});
   const [rows, setRows] = useState<ReviewItem[] | null>(null);
   const [selected, setSelected] = useState("");
   const [error, setError] = useState("");
@@ -187,7 +187,7 @@ function Queue({ studies, publisher, saving, setSaving }: QueueProps) {
               disabled={saving} onClick={()=>choose(item.id)}>
               <span>{index+1} · {studies.find(s=>s.id===item.study)?.name ?? item.study}</span>
               <bdi dir="auto">{item.title}</bdi>
-              <small>{item.kind==="source" ? "Source" : "History"} · {item.status.replaceAll("_"," ")}{item.aiState==="failed" ? " · AI failed" : ""}</small>
+              <small>{item.kind==="source" ? "Source" : "History"} · {item.status==="pending"&&item.aiState==="complete"?"Ready for review":item.status.replaceAll("_"," ")}{item.aiState==="failed" ? " · AI failed" : ""}</small>
             </button>)}
           </nav>
           <label className="rv-compact">Choose a contribution

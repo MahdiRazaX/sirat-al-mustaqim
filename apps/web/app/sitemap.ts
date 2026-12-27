@@ -7,7 +7,7 @@ import { topics } from "../lib/topics";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    "", "explore/", "turath/library/", "turath/stories/", ...stories.map(s=>"turath/stories/"+s.id+"/"),
+    "", "explore/", "turath/library/", "turath/books/", "turath/duas/", "turath/ziyarat/", "turath/stories/", ...stories.map(s=>"turath/stories/"+s.id+"/"),
     ...studies.map(s=>"explore/"+s.id+"/"), "timeline/", "turath/readings/", "turath/history/", "turath/hadith/", ...people.map(p=>"people/"+p.id+"/"), "quran/", "mizan/", "mizan/verdicts/", "turath/", "methodology/", "about/", "licenses/",
     ...chapters.map(c => "quran/" + c.number + "/"),
     ...topics.map(t => "mizan/" + t.id + "/"),

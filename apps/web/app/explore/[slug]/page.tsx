@@ -1,3 +1,4 @@
+import {LinkedGuides} from "../../../components/turath-matches";
 import Link from "next/link";
 import {CommunityNotes} from "../../../components/community-notes";
 import {notFound} from "next/navigation";
@@ -53,6 +54,7 @@ export default async function Page(props:Props){
    {next.length>0&&<><h3>Related readings</h3><nav className="fw-back">{next.map(t=><Link key={t.id} href={"/explore/"+t.id+"/"}>{t.title} →</Link>)}</nav></>}
 
   </aside>
+  <LinkedGuides id={"reading-"+s.id}/>
   <CommunityNotes key={s.id} study={"reading-"+s.id}/>
   <SourceCredit/>
  </article>;

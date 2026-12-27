@@ -39,7 +39,7 @@ async function getPerson(db:Pool,req:NextRequest):Promise<Person|null>{
  const value=req.cookies.get(sessionCookie)?.value;
  if(!value||!/^[a-zA-Z0-9_-]{43}$/.test(value))return null;
  const token=hash(value);
- const {rows}=await db.query("SELECT m.id,m.role FROM community.sessions s JOIN community.members m ON m.id=s.member_id WHERE s.token=$1 AND s.expires>now() AND NOT m.disabled",[token]);
+ const {rows}=await db.query("SELECT m.id,m.role FROM community.sessions s JOIN community.members m ON m.id=s.member_id WHERE s.token=$1 AND s.expires>now() AND NOT m.disabled AND m.role IN ('contributor','publisher')",[token]);
  return rows.length?{...rows[0],token}:null;
 }
 const receiptColumns="id, doc->>'study' as study, status, created, CASE WHEN status in ('rejected','revise','withdrawn') THEN reason END AS reason";
@@ -86,7 +86,7 @@ async function finish(db:Pool,data:Record<string,unknown>,req:NextRequest){
      uid=challenge.member_id;
      await db.query("SELECT community.register($1,$2,$3,$4,$5)",[uid,cred.id,Buffer.from(cred.publicKey),cred.counter,challenge.invitation]);
    }else{
-     const {rows:[member]}=await db.query("SELECT * FROM community.members WHERE credential=$1 AND NOT disabled",[id]);ensure(member);
+     const {rows:[member]}=await db.query("SELECT * FROM community.members WHERE credential=$1 AND NOT disabled AND role IN ('contributor','publisher')",[id]);ensure(member);
      const result=await verifyAuthenticationResponse({...expected,response:response as unknown as AuthenticationResponseJSON,
        credential:{id,publicKey:new Uint8Array(member.key_data),counter:Number(member.counter)}});
      ensure(result.verified&&result.authenticationInfo.userVerified);
@@ -107,6 +107,7 @@ async function screen(db:Pool,id:string,lease:string,s:Submission,evidence:strin
  let result=null;
  try{
    await limit(db,"gateway",35,86400);
+   if(s.kind==="story")await limit(db,"gateway",35,86400);
    result=await verifyContribution(s);
  }catch{/* Keep the revision private. Staff can retry. */}
  await db.query("SELECT community.screen($1,$2,$3,$4)",[id,lease,result,revision(evidence,result)]);
@@ -118,7 +119,7 @@ async function submit(db:Pool,actor:Person,ip:string,input:unknown){
  await limit(db,"submit-"+ip,18,86400);
  await limit(db,"intake",50,86400);
  const id=randomUUID(),ticket=randomUUID();
- const q=await db.query("INSERT INTO community.submissions(id,author_id,request_id,doc,mime,attachment,evidence,digest,method,rights,lease) VALUES($1,$2,$3,$4,$5,$6,$7,$8,'community-1','CC BY 4.0',$9) ON CONFLICT DO NOTHING RETURNING "+receiptColumns,
+ const q=await db.query("INSERT INTO community.submissions(id,author_id,request_id,doc,mime,attachment,evidence,digest,method,rights,lease) VALUES($1,$2,$3,$4,$5,$6,$7,$8,'community-2','CC BY 4.0',$9) ON CONFLICT DO NOTHING RETURNING "+receiptColumns,
   [id,actor.id,s.requestId,doc,mime,file,evidence,revision(evidence,null),ticket]);
  if(q.rowCount){
   await screen(db,id,ticket,s,evidence);
@@ -128,17 +129,17 @@ async function submit(db:Pool,actor:Person,ip:string,input:unknown){
  ensure(existing,409,"A different version was already sent. Please refresh your submissions.");
  return json(existing);
 }
+function ready(r:ReviewItem){
+ return r.aiState==="complete"&&r.ai?.version===2&&(r.kind!=="story"||!!r.ai.historian);
+}
 function actions(r:ReviewItem,actor:Person,expired:boolean):Action[]{
- const role=actor.role;
- if(r.status==="published"&&role==="publisher")return ["withdraw"];
- if(r.status==="approved"&&role==="publisher")return ["publish"];
- if(r.status!=="pending")return [];
+ if(actor.role!=="publisher")return [];
+ if(r.status==="published")return ["withdraw"];
+ if(r.status!=="pending"&&r.status!=="approved")return [];
  const allowed:Action[]=[];
- if(r.aiState==="failed"||expired)allowed.push("retry");
- if((role==="editor"||(role==="historian"&&r.kind==="story"))&&!r.history.some(h=>h.role===role&&h.action==="approve")){
-  if(r.aiState==="complete")allowed.push("approve");
-  allowed.push("revise","reject");
- }
+ if(r.status==="pending"&&ready(r))allowed.push("publish");
+ else if(r.aiState!=="waiting"||expired)allowed.push("retry");
+ allowed.push("revise","reject");
  return allowed;
 }
 async function queue(db:Pool,actor:Person,data:Record<string,unknown>){
@@ -149,7 +150,7 @@ async function queue(db:Pool,actor:Person,data:Record<string,unknown>){
   COALESCE((SELECT jsonb_agg(jsonb_build_object('role',d.role,'action',d.action,'reason',d.reason,'created',d.created) ORDER BY d.entry)
    FROM community.decisions d WHERE d.item=s.id),'[]') history
   FROM community.submissions s WHERE s.author_id<>$1 AND ($2='all' OR s.status=$2 OR ($2='closed' AND s.status IN ('withdrawn','rejected','revise')))
-  AND ($3<>'historian' OR s.doc->>'kind'='story') ORDER BY s.created DESC,s.id LIMIT 12 OFFSET $4`,[actor.id,status,actor.role,12*(page-1)]);
+  ORDER BY s.created DESC,s.id LIMIT 12 OFFSET $3`,[actor.id,status,12*(page-1)]);
  return json(rows.map(row=>{
    const result:ReviewItem={...row.doc,id:row.id,status:row.status,created:row.created,reason:row.reason,digest:row.digest,
      ai:row.finding,aiState:row.expired?"failed":row.ai_state,history:row.history,actions:[],attachment:row.mime?{type:row.mime,size:row.bytes}:null};
@@ -160,19 +161,23 @@ async function queue(db:Pool,actor:Person,data:Record<string,unknown>){
 async function decide(db:Pool,actor:Person,data:Record<string,unknown>){
  const {action,confirmed,digest}=data;
  const id=uuid(data.id),reason=plain(data.reason,1000,12);
- ensure(confirmed===true&&typeof action==="string"&&["approve","reject","revise","publish","withdraw","retry"].includes(action)&&typeof digest==="string"&&/^[a-f0-9]{64}$/.test(digest));
- const {rows:[r]}=await db.query("SELECT author_id,doc,request_id,attachment,mime,evidence,digest,finding FROM community.submissions WHERE id=$1 AND author_id<>$2 AND ($3<>'historian' OR doc->>'kind'='story')",[id,actor.id,actor.role]);
+ ensure(confirmed===true&&typeof action==="string"&&["reject","revise","publish","withdraw","retry"].includes(action)&&typeof digest==="string"&&/^[a-f0-9]{64}$/.test(digest));
+ const {rows:[r]}=await db.query("SELECT author_id,doc,request_id,attachment,mime,method,evidence,digest,finding FROM community.submissions WHERE id=$1 AND author_id<>$2",[id,actor.id]);
  ensure(r,403,"No access to this submission.");
  const s=parseSubmission({...r.doc,consent:true,requestId:r.request_id,attachment:r.mime?{type:r.mime,data:r.attachment.toString("base64")}:null});
- const {evidence}=evidenceFor(s);
+ const {evidence}=evidenceFor(s,r.method);
  ensure(evidence===r.evidence&&r.digest===digest&&revision(evidence,r.finding)===digest,409,"The revision changed. Reload before continuing.");
+ if(action==="publish"){
+   ensure(data.finalReview===true&&data.rightsChecked===true&&data.independent===true&&
+     (!s.attachment||data.fileChecked===true),400,"Confirm checks for this exact text and any private attachment.");
+ }
  const ticket=randomUUID();
  await db.query("SELECT community.decide($1,$2,$3,$4,$5,$6)",[actor.token,id,digest,action,reason,ticket]);
  if(action==="retry")await screen(db,id,ticket,s,evidence);
  return json({ok:true});
 }
 async function file(db:Pool,actor:Person,id:string){
- const {rows:[r]}=await db.query("SELECT mime,attachment FROM community.submissions WHERE id=$1 AND author_id<>$2 AND ($3<>'historian' OR doc->>'kind'='story')",[id,actor.id,actor.role]);
+ const {rows:[r]}=await db.query("SELECT mime,attachment FROM community.submissions WHERE id=$1 AND author_id<>$2",[id,actor.id]);
  ensure(r?.attachment,404,"Attachment unavailable.");
  const ext=r.mime==="application/pdf"?"pdf":r.mime==="image/png"?"png":"jpg";
  return new NextResponse(new Uint8Array(r.attachment),{headers:{...headers,"Content-Type":"application/octet-stream",
@@ -211,7 +216,7 @@ export async function communityRequest(req:NextRequest,action:string){
    ensure(req.headers.get("host")===new URL(origin).host,403,"Use the permanent site address to sign in.");
    if(action==="file"&&req.method==="GET"){
      const actor=await getPerson(db,req);
-     ensure(actor&&actor.role!=="contributor",403,"Staff access required.");
+     ensure(actor&&actor.role==="publisher",403,"Publisher access required.");
      return await file(db,actor,uuid(req.nextUrl.searchParams.get("id")));
    }
    ensure(req.method==="POST",405,"Use POST.");
@@ -233,7 +238,7 @@ export async function communityRequest(req:NextRequest,action:string){
      ensure(actor.role==="contributor",403,"Only contributors can send material.");
      return await submit(db,actor,ip,await read(req,3000000));
    }
-   ensure(actor.role!=="contributor",403,"Staff access required.");
+   ensure(actor.role==="publisher",403,"Publisher access required.");
    if(action==="queue")return await queue(db,actor,await read(req,1024));
    if(action==="decide")return await decide(db,actor,await read(req,8192));
    throw new Failure(404,"Unknown community action.");

@@ -96,3 +96,7 @@ The owner requested expanded Twelver commentary and hadith coverage, retention o
 ## Community review · 27 December 2026
 
 The owner authorized a dedicated production database on the free plan and AI screening using the free Gateway allowance. [Decision 0023](adr/0023-community-review.md) replaces the local-only draft restriction for consented submissions. Every community release needs an independent human review and a distinct human publishing decision. Historical accounts also need a historical reviewer. These records remain outside the autonomous publication feed.
+
+## Owner review and Turath library · 27 December 2026
+
+[Decision 0024](adr/0024-owner-review-and-library.md) supersedes the editor and historian staffing requirements in 0023. AI prepares editorial checks and a separate historical reading for stories. Only the independent owner can release the exact community revision. The new Turath collections connect editions, verse comparisons and study questions, with reuse limited by the rights register.

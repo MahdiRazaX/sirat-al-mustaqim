@@ -14,17 +14,20 @@ const path=local?".env.community.test.local":".env.community.local";
 const origin=local?"http://localhost:3011":"https://sirat-al-mustaqim.vercel.app";
 const db=new Client({connectionString:admin.href,connectionTimeoutMillis:15000});
 const token=()=>randomBytes(32).toString("base64url");
-const roles=["editor","historian","publisher"];
+const roles=["publisher"];
 const invite=process.argv[3];
 try{
  await db.connect();
  await db.query("BEGIN");
- if(!invite){
+ if(invite==="migrate"){
+   await db.query(await readFile("scripts/community/owner-review.sql","utf8"));
+ }else if(!invite){
    if(existsSync(path))throw Error("Configuration already exists.");
    const password=token();
    const cmd=await db.query("SELECT format('CREATE ROLE sirat_intake LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT PASSWORD %L',$1::text) AS cmd",[password]);
    await db.query(cmd.rows[0].cmd);
    await db.query(await readFile("scripts/community/schema.sql","utf8"));
+   await db.query(await readFile("scripts/community/owner-review.sql","utf8"));
    const url=new URL(local?admin.href:process.env.INTAKE_DATABASE_URL);
    if(!local){
     if(!url.hostname.endsWith(".neon.tech")||url.hostname.replace("-pooler.","." )!==admin.hostname)throw Error("Incorrect endpoint.");
@@ -44,12 +47,13 @@ try{
      if(local)lines.push("SIRAT_TEST_"+role.toUpperCase()+"="+key);
      else{
        const name="data/private/community/"+role+"-"+batch+".txt";
-       await writeFile(name,["Ṣirāṭ al-Mustaqīm · "+role,"Private single-use invitation · expires "+rows[0].expires.toISOString(),"Only for the assigned "+role+". Use a different person for each role. Never share passkeys.","Open "+origin+"/review/ on your own device. Choose Accept a staff invitation and register your passkey with this code.",key,""].join("\n"),{mode:0o600,flag:"wx"});
+       await writeFile(name,["Ṣirāṭ al-Mustaqīm · "+role,"Private single-use invitation · expires "+rows[0].expires.toISOString(),"Only for the assigned "+role+". Never review your own contribution. Never share passkeys.","Open "+origin+"/review/ on your own device. Choose Accept a publisher invitation and register your passkey with this code.",key,""].join("\n"),{mode:0o600,flag:"wx"});
        console.log(name);
      }
    }
    if(local)await writeFile(".env.community.invites.local",lines.join("\n")+"\n",{mode:0o600});
  }
+ if(!local&&(!invite||invite==="migrate"))await db.query("CREATE UNIQUE INDEX IF NOT EXISTS one_active_publisher ON community.members(role) WHERE role='publisher' AND NOT disabled");
  await db.query("COMMIT");
  console.log(local?"Local test database ready":"Production setup complete");
 }catch(e){await db.query("ROLLBACK").catch(()=>{});console.error("Configuration failed",e.code??e.message,e.routine??"",e.position??"");process.exitCode=1}

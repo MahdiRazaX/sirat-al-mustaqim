@@ -16,7 +16,7 @@ export function EvidenceSwitch({mode,select}:{mode:EvidenceMode;select:(mode:Evi
 export function FilteredSources({mode,records,verses}:{mode:EvidenceMode;records:VerseStudy["references"];verses:string[]}){
   return <section className="filtered-sources">
     <h3>{mode==="quran"?"Quran passages":"Sources in this view"} ({records.length+verses.length})</h3>
-    {mode==="authenticated" && <p className="credit">Only selected reports with an attributed ṣaḥīḥ assessment qualify. The collections and critics use different standards. A grade concerns transmission. It cannot settle meaning on its own.</p>}
+    {mode==="authenticated" && <p className="credit">This view includes selected reports from the Ṣaḥīḥ collections of al-Bukhārī and Muslim, plus reports a named critic grades ṣaḥīḥ. Each entry gives the basis for inclusion. A transmission grade alone cannot settle the meaning of the text.</p>}
     {mode==="quran" ? <nav className="study-links" aria-label="Quran passages">{verses.map(v=>
       <Link key={v} href={"/quran/?ref="+v}>Quran {v}</Link>)}</nav> :
     records.length ? <ul className="proof-list">{records.map(r=><li key={r.id}>

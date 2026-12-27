@@ -1,5 +1,9 @@
 # Editorial governance and release workflow
 
+## Community contributions · 27 December 2026
+
+[Decision 0024](adr/0024-owner-review-and-library.md) governs private community submissions. AI prepares an editorial check for each entry and a historical check for each story. The owner verifies all evidence, rights and any files and records the final decision as the sole independent publisher. No community post is released automatically. A community decision grants no authority to change the Quran, Mizan verdicts or scholarly endorsements.
+
 ## Authority
 
 AI comparison v1 is the default publication process for documented research on the 50 studies and their linked historical and biographical entries. AI researches the question, compares the named readings, tests its reasoning against an objection and publishes a versioned edition. Review by a human is optional. The same model can perform the critique and must disclose that limitation. Follow [AI editions](adr/0014-ai-editions.md) for documentation, withdrawal and renewal.

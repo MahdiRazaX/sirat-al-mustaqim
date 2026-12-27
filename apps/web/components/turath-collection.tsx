@@ -1,0 +1,89 @@
+import Link from "next/link";
+import {communityStudies} from "../lib/community";
+import {type Guide,type Section,sections,devotionalURL,destination,sectionOf,findTexts,devotionalReports} from "../lib/turath-paths";
+import "../app/fieldwork.css";
+import "./turath-collection.css";
+
+const names:Record<string,string>={Dua:"Duas",Ziyarat:"Ziyarat",Weekday:"Days of the week",Sahifa:"Al-Ṣaḥīfah al-Sajjādiyyah"};
+const arabic={books:"الكتب",duas:"الأدعية",ziyarat:"الزيارات"};
+const hints={books:"al-Ṣadūq, history, 3:61",duas:"Kumayl, mercy, دعاء",ziyarat:"Ashura, Warith, زيارة"};
+const lead={
+  books:"Read a passage from a Shia work alongside the Quran. Each question takes you to a specific chapter or report.",
+  duas:"Read a supplication in Arabic or English, then explore its language alongside the Quran and hadith.",
+  ziyarat:"Open the Arabic or English text of a visitation. Compare its language with reports about the visit and the people it honours."
+};
+const studyById=new Map(communityStudies.map(s=>[s.id,s]));
+function GuideCard({entry:e}:{entry:Guide}){
+ const report=devotionalReports.includes(e);
+ return <article className="tc-card" id={e.id}>
+   <div>
+    <h3><a href={e.url}>{e.title} ↗</a></h3>
+    <div>{e.author}</div>
+    <p className="fw-muted">{e.edition}</p>
+    <p className="tc-location">{report?"Report ":""}{e.locator}</p>
+    {report&&<Link prefetch={false} href={"/turath/library/?q="+e.locator}>View in report index</Link>}
+   </div>
+   <div><p>{e.description}</p>
+    <nav aria-label={"Compare "+e.title} className="tc-links">
+     {e.verses.map(ref=><Link key={ref} prefetch={false} href={"/explore/?ref="+ref}>Quran {ref}</Link>)}
+     {e.related.map(id=>{const study=studyById.get(id);return study&&<Link key={id} prefetch={false} href={study.href}>{study.name}</Link>})}
+    </nav>
+    <Link prefetch={false} className="tc-cite" href={"/contribute/?study="+e.related[0]+"&source="+e.id}>Use this citation in a contribution →</Link>
+   </div>
+ </article>;
+}
+export function Collection({section,query}:{section:Section;query?:string|string[]}) {
+ const q=typeof query==="string"?query.trim().slice(0,100):"";
+ const {entries,texts}=findTexts(q);
+ const local=entries.filter(e=>sectionOf(e.category)===section);
+ const guides=local.filter(e=>!devotionalReports.includes(e));
+ const reports=local.filter(e=>devotionalReports.includes(e));
+ const rows=texts.filter(t=>(t.section==="Ziyarat"?"ziyarat":"duas")===section);
+ const groups=Array.from(new Set(rows.map(t=>t.section)));
+ const categories=Array.from(new Set(guides.map(g=>g.category)));
+ const books=section==="books";
+ const here=destination(section);
+ return <div className="fieldwork tc">
+  <nav className="fw-back" aria-label="Turath library"><Link href="/turath/">← Turath</Link>
+   {Object.entries(sections).map(([k,label])=><Link key={k} href={destination(k as Section)} aria-current={section===k?"page":undefined}>{label}</Link>)}
+   <Link href="/turath/library/">Report index</Link>
+  </nav>
+  <header className="fw-heading" id="top">
+   <div className="fw-label">Turath · Shia library</div>
+   <h1>{sections[section]} <span lang="ar" dir="rtl">{arabic[section]}</span></h1>
+   <p>{lead[section]}</p>
+  </header>
+  <form className="fw-input" role="search" action={here} key={q}>
+   <label htmlFor="tc-lookup">Search {sections[section].toLowerCase()} by title, author or theme</label>
+   <input id="tc-lookup" type="search" placeholder={hints[section]} dir="auto" name="q" defaultValue={q} maxLength={100}/>
+   <button>Search</button>
+  </form>
+  {q&&<p>Results for “<bdi>{q}</bdi>” · <Link href={here}>Clear search</Link></p>}
+  <nav className="fw-back tc-jumps" aria-label="Jump to section">
+   {groups.map(group=><a key={group} href={"#list-"+group}>{names[group]} ({rows.filter(r=>r.section===group).length})</a>)}
+   {categories.map(cat=><a key={cat} href={"#guide-"+cat}>{books?cat:"Study guides"} ({guides.filter(g=>g.category===cat).length})</a>)}
+   {reports.length>0&&<a href="#reports">Hadith ({reports.length})</a>}
+  </nav>
+  {!local.length&&!rows.length&&<p>No titles or guides matched. Try a shorter phrase or <Link href={"/search/?q="+encodeURIComponent(q)}>search the whole collection</Link>.</p>}
+  {groups.map(group=><section id={"list-"+group} key={group}>
+   <h2>{names[group]}</h2>
+   <ul className="tc-index">{rows.filter(t=>t.section===group).map(t=>
+    <li key={t.id} id={"text-"+t.id}>
+     <span>{t.title}</span><span lang="ar" dir="rtl">{t.arabic}</span>
+     <div><a href={devotionalURL(t.id)} aria-label={"English · "+t.title}>English ↗</a>
+      <a href={devotionalURL(t.id,true)} aria-label={"Arabic · "+t.title}>Arabic ↗</a></div>
+    </li>)}</ul>
+   {group==="Dua"&&<a className="fw-more" href="#top">Back to search ↑</a>}
+  </section>)}
+  {!!rows.length&&<p className="fw-muted">Arabic and English titles from <a href="https://thaqalayn.com/duas">Stichting Thaqalayn</a>, grouped here by type under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The texts open on Thaqalayn.</p>}
+  {!!local.length&&<p className="tc-note">The Quran links suggest themes to compare. An attribution identifies how the edition presents a work. Assess its transmission separately.</p>}
+  {categories.map(cat=><section id={"guide-"+cat} key={cat}>
+    <h2>{books?cat:"Study guides"} <span className="fw-label">Al-Islam.org</span></h2>
+    {guides.filter(g=>g.category===cat).map(e=><GuideCard key={e.id} entry={e}/>)}
+  </section>)}
+  {!!reports.length&&<section id="reports"><h2>Hadith <span className="fw-label">Thaqalayn</span></h2>
+   {reports.map(e=><GuideCard key={e.id} entry={e}/>)}
+  </section>}
+  <nav className="fw-back"><a href="#top">Back to search ↑</a><Link href="/contribute/">Suggest a source</Link></nav>
+ </div>;
+}

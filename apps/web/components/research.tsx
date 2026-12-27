@@ -1,5 +1,6 @@
 "use client";
 
+import {CollectionMatches} from "./turath-matches";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { VerseJump } from "./verse-jump";
@@ -34,6 +35,7 @@ export function SearchPage() {
       {query&&<Link prefetch={false} href={"/turath/library/?q="+encodeURIComponent(query)}>Find a work or report number</Link>}
       {!english&&<Link prefetch={false} href={"/turath/hadith/"+(query?"?q="+encodeURIComponent(query):"")}>Search hadith</Link>}
     </nav>
+    <CollectionMatches query={query}/>
     {readings.length>0&&<section><h2 className="search-heading">Related readings</h2><nav className="study-links">
       {readings.map(r=><Link key={r.id} href={"/explore/"+r.id+"/"}>{r.title} · {r.verses[0]}</Link>)}
     </nav></section>}

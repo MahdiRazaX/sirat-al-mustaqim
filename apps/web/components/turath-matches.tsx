@@ -1,0 +1,27 @@
+import Link from "next/link";
+import {researchGuides,findTexts,indexURL,cardURL,destination,sectionOf,sections,type Section} from "../lib/turath-paths";
+
+export function LinkedGuides({id,verse}:{id?:string;verse?:string}){
+ const matches=researchGuides.filter(e=>(id&&e.related.includes(id))||(verse&&e.verses.includes(verse)));
+ if(!matches.length)return null;
+ return <section><h2>Further reading in Turath</h2>
+  <p>Compare these themes in the linked editions.</p>
+  <nav className="study-links" aria-label="Related works and prayers">
+   {matches.map(e=><Link key={e.id} prefetch={false} href={cardURL(e)}>{e.title}</Link>)}
+  </nav></section>;
+}
+
+export function CollectionMatches({query}:{query:string}){
+ const found=query?findTexts(query):null;
+ const links=found?[...found.texts.map(p=>({section:p.section==="Ziyarat"?"ziyarat":"duas",url:indexURL(p),label:p.title})),
+  ...found.entries.map(e=>({section:sectionOf(e.category),url:cardURL(e),label:e.title}))]:[];
+ if(found&&!links.length)return null;
+ return <section><h2 className="search-heading">Books, duas and ziyarat</h2>
+  <nav className="study-links" aria-label="Turath reading results">
+    {links.slice(0,4).map(l=><Link key={l.url} href={l.url} prefetch={false}>{l.label}</Link>)}
+    {Object.entries(sections).map(([s,title])=>{
+      const count=links.filter(l=>l.section===s).length;
+      return (!found||count>0)&&<Link key={s} prefetch={false} href={destination(s as Section)+(query?"?q="+encodeURIComponent(query):"")}>{title}{found?" ("+count+")":""}</Link>;
+    })}
+  </nav></section>;
+}

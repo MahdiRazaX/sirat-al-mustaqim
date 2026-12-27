@@ -12,6 +12,10 @@ async function get(path){
   return path.startsWith("/api/")?response.json():response.text();
 }
 for(const path of ["/","/mizan/","/turath/","/quran/","/search/","/turath/readings/"])assert.match(await get(path),/Ṣirāṭ/);
+for(const [path,phrase] of [["books","al-Riḍā"],["duas","Kumayl"],["ziyarat","ʿĀshūrāʾ"]]){
+ const markup=await get("/turath/"+path+"/");
+ assert.ok(markup.includes(phrase)&&markup.includes("https://al-islam.org/"),path);
+}
 const {editions,studies,heritage}=await get("/api/research/source-preview/");
 assert.equal(editions.length,100);
 assert.equal(studies.length,100);

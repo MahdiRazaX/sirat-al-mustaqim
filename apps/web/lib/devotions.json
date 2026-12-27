@@ -1,0 +1,434 @@
+[
+  {
+    "id": "ziyarat-ashura",
+    "section": "Ziyarat",
+    "title": "Zīyārat ʿĀshūrāʾ",
+    "arabic": "زيارة عاشوراء"
+  },
+  {
+    "id": "ziyarat-warith",
+    "section": "Ziyarat",
+    "title": "Zīyārat Wārith",
+    "arabic": "زيارة وارث"
+  },
+  {
+    "id": "dua-al-iftitah",
+    "section": "Dua",
+    "title": "Dua Al-Iftitāḥ",
+    "arabic": "دعاء الافتتاح"
+  },
+  {
+    "id": "ziyarat-arbaeen",
+    "section": "Ziyarat",
+    "title": "Ziyarat al-Arba'in",
+    "arabic": "زيارة الأربعين"
+  },
+  {
+    "id": "dua-kumayl",
+    "section": "Dua",
+    "title": "Dua Kumayl",
+    "arabic": "دُعَاء كُميل"
+  },
+  {
+    "id": "dua-nudba",
+    "section": "Dua",
+    "title": "Dua Al-Nudba",
+    "arabic": "دُعَاء الندبة"
+  },
+  {
+    "id": "dua-mashlool",
+    "section": "Dua",
+    "title": "Dua Al-Mashlūl",
+    "arabic": "دُعَاءُ المَشْلُول"
+  },
+  {
+    "id": "dua-sabah",
+    "section": "Dua",
+    "title": "Dua Al-Ṣabāḥ",
+    "arabic": "دُعَاء الصَّبَاح"
+  },
+  {
+    "id": "ziyrat-aale-yasin",
+    "section": "Ziyarat",
+    "title": "Zīyārat Āl Yāsīn",
+    "arabic": "زيارة آل يس"
+  },
+  {
+    "id": "ziyarat-jamia-kabira",
+    "section": "Ziyarat",
+    "title": "Al-Zīyāra al-Jāmiʿa al-Kabīra",
+    "arabic": "زيارة الجامعة الكبيرة"
+  },
+  {
+    "id": "dua-al-asharat",
+    "section": "Dua",
+    "title": "Dua Al-'Asharat",
+    "arabic": "دعاء العشرات"
+  },
+  {
+    "id": "sahifa-sajjadiya-the-supplication-for-sunday",
+    "section": "Weekday",
+    "title": "The Supplication for Sunday",
+    "arabic": "دعاء يوم الأحد"
+  },
+  {
+    "id": "sahifa-sajjadiya-the-supplication-for-monday",
+    "section": "Weekday",
+    "title": "The Supplication for Monday",
+    "arabic": "دعاء يوم الاثنين"
+  },
+  {
+    "id": "sahifa-sajjadiya-the-supplication-for-tuesday",
+    "section": "Weekday",
+    "title": "The Supplication for Tuesday",
+    "arabic": "دعاء يوم الثلاثاء"
+  },
+  {
+    "id": "sahifa-sajjadiya-the-supplication-for-wednesday",
+    "section": "Weekday",
+    "title": "The Supplication for Wednesday",
+    "arabic": "دعاء يوم الأربعاء"
+  },
+  {
+    "id": "sahifa-sajjadiya-the-supplication-for-thursday",
+    "section": "Weekday",
+    "title": "The Supplication for Thursday",
+    "arabic": "دعاء يوم الخميس"
+  },
+  {
+    "id": "sahifa-sajjadiya-the-supplication-for-friday",
+    "section": "Weekday",
+    "title": "The Supplication for Friday",
+    "arabic": "دعاء يوم الجمعة"
+  },
+  {
+    "id": "sahifa-sajjadiya-the-supplication-for-saturday",
+    "section": "Weekday",
+    "title": "The Supplication for Saturday",
+    "arabic": "دعاء يوم السبت"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-praise-of-god",
+    "section": "Sahifa",
+    "title": "In Praise of God",
+    "arabic": "التَّحْمِيدُ لِلَّهِ عَزَّ وَ جَلَّ"
+  },
+  {
+    "id": "sahifa-sajjadiya-blessings-upon-gods-messenger",
+    "section": "Sahifa",
+    "title": "Blessings upon God's Messenger",
+    "arabic": "الصَّلَاةُ عَلَى مُحَمَّدٍ وَ آلِهِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-calling-down-blessings-on-the-bearers-of-the-throne-and-every-angel-brought-near",
+    "section": "Sahifa",
+    "title": "In Calling down Blessings on the Bearers of the Throne and every angel brought near",
+    "arabic": "الصَّلَاةُ عَلَى حَمَلَةِ الْعَرْشِ و كلّ مَلَكٍ مقرّبٍ"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-calling-down-blessings-upon-the-followers-of-and-the-attesters-to-the-messengers",
+    "section": "Sahifa",
+    "title": "In calling down Blessings upon the Followers of, and the Attesters to, the Messengers",
+    "arabic": "الصَّلَاةُ عَلَى أَتْبَاعِ الرُّسُلِ و مُصَدِّقِيهم"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-for-himself-and-the-people-under-his-guardianship",
+    "section": "Sahifa",
+    "title": "His Supplication for himself and the People under his Guardianship",
+    "arabic": "دُعَاؤُهُ لِنَفْسِهِ وَأَهْلِ وِلَايَتِهِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-the-morning-and-evening",
+    "section": "Sahifa",
+    "title": "His Supplication in the Morning and Evening",
+    "arabic": "دُعَاؤُهُ عِنْدَ الصَّبَاحِ وَ الْمَسَاءِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-when-faced-with-a-worrisome-task",
+    "section": "Sahifa",
+    "title": "When Faced with a Worrisome Task",
+    "arabic": "دُعَاؤُهُ فِي الْمُهِمَّاتِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-seeking-refuge-from-hateful-things",
+    "section": "Sahifa",
+    "title": "Seeking Refuge from Hateful Things",
+    "arabic": "دُعَاؤُهُ فِي الِاسْتِعَاذَةِ مِنَ المَكارِهِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-yearning-to-ask-forgiveness-from-god",
+    "section": "Sahifa",
+    "title": "In Yearning to Ask Forgiveness from God",
+    "arabic": "دُعَاؤُهُ فِي الِاشْتِيَاقِ إِلَى طَلَبِ المَغفِرَةِ مِن الله"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-seeking-asylum-with-god",
+    "section": "Sahifa",
+    "title": "In seeking asylum with God",
+    "arabic": "دُعَاؤُهُ فِي اللَّجَإِ إِلَى اللَّهِ تَعَالَى"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-for-good-outcomes",
+    "section": "Sahifa",
+    "title": "His Supplication for Good Outcomes",
+    "arabic": "دُعَاؤُهُ بِخَوَاتِمِ الْخَيْرِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-confession-and-in-seeking-repentance-toward-god",
+    "section": "Sahifa",
+    "title": "His Supplication in Confession and in Seeking Repentance toward God",
+    "arabic": "دُعَاؤُهُ فِي الِاعْتِرَافِ و طَلَبِ التَّوْبَةِ إِلَى الله تعالى"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-seeking-needs-from-god",
+    "section": "Sahifa",
+    "title": "His Supplication in Seeking Needs from God",
+    "arabic": "دُعَاؤُهُ فِي طَلَبِ الْحَوَائِجِ إِلَى الله تعالى"
+  },
+  {
+    "id": "sahifa-sajjadiya-when-hostility-was-shown-to-him",
+    "section": "Sahifa",
+    "title": "When Hostility was shown to Him",
+    "arabic": "دُعَاؤُهُ فِي الظُّلَامَاتِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-when-sick",
+    "section": "Sahifa",
+    "title": "His Supplication when Sick",
+    "arabic": "دُعَاؤُهُ عِنْدَ الْمَرَضِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-asking-release-from-sins-and-seeking-pardon",
+    "section": "Sahifa",
+    "title": "In Asking Release from sins and Seeking Pardon",
+    "arabic": "دُعَاؤُهُ فِي الِاسْتِقَالَةِ مِنْ ذُنوبِهِ و طَلَبِ العَفو"
+  },
+  {
+    "id": "sahifa-sajjadiya-when-he-mentioned-satan-and-sought-refuge-from-him",
+    "section": "Sahifa",
+    "title": "When he Mentioned Satan and Sought Refuge from him",
+    "arabic": "دُعَاؤُهُ إذا ذُكِرَ الشيطان فَاستَعاذَ مِنْهُ"
+  },
+  {
+    "id": "sahifa-sajjadiya-when-perils-were-repelled-or-requests-quickly-granted",
+    "section": "Sahifa",
+    "title": "When Perils were repelled or Requests quickly granted",
+    "arabic": "دُعَاؤُهُ إذا دُفِعَ عَنهُ ما يَحذَرُ أَوْ عُجّلَ لَهُ مَطلَبُهُ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-asking-for-water-during-a-drought",
+    "section": "Sahifa",
+    "title": "His Supplication in Asking for Water during a Drought",
+    "arabic": "دُعَاؤُهُ فِي الِاسْتِسْقَاءِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-on-noble-moral-traits",
+    "section": "Sahifa",
+    "title": "His Supplication on Noble Moral Traits",
+    "arabic": "دُعَاؤُهُ فِي مَكَارِمِ الْأَخْلَاقِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-when-something-made-him-sorrowful",
+    "section": "Sahifa",
+    "title": "When Something made him Sorrowful",
+    "arabic": "دُعَاؤُهُ إِذَا حَزَنَهُ أَمْرٌ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-hardship-effort-and-difficult-affairs",
+    "section": "Sahifa",
+    "title": "His Supplication in Hardship, Effort, and Difficult Affairs",
+    "arabic": "دُعَاؤُهُ عِنْدَ الشِّدَّةِ وَالْجَهْدِ وَتَعَسُّرِ الْأُمُورِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-when-he-asked-god-for-well-being",
+    "section": "Sahifa",
+    "title": "When he Asked God for Well-Being",
+    "arabic": "دُعَاؤُهُ بِالْعَافِيَةِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-for-his-parents",
+    "section": "Sahifa",
+    "title": "His Supplication for his Parents",
+    "arabic": "دُعَاؤُهُ لِأَبَوَيْهِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-for-his-children",
+    "section": "Sahifa",
+    "title": "His Supplication for his Children",
+    "arabic": "دُعَاؤُهُ لِوُلْدِهِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-for-his-neighbours-and-friends",
+    "section": "Sahifa",
+    "title": "For his Neighbours and Friends",
+    "arabic": "دُعَاؤُهُ لِجِيرَانِهِ وَ أَوْلِيَائِهِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-for-the-people-of-the-frontiers",
+    "section": "Sahifa",
+    "title": "His Supplication for the People of the Frontiers",
+    "arabic": "دُعَاؤُهُ لِأَهْلِ الثُّغُورِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-fleeing-to-god-for-protection",
+    "section": "Sahifa",
+    "title": "His Supplication in Fleeing to God for Protection",
+    "arabic": "دُعَاؤُهُ فِي التَّفَزُّعِ إِلَى اللهِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-when-his-provision-was-stinted",
+    "section": "Sahifa",
+    "title": "His Supplication when his Provision was Stinted",
+    "arabic": "دُعَاؤُهُ إِذَا قُتِّرَ عَلَيْهِ الرِّزْقُ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-for-help-in-repaying-debts",
+    "section": "Sahifa",
+    "title": "His Supplication for Help in Repaying Debts",
+    "arabic": "دُعَاؤُهُ فِي الْمَعُونَةِ عَلَى قَضَاءِ الدَّيْنِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-mentioning-and-asking-for-repentance",
+    "section": "Sahifa",
+    "title": "In mentioning and asking for Repentance",
+    "arabic": "دُعَاؤُهُ بِالتَّوْبَةِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-confessing-sins-after-finishing-the-night-prayer",
+    "section": "Sahifa",
+    "title": "In Confessing Sins after Finishing the Night Prayer",
+    "arabic": "دُعَاؤُهُ فِي صَلَاةِ اللَّيْلِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-asking-for-the-best",
+    "section": "Sahifa",
+    "title": "His Supplication in Asking for the Best",
+    "arabic": "دُعَاؤُهُ فِي الِاسْتِخَارَةِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-when-he-was-afflicted-or-saw-someone-afflicted-with-the-disgrace-of-sin",
+    "section": "Sahifa",
+    "title": "When he was afflicted or saw someone afflicted with the Disgrace of Sin",
+    "arabic": "دُعَاؤُهُ إِذَا ابْتُلِيَ أَوْ رَأَى مُبْتَلًى بِفَضِيحَةٍ بِذَنْبٍ"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-satisfaction-when-he-looked-upon-the-companions-of-this-world",
+    "section": "Sahifa",
+    "title": "In Satisfaction when he Looked upon the Companions of this world",
+    "arabic": "دُعَاؤُهُ فِي الرِّضَا إذا نَظَرَ إِلَى أَصْحَابِ الدُّنْيَا"
+  },
+  {
+    "id": "sahifa-sajjadiya-when-he-saw-clouds-and-lightening-and-heard-the-thunder",
+    "section": "Sahifa",
+    "title": "When he saw Clouds and Lightning and heard the Thunder",
+    "arabic": "دُعَاؤُهُ إذا نَظَرَ إِلَى السَّحابِ وَالبَرقِ وَعِنْدَ سَمَاعِ الرَّعْدِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-giving-thanks",
+    "section": "Sahifa",
+    "title": "His supplication in giving Thanks",
+    "arabic": "دُعَاؤُهُ فِي الشُّكْرِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-asking-pardon",
+    "section": "Sahifa",
+    "title": "In asking Pardon",
+    "arabic": "دُعَاؤُهُ فِي الِاعْتِذَارِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-seeking-pardon-and-mercy",
+    "section": "Sahifa",
+    "title": "His Supplication in Seeking Pardon and Mercy",
+    "arabic": "دُعَاؤُهُ فِي طَلَبِ الْعَفْوِ و المَغْفِرَةِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-when-he-remembered-death",
+    "section": "Sahifa",
+    "title": "When he remembered Death",
+    "arabic": "دُعَاؤُهُ إذا ذَكَرَ الْمَوْتَ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-asking-for-covering-and-protection",
+    "section": "Sahifa",
+    "title": "His Supplication in Asking for Covering and Protection",
+    "arabic": "دُعَاؤُهُ فِي طَلَبِ السَّتْرِ وَ الْوِقَايَةِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-upon-completing-a-reading-of-the-quran",
+    "section": "Sahifa",
+    "title": "Upon Completing a Reading of the Qur'an",
+    "arabic": "دُعَاؤُهُ عِنْدَ خَتْمِهِ الْقُرْآنَ"
+  },
+  {
+    "id": "sahifa-sajjadiya-when-he-looked-at-the-new-crescent-moon",
+    "section": "Sahifa",
+    "title": "When he Looked at the New Crescent Moon",
+    "arabic": "دُعَاؤُهُ إِذَا نَظَرَ إِلَى الْهِلَالِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-for-the-coming-of-the-month-of-ramadan",
+    "section": "Sahifa",
+    "title": "For the Coming of the Month of Ramadan",
+    "arabic": "دُعَاؤُهُ لِدُخُوْلِ شَهْرِ رَمَضَانَ"
+  },
+  {
+    "id": "sahifa-sajjadiya-farewell-to-the-month-of-ramadan",
+    "section": "Sahifa",
+    "title": "Farewell to the Month of Ramadan",
+    "arabic": "دُعَاؤُهُ لِوَدَاعِ شَهْرِ رَمَضَانَ"
+  },
+  {
+    "id": "sahifa-sajjadiya-on-the-day-of-fast-breaking-and-on-friday",
+    "section": "Sahifa",
+    "title": "On the Day of Fast-Breaking and on Friday",
+    "arabic": "دُعَاؤُهُ فِي عِيدِ الْفِطْرِ وَ الْجُمُعَةِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-on-the-day-of-arafa",
+    "section": "Sahifa",
+    "title": "His Supplication on the Day of 'Arafa",
+    "arabic": "دُعَاؤُهُ فِي يَوْمِ عَرَفَةَ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-on-the-day-of-sacrifice-and-on-friday",
+    "section": "Sahifa",
+    "title": "His Supplication on the Day of Sacrifice and on Friday",
+    "arabic": "دُعَاؤُهُ فِي يَوْمِ الْأَضْحَى وَ الْجُمُعَةِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-repelling-the-trickery-of-enemies",
+    "section": "Sahifa",
+    "title": "Repelling the trickery of enemies",
+    "arabic": "دُعَاؤُهُ فِي دَفْعِ كَيْدِ الْأَعْدَاءِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-fear",
+    "section": "Sahifa",
+    "title": "His Supplication in Fear",
+    "arabic": "دُعَاؤُهُ فِي الرَّهْبَةِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-in-pleading-and-abasement",
+    "section": "Sahifa",
+    "title": "In Pleading and Abasement",
+    "arabic": "دُعَاؤُهُ فِي التَّضَرُّعِ وَ الِاسْتِكَانَةِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-his-supplication-in-imploring-god",
+    "section": "Sahifa",
+    "title": "His Supplication in Imploring God",
+    "arabic": "دُعَاؤُهُ فِي الْإِلْحَاحِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-abasing-himself-before-god",
+    "section": "Sahifa",
+    "title": "Abasing himself before God",
+    "arabic": "دُعَاؤُهُ فِي التَّذَلُّلِ"
+  },
+  {
+    "id": "sahifa-sajjadiya-removal-of-worries",
+    "section": "Sahifa",
+    "title": "Removal of Worries",
+    "arabic": "دُعَاؤُهُ فِي اسْتِكْشَافِ الْهُمُومِ"
+  }
+]

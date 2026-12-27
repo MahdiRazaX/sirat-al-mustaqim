@@ -1,3 +1,4 @@
+import {LinkedGuides} from "../../components/turath-matches";
 import Link from "next/link";
 import {chapters} from "../../lib/chapters";
 import {topics} from "../../lib/topics";
@@ -47,6 +48,7 @@ function VerseFile({index,row}:{index:TextIndex;row:VerseRow}){
    {debates.length>0&&<RelatedMizan ids={debates}/>}
    {accounts.length>0&&<nav className="fw-back">{accounts.map(a=><Link key={a.href} href={a.href}>{a.name} →</Link>)}</nav>}
   </section>}
+  <LinkedGuides verse={row.ref}/>
   <section><h2>Read the commentaries</h2><Commentaries verse={row.ref}/></section>
   <section><h2>Words in this verse</h2>
     <p>Choose a word to find the same written form. The number below it counts matching verses.</p>

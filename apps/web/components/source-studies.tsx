@@ -2,10 +2,11 @@
 
 import { StudyDirectory, HeritageAccount, DraftVersion } from "./study-directory";
 import { Verdict, Dossier, TafsirComparison } from "./dossier";
-import { publishedStudies, grade, relationships, Archive, Routes, pairHash, SourcePair } from "./archive";
+import { publishedStudies, SourceAssessment, relationships, Archive, Routes, pairHash, SourcePair } from "./archive";
 import { StudyPassages } from "./quran-reader";
 import { ReadingGuide, PassageLinks } from "./study-guide";
 
+import {LinkedGuides} from "./turath-matches";
 import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { readerURL } from "../lib/quran-reference";
@@ -109,6 +110,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   </nav>;
   const body=<>
     {!mizan && <nav className="study-links" aria-label="Turath collections">
+      <Link href="/turath/books/">Books</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link>
       <Link href="/turath/stories/">Living history</Link>
       <Link href="/turath/library/">Browse hadith by book</Link>
       <Link href="/turath/hadith/">Hadith search</Link>
@@ -189,7 +191,8 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
           {historicalLinks(study.id).map(([,title,,,,,key])=><Link key={key} href={"/turath/history/#"+key}>{title} · Compare accounts</Link>)}
           {people.filter(p=>p.topics.includes(study.id)).map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}
         </nav>}
-        <CommunityNotes key={"community-"+study.id} study={study.id}/>
+        <LinkedGuides id={study.id}/>
+  <CommunityNotes key={"community-"+study.id} study={study.id}/>
         <StudyPassages key={study.id} study={study}/>
         {!mizan && <SourcePair study={study} hash={hash}/>}
         <Dossier study={study} mizan={mizan} studies={studies} hash={hash}/>
@@ -204,12 +207,10 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
             <PassageLinks study={study} target={ref.id}/>
             <CitationLinks study={study} source={ref.id} mizan={mizan}/>
             {(!mizan || study.edition) && <Routes record={ref}/>}
-            {mizan && grade(ref.id) && <p><strong>Attributed assessment</strong> · {grade(ref.id)}</p>}
+            <SourceAssessment study={study} record={ref}/>
             {mizan ? <Link className="text-link" href={`/turath/#${study.id}-${ref.id}`}>View archive record</Link>
               : <>
-                <p><strong>Attributed assessment</strong> · {grade(ref.id) ?? study.guide?.dossier?.witnesses.find(w => w.id === ref.id)?.assessment ?? "Not assessed here"}</p>
-                <p className="muted">Reference checked <time dateTime={ref.checked}>{ref.checked}</time></p>
-                <a className="text-link" href={ref.url}>Read the original source</a>
+                <a className="text-link" href={ref.url}>Read the original source<span className="sr-only"> · {ref.work} · {ref.locator}</span></a>
                 {studies.filter(other => other.id !== study.id && other.references.some(item => item.id === ref.id)).map(other =>
                   <p key={other.id}><a href={"#" + other.id + "-" + ref.id}>Also cited in {topics.find(t => t.id === other.id)?.name ?? other.title}</a></p>)}
               </>}

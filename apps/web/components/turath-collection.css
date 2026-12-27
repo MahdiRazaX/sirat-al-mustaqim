@@ -1,0 +1,20 @@
+.tc .tc-jumps{padding:.3em 0;border-bottom:1px solid var(--line);margin-top:.65em}
+.tc-index{list-style:none;padding:0;margin:0}
+.tc-index li,.tc-card{border-top:1px solid var(--line);display:grid;align-items:baseline;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:0 1.4em;padding:.8em 0}
+.tc-index li:target,.tc-card:target{background:var(--leaf);box-shadow:0 0 0 7px var(--leaf)}
+.tc-index li [lang=ar]{font-size:1.22em;color:var(--deep);text-align:right}
+.tc-index li div,.tc-links{display:flex;flex-wrap:wrap;gap:0 1em;font-size:.88em}
+.tc-index li a,.tc-links a{padding:.5em 0;line-height:1.4}
+.tc-card{grid-template-columns:minmax(0,2fr) minmax(0,3fr);padding:1.6em 0}
+.tc-card h3,.tc-card p:first-child{margin-top:0}
+.tc .tc-location{color:var(--sepia);font-size:.87em}
+.tc .tc-note{padding:.9em 1.2em;border-inline-start:2px solid var(--sepia);background:var(--soft);font-size:.9em;max-width:78ch;margin-top:2em}
+.tc .fw-label{letter-spacing:.09em}
+@media(max-width:767px){
+ .tc-index li,.tc-card{grid-template-columns:1fr}
+ .tc-index li [lang=ar]{text-align:right}
+ .tc-card{gap:1em}
+ .tc .fw-back{column-gap:1em}
+ .tc-index li div,.tc-links{font-size:17px;gap:0 1.25em}
+}
+.tc-cite{display:inline-block;margin-top:.55em;padding:.3em 0;font-size:.88em}

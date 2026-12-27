@@ -1,5 +1,7 @@
 # 0023 · Private community submissions and independent release
 
+The staffing and invitation instructions below were superseded by [0024](0024-owner-review-and-library.md) on 27 December 2026. Use the publisher invitation only.
+
 Accepted 27 December 2026 for the 100 Mizan studies and 16 research readings. This supersedes the draft-only limitation in decision 0022. It does not change any existing study, the Quran, Mizan findings, the evidence hierarchy, or the nightly AI edition authority.
 
 ## Contributor and staff experience

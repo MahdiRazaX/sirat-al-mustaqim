@@ -38,8 +38,9 @@ function packet(fields:Fields,topic:Choice,kind:Kind){
   ].join("\n\n")+"\n";
 }
 
-export function Draft({initial,options}:{initial:string;options:Choice[]}){
-  const [fields,setFields]=useState({...initialValues,study:initial});
+type Citation=Pick<Fields,"title"|"author"|"edition"|"locator"|"url">;
+export function Draft({initial,options,citation}:{initial:string;options:Choice[];citation?:Citation}){
+  const [fields,setFields]=useState({...initialValues,...citation,study:initial});
   const [kind,setKind]=useState<Kind>("source");
   const [identity,setIdentity]=useState<Identity|null>(null);
   const [busy,setBusy]=useState(false);
@@ -211,7 +212,7 @@ export function Draft({initial,options}:{initial:string;options:Choice[]}){
       <p role="status">{status}</p>
       {canSubmit?<fieldset disabled={sending} className="draft-review">
         <legend><span>04</span> Send for review <em>Optional</em></legend>
-        <p id="attachment-tip">You can attach one PDF, PNG or JPEG up to 2 MB (2,000,000 bytes). Only reviewers can download it. The file stays out of the AI check, public page and draft download.</p>
+        <p id="attachment-tip">You can attach one PDF, PNG or JPEG up to 2 MB (2,000,000 bytes). Only the publisher can download it. The file stays out of the AI check, public page and draft download.</p>
         <label htmlFor="draft-attachment">Supporting evidence <em>Optional</em></label>
         <input ref={attachmentInput} type="file" id="draft-attachment" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/jpeg,image/png"
           aria-describedby="attachment-tip" onChange={e=>chooseFile(e.target.files?.[0]??null)}/>
@@ -219,8 +220,8 @@ export function Draft({initial,options}:{initial:string;options:Choice[]}){
         {attachmentIssue&&<p role="alert">{attachmentIssue}</p>}
         <div className="draft-terms">
           <h2>Before you send</h2>
-          <p>The site stores your submission for review, including the full excerpt and any attachment. Reviewers may publish your original writing, objection and citation. Excerpts stay private to the review process.</p>
-          <p>AI checks the submitted wording against your excerpt and looks for a matching citation in our catalogue. A human editor checks the source and permissions. Stories also require a separate historical review. Only a publisher can release approved material.</p>
+          <p>The site stores your submission for review, including the full excerpt and any attachment. The publisher may release your original writing, objection and citation. Excerpts stay private to the review process.</p>
+          <p>AI compares your writing with the excerpt and checks the citation in our catalogue. For a story it also checks names, speakers and chronology. The publisher reviews the original evidence and permissions and makes the final decision.</p>
           <label><input type="checkbox" checked={rights} onChange={e=>setRights(e.target.checked)}/>
             <span>I have permission to share this material. I license my original writing for publication under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</span>
           </label>

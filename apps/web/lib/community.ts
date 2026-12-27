@@ -15,6 +15,8 @@ export type Submission={
 export type PublishedNote=Pick<Submission,"kind"|"study"|"claim"|"objection"|"title"|"author"|"edition"|"locator"|"url"> &
   {id:string;published:string;withdrawn:boolean;reason:string|null};
 export type Finding={
+  version?:2;
+  historian?:{verdict:"supported"|"uncertain"|"conflict";summary:string;concerns:string[]};
   model:string;verdict:"supported"|"uncertain"|"conflict";summary:string;
   checks:string[];concerns:string[];evidence:string[];
 };

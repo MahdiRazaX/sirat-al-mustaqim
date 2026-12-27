@@ -58,14 +58,18 @@ export function parseSubmission(input:unknown):Submission{
  ensure(Object.keys(input).length===Object.keys(s).length,400,"Unexpected submission field.");
  return s;
 }
-export function evidenceFor(s:Submission){
+export function evidenceFor(s:Submission,method="community-2"){
  const {study,kind,claim,objection,title,author,edition,locator,url,excerpt}=s;
  const doc={study,kind,claim,objection,title,author,edition,locator,url,excerpt};
  const file=s.attachment?Buffer.from(s.attachment.data,"base64"):null;
  const mime=s.attachment?.type??null;
- const evidence=hash(JSON.stringify(["community-1","CC BY 4.0",doc,mime,file?hash(file):null]));
+ const evidence=hash(JSON.stringify([method,"CC BY 4.0",doc,mime,file?hash(file):null]));
  return {doc,file,mime,evidence};
 }
 export function revision(evidence:string,ai:Finding|null){
- return hash(JSON.stringify([evidence,ai?[ai.model,ai.verdict,ai.summary,ai.evidence,ai.checks,ai.concerns]:null]));
+ if(!ai)return hash(JSON.stringify([evidence,null]));
+ const editor=[ai.model,ai.verdict,ai.summary,ai.evidence,ai.checks,ai.concerns];
+ if(ai.version!==2)return hash(JSON.stringify([evidence,editor]));
+ const h=ai.historian;
+ return hash(JSON.stringify([evidence,"AI-review-2",editor,h?[h.verdict,h.summary,h.concerns]:null]));
 }

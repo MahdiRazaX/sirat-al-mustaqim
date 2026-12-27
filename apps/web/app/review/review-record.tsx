@@ -13,14 +13,14 @@ type Props = {
 
 const labels: Record<Action, string> = {
   approve:"Approve", reject:"Reject", revise:"Request revision", retry:"Retry AI screening",
-  publish:"Publish", withdraw:"Withdraw",
+  publish:"Approve and publish", withdraw:"Withdraw",
 };
 const guidance: Record<Action, string> = {
   approve:"Explain which evidence supports the claim and how you addressed any concerns. Approval leaves the contribution with staff for release.",
   reject:"The contributor will see your reason. Explain why the contribution cannot be accepted.",
   revise:"The contributor will see your reason. Identify the passage, citation or reasoning that needs revision.",
   retry:"Record why another screening is needed. A successful screening still requires human review.",
-  publish:"Record why this version is ready. Publishing places the preview text and source details on the public study.",
+  publish:"Record how you verified this version and resolved any concerns. Publishing places the preview text and source details on the public study.",
   withdraw:"Your reason will appear publicly and the contributor will see it. Explain the correction without including private material.",
 };
 
@@ -78,18 +78,25 @@ function PrivateMaterials({ item }: {item: ReviewItem}) {
 function Screening({ item }: {item: ReviewItem}) {
   const { ai, aiState } = item;
   return <section className="rv-section">
-    <h3>AI screening</h3>
+    <h3>AI editorial review</h3>
     {aiState==="failed" ? <p>Screening failed. A staff member can request another attempt.</p>
       : aiState==="waiting" ? <p>Screening in progress. Refresh the queue to check again.</p>
       : ai ? <>
-        <p className="rv-meta">AI-generated assessment · {ai.model}. Verify each finding against the cited work. Only staff can approve a contribution.</p>
-        <p><strong>Assessment · {ai.verdict}</strong></p>
+        <p className="rv-meta">AI-generated assessment · {ai.model}. Verify each finding against the cited work. Only the human publisher can approve and release a contribution.</p>
+        <p><strong>Editorial finding · {ai.verdict}</strong></p>
         <p dir="auto">{ai.summary}</p>
         {([["Concerns",ai.concerns],["Checks",ai.checks],["Evidence",ai.evidence]] as const).map(([name, lines])=>
           lines.length>0 && <div key={name}>
             <h4>{name}</h4>
             <ul>{lines.map((line,index)=><li dir="auto" key={index}>{line}</li>)}</ul>
           </div>)}
+        {item.kind==="story"&&<>
+          <h3>AI historical review</h3>
+          {ai.historian?<><p><strong>Historical finding · {ai.historian.verdict}</strong></p>
+          <p dir="auto">{ai.historian.summary}</p>
+          <ul>{ai.historian.concerns.map((line,i)=><li key={i} dir="auto">{line}</li>)}</ul>
+          <p className="rv-meta">A second pass by the same model checks people, chronology and attribution. It is not an independent source.</p></>:<p>Run the current historical check before release.</p>}
+        </>}
       </> : <p>No screening details available.</p>}
   </section>;
 }
@@ -102,7 +109,13 @@ function Checks({ action, file }: {action: Action; file: boolean}) {
       "I am independent of this submission and have no conflict of interest.",
       ...(file ? ["I manually reviewed the private attachment."] : []),
     ],
-    publish:["I checked the approved revision, its review history and the public preview. I authorize release of this version."],
+    publish:[
+      "I checked the original passage, attribution and context, including any gaps flagged by AI.",
+      "I verified permission to publish this text and citation.",
+      "I did not contribute this submission and have no conflict of interest.",
+      ...(file?["I inspected the private attachment safely."]:[]),
+      "I approve this exact public preview and authorize publication now."
+    ],
     withdraw:["I understand this will withdraw the contribution and display my reason publicly."],
     reject:["I confirm rejection and understand the contributor will see my reason."],
     revise:["I confirm this request for revision and the message to the contributor."],
@@ -130,7 +143,7 @@ function Decision({ item, publisher, saving, setSaving, onComplete }: Props) {
     setSaving(true);
     setError("");
     try {
-      await api("decide", {id:item.id, digest:item.digest, action, reason:message, confirmed:true});
+      await api("decide", {id:item.id, digest:item.digest, action, reason:message, confirmed:true, ...(action==="publish"?{finalReview:true,rightsChecked:true,independent:true,fileChecked:!!item.attachment}:{})});
       onComplete(action);
     } catch (error) {
       setError(error instanceof Error ? error.message : "The decision could not be confirmed. Refresh the queue to check its status.");
@@ -170,7 +183,7 @@ export function ReviewRecord(props: Props) {
   return <article className="rv-record" aria-label="Selected contribution">
     <header>
       <p className="rv-meta">Submitted <time dateTime={item.created}>{date(item.created)}</time> · {item.status.replaceAll("_"," ")}</p>
-      <p>{item.kind==="story" ? "An editor and a historian must approve this account." : "An editor must approve this source note."} A separate publisher releases it.</p>
+      <p>{item.kind==="story" ? "AI checks the writing and historical account separately." : "AI checks the evidence for this source note."} Your final decision controls publication.</p>
     </header>
     <Preview item={item} study={props.study}/>
     <PrivateMaterials item={item}/>

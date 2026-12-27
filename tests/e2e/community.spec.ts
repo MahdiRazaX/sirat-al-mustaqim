@@ -45,7 +45,7 @@ async function post<T>(page:Page,action:string,data:unknown,expected=[200]):Prom
   return result.value;
 }
 
-async function enroll(page:Page,role:"editor"|"historian"|"publisher"){
+async function enroll(page:Page,role:"publisher"){
   const invite=process.env["SIRAT_TEST_"+role.toUpperCase()];
   if(!invite)throw Error("Missing disposable invitation for "+role);
   const options=await post<PublicKeyCredentialCreationOptionsJSON>(page,"begin",{register:true,invite});
@@ -110,11 +110,11 @@ async function item(page:Page,receipt:Receipt,status="all"){
 }
 
 function decide(page:Page,row:ReviewItem,action:Action,expected=[200]){
-  return post(page,"decide",{id:row.id,digest:row.digest,action,confirmed:true,
+  return post(page,"decide",{id:row.id,digest:row.digest,action,confirmed:true,finalReview:true,independent:true,rightsChecked:true,fileChecked:true,
     reason:action==="withdraw"?withdrawal:staffReason},expected);
 }
 
-test("passkeys isolate contributors, reviewers and publishers through withdrawal",async({browser,baseURL})=>{
+test("the publisher alone reviews completed AI checks and releases the exact revision",async({browser,baseURL})=>{
   test.setTimeout(120_000);
   expect(baseURL).toBe(origin);
   const contexts:BrowserContext[]=[];
@@ -143,42 +143,44 @@ test("passkeys isolate contributors, reviewers and publishers through withdrawal
       expect(await visibleNote(writer,receipt)).toBeUndefined();
     }
     await post(writer,"queue",{page:1,status:"all"},[403]);
-    const editor=await newUser(browser,contexts);
-    await enroll(editor,"editor");
-    const historian=await newUser(browser,contexts);
-    await enroll(historian,"historian");
     const publisher=await newUser(browser,contexts);
     await enroll(publisher,"publisher");
 
     for(const receipt of [note,story]){
-      await expect.poll(async()=>(await item(editor,receipt,"pending")).aiState,{timeout:20000}).toBe("complete");
-      const pending=await item(editor,receipt);
+      await expect.poll(async()=>(await item(publisher,receipt,"pending")).aiState,{timeout:20000}).toBe("complete");
+      const pending=await item(publisher,receipt);
       expect(pending.excerpt).toBe(excerpt);
       if(receipt===note){
         expect(pending.attachment).toMatchObject({type:"image/png",size:file.length});
         const fileUrl=origin+"/api/community/file/?id="+encodeURIComponent(receipt.id);
         const denied=await writer.request.get(fileUrl,{maxRedirects:0});
         expect([401,403,404]).toContain(denied.status());
-        const evidence=await editor.request.get(fileUrl,{maxRedirects:0});
+        const evidence=await publisher.request.get(fileUrl,{maxRedirects:0});
         expect(evidence.headers()["content-disposition"]).toContain("attachment");
         expect(await evidence.body()).toEqual(file);
       }
-      await decide(writer,pending,"approve",[403,409]);
-      await decide(publisher,pending,"publish",[403,409]);
+      await decide(writer,pending,"publish",[403]);
+      expect(pending.ai?.version).toBe(2);
+      expect(!!pending.ai?.historian).toBe(receipt===story);
+      expect(pending.actions).toEqual(["publish","revise","reject"]);
+      await decide(publisher,pending,"approve",[400]);
+      await post(publisher,"decide",{id:pending.id,digest:pending.digest,action:"publish",reason:staffReason,confirmed:true},[400]);
       const stale={...pending,digest:pending.digest.replace(/^./,c=>c==="a"?"b":"a")};
-      await decide(editor,stale,"approve",[409]);
-      await decide(editor,pending,"approve");
-      if(receipt===story){
-        const partial=await item(editor,story);
-        expect(partial.status).toBe("pending");
-        await decide(editor,partial,"approve",[403,409]);
-        await decide(publisher,partial,"publish",[403,409]);
-        await decide(historian,await item(historian,story),"approve");
-      }
-      const ready=await item(publisher,receipt);
-      expect(ready.status).toBe("approved");
+      await decide(publisher,stale,"publish",[409]);
       expect(await visibleNote(writer,receipt)).toBeUndefined();
-      await decide(publisher,ready,"publish");
+      if(receipt===story){
+        await publisher.goto("/review/");
+        await expect(publisher.getByRole("heading",{name:"AI historical review"})).toBeVisible();
+        await publisher.getByRole("radio",{name:"Approve and publish"}).check();
+        await publisher.locator("#rv-reason").fill(staffReason);
+        const boxes=publisher.locator(".rv-checks input");
+        expect(await boxes.count()).toBe(4);
+        for(const box of await boxes.all())await box.check();
+        const response=publisher.waitForResponse(origin+"/api/community/decide/");
+        await publisher.getByRole("button",{name:"Approve and publish"}).click();
+        expect((await response).status()).toBe(200);
+      }else await decide(publisher,pending,"publish");
+      await decide(publisher,pending,"publish",[403,409]);
       expect(await visibleNote(writer,receipt)).toMatchObject({withdrawn:false,kind:pending.kind,claim:pending.claim,study:receipt.study});
       if(receipt===story){
         const reader=await writer.context().newPage();

@@ -10,6 +10,7 @@ const navigation = [["Quran", "/quran"], ["Mizan", "/mizan"], ["Turath", "/turat
 const browse = [
   ["Search the collection","/search/"], ["Research index", "/explore/"],
   ["Hadith library","/turath/hadith/"], ["Twelver report index","/turath/library/"],
+  ["Books","/turath/books/"], ["Duas","/turath/duas/"], ["Ziyarat","/turath/ziyarat/"],
   ["Stories","/turath/stories/"],
   ["History and people","/timeline/"], ["Bookmarks","/#bookmarks"],
   ["Contribute","/contribute/"], ["Review desk","/review/"], ["Methodology","/methodology/"]
