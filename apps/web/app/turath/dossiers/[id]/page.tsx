@@ -3,7 +3,9 @@ import {notFound} from "next/navigation";
 import {connection} from "next/server";
 import {publicResearch,released} from "../../../../lib/public-reader";
 import {publishedStudies} from "../../../../lib/archive-records";
-import {dossierFor,dossierPath,foundations} from "../../../../lib/foundations";
+import {dossierPath} from "../../../../lib/foundations";
+import {collectionDossier,series} from "../../../../lib/dossier-collection";
+import {evidenceOptions,evidenceFor} from "../../../../lib/evidence-views";
 import {readerURL} from "../../../../lib/quran-reference";
 import {reportPath} from "../../../../lib/report-path";
 import {people,events} from "../../../../lib/history";
@@ -15,37 +17,51 @@ type Props={params:Promise<{id:string}>};
 const versePath=(ref:string)=>{const [s,a]=ref.split(":").map(Number);return readerURL(s,a);};
 export async function generateMetadata({params}:Props){
   const {id}=await params;
-  const entry=foundations.find(x=>x.id===id);
+  const entry=series.find(x=>x.id===id);
   if(!entry)notFound();
   return {title:entry.topic.name+" · Evidence dossier",alternates:{canonical:dossierPath(id)}};
 }
 export default async function EvidenceFile({params}:Props){
   const {id}=await params;
-  const position=foundations.findIndex(x=>x.id===id);
+  const position=series.findIndex(x=>x.id===id);
   if(position<0)notFound();
-  const {topic}=foundations[position];
-  const next=foundations[(position+1)%foundations.length];
+  const {topic,group}=series[position];
+  const next=series[(position+1)%series.length];
   const mizan="/mizan/"+id+"/";
   await connection();
   const data=released?await publicResearch():null;
   const study=data&&publishedStudies({studies:data.studies.filter(s=>s.id===id),editions:data.editions.filter(e=>e.id===id)})[0];
-  const dossier=study&&dossierFor(study);
+  const dossier=study&&collectionDossier(study);
   if(!dossier)return <article className="rr fd"><Link href="/turath/dossiers/">← All dossiers</Link>
     <h1>{topic.name}</h1><p>This dossier is waiting for a matching edition and review. Its conclusions are withheld.</p>
     <Link href={mizan}>Check the current study →</Link></article>;
-  const {decision:d,review,word,test,focus,reading,sources,verses}=dossier;
+  const {decision:d,review,word,test,focus,reading,sources,verses,paired,related,parent}=dossier;
+  const further=series.filter(s=>s.id===parent||s.id===related);
+  const reports=sources.filter(s=>s.report);
+  const traditions=new Set(reports.map(s=>s.ref.tradition));
+  const context=group==="Quran in context";
+  const karbala=group==="Karbala and the Umayyads";
+  const missing=["Sunni","Twelver Shia"].filter(t=>!traditions.has(t));
+  const eventsByStudy:Record<string,string>={
+    "siffin-responsibility":"event-6","basra-authority":"event-jamal","delayed-pledge":"event-2",
+    "pledge-kinship":"event-2","successor-precedents":"event-3","prophetic-choice":"event-2","mawla-meaning":"event-1"
+  };
+  const eventId=karbala?"event-9":eventsByStudy[id];
+  const timeline=events.filter(e=>eventId?e[5]===eventId:e[4]===id);
+  const associated=new Set<string>(eventId?timeline.flatMap(e=>[...e[3]]):[]);
+  if(karbala)associated.clear();
+  if(karbala)associated.add("husayn");
   const groupNames=["Sunni reports","Twelver Shia reports","Tafsir","Arabic grammar","History and studies"];
-  const profiles=people.filter(p=>p.topics.includes(id)||(id==="mubahilah"&&["ali","muhammad"].includes(p.id)));
-  const timeline=events.filter(e=>e[4]===id);
-  const selected=sources.some(s=>s.report?.id===focus.id&&s.selected);
+  const profiles=people.filter(p=>p.topics.includes(id)||associated.has(p.id)||(["mubahilah","delegation-rank"].includes(id)&&["ali","muhammad"].includes(p.id)));
+  const selected=sources.some(s=>s.report?.id===focus?.id&&s.selected);
   return <article className="rr fd">
-    <nav><Link href="/turath/dossiers/">← All dossiers</Link><Link href={mizan}>Open Mīzān</Link></nav>
-    <header><p className="rr-tag">Evidence dossier {position+1} / {foundations.length} · Quran {topic.verse}</p>
+    <nav><Link href="/turath/dossiers/">← All dossiers</Link><Link href={"/turath/dossiers/?group="+encodeURIComponent(group)}>{group}</Link><Link href={mizan}>Open Mīzān</Link></nav>
+    <header><p className="rr-tag">Evidence dossier {position+1} / {series.length} · Quran {topic.verse}</p>
       <h1>{test.title}</h1><p>{d.question}</p>
       <small>AI analysis · {sources.length} source locations · {verses.length} Quran passages</small>
     </header>
     <nav className="fd-strip" aria-label="In this dossier">
-      <a href="#text">Wording</a><a href="#cases">Both readings</a><a href="#report">Report</a>
+      <a href="#text">Wording</a><a href="#cases">Both readings</a>{focus&&<a href="#report">Report</a>}
       <a href="#finding">Mīzān</a><a href="#sources">Sources</a>
     </nav>
     <p className="rr-tag">The argument</p><p>{test.reading}</p>
@@ -60,19 +76,26 @@ export default async function EvidenceFile({params}:Props){
     <section id="cases"><h2>How the readings differ</h2>
       <div className="rr-pair"><section><h3>Sunni evidence</h3><p>{review.sunni}</p></section>
         <section><h3>Twelver Shia evidence</h3><p>{review.shia}</p></section></div>
-      <h3>Common ground</h3><p>{review.alignment}</p>
+      {review.alignment&&<><h3>Common ground</h3><p>{review.alignment}</p></>}
+      {paired&&<nav aria-label="Direct commentaries">{["ibn-","nur-"].map(prefix=>{
+        const ref=sources.find(s=>s.ref.id===prefix+id)!.ref;
+        return <a key={prefix} href={ref.url}>{prefix==="ibn-"?"Ibn Kathīr":"Nūr al-Qurʾān"} · {word.verse} ↗</a>;
+      })}</nav>}
+      {context&&<p className="fd-gap">This comparison uses the two commentaries on {word.verse}. The parent study’s citations are kept in its own dossier. A report cited inside a commentary still needs a separate chain check.</p>}
     </section>
-    <section id="report" className="fd-focus">
+    {focus&&reading&&<section id="report" className="fd-focus">
       <p className="rr-tag">{focus.tradition} · {selected?"Used in the current comparison":"Additional comparison outside the scale"}</p>
       <h2>{reading.title}</h2><a href={focus.url}>{focus.label} ↗</a>
       <p>{reading.finding}</p><h3>Transmission and grading</h3>
       <p>{reading.grade||focus.assessment||"No individual grade documented here."}</p><p>{reading.limit}</p>
-      <nav><Link href={reportPath(focus.id)}>Follow the chain →</Link><Link href={"/turath/reports/?study="+id}>Compare reports →</Link></nav>
-    </section>
+      <nav><Link href={reportPath(focus.id)}>Inspect the transmission →</Link><Link href={"/turath/reports/?study="+id}>Compare reports →</Link></nav>
+    </section>}
     <section><h2>Historical setting</h2><p>{d.assessment.history}</p>
       {(profiles.length>0||timeline.length>0)&&<nav aria-label="Historical background">
         {profiles.map(p=><Link href={"/people/"+p.id+"/"} key={p.id}>{p.short}</Link>)}
-        {timeline.length>0&&<Link href="/timeline/">Timeline · {timeline.map(e=>e[1]).join(", ")}</Link>}
+        {timeline.length>0&&<Link href="/timeline/">Historical timeline</Link>}
+      {timeline.filter(e=>e[6]).map(e=><Link key={e[5]} href={"/turath/history/#"+e[6]}>{e[1]} · Compare accounts</Link>)}
+        {karbala&&<Link href="/turath/stories/karbala/">Karbala · Illustrated history</Link>}
       </nav>}
       <h3>Independence of the evidence</h3><p>{d.assessment.independence}</p>
     </section>
@@ -80,11 +103,26 @@ export default async function EvidenceFile({params}:Props){
       <div className="rr-pair fd-claim"><section><span className="rr-tag">{d.open?"Argument A":"Stronger argument"}</span><p>{d.winner}</p></section>
         <section><span className="rr-tag">{d.open?"Argument B":"Weaker argument"}</span><p>{d.loser}</p></section></div>
       <p>{d.reassessment.reason}</p><h3>Challenge to the inference</h3><p>{test.challenge}</p>
-      <details><summary>Original objection and revision test</summary><p>{d.objection}</p><h3>What would change the finding?</h3><p>{d.test}</p></details>
+      <h3>What would change the finding?</h3><p>{d.test}</p>
+      {test.challenge!==d.objection&&<details><summary>Original objection</summary><p>{d.objection}</p></details>}
+      <details><summary>Does the finding change with the evidence?</summary>
+        <p>These are the existing Mīzān readings. Additional dossier sources are excluded. The authenticated view follows the reader’s selected grading criteria.</p>
+        {evidenceOptions.map(([mode,label])=>{
+          if(mode==="all")return null;
+          const view=evidenceFor(dossier.study,mode,d);
+          if(!view)return <p key={mode}>{label} · Withheld</p>;
+          const result=view.outcome==="open"?"Open":view.outcome==="same"?d.winner:d.loser;
+          return <div className="fd-mode" key={mode}><b>{label}</b><p>{result}</p>
+            <p>{view.reason}</p><small>{mode==="quran"?view.verses.length+" passages":view.records.length+" selected records"}</small></div>;
+        })}
+      </details>
       <nav><Link href={mizan}>Test the evidence filters in Mīzān →</Link></nav>
     </section>
     <section id="sources"><h2>Trace the sources</h2>
       <p>Each location is counted once in this dossier. Multiple records may share a witness. Additional comparisons leave the current finding unchanged.</p>
+      {!!missing.length&&<p className="fd-gap">{reports.length?"No separately indexed "+missing[0]+" report for this question.":"No separately indexed hadith for this question."} This describes the current bibliography. It does not establish that a report is absent from the tradition.</p>}
+      {id==="water-order"&&<p className="fd-gap">The Al-Aʿlamī pages could not be reopened for this review. Compare Dār al-Maʿārif 5:412 with al-Irshād 2:86. The new page is an alternative edition of al-Ṭabarī.</p>}
+      {!!reports.length&&!focus&&<nav><Link href={"/turath/reports/?study="+id}>Browse related reports →</Link></nav>}
       {groupNames.map(group=>{
         const list=sources.filter(s=>s.group===group);
         if(!list.length)return null;
@@ -99,6 +137,8 @@ export default async function EvidenceFile({params}:Props){
         </details>;
       })}
     </section>
+    <nav aria-label="Connected dossiers">{further.map(s=>
+      <Link key={s.id} href={dossierPath(s.id)}>{s.id===parent?"Parent study":"Compare"} · {s.topic.name} →</Link>)}</nav>
     <p className="rr-fine">Original AI analysis · OpenAI Codex · 27 December 2026. Linked digital editions. Source counts include commentary and grammar. A recorded grade concerns the cited version. Independent print collation and full narrator review remain outstanding.</p>
     <nav className="fd-bottom"><Link href="/turath/dossiers/">All dossiers</Link><Link prefetch={false} href={dossierPath(next.id)}>Next · {next.topic.name} →</Link></nav>
   </article>;

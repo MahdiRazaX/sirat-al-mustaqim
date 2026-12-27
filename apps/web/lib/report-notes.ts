@@ -89,9 +89,9 @@ export const readings=new Map<string,Reading>([
   }],
   [family,{
     title:"The cloak as an explanation of authority",focus:"Purification",terms:"أهل البيت الكساء الطاعة",
-    finding:"In the account attributed to al-Ṣādiq, the Prophet’s selection of his household clarifies who is meant. Umm Salamah asks about family membership. The report also connects this group to the two trusts.",
+    finding:"In the account attributed to al-Ṣādiq, the Prophet’s selection of his household clarifies who is meant. Umm Salamah asks about family membership. In the opening exchange, prayer units illustrate how the Prophet explains a general command. The report also connects this group to the two trusts.",
     limit:"The two displayed routes converge at Abū Baṣīr. The later route refers back to similar content. Exact identity of each clause across the two routes remains uncertain.",
-    shared:["Abū Baṣīr","Abū ʿAbd Allāh"],parallels:["muslim-2424","tirmidhi-3787",office]
+    shared:["Abū Baṣīr","Abū ʿAbd Allāh"],parallels:["muslim-2424","tirmidhi-3787",office,"bukhari-4584","bukhari-631"]
   }],
   ["bukhari-7218",{
     title:"Two precedents for succession",focus:"Succession",terms:"استخلف عمر خليفة",
@@ -229,5 +229,74 @@ export const readings=new Map<string,Reading>([
     limit:"A common text after two routes cannot establish that each branch separately preserved every clause. Compare the distinct charge concerning the family in Muslim 2408a.",
     shared:["Al-Aʿmash"],routes:[["Al-Aʿmash","ʿAṭiyyah","Abū Saʿīd"],["Al-Aʿmash","Ḥabīb ibn Abī Thābit","Zayd ibn Arqam"]],
     grade:"Al-Tirmidhī · ḥasan gharīb. Darussalam · ṣaḥīḥ, as displayed on Sunnah.com.",parallels:["muslim-2408a","muslim-2408d","thaqalayn-28-1-33-1"]
+  }],
+  ["bukhari-631",{
+    title:"Learning prayer by watching",focus:"Prophetic explanation",terms:"صلوا رأيتموني prayer Malik",
+    finding:"Mālik describes visitors returning to teach their families after observing the Prophet. The instruction takes his performance of prayer as their model.",
+    limit:"This is an example of instruction by action. Al-Kāfī invokes the explanation of prayer units in a later argument about authority. The analogy and the observed lesson are different kinds of evidence.",
+    routes:[["ʿAbd al-Wahhāb","Ayyūb","Abū Qilābah","Mālik"]],
+    grade:"Al-Bukhārī · included in his Ṣaḥīḥ",parallels:[family]
+  }],
+  ["bukhari-4584",{
+    title:"The expedition and those in authority",focus:"Obedience",terms:"ابن عباس عبد الله بن حذافة أولي الأمر",
+    finding:"Ibn ʿAbbās connects 4:59 with the dispatch of ʿAbd Allāh ibn Ḥudhāfah on an expedition. The edition’s English makes the command role explicit. This is an attribution of occasion by a Companion.",
+    limit:"An occasion need not exhaust a verse. Al-Kāfī 1/4/64/1 identifies ʿAlī, al-Ḥasan and al-Ḥusayn in an explanation attributed to al-Ṣādiq. Distinguish a specific delegated task from a claim of enduring authority.",
+    routes:[["Ibn Jurayj","Yaʿlā ibn Muslim","Saʿīd ibn Jubayr","Ibn ʿAbbās"]],
+    grade:"Al-Bukhārī · included in his Ṣaḥīḥ",parallels:[family]
+  }],
+  ["bukhari-53",{
+    title:"A fifth of what?",focus:"Khums",terms:"المغنم الخمس Abdul Qais spoils",
+    finding:"In Ibn ʿAbbās’s account of the ʿAbd al-Qays delegation, the Prophet includes payment of a fifth among instructions to carry home. The Arabic noun is al-maghnam. The English heading specifies war booty.",
+    limit:"A heading tells us how the passage was classified. The body does not itemize trading profit or annual expenses. A delegation receiving general instructions need not already have engaged in every activity mentioned.",
+    routes:[["ʿAlī ibn al-Jaʿd","Shuʿbah","Abū Jamrah","Ibn ʿAbbās"]],
+    grade:"Al-Bukhārī · included in his Ṣaḥīḥ",parallels:["thaqalayn-1-4-130-12"]
+  }],
+  ["thaqalayn-1-4-130-12",{
+    title:"What the written reply calls gain",focus:"Khums",terms:"الفائدة ربح الخمس profits trade",
+    finding:"The question is about fāʾidah. The reply includes trading profit, cultivation after costs and a grant or prize. The chapter places this exchange in the discussion of khums.",
+    limit:"The displayed reply does not itself repeat the fraction or name a particular Imam. Applying it to the expression in 8:41 requires a bridge between two different Arabic terms. The displayed chain below stops at the writer.",
+    routes:[["A group of the compiler’s teachers","Aḥmad ibn Muḥammad ibn ʿĪsā ibn Yazīd (displayed name)"]],
+    grade:"Al-Majlisī · majhūl · Mirʾāt al-ʿuqūl 6/273 as displayed by Thaqalayn.",parallels:["bukhari-53"]
+  }],
+  ["thaqalayn-4-2-18-5",{
+    title:"A spreading band of light",focus:"Fasting",terms:"الصيام الفجر القبطية dawn prayer",
+    finding:"Abū Baṣīr asks when eating must stop and morning prayer may begin. The reply attributed to al-Ṣādiq compares the visible spread of dawn to white fabric. Both questions turn on the same observation.",
+    limit:"The comparison points to the sky. Bukhārī 1916 instead reports a failed experiment with cords. These accounts converge on an interpretation without describing the same conversation or specifying a modern calculation.",
+    routes:[["ʿAlī ibn al-Ḥakam","ʿĀṣim ibn Ḥumayd","Abū Baṣīr","Imam al-Ṣādiq"]],
+    grade:"Thaqalayn displays ṣaḥīḥ from al-Majlisī and al-Behbūdī (Ṣaḥīḥ al-Kāfī 2/71). The displayed Mirʾāt locator needs a print check.",parallels:["bukhari-1916"]
+  }],
+  ["bukhari-1916",{
+    title:"Why the two cords failed",focus:"Fasting",terms:"الخيط عدي بن حاتم white black dawn",
+    finding:"ʿAdī ibn Ḥātim reports comparing cords under his pillow. He attributes to the Prophet an explanation in terms of the contrast between night and day.",
+    limit:"An exegete retelling ʿAdī’s episode supplies evidence of interpretation. A retelling alone does not establish an additional observer.",
+    routes:[["Hushaym","Ḥuṣayn ibn ʿAbd al-Raḥmān","Al-Shaʿbī","ʿAdī ibn Ḥātim"]],
+    grade:"Al-Bukhārī · included in his Ṣaḥīḥ",parallels:["thaqalayn-4-2-18-5"]
+  }],
+  ["thaqalayn-6-2-28-5",{
+    title:"The question about remaining in the home",focus:"Divorce and residence",terms:"طلاق رجعة بيوتهن عدة",
+    finding:"Saʿd raises the prohibition on expulsion in response to a statement about a divorce without a right of return. The answer attributed to Mūsā ibn Jaʿfar distinguishes the continuing waiting period after a single repudiation.",
+    limit:"Changing the form of divorce changes the case addressed by this exchange. An interpretation about continued residence cannot settle every claim about support, safety or exceptions.",
+    routes:[["Ibn Maḥbūb","Saʿd ibn Abī Khalaf","Mūsā ibn Jaʿfar"]],
+    grade:"Al-Majlisī · ṣaḥīḥ · Mirʾāt al-ʿuqūl 21/154 as displayed by Thaqalayn.",parallels:[]
+  }],
+  ["thaqalayn-7-7-16-8",{
+    title:"When the other remedies are unavailable",focus:"An unfulfilled oath",terms:"كفارة اليمين مساكين fasting",
+    finding:"The reply attributed to al-Ṣādiq makes inability the condition for a three-day fast. Its wording further specifies consecutive days.",
+    limit:"The list here does not repeat the clothing option in 5:89. The omission need not cancel a Quranic alternative. The extra detail about consecutive days is a distinct question from the sequence of remedies.",
+    routes:[["ʿAlī ibn al-Ḥakam","Abū Ḥamzah al-Thumālī","Imam al-Ṣādiq"]],
+    grade:"Al-Majlisī · ṣaḥīḥ · Mirʾāt al-ʿuqūl 24/339 as displayed by Thaqalayn. Al-Behbūdī’s omission gives no reason here.",parallels:[]
+  }],
+  ["thaqalayn-12-1-1-270",{
+    title:"A prediction attributed through ʿAlī",focus:"Ṣiffīn",terms:"عمار الفئة الباغية Ali Siffin",
+    finding:"The passage attributes to ʿAlī a prophetic prediction that the rebellious group would kill ʿAmmār. In Muslim 2916a, Umm Salamah reports a direct address to ʿAmmār. The accounts differ in grammatical person.",
+    limit:"The Arabic opens by referring back to a chain. Only the final attribution appears below. Until that earlier route is traced, independence and the grade remain unresolved. Neither wording assigns intent to every participant.",
+    routes:[["ʿAlī","The Prophet"]],grade:"Abbreviated reference to an earlier chain. No individual grade established here.",parallels:["muslim-2916a","bukhari-447"]
+  }],
+  ["muslim-2916a",{
+    title:"Who addresses ʿAmmār?",focus:"Ṣiffīn",terms:"عمار أم سلمة الفئة الباغية",
+    finding:"Umm Salamah reports a prediction spoken to ʿAmmār. Identifying the historical force involved then requires a separate account of his death.",
+    limit:"The presence of several teachers at the beginning of this entry does not multiply the number of eyewitnesses. The selected segment is common to the presentation here.",
+    routes:[["Shuʿbah","Khālid","Saʿīd ibn Abī al-Ḥasan","His mother","Umm Salamah"]],
+    grade:"Muslim · included in his Ṣaḥīḥ",parallels:["thaqalayn-12-1-1-270","bukhari-447"]
   }]
 ]);

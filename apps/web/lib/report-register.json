@@ -492,6 +492,23 @@
     "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
   },
   {
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "4584 · Book 65 · 106",
+    "edition": "Sunnah.com · digital edition · checked 27 December 2026",
+    "tradition": "Sunni",
+    "url": "https://sunnah.com/bukhari:4584",
+    "id": "bukhari-4584",
+    "links": [
+      {
+        "study": "obedience-scope",
+        "role": "Dossier comparison"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
     "id": "bukhari-4606",
     "url": "https://sunnah.com/bukhari:4606",
     "work": "Ṣaḥīḥ al-Bukhārī",
@@ -560,6 +577,23 @@
     "assessment": "Al-Bukhārī · included in his Ṣaḥīḥ"
   },
   {
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "53 · Book 2 · 46",
+    "edition": "Sunnah.com · digital edition · checked 27 December 2026",
+    "tradition": "Sunni",
+    "url": "https://sunnah.com/bukhari:53",
+    "id": "bukhari-53",
+    "links": [
+      {
+        "study": "khums-gains",
+        "role": "Dossier comparison"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
     "id": "bukhari-5507",
     "url": "https://sunnah.com/bukhari:5507",
     "work": "Ṣaḥīḥ al-Bukhārī",
@@ -587,6 +621,23 @@
       {
         "study": "divine-justice",
         "role": "Thematic link"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "work": "Ṣaḥīḥ al-Bukhārī",
+    "locator": "631 · Book 10 · 28",
+    "edition": "Sunnah.com · digital edition · checked 27 December 2026",
+    "tradition": "Sunni",
+    "url": "https://sunnah.com/bukhari:631",
+    "id": "bukhari-631",
+    "links": [
+      {
+        "study": "context-16-44",
+        "role": "Dossier comparison"
       }
     ],
     "routes": [],
@@ -1581,6 +1632,10 @@
       {
         "study": "household-heirs",
         "role": "Comparison record"
+      },
+      {
+        "study": "context-16-44",
+        "role": "Dossier comparison"
       }
     ],
     "routes": [
@@ -1734,6 +1789,23 @@
       ]
     ],
     "note": "The debate attributes the identification of ʿAlī to Imam al-Riḍā (peace be upon him). His interlocutors take the term to mean the Prophet himself. This preserves an interpretive dispute.",
+    "assessment": ""
+  },
+  {
+    "work": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā",
+    "locator": "Vol. 2 · Book 1 · chapter 1 · report 270 (31–270) · 12/1/1/270",
+    "edition": "Thaqalayn · digital edition · checked 27 December 2026",
+    "tradition": "Twelver Shia",
+    "url": "https://thaqalayn.com/hadith/12/1/1/270",
+    "id": "thaqalayn-12-1-1-270",
+    "links": [
+      {
+        "study": "siffin-responsibility",
+        "role": "Dossier comparison"
+      }
+    ],
+    "routes": [],
+    "note": "",
     "assessment": ""
   },
   {
@@ -2105,6 +2177,23 @@
     "assessment": ""
   },
   {
+    "work": "Al-Kāfī",
+    "locator": "Vol. 4 · Book 2 · chapter 18 · report 5 · 4/2/18/5",
+    "edition": "Thaqalayn · digital edition · checked 27 December 2026",
+    "tradition": "Twelver Shia",
+    "url": "https://thaqalayn.com/hadith/4/2/18/5",
+    "id": "thaqalayn-4-2-18-5",
+    "links": [
+      {
+        "study": "fasting-dawn",
+        "role": "Dossier comparison"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
     "id": "thaqalayn-41-1-4-28",
     "url": "https://thaqalayn.com/hadith/41/1/4/28",
     "work": "Tahdhīb al-aḥkām",
@@ -2139,6 +2228,23 @@
     "assessment": ""
   },
   {
+    "work": "Al-Kāfī",
+    "locator": "Vol. 6 · Book 2 · chapter 28 · report 5 · 6/2/28/5",
+    "edition": "Thaqalayn · digital edition · checked 27 December 2026",
+    "tradition": "Twelver Shia",
+    "url": "https://thaqalayn.com/hadith/6/2/28/5",
+    "id": "thaqalayn-6-2-28-5",
+    "links": [
+      {
+        "study": "divorce-home",
+        "role": "Dossier comparison"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
     "id": "thaqalayn-6-5-16-2",
     "url": "https://thaqalayn.com/hadith/6/5/16/2",
     "work": "Al-Kāfī",
@@ -2149,6 +2255,23 @@
       {
         "study": "food-scripture",
         "role": "Comparison record"
+      }
+    ],
+    "routes": [],
+    "note": "",
+    "assessment": ""
+  },
+  {
+    "work": "Al-Kāfī",
+    "locator": "Vol. 7 · Book 7 · chapter 16 · report 8 · 7/7/16/8",
+    "edition": "Thaqalayn · digital edition · checked 27 December 2026",
+    "tradition": "Twelver Shia",
+    "url": "https://thaqalayn.com/hadith/7/7/16/8",
+    "id": "thaqalayn-7-7-16-8",
+    "links": [
+      {
+        "study": "oath-expiation",
+        "role": "Dossier comparison"
       }
     ],
     "routes": [],

@@ -57,7 +57,7 @@ export default async function Report({params}:Props){
         const [s,a]=topic.verse.split(":").map(Number);
         return <div key={topic.id} className="rr-study">
           <Link href={"/mizan/"+topic.id+"/"}>{topic.name}</Link>
-          <small>{role}</small><Link href={readerURL(s,a)}>Quran {topic.verse}</Link></div>;
+          <small>{role}</small><Link prefetch={false} href={"/turath/dossiers/"+topic.id+"/"}>Evidence dossier</Link><Link href={readerURL(s,a)}>Quran {topic.verse}</Link></div>;
       })}
     </section>
     <p className="rr-fine">AI research · OpenAI Codex · 27 December 2026 · No human endorsement. This record links to its digital edition. Grades apply to the cited version. The chain display is selective and does not establish authenticity.</p>

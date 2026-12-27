@@ -1,28 +1,50 @@
 import Link from "next/link";
-import {foundations,dossierPath} from "../../../lib/foundations";
-import {testsByStudy} from "../../../lib/foundation-notes";
-import {topics} from "../../../lib/topics";
+import {dossierPath} from "../../../lib/foundations";
+import {series,subjects,searchDossiers} from "../../../lib/dossier-collection";
 import "../reports/reports.css";
 import "./dossiers.css";
 
 export const metadata={title:"Evidence dossiers · Turāth"};
-export default function Dossiers(){
-  return <article className="rr fd">
-    <nav><Link href="/turath/reports/">← Hadith and transmission</Link><Link href="/mizan/">All {topics.length} studies</Link></nav>
-    <header><p className="rr-tag">Turāth · Research series 01</p><h1>Evidence dossiers</h1>
-      <p>Start with the question that matters to you. Each dossier tests one argument against the Quran, Sunni and Twelver sources and a specific objection.</p>
-      <small>{foundations.length} foundational debates in the collection of {topics.length} studies · AI analysis</small>
+const root="/turath/dossiers/";
+type Params=Record<string,string|string[]|undefined>;
+export default async function Dossiers({searchParams}:{searchParams:Promise<Params>}){
+  const params=await searchParams;
+  const q=typeof params.q==="string"?params.q.trim().slice(0,100):"";
+  const group=subjects.find(s=>s===params.group)??"";
+  const matches=searchDossiers(q,group);
+  const href=(name:string)=>root+"?"+new URLSearchParams({...(name?{group:name}:{}),...(q?{q}:{})});
+  return <article className="rr fd fd-index">
+    <nav><Link href="/turath/reports/">Hadith and transmission</Link><Link href="/mizan/">Compare arguments</Link></nav>
+    <header><p className="rr-tag">Turāth · {series.length} studies</p><h1>Evidence dossiers</h1>
+      <p>Start with a verse or question. Compare Sunni and Twelver readings, trace their sources and see what could change the finding.</p>
     </header>
-    <nav aria-label="Suggested starting points">Start with
-      <Link href={dossierPath("imamate")}>Divine appointment</Link>
-      <Link href={dossierPath("mubahilah")}>“Ourselves” in 3:61</Link>
-      <Link href={dossierPath("succession")}>Succession</Link>
+    <form role="search" action={root} key={q+"-"+group}>
+      <label>Search all subjects<input name="q" type="search" dir="auto" maxLength={100} defaultValue={q} placeholder="3:61, Karbala, أنفسنا…"/></label>
+      <button type="submit">Search</button>
+    </form>
+    <nav className="fd-browse" aria-label="Filter by subject">
+      {["",...subjects].map(name=><Link key={name} prefetch={false} href={href(name)}
+        aria-current={group===name?"true":undefined}>{name||"All"} <span>{series.filter(s=>!name||s.group===name).length}</span></Link>)}
     </nav>
-    <div className="rr-list">{foundations.map(({id,topic},i)=>
-      <Link href={dossierPath(id)} prefetch={false} key={id}>
-        <span className="rr-tag">{String(i+1).padStart(2,"0")}　·　Quran {topic.verse}</span>
-        <strong>{topic.name}</strong><span>{testsByStudy[id].title} →</span>
-      </Link>)}</div>
-    <p className="rr-fine">Select a dossier to see which records the current Mīzān uses and which were added for comparison. Several books can preserve the same testimony.</p>
+    {!q&&!group&&<nav aria-label="Suggested starting points">Start with
+      <Link href={dossierPath("context-2-30")}>Divine appointment</Link>
+      <Link href={dossierPath("mubahilah")}>“Ourselves” in 3:61</Link>
+      <Link href={dossierPath("water-order")}>Water at Karbala</Link>
+    </nav>}
+    <div className="fd-count"><b>{matches.length} {matches.length===1?"dossier":"dossiers"}{q&&<> for <bdi>{q}</bdi></>}</b>
+      {(group||q)&&<Link href={root}>Clear filters</Link>}</div>
+    {!matches.length&&<p>Try a shorter term, a root in Arabic or a verse number. Searching again checks all subjects.</p>}
+    {subjects.map(name=>{
+      const rows=matches.filter(s=>s.group===name);
+      if(!rows.length)return null;
+      return <details className="fd-group" key={name+"-"+group+"-"+q} open={!!group||!!q||name==="Foundations"}>
+        <summary>{name} · {rows.length}</summary>
+        <div className="rr-list">{rows.map(({id,topic,question})=>
+          <Link href={dossierPath(id)} prefetch={false} key={id}>
+            <span className="rr-tag">Quran {topic.verse}</span><strong>{topic.name}</strong><span>{question} →</span>
+          </Link>)}</div>
+      </details>;
+    })}
+    <p className="rr-fine">AI analysis · Each study appears once. Related passages, shared reports and alternate editions can illuminate the same question without adding independent testimony.</p>
   </article>;
 }
