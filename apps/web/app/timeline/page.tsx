@@ -18,7 +18,7 @@ export default function Timeline(){
   <Link className="history-entry" href="/turath/history/">Compare five events in Sunni and Twelver Shia sources →</Link>
   <h2>Biographies</h2>
   <nav className="study-links" aria-label="Biographies">{people.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}</nav>
-  <TimelineFilter>
+  <div id="explore-events" tabIndex={-1}><TimelineFilter>
   {events.map(([year,title,text,ids,study,anchor,account])=><article key={anchor} className="library-report" id={anchor} tabIndex={-1}>
     <p className="eyebrow">{year} CE</p>
     <h2>{title}</h2><p>{text}</p>
@@ -29,7 +29,8 @@ export default function Timeline(){
       {ids.map(id=><Link key={id} href={"/people/"+id+"/"}>{people.find(p=>p.id===id)?.short}</Link>)}
       <Link href={"/mizan/"+study+"/"}>Debate · {topics.find(t=>t.id===study)?.name}</Link>
     </nav>
+    <a className="back-rail" href="#explore-events">↑ Explore the timeline</a>
   </article>)}
-  </TimelineFilter>
+  </TimelineFilter></div>
  </div>;
 }

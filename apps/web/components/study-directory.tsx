@@ -1,3 +1,5 @@
+import {totals} from "../lib/study-projection";
+import {CollectionCount} from "./collection-count";
 import Link from "next/link";
 import { useState } from "react";
 import type { Heritage, VerseStudy } from "../lib/verse-study";
@@ -23,13 +25,14 @@ export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {or
     return study && (!mizan || !confidence || (confidence==="pending"?!decision:decision?.assessment.confidence===confidence)) && matches([topic.name,topic.verse,study.title,study.id,...topic.aliases,decision?.question,decision?.winner,decision?.loser,decision?.review?.alignment,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
   });
   return <section className="study-directory" id="directory" tabIndex={-1}>
+    {mizan&&<CollectionCount count={totals(studies)}/>}
     <div className="directory-heading">
       <div>
         <p>{originalsOnly ? "Each AI verdict weighs the individual texts, the combined evidence and the consistency of both arguments. Open a question to see the Sunni and Twelver Shia cases side by side." : mizan ? "Compare 100 questions across seven study areas. Each AI verdict weighs two arguments. Both traditions can support the same reading."
           : "Read Sunni and Twelver Shia sources by topic, compare two reports or explore how each report was transmitted."}</p>
         <div className="study-links">
           {mizan && <Link href="/mizan/prophetic-choice/">Who was to lead after the Prophet? →</Link>}
-          {mizan && (originalsOnly ? <Link href="/mizan/">All 100 studies</Link> : <Link className="review-index-link" href="/mizan/verdicts/">16 cumulative verdicts →</Link>)}
+          {mizan && (originalsOnly ? <Link href="/mizan/">All 100 studies</Link> : <Link className="review-index-link" href="/mizan/verdicts/">16 core debates →</Link>)}
           {mizan ? <Link href="/methodology/">How we decide</Link> : <a href="#archive">Browse all source records</a>}
           <Link href="/search/">Search the collection</Link>
         </div>

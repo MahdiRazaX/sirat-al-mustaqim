@@ -3,6 +3,7 @@ import { Shell } from "../components/shell";
 import "./globals.css";
 import "./reader.css";
 import "./experience.css";
+import "./guides.css";
 
 export const viewport: Viewport = { colorScheme: "light dark", themeColor: "#F8F4E9" };
 

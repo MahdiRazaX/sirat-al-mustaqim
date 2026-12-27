@@ -1,3 +1,4 @@
+import {ReleaseStatus} from "../../components/release-status";
 import { Suspense } from "react";
 import { ChapterIndex } from "../../components/chapter-index";
 import type { Metadata } from "next";
@@ -28,7 +29,7 @@ export default async function Page({ params }: { params: Promise<{ segments: str
     case "search": return <Suspense fallback={<p className="page-container">Preparing the search index…</p>}><SearchPage/></Suspense>;
     case "methodology": return <MethodologyPage/>;
     case "about": return <AboutPage/>;
-    case "licenses": return <LicensesPage/>;
+    case "licenses": return <LicensesPage status={<Suspense fallback={null}><ReleaseStatus/></Suspense>}/>;
     default: notFound();
   }
 }

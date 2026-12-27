@@ -175,7 +175,8 @@ test("mobile readers save, share, restore and clear a scoped debate",async({page
   await page.getByRole("button",{name:"Share",exact:true}).tap();
   await expect(page.getByText("Summary and link copied.")).toBeVisible();
   const summary=await page.evaluate(()=>navigator.clipboard.readText());
-  expect(summary).toContain("Twelver Shia sources");
+  expect(summary).toContain("Filtered result · Twelver Shia sources");
+  expect(summary).toContain("All evidence — The community retained a choice of ruler");
   expect(summary).toContain("#prophetic-choice-view-shia");
   await page.reload();
   await expect(page.locator("html")).toHaveAttribute("data-appearance","Dark");
@@ -231,4 +232,69 @@ test("an unavailable edition feed pauses the verdict until a successful retry",a
   await page.getByRole("button",{name:"Retry source index"}).tap();
   await expect(page.locator(".study-directory ol li")).toHaveCount(editions.length);
   await expect(page.locator(".outcome-preview")).toHaveCount(active.length);
+});
+
+test("compare both traditions under one control and suppress stale comparisons",async({page})=>{
+  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+  await page.goto("/mizan/");
+  await expect(page.locator(".collection-count b")).toHaveText([String(editions.length),String(active.length),String(editions.length-active.length)]);
+  await page.goto("/mizan/prophetic-choice/");
+  await page.locator(".compare-launch").tap();
+  const panel=page.locator(".parallel");
+  await expect(panel.locator(".parallel-grid h4")).toHaveText(["Sunni","Twelver Shia"]);
+  await panel.getByRole("button",{name:"Side by side"}).tap();
+  await expect(panel.locator(".parallel-grid")).toHaveClass(/split/);
+  const columns=await panel.locator(".parallel-grid section").evaluateAll(nodes=>nodes.map(n=>n.getBoundingClientRect().x));
+  expect(columns[1]).toBeGreaterThan(columns[0]);
+  await panel.getByRole("button",{name:"Commentary"}).tap();
+  await expect(panel.locator(".parallel-grid section").first()).toContainText("Ibn Kathīr");
+  await expect(panel.locator(".parallel-grid section").last()).toContainText("Nūr al-Qurʾān");
+  await panel.getByRole("button",{name:"Grades"}).tap();
+  await expect(panel.locator(".parallel-grid")).toContainText("Al-Majlisī");
+  await expect(panel.locator(".parallel-grid")).toContainText("Darussalam");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+  await panel.getByRole("link",{name:"Close comparison"}).tap();
+  await expect(panel).toHaveCount(0);
+  const pending=editions.find(e=>!active.some(a=>a.id===e.id));
+  if(pending){
+    await page.goto("/mizan/"+pending.id+"/#"+pending.id+"-compare");
+    await expect(page.locator(".pending-label")).toBeVisible();
+    await expect(page.locator(".parallel,.compare-launch")).toHaveCount(0);
+  }
+});
+
+test("a guided journey keeps explicit progress and opens the next study",async({page})=>{
+  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+  await page.goto("/journeys/");
+  await expect(page.locator(".reading-route")).toHaveCount(3);
+  await expect(page.locator(".reading-route li")).toHaveCount(18);
+  await page.locator("#imamate .main-action").tap();
+  await expect(page.locator(".paired-verse")).toHaveCount(9);
+  await expect(page.locator(".paired-verse .parallel-grid a")).toHaveCount(18);
+  await expect(page.locator(".report-group a")).toHaveCount(13);
+  const controls=page.getByRole("navigation",{name:"Reading journey",exact:true});
+  await controls.getByRole("checkbox").check();
+  await controls.getByRole("link",{name:"Next →"}).tap();
+  await expect(page.locator(".journey-step").first()).toContainText("2 of 6");
+  await page.goto("/journeys/#imamate");
+  await expect(page.locator("#imamate .credit")).toContainText("1 of 6 read");
+  await expect(page.locator("#imamate .main-action")).toHaveAttribute("href","/mizan/context-2-30/?journey=imamate");
+  await page.getByRole("button",{name:"Reset this journey"}).tap();
+  await expect(page.locator("#imamate .credit")).toContainText("0 of 6 read");
+});
+
+test("the event selector connects its person, debate and source links",async({page})=>{
+  await page.goto("/timeline/");
+  const rail=page.locator(".time-explorer");
+  await rail.getByRole("button",{name:/632 · Saqifah/}).tap();
+  await expect(rail.locator(".event-question")).toHaveAttribute("href","/mizan/prophetic-choice/");
+  await expect(rail.locator('a[href="/people/ali/"]')).toHaveCount(1);
+  await rail.getByRole("button",{name:"Later →"}).tap();
+  await expect(rail.locator("h2")).toContainText("Fadak");
+  await rail.getByRole("link",{name:"Event sources"}).tap();
+  await expect(page).toHaveURL(/#event-fadak$/);
+  await expect(page.locator("#event-fadak")).toBeFocused();
+  await page.getByRole("combobox",{name:"Person",exact:true}).selectOption("fatima");
+  await expect(rail.locator(".time-rail button")).toHaveCount(1);
+  await expect(rail.getByRole("button",{name:"Later →"})).toBeDisabled();
 });

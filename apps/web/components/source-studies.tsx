@@ -1,5 +1,6 @@
 "use client";
 
+import {editionDate} from "../lib/edition-date";
 import { StudyDirectory, HeritageAccount, DraftVersion } from "./study-directory";
 import { Verdict, Dossier, TafsirComparison } from "./dossier";
 import { publishedStudies, grade, relationships, Archive, Routes, pairHash, SourcePair } from "./archive";
@@ -7,7 +8,8 @@ import { StudyPassages } from "./quran-reader";
 import { ReadingGuide, PassageLinks } from "./study-guide";
 
 import Link from "next/link";
-import { useEffect, useState, useSyncExternalStore } from "react";
+import {JourneyStep} from "./journey-reader";
+import { Suspense, useEffect, useState, useSyncExternalStore } from "react";
 import { readerURL } from "../lib/quran-reference";
 import { readHeritage, type Heritage, type VerseStudy } from "../lib/verse-study";
 
@@ -133,9 +135,10 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
       : archive ? <Archive studies={studies} heritage={heritage}/>
       : !study || !topic ? <p className="notice">This study is unavailable. Choose another topic above.</p>
       : <article className="verse-study" id={study.id} tabIndex={-1}>
+        {mizan&&<Suspense fallback={null}><JourneyStep id={study.id}/></Suspense>}
         <div className="study-intro">
           <p className="section-kicker">{topic.name} · {topic.related ? "Related verse" : "Quran"} {topic.verse}</p>
-          {mizan && !study.guide ? <Verdict study={study} mode={mode} select={selectMode}/> : <h2>{topic.name}</h2>}
+          {mizan && !study.guide ? <Verdict study={study} mode={mode} select={selectMode} compare={hash===study.id+"-compare"}/> : <h2>{topic.name}</h2>}
           {mizan&&<StorageNote/>}
           {mode==="all" && <>
           <div className="study-links">
@@ -149,7 +152,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
           </div>
           {study.edition && <details className="study-background" id={study.id+"-analysis"} tabIndex={-1}>
             <summary>{originals.has(study.id) ? "Research question and edition record" : "Original research question and assessment"}</summary>
-            <p className="muted">AI analysis · {study.edition.issued}</p>
+            <p className="muted">AI analysis · {editionDate(study.edition.issued)} · Toronto time</p>
             <h3>{study.title}</h3>
             <p>{study.edition.answer}</p>
             <p><strong>Objection</strong> · {study.edition.challenge}</p>
@@ -161,6 +164,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
           {study.guide && <p>{mizan ? study.comparison ?? study.scope : study.scope}</p>}
           </>}
         </div>
+        {mizan&&<Suspense fallback={null}><JourneyStep id={study.id} end/></Suspense>}
         {mode==="all" && <>
         {!mizan && heritage.filter(h => h.related===study.id).map(h =>
           <p key={h.id}><a href={"#heritage-"+h.id}>{h.collection} · {h.title}</a></p>)}

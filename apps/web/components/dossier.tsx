@@ -1,3 +1,5 @@
+import {SideBySide} from "./side-by-side";
+import {editionDate} from "../lib/edition-date";
 import Link from "next/link";
 import { readingId } from "../lib/evidence-search";
 import { PassageLinks } from "./study-guide";
@@ -6,7 +8,7 @@ import { comparisonRules, coverageRules, scaleState } from "../lib/mizan";
 import type { VerseStudy } from "../lib/verse-study";
 
 import crossReadings from "../lib/cross-readings.json";
-import { evidenceFor, type EvidenceMode } from "../lib/evidence-views";
+import { evidenceFor, evidenceOptions, type EvidenceMode } from "../lib/evidence-views";
 import { SaveButton } from "./reading";
 import { DebateActions, EvidenceSwitch, FilteredSources, ExpandedComparison } from "./compare-evidence";
 import { debateFor } from "../lib/debates";
@@ -30,14 +32,14 @@ export function TafsirComparison({study}:{study:VerseStudy}) {
   </section>;
 }
 
-export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode;select:(mode:EvidenceMode)=>void}) {
+export function Verdict({study,mode,select,compare=false}: {compare?:boolean;study:VerseStudy;mode:EvidenceMode;select:(mode:EvidenceMode)=>void}) {
   const decision = debateFor(study);
   const parentId=crossReadings.find(r=>r.id===study.id)?.parent;
   const parent=parentId?topics.find(t=>t.id===parentId):null;
   const view = evidenceFor(study, mode, decision);
   if (!decision || !view) return <section id={study.id+"-matrix"} tabIndex={-1}>
     <h2>{study.title}</h2><p className="pending-label">Verdict pending for this edition.</p><SaveButton id={study.id}/>
-    {study.edition && <><p className="eyebrow">Updated AI assessment · {study.edition.issued}</p>
+    {study.edition && <><p className="eyebrow">Updated AI assessment · {editionDate(study.edition.issued)} · Toronto time</p>
       <p>{study.edition.answer}</p><h3>Objection</h3><p>{study.edition.challenge}</p>
       <h3>How to test it</h3><p>{study.edition.test}</p></>}
     <p>You can still check the sources below.</p>
@@ -47,6 +49,7 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
     <h2>{question}</h2>
     <EvidenceSwitch mode={mode} select={select}/>
     <div className={mode==="all"?"judgment":"judgment subset-result"} aria-live="polite" data-outcome={view.outcome}>
+      {mode!=="all" && <p className="view-warning">Filtered result · {evidenceOptions.find(option=>option[0]===mode)?.[1]}</p>}
       <div className="judgment-head">
         <p className="decision-type">AI analysis · <strong>{mode==="all"?assessment.confidence+" confidence":view.outcome==="open"?"No clear winner":view.outcome==="same"?"Verdict holds":"Verdict reverses"}</strong></p>
         <Scale state={view.outcome==="open"?{label:"No clear winner",direction:"balanced"}:
@@ -60,9 +63,9 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
     </div>
     <DebateActions key={mode} id={study.id} mode={mode} summary={[
       question,
-      view.outcome==="open"?"No clear winner":"Winner — "+(view.outcome==="same"?winner:loser),
-      view.outcome==="open"?view.reason:"Loser — "+(view.outcome==="same"?loser:winner),
-      mode==="all"?assessment.confidence+" confidence":null,study.edition?.issued
+      view.outcome==="open"?"No clear winner":(mode==="all"?"Winner — ":"Leads in this view — ")+(view.outcome==="same"?winner:loser),
+      view.outcome==="open"?view.reason:(mode==="all"?"Loser — ":"Other argument — ")+(view.outcome==="same"?loser:winner),
+      mode==="all"?assessment.confidence+" confidence":"All evidence — "+winner+" ("+assessment.confidence.toLowerCase()+" confidence)",study.edition && editionDate(study.edition.issued)
     ].filter(Boolean).join("\n")}/>
     {mode!=="all" ? <>
       <FilteredSources mode={mode} records={view.records} verses={view.verses}/>
@@ -73,6 +76,8 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
         all?.scrollIntoView({block:"center"});
       }}>Return to all evidence</button>
     </> : <>
+    {compare?<SideBySide key={study.id} study={study}/>:<a className="compare-launch" href={"#"+study.id+"-compare"}>Compare arguments <span aria-hidden="true">⇄</span></a>}
+    {study.id==="prophetic-choice"&&<Link className="research-bridge" href="/appointment/">Does Allah appoint the caliph? · Quran and hadith →</Link>}
     <nav className="case-links" aria-label="Sections of this debate">
       <a href={"#"+study.id+"-criteria"}>Evidence</a>
       <a href={"#"+study.id+"-cases"}>Comparison</a>
@@ -143,7 +148,7 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
       </li>)}
     </ul></details>
     </>}
-    <p className="credit">{review || decision.expansion ? "OpenAI Codex · GPT-6" : "OpenAI Codex"} · {study.edition?.issued} · AI self-review · <Link href="/methodology/#scale-guide">How verdicts work</Link></p>
+    <p className="credit">{review || decision.expansion ? "OpenAI Codex · GPT-6" : "OpenAI Codex"} · {study.edition && editionDate(study.edition.issued)} · AI self-review · <Link href="/methodology/#scale-guide">How verdicts work</Link></p>
   </section>;
 }
 

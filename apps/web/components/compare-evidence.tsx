@@ -32,7 +32,8 @@ export function DebateActions({id,mode,summary}:{id:string;mode:EvidenceMode;sum
     const href=new URL("/mizan/"+id+"/",location.origin);
     if(mode!=="all")href.hash=id+"-view-"+mode;
     const scope=evidenceOptions.find(([value])=>value===mode)?.[1];
-    const text=["Ṣirāṭ al-Mustaqīm · AI analysis · "+scope,summary,href.href].join("\n");
+    const label=mode==="all"?"Cumulative verdict · All evidence":"Filtered result · "+scope;
+    const text=[label,"Ṣirāṭ al-Mustaqīm · AI analysis",summary,href.href].join("\n");
     try{
       if(navigator.share)await navigator.share({text});
       else{await navigator.clipboard.writeText(text);setStatus("Summary and link copied.")}

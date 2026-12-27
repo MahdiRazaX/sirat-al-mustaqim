@@ -23,6 +23,7 @@ export function Shelf(){
     <h1>Saved and recent</h1>
     <p className="credit">Saved on this browser only. Links open the current edition.</p>
     <StorageNote/>
+    <Link className="research-bridge" href="/journeys/">Reading journeys and progress →</Link>
     <h2>Bookmarks</h2>
     {saved.length?<Items ids={saved} saved/>:<p>Choose Save beside a <Link href="/quran/">verse</Link> or <Link href="/mizan/">debate</Link> to return to it here.</p>}
     <h2>Recently viewed</h2>
