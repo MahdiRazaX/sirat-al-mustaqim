@@ -31,7 +31,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
       <label>Tradition<select name="tradition" defaultValue={tradition}>
         <option value="">Both traditions</option><option>Sunni</option><option>Twelver Shia</option></select></label>
       <label>Material<select name="level" defaultValue={level}><option value="">All records</option>
-        <option value="notes">Close readings</option><option value="chains">With chains</option></select></label>
+        <option value="notes">Close readings</option><option value="passages">Arabic passage checks</option><option value="chains">With chains</option></select></label>
       <button type="submit">Search</button>
     </form>
     <nav aria-label="Browse reports"><Link href={path}>Clear filters</Link>
@@ -41,7 +41,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
     {!results.length&&<p>Try a shorter name or clear the filters to search all works.</p>}
     <div className="rr-list">{results.map(r=>
       <Link key={r.id} prefetch={false} href={reportPath(r.id)}>
-        <span className="rr-tag">{r.tradition} · {r.reading?"Close reading":"Source record"}</span>
+        <span className="rr-tag">{r.tradition} · {r.reading?"Close reading":r.passage?.kind??"Source record"}</span>
         <strong>{r.reading?.title??r.work}</strong>
         <span>{r.reading?r.label:r.locator}</span>
         <small>{r.routes.length?"Transmission route available · ":""}{study?r.links.find(l=>l.topic.id===study.id)?.role:r.links.length+" study "+(r.links.length===1?"link":"links")}</small>

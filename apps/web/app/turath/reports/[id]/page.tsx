@@ -24,19 +24,20 @@ export default async function Report({params}:Props){
   const note=r.reading;
   const marks=note?.shared??[];
   const parallel=(note?.parallels??[]).map(k=>byId.get(k)!);
-  const grade=note?.grade??r.assessment;
+  const grade=note?.grade||r.assessment||r.passage?.grade;
   return <article className="rr">
     <nav><Link href="/turath/reports/">← All reports</Link><Link href="/turath/hadith/">Hadith search</Link></nav>
     <header>
-      <p className="rr-tag">{r.tradition} · {note?note.focus:"Source record"}</p>
+      <p className="rr-tag">{r.tradition} · {note?note.focus:r.passage?.kind??"Source record"}</p>
       <h1>{note?.title??r.work}</h1><p>{r.label}</p>
       <nav><a href={r.url}>Open source edition ↗</a>
         {r.url.startsWith("https://thaqalayn.com/hadith/")&&<a href={r.url.replace("/hadith/","/ar/hadith/")}>Arabic edition ↗</a>}</nav>
       <small>{r.edition}</small>
     </header>
+    {r.passage&&<p>Find in Arabic · <bdi lang="ar" dir="rtl">{r.passage.term}</bdi> · {r.passage.kind}</p>}
     {note?<div className="rr-pair"><section><h2>What it supports</h2><p>{note.finding}</p></section>
       <section><h2>Where the argument stops</h2><p>{note.limit}</p></section></div>:
-      <p>{r.note||"This record locates the source. A close reading of this passage has yet to be added here."}</p>}
+      <p>{r.passage?.summary||r.note||"This record locates the source. A close reading of this passage has yet to be added here."}</p>}
     <section><h2>Transmission</h2>
       {r.routes.length?<><p>Selected links run from later transmitters toward the attributed speaker or witness. Highlighted names identify overlap within the displayed routes or with a comparison below.</p>
         <Chain row={r} marks={marks}/></>:<p>No chain has been mapped for this record. Its independence remains unassessed here.</p>}
@@ -60,6 +61,6 @@ export default async function Report({params}:Props){
           <small>{role}</small><Link prefetch={false} href={"/turath/dossiers/"+topic.id+"/"}>Evidence dossier</Link><Link href={readerURL(s,a)}>Quran {topic.verse}</Link></div>;
       })}
     </section>
-    <p className="rr-fine">AI research · OpenAI Codex · 27 December 2026 · No human endorsement. This record links to its digital edition. Grades apply to the cited version. The chain display is selective and does not establish authenticity.</p>
+    <p className="rr-fine">AI research · OpenAI Codex · 27 December 2026 · No human endorsement. This record links to its digital edition. Grades apply to the cited version. Some entries are attributed addresses or Companion judgments. The chain display is selective and does not establish authenticity.</p>
   </article>;
 }

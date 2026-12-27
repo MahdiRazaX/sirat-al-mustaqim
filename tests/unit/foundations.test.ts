@@ -82,7 +82,15 @@ test("All 100 dossiers have unique entries, valid navigation and a scoped argume
     for(const s of d.sources){
       assert.ok(s.ref.locator&&s.ref.edition&&s.ref.url.startsWith("https://"));
       if(reportKey(s.ref.url))assert.equal(s.report?.id,reportKey(s.ref.url));
-      if(!s.selected)assert.ok(!evidenceFor(study,"all")!.records.some(r=>r.url===s.ref.url));
+      if(!s.selected){
+        const shared="inherited" in s&&s.inherited;
+        assert.equal(evidenceFor(study,"all")!.records.some(r=>r.url===s.ref.url),shared);
+        if(shared){
+          assert.ok(d.parent&&d.decision.records.some(r=>r.url===s.ref.url));
+          for(const [mode] of evidenceOptions)if(mode!=="all")
+            assert.ok(!evidenceFor(study,mode)!.records.some(r=>r.url===s.ref.url));
+        }
+      }
     }
     assert.equal(collectionDossier({...study,edition:{...study.edition!,digest:"0".repeat(64)}}),null);
     if(d.parent){
@@ -105,4 +113,34 @@ test("Search distinguishes a verse, a word and the question under discussion",()
   assert.equal(searchDossiers("Ṣiffīn","")[0].id,"siffin-responsibility");
   assert.equal(searchDossiers("2:30","Jurisprudence").length,0);
   assert.equal(searchDossiers("","unknown").length,0);
+});
+
+import {linkedReadings,passages,passageReading} from "../../apps/web/lib/passage-readings";
+import {findReports} from "../../apps/web/lib/report-directory";
+test("All sixty comparisons resolve to two traditions and a matching review",()=>{
+  assert.equal(linkedReadings.length,60);
+  assert.equal(new Set(linkedReadings.map(c=>c.study)).size,60);
+  assert.equal(new Set(linkedReadings.flatMap(c=>c.ids)).size,passages.size);
+  for(const c of linkedReadings){
+    const study=rows.find(s=>s.id===c.study)!;
+    const d=collectionDossier(study);
+    assert.ok(d,c.study);
+    assert.equal(passageReading(c.study,d.decision.reassessment.revision),c);
+    assert.equal(passageReading(c.study,"changed"),undefined);
+    assert.equal(c.ids.length,new Set(c.ids).size);
+    assert.deepEqual(new Set(c.sources.map(p=>p.tradition)),new Set(["Twelver Shia","Sunni"]));
+    for(const p of c.sources){
+      assert.ok(p.summary&&p.locator&&p.edition&&p.kind&&p.term&&c.result&&c.check);
+      assert.equal(new URL(p.url).protocol,"https:");
+      assert.ok(!p.route.length||p.route.length>1);
+      if(p.key){
+        assert.equal(p.key,p.id);
+        assert.ok(byId.get(p.id)?.links.some(l=>l.topic.id===c.study));
+        assert.ok(findReports(p.term,p.tradition,c.study,"passages").some(r=>r.id===p.id),p.id);
+      }
+    }
+  }
+  assert.equal(byId.get("thaqalayn-29-1-30-1")?.links.length,7);
+  assert.equal(byId.get("malik-22-12")?.locator,"Book 22 · Arabic 1024 · English 12");
+  assert.equal(reportKey("https://sunnah.com/malik/22"),undefined);
 });

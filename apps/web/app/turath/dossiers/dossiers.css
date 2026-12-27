@@ -37,3 +37,9 @@
 .fd .fd-mode{border-top:1px solid #c8bda2;padding:10px 0}
 .fd .fd-index-link{font-size:.96rem}
 @media(max-width:480px){.fd-index form{grid-template-columns:1fr}.fd-index .fd-browse a{font-size:.9rem;padding:7px 10px}.fd-index .fd-browse{gap:6px}.fd .fd-bottom{display:grid;justify-content:initial}.fd-index .rr-list>a{min-height:44px}}
+.fd #passages .rr-pair{margin-top:18px}
+.fd #passages h3{margin-top:6px}
+.fd-passage+.fd-passage{border-top:2px solid #c6b68a;padding-top:14px}
+.fd-passage nav a{display:block;padding:10px 0}
+.fd-passage bdi{font-size:1.3em}
+.fd-passage details p{font-size:.97rem}

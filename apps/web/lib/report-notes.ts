@@ -71,7 +71,7 @@ export const readings=new Map<string,Reading>([
   [office,{
     title:"Why was authority explained publicly?",focus:"Divine appointment",terms:"غدير ولاية علي الولاية",
     finding:"Al-Bāqir is reported to connect the instruction about ʿAlī’s authority with the duty of explanation and the announcement at Khumm. This supplies a bridge between the verses and the event within the Twelver argument.",
-    limit:"Six student names are grouped by Ibn Udhaynah. The two selected branches below illustrate that convergence. Establishing six separate accounts of the occasion would require much more.",
+    limit:"Ibn Udhaynah groups six students for the first part. The Arabic explicitly excludes Abū al-Jārūd from the final explanation of 5:3. The English transition is garbled. The remaining names still reach us through a common transmitter.",
     shared:["Ibn Abī ʿUmayr","ʿUmar ibn Udhaynah","Abū Jaʿfar"],parallels:["tirmidhi-3713",amali,"thaqalayn-1-4-2-2"]
   }],
   ["muslim-2424",{

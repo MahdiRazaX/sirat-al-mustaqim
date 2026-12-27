@@ -38,7 +38,10 @@ test("Arabic numerals, distinct passages, narrator search and study filtering",(
   assert.deepEqual(findReports("١/٤/٢/٢","","","").map(r=>r.id),["thaqalayn-1-4-2-2"]);
   assert.equal(findReports("Bukayr ibn Mismar","","","notes").length,2);
   assert.equal(findReports("","","not-a-study","").length,0);
-  assert.ok(findReports("","","context-1-5","").every(r=>r.links.find(l=>l.topic.id==="context-1-5")?.role==="Thematic link"));
+  const linked=findReports("","","context-1-5","");
+  const role=(id:string)=>linked.find(r=>r.id===id)?.links.find(l=>l.topic.id==="context-1-5")?.role;
+  for(const id of ["bukhari-8","thaqalayn-3-4-1-1"])assert.equal(role(id),"Thematic link");
+  for(const id of ["muslim-2725a","thaqalayn-1-4-1-1"])assert.equal(role(id),"Supplement · Scope");
 });
 test("All current Mizan report links are in the bibliography and a stale comparison fails closed",()=>{
   const changes=validUpdates(updates,catalogue);

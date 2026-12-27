@@ -5,6 +5,7 @@ const aliases = new Map([
   ["bukhari/93/82","bukhari:7222"], ["malik/46/3","malik:46-3"]
 ]);
 const selections = new Map([
+  ["https://sunnah.com/malik/22#:~:text=Book%2022%2C%20Hadith%201024","malik-22-12"],
   ["https://library.misbah-inc.com/istibsar/1/64/","istibsar-1-64"],
   ["https://library.misbah-inc.com/bihar/43/261/","bihar-43-261"],
   ["https://books.rafed.net/view/280/page/418","wasail-1-418"]

@@ -7,6 +7,7 @@ import {dossierPath} from "../../../../lib/foundations";
 import {collectionDossier,series} from "../../../../lib/dossier-collection";
 import {evidenceOptions,evidenceFor} from "../../../../lib/evidence-views";
 import {readerURL} from "../../../../lib/quran-reference";
+import {passageReading} from "../../../../lib/passage-readings";
 import {reportPath} from "../../../../lib/report-path";
 import {people,events} from "../../../../lib/history";
 import {termPath} from "../../../../lib/words";
@@ -36,6 +37,7 @@ export default async function EvidenceFile({params}:Props){
     <h1>{topic.name}</h1><p>This dossier is waiting for a matching edition and review. Its conclusions are withheld.</p>
     <Link href={mizan}>Check the current study →</Link></article>;
   const {decision:d,review,word,test,focus,reading,sources,verses,paired,related,parent}=dossier;
+  const comparison=passageReading(id,d.reassessment.revision);
   const further=series.filter(s=>s.id===parent||s.id===related);
   const reports=sources.filter(s=>s.report);
   const traditions=new Set(reports.map(s=>s.ref.tradition));
@@ -62,7 +64,7 @@ export default async function EvidenceFile({params}:Props){
     </header>
     <nav className="fd-strip" aria-label="In this dossier">
       <a href="#text">Wording</a><a href="#cases">Both readings</a>{focus&&<a href="#report">Report</a>}
-      <a href="#finding">Mīzān</a><a href="#sources">Sources</a>
+      {comparison&&<a href="#passages">Compare texts</a>}<a href="#finding">Mīzān</a><a href="#sources">Sources</a>
     </nav>
     <p className="rr-tag">The argument</p><p>{test.reading}</p>
     <section id="text"><h2>Quran and Dalālah</h2>
@@ -81,8 +83,29 @@ export default async function EvidenceFile({params}:Props){
         const ref=sources.find(s=>s.ref.id===prefix+id)!.ref;
         return <a key={prefix} href={ref.url}>{prefix==="ibn-"?"Ibn Kathīr":"Nūr al-Qurʾān"} · {word.verse} ↗</a>;
       })}</nav>}
-      {context&&<p className="fd-gap">This comparison uses the two commentaries on {word.verse}. The parent study’s citations are kept in its own dossier. A report cited inside a commentary still needs a separate chain check.</p>}
+      {context&&<p className="fd-gap">This comparison uses the two commentaries on {word.verse}. A shared parent report appears here only when reviewed for this question. It stays outside the verse’s filtered evidence views. A report cited inside a commentary still needs a separate chain check.</p>}
     </section>
+    {comparison&&<section id="passages">
+      <p className="rr-tag">Arabic passage review · {comparison.fit}</p>
+      <h2>What do the sources establish?</h2>
+      <p>{comparison.result}</p>
+      <div className="rr-pair">{["Sunni","Twelver Shia"].map(t=><section key={t}>
+        <h3>{t} sources</h3>
+        {comparison.sources.filter(p=>p.tradition===t).map(p=><div className="fd-passage" key={p.id}>
+          <small>{p.kind} · {p.edition}</small>
+          <nav><a href={p.url}>{p.work} · {p.locator} ↗</a></nav>
+          <p>{p.summary}</p>
+          <details><summary>Arabic and attribution</summary>
+            <p>Find in Arabic · <bdi lang="ar" dir="rtl">{p.term}</bdi></p>
+            <p>{p.route.length?"Selected links · "+p.route.join(" → "):"No continuous chain mapped here."}</p>
+            <p>{p.grade||"No individual grade recorded for this passage."}</p>
+            {p.key&&<Link href={reportPath(p.key)} prefetch={false}>Report and related studies →</Link>}
+          </details>
+        </div>)}
+      </section>)}</div>
+      <h3>What remains uncertain?</h3><p>{comparison.check}</p>
+      <p className="fd-gap">This review tests the current finding. The scale retains its existing evidence and weights. Shared passages and alternate editions add no votes.</p>
+    </section>}
     {focus&&reading&&<section id="report" className="fd-focus">
       <p className="rr-tag">{focus.tradition} · {selected?"Used in the current comparison":"Additional comparison outside the scale"}</p>
       <h2>{reading.title}</h2><a href={focus.url}>{focus.label} ↗</a>
@@ -120,20 +143,20 @@ export default async function EvidenceFile({params}:Props){
     </section>
     <section id="sources"><h2>Trace the sources</h2>
       <p>Each location is counted once in this dossier. Multiple records may share a witness. Additional comparisons leave the current finding unchanged.</p>
-      {!!missing.length&&<p className="fd-gap">{reports.length?"No separately indexed "+missing[0]+" report for this question.":"No separately indexed hadith for this question."} This describes the current bibliography. It does not establish that a report is absent from the tradition.</p>}
-      {id==="water-order"&&<p className="fd-gap">The Al-Aʿlamī pages could not be reopened for this review. Compare Dār al-Maʿārif 5:412 with al-Irshād 2:86. The new page is an alternative edition of al-Ṭabarī.</p>}
+      {!!missing.length&&<p className="fd-gap">{reports.length?"No separate "+missing[0]+" entry in the hadith directory. See the source types listed in this dossier.":"No standalone hadith entry for this question. See the source genres above."} This describes the current bibliography. It does not establish that a report is absent from the tradition.</p>}
+      {id==="water-order"&&<p className="fd-gap">Rechecked al-Ṭabarī <a href="https://ablibrary.net/book_content/b/6254/311">4:311</a> and <a href="https://ablibrary.net/book_content/b/6254/312">4:312</a>. The water order and the deployment appear across the page break. Dār al-Maʿārif 5:412 is another edition of the same work. Compare <a href="https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/86">al-Irshād 2:86</a> in the Najaf digital edition. Its account also distinguishes the order from the deployment.</p>}
       {!!reports.length&&!focus&&<nav><Link href={"/turath/reports/?study="+id}>Browse related reports →</Link></nav>}
       {groupNames.map(group=>{
         const list=sources.filter(s=>s.group===group);
         if(!list.length)return null;
         return <details key={group}><summary>{group} · {list.length}</summary>
-          {list.map(({ref:r,report,selected:used})=><div className="fd-record" key={r.id}>
-            <span className="fd-source">{r.tradition} · {used?"Used in Mīzān":"Additional comparison"}</span>
+          {list.map(source=>{const {ref:r,report,selected:used}=source;return <div className="fd-record" key={r.id}>
+            <span className="fd-source">{r.tradition} · {used?"Used in Mīzān":"inherited" in source&&source.inherited?"Shared with parent · cumulative view only":"Additional comparison"}</span>
             <strong>{r.work}</strong><small>{r.edition} · {r.locator}</small>
             {(report?.reading?.finding||r.note)&&<p>{report?.reading?.finding??r.note}</p>}
             {report&&<p><small>{report.reading?.grade||report.assessment||"No grade recorded here."}</small></p>}
             <nav><a href={r.url}>Open edition ↗</a>{report&&<Link prefetch={false} href={reportPath(report.id)}>Report details →</Link>}</nav>
-          </div>)}
+          </div>})}
         </details>;
       })}
     </section>

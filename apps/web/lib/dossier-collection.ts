@@ -1,3 +1,4 @@
+import {passageReading} from "./passage-readings";
 import {dossierFor,foundations} from "./foundations";
 import {debateFor} from "./debates";
 import {notesById} from "./words";
@@ -75,6 +76,18 @@ export function collectionDossier(study:VerseStudy){
     if(!row||!row.reading||!row.links.some(l=>l.topic.id===id&&l.role==="Dossier comparison"))return null;
     refs.push({...rec,id:row.id,checked:"2026-12-27",question:row.reading.title});
   }
+  const comparison=passageReading(id,decision.reassessment.revision);
+  const inherited=new Set<string>();
+  if(comparison)for(const p of comparison.sources){
+    if(p.key&&!byId.get(p.key)?.links.some(l=>l.topic.id===id))return null;
+    // An alternate host for a history page or sermon is shown in the passage panel.
+    if(refs.some(r=>r.url.split("?")[0]===p.url.split("?")[0]||
+      (p.key&&reportKey(r.url)===p.key)))continue;
+    if(p.id==="thaqalayn-32-1-67-2"&&refs.some(r=>r.locator.startsWith("Sermon 67")))continue;
+    // Some reports recur in the parent's all-evidence list. Preserve that role explicitly.
+    if(context&&decision.records.some(r=>r.url===p.url||(p.key&&reportKey(r.url)===p.key)))inherited.add(p.id);
+    refs.push({...p,checked:"2026-12-27",question:comparison.fit,note:p.summary});
+  }
   if(id==="water-order")refs.push(water);
   const seen=new Set<string>();
   const sources=refs.flatMap(ref=>{
@@ -83,10 +96,10 @@ export function collectionDossier(study:VerseStudy){
     seen.add(unique);
     const report=key?byId.get(key):undefined;
     const group=report?ref.tradition+" reports":
-      /^(tarikh-|irshad-|nahj-|askari-|tabari-water-)/.test(ref.id)?"History and studies":"Tafsir";
-    return [{ref,report,group,selected:selected.has(ref.id)}];
+      /^(tarikh-|irshad-|nahj-|askari-|tabari-|sahifa-)/.test(ref.id)?"History and studies":"Tafsir";
+    return [{ref,report,group,inherited:inherited.has(ref.id),selected:selected.has(ref.id)}];
   });
-  const focus=sources.find(s=>!s.selected&&s.report?.reading)?.report;
+  const focus=comparison?undefined:sources.find(s=>!s.selected&&s.report?.reading)?.report;
   const review={sunni:context?.sunni??extra!.readings.sunni.reason,
     shia:context?.shia??extra!.readings.shia.reason,alignment:""};
   const test={title:check.title,reading:check.reading,challenge:decision.objection,passages:[] as [string,string][]};

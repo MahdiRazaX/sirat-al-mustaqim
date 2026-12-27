@@ -1,3 +1,4 @@
+import {passages} from "./passage-readings";
 import locations from "./report-register.json";
 import { readings } from "./report-notes";
 import { evidenceKey } from "./evidence-search";
@@ -6,13 +7,14 @@ import { verseReference, westernDigits } from "./quran-reference";
 
 const byStudy=new Map(topics.map(topic=>[topic.id,topic]));
 export const reports=locations.map(record=>{
+  const passage=passages.get(record.id);
   const reading=readings.get(record.id);
   const links=record.links.map(({study,role})=>({topic:byStudy.get(study)!,role}));
   const routes=reading?.routes??record.routes;
   const label=record.work+" · "+record.locator;
-  const key=evidenceKey([record.id,record.url,label,reading?.terms,reading?.title,reading?.focus,
+  const key=evidenceKey([record.id,record.url,label,passage?.term,passage?.kind,passage?.summary,passage?.route.join(" "),reading?.terms,reading?.title,reading?.focus,
     routes.flat().join(" "),...links.map(l=>l.topic.name+" "+l.topic.id)].join(" "));
-  return {...record,links,routes,label,key,reading};
+  return {...record,passage,links,routes,label,key,reading};
 }).sort((a,b)=>Number(!!b.reading)-Number(!!a.reading)||a.work.localeCompare(b.work,"en"));
 export type ReportPage=typeof reports[number];
 export const byId=new Map(reports.map(r=>[r.id,r]));
@@ -23,7 +25,7 @@ export function findReports(text:string,tradition:string,study:string,level:stri
   const terms=evidenceKey(text).split(" ").filter(Boolean);
   return reports.filter(r=>(!tradition||tradition===r.tradition) &&
     (!study||r.links.some(l=>l.topic.id===study)) &&
-    (level!=="notes"||r.reading) && (level!=="chains"||r.routes.length) &&
+    (level!=="passages"||r.passage) && (level!=="notes"||r.reading) && (level!=="chains"||r.routes.length) &&
     (pointer?r.id==="thaqalayn-"+pointer[1].replaceAll("/","-"):
       number?r.id.endsWith("-"+terms[0]):
       ref?r.links.some(l=>l.topic.verse===ref.surah+":"+ref.ayah):terms.every(t=>r.key.includes(t))));

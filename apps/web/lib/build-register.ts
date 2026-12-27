@@ -1,3 +1,4 @@
+import {linkedReadings} from "./passage-readings";
 import {dossierReports} from "./dossier-reports";
 import {publishedStudies, grade} from "./archive-records";
 import {reportKey} from "./report-path";
@@ -50,6 +51,13 @@ export function register(data:{studies:unknown;editions:unknown}){
       attach({id,url,work:label.slice(0,split),locator:label.slice(split+1),tradition,edition:new URL(url).hostname+" · digital edition",
         links:[],routes:[],note:"",assessment:""},p.topic.id,"Thematic link");
     }
+  }
+  // Retain existing thematic and decision roles when a passage is read again.
+  for(const c of linkedReadings)for(const p of c.sources){
+    if(!p.key)continue;
+    const {id,url,work,locator,tradition,edition}=p;
+    attach({id,url,work,locator,tradition,edition,links:[],routes:p.route.length?[p.route]:[],
+      note:p.summary,assessment:p.grade},c.study,"Supplement · "+c.fit);
   }
   return [...records.values()].sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
 }
