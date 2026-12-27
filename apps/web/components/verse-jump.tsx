@@ -51,9 +51,9 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
       setMessage("Choose a surah from 1 to 114 and a positive verse number, for example 2:255.");
       return;
     }
-    if (topics && (id !== "search-query" || /\p{Script=Arabic}/u.test(query))) {
+    if (topics && /\p{Script=Arabic}/u.test(query)) {
       const results = matchingTopics(query, true);
-      if (results.length === 1 && !/^straight path$/iu.test(query)) {
+      if (results.length === 1) {
         router.push(`/mizan/${results[0].id}/`);
         return;
       }
@@ -77,6 +77,7 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
         if (!Array.isArray(result.matches) || result.matches.some(ref => !Number.isInteger(ref.surah) || !Number.isInteger(ref.ayah))) throw new Error();
         if (result.matches.length === 1) { setMessage(""); open(result.matches[0]); return; }
         if (result.matches.length > 1) { setMessage("This wording occurs in several verses. Choose a reference."); setMatches(result.matches); return; }
+        if(topics&&query.length<=200){router.push("/search/?q="+encodeURIComponent(query));return}
         setMessage("No exact verse matched. Paste one complete verse with its original marks, or enter a reference such as 2:255.");
         return;
       } catch {
@@ -96,7 +97,7 @@ export function VerseJump({ id, label, initial = "", topics = false, catalogue =
     <label htmlFor={id}>{label}{onOpen && <span aria-hidden="true" className="reader-hint"> or search in English</span>}</label>
     <div className="search-box">
       <input id={id} type="text" name={topics ? "q" : "ref"} dir="auto" autoComplete="off" enterKeyHint={topics ? "search" : "go"}
-        placeholder={topics ? "2:255, Al-Baqarah, Fadak…" : "2:255, Arabic or English words"} maxLength={4096}
+        placeholder={topics ? "2:255, Ghadir, al-Kāfī…" : "2:255, Arabic or English words"} maxLength={4096}
         defaultValue={initial} required onChange={event => {reset(); setEnglish(/[a-z]/i.test(event.target.value));}} aria-describedby={message ? id + "-status" : undefined}/>
       <button type="submit">{topics || english ? "Search" : "Open verse"}</button>
     </div>

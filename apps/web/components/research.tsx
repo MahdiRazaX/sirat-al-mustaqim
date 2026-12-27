@@ -6,7 +6,10 @@ import { VerseJump } from "./verse-jump";
 import { EnglishResults } from "./english-results";
 import { EvidenceResults } from "./evidence-results";
 import { matchingTopics } from "../lib/topics";
-import { TopicList } from "./topic-list";
+import {people,events} from "../lib/history";
+import {evidenceKey} from "../lib/evidence-search";
+import {reportPairs} from "../lib/report-pairs";
+import {TopicList} from "./topic-list";
 
 export function SearchPage() {
   const input = useSearchParams();
@@ -17,6 +20,11 @@ export function SearchPage() {
     if (value) options.set(key, value);
   }
   const english = /[a-z]/iu.test(query);
+  const terms=evidenceKey(query).split(" ");
+  const matches=(value:string)=>!!evidenceKey(query)&&terms.every(t=>evidenceKey(value).includes(t));
+  const biographies=people.filter(p=>matches(p.name+" "+p.short+" "+p.id));
+  const moments=events.filter(([year,title,desc])=>matches(year+" "+title+" "+desc));
+  const pairs=query?reportPairs(query):[];
   const params = options.toString();
   return <div className="page-container home-studies">
     <h1>Search</h1>
@@ -26,10 +34,17 @@ export function SearchPage() {
         <Link key={term} href={"/search/?q=" + encodeURIComponent(term)}>{term}</Link>)}
     </nav>
     {query && <h2 className="search-heading">Results for “<bdi>{query}</bdi>”</h2>}
-    {english && <>
-      <nav className="study-links search-jumps" aria-label="Jump to results"><a href="#english">Quran</a><a href="#research">Mizan &amp; Turath</a><Link prefetch={false} href={"/turath/hadith/?q="+encodeURIComponent(query)}>Search hadith</Link></nav>
-      <EnglishResults key={params} params={params}/>
-    </>}
+    {query&&<nav className="study-links search-jumps" aria-label="Jump to results">
+      {english&&<a href="#english">Quran</a>}<a href="#research">Mizan &amp; Turath</a>
+      <Link prefetch={false} href={"/turath/hadith/?q="+encodeURIComponent(query)}>Search hadith</Link>
+    </nav>}
+    {!!(biographies.length+moments.length+pairs.length)&&<section className="search-discoveries">
+      <h2>People, history and hadith</h2>
+      {biographies.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short} · Biography</Link>)}
+      {moments.map(([year,title,,,,anchor])=><Link key={anchor} href={"/timeline/#"+anchor}>{year} · {title}</Link>)}
+      {pairs.map(pair=><Link key={pair.title} prefetch={false} href={"/turath/hadith/?q="+encodeURIComponent(pair.title)+"#pair-"+pair.topic.id}>{pair.title} · Compare reports</Link>)}
+    </section>}
+    {english&&<EnglishResults key={params} params={params}/>}
     {query && <div id="research" tabIndex={-1}><EvidenceResults key={query} query={query}/></div>}
     {(!query || matchingTopics(query).length > 0) && <>
       <h2>{query ? "Matching topics" : "All studies"}</h2>

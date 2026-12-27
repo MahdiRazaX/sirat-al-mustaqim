@@ -16,8 +16,9 @@ import crossReadings from "../lib/cross-readings.json";
 import { people, historicalLinks } from "../lib/history";
 import { reportPairs } from "../lib/report-pairs";
 import { topics } from "../lib/topics";
-import type { EvidenceMode } from "../lib/evidence-views";
-import { originals } from "../lib/debates";
+import { remember,StorageNote } from "./reading";
+import { evidenceOptions,type EvidenceMode } from "../lib/evidence-views";
+import { debateFor, originals } from "../lib/debates";
 
 function subscribe(callback: () => void) {
   window.addEventListener("hashchange", callback);
@@ -46,13 +47,21 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   const archive = !mizan && hash === "archive";
   const [studies, setStudies] = useState<VerseStudy[] | null>(()=>initial ? publishedStudies(initial) : null);
   const study = studies?.find(s => s.id === topic?.id && s.surah + ":" + s.ayah === topic.verse);
-  const [selection,setSelection]=useState<{id:string;mode:EvidenceMode}>({id:"",mode:"all"});
-  const mode=selection.id===study?.id ? selection.mode : "all";
+  const mode=mizan && study && debateFor(study)
+    ? evidenceOptions.find(([id])=>hash===study.id+"-view-"+id)?.[0]??"all" : "all";
+  function selectMode(value:EvidenceMode){
+    if(!study)return;
+    const hash=value==="all"?study.id:study.id+"-view-"+value;
+    window.history.replaceState(window.history.state,"","#"+hash);
+    window.dispatchEvent(new Event("hashchange"));
+  }
   const [failure, setFailure] = useState(false);
   const [heritage, setHeritage] = useState<Heritage[]>([]);
   const version = study?.id === hash ? study.draftHash :
     !mizan ? heritage.find(h=>"heritage-"+h.id===hash)?.draftHash : undefined;
   const mismatch = pinned && (!version || expected!==version || fragment.split("~").length!==3);
+  const viewed=mizan&&!mismatch?study?.id:undefined;
+  useEffect(()=>{if(viewed)remember(viewed)},[viewed]);
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     if (initial) return;
@@ -62,14 +71,14 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
         const response = await fetch("/api/research/source-preview/", { cache: "no-store", signal: controller.signal });
         if (!response.ok) throw new Error();
         const data = await response.json();
-        if (data.status !== "staged") throw new Error();
+        if (data.status !== "staged" || (mizan && data.feedAvailable === false)) throw new Error();
         const index = publishedStudies(data);
         if (!controller.signal.aborted) { setHeritage(readHeritage(data.heritage)); setStudies(index); }
       } catch { if (!controller.signal.aborted) setFailure(true); }
     }
     void fetchStudies();
     return () => controller.abort();
-  }, [attempt, initial]);
+  }, [attempt, initial, mizan]);
   useEffect(() => {
     if (pinned && studies) {
       const message = document.getElementById("version-check");
@@ -87,6 +96,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
       section?.focus({preventScroll:true});
       section?.scrollIntoView({block:"start"});
     }
+    if(study&&hash.startsWith(study.id+"-view-"))return;
     if (study && hash && hash !== initialId) {
       const target = document.getElementById(hash) ?? document.getElementById(study.id);
       if (target instanceof HTMLDetailsElement) target.open = true;
@@ -96,7 +106,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   }, [study, hash, archive, studies, pinned, initialId]);
 
   return <div className="page-container source-index">
-    {!mizan && <nav className="study-links" aria-label="Turath collections"><Link href="/turath/hadith/">Hadith library</Link><Link href="/turath/history/">Five historical comparisons</Link><Link href="/timeline/">Timeline and biographies</Link></nav>}
+    {!mizan && <nav className="study-links source-launchers" aria-label="Turath collections"><Link href="/turath/hadith/">Hadith library</Link><Link href="/turath/history/">Five historical comparisons</Link><Link href="/timeline/">Timeline and biographies</Link></nav>}
     {directory ? <header className="reader-title">
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
       <h1>{originalsOnly ? "16 cumulative verdicts" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
@@ -111,7 +121,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
       <h1 className="sr-only">{topic?.name ?? (mizan ? "Mizan" : "Turath")}</h1>
     </>}
     {studies && pinned && !mismatch && <p id="version-check" tabIndex={-1} className="notice" role="status">Draft version matches the review link. Human endorsement is separate.</p>}
-    {failure ? <div role="alert" className="notice"><p>The source index is unavailable. Please try again.</p><button className="text-link" onClick={() => { setFailure(false); setAttempt(value => value + 1); }}>Retry source index</button></div>
+    {failure ? <div role="alert" className="notice">{mizan ? <p>We couldn’t check the current research edition. Verdicts are paused. <Link href="/turath/#archive">Browse source records</Link></p> : <p>The source index is unavailable. Please try again.</p>}<button className="text-link" onClick={() => { setFailure(false); setAttempt(value => value + 1); }}>Retry source index</button></div>
       : !studies ? <p role="status">Loading source references…</p>
       : mismatch ? <div id="version-check" tabIndex={-1} className="notice" role="alert">
         <h2>Draft version unavailable</h2>
@@ -125,7 +135,8 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
       : <article className="verse-study" id={study.id} tabIndex={-1}>
         <div className="study-intro">
           <p className="section-kicker">{topic.name} · {topic.related ? "Related verse" : "Quran"} {topic.verse}</p>
-          {mizan && !study.guide ? <Verdict study={study} mode={mode} select={mode=>setSelection({id:study.id,mode})}/> : <h2>{topic.name}</h2>}
+          {mizan && !study.guide ? <Verdict study={study} mode={mode} select={selectMode}/> : <h2>{topic.name}</h2>}
+          {mizan&&<StorageNote/>}
           {mode==="all" && <>
           <div className="study-links">
             {!mizan && <Link href={readerURL(study.surah, study.ayah)}>Read Quran {topic.verse}</Link>}

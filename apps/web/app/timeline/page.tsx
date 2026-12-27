@@ -1,3 +1,4 @@
+import {TimelineFilter} from "../../components/timeline-filter";
 import Link from "next/link";
 import {events,people} from "../../lib/history";
 import {topics} from "../../lib/topics";
@@ -17,10 +18,11 @@ export default function Timeline(){
   <Link className="history-entry" href="/turath/history/">Compare five events in Sunni and Twelver Shia sources →</Link>
   <h2>Biographies</h2>
   <nav className="study-links" aria-label="Biographies">{people.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}</nav>
-  <p className="credit">One correction concerns 644. The general Iranica chronology names Hormozān as ʿUmar’s attacker. The two specialist biographies linked at <a href="#event-4">the 644 entry</a> distinguish the attacker from the man accused afterwards.</p>
+  <TimelineFilter>
   {events.map(([year,title,text,ids,study,anchor,account])=><article key={anchor} className="library-report" id={anchor} tabIndex={-1}>
     <p className="eyebrow">{year} CE</p>
     <h2>{title}</h2><p>{text}</p>
+    {anchor==="event-4"&&<p className="credit">The general Iranica chronology names Hormozān as ʿUmar’s attacker. The two specialist biographies linked below distinguish the attacker from the man accused afterwards.</p>}
     {account && <Link className="history-entry" href={"/turath/history/#"+account}>Compare the accounts →</Link>}
     <HistoricalLinks items={eventCitations(anchor,year)}/>
     <nav className="study-links" aria-label={title+" · related pages"}>
@@ -28,5 +30,6 @@ export default function Timeline(){
       <Link href={"/mizan/"+study+"/"}>Debate · {topics.find(t=>t.id===study)?.name}</Link>
     </nav>
   </article>)}
+  </TimelineFilter>
  </div>;
 }

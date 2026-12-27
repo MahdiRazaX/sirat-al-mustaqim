@@ -1,0 +1,278 @@
+/* Reader palette. The source text and named editions use the same surface as the site. */
+:root { --leaf:#064d32; --gold:#805b20; --card:#fffef9; --border:#d6d4c6; --emerald-soft:#e7efe7; --quiet:#5b604f; --warm:#f2ebdd; --warm-ink:#633d27; --fill:#064d32; }
+:root[data-appearance=Sepia] { --paper:#f1e4ca; --card:#f8eed9; --paper-inset:#e8d9bb; --ink:#352b20; --border:#c9b998; --emerald-soft:#e1e7cc; --warm:#e7d6b6; --secondary:#5c4835; --muted:#5f503b; }
+:root[data-appearance=Dark] { color-scheme:dark; --paper:#10221e; --paper-inset:#182e28; --card:#162b25; --ink:#f4eedf; --deep:#f7f3e6; --secondary:#cad4c9; --quiet:#c0d0c4; --muted:#b9c9c0; --gold:#eed49a; --border:#3f5850; --rule:#3f5850; --input:#97aca0; --pale:#203c32; --mist:#1b342d; --emerald:#a1e1c0; --emerald-soft:#203e33; --warm:#332f27; --warm-ink:#edd6ba; --leaf:#a1e1c0; --fill:#166048; --white:#1c352e; }
+:root { --canvas:var(--paper); --text:var(--ink); --text-secondary:var(--secondary); --text-muted:var(--muted); --surface:var(--paper-inset); --soft-surface:var(--pale); --link:var(--emerald); --field-border:var(--input); --focus:var(--emerald); }
+.ui-icon { width:21px; height:21px; flex:none; }
+.site-header { background:var(--canvas); box-shadow:0 1px 0 var(--border); }
+.site-header::before { display:none; }
+.site-header .header-inner { padding-block:10px; gap:14px; min-height:74px; max-width:1300px; }
+.brand-link span[lang=ar] { line-height:1.4; }
+.site-header :is(.desktop-nav,.menu-toggle,.header-search,.appearance-toggle) { border:none; background:none; box-shadow:none; }
+.site-header .desktop-nav a { padding:0 clamp(14px,2vw,28px); border:none; font-size:18px; min-height:46px; letter-spacing:0; }
+.site-header .desktop-nav a:is(:hover,[aria-current]) { box-shadow:inset 0 -2px var(--gold); color:var(--link); background:none; }
+.header-actions { gap:6px; }
+.header-actions .header-search,.appearance-toggle,.preference-panel button { display:inline-flex; align-items:center; justify-content:center; min-width:44px; min-height:44px; padding:0 8px; color:var(--link); }
+.site-header .header-actions :is(button,a):hover { background:var(--soft-surface); }
+.menu-toggle svg,.desktop-nav .ui-icon,.mobile-nav .ui-icon,.site-footer .ui-icon { display:none; }
+.site-header .mobile-nav { background:var(--card); max-height:calc(100dvh - 90px); box-shadow:0 5px 24px #041d1524; }
+.preference-panel { background:var(--card); color:var(--ink); padding:22px; width:min(410px,92vw); border:1px solid var(--border); }
+.preference-panel::backdrop { background:#081e18a6; }
+.preference-panel>div:first-child,.row-title,.judgment-head { display:flex; align-items:center; gap:12px; justify-content:space-between; }
+.preference-panel button { color:var(--link); border:0; background:none; }
+.preference-panel .credit { margin-top:8px; }
+.preference-panel>a { min-height:44px; display:inline-flex; align-items:center; font-size:17px; }
+.appearance { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin:14px 0; max-width:380px; }
+.appearance button,.reading-controls button { min-width:44px; min-height:44px; background:var(--card); border:1px solid var(--border); color:var(--link); }
+.appearance [aria-pressed=true],.reading-controls [aria-pressed=true],.scope-buttons button[aria-pressed=true],.collection-filters button[aria-pressed=true],.review-index-link,.chapter-index .start-link { color:#fffdf5; background:var(--fill); }
+.site-main { overflow-wrap:anywhere; }
+.site-footer { border-top:1px solid var(--border); }
+.page-container :is(h1,h2,h3) { text-wrap:pretty; }
+.welcome { position:relative; isolation:isolate; background:linear-gradient(105deg,#033727,#064d32 60%,#0a4334); color:#fffaf0; }
+.home-pattern { position:absolute; inset:0; z-index:-1; color:#e8d6a6; opacity:.16; mask-image:linear-gradient(100deg,#0001,#000 55%,#0004 80%,#000); }
+.welcome-inner,.landing { max-width:1260px; }
+.welcome-inner { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:5%; padding-block:clamp(38px,4.3vw,66px); }
+.welcome-text h1 { font-size:clamp(35px,4.7vw,62px); font-weight:400; letter-spacing:-.04em; line-height:1.05; }
+.welcome-text [lang=ar] { width:fit-content; margin:6px 0 10px; font:400 clamp(28px,3.5vw,44px)/1.6 var(--ar-display); color:#f1d89b; }
+.welcome-text p:last-child { font-size:clamp(18px,1.5vw,21px); }
+.welcome a { color:#f5ddaa; font-size:17px; display:inline-flex; align-items:center; min-height:44px; text-underline-offset:.23em; }
+.welcome-text a { margin-left:5px; }
+.welcome a:focus-visible,.main-action:focus-visible { outline-color:currentColor; }
+.home-find label { font-size:22px; }
+.home-find .search-box { flex-direction:row; margin:8px 0 0; border:none; background:var(--card); }
+.home-find .search-box input { width:0; flex:1; font-size:18px; }
+.home-find .search-box button { color:#143f30; background:#f2dfb6; padding-inline:22px; font-size:18px; border:none; }
+.home-find .search-box button:focus-visible { outline:2px solid #064d32; outline-offset:-4px; }
+.home-find>div { display:flex; gap:0 20px; flex-wrap:wrap; }
+.home-find .quran-reference-error { color:#ffefd1; }
+.landing { padding-block:clamp(28px,3vw,48px) 64px; }
+.landing-grid,.discover { display:grid; grid-template-columns:1.1fr 1fr; gap:8%; }
+.landing-grid { align-items:start; }
+.resume,.home-library a { color:var(--deep); text-decoration:none; min-height:78px; display:flex; gap:18px; align-items:center; font-size:24px; line-height:1.28; border-bottom:1px solid var(--border); }
+.resume { padding-bottom:12px; }
+.resume span,.home-library a span:first-of-type { flex:1; }
+.resume .ui-icon,.home-library a .ui-icon { width:25px; height:25px; color:var(--link); }
+.resume small,.home-library small,.shelf-list small { display:block; color:var(--secondary); font-size:16px; }
+.home-library a { min-height:94px; padding:14px 4px; }
+.home-library a:first-child,.discover section { border-top:1px solid var(--border); }
+.home-library small { margin-top:3px; }
+.home-library [lang=ar] { font-size:25px; color:var(--gold); }
+.resume:hover,.home-library a:hover,.discover section>a:hover,.shelf-list li:hover { background:var(--pale); }
+.spotlight { padding:24px 0; }
+.gold-label,.page-container .section-kicker { color:var(--gold); font-size:14px; text-transform:uppercase; letter-spacing:.105em; font-weight:600; }
+.gold-label { display:flex; gap:10px; align-items:center; }
+.spotlight h2 { font-size:clamp(32px,3.4vw,46px); color:var(--deep); letter-spacing:-.025em; font-weight:400; line-height:1.08; margin:11px 0; text-wrap:balance; }
+.spotlight p { color:var(--secondary); line-height:1.5; max-width:50ch; }
+.main-action { display:inline-flex; align-items:center; justify-content:space-between; gap:34px; min-height:50px; border:none; background:var(--fill); color:#fffef8; font-size:19px; text-decoration:none; padding:10px 22px; margin-top:19px; }
+.main-action:hover { background:#0b6143; }
+.main-action:focus-visible { outline-color:var(--focus); }
+.project-note { color:var(--secondary); border-top:1px solid var(--border); font-size:17px; }
+.project-note summary,.challenge-panel summary { color:var(--link); cursor:pointer; padding:13px 0; min-height:48px; }
+.discover { margin-top:40px; }
+.row-title { padding:20px 0 8px; flex-wrap:wrap; column-gap:10px; row-gap:0; }
+.row-title h2 { color:var(--deep); font-size:29px; font-weight:400; }
+.row-title a { font-size:17px; min-height:44px; display:flex; align-items:center; }
+.discover section>a,.search-discoveries>a { display:flex; align-items:center; justify-content:space-between; gap:14px; min-height:58px; padding:8px 0; border-bottom:1px solid var(--border); text-decoration:none; line-height:1.25; }
+.discover time { font-size:16px; flex-shrink:0; color:var(--secondary); }
+.search-discoveries { max-width:68ch; margin:24px 0; }
+.site-main .save-action,.debate-actions button { display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:0 4px; border:none; background:none; color:var(--link); font-size:17px; }
+.save-action[aria-pressed=true] svg { fill:currentColor; }
+.shelf-list { list-style:none; padding:0; }
+.shelf-list li { display:flex; justify-content:space-between; gap:12px; border-top:1px solid var(--border); align-items:center; }
+.shelf-list li a { padding:10px 0; flex:1; line-height:1.35; text-decoration:none; }
+.history-check { display:flex; gap:10px; align-items:center; font-size:17px; min-height:50px; }
+.history-check input { width:18px; height:18px; flex:none; accent-color:var(--fill); }
+.shelf h2 { margin-top:28px; }
+.reading-controls,.reading-progress,.debate-actions,.case-links { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.reading-controls { position:sticky; top:76px; z-index:6; background:var(--canvas); padding-block:8px; border-bottom:1px solid var(--border); }
+.reading-controls button { padding:6px 12px; }
+.reading-controls button:disabled { color:var(--muted); background:var(--surface); }
+.reading-controls>div:first-child { display:flex; }
+.reading-progress { margin-left:auto; flex:1; min-width:132px; max-width:340px; justify-content:flex-end; font-size:16px; color:var(--secondary); }
+.reading-progress progress { flex:1; width:0; min-width:40px; height:6px; accent-color:var(--fill); }
+.quran-source-page { --script:clamp(30px,3.4vw,38px); max-width:912px; }
+.quran-source-page[data-size="0"] { --script:clamp(25px,2.8vw,30px); }
+.quran-source-page[data-size="2"] { --script:clamp(35px,4vw,45px); }
+.quran-source-page[data-size="3"] { --script:clamp(39px,5vw,53px); }
+.quran-source-page .quran-source-arabic { font-size:var(--script); line-height:2.15; }
+.quran-source-page .quran-source-verse { padding-block:16px 24px; scroll-margin-top:76px; }
+.quran-source-page .quran-verse-apparatus { gap:10px; flex-wrap:wrap; }
+.quran-verse-apparatus .save-action { margin-left:auto; }
+.quran-verse-reference { scroll-margin-top:98px; }
+.chapter-index .resume { max-width:640px; margin:12px 0; }
+.quiet .quran-copy-verse,.quiet .quran-verse-apparatus .save-action { display:none; }
+.quiet .quran-source-verse { border:none; }
+.quiet .quran-verse-apparatus { justify-content:center; }
+.quiet .quran-source-english { max-width:56ch; }
+.quiet .quran-source-arabic { text-align:center; }
+body:has(.quiet) .site-header,body:has(.quiet) .site-footer { display:none; }
+body:has(.quiet) .reading-controls { top:0; }
+@media (max-height:619px) { .reading-controls { position:relative; top:auto; } }
+
+/* Comparisons and source discovery */
+.verse-study .verdict>h2 { max-width:38ch; font-size:clamp(28px,3.1vw,41px); line-height:1.14; letter-spacing:-.015em; }
+.verse-study .study-intro { padding-block:18px; }
+.evidence-switch { padding:0; margin-block:16px; border:0; }
+.switch-heading { font-size:17px; }
+.scope-buttons { margin-top:6px; }
+.scope-buttons button:hover:not([aria-pressed=true]) { background:var(--pale); }
+.scope-select { display:none; }
+.judgment,.subset-result { padding:0 22px 20px; margin-top:14px; background:var(--card); border:1px solid var(--border); border-top:3px solid var(--leaf); }
+.judgment-head { min-height:72px; }
+.judgment-head strong { color:var(--gold); }
+.verdict .balance { margin:0; flex:none; }
+.verdict .balance svg { width:100px; }
+.verdict .balance figcaption { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
+.weigh-beam { transform-origin:150px 34px; }
+.weigh-beam,.weigh-pan { transition:transform .5s ease; }
+.verdict .outcome { border:0; margin:0; gap:2px; }
+.verdict .outcome>div { padding:clamp(14px,1.65vw,22px); background:var(--emerald-soft); color:var(--deep); }
+.verdict .outcome>div+div,.verdict .outcome.reversed>div:first-child { background:var(--warm); color:var(--warm-ink); }
+.verdict .outcome.reversed>div+div { background:var(--emerald-soft); color:var(--deep); }
+.verdict .outcome.open>div { background:var(--surface); color:var(--ink); }
+.verdict .outcome dd { font-size:clamp(20px,1.85vw,26px); }
+.verdict .subset-result>p { margin-top:14px; }
+.debate-actions { gap:0 18px; padding:5px 0; font-size:16px; }
+.debate-actions textarea { width:100%; min-height:158px; background:var(--card); color:var(--ink); }
+.case-links { gap:0 22px; border-top:1px solid var(--border); font-size:17px; }
+.case-links a { display:inline-flex; min-height:46px; align-items:center; }
+.verdict .evidence-review { margin:0 0 18px; scroll-margin-top:12px; }
+.challenge-panel { border-top:1px solid var(--border); margin-top:15px; }
+.challenge-panel summary { font-size:22px; color:var(--deep); }
+.proof-panel { max-width:68ch; }
+.verdict .prior-title { margin:18px 0; }
+.pending-label { display:inline-block; background:var(--warm); padding:6px 12px; color:var(--warm-ink); margin:8px 12px 8px 0; }
+.study-directory li { content-visibility:auto; contain-intrinsic-block-size:auto 235px; }
+.study-directory li h3 { line-height:1.23; }
+.study-directory li .outcome-preview p+p strong { color:var(--warm-ink); }
+.study-directory li .eyebrow { color:var(--gold); }
+.study-directory .directory-search,.source-filters,.time-filters { padding:16px; background:var(--surface); }
+.archive .source-filters,.time-filters { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px 16px; max-width:none; }
+.source-filters select,.directory-search select,.time-filters select { text-overflow:ellipsis; }
+.archive .source-filters label,.time-filters label { display:grid; gap:5px; font-size:17px; min-width:0; }
+.archive .source-filters :is(input,select),.time-filters select,.study-directory .directory-search :is(input,select),.surah-filter :is(input,button) { color:var(--ink); background:var(--card); border:1px solid var(--input); width:100%; min-width:0; font-size:17px; padding:9px; min-height:46px; }
+.surah-filter button { width:auto; }
+.source-launchers { font-size:17px; padding-block:8px; border-bottom:1px solid var(--border); }
+.archive .report-list>li { padding:20px 0; }
+.archive .report-list .eyebrow { color:var(--gold); }
+.archive .report-list details { background:var(--surface); }
+.archive .report-list summary { padding:8px; min-height:44px; }
+.time-filters { margin:18px 0; align-items:end; grid-template-columns:1fr 1.5fr auto; }
+.chronology { border-left:1px solid var(--border); padding-left:28px; margin-left:6px; }
+.chronology .library-report { position:relative; scroll-margin-top:12px; }
+.chronology .library-report:before { content:""; position:absolute; width:11px; height:11px; border:2px solid var(--gold); transform:rotate(45deg); background:var(--canvas); top:28px; left:-36px; }
+.chronology article:target:before { background:var(--gold); }
+.chronology .eyebrow { color:var(--gold); font-size:17px; }
+.chronology .library-report:target h2 { text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:1px; text-decoration-color:var(--gold); }
+.timeline .study-links { font-size:18px; }
+.timeline h1,.history-reader h1 { font-weight:400; }
+.two-readings section,.history-readings section,.history-variants,.quran-reader-controls .search-box,.search-box { background:var(--card); }
+.tafsir>div,.english-results mark { background:var(--emerald-soft); }
+.surah-number { color:var(--gold); }
+.quran-reader-controls .search-box button { background:var(--fill); color:white; }
+@media (min-width:768px) and (max-width:1023px) {
+  .site-header .desktop-nav { display:flex; }
+  .site-header .desktop-nav a { padding:0 10px; font-size:17px; }
+  .site-header .desktop-nav a:first-child { display:none; }
+  .landing-grid,.discover { gap:5%; }
+  .welcome-inner { gap:4%; }
+  .home-find>div { gap:12px; }
+  .welcome-text a { display:block; margin:0; min-height:28px; }
+  .reading-controls { top:75px; }
+}
+@media (max-width:767px) {
+  html { scroll-padding-bottom:calc(80px + env(safe-area-inset-bottom)); }
+  body { font-size:18px; padding-bottom:calc(68px + env(safe-area-inset-bottom)); }
+  .site-header .header-inner { min-height:66px; padding-block:6px; gap:5px; }
+  .site-header .header-actions { gap:0; }
+  .site-header .menu-toggle { gap:0; font-size:0; min-height:44px; width:44px; min-width:44px; display:inline-flex; align-items:center; justify-content:center; padding:0; color:var(--link); }
+  .menu-toggle svg { display:block; }
+  .brand-link strong { font-size:clamp(18px,5.9vw,24px); }
+  .brand-link span[lang=ar] { font-size:19px; }
+  .site-header .desktop-nav { position:fixed; inset:auto 0 0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:0; padding:0 0 env(safe-area-inset-bottom); background:var(--card); border-top:1px solid var(--border); box-shadow:0 -4px 20px #061d1510; }
+  .site-header .desktop-nav a { flex-direction:column; justify-content:center; padding:5px 0; min-height:64px; color:var(--secondary); font-size:15px; line-height:1.1; gap:5px; border:0; }
+  .site-header .desktop-nav a:is(:hover,[aria-current]) { color:var(--link); background:var(--pale); box-shadow:inset 0 3px var(--leaf); }
+  .site-header .desktop-nav a:focus-visible { outline-offset:-4px; }
+  .desktop-nav a .ui-icon { display:block; }
+  .site-header.on-home { background:#043c2c; box-shadow:none; }
+  .on-home :is(.brand-link,.header-actions .appearance-toggle,.header-actions .menu-toggle,.header-actions .header-search) { color:#fff9e8; }
+  .on-home .brand-link span[lang=ar] { color:#f6dba4; }
+  .on-home .header-actions :is(button,a):is(:hover,[aria-expanded=true]) { background:#155342; }
+  .on-home :is(.brand-link,.header-actions button,.header-actions a):focus-visible { outline-color:#fff9e8; }
+  .welcome { background:linear-gradient(#043c2c,#064d32); }
+  .welcome-inner { display:flex; flex-direction:column; align-items:stretch; gap:3px; padding-block:4px 9px; }
+  .welcome-text h1,.welcome-text [lang=ar],.home-find label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .welcome-text p:last-child { font-size:16px; line-height:1.4; }
+  .welcome-text a { min-height:32px; margin:0; font-size:15px; }
+  .home-find .search-box { min-height:48px; margin-top:8px; }
+  .home-find .search-box :is(input,button) { font-size:17px; padding:9px 11px; }
+  .home-find>div { gap:0 17px; }
+  .home-find>div a { font-size:16px; }
+  .landing { padding-block:10px 38px; }
+  .landing-grid,.discover { display:block; }
+  .resume { padding-block:6px 12px; font-size:22px; min-height:76px; gap:12px; }
+  .home-library a { min-height:74px; gap:12px; padding:12px 0; font-size:22px; }
+  .home-library [lang=ar] { font-size:21px; }
+  .home-library small { font-size:15px; }
+  .gold-label { font-size:13px; }
+  .spotlight { padding-block:21px; }
+  .spotlight h2 { font-size:clamp(29px,8.2vw,35px); }
+  .spotlight p { font-size:18px; line-height:1.4; }
+  .project-note { margin-bottom:6px; font-size:16px; }
+  .main-action { display:flex; width:100%; padding:10px 16px; margin-top:15px; font-size:18px; }
+  .discover { margin-top:24px; }
+  .discover section+section { margin-top:24px; }
+  .row-title h2 { font-size:24px; }
+  .row-title a,.discover time { font-size:15px; }
+  .reading-controls { top:0; gap:5px; }
+  .reading-controls button { padding-inline:8px; font-size:16px; }
+  .reading-progress { min-width:98px; font-size:14px; gap:5px; }
+  .reading-progress progress { min-width:22px; }
+  .quran-verse-apparatus .save-action { font-size:16px; }
+  .quiet .reading-controls { position:sticky; }
+  .source-index .back-links { gap:0 14px; font-size:16px; padding:0; }
+  .study-intro .section-kicker { line-height:1.35; }
+  .verse-study .verdict>h2 { font-size:clamp(24px,6.6vw,31px); }
+  .verdict .evidence-switch { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin:12px 0; }
+  .scope-buttons,.switch-heading strong { display:none; }
+  .scope-select { display:flex; position:relative; align-items:center; flex:1; min-width:200px; }
+  .scope-select .ui-icon { position:absolute; left:10px; pointer-events:none; width:18px; }
+  .scope-select select { width:100%; display:block; background:var(--card); color:var(--link); padding:8px 2px 8px 34px; min-height:46px; border:1px solid var(--border); min-width:0; font-size:16px; }
+  .switch-heading a { display:flex; align-items:center; min-height:44px; font-size:15px; }
+  .judgment,.subset-result { padding:0 11px 12px; }
+  .judgment-head { min-height:57px; }
+  .verdict .balance svg { width:78px; }
+  .verdict .outcome { grid-template-columns:1fr; }
+  .verdict .outcome div { padding:12px 13px; }
+  .verdict .outcome dt { font-size:12px; }
+  .verdict .outcome dd { margin-top:4px; font-size:20px; line-height:1.17; }
+  .verdict .decision-type { font-size:16px; line-height:1.3; }
+  .verdict .decision-type strong { display:block; }
+  .case-links { display:grid; grid-template-columns:1fr 1fr; column-gap:12px; }
+  .case-links a { min-height:44px; }
+  .directory-heading p { line-height:1.36; }
+  .study-directory .directory-search,.archive .source-filters { display:grid; grid-template-columns:1fr 1fr; gap:12px 8px; padding:12px; }
+  .study-directory .directory-search label:first-child,.archive .source-filters label:first-child,.archive .source-filters label:last-child { grid-column:1/-1; }
+  .study-directory .directory-search label,.archive .source-filters label { flex:auto; min-width:0; font-size:16px; }
+  .time-filters { grid-template-columns:1fr 1.6fr; gap:6px; padding:12px; }
+  .time-filters button { grid-column:1/-1; justify-self:start; }
+  .chronology { padding-left:18px; margin-left:5px; }
+  .chronology .library-report:before { left:-26px; }
+  .study-directory li { contain-intrinsic-block-size:auto 345px; }
+  .study-directory li .study-links { display:flex; flex-wrap:wrap; align-items:center; }
+  .study-directory li h3 { font-size:23px; }
+}
+@media(max-width:365px) {
+  .site-header .header-actions .header-search { display:none; }
+  .site-header:not(.on-home) .header-actions .header-search { display:inline-flex; }
+  .site-header .brand-link strong { font-size:18px; }
+  .header-inner .header-actions .menu-toggle { min-width:44px; }
+  .scope-select { min-width:100%; }
+  .archive .source-filters,.study-directory .directory-search { grid-template-columns:minmax(0,1fr); }
+  .switch-heading { margin:-6px 0 -10px; }
+  .reading-progress { max-width:100%; flex-basis:100%; }
+}
+@media print {
+  .desktop-nav,.reading-controls,.case-links,.debate-actions,.save-action,.appearance-toggle,.home-pattern { display:none!important; }
+  .study-directory li { content-visibility:visible; }
+}

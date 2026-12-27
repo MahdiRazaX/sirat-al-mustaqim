@@ -12,9 +12,9 @@ export const metadata = {
 export default async function Page() {
   await connection();
   const data = released ? await publicResearch() : null;
-  const initial = data && {
+  const initial = data?.feedAvailable ? {
     studies:data.studies.filter(s=>originals.has(s.id)),
     editions:data.editions.filter(e=>originals.has(e.id))
-  };
+  } : null;
   return <SourceStudies module="Mizan" originalsOnly initial={initial}/>;
 }

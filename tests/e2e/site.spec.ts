@@ -26,12 +26,16 @@ test('public reading routes hydrate without errors and meet automated accessibil
 
 test('the reader has no login, contribution or AI paths', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('.topic-list li')).toHaveCount(100);
+  await expect(page.locator('.spotlight a')).toHaveAttribute("href","/mizan/prophetic-choice/");
+  await expect(page.locator('.home-library a')).toHaveCount(4);
+  await expect(page.locator('.topic-list li')).toHaveCount(0);
   await expect(page.locator('a[href*="account"], a[href*="contribute"], a[href*="studio"]')).toHaveCount(0);
   for (const route of ['/api/auth/service-status/', '/api/session/', '/api/reviews/', '/api/submissions/', '/api/ai/']) {
     expect((await page.request.get(route)).status()).toBe(404);
   }
   expect((await page.request.post('/api/publish/')).status()).toBe(403);
+  await page.goto('/search/');
+  await expect(page.locator('.topic-list li')).toHaveCount(100);
   await page.goto('/search/?q=ghadir');
   await expect(page.locator('.topic-list a[href="/mizan/ghadir-khumm/"]')).toBeVisible();
   await expect(page.locator('.topic-list a[href="/mizan/mawla-meaning/"]')).toBeVisible();
@@ -112,7 +116,7 @@ test('legacy synthetic word links never fall through to real source verses', asy
   expect(sourceRequests, 'Legacy fixture identifiers must not request a real source chapter').toBe(0);
 });
 
-test('mobile menu, reduced motion, a fixed cream palette and reflow across key widths', async ({ page }) => {
+test('mobile menu, reduced motion, the default cream palette and reflow across key widths', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
   const primary = page.getByRole('navigation', { name: 'Primary', exact: true });
@@ -128,7 +132,7 @@ test('mobile menu, reduced motion, a fixed cream palette and reflow across key w
   await expect(menu).not.toBeVisible();
   await expect(primary).toBeVisible();
   await expect(page.getByRole('button', { name: 'Menu', exact: true })).toBeFocused();
-  await expect(page.getByRole('button', {name: 'Switch color theme'})).toHaveCount(0);
+  await expect(page.getByRole('button', {name: 'Reading settings'})).toBeVisible();
   for (const colorScheme of ['dark', 'light'] as const) {
     await page.emulateMedia({colorScheme});
     await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(248, 244, 233)');

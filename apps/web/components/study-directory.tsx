@@ -20,12 +20,12 @@ export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {or
     if (area && area!==group) return [];
     const study = studies.find(s => s.id === topic.id && s.surah + ":" + s.ayah === topic.verse);
     const decision=study && debateFor(study);
-    return study && (!mizan || !confidence || decision?.assessment.confidence===confidence) && matches([topic.name,topic.verse,study.title,study.id,...topic.aliases,decision?.question,decision?.winner,decision?.loser,decision?.review?.alignment,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
+    return study && (!mizan || !confidence || (confidence==="pending"?!decision:decision?.assessment.confidence===confidence)) && matches([topic.name,topic.verse,study.title,study.id,...topic.aliases,decision?.question,decision?.winner,decision?.loser,decision?.review?.alignment,study.guide?.dossier?.proposition].join(" ")) && (!collection || study.guide?.dossier?.collections.includes(collection)) ? [{study,topic}] : [];
   });
   return <section className="study-directory" id="directory" tabIndex={-1}>
     <div className="directory-heading">
       <div>
-        <p>{originalsOnly ? "Each AI verdict weighs the individual texts, the combined evidence and the consistency of both arguments. Open a question to see the Sunni and Twelver Shia cases side by side." : mizan ? "Explore 16 original debates, 34 related Quran studies and 50 new questions. Each verdict ranks two arguments. Both traditions can support the same reading."
+        <p>{originalsOnly ? "Each AI verdict weighs the individual texts, the combined evidence and the consistency of both arguments. Open a question to see the Sunni and Twelver Shia cases side by side." : mizan ? "Compare 100 questions across seven study areas. Each AI verdict weighs two arguments. Both traditions can support the same reading."
           : "Read Sunni and Twelver Shia sources by topic, compare two reports or explore how each report was transmitted."}</p>
         <div className="study-links">
           {mizan && <Link href="/mizan/prophetic-choice/">Who was to lead after the Prophet? →</Link>}
@@ -42,7 +42,7 @@ export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {or
         {["Original debates","Verse studies",...groups].map(name=><option key={name}>{name}</option>)}
       </select></label>}
       {mizan && <label>Verdict confidence<select value={confidence} onChange={e=>setConfidence(e.target.value)}>
-        <option value="">All levels</option>
+        <option value="">All levels</option><option value="pending">Pending</option>
         {["High","Moderate","Limited"].map(level=><option key={level}>{level}</option>)}
       </select></label>}
       {query && <button type="button" className="text-link" onClick={()=>setQuery("")}>Clear search</button>}
@@ -50,13 +50,14 @@ export function StudyDirectory({studies,mizan,heritage,originalsOnly=false}: {or
     {!mizan && !area && collections.length>0 && <div className="collection-filters" role="group" aria-label="Filter accounts">
       {["", ...collections].map(c => <button key={c} aria-pressed={c===collection} onClick={()=>setCollection(c)}>{c || "All accounts"}</button>)}
     </div>}
-    <p className="muted" role="status">{available.length} of {studies.length} {mizan ? "debates" : "topics"}{!mizan && !area && heritage.length>0 && " · "+records.length+" of "+heritage.length+" independent records"}</p>
+    <p className="muted" role="status">{available.length} of {studies.length} {mizan ? "debates" : "topics"}{area && " · "+area}{confidence==="pending" && " · Pending reassessment"}{!mizan && !area && heritage.length>0 && " · "+records.length+" of "+heritage.length+" independent records"}</p>
     {records.length>0 && <section className="heritage-index">
       <h3>Heritage readings</h3>
       <p>Draft accounts and catalogue notes · No Mizan finding</p>
       {records.map(h=><p key={h.id}><a href={"#heritage-"+h.id}>{h.title}</a><br/><span className="muted">{h.collection} · {h.edition}</span></p>)}
     </section>}
     {originalsOnly && <p className="credit">26 December 2026 · OpenAI Codex · AI self-review</p>}
+    {!available.length&&!records.length&&<p>Try a different term or <button className="text-link" onClick={()=>{setArea("");setQuery("");setConfidence("");setCollection("")}}>reset filters</button>.</p>}
     <ol>{available.map(({topic,study}) => {
       const verdict = mizan && debateFor(study);
       const href = "/mizan/"+study.id+"/";

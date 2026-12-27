@@ -6,7 +6,7 @@ import {validUpdates} from "./research-updates";
 
 interface Verse {surah:number;ayah:number;locator:string;text:string;textSha256:string;en:string}
 interface Edition {
-  id:string; verse:string; question:string; claim:string; method:string; digest:string;
+  id:string; issued:string; verse:string; question:string; claim:string; method:string; digest:string;
   analysis:{answer:string;challenge:string;test:string;model:string;scope:string};
   citations:{id:string;locator:string;edition:string;work:string;tradition:string}[];
 }
@@ -51,10 +51,11 @@ export function publicLocate(hash:string){
 }
 export async function publicResearch(){
   let current=editions;
+  let feedAvailable=false;
   try{
     // Use the unambiguous branch ref and isolate this release from earlier cached feed responses.
-    const response=await fetch("https://raw.githubusercontent.com/MahdiRazaX/sirat-al-mustaqim/refs/heads/main/research/editions/updates.json?reader=2cf646d35635",
-      {next:{revalidate:900},signal:AbortSignal.timeout(3000),redirect:"error"});
+    const response=await fetch("https://raw.githubusercontent.com/MahdiRazaX/sirat-al-mustaqim/refs/heads/main/research/editions/updates.json?reader=a9478eae987a",
+      {next:{revalidate:300},signal:AbortSignal.timeout(3000),redirect:"error"});
     if(response.ok){
       const changes=validUpdates(await response.json(),editions);
       current=editions.map(r=>{
@@ -63,7 +64,8 @@ export async function publicResearch(){
         const digest=createHash("sha256").update(JSON.stringify(update)).digest("hex");
         return {...r,digest,issued:update.issued,analysis:{...r.analysis,...update.analysis}};
       });
+      feedAvailable=true;
     }
   }catch{ /* Fall back to the bundled published edition only. */ }
-  return {status:"staged",editions:current,studies:current.map(study),heritage:[]};
+  return {status:"staged",feedAvailable,editions:current,studies:current.map(study),heritage:[]};
 }

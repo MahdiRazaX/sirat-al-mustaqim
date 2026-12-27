@@ -7,7 +7,8 @@ import type { VerseStudy } from "../lib/verse-study";
 
 import crossReadings from "../lib/cross-readings.json";
 import { evidenceFor, type EvidenceMode } from "../lib/evidence-views";
-import { EvidenceSwitch, FilteredSources, ExpandedComparison } from "./compare-evidence";
+import { SaveButton } from "./reading";
+import { DebateActions, EvidenceSwitch, FilteredSources, ExpandedComparison } from "./compare-evidence";
 import { debateFor } from "../lib/debates";
 
 export function TafsirComparison({study}:{study:VerseStudy}) {
@@ -35,54 +36,49 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
   const parent=parentId?topics.find(t=>t.id===parentId):null;
   const view = evidenceFor(study, mode, decision);
   if (!decision || !view) return <section id={study.id+"-matrix"} tabIndex={-1}>
-    <h2>{study.title}</h2>
+    <h2>{study.title}</h2><p className="pending-label">Verdict pending for this edition.</p><SaveButton id={study.id}/>
     {study.edition && <><p className="eyebrow">Updated AI assessment · {study.edition.issued}</p>
       <p>{study.edition.answer}</p><h3>Objection</h3><p>{study.edition.challenge}</p>
       <h3>How to test it</h3><p>{study.edition.test}</p></>}
-    <p>Verdict pending for this edition. You can still check the sources below.</p>
+    <p>You can still check the sources below.</p>
   </section>;
   const {question,winner,loser,review,why,objection,test,records,finding,assessment} = decision;
   return <section id={study.id+"-matrix"} className="verdict" tabIndex={-1}>
     <h2>{question}</h2>
     <EvidenceSwitch mode={mode} select={select}/>
-    {mode!=="all" ? <>
-      <div className="subset-result" aria-live="polite" data-outcome={view.outcome}>
-        <h3>{view.outcome==="open"?"Open on this evidence":view.outcome==="same"?"Verdict holds":"Verdict reverses"}</h3>
-        <p>{view.reason}</p>
-        <Scale state={view.outcome==="open" ? {label:"No clear winner",direction:"balanced"} :
-          view.outcome==="same" ? {label:"The first argument leads",direction:"left"} :
-          {label:"The second argument leads",direction:"right"}}/>
-        <dl className={"outcome "+view.outcome}>
-          <div><dt>{view.outcome==="open"?"Argument A":view.outcome==="same"?"Winner":"Loser"}</dt><dd>{winner}</dd></div>
-          <div><dt>{view.outcome==="open"?"Argument B":view.outcome==="same"?"Loser":"Winner"}</dt><dd>{loser}</dd></div>
-        </dl>
+    <div className={mode==="all"?"judgment":"judgment subset-result"} aria-live="polite" data-outcome={view.outcome}>
+      <div className="judgment-head">
+        <p className="decision-type">AI analysis · <strong>{mode==="all"?assessment.confidence+" confidence":view.outcome==="open"?"No clear winner":view.outcome==="same"?"Verdict holds":"Verdict reverses"}</strong></p>
+        <Scale state={view.outcome==="open"?{label:"No clear winner",direction:"balanced"}:
+          view.outcome==="same"?{label:"The first argument leads",direction:"left"}:{label:"The second argument leads",direction:"right"}}/>
       </div>
+      <dl className={"outcome "+view.outcome}>
+        <div><dt>{view.outcome==="open"?"Argument A":view.outcome==="same"?"Winner":"Loser"}</dt><dd>{winner}</dd></div>
+        <div><dt>{view.outcome==="open"?"Argument B":view.outcome==="same"?"Loser":"Winner"}</dt><dd>{loser}</dd></div>
+      </dl>
+      {mode!=="all"&&<p>{view.reason}</p>}
+    </div>
+    <DebateActions key={mode} id={study.id} mode={mode} summary={[
+      question,
+      view.outcome==="open"?"No clear winner":"Winner — "+(view.outcome==="same"?winner:loser),
+      view.outcome==="open"?view.reason:"Loser — "+(view.outcome==="same"?loser:winner),
+      mode==="all"?assessment.confidence+" confidence":null,study.edition?.issued
+    ].filter(Boolean).join("\n")}/>
+    {mode!=="all" ? <>
       <FilteredSources mode={mode} records={view.records} verses={view.verses}/>
       <button type="button" className="text-link" onClick={()=>{
         select("all");
-        const all=document.querySelector<HTMLButtonElement>(".scope-buttons button");
+        const all=document.querySelector<HTMLElement>(matchMedia("(max-width: 767px)").matches?".scope-select select":".scope-buttons button");
         all?.focus();
         all?.scrollIntoView({block:"center"});
       }}>Return to all evidence</button>
     </> : <>
-    {study.id==="succession" && <Link className="review-index-link" href="/mizan/prophetic-choice/">Read the cumulative succession assessment →</Link>}
-    {study.id==="fadak" && <section className="prior-title" aria-label="The lifetime gift">
-      <p className="eyebrow">First question · Ownership</p>
-      <h2>Did Fāṭimah already own Fadak?</h2>
-      <p><strong>Unresolved.</strong> Al-Kāfī 1:4:130:5 describes acceptance and agents in possession while the Prophet was alive. Letter 45 in Nahj al-balāghah recalls family possession. It leaves the legal terms unstated.</p>
-      <p>Al-Balādhurī records two accounts of a gift claim with different witnesses in nos. 113–114. No. 116 preserves a contrary account through ʿUmar II. Both the transfer and the refusal need earlier confirmation.</p>
-      <p>Ibn Kathīr on 17:26 questions how a Meccan verse could have occasioned a gift of land acquired later. Nūr al-Qurʾān connects the command about relatives to Fāṭimah. A later application remains possible. The verse names no parcel.</p>
-      <nav className="study-links"><Link href="/turath/history/#fadak">Compare the gift accounts →</Link><Link href="/quran/?ref=17:26">Quran 17:26</Link></nav>
-      <p className="eyebrow">Second question · Inheritance</p>
-    </section>}
-    <p className="decision-type">{review ? "Cumulative verdict · 26 December 2026" : decision.expansion ? decision.expansion.group : "Verdict on interpretation"} · AI analysis</p>
-    {!review && <Scale state={{label:"Left pan · stronger argument. The angle does not measure certainty.",direction:"left"}}/>}
-    {parent && <p className="credit">Read <Link href={"/quran/?ref="+parent.verse}>{parent.verse}</Link> alongside this verse. The other records give context for <Link href={"/mizan/"+parent.id+"/"}>{parent.name}</Link>. They may not discuss {study.surah}:{study.ayah} directly.</p>}
-    <dl className="outcome">
-      <div><dt>Winner</dt><dd>{winner}</dd></div>
-      <div><dt>Loser</dt><dd>{loser}</dd></div>
-    </dl>
-    {decision.expansion && <div className="decision-text"><h3>Why this argument wins</h3><p>{why}</p></div>}
+    <nav className="case-links" aria-label="Sections of this debate">
+      <a href={"#"+study.id+"-criteria"}>Evidence</a>
+      <a href={"#"+study.id+"-cases"}>Comparison</a>
+      <a href={"#"+study.id+"-objection"}>Challenge</a>
+      <a href={"#"+study.id+"-revision"}>Reassessment</a>
+    </nav>
     <details className="evidence-review" id={study.id+"-criteria"} tabIndex={-1}>
       <summary><strong>{assessment.confidence} confidence</strong><span>Weigh the five criteria</span></summary>
       <dl>
@@ -96,12 +92,22 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
       </dl>
       <Link href="/methodology/#confidence">How to read confidence</Link>
     </details>
+    {study.id==="succession" && <Link className="review-index-link" href="/mizan/prophetic-choice/">Read the cumulative succession assessment →</Link>}
+    {study.id==="fadak" && <section className="prior-title" aria-label="The lifetime gift">
+      <p className="eyebrow">First question · Ownership</p>
+      <h2>Did Fāṭimah already own Fadak?</h2>
+      <p><strong>Unresolved.</strong> Al-Kāfī 1:4:130:5 describes acceptance and agents in possession while the Prophet was alive. Letter 45 in Nahj al-balāghah recalls family possession. It leaves the legal terms unstated.</p>
+      <p>Al-Balādhurī records two accounts of a gift claim with different witnesses in nos. 113–114. No. 116 preserves a contrary account through ʿUmar II. Both the transfer and the refusal need earlier confirmation.</p>
+      <p>Ibn Kathīr on 17:26 questions how a Meccan verse could have occasioned a gift of land acquired later. Nūr al-Qurʾān connects the command about relatives to Fāṭimah. A later application remains possible. The verse names no parcel.</p>
+      <nav className="study-links"><Link href="/turath/history/#fadak">Compare the gift accounts →</Link><Link href="/quran/?ref=17:26">Quran 17:26</Link></nav>
+      <p className="eyebrow">Second question · Inheritance</p>
+    </section>}
+    {parent && <p className="credit">Read <Link href={"/quran/?ref="+parent.verse}>{parent.verse}</Link> alongside this verse. The other records give context for <Link href={"/mizan/"+parent.id+"/"}>{parent.name}</Link>. They may not discuss {study.surah}:{study.ayah} directly.</p>}
+    {decision.expansion && <div className="decision-text"><h3>Why this argument wins</h3><p>{why}</p></div>}
+    <div id={study.id+"-cases"} tabIndex={-1}>
     {review ? <>
       <p className="position-note">{review.alignment}</p>
-      <div className="decision-intro">
-        <p>{finding}</p>
-        <Scale state={{label:"Lower pan · winning argument",direction:"left"}}/>
-      </div>
+      <p className="decision-text">{finding}</p>
       <section className="comparison-panel" aria-label="Three tests for both arguments">
         <h3>1. What each source says</h3>
         <div className="two-readings">
@@ -121,12 +127,13 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
         </nav>
       </section>
     </> : decision.expansion ? <ExpandedComparison entry={decision.expansion}/> : <TafsirComparison study={study}/>}
+    </div>
     <div className="decision-text">
       {!review && !decision.expansion && <><h3>Why this argument wins</h3><p>{why}</p></>}
-      <h3>Strongest objection</h3><p>{objection}</p>
-      <h3>What could change the verdict</h3><p>{test}</p>
+      <details className="challenge-panel" tabIndex={-1} id={study.id+"-objection"}><summary>Strongest objection</summary><p>{objection}</p></details>
+      <details className="challenge-panel" tabIndex={-1} id={study.id+"-revision"}><summary>What could change the verdict?</summary><p>{test}</p></details>
     </div>
-    <h3>Check the evidence</h3>
+    <details className="challenge-panel proof-panel"><summary>Check the evidence</summary>
     {review && <p className="credit">The source labels identify where each account appears. Both traditions can support the same argument.</p>}
     <ul className="proof-list">
       <li><span>Quran</span><Link href={"/quran/?ref="+study.surah+":"+study.ayah}>Read {study.surah}:{study.ayah} in Arabic and English</Link></li>
@@ -134,7 +141,7 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
         <span>{ref.tradition}</span>
         <a href={ref.url}>{ref.work} · {ref.locator}</a>
       </li>)}
-    </ul>
+    </ul></details>
     </>}
     <p className="credit">{review || decision.expansion ? "OpenAI Codex · GPT-6" : "OpenAI Codex"} · {study.edition?.issued} · AI self-review · <Link href="/methodology/#scale-guide">How verdicts work</Link></p>
   </section>;
@@ -145,9 +152,9 @@ export function Scale({ state }: {state: {label:string;direction:string}}) {
   return <figure className="balance">
     <svg viewBox="0 0 300 148" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round">
       <path d="M107 136H193M119 131H181L160 124H140Z M145 124L150 14L155 124 M136 119H164"/>
-      <g transform={`rotate(${tilt} 150 34)`}>
+      <g className="weigh-beam" style={{transform:"rotate("+tilt+"deg)"}}>
         <path d="M35 34H265M44 34Q75 23 115 29L150 22L185 29Q225 23 256 34"/>
-        {[56,244].map(x => <g key={x} transform={`translate(${x} 34) rotate(${-tilt})`}>
+        {[56,244].map(x => <g key={x} className="weigh-pan" style={{transform:"translate("+x+"px,34px) rotate("+(-tilt)+"deg)"}}>
           <circle r="3" fill="currentColor"/>
           <path d="M-41 64L0 4L41 64M0 4V64" strokeWidth="1"/>
           <path d="M-44 64H44Q33 82 0 82T-44 64Z" fill="currentColor" fillOpacity=".08"/>

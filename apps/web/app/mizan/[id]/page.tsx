@@ -24,9 +24,9 @@ export default async function Page(props: Props) {
   const topic = await topicFor(props);
   await connection();
   const data = released ? await publicResearch() : null;
-  const initial = data && {
+  const initial = data?.feedAvailable ? {
     studies: data.studies.filter(s => s.id === topic.id),
     editions: data.editions.filter(e => e.id === topic.id),
-  };
+  } : null;
   return <SourceStudies module="Mizan" initialId={topic.id} initial={initial}/>;
 }

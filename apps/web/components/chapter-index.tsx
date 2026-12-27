@@ -1,5 +1,6 @@
 "use client";
 
+import { ContinueReading } from "./reading";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
@@ -20,6 +21,7 @@ export function ChapterIndex() {
       <h1>Quran <span lang="ar" dir="rtl">القرآن الكريم</span></h1>
       <p>Read in Arabic with an optional English translation by Talal Itani.</p>
     </header>
+    <ContinueReading/>
     <nav className="study-links" aria-label="Start reading">
       <Link className="start-link" href="/quran/1/">Start with Al-Fātiḥah →</Link>
       <Link href="/search/">Search the translation</Link>

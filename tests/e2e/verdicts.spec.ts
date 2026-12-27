@@ -14,6 +14,7 @@ const editions = catalogue.map(row=>{
   return u ? {...row,issued:u.issued,analysis:{...row.analysis,...u.analysis},
     digest:createHash("sha256").update(JSON.stringify(u)).digest("hex")} : row;
 });
+const active=[...assessments,...additionalAssessments].filter(a=>editions.some(e=>e.id===a.id&&e.digest===a.digest));
 const studies = editions.map(e=>{
   const [surah,ayah] = e.verse.split(":").map(Number);
   return {id:e.id,surah,ayah,title:e.question,scope:e.claim,review:"pending",method:e.method,
@@ -66,8 +67,9 @@ test("the 16 verdicts, two readings and three tests are accessible from the phon
 test("a revised study loses the former verdict until reviewed",async({page})=>{
   const changed=editions.map(e=>e.id==="thaqalayn"?{...e,digest:"b".repeat(64)}:e);
   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions:changed,heritage:[]}}));
-  await page.goto("/mizan/thaqalayn/");
+  await page.goto("/mizan/thaqalayn/#thaqalayn-view-shia");
   await expect(page.getByText(/Verdict pending for this edition/)).toBeVisible();
+  await expect(page.locator("#thaqalayn-sources")).toBeVisible();
   await expect(page.locator(".outcome,.comparison-panel,.evidence-review")).toHaveCount(0);
 });
 
@@ -75,9 +77,9 @@ test("phone filters open a scoped finding and connect both traditions to people 
   test.setTimeout(75000);
   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
   await page.goto("/mizan/");
-  await expect(page.locator(".verdict-confidence")).toHaveCount(100);
+  await expect(page.locator(".verdict-confidence")).toHaveCount(active.length);
   await page.getByLabel("Verdict confidence").selectOption("Limited");
-  await expect(page.locator(".verdict-confidence")).toHaveCount([...assessments,...additionalAssessments].filter(a=>a.confidence==="Limited").length);
+  await expect(page.locator(".verdict-confidence")).toHaveCount(active.filter(a=>a.confidence==="Limited").length);
   await page.locator('a[href="/mizan/fadak/#fadak-criteria"]').tap();
   await expect(page.locator(".evidence-review dd").first()).toBeVisible();
   await expect(page.locator(".prior-title")).toContainText("Unresolved");
@@ -107,6 +109,11 @@ test("all related verse findings open individually at phone width",async({page})
   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
   for(const item of assessments.filter(a=>a.id.startsWith("context-"))){
     await page.goto("/mizan/"+item.id+"/#"+item.id+"-criteria");
+    if(!active.some(a=>a.id===item.id)){
+      await expect(page.locator(".pending-label")).toBeVisible();
+      await expect(page.locator(".outcome,.evidence-review")).toHaveCount(0);
+      continue;
+    }
     await expect(page.locator(".evidence-review summary")).toContainText(item.confidence);
     await expect(page.locator(".evidence-review dd").last()).toBeVisible();
     await expect(page.locator(".tafsir > div")).toHaveCount(2);
@@ -132,7 +139,7 @@ test("five study areas and every succession evidence view work by touch",async({
   await expect(page.locator(".evidence-review")).toContainText("Limited confidence");
   await fits();
   for(const [label,state] of [["Quran only","open"],["Sunni sources","same"],["Twelver Shia sources","reversed"],["Authenticated reports","open"]]){
-    await page.getByRole("button",{name:label,exact:true}).tap();
+    await page.getByLabel("Evidence to consider",{exact:true}).filter({visible:true}).selectOption({label});
     await expect(page.locator(".subset-result")).toHaveAttribute("data-outcome",state);
     await expect(page.locator(".scope-buttons [aria-pressed=true]")).toHaveText(label);
     await expect(page.locator(".comparison-panel,.study-columns,.evidence-review")).toHaveCount(0);
@@ -147,9 +154,81 @@ test("five study areas and every succession evidence view work by touch",async({
   expect(a.violations).toEqual([]);
   await page.getByRole("button",{name:"Return to all evidence"}).tap();
   await expect(page.locator(".outcome dt").first()).toHaveText("Winner");
-  await expect(page.locator(".scope-buttons button").first()).toBeFocused();
+  await expect(page.locator(".scope-select select")).toBeFocused();
   await page.goto("/mizan/negotiation-terms/");
   await expect(page.locator(".two-readings h4")).toHaveCount(2);
   await expect(page.locator('a[href="/turath/history/#karbala"]')).toBeVisible();
   await fits();
+});
+
+test("mobile readers save, share, restore and clear a scoped debate",async({page,context})=>{
+  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+  await context.grantPermissions(["clipboard-read","clipboard-write"]);
+  await page.goto("/");
+  await page.getByRole("button",{name:"Reading settings"}).tap();
+  await page.getByRole("button",{name:"Dark",exact:true}).tap();
+  await page.keyboard.press("Escape");
+  await page.locator(".spotlight a").tap();
+  await page.locator(".scope-select select").selectOption("shia");
+  await expect(page.locator(".outcome dt").last()).toHaveText("Winner");
+  await page.getByRole("button",{name:"Save debate"}).tap();
+  await page.getByRole("button",{name:"Share",exact:true}).tap();
+  await expect(page.getByText("Summary and link copied.")).toBeVisible();
+  const summary=await page.evaluate(()=>navigator.clipboard.readText());
+  expect(summary).toContain("Twelver Shia sources");
+  expect(summary).toContain("#prophetic-choice-view-shia");
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-appearance","Dark");
+  await expect(page.locator(".subset-result")).toHaveAttribute("data-outcome","reversed");
+  await page.locator(".desktop-nav a[href='/saved/']").tap();
+  await expect(page.locator(".shelf-list a")).toHaveCount(2);
+  await page.getByText("Clear reading history").tap();
+  await expect(page.locator(".shelf-list a")).toHaveCount(1);
+  await page.getByRole("button",{name:"Unsave debate"}).tap();
+  await expect(page.locator(".shelf-list a")).toHaveCount(0);
+  await page.getByRole("button",{name:"Sepia",exact:true}).tap();
+  await expect(page.locator("html")).toHaveAttribute("data-appearance","Sepia");
+  await page.getByRole("checkbox").uncheck();
+  await page.goto("/mizan/ghadir-khumm/");
+  await expect(page.locator(".verdict")).toBeVisible();
+  await page.goto("/saved/");
+  await expect(page.locator(".shelf-list a")).toHaveCount(0);
+});
+
+test("find a source by compiler, subject and grade, then follow people and events",async({page})=>{
+  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+  await page.goto("/turath/#archive");
+  await page.getByLabel("Author or compiler").selectOption({label:"Al-Kulaynī"});
+  await page.getByRole("combobox",{name:"Subject",exact:true}).selectOption("prophetic-choice");
+  await page.getByRole("combobox",{name:"Assessment",exact:true}).selectOption("qualified");
+  await expect(page.locator(".archive .report-list h3").first()).toContainText("Al-Kāfī");
+  await page.getByRole("button",{name:"Clear filters"}).tap();
+  const entries=page.locator(".archive .report-list > li");
+  await expect(entries).toHaveCount(16);
+  await page.getByRole("button",{name:/Show more records/}).tap();
+  await expect(entries).toHaveCount(32);
+  await page.goto("/search/?q=fadak");
+  await page.locator(".search-discoveries a[href*='event-fadak']").tap();
+  await page.getByRole("combobox",{name:"Year",exact:true}).selectOption("632");
+  await page.getByRole("combobox",{name:"Person",exact:true}).selectOption("fatima");
+  await expect(page.locator(".chronology article")).toHaveCount(1);
+  await expect(page.locator("#event-fadak")).toBeVisible();
+  await page.getByRole("button",{name:"Reset",exact:true}).tap();
+  await expect(page.locator(".chronology article")).toHaveCount(12);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+});
+
+test("an unavailable edition feed pauses the verdict until a successful retry",async({page})=>{
+  let feedAvailable=false;
+  await page.route("**/api/research/source-preview/**",route=>route.fulfill({
+    json:{status:"staged",feedAvailable,studies,editions,heritage:[]}
+  }));
+  await page.goto("/mizan/");
+  await expect(page.getByRole("main").getByRole("alert")).toContainText("Verdicts are paused");
+  await expect(page.locator(".outcome-preview")).toHaveCount(0);
+  await expect(page.getByRole("link",{name:"Browse source records"})).toHaveAttribute("href","/turath/#archive");
+  feedAvailable=true;
+  await page.getByRole("button",{name:"Retry source index"}).tap();
+  await expect(page.locator(".study-directory ol li")).toHaveCount(editions.length);
+  await expect(page.locator(".outcome-preview")).toHaveCount(active.length);
 });

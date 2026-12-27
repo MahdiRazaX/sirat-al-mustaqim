@@ -1,3 +1,6 @@
+import {useState} from "react";
+import {SaveButton} from "./reading";
+import {Icon} from "./icon";
 import Link from "next/link";
 import { authentication, evidenceOptions, type EvidenceMode } from "../lib/evidence-views";
 import type { VerseStudy } from "../lib/verse-study";
@@ -5,11 +8,44 @@ import type { ExtendedStudy } from "../lib/expanded";
 
 export function EvidenceSwitch({mode,select}:{mode:EvidenceMode;select:(mode:EvidenceMode)=>void}){
   return <div className="evidence-switch">
+    <div className="scope-select">
+      <Icon name="settings"/>
+      <select aria-label="Evidence to consider" value={mode} onChange={e=>{
+        const option=evidenceOptions.find(([id])=>id===e.target.value);
+        if(option)select(option[0]);
+      }}>
+        {evidenceOptions.map(([id,label])=><option key={id} value={id}>{label}</option>)}
+      </select>
+    </div>
     <div className="switch-heading"><strong>Test the verdict</strong><Link href="/methodology/#filters">How filters work</Link></div>
     <div className="scope-buttons" role="group" aria-label="Evidence to consider">
       {evidenceOptions.map(([id,label])=><button type="button" key={id} aria-pressed={mode===id}
         onClick={()=>select(id)}>{label}</button>)}
     </div>
+  </div>;
+}
+
+export function DebateActions({id,mode,summary}:{id:string;mode:EvidenceMode;summary:string}){
+  const [status,setStatus]=useState("");
+  const [manual,setManual]=useState("");
+  async function share(){
+    const href=new URL("/mizan/"+id+"/",location.origin);
+    if(mode!=="all")href.hash=id+"-view-"+mode;
+    const scope=evidenceOptions.find(([value])=>value===mode)?.[1];
+    const text=["Ṣirāṭ al-Mustaqīm · AI analysis · "+scope,summary,href.href].join("\n");
+    try{
+      if(navigator.share)await navigator.share({text});
+      else{await navigator.clipboard.writeText(text);setStatus("Summary and link copied.")}
+    }catch(error){
+      if(error instanceof Error&&error.name==="AbortError")return;
+      setManual(text);
+    }
+  }
+  return <div className="debate-actions">
+    <SaveButton id={id}/>
+    <button onClick={share}><Icon name="share"/>Share</button>
+    <span role="status">{status}</span>
+    {manual&&<textarea aria-label="Copy verdict summary" readOnly value={manual} onFocus={e=>e.target.select()}/>}
   </div>;
 }
 
