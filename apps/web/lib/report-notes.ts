@@ -131,6 +131,13 @@ export const readings=new Map<string,Reading>([
     routes:[["Yaḥyā ibn Sulaymān","ʿAbd Allāh ibn ʿUthmān ibn Khaytham","Saʿīd ibn Abī Rāshid",...sharedLove]],
     shared:sharedLove,parallels:["ibnmajah-144","tirmidhi-3775","thaqalayn-24-2-14-10"]
   }],
+  ["abudawud-4284",{
+    title:"How specific is the descent claim?",focus:"The Mahdi",terms:"المهدي فاطمة أم سلمة",
+    finding:"Umm Salamah attributes to the Prophet a statement placing the Mahdi among Fāṭimah’s descendants. The closing praise of ʿAlī ibn Nufayl is attributed separately to a transmitter.",
+    limit:"A broad family designation fits several branches. Kāmil 2/14/10 adds a narrower Husaynid claim through another route. Neither description supplies a dated birth witness.",
+    routes:[["Ziyād ibn Bayān","ʿAlī ibn Nufayl","Saʿīd ibn al-Musayyib","Umm Salamah"]],
+    grade:"Al-Albānī · ṣaḥīḥ, as displayed by Sunnah.com.",parallels:["thaqalayn-24-2-14-10"]
+  }],
   ["thaqalayn-24-2-14-10",{
     title:"Guidance and the line of al-Ḥusayn",focus:"Al-Ḥusayn",terms:"القائم المهدي الأئمة الحسين",
     finding:"A report through al-Bāqir connects adherence to ʿAlī with the image of the rope and locates the Mahdi among al-Ḥusayn’s descendants. This is more specific than a statement of Fāṭimid descent.",

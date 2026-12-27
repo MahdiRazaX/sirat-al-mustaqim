@@ -1,5 +1,6 @@
-// Distinct locators stay distinct. These are the reader's four documented aliases.
+// Distinct locators stay distinct. These are the reader's documented aliases.
 const aliases = new Map([
+  ["abudawud/38/6","abudawud:4284"],
   ["muslim/44/50","muslim:2404d"], ["muslim/32/61","muslim:1759a"],
   ["bukhari/93/82","bukhari:7222"], ["malik/46/3","malik:46-3"]
 ]);

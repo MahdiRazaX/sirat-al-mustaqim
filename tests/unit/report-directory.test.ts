@@ -51,6 +51,15 @@ test("All current Mizan report links are in the bibliography and a stale compari
     return {id:e.id,surah,ayah,title:e.question,scope:e.claim,method:e.method,review:"pending",references:e.citations.map(c=>({...c,question:c.work}))};
   });
   const index=register({studies,editions});
+  for(const s of publishedStudies({studies,editions})){
+    if(s.id.startsWith("context-"))continue;
+    for(const ref of s.references){
+      if(/^https:\/\/(sunnah\.com\/|thaqalayn\.com\/hadith\/)/.test(ref.url)){
+        const key=reportKey(ref.url);
+        assert.ok(key && byId.get(key)?.links.some(l=>l.topic.id===s.id),ref.url);
+      }
+    }
+  }
   for(const r of index){
     for(const link of r.links)assert.ok(byId.get(r.id)?.links.some(l=>l.topic.id===link.study),r.id);
   }

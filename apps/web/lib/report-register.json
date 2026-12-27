@@ -61,6 +61,18 @@
       {
         "study": "occultation",
         "role": "Comparison record"
+      },
+      {
+        "study": "mahdi-lineage",
+        "role": "Comparison record"
+      },
+      {
+        "study": "mahdi-name",
+        "role": "Comparison record"
+      },
+      {
+        "study": "absence-birth",
+        "role": "Comparison record"
       }
     ],
     "routes": [],
