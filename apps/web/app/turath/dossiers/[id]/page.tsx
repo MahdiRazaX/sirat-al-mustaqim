@@ -1,3 +1,5 @@
+import {chainReading} from "../../../../lib/chain-reading";
+import {ChainPanel} from "../../../../components/chain-panel";
 import {cumulative,reviewPath} from "../../../../lib/cumulative";
 import Link from "next/link";
 import {notFound} from "next/navigation";
@@ -40,6 +42,7 @@ export default async function EvidenceFile({params}:Props){
   const {decision:d,review,word,test,focus,reading,sources,verses,paired,related,parent}=dossier;
   const comparison=passageReading(id,d.reassessment.revision);
   const note=cumulative(dossier);
+  const chains=chainReading(note);
   const further=series.filter(s=>s.id===parent||s.id===related);
   const reports=sources.filter(s=>s.report);
   const traditions=new Set(reports.map(s=>s.ref.tradition));
@@ -65,7 +68,7 @@ export default async function EvidenceFile({params}:Props){
       <small>AI analysis · {sources.length} source locations · {verses.length} Quran passages</small>
     </header>
     <nav className="fd-strip" aria-label="In this dossier">
-      <a href="#review">Review</a><a href="#text">Wording</a><a href="#cases">Both readings</a>{focus&&<a href="#report">Report</a>}
+      <a href="#review">Review</a>{chains&&<a href="#chains">Hadith chains</a>}<a href="#text">Wording</a><a href="#cases">Both readings</a>{focus&&<a href="#report">Report</a>}
       {comparison&&<a href="#passages">Compare texts</a>}<a href="#finding">Mīzān</a><a href="#sources">Sources</a>
     </nav>
     <section className="fd-focus" id="review">
@@ -87,8 +90,9 @@ export default async function EvidenceFile({params}:Props){
           </div>)}
           <p>These locations may share a witness. See the full dossier for transmission and context.</p>
         </details></>:<p>The expanded evidence needs a matching review before a conclusion can be shown.</p>}
-      <nav><Link href={reviewPath}>All cumulative reviews →</Link><a href="#sources">Full bibliography</a></nav>
+      <nav>{chains&&<a href="#chains">Trace the reports ↓</a>}<Link href={reviewPath}>All cumulative reviews →</Link><a href="#sources">Full bibliography</a></nav>
     </section>
+    {chains&&<ChainPanel reading={chains}/>}
     <p className="rr-tag">The argument</p><p>{test.reading}</p>
     <section id="text"><h2>Quran and Dalālah</h2>
       <Link href={versePath(word.verse)}>Quran {word.verse} ↗</Link>

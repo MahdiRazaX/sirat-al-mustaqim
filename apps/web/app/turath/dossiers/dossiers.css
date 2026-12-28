@@ -43,3 +43,26 @@
 .fd-passage nav a{display:block;padding:10px 0}
 .fd-passage bdi{font-size:1.3em}
 .fd-passage details p{font-size:.97rem}
+
+/* Transmission notes use the reading palette for both traditions. */
+.fd .cr{border-block:1px solid #aa9770;padding-block:18px;margin-block-end:32px}
+.fd .cr h2{margin:6px 0}
+.fd .cr .cr-lead{font-size:1.18em;color:#064d32}
+.fd .cr summary{min-height:48px}
+.fd .cr summary small,.fd .cr summary bdi{display:block;font-weight:400}
+.fd .cr summary bdi{font-size:1.25em;line-height:1.6;text-align:left}
+.fd .cr summary::after{flex:none}
+.fd .cr details[open]{padding-bottom:12px}
+.fd .cr-paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:12px}
+.fd .cr-paths>div{padding:14px 18px;background:#f0eddf}
+.fd .cr-paths ol{margin:4px 0;padding-inline-start:1.35em}
+.fd .cr-paths li{padding:3px 0 3px 3px}
+.fd .cr-paths li::marker{color:#625335;font-size:.9em}
+.fd .cr-paths mark{display:inline;background:#c9e6d3;box-decoration-break:clone}
+.fd .cr-links{list-style:none;padding:0;margin:8px 0;font-size:1rem}
+.fd .cr-links li{border-top:1px dotted #c6bda9}
+.fd .cr-links a{line-height:1.4;padding-block:7px}
+.fd .cr-arguments{margin-top:18px}
+.fd .cr-arguments h3{margin:0}
+.fd .cr-arguments p{margin:0}
+.fd .cr-open{color:#064d32;font-weight:600}

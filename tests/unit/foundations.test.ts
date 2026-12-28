@@ -1,3 +1,5 @@
+import {chainReading,chainStudies,sharedNames} from "../../apps/web/lib/chain-reading";
+import chainData from "../../apps/web/lib/chain-readings.json";
 import {cumulative} from "../../apps/web/lib/cumulative";
 import proposals from "../../apps/web/lib/cumulative.json";
 import {test} from "node:test";
@@ -168,4 +170,70 @@ test("cumulative findings match the exact dossier, both traditions and all 100 s
     assert.equal(cumulative({...d,decision:{...d.decision,winner:"Changed"}}),null);
   }
   assert.deepEqual(Object.fromEntries(counts),{Upheld:61,Narrowed:34,Open:5});
+});
+
+test("chain notes open only for the five reviewed dossiers and resolve every source",()=>{
+  const seenReports=new Set<string>(),seenPeople=new Set<string>(),seenSources=new Set<string>();
+  const ids:string[]=[];
+  assert.equal(chainReading(null),null);
+  for(const s of rows){
+    const dossier=collectionDossier(s)!;
+    const note=cumulative(dossier)!;
+    const reading=chainReading(note);
+    assert.equal(!!reading,note.status==="Open",s.id);
+    if(!reading)continue;
+    ids.push(s.id);
+    assert.equal(reading.card.id,s.id);
+    assert.equal(reading.card.verse,series.find(r=>r.id===s.id)!.topic.verse);
+    assert.ok(reading.card.test&&reading.card.challenge&&reading.card.support);
+    for(const r of reading.reports){
+      seenReports.add(r.id);
+      assert.ok(r.grade&&r.claim&&r.detail&&r.paths.length&&r.paths.every(p=>p.length>1&&p.every(Boolean)));
+    }
+    for(const n of reading.people){seenPeople.add(n.id);assert.ok(n.sources.length&&n.comment&&n.arabic);}
+    for(const ref of reading.links){
+      seenSources.add(ref.id);
+      const url=new URL(ref.url);
+      assert.equal(url.protocol,"https:");
+      assert.equal(url.username+url.password,"");
+    }
+    const stale=structuredClone(dossier);
+    stale.sources[0].ref.locator+=" changed";
+    assert.equal(chainReading(cumulative(stale)),null);
+    assert.equal(chainReading({...note,status:"Narrowed"}),null);
+    assert.equal(chainReading({...note,reason:"Changed"}),null);
+    const changed=structuredClone(chainData);
+    changed.studies.find(c=>c.id===s.id)!.reports.pop();
+    assert.equal(chainReading(note,changed),null);
+  }
+  assert.equal(ids.length,5);
+  assert.deepEqual(new Set(ids),new Set(chainStudies));
+  assert.deepEqual(seenReports,new Set(Object.keys(chainData.reports)));
+  assert.deepEqual(seenPeople,new Set(Object.keys(chainData.people)));
+  assert.deepEqual(seenSources,new Set(Object.keys(chainData.sources)));
+  assert.equal(new Set(Object.values(chainData.sources).map(s=>s.url)).size,seenSources.size);
+});
+
+test("a new grade, route, critic or destination invalidates the affected panel",()=>{
+  const note=cumulative(collectionDossier(rows.find(r=>r.id==="wilayah")!)!)!;
+  const edited=structuredClone(chainData);
+  edited.reports.khumm.grade="accepted";
+  assert.equal(chainReading(note,edited),null);
+  const route=structuredClone(chainData);
+  route.reports.khumm.paths[0].reverse();
+  assert.equal(chainReading(note,route),null);
+  const bio=structuredClone(chainData);
+  bio.people.udh.comment="Changed";
+  assert.equal(chainReading(note,bio),null);
+  const location=structuredClone(chainData);
+  location.sources.print289.url="https://example.org/changed";
+  assert.equal(chainReading(note,location),null);
+  assert.ok(chainReading(cumulative(collectionDossier(rows.find(r=>r.id==="imamate")!)!),location));
+});
+test("route highlighting counts distinct paths and preserves alternative witnesses",()=>{
+  assert.deepEqual([...sharedNames(chainData.reports.precedent.paths)],["Hishām b. ʿUrwa","ʿUrwa","Ibn ʿUmar","ʿUmar"]);
+  assert.equal(sharedNames([["same","same"]]).size,0);
+  assert.equal(chainData.reports.mawla.paths.length,1);
+  assert.equal(chainData.reports.mawla.paths[0].at(-1),"Abū Sarīḥa or Zayd b. Arqam");
+  assert.ok(chainData.reports.obey.paths.every(p=>p.at(-2)==="Abū Baṣīr"));
 });
