@@ -10,7 +10,7 @@ test("read Kumayl in Arabic or follow a study, even with alternative spellings",
  await input.press("Enter");
  await expect(page.locator(".tc-index li")).toHaveCount(1);
  await expect(page.locator("#text-dua-kumayl")).toContainText("كُميل");
- await expect(page.locator("#text-dua-kumayl a").last()).toHaveAttribute("href","https://thaqalayn.com/ar/duas/dua-kumayl");
+ await expect(page.locator("#text-dua-kumayl a").nth(1)).toHaveAttribute("href","https://thaqalayn.com/ar/duas/dua-kumayl");
  await expect(page.locator("#dua-kumayl")).toContainText("Quran 39:53");
  await expect(page.locator("#dua-kumayl a[href='/mizan/context-2-186/']")).toHaveCount(1);
  await expect(page.locator(".tc-card")).toHaveCount(1);
@@ -28,13 +28,13 @@ test("the shared search leads to Ziyarat and hadith links point back to the guid
  await page.locator('a[href="/turath/ziyarat/#text-ziyarat-ashura"]').first().click();
  await expect(page.locator("#text-ziyarat-ashura")).toBeVisible();
  await expect(page.locator(".tc-index li")).toHaveCount(5);
- await expect(page.locator(".tc-card")).toHaveCount(11);
+ await expect(page.locator(".tc-card")).toHaveCount(53);
  await page.locator("#report-24-2-71-1").getByText("View in report index").click();
  await expect(page.locator('a[href="/turath/ziyarat/#report-24-2-71-1"]')).toHaveCount(1);
 });
 test("a Shia book passage connects to Mubahilah",async({page})=>{
  await page.goto("/turath/books/");
- await expect(page.locator(".tc-card")).toHaveCount(22);
+ expect(await page.locator(".tc-card").count()).toBe(200);
  await expect(page.locator("#uyun-akhbar-al-rida a[href='/mizan/mubahilah/']")).toHaveCount(1);
  await expect(page.locator("#uyun-akhbar-al-rida a[href='/explore/?ref=3:61']")).toHaveCount(1);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);

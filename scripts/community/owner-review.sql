@@ -2,7 +2,7 @@
 -- Also safe on an installation still serving the previous reader during a rollout.
 SET LOCAL search_path TO community,pg_catalog;
 ALTER TABLE submissions DROP CONSTRAINT IF EXISTS submissions_method_check;
-ALTER TABLE submissions ADD CONSTRAINT submissions_method_check CHECK(method IN ('community-1','community-2'));
+ALTER TABLE submissions ADD CONSTRAINT submissions_method_check CHECK(method IN ('community-1','community-2','research-1'));
 
 CREATE OR REPLACE FUNCTION register(uid uuid, cred text, pub bytea, ctr bigint, invitation text) RETURNS void
  LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,community AS $$

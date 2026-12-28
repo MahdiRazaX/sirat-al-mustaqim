@@ -1,3 +1,8 @@
+import shelf from "./phase2-shelf.json";
+import furtherPrayers from "./phase2-prayers.json";
+import reportGuides from "./phase2-reports.json";
+import moreBooks from "./phase2-books.json";
+import moreDevotions from "./phase2-devotions.json";
 import {westernDigits} from "./quran-reference";
 import books from "./turath-books.json";
 import guides from "./turath-guides.json";
@@ -38,7 +43,7 @@ export const devotionalReports=[
   "Follow the chain to Muḥammad ibn Jumhūr. The next intermediary is left unnamed in this account. Compare the image of the visitor with report 1. Similar imagery cannot by itself identify that intermediary or establish independent transmission.",["3:169"],["reading-love","companions-choice"])
 ];
 
-export const researchGuides:Guide[]=[...books,...guides,...devotionalReports];
+export const researchGuides:Guide[]=[...books,...moreBooks,...shelf,...reportGuides,...guides,...furtherPrayers,...moreDevotions,...devotionalReports];
 export const devotions=prayers;
 export function key(s:string){
  return evidenceKey(s).replace(/\b(?:ziarat|ziyarah|ziara|ziyarats|ziyarat|ziyara|ziyrat)\b/g,"ziyarat")
@@ -52,9 +57,22 @@ export function findTexts(q:string){
  if(locator&&!terms.length)return {entries:[],texts:[]};
  if(/^\d+\s*:\s*\d+$/.test(locator))return {entries:researchGuides.filter(r=>r.verses.includes(locator.replace(/\s/g,""))),texts:[]};
  const pointer=locator.replace(/\s*[:./]\s*/g,"/");
- if(/^\d+\/\d+\/\d+\/\d+$/.test(pointer))return {entries:devotionalReports.filter(r=>r.locator===pointer),texts:[]};
+ if(/^\d+\/\d+\/\d+\/\d+$/.test(pointer))return {entries:researchGuides.filter(r=>r.locator.split(' · ')[0]===pointer),texts:[]};
  const has=(text:string)=>{const s=key(text);return terms.every(t=>s.includes(t))};
  const entries=researchGuides.filter(r=>has([r.category,r.title,r.author,r.edition,r.locator,r.id,r.description,...r.verses].join(" ")));
  const texts=devotions.filter(p=>has([p.title,p.arabic,p.id,p.section,p.section!=="Ziyarat"?"Dua دعاء":"زيارة"].join(" ")));
  return {entries,texts};
+}
+export const guidePath=(e:Guide)=>"/turath/reading/"+e.id+"/";
+
+const guideAliases:Record<string,string>={
+ "dua-al-iftitah":"dua-iftitah","ziyrat-aale-yasin":"ziyarat-al-yasin","ziyarat-warith":"ziyarat-waritha"
+};
+const sahifa=devotions.filter(p=>p.section==="Sahifa");
+export function textGuide(text:typeof devotions[number]){
+ if(text.section==="Sahifa"){
+  const number=sahifa.findIndex(p=>p.id===text.id)+1;
+  return researchGuides.find(g=>g.title.startsWith("Ṣaḥīfah "+number+" ·"));
+ }
+ return researchGuides.find(g=>g.id===(guideAliases[text.id]??text.id));
 }

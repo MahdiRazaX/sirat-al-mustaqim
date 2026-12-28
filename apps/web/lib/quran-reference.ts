@@ -18,3 +18,8 @@ export function verseReference(text: string): VerseReference | null {
 export function readerURL(surah: number, ayah: number | null = null): string {
   return `/quran/?surah=${surah}${ayah === null ? "" : `&ayah=${ayah}`}`;
 }
+
+/** Stable verse address. The query reader remains available for shared links. */
+export function versePath(surah:number,ayah:number){
+ return "/quran/"+surah+"/"+ayah+"/";
+}

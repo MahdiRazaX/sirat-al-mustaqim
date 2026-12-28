@@ -1,6 +1,6 @@
 import {createHash} from "node:crypto";
 import {isIP} from "node:net";
-import {communityStudies,type Submission,type Finding} from "./community";
+import {communityStudies,type Submission,type Finding,type Research,researchLabels} from "./community";
 export class Failure extends Error{
  constructor(public status:number,message:string){super(message)}
 }
@@ -58,9 +58,19 @@ export function parseSubmission(input:unknown):Submission{
  ensure(Object.keys(input).length===Object.keys(s).length,400,"Unexpected submission field.");
  return s;
 }
-export function evidenceFor(s:Submission,method="community-2"){
+export function parseResearch(value:unknown):Research{
+ object(value);
+ const {category}=value;
+ const model=plain(value.model,80);
+ ensure(Object.keys(value).length===2&&typeof category==="string"&&Object.hasOwn(researchLabels,category));
+ ensure(/^[a-z0-9][a-z0-9.: /_-]*$/i.test(model));
+ return {category:category as Research["category"],model};
+}
+export function evidenceFor(s:Submission,method="community-2",research?:Research){
+ ensure((method==="research-1")===!!research);
+ if(research)ensure((research.category==="history")===(s.kind==="story")&&s.attachment===null&&s.excerpt.length>=12&&s.excerpt.length<=6000);
  const {study,kind,claim,objection,title,author,edition,locator,url,excerpt}=s;
- const doc={study,kind,claim,objection,title,author,edition,locator,url,excerpt};
+ const doc={study,kind,claim,objection,title,author,edition,locator,url,excerpt,...(research?{research}:{})};
  const file=s.attachment?Buffer.from(s.attachment.data,"base64"):null;
  const mime=s.attachment?.type??null;
  const evidence=hash(JSON.stringify([method,"CC BY 4.0",doc,mime,file?hash(file):null]));

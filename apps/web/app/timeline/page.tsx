@@ -15,6 +15,7 @@ export default function Timeline(){
   <p className="section-kicker">Turath · 622–680 CE</p><h1>Early Islamic history</h1>
   <p>Follow twelve events and the lives connected to them. The dates link to historical references. The related debates explore questions of meaning and authority.</p>
   <Link className="history-entry" href="/turath/history/">Compare five events in Sunni and Twelver Shia sources →</Link>
+  <Link className="history-entry" href="/timeline/household/">Follow the Prophet and his household · Fourteen lives →</Link>
   <h2>Biographies</h2>
   <nav className="study-links" aria-label="Biographies">{people.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}</nav>
   <p className="credit">One correction concerns 644. The general Iranica chronology names Hormozān as ʿUmar’s attacker. The two specialist biographies linked at <a href="#event-4">the 644 entry</a> distinguish the attacker from the man accused afterwards.</p>

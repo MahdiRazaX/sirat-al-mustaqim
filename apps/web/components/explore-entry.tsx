@@ -35,7 +35,8 @@ export function StudyEntry({refKey,expand}:{refKey:string;expand:boolean}){
  const matches=readingsFor(refKey);
  return <div className="verse-study-access">
   {matches.map(item=><Link key={item.id} prefetch={false} href={themeIndex+item.id+"/"}>{item.title} →</Link>)}
-  <Link prefetch={false} href={themeIndex+"?ref="+refKey}>{expand?"Explore words, letters and parallel verses":"Study "+refKey} →</Link>
+  <Link prefetch={false} href={"/quran/"+refKey.replace(":","/")+"/"}>Study {refKey} · Words and sources →</Link>
+  {expand&&<Link prefetch={false} href={themeIndex+"?ref="+refKey}>{expand?"Explore words, letters and parallel verses":"Study "+refKey} →</Link>}
   {expand&&<details><summary>Compare six commentaries</summary><Commentaries verse={refKey}/></details>}
  </div>;
 }

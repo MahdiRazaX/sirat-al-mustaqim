@@ -77,9 +77,16 @@ test("phone filters open a scoped finding and connect both traditions to people 
   test.setTimeout(75000);
   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
   await page.goto("/mizan/");
-  await expect(page.locator(".verdict-confidence")).toHaveCount(100);
+  const current=[...assessments,...additionalAssessments].filter(a=>editions.some(e=>e.id===a.id&&e.digest===a.digest));
+  await expect(page.locator(".study-directory li")).toHaveCount(100);
+  await expect(page.locator(".verdict-confidence")).toHaveCount(current.length);
+  for(const edition of editions.filter(e=>!current.some(a=>a.id===e.id))){
+    const row=page.locator(".study-directory li").filter({has:page.locator('h3 a[href="/mizan/'+edition.id+'/"]')});
+    await expect(row).toContainText("Verdict pending for this edition.");
+    await expect(row.locator(".verdict-confidence,.outcome-preview")).toHaveCount(0);
+  }
   await page.getByLabel("Verdict confidence").selectOption("Limited");
-  await expect(page.locator(".verdict-confidence")).toHaveCount([...assessments,...additionalAssessments].filter(a=>a.confidence==="Limited"||reassessments.get(a.id)?.outcome==="open").length);
+  await expect(page.locator(".verdict-confidence")).toHaveCount(current.filter(a=>a.confidence==="Limited"||reassessments.get(a.id)?.outcome==="open").length);
   await page.locator('a[href="/mizan/fadak/#fadak-criteria"]').tap();
   await expect(page.locator(".evidence-review dd").first()).toBeVisible();
   await expect(page.locator(".prior-title")).toContainText("Unresolved");

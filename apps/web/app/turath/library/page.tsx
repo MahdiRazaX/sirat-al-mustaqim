@@ -1,4 +1,4 @@
-import {cardURL,devotionalReports} from "../../../lib/turath-paths";
+import {guidePath,researchGuides} from "../../../lib/turath-paths";
 import Link from "next/link";
 import {library,atVolume,parsePointer,listVolume,findWorks,sizeOf} from "../../../lib/library";
 import {topics} from "../../../lib/topics";
@@ -20,7 +20,12 @@ function connect(source:string,href:string,title:string){
   if(!source.startsWith("https://thaqalayn.com/hadith/"))return;
   const links=related.get(source)??new Map<string,string>();links.set(href,title);related.set(source,links);
 }
-for(const e of devotionalReports)connect(e.url,cardURL(e),e.title);
+for(const e of researchGuides){
+ const pointer=e.locator.match(/^\d+\/\d+\/\d+\/\d+(?= · |$)/)?.[0];
+ if(!e.url.startsWith("https://thaqalayn.com/"))continue;
+ const url=pointer?"https://thaqalayn.com/hadith/"+pointer:e.url;
+ connect(url,e.id.startsWith("report-")?"/turath/"+(e.category==="Dua"?"duas":"ziyarat")+"/#"+e.id:guidePath(e),e.title);
+}
 for(const story of stories)for(const chapter of story.chapters)for(const entry of chapter.entries)for(const key of entry.sources)
   connect(storySources[key].url,"/turath/stories/"+story.id+"/#"+entry.id,entry.title);
 for(const pair of reportPairs())connect(pair.shiaURL,"/mizan/"+pair.topic.id+"/",pair.topic.name);

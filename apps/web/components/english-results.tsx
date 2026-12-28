@@ -85,6 +85,7 @@ export function EnglishResults({ params }: {params: string}) {
           <p className="muted"><a href={results.sourceUrl}>{results.credit}</a> · <a href={results.licenseUrl}>{results.license}</a></p>
           <ol start={10*(page-1)+1}>{results.verses.map(v => <li key={v.surah+":"+v.ayah}>
             <Link className="verse-number" href={readerURL(v.surah,v.ayah)}>Quran {v.surah}:{v.ayah}</Link>
+            <Link prefetch={false} className="verse-study-link" href={"/quran/"+v.surah+"/"+v.ayah+"/"}> · Words, tafsir and sources →</Link>
             <p lang="en" translate="no"><SearchText text={v.text} query={options.get("q") ?? ""}/></p>
             {!v.studies?.length && <details><summary>Explore related research</summary>
               <p>No dedicated study for this verse yet. Search these words in the other collections.</p>

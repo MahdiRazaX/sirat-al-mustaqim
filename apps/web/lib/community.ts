@@ -12,8 +12,12 @@ export type Submission={
   study:string;kind:"source"|"story";claim:string;objection:string;title:string;author:string;edition:string;
   locator:string;url:string;excerpt:string;consent:true;attachment:{type:string;data:string}|null;requestId:string;
 };
+export const researchLabels={
+  source:"New source",study:"Study proposal",conflict:"Conflicting reports",history:"Historical account",correction:"Suggested correction"
+} as const;
+export type Research={category:keyof typeof researchLabels;model:string};
 export type PublishedNote=Pick<Submission,"kind"|"study"|"claim"|"objection"|"title"|"author"|"edition"|"locator"|"url"> &
-  {id:string;published:string;withdrawn:boolean;reason:string|null};
+  {research?:Research;id:string;published:string;withdrawn:boolean;reason:string|null};
 export type Finding={
   version?:2;
   historian?:{verdict:"supported"|"uncertain"|"conflict";summary:string;concerns:string[]};
@@ -22,6 +26,6 @@ export type Finding={
 };
 export type Action="approve"|"reject"|"revise"|"publish"|"withdraw"|"retry";
 export type ReviewItem=Omit<Submission,"attachment"|"requestId"|"consent"> & Receipt & {
-  digest:string;attachment:{type:string;size:number}|null;ai:Finding|null;aiState:"waiting"|"failed"|"complete";
+  research?:Research;digest:string;attachment:{type:string;size:number}|null;ai:Finding|null;aiState:"waiting"|"failed"|"complete";
   actions:Action[];history:{role:Role;action:Action;reason:string;created:string}[];
 };

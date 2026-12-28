@@ -1,12 +1,12 @@
 import "server-only";
-import {randomUUID, randomBytes,createHmac} from "node:crypto";
+import {randomUUID, randomBytes} from "node:crypto";
 import {Pool} from "pg";
 import {NextRequest,NextResponse} from "next/server";
 import {generateRegistrationOptions,generateAuthenticationOptions,verifyAuthenticationResponse,verifyRegistrationResponse,
  type RegistrationResponseJSON,type AuthenticationResponseJSON} from "@simplewebauthn/server";
-import {communityStudies,type Action,type Identity,type Receipt,type Role,type ReviewItem,type Submission} from "./community";
-import {ensure,Failure,evidenceFor,hash,object,parseSubmission,plain,revision,uuid} from "./community-validation";
-import {verifyContribution} from "./community-verifier";
+import {communityStudies,researchLabels,type Action,type Identity,type Receipt,type Role,type ReviewItem} from "./community";
+import {ensure,Failure,evidenceFor,hash,object,parseResearch,parseSubmission,plain,revision,uuid} from "./community-validation";
+import {cronAllowed,dailyResearch,limit,screen} from "./community-research";
 
 const origin=process.env.COMMUNITY_ORIGIN;
 const pepper=process.env.COMMUNITY_PEPPER;
@@ -46,12 +46,6 @@ const receiptColumns="id, doc->>'study' as study, status, created, CASE WHEN sta
 async function identity(db:Pool,person:Person|null):Promise<Identity>{
  const receipts=person?.role==="contributor"?(await db.query<Receipt>("SELECT "+receiptColumns+" FROM community.submissions WHERE author_id=$1 ORDER BY created DESC LIMIT 100",[person.id])).rows:[];
  return {signedIn:!!person,enabled:true,role:person?.role??null,receipts};
-}
-async function limit(db:Pool,key:string,max:number,period=3600){
- const window=Math.floor(Date.now()/1000/period);
- const bucket=createHmac("sha256",pepper!).update([key,window,period].join("|")).digest("hex");
- const {rowCount}=await db.query("INSERT INTO community.limits(bucket,expires) VALUES ($1,to_timestamp($2)) ON CONFLICT(bucket) DO UPDATE SET count=community.limits.count+1 WHERE community.limits.count<$3 RETURNING count",[bucket,(window+1)*period,max]);
- ensure(rowCount,429,"This limit has been reached. Save your draft and try again later.");
 }
 async function begin(db:Pool,data:Record<string,unknown>,ip:string){
  await limit(db,"passkey-"+ip,local?150:30);
@@ -103,15 +97,6 @@ async function finish(db:Pool,data:Record<string,unknown>,req:NextRequest){
  cookie(res,challengeCookie,"",0);cookie(res,sessionCookie,value,8*3600);return res;
 }
 
-async function screen(db:Pool,id:string,lease:string,s:Submission,evidence:string){
- let result=null;
- try{
-   await limit(db,"gateway",35,86400);
-   if(s.kind==="story")await limit(db,"gateway",35,86400);
-   result=await verifyContribution(s);
- }catch{/* Keep the revision private. Staff can retry. */}
- await db.query("SELECT community.screen($1,$2,$3,$4)",[id,lease,result,revision(evidence,result)]);
-}
 async function submit(db:Pool,actor:Person,ip:string,input:unknown){
  const s=parseSubmission(input);
  const {doc,file,mime,evidence}=evidenceFor(s);
@@ -143,14 +128,17 @@ function actions(r:ReviewItem,actor:Person,expired:boolean):Action[]{
  return allowed;
 }
 async function queue(db:Pool,actor:Person,data:Record<string,unknown>){
- const {status,page}=data;
+ const {status,page,source="all"}=data;
+ ensure(typeof source==="string"&&(["all","community","research"].includes(source)||Object.hasOwn(researchLabels,source)));
  ensure(typeof status==="string"&&["pending","approved","published","closed","all"].includes(status)&&typeof page==="number"&&Number.isInteger(page)&&page>=1&&page<=100000);
  const {rows}=await db.query(`SELECT s.id,s.doc,s.status,s.created,s.reason,s.digest,s.mime,octet_length(s.attachment) bytes,s.finding,s.ai_state,
   s.ai_state='waiting' AND s.changed<now()-interval '2 minutes' AS expired,
   COALESCE((SELECT jsonb_agg(jsonb_build_object('role',d.role,'action',d.action,'reason',d.reason,'created',d.created) ORDER BY d.entry)
    FROM community.decisions d WHERE d.item=s.id),'[]') history
   FROM community.submissions s WHERE s.author_id<>$1 AND ($2='all' OR s.status=$2 OR ($2='closed' AND s.status IN ('withdrawn','rejected','revise')))
-  ORDER BY s.created DESC,s.id LIMIT 12 OFFSET $3`,[actor.id,status,12*(page-1)]);
+    AND ($4='all' OR ($4='community' AND s.method<>'research-1') OR ($4='research' AND s.method='research-1')
+      OR s.doc->'research'->>'category'=$4)
+  ORDER BY s.created DESC,s.id LIMIT 12 OFFSET $3`,[actor.id,status,12*(page-1),source]);
  return json(rows.map(row=>{
    const result:ReviewItem={...row.doc,id:row.id,status:row.status,created:row.created,reason:row.reason,digest:row.digest,
      ai:row.finding,aiState:row.expired?"failed":row.ai_state,history:row.history,actions:[],attachment:row.mime?{type:row.mime,size:row.bytes}:null};
@@ -164,8 +152,9 @@ async function decide(db:Pool,actor:Person,data:Record<string,unknown>){
  ensure(confirmed===true&&typeof action==="string"&&["reject","revise","publish","withdraw","retry"].includes(action)&&typeof digest==="string"&&/^[a-f0-9]{64}$/.test(digest));
  const {rows:[r]}=await db.query("SELECT author_id,doc,request_id,attachment,mime,method,evidence,digest,finding FROM community.submissions WHERE id=$1 AND author_id<>$2",[id,actor.id]);
  ensure(r,403,"No access to this submission.");
- const s=parseSubmission({...r.doc,consent:true,requestId:r.request_id,attachment:r.mime?{type:r.mime,data:r.attachment.toString("base64")}:null});
- const {evidence}=evidenceFor(s,r.method);
+ const {research,...doc}=r.doc;
+ const s=parseSubmission({...doc,consent:true,requestId:r.request_id,attachment:r.mime?{type:r.mime,data:r.attachment.toString("base64")}:null});
+ const {evidence}=evidenceFor(s,r.method,research?parseResearch(research):undefined);
  ensure(evidence===r.evidence&&r.digest===digest&&revision(evidence,r.finding)===digest,409,"The revision changed. Reload before continuing.");
  if(action==="publish"){
    ensure(data.finalReview===true&&data.rightsChecked===true&&data.independent===true&&
@@ -214,6 +203,12 @@ export async function communityRequest(req:NextRequest,action:string){
    ensure(db&&origin,503,"Community submissions are unavailable. Keep a local draft.");
    // Production credentials are never accepted at preview aliases.
    ensure(req.headers.get("host")===new URL(origin).host,403,"Use the permanent site address to sign in.");
+   if(action==="research-cron"){
+     ensure(req.method==="GET",405,"Use GET.");
+     ensure(cronAllowed(req.headers.get("authorization")),401,"Scheduler authentication required.");
+     const state=await dailyResearch(db);
+     return json({state},state==="unscreened"?503:200);
+   }
    if(action==="file"&&req.method==="GET"){
      const actor=await getPerson(db,req);
      ensure(actor&&actor.role==="publisher",403,"Publisher access required.");
@@ -239,6 +234,11 @@ export async function communityRequest(req:NextRequest,action:string){
      return await submit(db,actor,ip,await read(req,3000000));
    }
    ensure(actor.role==="publisher",403,"Publisher access required.");
+   if(action==="overview"){
+     const {rows}=await db.query(`SELECT COALESCE(doc->'research'->>'category','community') AS category,
+       count(*)::int AS total FROM community.submissions WHERE author_id<>$1 AND status='pending' GROUP BY 1`,[actor.id]);
+     return json(rows);
+   }
    if(action==="queue")return await queue(db,actor,await read(req,1024));
    if(action==="decide")return await decide(db,actor,await read(req,8192));
    throw new Failure(404,"Unknown community action.");

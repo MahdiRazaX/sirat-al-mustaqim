@@ -61,7 +61,7 @@ for(const [path,marker] of [
 }
 for(const study of ["mubahilah","reading-trusts"]){
  const notes=await get("/api/community/published/?study="+study);
- const allowed=new Set(["id","study","withdrawn","reason","published","kind","claim","objection","title","author","edition","locator","url"]);
+ const allowed=new Set(["id","study","withdrawn","reason","research","published","kind","claim","objection","title","author","edition","locator","url"]);
  assert.ok(Array.isArray(notes)&&notes.every(n=>n.study===study&&Object.keys(n).every(k=>allowed.has(k))&&(!n.withdrawn||!("claim" in n))));
 }
 async function anonymous(action){

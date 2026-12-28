@@ -53,6 +53,7 @@ try{
    }
    if(local)await writeFile(".env.community.invites.local",lines.join("\n")+"\n",{mode:0o600});
  }
+ if(!invite||invite==="migrate")await db.query(await readFile("scripts/community/research.sql","utf8"));
  if(!local&&(!invite||invite==="migrate"))await db.query("CREATE UNIQUE INDEX IF NOT EXISTS one_active_publisher ON community.members(role) WHERE role='publisher' AND NOT disabled");
  await db.query("COMMIT");
  console.log(local?"Local test database ready":"Production setup complete");

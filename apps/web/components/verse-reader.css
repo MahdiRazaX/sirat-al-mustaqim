@@ -1,0 +1,90 @@
+.vr-page{--rule:#c9bfa6;--dim:#605742;--light:#eee9d9;--accent:#795528;--paper-wash:#fbf8ef;color:#182f26;overflow-wrap:anywhere;font:400 clamp(18px,1.4vw,20px)/1.53 "Times New Roman",serif}
+.vr-page h1,.vr-page h2,.vr-page h3,.vr-page p{padding:0;margin:0;font-weight:400;letter-spacing:normal}
+.vr-page h2,.vr-page h3{color:var(--deep);text-wrap:pretty;line-height:1.16;margin:8px 0 15px}
+.vr-page h2{font-size:clamp(30px,3vw,40px);letter-spacing:-.035em}
+.vr-page h3{font-size:clamp(23px,2vw,28px);letter-spacing:-.024em}
+.vr-page a,.vr-page summary{color:var(--emerald);text-decoration-thickness:1px;text-underline-offset:.2em}
+.vr-page summary{padding:8px 0;cursor:pointer}
+.vr-page button{font:inherit;color:var(--emerald);background:none;border:0;cursor:pointer;min-height:44px;padding:0 7px}
+.vr-page button:disabled{opacity:.55;cursor:default}
+.vr-page button:enabled:hover,.vr-page button:enabled:focus-visible{background:#064d320d}
+.vr-page .vr-hero,.vr-page [id]{scroll-margin-top:100px}
+.vr-hero{isolation:isolate;position:relative;padding:clamp(16px,2.4vw,34px) max(5vw,18px) 32px;border-bottom:1px solid var(--rule);text-align:center}
+.vr-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse closest-side,#faf6ecf7,#faf6ec99 74%,transparent 158%)}
+.vr-hero .sirat-landscape{z-index:-2;opacity:.5;max-height:650px;inset:auto 0 0;mask-image:linear-gradient(transparent,#000 30%)}
+.vr-navigation,.vr-tools,.vr-links,.vr-find,.vr-tabs,.vr-tokens{display:flex;align-items:center;justify-content:center;flex-wrap:wrap}
+.vr-navigation{gap:10px;margin-bottom:10px}
+.vr-navigation h1{font-size:18px}
+.vr-navigation .quran-verse-reference{font-size:inherit;text-decoration:none;gap:.32em;color:var(--accent);letter-spacing:.025em}
+.vr-navigation button{min-width:44px;font-size:25px}
+.vr-reading{--mult:1}
+.vr-size-0{--mult:.84}.vr-size-2{--mult:1.18}.vr-size-3{--mult:1.38}
+.vr-reading .quran-source-arabic{font-family:Amiri,serif;line-height:1.95;letter-spacing:0;text-align:center;max-width:1030px;color:#103f2e;font-size:calc(var(--mult)*clamp(30px,3.4vw,48px));margin:0 auto}
+.vr-long .quran-source-arabic{font-size:calc(var(--mult)*clamp(28px,3vw,42px))}
+.vr-reading .quran-source-english{max-width:64ch;margin:18px auto 10px;font-size:calc(var(--mult)*clamp(20px,1.9vw,26px));line-height:1.42;text-wrap:pretty}
+.vr-credit,.vr-art,.vr-page small,.vr-page .vr-caption{color:var(--dim);font-size:16px;line-height:1.4}
+.vr-credit{margin:16px auto}.vr-credit a{color:inherit}
+.vr-tools{width:fit-content;max-width:100%;margin:0 auto;gap:0 9px;font-size:17px;background:#fffdf4c9;border:1px solid #8b795653;padding:1px 13px;box-shadow:0 4px 10px #624f3010;backdrop-filter:blur(10px)}
+.vr-tools button{min-width:36px}.vr-tools .bookmark-button{width:36px}
+.vr-tools label{display:flex;align-items:center;gap:7px;min-height:44px;cursor:pointer}
+.vr-tools input{accent-color:var(--emerald);width:16px;height:16px}
+.vr-hero .quran-copy-status{margin:8px auto 0;max-width:fit-content;background:var(--paper-wash);padding:2px 10px}
+.vr-art{position:absolute;right:18px;bottom:8px;font-style:italic;font-size:13px;color:#53492f}
+.vr-inner{max-width:1180px;padding:0 clamp(18px,4vw,54px) 56px;margin:auto}
+.vr-find{justify-content:space-between;gap:12px;margin:20px 0;font-size:17px}
+.vr-find .verse-jump{width:min(48%,480px);margin:0}
+.vr-find .verse-jump label{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.vr-find .search-box{display:flex;flex-direction:row;align-items:stretch;background:var(--paper-wash);border:1px solid #958369}
+.vr-find .search-box input{border:0;background:transparent;min-width:0;min-height:46px;padding:10px 14px;flex:1;width:100%}
+.vr-find .search-box button{background:var(--emerald);color:#fffdf7;min-height:46px;font-size:17px;white-space:nowrap;width:auto;padding:0 18px}
+.vr-find .search-box button:hover,.vr-find .search-box button:focus-visible{background:#073b28}
+.vr-find .quran-reference-error:empty{display:none}
+.vr-tabs{justify-content:flex-start;border-block:1px solid var(--rule);gap:0 clamp(10px,2.4vw,36px)}
+.vr-tabs button{padding:12px 2px 10px;min-height:48px;border-bottom:3px solid transparent}
+.vr-tabs button[aria-pressed=true]{border-color:var(--emerald);font-weight:bold}
+.vr-content{padding:30px 0 38px}
+.vr-content p{max-width:68ch;margin:8px 0 12px}
+.vr-content .vr-caption{color:var(--accent);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.vr-split{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.vr-split aside{padding-left:clamp(18px,3vw,42px);border-left:1px solid var(--rule)}
+.vr-split aside h3{margin:20px 0 9px}
+.vr-study{padding:18px 0;border-top:1px solid var(--rule)}
+.vr-content .vr-row{display:block;text-align:left;color:var(--emerald);padding:10px 0;width:100%;font-size:18px;border-bottom:1px solid var(--rule)}
+.vr-links,.vr-tokens{justify-content:flex-start;gap:0 20px;font-size:17px}
+.vr-links a{padding:8px 0}
+.vr-tokens{gap:6px;margin:22px 0}
+.vr-tokens button,.vr-word bdi{font:400 27px/1.9 Amiri,serif;letter-spacing:0;padding:0 10px}
+.vr-tokens button{border:1px solid var(--rule)}
+.vr-tokens button[aria-pressed=true]{background:var(--emerald);color:#fff}
+.vr-word{display:grid;grid-template-columns:1fr 3fr;gap:18px;background:var(--light);padding:22px;margin:15px 0}
+.vr-word bdi{font-size:33px;display:block;text-align:start;padding:0}
+.vr-catalogue{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 38px}
+.vr-catalogue article{border-top:1px solid var(--rule);padding:22px 0}
+.vr-page .quran-source-notice{margin-top:10px}
+.vr-page .quran-source-notice pre,.vr-page .quran-checksum{white-space:pre-wrap;overflow-wrap:anywhere;font-size:16px}
+.vr-page .quran-source-notice h2{font-size:24px}
+@media(max-width:767px){
+ .vr-tools{font-size:16px;gap:0 2px;padding:0 4px}
+ .vr-tools button{padding:0 5px;min-width:31px}
+ .vr-tools .bookmark-button{width:30px}
+ .vr-find{gap:2px 12px;margin:12px 0}
+ .vr-find>a{min-height:40px;display:flex;align-items:center}
+ .vr-find .verse-jump{order:2;width:100%;max-width:none}
+ .vr-find .search-box button{padding:0 12px}
+ .vr-tabs{column-gap:17px;font-size:17px}
+ .vr-tabs button{padding:8px 1px 6px;min-height:43px}
+ .vr-split,.vr-catalogue,.vr-word{grid-template-columns:minmax(0,1fr)}
+ .vr-split aside{border:0;border-top:1px solid var(--rule);padding:20px 0}
+ .vr-content{padding:21px 0}
+ .vr-word{gap:4px;padding:14px}
+ .vr-navigation{margin-bottom:8px}
+ .vr-art{font-size:12px}
+}
+@media print{.vr-art,.vr-tools,.vr-find,.vr-tabs,.vr-page button{display:none}}
+.vr-quick{position:absolute;right:4vw;top:clamp(16px,2.4vw,34px);line-height:44px;font-size:16px}
+@media(max-width:500px){
+ .vr-page .vr-navigation{gap:3px;justify-content:flex-start}
+ .vr-hero .vr-tools{gap:0;font-size:15px}
+ .vr-hero .vr-tools button{padding-inline:4px}
+}
+@media(max-width:359px){.vr-hero .vr-tools label{flex-basis:100%;justify-content:center}.vr-navigation .quran-verse-reference{max-width:42vw;font-size:16px}}

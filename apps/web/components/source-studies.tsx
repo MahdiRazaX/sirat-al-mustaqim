@@ -110,6 +110,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   </nav>;
   const body=<>
     {!mizan && <nav className="study-links" aria-label="Turath collections">
+      <Link href="/timeline/household/">The Prophet’s household</Link>
       <Link href="/turath/books/">Books</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link>
       <Link href="/turath/stories/">Living history</Link>
       <Link href="/turath/library/">Browse hadith by book</Link>

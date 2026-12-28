@@ -3,12 +3,15 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { api, signIn } from "../../lib/community-client";
-import type { Action, Identity, ReviewItem, communityStudies } from "../../lib/community";
+import { researchLabels, type Action, type Identity, type ReviewItem, type communityStudies } from "../../lib/community";
 import { ReviewRecord } from "./review-record";
 
 type StudyList = { studies: typeof communityStudies };
 const filters = { pending:"Awaiting your decision", published:"Published", closed:"Closed", all:"All" };
 type Filter = keyof typeof filters;
+type Source = "all"|"research"|"community"|keyof typeof researchLabels;
+type Summary = {category:string;total:number}[];
+const lanes={all:"All entries",community:"Community",research:"AI research"};
 const completed: Record<Action, string> = {
   approve:"Approval recorded. A publisher must release the note after all required reviews.",
   reject:"Contribution rejected. The contributor can read your reason.",
@@ -57,7 +60,7 @@ function StaffEntry({ onSignIn }: { onSignIn: (user: Identity) => void }) {
     </section>
     <aside>
       <p className="eyebrow">The review process</p>
-      <p>AI checks every submission as an editor and runs a second historical check on stories. The publisher reviews both the evidence and the exact text before anything appears publicly.</p>
+      <p>The private queue collects community submissions and AI research proposals. Every entry receives an editorial check. Stories also receive a historical check. The publisher reviews both the evidence and the exact text before anything appears publicly.</p>
       <p>Contributing a source? <Link href="/contribute/">Open the contribution desk</Link>.</p>
     </aside>
   </div>;
@@ -119,7 +122,13 @@ export function ReviewDesk({ studies }: StudyList) {
 type QueueProps = StudyList & { publisher: boolean; saving: boolean; setSaving: (saving: boolean)=>void };
 
 function Queue({ studies, publisher, saving, setSaving }: QueueProps) {
-  const [query, setQuery] = useState<{status: Filter; page: number}>({status:"pending", page:1});
+  const [query, setQuery] = useState<{status: Filter; page: number;source:Source}>({status:"pending", page:1,source:"all"});
+  const [overview,setOverview]=useState<Summary>([]);
+  const activeLane=query.source==="all"||query.source==="community"?query.source:"research";
+  function pending(source:string){
+    return overview.filter(row=>source==="all"||(source==="research"?row.category!=="community":row.category===source))
+      .reduce((count,row)=>count+row.total,0);
+  }
   const [rows, setRows] = useState<ReviewItem[] | null>(null);
   const [selected, setSelected] = useState("");
   const [error, setError] = useState("");
@@ -139,18 +148,18 @@ function Queue({ studies, publisher, saving, setSaving }: QueueProps) {
 
   useEffect(()=>{
     let active = true;
-    api<ReviewItem[]>("queue",query)
-      .then(rows=>{ if (active) setRows(rows); })
+    Promise.all([api<ReviewItem[]>("queue",query),api<Summary>("overview")])
+      .then(([rows,counts])=>{ if (active) {setRows(rows);setOverview(counts);} })
       .catch(error=>{ if (active) setError(failure(error)); });
     return ()=>{ active = false; };
   }, [query]);
 
-  function refresh(status:Filter, page:number, message="") {
+  function refresh(status:Filter, page:number, message="",source:Source=query.source) {
     setRows(null);
     setError("");
     setNotice(message);
-    if (message || status!==query.status || page!==query.page) setSelected("");
-    setQuery({status, page});
+    if (message || status!==query.status || page!==query.page || source!==query.source) setSelected("");
+    setQuery({status, page,source});
     heading.current?.focus({preventScroll:true});
     heading.current?.scrollIntoView({block:"start"});
   }
@@ -160,6 +169,22 @@ function Queue({ studies, publisher, saving, setSaving }: QueueProps) {
       <h2 id="queue-heading" ref={heading} tabIndex={-1}>Review queue</h2>
       <button className="rv-link" disabled={saving || (!error && !rows)} onClick={()=>refresh(query.status,query.page)}>Refresh queue</button>
     </div>
+    <div className="rv-lanes" role="group" aria-label="Filter by origin">
+      {(Object.keys(lanes) as (keyof typeof lanes)[]).map(lane=><button key={lane}
+        type="button" aria-pressed={activeLane===lane} disabled={saving}
+        onClick={()=>refresh(query.status,1,"",lane)}>
+        {lanes[lane]} <small>{rows?pending(lane)+" pending":"…"}</small>
+      </button>)}
+    </div>
+    {activeLane==="research"&&<div className="rv-research">
+      <label>Research type
+        <select value={query.source} disabled={saving} onChange={e=>refresh(query.status,1,"",e.target.value as Source)}>
+          <option value="research">All research</option>
+          {Object.entries(researchLabels).map(([k,label])=><option key={k} value={k}>{label} · {pending(k)} pending</option>)}
+        </select>
+      </label>
+      <p>Check each proposal against its cited edition. Approval adds a labelled research note to the linked study. Changes to Mizan findings need a separate revision.</p>
+    </div>}
     <div className="rv-filters" role="group" aria-label="Filter contributions by status">
       {(Object.keys(filters) as Filter[]).map(status=><button key={status}
         type="button" aria-pressed={query.status===status} disabled={saving}
@@ -167,17 +192,17 @@ function Queue({ studies, publisher, saving, setSaving }: QueueProps) {
     </div>
     {notice && <p role="status" className="rv-notice">{notice}</p>}
     {error && <p role="alert">{error}</p>}
-    {!error && !rows && <p role="status">Loading contributions…</p>}
+    {!error && !rows && <p role="status">Loading the review queue…</p>}
     {rows && <>
       <div className="rv-row rv-pages">
-        <span role="status">Page {query.page} · {rows.length} {rows.length===1 ? "contribution" : "contributions"}</span>
+        <span role="status">Page {query.page} · {rows.length} {rows.length===1 ? "entry" : "entries"}</span>
         <div>
           <button type="button" className="rv-link" disabled={saving || query.page===1} onClick={()=>refresh(query.status,query.page-1)}>Previous</button>
           <button type="button" className="rv-link" disabled={saving || rows.length<12} onClick={()=>refresh(query.status,query.page+1)}>Next</button>
         </div>
       </div>
       {!current ? <div className="rv-notice">
-        <h3>{query.page===1 ? "No contributions in this view" : "No more contributions"}</h3>
+        <h3>{query.page===1 ? "No entries in this view" : "No more entries"}</h3>
         <p>{query.page===1 ? "Check another status or refresh the queue later." : "Use Previous to return to the last page."}</p>
       </div> :
       <div className="rv-layout">
@@ -187,19 +212,21 @@ function Queue({ studies, publisher, saving, setSaving }: QueueProps) {
               disabled={saving} onClick={()=>choose(item.id)}>
               <span>{index+1} · {studies.find(s=>s.id===item.study)?.name ?? item.study}</span>
               <bdi dir="auto">{item.title}</bdi>
-              <small>{item.kind==="source" ? "Source" : "History"} · {item.status==="pending"&&item.aiState==="complete"?"Ready for review":item.status.replaceAll("_"," ")}{item.aiState==="failed" ? " · AI failed" : ""}</small>
+              <small>{item.research?"AI · "+researchLabels[item.research.category]:item.kind==="source" ? "Community source" : "Community history"} · {item.status==="pending"&&item.aiState==="complete"?"Ready for review":item.status.replaceAll("_"," ")}{item.aiState==="failed" ? " · AI failed" : ""}</small>
             </button>)}
           </nav>
-          <label className="rv-compact">Choose a contribution
+          <label className="rv-compact">Choose an entry
             <select value={current.id} disabled={saving} onChange={event=>choose(event.target.value)}>
-              {rows.map((item,index)=><option key={item.id} value={item.id}>{index+1} · {studies.find(s=>s.id===item.study)?.name ?? item.study} · {item.title}</option>)}
+              {rows.map((item,index)=><option key={item.id} value={item.id}>{index+1} · {studies.find(s=>s.id===item.study)?.name ?? item.study} · {item.research?"AI · ":""}{item.title}</option>)}
             </select>
           </label>
         </div>
         <div tabIndex={-1} ref={preview}>
           <ReviewRecord key={current.id+current.digest} item={current} study={studies.find(s=>s.id===current.study)}
             publisher={publisher} saving={saving} setSaving={setSaving}
-            onComplete={action=>refresh(query.status,query.page,completed[action])}/>
+            onComplete={action=>refresh(query.status,query.page,current.research&&action!=="retry"?
+              ({reject:"Proposal rejected.",revise:"Revision requested. The proposal remains private.",publish:"Research note published.",withdraw:"Research note withdrawn.",approve:"Decision recorded."})[action]
+              :completed[action])}/>
         </div>
       </div>}
     </>}

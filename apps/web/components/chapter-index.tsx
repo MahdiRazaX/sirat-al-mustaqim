@@ -22,6 +22,8 @@ export function ChapterIndex() {
     </header>
     <nav className="study-links" aria-label="Start reading">
       <Link className="start-link" href="/quran/1/">Start with Al-Fātiḥah →</Link>
+      <Link href="/quran/3/61/">Mubāhalah · 3:61</Link>
+      <Link href="/quran/24/35/">Light · 24:35</Link>
       <Link href="/search/">Search the translation</Link>
     </nav>
     <form className="surah-filter" onSubmit={event => {

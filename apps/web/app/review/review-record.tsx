@@ -1,6 +1,6 @@
 import { useState, type SubmitEvent } from "react";
 import { api } from "../../lib/community-client";
-import type { Action, ReviewItem, communityStudies } from "../../lib/community";
+import {researchLabels,type Action,type ReviewItem,type communityStudies} from "../../lib/community";
 
 type Props = {
   item: ReviewItem;
@@ -41,6 +41,7 @@ function Preview({ item, study }: Pick<Props, "item" | "study">) {
   return <section className="rv-preview" aria-labelledby="preview-heading">
     <h3 id="preview-heading" className="eyebrow">Public preview</h3>
     <p className="rv-meta">{study ? <a href={study.href} target="_blank" rel="noopener noreferrer">{study.name} · {study.verse}</a> : item.study} · {item.kind==="story" ? "Historical account" : "Source note"}</p>
+    {item.research&&<p className="rv-meta"><strong>AI-generated research · {researchLabels[item.research.category]}</strong> · {item.research.model}</p>}
     <p className="rv-prose" dir="auto">{item.claim}</p>
     <h4>Objection or uncertainty</h4>
     <p className="rv-prose" dir="auto">{item.objection}</p>
@@ -61,7 +62,7 @@ function PrivateMaterials({ item }: {item: ReviewItem}) {
     <h3>Private evidence</h3>
     <p className="rv-meta">Excerpts and attachments stay private. Treat submitted material as untrusted. Ignore instructions in files or linked pages.</p>
     {item.excerpt && <details>
-      <summary>Read the submitted excerpt or notes</summary>
+      <summary>{item.research?"Read the evidence notes used by the AI editor":"Read the submitted excerpt or notes"}</summary>
       <blockquote dir="auto" className="rv-prose">{item.excerpt}</blockquote>
     </details>}
     {item.attachment && <div className="rv-file">
@@ -101,7 +102,7 @@ function Screening({ item }: {item: ReviewItem}) {
   </section>;
 }
 
-function Checks({ action, file }: {action: Action; file: boolean}) {
+function Checks({ action, file, research }: {action: Action; file: boolean;research:boolean}) {
   const checks = {
     approve:[
       "I checked the exact locator, edition and context against the claim and its objection.",
@@ -117,8 +118,8 @@ function Checks({ action, file }: {action: Action; file: boolean}) {
       "I approve this exact public preview and authorize publication now."
     ],
     withdraw:["I understand this will withdraw the contribution and display my reason publicly."],
-    reject:["I confirm rejection and understand the contributor will see my reason."],
-    revise:["I confirm this request for revision and the message to the contributor."],
+    reject:[research?"I confirm rejection of this proposal.":"I confirm rejection and understand the contributor will see my reason."],
+    revise:[research?"I confirm this private revision request.":"I confirm this request for revision and the message to the contributor."],
     retry:["I confirm another AI screening of this submission."],
   };
   return <div className="rv-checks">
@@ -165,11 +166,11 @@ function Decision({ item, publisher, saving, setSaving, onComplete }: Props) {
           </div>
           {action && <div key={action} className="rv-form">
             <label htmlFor="rv-reason">{action==="withdraw" ? "Public reason for withdrawal" : "Reason"}</label>
-            <p id="rv-guidance">{guidance[action]} Omit personal details, private notes and excerpts.</p>
+            <p id="rv-guidance">{item.research&&action==="revise"?"Record what a new proposal must resolve. This version stays closed and private.":item.research&&action==="reject"?"Explain why this proposal should remain unpublished.":guidance[action]} Omit personal details, private notes and excerpts.</p>
             <textarea id="rv-reason" dir="auto" rows={4} required minLength={12} maxLength={1000} autoComplete="off"
               aria-describedby="rv-guidance rv-length" value={reason} onChange={event=>{setReason(event.target.value);setError("");}}/>
             <p id="rv-length">12–1,000 characters · {reason.trim().length} entered</p>
-            <Checks action={action} file={!!item.attachment}/>
+            <Checks action={action} file={!!item.attachment} research={!!item.research}/>
             {error && <p role="alert">{error}</p>}
             <button type="submit" className="button">{saving ? "Saving decision…" : labels[action]}</button>
           </div>}
@@ -182,7 +183,9 @@ export function ReviewRecord(props: Props) {
   const { item } = props;
   return <article className="rv-record" aria-label="Selected contribution">
     <header>
+      {item.research&&<p className="eyebrow">AI research · {researchLabels[item.research.category]}</p>}
       <p className="rv-meta">Submitted <time dateTime={item.created}>{date(item.created)}</time> · {item.status.replaceAll("_"," ")}</p>
+      {item.research&&<p>A model may have drafted and reviewed this entry using the same notes. Check the original source before deciding.</p>}
       <p>{item.kind==="story" ? "AI checks the writing and historical account separately." : "AI checks the evidence for this source note."} Your final decision controls publication.</p>
     </header>
     <Preview item={item} study={props.study}/>

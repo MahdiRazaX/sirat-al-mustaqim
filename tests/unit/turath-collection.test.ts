@@ -9,9 +9,9 @@ import {
 
 test("book and devotional guides retain precise sources, study links and valid thematic Quran references",()=>{
   const sources=researchGuides.filter(g=>!devotionalReports.includes(g));
-  assert.equal(sources.length,46);
-  assert.equal(sources.filter(g=>g.category==="Dua").length,16);
-  assert.equal(sources.filter(g=>g.category==="Ziyarat").length,8);
+  assert.equal(sources.length,346);
+  assert.equal(sources.filter(g=>g.category==="Dua").length,96);
+  assert.equal(sources.filter(g=>g.category==="Ziyarat").length,50);
   assert.equal(new Set(researchGuides.map(g=>g.url)).size,researchGuides.length);
   assert.equal(new Set(researchGuides.map(g=>g.id)).size,researchGuides.length);
   const studies=new Set(communityStudies.map(s=>s.id));
@@ -19,7 +19,7 @@ test("book and devotional guides retain precise sources, study links and valid t
     const section=g.category==="Dua"?"duas":g.category==="Ziyarat"?"ziyarat":"books";
     assert.match(g.id,/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
     assert.equal(cardURL(g),"/turath/"+section+"/#"+g.id);
-    if(sources.includes(g))assert.match(g.url,/^https:\/\/al-islam\.org\/[^/]+\/[^/]+/);
+    if(sources.includes(g))assert.match(g.url,/^https:\/\/(?:al-islam\.org|thaqalayn\.com|(?:www\.)?duas\.org)\/.+/);
     for(const field of [g.title,g.author,g.edition,g.locator,g.description])assert.ok(field.trim(),g.id);
     assert.ok(g.related.length&&g.verses.length,g.id);
     for(const id of g.related)assert.ok(studies.has(id),g.id+" → "+id);

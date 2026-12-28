@@ -1,3 +1,4 @@
+import {household} from "../../../lib/household";
 import {notFound} from "next/navigation";
 import Link from "next/link";
 import {people,events} from "../../../lib/history";
@@ -20,6 +21,7 @@ export default async function Profile(props:Props){
  return <article className="page-container library-page">
    <Link href="/timeline/">← History and people</Link>
    <h1>{p.name}</h1><p>{p.bio}</p>
+   {household.filter(h=>h.id===p.id).map(h=><Link className="history-entry" key={h.id} href={h.href}>Read the household biography and its sources →</Link>)}
    {p.id==="husayn"&&<Link href="/turath/readings/#husayn">The Prophet’s words about al-Ḥusayn in two collections →</Link>}
    <HistoricalLinks items={biographyCitations(p.id,p.years)}/>
    <div className="study-links">

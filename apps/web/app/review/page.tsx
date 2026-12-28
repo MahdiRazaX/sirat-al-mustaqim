@@ -5,7 +5,7 @@ import "./review.css";
 
 export const metadata: Metadata = {
   title: "Review contributions",
-  description: "Private review of source notes and historical accounts.",
+  description: "Publisher review of AI research proposals, source notes and historical accounts.",
   robots: { index: false, follow: false, nocache: true },
   referrer: "no-referrer",
 };
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function ReviewPage() {
   return <div className="review-desk">
     <header>
-      <p className="eyebrow">Mizan · Staff access</p>
+      <p className="eyebrow">Mizan · Publisher access</p>
       <h1>Review contributions</h1>
     </header>
     <noscript>Enable JavaScript to sign in with a passkey and open the private queue.</noscript>
