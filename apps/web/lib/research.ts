@@ -110,7 +110,7 @@ export function discover(q:string,rows:Entry[],index:TextIndex|null):Section[]{
   const exact=verseReference(input);
   const locator=/^\d+\/\d+\/\d+\/\d+\/?$/.test(input);
   const numeric=/^\d+[a-z]?$/i.test(input);
-  if(!exact&&!locator&&/^\d+\s*[:：/]\s*\d+$/.test(input))return [];
+  if(!exact&&!locator&&/^\d+\s*[:：/]/.test(input))return [];
   const hit=exact?index?.byRef.get(exact.surah+":"+exact.ayah):null;
   if(exact&&!hit)return [];
   const byId=new Set(rows.map(r=>r.id));

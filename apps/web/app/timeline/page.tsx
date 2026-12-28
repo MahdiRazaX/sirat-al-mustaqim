@@ -22,8 +22,7 @@ export default function Timeline(){
   {events.map(([year,title,text,ids,study,anchor,account])=><article key={anchor} className="library-report" id={anchor} tabIndex={-1}>
     <p className="eyebrow">{year} CE</p>
     <h2>{title}</h2><p>{text}</p>
-    {account && <Link className="history-entry" href="/research/?view=explore">Follow one person through the timeline →</Link>
-  <Link className="history-entry" href={"/turath/history/#"+account}>Compare the accounts →</Link>}
+    {account && <Link className="history-entry" href={"/turath/history/#"+account}>Compare the accounts →</Link>}
     <HistoricalLinks items={eventCitations(anchor,year)}/>
     <nav className="study-links" aria-label={title+" · related pages"}>
       {ids.map(id=><Link key={id} href={"/people/"+id+"/"}>{people.find(p=>p.id===id)?.short}</Link>)}
