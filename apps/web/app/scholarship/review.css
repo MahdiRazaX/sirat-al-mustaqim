@@ -1,0 +1,44 @@
+.sr-desk{--rule:#c9bda4;--ink:#133d2f;--accent:#704a24;margin-inline:auto;width:min(100%,1160px);padding:clamp(22px,4vw,48px) clamp(16px,4vw,48px) 72px;font:400 clamp(18px,1.4vw,20px)/1.52 var(--latin);color:var(--ink);overflow-wrap:anywhere}
+.sr-desk :is(h1,h2,h3){font-weight:400;letter-spacing:-.025em;line-height:1.12;margin:0 0 12px;color:var(--deep);text-wrap:pretty}
+.sr-desk h1{font-size:clamp(33px,4.1vw,54px);max-width:33ch}
+.sr-desk h2{font-size:clamp(27px,2.4vw,34px)}
+.sr-desk h3{font-size:23px}
+.sr-desk p{max-width:68ch;margin:0 0 14px}
+.sr-desk :is(a,summary){color:var(--emerald);cursor:pointer;min-height:44px;padding-block:8px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.sr-desk a{display:inline-flex;align-items:center}
+.sr-desk a:hover{color:var(--accent)}
+.sr-desk :focus-visible{outline:3px solid #9a5315;outline-offset:3px}
+.sr-desk .sr-label,.sr-desk small,.sr-desk label{color:var(--accent);font-size:16px;line-height:1.4}
+.sr-desk .sr-label{letter-spacing:.05em}
+.sr-desk header{padding-block:12px 20px}
+.sr-desk form,.sr-pair,.sr-finding{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sr-desk form{align-items:end;grid-template-columns:1.25fr 1fr .8fr auto;padding-block:22px;border-block:1px solid var(--rule)}
+.sr-desk :is(label,div,section){min-width:0}
+.sr-desk :is(input,select,button,.sr-primary){border:1px solid #827b67;padding:11px 14px;border-radius:0;color:var(--deep);min-height:48px;font:18px/1.25 var(--latin);width:100%;background:#fffdf7;margin-top:6px}
+.sr-desk :is(button,.sr-primary){background:var(--emerald);border-color:var(--emerald);color:#fffdf7;cursor:pointer;width:auto;text-decoration:none;justify-content:center}
+.sr-desk :is(button,.sr-primary):hover{background:var(--deep);color:white}
+.sr-desk :is(nav,.sr-line,.sr-actions){display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 18px}
+.sr-line{margin-block:12px}
+.sr-list{border-top:1px solid var(--rule)}
+.sr-list summary{font-size:25px;padding:14px 0;text-decoration:none}
+.sr-list a{border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:24px;padding:18px 12px;text-decoration:none;line-height:1.35}
+.sr-list a:hover,.sr-list a:focus-visible{background:#fffdf7}
+.sr-list span:first-child{font-size:22px}
+.sr-list small{display:block}
+.sr-brief nav{border-bottom:1px solid var(--rule);margin-bottom:24px}
+.sr-pair,.sr-finding,.sr-brief li,.sr-chain,.sr-brief footer{border-top:1px solid var(--rule);padding-block:26px}
+.sr-pair,.sr-finding{gap:clamp(22px,5vw,70px)}
+.sr-pair section{border-top:3px solid var(--emerald);padding-top:16px}
+.sr-pair{border:none}
+.sr-finding{background:#efe9d8;padding:clamp(16px,3vw,32px);margin-bottom:32px}
+.sr-brief ol{padding-left:1.5em}
+.sr-brief li{padding-block:18px}
+.sr-brief li div>*{display:block}
+.sr-brief li::marker{color:var(--accent)}
+.sr-brief #citations{scroll-margin-block-start:110px}
+.sr-brief code{font-size:14px;display:block;overflow-wrap:anywhere}
+.sr-ordinal{white-space:pre}
+@media(min-width:850px){.sr-brief li>div{width:72%;display:inline-block;vertical-align:middle;padding-right:16px}}
+@media(max-width:850px){.sr-desk form{grid-template-columns:repeat(2,minmax(0,1fr))}.sr-list a{padding-inline:0;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:12px}}
+@media(max-width:630px){.sr-desk form,.sr-list a,.sr-pair,.sr-finding{grid-template-columns:minmax(0,1fr)}.sr-list a{gap:6px}.sr-desk form{gap:10px;padding-block:14px}.sr-actions a,.sr-desk .sr-primary{width:100%;justify-content:center}.sr-pair{padding-top:8px}.sr-brief nav{font-size:16px;gap:0 12px;margin-bottom:12px}.sr-brief li>a{margin-top:6px}}
+@media print{.site-header,.site-footer,.sr-brief nav,.sr-actions,.sr-brief li>a{display:none!important}.sr-desk{width:auto;padding:0;font-size:12pt;color:black}.sr-brief h1{font-size:22pt}.sr-brief li,.sr-pair section{break-inside:avoid}.sr-brief li a::after{content:" " attr(href);font-size:9pt}.sr-finding{padding:12px 0}}

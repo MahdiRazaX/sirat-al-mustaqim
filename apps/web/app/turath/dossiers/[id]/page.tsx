@@ -77,6 +77,7 @@ export default async function EvidenceFile({params}:Props){
       <p className="rr-tag">Mīzān · Cumulative AI review · {note?.status??"Withheld"}</p>
       {note?<><h2>{d.question}</h2>
         <p>{note.reason}</p>
+        <Link prefetch={false} href={"/scholarship/"+id+"/"}>Review this study or suggest a correction →</Link>
         <details><summary>Compare with the earlier finding</summary>
           <p>{d.open?"Open question":d.winner}</p><p>{d.reassessment.reason}</p>
           <a href="#finding">See both arguments and filters ↓</a>

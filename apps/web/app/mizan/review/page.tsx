@@ -41,7 +41,7 @@ export default async function ReviewIndex({searchParams}:{searchParams:Promise<P
       <p>We compare what a verse says, what a commentator infers and what a report attributes to a speaker. Shared narrators and parallel editions add no extra votes. Questions overlap, so adding them up would misrepresent the case for either school.</p>
       <p>Original AI analysis · OpenAI Codex · 27 December 2026. These cumulative readings leave the earlier scales and their evidence filters intact. Full chain grading and print comparison are outstanding.</p>
     </details>
-    <nav aria-label="Questions about authority">{["context-2-30","imamate","ghadir-khumm","thaqalayn","succession"].map((id,i)=>
+    <nav aria-label="Questions about authority"><Link href="/scholarship/">Review a study →</Link>{["context-2-30","imamate","ghadir-khumm","thaqalayn","succession"].map((id,i)=>
       <Link key={id} prefetch={false} href={dossierPath(id)+"#review"}>{["Divine appointment","Abraham’s covenant","Ghadīr","The two trusts","Succession"][i]} →</Link>)}</nav>
     <form action={reviewPath} role="search" key={q+group+selected} style={{gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,14rem),1fr))"}}>
       <label>Verse or topic<input type="search" name="q" maxLength={100} dir="auto" defaultValue={q} placeholder="2:124, Ghadīr, Karbala…"/></label>

@@ -13,7 +13,7 @@ const baseURL="http://127.0.0.1:3000";
 const env=Object.fromEntries(["PATH","LD_LIBRARY_PATH","FONTCONFIG_PATH","HOME","TMPDIR"]
   .flatMap(key=>process.env[key]?[[key,process.env[key]]]:[]));
 export default {
-  testDir:"./e2e",testMatch:"research.spec.ts",workers:1,reporter:"list",retries:0,
+  testDir:"./e2e",testMatch:["research.spec.ts","scholarship.spec.ts"],workers:1,reporter:"list",retries:0,
   use:{baseURL,launchOptions:{executablePath,env,args:chromium.args.filter(s=>s!=="--single-process")}},
   webServer:{command:"npm run preview",cwd:process.cwd(),url:baseURL,timeout:60000}
 };

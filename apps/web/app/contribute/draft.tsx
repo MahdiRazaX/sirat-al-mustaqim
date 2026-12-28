@@ -39,7 +39,7 @@ function packet(fields:Fields,topic:Choice,kind:Kind){
 }
 
 type Citation=Pick<Fields,"title"|"author"|"edition"|"locator"|"url">;
-export function Draft({initial,options,citation}:{initial:string;options:Choice[];citation?:Citation}){
+export function Draft({initial,options,citation,reviewContext}:{reviewContext?:string;initial:string;options:Choice[];citation?:Citation}){
   const [fields,setFields]=useState({...initialValues,...citation,study:initial});
   const [kind,setKind]=useState<Kind>("source");
   const [identity,setIdentity]=useState<Identity|null>(null);
@@ -59,6 +59,8 @@ export function Draft({initial,options,citation}:{initial:string;options:Choice[
   const [confirm,setConfirm]=useState(false);
   const requestNumber=useRef(0);
   const topic=options.find(t=>t.id===fields.study);
+  const suffix=reviewContext&&kind==="source"&&fields.study===initial?"\n\n"+reviewContext:"";
+  const prepared={...fields,claim:fields.claim+suffix};
   const canSubmit=identity?.enabled&&identity.signedIn&&identity.role==="contributor";
   const attachmentIssue=attachment?attachmentError(attachment):"";
 
@@ -117,6 +119,7 @@ export function Draft({initial,options,citation}:{initial:string;options:Choice[
     }finally{if(id===requestNumber.current)setReading(false);}
   }
   function validate(){
+    if(prepared.claim.length>5000)return "Shorten the claim to leave room for the revision reference.";
     if(Object.entries(fields).some(([k,v])=>k!=="excerpt"&&!v.trim()))return "Complete all required fields.";
     if(!validURL(fields.url))return "Use an HTTPS source link without account credentials.";
     if(!Object.values(fields).every(isText)||encoder.encode(fields.excerpt).length>cap)return "Use plain text and keep the source excerpt within 80 KB.";
@@ -127,7 +130,7 @@ export function Draft({initial,options,citation}:{initial:string;options:Choice[
     if(!topic||reading||sending)return;
     const issue=validate();
     if(issue){setStatus(issue);return;}
-    const url=URL.createObjectURL(new Blob([packet(fields,topic,kind)],{type:"text/plain;charset=utf-8"}));
+    const url=URL.createObjectURL(new Blob([packet(prepared,topic,kind)],{type:"text/plain;charset=utf-8"}));
     const anchor=document.createElement("a");
     anchor.href=url;anchor.download="sirat-"+topic.id+"-draft.txt";
     anchor.click();
@@ -145,7 +148,7 @@ export function Draft({initial,options,citation}:{initial:string;options:Choice[
     setSending(true);setSendError("");setStatus("");
     try{
       requestId.current??=crypto.randomUUID();
-      const data={...fields,kind,consent:true,attachment:await evidenceData(attachment),requestId:requestId.current} satisfies Submission;
+      const data={...prepared,kind,consent:true,attachment:await evidenceData(attachment),requestId:requestId.current} satisfies Submission;
       const receipt=await api<Receipt>("submit",data);
       setSent(receipt.id);setRights(false);setScreening(false);
       setIdentity(prev=>prev?{...prev,receipts:[receipt,...prev.receipts.filter(r=>r.id!==receipt.id)]}:prev);
@@ -177,8 +180,9 @@ export function Draft({initial,options,citation}:{initial:string;options:Choice[
           </label>)}
         </div>
         <label htmlFor="draft-claim">{kind==="source"?"What does the source support or challenge?":"Your account of the event"}</label>
-        <textarea {...field("claim")} rows={kind==="source"?4:7} maxLength={5000} placeholder={kind==="source"?
+        <textarea {...field("claim")} rows={kind==="source"?4:7} maxLength={5000-suffix.length} placeholder={kind==="source"?
           "State the claim and explain how the evidence bears on it.":"Who was there? What happened? Separate the source’s account from your interpretation."}/>
+        {suffix&&<p style={{overflowWrap:"anywhere"}}>Your download or submission will include this reference with your claim. <small>{reviewContext}</small></p>}
         <label htmlFor="draft-objection">Strongest objection or uncertainty</label>
         <textarea {...field("objection")} rows={3} maxLength={2000} placeholder="What other reading or missing evidence matters?"/>
       </fieldset>

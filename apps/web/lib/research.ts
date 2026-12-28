@@ -55,9 +55,10 @@ export function selection(p:Query){
   const id=typeof p.study==="string"?p.study:"mubahilah";
   return {path,step,q,view,mode,id};
 }
-export async function collection(){
+export async function collection(only?:string){
   if(!released)return [];
-  const rows=publishedStudies(await publicResearch());
+  const data=await publicResearch();
+  const rows=publishedStudies(only===undefined?data:{studies:data.studies.filter(s=>s.id===only),editions:data.editions.filter(e=>e.id===only)});
   const current=new Map(rows.map(s=>[s.id,s]));
   return series.flatMap(entry=>{
     const study=current.get(entry.id);

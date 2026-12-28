@@ -84,6 +84,7 @@ export function Comparison({rows,id,mode}:{rows:Entry[];id:string;mode:EvidenceM
           <div className="rp-inset">
             {mode==="all"?<>
               <p className="rp-overline">Cumulative AI review · {note.status}</p><p>{note.reason}</p>
+              <Link prefetch={false} href={"/scholarship/"+id+"/"}>Check citations or suggest a correction →</Link>
               <small>Upheld retains the original conclusion. Narrowed limits it. Open leaves the question unresolved.</small>
             </>:subset?<>
               <p className="rp-overline">Filtered view · {label}</p>
