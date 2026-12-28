@@ -1,12 +1,12 @@
 import {publishedStudies} from "./archive-records";
 import {collectionDossier,series,searchDossiers} from "./dossier-collection";
 import {cumulative} from "./cumulative";
-import {comparisonFor} from "./witnesses";
+import {comparisonFor,type Passage} from "./witnesses";
 import {publicResearch,released} from "./public-reader";
 import {evidenceKey} from "./evidence-search";
 import {evidenceOptions} from "./evidence-views";
 import {findReports} from "./report-directory";
-import {reportPath} from "./report-path";
+import {reportKey,reportPath} from "./report-path";
 import {chapters,findChapters} from "./chapters";
 import {readerURL,verseReference,westernDigits} from "./quran-reference";
 import {events,people} from "./history";
@@ -98,6 +98,14 @@ const aliases:Record<string,string>={
   muhammad:"Muhammad Mohammed محمد",hasan:"Hassan الحسن",aisha:"Aisha عائشة",umar:"Omar عمر",
   "abu-bakr":"Abubakr أبو بكر",uthman:"Osman عثمان",muawiyah:"معاوية"
 };
+export function passageMatches(p:Passage,input:string){
+  const q=westernDigits(input).trim().toLowerCase();
+  if(/^\d+\/\d+\/\d+\/\d+\/?$/.test(q))return p.url==="https://thaqalayn.com/hadith/"+q.replace(/\/$/,"");
+  if(/^\d+[a-z]?$/.test(q))return p.edition.startsWith("Sunnah.com")&&p.at.toLowerCase().split(/[^a-z0-9]+/).includes(q);
+  const key=evidenceKey(q);
+  const body=evidenceKey([p.work,p.at,p.term,...p.via].join(" "));
+  return !!key&&key.split(" ").every(t=>body.includes(t));
+}
 export function discover(q:string,rows:Entry[],index:TextIndex|null):Section[]{
   const input=westernDigits(q.trim());
   const key=evidenceKey(input);
@@ -122,6 +130,19 @@ export function discover(q:string,rows:Entry[],index:TextIndex|null):Section[]{
   ];
   const reports=findReports(input,"","","").filter(r=>r.links.some(l=>byId.has(l.topic.id)));
   const mapped=new Set(reports.flatMap(r=>r.links.map(l=>l.topic.id)));
+  const indexed=new Set(reports.map(r=>r.id));
+  const additional=new Map<string,Hit>();
+  for(const r of rows){
+    if(!r.witness||exact)continue;
+    for(const passage of r.witness.passages){
+      if(!passageMatches(passage,input))continue;
+      mapped.add(r.id);
+      const id=reportKey(passage.url);
+      if(id&&indexed.has(id))continue;
+      additional.set(passage.url,{title:passage.work+" · "+passage.at,
+        detail:passage.tradition+" · "+passage.edition,href:passage.url});
+    }
+  }
   const topics=new Set(searchDossiers(input,"").map(s=>s.id));
   const literal=!!exact||locator||numeric;
   const names=(id:string)=>aliases[id]??"";
@@ -141,7 +162,7 @@ export function discover(q:string,rows:Entry[],index:TextIndex|null):Section[]{
       scholars.push({title:f.work,detail:f.edition+" · "+f.locator,href:f.url});
     }
   }
-  const book={name:"Reports",hits:reports.map(r=>({title:r.label,detail:r.tradition+" · "+(r.reading?.title??r.edition),href:reportPath(r.id)}))};
+  const book={name:"Reports",hits:[...reports.map(r=>({title:r.label,detail:r.tradition+" · "+(r.reading?.title??r.edition),href:reportPath(r.id)})),...additional.values()]};
   const scripture={name:"Quran",hits:quran};
   const studies={name:"Studies",hits:selected.map(r=>({title:r.question,detail:r.topic.name+" · Quran "+r.topic.verse,href:compare(r.id)}))};
   return [

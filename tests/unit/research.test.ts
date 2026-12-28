@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {series} from "../../apps/web/lib/dossier-collection";
-import {paths,selection,readAt,compare,moments,discover} from "../../apps/web/lib/research";
+import data from "../../apps/web/lib/witnesses.json";
+import {passageMatches,paths,selection,readAt,compare,moments,discover} from "../../apps/web/lib/research";
 import {validPlace,advance,trail} from "../../apps/web/lib/reading-trail";
 import {buildTextIndex} from "../../apps/web/lib/text-study";
 import {events,people} from "../../apps/web/lib/history";
@@ -60,4 +61,13 @@ test("local history rejects external and private destinations and keeps only the
   for(const row of series.slice(0,25))raw=save(raw,compare(row.id));
   assert.equal(trail(raw).length,20);
   assert.equal(trail(raw)[0].href,compare(series[24].id));
+});
+
+test("find comparison-only locators with Arabic and Western digits",()=>{
+  const marw=data.sources.find(s=>s.id==="marw2")!;
+  assert.ok(!marw.record);
+  assert.ok(passageMatches(marw,"١١/٢/٢٠/١"));
+  assert.ok(passageMatches(marw,"11/2/20/1/"));
+  assert.ok(!passageMatches(marw,"11/2/20/11"));
+  assert.ok(!passageMatches(marw,"20"));
 });
