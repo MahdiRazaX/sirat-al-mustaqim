@@ -11,8 +11,23 @@ const browse = [
   ["Read", [["Guided readings","/research/"],["My path & bookmarks","/research/?view=path"],["Advanced verse search","/search/"],["Stories","/turath/stories/"],["History and people","/timeline/"]]],
   ["Research", [["Compare evidence","/research/?view=compare"],["Mīzān · Cumulative review","/mizan/review/"],["Dalālah · Word studies","/dalalah/"],["Research index","/explore/"],["Hadith library","/turath/hadith/"],["Twelver report index","/turath/library/"]]],
   ["Turath", [["Books","/turath/books/"],["Duas","/turath/duas/"],["Ziyarat","/turath/ziyarat/"],["Evidence dossiers","/turath/dossiers/"]]],
-  ["Project", [["Methodology","/methodology/"],["Contribute","/contribute/"],["Review desk","/review/"]]]
+  ["Project", [["Methodology","/methodology/"],["Independent review","/scholarship/"],["Contribute","/contribute/"],["Review desk","/review/"]]]
 ] as const;
+const shortcuts=[
+  ["Home","/","M3 11 12 3l9 8M5 10v11h5v-7h4v7h5V10"],
+  ["Quran","/quran/","M12 6C9 4 6 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"],
+  ["Debates","/mizan/","M3 4h13v10H8l-4 4v-4H3zM19 9h2v9h-1v3l-4-3h-5"],
+  ["Sources","/turath/","M3 4h4v16H3zM7 4h4v16H7zM13 5l4-1 4 15-4 1z"],
+  ["My path","/research/?view=path","M6 3h12v18l-6-4-6 4z"]
+] as const;
+function PhoneLinks({section}:{section:string}){
+  return <nav className="phone-links" aria-label="Quick access">
+    {shortcuts.map(([name,href,icon])=><Link prefetch={false} key={href} href={href}
+      aria-current={(href==="/"?section==="":section===href.slice(0,-1)||section.startsWith(href))?"page":undefined}>
+      <svg width="21" height="21" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round" viewBox="0 0 24 24" aria-hidden="true"><path d={icon}/></svg>{name}
+    </Link>)}
+  </nav>;
+}
 const stories:Record<string,string>={
   "/turath/stories": "Turath stories",
   "/turath/stories/mubahilah": "Mubāhalah",
@@ -74,8 +89,11 @@ export function Shell({children}:{children:React.ReactNode}) {
           <strong>Ṣirāṭ al-Mustaqīm</strong>
           <span lang="ar" dir="rtl">الصراط المستقيم</span>
         </Link>
-        <nav className="sirat-primary" aria-label="Primary">{links}</nav>
+        <nav className="sirat-primary" aria-label="Primary">{links}
+          <Link className="full-nav" href="/research/" aria-current={section==="/research"?"page":undefined}>Research</Link>
+        </nav>
         <div className="sirat-actions">
+          <Link className="full-nav saved-path" aria-label="Saved readings" href="/research/?view=path" onClick={closeMenu}>My path</Link>
           {<Link href="/research/?view=explore" aria-label="Search Quran and sources" onClick={closeMenu}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>
@@ -111,5 +129,6 @@ export function Shell({children}:{children:React.ReactNode}) {
       </div>
       <div className="footer-bottom"><span>Free public access · Twelver Shia perspective</span><span>Reading edition · 2026</span></div>
     </div></footer>
+    <PhoneLinks section={section}/>
   </>;
 }

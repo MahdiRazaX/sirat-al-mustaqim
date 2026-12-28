@@ -9,9 +9,9 @@ import { publicChapter, released } from "../lib/public-reader";
 
 export const metadata={alternates:{canonical:"/"}};
 const doors = [
-  ["/quran/", "Quran", "القرآن", "Read Quran in Arabic and English", "114 surahs · 6,236 verses"],
-  ["/mizan/", "Mizan", "الميزان", "Compare Sunni and Twelver Shia arguments", topics.length+" studies · "+areas.length+" subjects"],
-  ["/turath/", "Turath", "التراث", "Find hadith, books and historical sources", manifest.count.toLocaleString("en-US")+" report links"],
+  ["/quran/", "Quran", "القرآن", "Read in Arabic and English", "114 surahs · 6,236 verses"],
+  ["/mizan/", "Mizan", "الميزان", "Compare Sunni and Twelver Shia readings", topics.length+" studies · "+areas.length+" subjects"],
+  ["/turath/", "Turath", "التراث", "Find hadith, books and history", manifest.count.toLocaleString("en-US")+" report links"],
 ];
 
 export default function Home() {
@@ -38,17 +38,18 @@ export default function Home() {
       </nav>
     </div>
     <div className="page-container entrance">
+      <Resume/>
       <nav className="rp-home" aria-label="Research and saved readings">
         <Link href="/research/">Guided readings →</Link>
         <Link href="/research/?view=explore">Explore history →</Link>
         <Link href="/research/?view=compare">Compare evidence →</Link>
-        <Link href="/research/?view=path">My path →</Link>
-        <Resume/>
+        <Link href="/scholarship/">Review a study →</Link>
       </nav>
       <nav className="sirat-highlights dl-home" aria-label="Featured readings">
         <Link href="/dalalah/mubahilah/"><span className="eyebrow">Dalālah · 3:61</span>Who is included in “ourselves”? <span aria-hidden="true">→</span></Link>
         <Link href="/mizan/prophetic-choice/"><span className="eyebrow">Mizan · Succession</span>Who was to lead after the Prophet? <span aria-hidden="true">→</span></Link>
       </nav>
+      <details className="home-directory"><summary>Browse all collections</summary>
       <nav className="dl-start" aria-label="Reading shortcuts">
         <div><h2>Read the Quran</h2>
           <Link href="/quran/1/">Al-Fātiḥah</Link><Link href="/quran/?ref=2:255">Ayat al-Kursi</Link>
@@ -66,6 +67,7 @@ export default function Home() {
           <Link href="/timeline/">Timeline and biographies</Link>
         </div>
       </nav>
+      </details>
       <Bookmarks/>
       <aside className="perspective-note">
         <p>Our starting point is Twelver Shia. Each debate compares Sunni and Twelver Shia sources. AI wrote and checked the arguments. Independent scholarly review is pending.</p>

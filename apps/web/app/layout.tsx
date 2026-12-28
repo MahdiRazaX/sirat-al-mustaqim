@@ -4,6 +4,7 @@ import "./globals.css";
 import "./reader.css";
 import "./entrance.css";
 import "./dalalah.css";
+import "./reading-layout.css";
 
 export const viewport: Viewport = { colorScheme: "only light", themeColor: "#F8F4E9" };
 

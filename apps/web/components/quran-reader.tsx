@@ -147,6 +147,18 @@ export function ChapterReader({chapter, initial}:{chapter:number; initial:unknow
 function Reader({ requested, legacyWordLink = false, initial }: { requested: RequestedReference; legacyWordLink?: boolean; initial?: unknown }) {
   const router = useRouter();
   const [showEnglish, setShowEnglish] = useState(true);
+  const [large,setLarge]=useState(false);
+  const [quiet,setQuiet]=useState(false);
+  // Keep the verse currently being read in place when lines reflow.
+  function reflow(change:()=>void){
+    const item=Array.from(reader.current?.querySelectorAll<HTMLElement>(".quran-source-verse")??[])
+      .find(el=>el.getBoundingClientRect().bottom>155);
+    const top=item?.getBoundingClientRect().top;
+    change();
+    if(item&&top!==undefined&&top<window.innerHeight-90)requestAnimationFrame(()=>{
+      if(item.isConnected)window.scrollBy({top:item.getBoundingClientRect().top-top,behavior:"instant"});
+    });
+  }
   const [retry, setRetry] = useState(0);
   const [load, setLoad] = useState<{ key: string; data: SourcePreview | null; error: string | null } | null>(() => initial ? {
     key: requested.surah + ":all:valid:0", data: readPreview(initial, requested.surah, null), error: null,
@@ -255,7 +267,7 @@ function Reader({ requested, legacyWordLink = false, initial }: { requested: Req
   const previousSurah = catalogue.find(item => item.number === surah - 1);
   const nextSurah = catalogue.find(item => item.number === surah + 1);
 
-  return <div className="page-container quran-source-page">
+  return <div className="page-container quran-source-page" data-size={large?"large":"standard"} data-quiet={quiet}>
     <header className="reader-title">
       <Link href="/quran/">← All surahs</Link>
       {referenceError ? <h1>Quran</h1> : <>
@@ -273,8 +285,13 @@ function Reader({ requested, legacyWordLink = false, initial }: { requested: Req
 
     {data ? <>
       {ayah !== null ? <div className="quran-verse-navigation"><div className="form-actions"><button className="text-link" type="button" disabled={ayah <= 1} onClick={() => navigate(surah, ayah - 1)}>Previous verse</button><button className="text-link" type="button" disabled={!selectedCatalogue || ayah >= selectedCatalogue.ayahCount} onClick={() => navigate(surah, ayah + 1)}>Next verse</button></div><Link className="text-link" href={"/quran/"+surah+"/#verse-"+surah+"-"+ayah}>Read the full surah</Link></div> : null}
+      <div className="reader-settings" role="group" aria-label="Reading options">
+        <button type="button" aria-pressed={large} onClick={()=>reflow(()=>setLarge(!large))}>Large text</button>
+        <button type="button" aria-pressed={quiet} onClick={()=>reflow(()=>setQuiet(!quiet))}>Reading mode</button>
+        {data.english&&<button type="button" aria-pressed={showEnglish} onClick={()=>reflow(()=>setShowEnglish(!showEnglish))}>English</button>}
+      </div>
       <div className="english-edition">{data.english ? <>
-        <label><input type="checkbox" checked={showEnglish} onChange={event => setShowEnglish(event.target.checked)}/> Show English translation</label>
+        {quiet&&<span>Reading mode · Turn off for study links.</span>}
         <span><a href={data.english.sourceUrl}>{data.english.credit}</a> · Allah Edition · <a href={data.english.licenseUrl}>{data.english.license}</a></span>
       </> : <span>English is unavailable for this selection.</span>}</div>
       <div className="quran-reader-layout"><section className="quran-source-reading" ref={reader} tabIndex={-1} aria-label={`Surah ${surah}${ayah === null ? "" : ` verse ${ayah}`} source text`}>
@@ -283,6 +300,7 @@ function Reader({ requested, legacyWordLink = false, initial }: { requested: Req
           {copyStatus?.locator === verse.locator && <p className="quran-copy-status" role="status">{copyStatus.message}</p>}
           <p className="quran-source-arabic" lang="ar" dir="rtl" translate="no">{verse.text}</p>
           {showEnglish && data.english && <p className="quran-source-english" lang="en" dir="ltr" translate="no">{data.english.verses[index]}</p>}
+          {!quiet&&<>
           {data.studies.filter(study => study.ayah === verse.ayah && study.surah === verse.surah).map(study =>
             <div key={study.id}><nav className="study-links verse-links" aria-label={`Related research for ${verse.surah}:${verse.ayah}`}>
               <strong>{topics.find(topic => topic.id === study.id)?.name}</strong>
@@ -291,6 +309,7 @@ function Reader({ requested, legacyWordLink = false, initial }: { requested: Req
           <StudyEntry refKey={verse.surah+":"+verse.ayah} expand={ayah!==null}/>
           <ManuscriptLinks witnesses={data.witnesses} surah={verse.surah} ayah={verse.ayah}/>
           <ContextLinks contexts={data.contexts} surah={verse.surah} ayah={verse.ayah}/>
+          </>}
           {ayah !== null ? <details className="quran-verse-provenance"><summary>Verse source locator and checksum</summary><dl className="definition-list"><div><dt>Locator</dt><dd>{verse.locator}</dd></div><div><dt>Text SHA-256</dt><dd className="quran-checksum">{verse.textSha256}</dd></div></dl></details> : null}
         </li>)}</ol>
         {ayah !== null && <nav className="chapter-ends" aria-label="Read around this verse">

@@ -17,7 +17,25 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
   const query=value("q"), tradition=value("tradition"), level=value("level");
   const study=topics.find(t=>t.id===value("study"));
   const results=findReports(query,tradition,study?.id??"",level);
-  return <article className="rr">
+  const size=12;
+  const total=Math.ceil(results.length/size);
+  const number=/^[1-9]\d{0,4}$/.test(value("page"))?Math.min(Number(value("page")),total||1):1;
+  const offset=(number-1)*size;
+  function address(n:number){
+    const q=new URLSearchParams();
+    if(query)q.set("q",query);
+    if(study)q.set("study",study.id);
+    if(tradition)q.set("tradition",tradition);
+    if(level)q.set("level",level);
+    if(n>1)q.set("page",String(n));
+    return path+(q.size?"?"+q:"")+"#reports-found";
+  }
+  const pager=total>1&&<nav className="report-pages" aria-label="Report pages">
+    {number>1?<Link rel="prev" href={address(number-1)}>← Previous</Link>:<span/>}
+    <span>Page {number} of {total}</span>
+    {number<total?<Link rel="next" href={address(number+1)}>Next →</Link>:<span/>}
+  </nav>;
+  return <article className="rr report-library" id="report-search">
     <nav><Link href="/turath/">← Turāth</Link><Link href="/turath/dossiers/">Evidence dossiers</Link><Link href="/turath/hadith/">Search external libraries</Link><Link href="/turath/witnesses/">Compare accounts</Link></nav>
     <header><p className="rr-tag">Turāth · <span lang="ar" dir="rtl">الحديث والإسناد</span></p>
       <h1>{study?study.name:"Hadith and transmission"}</h1>
@@ -37,15 +55,18 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
     <nav aria-label="Browse reports"><Link href={path}>Clear filters</Link>
       {[["2:124","Divine appointment"],["3:61","Mubāhalah"],["Ghadir","Ghadir"],["33:33","Purification"],["Succession","Succession"]].map(([v,label])=>
         <Link key={v} href={path+"?q="+encodeURIComponent(v)}>{label}</Link>)}</nav>
-    <h2>{results.length} {results.length===1?"record":"records"}</h2>
+    <h2 id="reports-found" tabIndex={-1}>{total>1?(offset+1)+"–"+Math.min(offset+size,results.length)+" of ":""}{results.length} {results.length===1?"record":"records"}</h2>
+    {pager}
     {!results.length&&<p>Try a shorter name or clear the filters to search all works.</p>}
-    <div className="rr-list">{results.map(r=>
+    <div className="rr-list">{results.slice(offset,offset+size).map(r=>
       <Link key={r.id} prefetch={false} href={reportPath(r.id)}>
         <span className="rr-tag">{r.tradition} · {r.reading?"Close reading":r.passage?.kind??"Source record"}</span>
         <strong>{r.reading?.title??r.work}</strong>
         <span>{r.reading?r.label:r.locator}</span>
         <small>{r.routes.length?"Transmission route available · ":""}{study?r.links.find(l=>l.topic.id===study.id)?.role:r.links.length+" study "+(r.links.length===1?"link":"links")}</small>
       </Link>)}</div>
+    {pager}
+    {total>1&&<a className="back-search" href="#report-search">↑ Change filters</a>}
     <p className="rr-fine">Bibliography as of 27 December 2026. Links include themed reading suggestions. A shared topic does not establish a shared wording or an independent witness.</p>
   </article>;
 }

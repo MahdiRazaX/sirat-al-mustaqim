@@ -112,7 +112,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
     {topic && <Link href={mizan ? "/turath/#"+topic.id+"-sources" : "/mizan/"+topic.id+"/"}>{mizan ? "Sources in Turath" : "Debate verdict"}</Link>}
   </nav>;
   const body=<>
-    {!mizan && <nav className="study-links" aria-label="Turath collections">
+    {!mizan && !directory && <nav className="study-links" aria-label="Turath collections">
       <Link href="/turath/books/">Books</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link>
       <Link href="/turath/dossiers/">Evidence dossiers</Link><Link href="/turath/reports/">Hadith records</Link>
     </nav>}
@@ -121,13 +121,17 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
       <h1>{originalsOnly ? "Original debates" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
       {mizan&&<Link className="history-entry" href="/research/?view=compare">Compare two readings and trace their sources →</Link>}
       {!mizan && <nav className="turath-start" aria-label="Find sources">
+        <Link href="/turath/reports/">Hadith records<small>Find an edition, narrator or chain</small></Link>
         <Link href={witnessIndex}>Compare accounts<small>Trace shared narrators and changes in wording</small></Link>
         <Link href="/turath/hadith/">Search hadith<small>Search Sunni and Twelver Shia collections</small></Link>
         <Link href="/turath/library/">Browse books<small>Find a Twelver Shia work or numbered report</small></Link>
-        <Link href="/timeline/">Explore history and people<small>Read the timeline and biographies</small></Link>
+        <Link href="/turath/dossiers/">Evidence dossiers<small>Check sources by study</small></Link>
+        <Link href="/timeline/">Explore history<small>Timeline and biographies</small></Link>
       </nav>}
       {!mizan && <details className="dl-fold"><summary>More reading collections</summary>
         <nav className="study-links" aria-label="Reading collections">
+          <Link href="/turath/books/">Books</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link>
+          <Link href="/turath/dossiers/">Evidence dossiers</Link><Link href="/turath/reports/">Hadith records</Link>
           <Link href="/turath/stories/">Illustrated stories</Link>
           <Link href="/turath/history/">Historical comparisons</Link>
           <Link href="/turath/readings/">Books and reports</Link>

@@ -25,6 +25,8 @@ for(const width of [390,1440])test("public screens at "+width,async({page})=>{
   await page.setViewportSize({width,height:width===390?844:900});
   for(const [name,path] of Object.entries(routes)){
     const status=(await page.goto(path,{waitUntil:"load"}))?.status();
+    if(["archive","debates"].includes(name))await page.locator("#directory").waitFor();
+    if(name==="verse")await page.locator("#verse-2-255").waitFor();
     await page.evaluate(()=>document.fonts.ready);
     const row=await page.evaluate(()=>{
       const main=document.querySelector("main");
@@ -46,5 +48,76 @@ for(const width of [390,1440])test("public screens at "+width,async({page})=>{
       writeFileSync(dir+"/"+name+"-"+width+".txt",shot.toString("base64"));
     }
     expect.soft(status,path).toBe(200);
+    expect.soft(row.over,path).toBeLessThanOrEqual(1);
+  }
+});
+
+test("study selector, both readings, local citations and keyboard return",async({page})=>{
+  test.setTimeout(90000);
+  for(const [width,height] of [[320,700],[360,800],[390,844],[430,870],[844,390],[768,1024],[1024,768],[1280,800],[1440,900],[1920,1080]]){
+    await page.setViewportSize({width,height});
+    await page.goto("/research/?view=compare&study=imamate");
+    const search=page.locator(".rp-picker input[type=search]");
+    const bar=page.locator(".rp-mast button");
+    expect((await search.boundingBox())!.width,String(width)).toBeGreaterThan(143);
+    expect((await bar.boundingBox())!.height).toBeLessThan(55);
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+    if(width===390){
+      await page.locator(".rc-switch button").nth(1).click();
+      await expect(page.locator(".rp-pair section:visible")).toHaveCount(1);
+      await page.locator(".rc-switch button").nth(0).click();
+      await expect(page.locator(".rp-pair section:visible")).toHaveCount(2);
+    }
+    const trigger=page.getByRole("button",{name:"Inspect Sunni sources"});
+    await trigger.focus();await page.keyboard.press("Enter");
+    const area=width<=920?page.locator("dialog[open]"):page.locator(".rc-records");
+    await expect(area.locator("li a").first()).toBeVisible();
+    await area.getByRole("button",{name:"Twelver Shia",exact:true}).click();
+    await expect(area.locator("li a").first()).toBeVisible();
+    if(width<=920)await page.keyboard.press("Escape");
+    else await area.getByRole("button",{name:"Back to evidence map"}).click();
+    await expect(trigger).toBeFocused();
+  }
+});
+test("report pagination keeps filters, mobile Quran controls preserve the Arabic",async({page})=>{
+  test.setTimeout(50000);
+  await page.setViewportSize({width:390,height:844});
+  await page.goto("/turath/reports/?tradition=Sunni");
+  await expect(page.locator(".report-library .rr-list a")).toHaveCount(12);
+  const first=await page.locator(".rr-list a").first().getAttribute("href");
+  await page.locator(".report-pages a[rel=next]").last().click();
+  await expect(page).toHaveURL(/tradition=Sunni&page=2#reports-found/);
+  await expect(page.locator(".rr-list a").first()).not.toHaveAttribute("href",first!);
+  await page.locator(".report-pages a[rel=prev]").first().click();
+  await expect(page.locator(".rr-list a").first()).toHaveAttribute("href",first!);
+  await page.goto("/quran/1/");
+  const text=page.locator(".quran-source-arabic").first();
+  const original=await text.textContent();
+  const size=await text.evaluate(el=>parseFloat(getComputedStyle(el).fontSize));
+  await page.getByRole("button",{name:"Large text",exact:true}).click();
+  expect(await text.evaluate(el=>parseFloat(getComputedStyle(el).fontSize))).toBeGreaterThan(size);
+  await page.getByRole("button",{name:"Reading mode",exact:true}).click();
+  await page.getByRole("button",{name:"English",exact:true}).click();
+  await expect(page.locator(".quran-source-english")).toHaveCount(0);
+  expect(await text.textContent()).toEqual(original);
+  await expect(page.locator(".quran-source-arabic")).toHaveCount(7);
+  await expect(page.locator(".phone-links")).toBeVisible();
+  await page.locator(".phone-links a").last().click();
+  await expect(page.locator(".rp-personal")).toBeVisible();
+});
+test("wide menu, short landscape and mobile focus",async({page})=>{
+  test.setTimeout(45000);
+  for(const [width,height] of [[320,680],[390,844],[667,375],[768,900],[1024,768],[1440,900]]){
+    await page.setViewportSize({width,height});
+    await page.goto("/");
+    const toggle=page.locator(".sirat-menu");
+    await toggle.click();
+    await expect(page.locator("#mobile-navigation")).toBeVisible();
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+    await page.keyboard.press("Escape");
+    await expect(toggle).toBeFocused();
+    await expect(page.locator(".sirat-pillars a > span:nth-child(2)").first()).toBeVisible();
+    await page.locator("#home-search").focus();
+    await expect(page.locator(".phone-links")).toBeHidden();
   }
 });

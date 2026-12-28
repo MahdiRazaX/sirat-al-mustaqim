@@ -30,6 +30,10 @@ function Journey({path,step,rows,active}:{path:typeof paths[number];step:number;
         <Link key={g.id} prefetch={false} href={readAt(g.id,1)} aria-current={g===path?"page":undefined}>{g.label}</Link>)}</nav>
     </header>
     <div className="rp-layout rp-reading" id="passage">
+      <details key={path.id+step} className="guided-outline"><summary>Step {step} of {path.steps.length} · All steps</summary>
+        <nav aria-label="Reading outline">{path.steps.map(([key,name],i)=>
+          <Link key={key} prefetch={false} aria-current={step===i+1?"step":undefined} href={readAt(path.id,i+1)+"#passage"}>{i+1}. {name}</Link>)}</nav>
+      </details>
       <nav className="rp-steps" aria-label="Steps in this reading">
         {path.steps.map(([key,name],i)=><Link key={key} prefetch={false} aria-current={step===i+1?"step":undefined} href={readAt(path.id,i+1)+"#passage"}>
           <span>0{i+1}</span><span>{name}</span>
@@ -70,13 +74,13 @@ export default async function Research({searchParams}:{searchParams:Promise<Quer
   const p=await searchParams;
   const {view,q,path,step,id,mode}=selection(p);
   const rows=view==="path"?[]:await collection();
-  return <div className="rp">
+  return <div className={"rp rp-view-"+view}>
     <header className="rp-head">
       <div className="rp-mast">
         <Link className="rp-name" href="/research/">Research <bdi dir="rtl" lang="ar">البحث</bdi></Link>
         <form role="search" action="/research/" key={q} method="get">
           <input type="hidden" name="view" value="explore"/>
-          <input name="q" type="search" dir="auto" aria-label="Search the collection" maxLength={160} defaultValue={q} placeholder="Verse, hadith, author, event or debate"/>
+          <input name="q" type="search" dir="auto" aria-label="Search the collection" maxLength={160} defaultValue={q} placeholder="Verse, hadith or topic"/>
           <button type="submit">Search</button>
         </form>
       </div>

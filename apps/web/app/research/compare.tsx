@@ -1,3 +1,4 @@
+import {ReadingComparison} from "./reading-comparison";
 import Link from "next/link";
 import {BookmarkButton} from "../../components/bookmarks";
 import {ReadingPlace,CopyView} from "../../components/my-path";
@@ -32,11 +33,11 @@ function Connections({entry,rows}:{entry:Entry;rows:Entry[]}){
         {d.sources.filter(s=>s.report).map(s=>
           <Link key={s.report!.id} prefetch={false} href={reportPath(s.report!.id)}>{s.ref.work} · {s.ref.locator}</Link>)}
       </details>
-      {(timeline.length>0||profiles.length>0)&&<details open><summary>People &amp; events</summary>
+      {(timeline.length>0||profiles.length>0)&&<details><summary>People &amp; events</summary>
         {timeline.map(e=><Link key={e[5]} href={url({view:"explore",event:e[5]})}>{e[0]} CE · {e[1]}</Link>)}
         {profiles.map(p=><Link prefetch={false} key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}
       </details>}
-      {related.length>0&&<details open><summary>Connected studies · {related.length}</summary>
+      {related.length>0&&<details><summary>Connected studies · {related.length}</summary>
         {related.map(r=><Link key={r.id} prefetch={false} href={compare(r.id)}>{r.title}<small>{r.reason}</small></Link>)}
       </details>}
     </div>
@@ -58,27 +59,20 @@ export function Comparison({rows,id,mode}:{rows:Entry[];id:string;mode:EvidenceM
   return <>
     <ReadingPlace href={here} label={topic.name+" · "+(mode==="all"?"Cumulative review":label)}/>
     {picker}
-    <div className="rp-layout">
-      <section>
+    <ReadingComparison key={id} sunni={d.review.sunni} shia={d.review.shia}
+      sources={note.evidence.map(({id,work,url,locator,edition,tradition})=>({id,work,url,locator,edition,tradition}))}
+      heading={<>
         <div className="rp-label"><span>Mīzān · {topic.name}</span><BookmarkButton label={topic.name+" · "+label} href={here}/></div>
         <h1>{question}</h1>
         <nav className="rp-links" aria-label="Read the study">
           <Link href={"/quran/?ref="+topic.verse}>{topic.related?"Related verse":"Quran"} {topic.verse} →</Link>
           <Link href={"/mizan/"+id+"/"}>Full debate →</Link><Link href={dossierPath(id)}>Dossier →</Link>
         </nav>
-        <div className="rp-pair">{(["Sunni","Twelver Shia"] as const).map(t=>{
-          const cites=note.evidence.filter(r=>r.tradition===t);
-          return <section key={t}><h2>{t} reading</h2>
-            <p>{t==="Sunni"?d.review.sunni:d.review.shia}</p>
-            <details><summary>Review sources · {cites.length}</summary>
-              {cites.map(r=><a key={r.id} href={r.url}>{r.work} · {r.locator} ↗<small>{r.edition}</small></a>)}
-            </details>
-          </section>;
-        })}</div>
+      </>} extra={<>
         {d.review.alignment&&<p className="rp-muted">{d.review.alignment}</p>}
         <section id="weigh" className="rp-scale">
-          <h2>What changes with the evidence?</h2>
-          <p>Keep both readings in view. Change the evidence used to weigh the claim below.</p>
+          <h2>Weigh the evidence</h2>
+          <p>Choose which evidence to include in the assessment.</p>
           <nav className="rp-tabs" aria-label="Evidence selection">{evidenceOptions.map(([key,name])=>
             <Link prefetch={false} key={key} href={compare(id,key)+"#weigh"} aria-current={key===mode?"page":undefined}>{key==="all"?"Cumulative review":name}</Link>)}</nav>
           <div className="rp-inset">
@@ -104,8 +98,6 @@ export function Comparison({rows,id,mode}:{rows:Entry[];id:string;mode:EvidenceM
           <details><summary>What would change this finding?</summary><p>{d.decision.test}</p></details>
           {entry.witness?.card.recheck&&<Link className="rp-row" href={witnessPath(id)+"#test"}>Test the claim without selected accounts →</Link>}
         </section>
-      </section>
-      <Connections entry={entry} rows={rows}/>
-    </div>
+      </>} map={<Connections entry={entry} rows={rows}/>}/>
   </>;
 }
