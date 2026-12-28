@@ -247,6 +247,12 @@ export function EvidenceDesk({study,topic,decision,mode,children}:{
           </div>
           <a className="desk-scale" href={matrix} aria-label="Go to the evidence scale"><EvidenceBalance direction="balanced"/></a>
         </header>
+        <nav className="desk-jump" aria-label="Study shortcuts">
+          <a href={"#"+study.id}>Question</a>
+          <a href={matrix}>Finding</a>
+          <a href={"#"+study.id+"-sources"}>Sources</a>
+          <Link href={"/research/?view=compare&study="+study.id} prefetch={false}>Compare</Link>
+        </nav>
         {mode==="all"&&<>
           <div className="desk-switch" data-size={data.panes.length} role="group" aria-label="Study material">
             {data.panes.map(p=><button key={p} type="button" aria-pressed={pane===p} aria-controls="desk-reading" onClick={()=>setPane(p)}>{p}</button>)}

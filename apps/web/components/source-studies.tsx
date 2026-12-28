@@ -119,7 +119,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
     {directory ? <header className="reader-title">
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
       <h1>{originalsOnly ? "Original debates" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
-      {mizan&&<Link className="history-entry" href="/research/?view=compare">Compare two readings and trace their sources →</Link>}
+      {mizan&&<Link className="history-entry" href="/research/?view=compare">Compare readings and sources →</Link>}
       {!mizan && <nav className="turath-start" aria-label="Find sources">
         <Link href="/turath/reports/">Hadith records<small>Find an edition, narrator or chain</small></Link>
         <Link href={witnessIndex}>Compare accounts<small>Trace shared narrators and changes in wording</small></Link>

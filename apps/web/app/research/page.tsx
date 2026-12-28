@@ -30,7 +30,7 @@ function Journey({path,step,rows,active}:{path:typeof paths[number];step:number;
         <Link key={g.id} prefetch={false} href={readAt(g.id,1)} aria-current={g===path?"page":undefined}>{g.label}</Link>)}</nav>
     </header>
     <div className="rp-layout rp-reading" id="passage">
-      <details key={path.id+step} className="guided-outline"><summary>Step {step} of {path.steps.length} · All steps</summary>
+      <details key={path.id+step} className="guided-outline"><summary>Reading outline · {path.steps.length} steps</summary>
         <nav aria-label="Reading outline">{path.steps.map(([key,name],i)=>
           <Link key={key} prefetch={false} aria-current={step===i+1?"step":undefined} href={readAt(path.id,i+1)+"#passage"}>{i+1}. {name}</Link>)}</nav>
       </details>

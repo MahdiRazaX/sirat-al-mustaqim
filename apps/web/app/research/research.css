@@ -229,3 +229,16 @@ html:has(.rc dialog[open]){overflow:hidden}
   .rc .rp-pair>section,.rc .rc-rail .rc-alternate{display:block!important}
   .rc-rail{position:static;overflow:visible;max-height:none}
 }
+
+.rp .change-study>button{display:none}
+@media screen and (max-width:680px){
+  .rp .change-study>button:not(.bookmark-button){display:flex;align-items:center;justify-content:space-between;gap:10px;border:0;border-bottom:1px solid var(--hair);padding:7px 0;min-height:44px;background:transparent;color:var(--emerald);width:100%}
+  .rp .change-study>button span{font-size:24px}
+  .rp .change-study[data-open=false] form{display:none}
+  .rp .change-study .rp-picker{padding-top:10px}
+  .rp-view-compare .rp-body{padding-block-start:4px}
+}
+@media screen and (max-width:680px) and (min-height:521px){
+  .rp .rp-head nav a:last-child{display:none}
+  .rp .rp-head nav a{flex:1}
+}

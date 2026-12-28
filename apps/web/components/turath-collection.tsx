@@ -24,11 +24,12 @@ function GuideCard({entry:e}:{entry:Guide}){
     {report&&<Link prefetch={false} href={"/turath/library/?q="+e.locator}>View in report index</Link>}
    </div>
    <div><p>{e.description}</p>
+    <details className="tc-related"><summary>Related studies &amp; citation</summary>
     <nav aria-label={"Compare "+e.title} className="tc-links">
      {e.verses.map(ref=><Link key={ref} prefetch={false} href={"/explore/?ref="+ref}>Quran {ref}</Link>)}
      {e.related.map(id=>{const study=studyById.get(id);return study&&<Link key={id} prefetch={false} href={study.href}>{study.name}</Link>})}
     </nav>
-    <Link prefetch={false} className="tc-cite" href={"/contribute/?study="+e.related[0]+"&source="+e.id}>Use this citation in a contribution →</Link>
+    <Link prefetch={false} className="tc-cite" href={"/contribute/?study="+e.related[0]+"&source="+e.id}>Use this citation in a contribution →</Link></details>
    </div>
  </article>;
 }

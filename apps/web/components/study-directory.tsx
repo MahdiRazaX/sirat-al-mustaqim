@@ -69,7 +69,7 @@ function Directory({studies,mizan,heritage,originalsOnly=false}:DirectoryProps) 
     <div className="directory-heading">
       {mizan?<><nav className="study-links" aria-label="Study tools">
         {originalsOnly&&<Link href="/mizan/">← All {topics.length} studies</Link>}
-        <Link href="/dalalah/">Dalālah · Word studies</Link><Link href="/methodology/">How we decide</Link>
+        <Link href="/dalalah/">Word studies</Link><Link href="/mizan/review/">Findings</Link><Link href="/methodology/">Method</Link>
       </nav>
       {originalsOnly&&<p>The first {studies.length} questions are one collection within Mizan. Counts reflect the current edition.</p>}
       <div className="dl-counts" role="group" aria-label="Filter by finding">
@@ -78,9 +78,8 @@ function Directory({studies,mizan,heritage,originalsOnly=false}:DirectoryProps) 
             <strong>{count}</strong> {label}
           </button>)}
       </div>
-      <Link href="/mizan/review/">Review the findings with expanded evidence →</Link>
       {!originalsOnly&&<details className="dl-fold dl-scope">
-        <summary>How do the {originals.size} original debates fit in?</summary>
+        <summary>About the {topics.length} studies</summary>
         <p>The collection began with {originals.size} debates. We added {verseCount} verse studies and {extended.size} further questions. Each of the {topics.length} studies weighs one claim. A finding favours an argument on that claim. An open question has no clear winner.</p>
         <Link href="/mizan/verdicts/">Browse the original debates →</Link>
       </details>}
@@ -98,7 +97,7 @@ function Directory({studies,mizan,heritage,originalsOnly=false}:DirectoryProps) 
     </div>
     <div className="dl-results">
     <div className="search-options directory-search">
-      <label>Find a topic or verse<input type="search" dir="auto" maxLength={120} value={query} placeholder="Mubāhalah, 3:61, نفس…" onChange={e=>{setQuery(e.target.value);filter({q:e.target.value})}}/></label>
+      <label>Find a topic or verse<input type="search" dir="auto" maxLength={120} value={query} placeholder="Mubāhalah, 3:61, Karbala…" onChange={e=>{setQuery(e.target.value);filter({q:e.target.value})}}/></label>
       <label className="dl-mobile">Subject<select aria-label="Subject" value={subject} onChange={e=>changeSubject(e.target.value)}>
         <option value="">All subjects</option>
         {subjects.map(name=><option key={name} value={name}>{name} ({options.filter(o=>o.area===name).length})</option>)}

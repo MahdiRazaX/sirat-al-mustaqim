@@ -1,4 +1,5 @@
 import {test,expect} from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
 import {mkdirSync,writeFileSync} from "node:fs";
 
 const routes={
@@ -9,7 +10,10 @@ const routes={
   history:"/timeline/",person:"/people/husayn/",research:"/research/",comparison:"/research/?view=compare&study=imamate",
   empty:"/research/?q=unmatched123456",saved:"/research/?view=path",index:"/explore/",
   review:"/scholarship/",brief:"/scholarship/imamate/",correction:"/contribute/",
-  stale:"/scholarship/imamate/?rev=old",method:"/methodology/",about:"/about/",license:"/licenses/"
+  wordsCompare:"/dalalah/compare/",originals:"/mizan/verdicts/",storyIndex:"/turath/stories/",duas:"/turath/duas/",visits:"/turath/ziyarat/",
+  context:"/explore/light/",dossiers:"/turath/dossiers/",readings:"/turath/readings/",chronology:"/turath/history/",
+  witnesses:"/turath/witnesses/",record:"/turath/reports/muslim-2404d/",event:"/research/?view=explore&event=event-9",
+  contributorGate:"/review/",stale:"/scholarship/imamate/?rev=old",method:"/methodology/",about:"/about/",license:"/licenses/"
 };
 const samples=["home","chapter","debates","study","archive","research","comparison","dossier"];
 test.beforeEach(async({page})=>{
@@ -28,6 +32,10 @@ for(const width of [390,1440])test("public screens at "+width,async({page})=>{
     if(["archive","debates"].includes(name))await page.locator("#directory").waitFor();
     if(name==="verse")await page.locator("#verse-2-255").waitFor();
     await page.evaluate(()=>document.fonts.ready);
+    if(["home","chapter","comparison","research","reports","study"].includes(name)){
+      const results=await new AxeBuilder({page}).setLegacyMode(true).withTags(["wcag2a","wcag2aa","wcag21a","wcag21aa"]).analyze();
+      console.log("AUDIT",width,name,JSON.stringify(results.violations.map(v=>[v.id,v.nodes.length,v.nodes[0].target[0]])));
+    }
     const row=await page.evaluate(()=>{
       const main=document.querySelector("main");
       const all=Array.from(document.querySelectorAll<HTMLElement>("main a, main button, main summary, main input, main select"))
@@ -59,6 +67,11 @@ test("study selector, both readings, local citations and keyboard return",async(
     await page.goto("/research/?view=compare&study=imamate");
     const search=page.locator(".rp-picker input[type=search]");
     const bar=page.locator(".rp-mast button");
+    if(width<=680){
+      await expect(search).toBeHidden();
+      await page.getByRole("button",{name:"Change study"}).click();
+      await expect(search).toBeVisible();
+    }
     expect((await search.boundingBox())!.width,String(width)).toBeGreaterThan(143);
     expect((await bar.boundingBox())!.height).toBeLessThan(55);
     expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
@@ -68,6 +81,7 @@ test("study selector, both readings, local citations and keyboard return",async(
       await page.locator(".rc-switch button").nth(0).click();
       await expect(page.locator(".rp-pair section:visible")).toHaveCount(2);
     }
+    if(width<=680)await page.getByRole("button",{name:"Close study selector"}).click();
     const trigger=page.getByRole("button",{name:"Inspect Sunni sources"});
     await trigger.focus();await page.keyboard.press("Enter");
     const area=width<=920?page.locator("dialog[open]"):page.locator(".rc-records");
@@ -120,4 +134,19 @@ test("wide menu, short landscape and mobile focus",async({page})=>{
     await page.locator("#home-search").focus();
     await expect(page.locator(".phone-links")).toBeHidden();
   }
+});
+
+test("long debate shortcuts and named steps return to a specific reading",async({page})=>{
+  test.setTimeout(45000);
+  await page.setViewportSize({width:390,height:844});
+  await page.goto("/mizan/imamate/");
+  for(const [label,id] of [["Sources","imamate-sources"],["Finding","imamate-matrix"],["Question","imamate"]]){
+    await page.locator(".desk-jump").getByText(label,{exact:true}).click();
+    await expect(page.locator("#"+id)).toBeInViewport();
+  }
+  await page.goto("/research/?path=karbala&step=1");
+  await page.locator(".guided-outline summary").click();
+  await page.locator(".guided-outline a").nth(2).click();
+  await expect(page.locator(".rp-reading h2")).toContainText("Who controlled the water?");
+  await expect(page.locator(".guided-outline a").nth(2)).not.toBeVisible();
 });

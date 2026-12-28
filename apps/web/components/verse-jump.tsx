@@ -111,7 +111,7 @@ export function VerseJump({ id, label, initial = "", topics = false, cover = fal
         <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>
       </svg>}
       <input id={id} type="text" name={topics ? "q" : "ref"} dir="auto" autoComplete="off" enterKeyHint={topics ? "search" : "go"}
-        placeholder={cover ? "Search a verse, topic or hadith" : topics ? "2:255, Al-Baqarah, Fadak…" : "2:255, Arabic or English words"} maxLength={4096}
+        placeholder={cover ? "Verse, topic or hadith" : topics ? "2:255, Al-Baqarah, Fadak…" : "2:255, Arabic or English words"} maxLength={4096}
         defaultValue={initial} required onChange={event => {reset(); setEnglish(/[a-z]/i.test(event.target.value));}} aria-describedby={message ? id + "-status" : undefined}/>
       <button type="submit">{cover ? <><span className="sr-only">Search</span>
         <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
