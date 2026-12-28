@@ -64,7 +64,7 @@ export default async function EvidenceFile({params}:Props){
   const profiles=people.filter(p=>p.topics.includes(id)||associated.has(p.id)||(["mubahilah","delegation-rank"].includes(id)&&["ali","muhammad"].includes(p.id)));
   const selected=sources.some(s=>s.report?.id===focus?.id&&s.selected);
   return <article className="rr fd">
-    <nav><Link href="/turath/dossiers/">← All dossiers</Link><Link href={"/turath/dossiers/?group="+encodeURIComponent(group)}>{group}</Link><Link href={mizan}>Open Mīzān</Link></nav>
+    <nav><Link href="/turath/dossiers/">← All dossiers</Link><Link href={"/turath/dossiers/?group="+encodeURIComponent(group)}>{group}</Link><Link href={mizan}>Open Mīzān</Link><Link href={"/research/?view=compare&study="+id}>Evidence map</Link></nav>
     <header><p className="rr-tag">Evidence dossier {position+1} / {series.length} · Quran {topic.verse}</p>
       <h1>{test.title}</h1><p>{d.question}</p>
       <small>AI analysis · {sources.length} source locations · {verses.length} Quran passages</small>

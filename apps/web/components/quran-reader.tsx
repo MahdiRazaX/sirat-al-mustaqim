@@ -7,6 +7,8 @@ import {StudyEntry} from "./explore-entry";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
+import { BookmarkButton } from "./bookmarks";
+import { useVersePosition } from "./my-path";
 import { ChapterIndex } from "./chapter-index";
 import { chapters } from "../lib/chapters";
 import { topics } from "../lib/topics";
@@ -159,6 +161,7 @@ function Reader({ requested, legacyWordLink = false, initial }: { requested: Req
   const data = current?.data ?? null;
   const catalogue = load?.data?.surahs ?? [];
   const loading = !referenceError && !current;
+  useVersePosition(!!data,surah,ayah);
 
   useEffect(() => {
     if (referenceError || initial) return;
@@ -246,7 +249,7 @@ function Reader({ requested, legacyWordLink = false, initial }: { requested: Req
       </> : <span>English is unavailable for this selection.</span>}</div>
       <div className="quran-reader-layout"><section className="quran-source-reading" ref={reader} tabIndex={-1} aria-label={`Surah ${surah}${ayah === null ? "" : ` verse ${ayah}`} source text`}>
         <ol className="quran-source-verses" aria-label="Verses from the named source">{data.verses.map((verse, index) => <li className="quran-source-verse" id={`verse-${verse.surah}-${verse.ayah}`} key={`${data.source.id}-${verse.surah}-${verse.ayah}`}>
-          <div className="quran-verse-apparatus"><Link prefetch={false} className="quran-verse-reference" href={readerURL(verse.surah, verse.ayah)} aria-label={`Open verse ${verse.surah}:${verse.ayah}`} onClick={() => { focusRequested.current = true; }}><bdi>{verse.surah}:{verse.ayah}</bdi></Link><button className="text-link quran-copy-verse" type="button" onClick={() => void copyVerse(verse)} aria-label={`Copy Arabic for verse ${verse.surah}:${verse.ayah}`}>Copy Arabic</button></div>
+          <div className="quran-verse-apparatus"><Link prefetch={false} className="quran-verse-reference" href={readerURL(verse.surah, verse.ayah)} aria-label={`Open verse ${verse.surah}:${verse.ayah}`} onClick={() => { focusRequested.current = true; }}><bdi>{verse.surah}:{verse.ayah}</bdi></Link><button className="text-link quran-copy-verse" type="button" onClick={() => void copyVerse(verse)} aria-label={`Copy Arabic for verse ${verse.surah}:${verse.ayah}`}>Copy Arabic</button><BookmarkButton href={readerURL(verse.surah,verse.ayah)} label={"Quran "+verse.surah+":"+verse.ayah}/></div>
           {copyStatus?.locator === verse.locator && <p className="quran-copy-status" role="status">{copyStatus.message}</p>}
           <p className="quran-source-arabic" lang="ar" dir="rtl" translate="no">{verse.text}</p>
           {showEnglish && data.english && <p className="quran-source-english" lang="en" dir="ltr" translate="no">{data.english.verses[index]}</p>}

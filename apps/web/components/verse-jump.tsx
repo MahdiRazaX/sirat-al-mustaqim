@@ -86,7 +86,7 @@ export function VerseJump({ id, label, initial = "", topics = false, cover = fal
         if (result.matches.length > 1) { setMessage("This wording occurs in several verses. Choose a reference."); setMatches(result.matches); return; }
         if (topics && query.length<=80 && query.split(/\s+/u).length<=6) {
           setMessage("");
-          router.push("/search/?q="+encodeURIComponent(query));
+          router.push((cover?"/research/?view=explore&q=":"/search/?q=")+encodeURIComponent(query));
           return;
         }
         setMessage("No exact verse matched. Paste one complete verse with its original marks, or enter a reference such as 2:255.");
@@ -100,11 +100,11 @@ export function VerseJump({ id, label, initial = "", topics = false, cover = fal
       router.push("/search/?q=" + encodeURIComponent(query));
       return;
     }
-    if (topics && query.length <= 200) { router.push(`/search/?q=${encodeURIComponent(query)}`); return; }
+    if (topics && query.length <= 200) { router.push((cover?"/research/?view=explore&q=":"/search/?q=")+encodeURIComponent(query)); return; }
     setMessage("Enter an exact surah:ayah reference, for example 2:255, or paste the full Arabic verse.");
   }
 
-  return <form className={topics ? "verse-jump" : "verse-jump reader-jump"} action={topics ? "/search/" : "/quran/"} method="get" onSubmit={submit}>
+  return <form className={topics ? "verse-jump" : "verse-jump reader-jump"} action={cover ? "/research/" : topics ? "/search/" : "/quran/"} method="get" onSubmit={submit}>
     <label className={cover ? "sr-only" : undefined} htmlFor={id}>{label}{onOpen && <span aria-hidden="true" className="reader-hint"> or search in English</span>}</label>
     <div className="search-box">
       {cover && <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

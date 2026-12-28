@@ -8,8 +8,8 @@ import { readerURL } from "../lib/quran-reference";
 
 const navigation = [["Read Quran", "/quran"], ["Compare arguments", "/mizan"], ["Find sources", "/turath"]] as const;
 const browse = [
-  ["Read", [["Search the collection","/search/"],["Bookmarks","/#bookmarks"],["Stories","/turath/stories/"],["History and people","/timeline/"]]],
-  ["Research", [["Mīzān · Cumulative review","/mizan/review/"],["Dalālah · Word studies","/dalalah/"],["Research index","/explore/"],["Hadith library","/turath/hadith/"],["Twelver report index","/turath/library/"]]],
+  ["Read", [["Guided readings","/research/"],["My path & bookmarks","/research/?view=path"],["Advanced verse search","/search/"],["Stories","/turath/stories/"],["History and people","/timeline/"]]],
+  ["Research", [["Compare evidence","/research/?view=compare"],["Mīzān · Cumulative review","/mizan/review/"],["Dalālah · Word studies","/dalalah/"],["Research index","/explore/"],["Hadith library","/turath/hadith/"],["Twelver report index","/turath/library/"]]],
   ["Turath", [["Books","/turath/books/"],["Duas","/turath/duas/"],["Ziyarat","/turath/ziyarat/"],["Evidence dossiers","/turath/dossiers/"]]],
   ["Project", [["Methodology","/methodology/"],["Contribute","/contribute/"],["Review desk","/review/"]]]
 ] as const;
@@ -76,7 +76,7 @@ export function Shell({children}:{children:React.ReactNode}) {
         </Link>
         <nav className="sirat-primary" aria-label="Primary">{links}</nav>
         <div className="sirat-actions">
-          {<Link href="/search/" aria-label="Search Quran and sources" onClick={closeMenu}>
+          {<Link href="/research/?view=explore" aria-label="Search Quran and sources" onClick={closeMenu}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>
             </svg>
@@ -105,7 +105,7 @@ export function Shell({children}:{children:React.ReactNode}) {
           <p className="muted"><i>Guide us to the Straight Path.</i><br/><Link href={readerURL(1,6)}>Al-Fātiḥah · 1:6</Link></p>
         </div>
         <div className="footer-links">
-          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/explore/">Research index</Link><Link href="/dalalah/">Dalālah</Link></div>
+          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/research/">Research</Link><Link href="/explore/">Verse index</Link><Link href="/dalalah/">Dalālah</Link></div>
           <div><span className="eyebrow">About</span><Link href="/about/">About the project</Link><Link href="/methodology/">Methodology</Link><Link href="/licenses/">Licenses &amp; sources</Link><Link href="/#bookmarks">Bookmarks</Link></div>
         </div>
       </div>

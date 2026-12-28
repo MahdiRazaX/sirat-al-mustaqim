@@ -1,0 +1,63 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {series} from "../../apps/web/lib/dossier-collection";
+import {paths,selection,readAt,compare,moments,discover} from "../../apps/web/lib/research";
+import {validPlace,advance,trail} from "../../apps/web/lib/reading-trail";
+import {buildTextIndex} from "../../apps/web/lib/text-study";
+import {events,people} from "../../apps/web/lib/history";
+
+test("guided readings reference existing studies and every step can be reopened",()=>{
+  const ids=new Set(series.map(s=>s.id));
+  assert.equal(new Set(paths.map(p=>p.id)).size,4);
+  for(const path of paths)for(const [i,[id,title,prompt]] of path.steps.entries()){
+    assert.ok(ids.has(id)&&title&&prompt,id);
+    const href=readAt(path.id,i+1);
+    assert.ok(validPlace(href));
+    const request=selection(Object.fromEntries(new URL(href,"https://example.org").searchParams));
+    assert.equal(request.path.steps[request.step-1][0],id);
+  }
+});
+test("restricted evidence links retain their scope and malformed input stays inert",()=>{
+  for(const mode of ["sunni","shia","authenticated","quran","all"]){
+    const address=compare("mubahilah",mode);
+    assert.ok(validPlace(address));
+    const selected=selection(Object.fromEntries(new URL(address,"https://example.org").searchParams));
+    assert.equal(selected.id,"mubahilah");
+    assert.equal(selected.mode,mode);
+  }
+  const wrong=selection({view:["compare"],q:["a","b"],mode:"toString",step:"99",path:"__proto__"});
+  assert.deepEqual([wrong.step,wrong.mode,wrong.view,wrong.q],[1,"all","read",""]);
+  assert.equal(selection({q:"a".repeat(2000)}).q.length,160);
+});
+test("the timeline preserves individual events in a shared year and every person has a stop",()=>{
+  assert.equal(new Set(events.map(e=>e[5])).size,events.length);
+  assert.equal(events.filter(e=>e[0]==="632").length,3);
+  for(const p of people)assert.ok(events.some(e=>e[3].some(key=>key===p.id)));
+  const row=series.find(r=>r.id==="water-order")!;
+  assert.equal(moments(row)[0][5],"event-9");
+  assert.equal(moments(series.find(r=>r.id==="saqifah")!)[0][5],"event-2");
+});
+test("match exact locators in both scripts and withhold absent study results",()=>{
+  const index=buildTextIndex([{surah:3,ayah:61,text:"",en:""}]);
+  for(const q of ["٣:٦١","3/61","۳:۶۱"])assert.equal(discover(q,[],index)[0].hits[0].href,"/quran/?surah=3&ayah=61");
+  for(const q of ["٣:٦٢","0:4","!!!","٣:٦١:"])assert.deepEqual(discover(q,[],null),[]);
+  assert.ok(!discover("Mubahilah",[],null).some(group=>group.name==="Studies"));
+  assert.ok(discover("Hussain",[],null).some(s=>s.hits.some(h=>h.href==="/people/husayn/")));
+  assert.ok(discover("كربلاء",[],null).some(s=>s.hits.some(h=>h.href.includes("event-9"))));
+  assert.ok(discover("Kulaynī",[],null).some(s=>s.name==="Authors & works"));
+});
+test("local history rejects external and private destinations and keeps only the last position per chapter",()=>{
+  for(const link of ["//bad.example","javascript:alert(1)","/review/","/quran/?surah=3&ayah=999","/research/?q=secret","/research/?view=compare&study=../review","/quran/?surah=0&ayah=1"]){
+    assert.ok(!validPlace(link));
+    assert.deepEqual(trail(JSON.stringify([{href:link,label:"bad"}])),[]);
+  }
+  assert.deepEqual(trail("broken"),[]);
+  const save=(data:string,href:string)=>JSON.stringify(advance(data,{href,label:"Saved"}));
+  let raw=save("[]","/quran/?surah=2&ayah=1");
+  raw=save(raw,"/quran/?surah=2&ayah=255");
+  assert.equal(trail(raw).length,1);
+  assert.equal(trail(raw)[0].href,"/quran/?surah=2&ayah=255");
+  for(const row of series.slice(0,25))raw=save(raw,compare(row.id));
+  assert.equal(trail(raw).length,20);
+  assert.equal(trail(raw)[0].href,compare(series[24].id));
+});

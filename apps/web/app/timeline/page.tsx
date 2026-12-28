@@ -14,6 +14,7 @@ export default function Timeline(){
  return <div className="page-container library-page timeline">
   <p className="section-kicker">Turath · 622–680 CE</p><h1>Early Islamic history</h1>
   <p>Follow twelve events and the lives connected to them. The dates link to historical references. The related debates explore questions of meaning and authority.</p>
+  <Link className="history-entry" href="/research/?view=explore">Follow one person through the timeline →</Link>
   <Link className="history-entry" href="/turath/history/">Compare five events in Sunni and Twelver Shia sources →</Link>
   <h2>Biographies</h2>
   <nav className="study-links" aria-label="Biographies">{people.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}</nav>
@@ -21,7 +22,8 @@ export default function Timeline(){
   {events.map(([year,title,text,ids,study,anchor,account])=><article key={anchor} className="library-report" id={anchor} tabIndex={-1}>
     <p className="eyebrow">{year} CE</p>
     <h2>{title}</h2><p>{text}</p>
-    {account && <Link className="history-entry" href={"/turath/history/#"+account}>Compare the accounts →</Link>}
+    {account && <Link className="history-entry" href="/research/?view=explore">Follow one person through the timeline →</Link>
+  <Link className="history-entry" href={"/turath/history/#"+account}>Compare the accounts →</Link>}
     <HistoricalLinks items={eventCitations(anchor,year)}/>
     <nav className="study-links" aria-label={title+" · related pages"}>
       {ids.map(id=><Link key={id} href={"/people/"+id+"/"}>{people.find(p=>p.id===id)?.short}</Link>)}

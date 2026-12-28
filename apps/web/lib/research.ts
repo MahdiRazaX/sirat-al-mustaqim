@@ -1,0 +1,154 @@
+import {publishedStudies} from "./archive-records";
+import {collectionDossier,series,searchDossiers} from "./dossier-collection";
+import {cumulative} from "./cumulative";
+import {comparisonFor} from "./witnesses";
+import {publicResearch,released} from "./public-reader";
+import {evidenceKey} from "./evidence-search";
+import {evidenceOptions} from "./evidence-views";
+import {findReports} from "./report-directory";
+import {reportPath} from "./report-path";
+import {chapters,findChapters} from "./chapters";
+import {readerURL,verseReference,westernDigits} from "./quran-reference";
+import {events,people} from "./history";
+import type {TextIndex} from "./text-study";
+import catalogue from "./library-works.json";
+
+export const paths=[
+  {id:"household",title:"Who belongs to the Household?",label:"The Household",intro:"Begin with a pronoun. Follow the people named in the reports, then ask what membership implies.",
+    steps:[["mubahilah","Who did the Prophet bring?","Read the three groups named in the verse. Which identities come from the reports?"],
+      ["purification","Who is addressed?","Compare the surrounding address with the account of the cloak. Does inclusion settle the boundary?"],
+      ["thaqalayn","What duty follows?","Look for a change from identifying the family to describing what believers owe them."]]},
+  {id:"appointment",title:"Who chooses a leader?",label:"Divine appointment",intro:"Follow the language of appointment from Adam to Abraham and the community.",
+    steps:[["context-2-30","Who does the appointing?","Identify the speaker and the office. What would carry this example into a later period?"],
+      ["imamate","Who is excluded?","Separate the making of a leader from the conditions attached to the covenant."],
+      ["context-21-73","How do leaders guide?","Compare the verb of appointment with the work expected of a leader."],
+      ["ghadir-khumm","What was announced?","Distinguish the wording of the verse from the reports connecting it with Ghadīr."]]},
+  {id:"consultation",title:"What makes a pledge binding?",label:"Consultation",intro:"Compare a command to consult, the first gathering and the later public pledge.",
+    steps:[["context-3-159","Who takes the decision?","Read what comes immediately after the instruction to consult."],
+      ["saqifah","Who was present?","Place the first gathering beside the wider pledge. What does each tell us about consent?"],
+      ["delayed-pledge","When did assent come?","Compare what a delay might establish with what the witnesses actually explain."],
+      ["prophetic-choice","Was the choice open?","Test whether accounts of earlier decisions settle the question of succession."]]},
+  {id:"karbala",title:"From Kufa to Karbala",label:"Karbala",intro:"Trace invitations, constrained choices and testimony. The verses in this journey are thematic parallels.",
+    steps:[["kufa-letters","Who wrote from Kufa?","Distinguish the number of letters from the number of independent witnesses."],
+      ["route-blocked","Could the party turn back?","Look for the point at which an invitation becomes a constraint."],
+      ["water-order","Who controlled the water?","Separate an instruction from its transmission and execution."],
+      ["ashura-eve","Why one more night?","What does a witness tell us about the request, and what does the verse illuminate?"],
+      ["kufa-court","How many witnesses?","Follow the names behind the accounts. Which sources repeat a single route?"]]}
+];
+export function url(params:Record<string,string>={}){
+  const query=new URLSearchParams(Object.entries(params).filter(([,v])=>v)).toString();
+  return "/research/"+(query?"?"+query:"");
+}
+export function compare(study:string,mode="all"){
+  return url({view:"compare",study,mode:mode==="all"?"":mode});
+}
+export function readAt(path:string,step:number){
+  return url({path,step:String(step)});
+}
+export type Query=Record<string,string|string[]|undefined>;
+export function selection(p:Query){
+  const path=paths.find(x=>x.id===p.path)??paths[0];
+  const step=typeof p.step==="string"&&/^[1-9]$/.test(p.step)&&Number(p.step)<=path.steps.length?Number(p.step):1;
+  const q=typeof p.q==="string"?p.q.trim().slice(0,160):"";
+  const view=["read","explore","compare","path"].find(k=>k===p.view)??(q?"explore":"read");
+  const mode=evidenceOptions.find(([k])=>k===p.mode)?.[0]??"all";
+  const id=typeof p.study==="string"?p.study:"mubahilah";
+  return {path,step,q,view,mode,id};
+}
+export async function collection(){
+  if(!released)return [];
+  const rows=publishedStudies(await publicResearch());
+  const current=new Map(rows.map(s=>[s.id,s]));
+  return series.flatMap(entry=>{
+    const study=current.get(entry.id);
+    const dossier=study&&collectionDossier(study);
+    if(!dossier)return [];
+    const note=cumulative(dossier);
+    if(!note)return [];
+    const witness=comparisonFor(note);
+    return [{...entry,dossier,note,witness}];
+  });
+}
+export type Entry=Awaited<ReturnType<typeof collection>>[number];
+const eventMap=new Map([["siffin-responsibility","event-6"],["basra-authority","event-jamal"],
+ ["delayed-pledge","event-2"],["pledge-kinship","event-2"],["successor-precedents","event-3"],
+ ["prophetic-choice","event-2"],["mawla-meaning","event-1"]]);
+export function moments(row:Pick<Entry,"group"|"id">){
+  const point=row.group==="Karbala and the Umayyads"?"event-9":eventMap.get(row.id);
+  return events.filter(e=>point?e[5]===point:e[4]===row.id);
+}
+export function linked(entry:Entry,rows:Entry[]){
+  const {dossier:d,id,topic}=entry;
+  const refs=new Map(d.sources.map(s=>[s.report?.id??s.ref.url,s.ref.work+" · "+s.ref.locator]));
+  return rows.flatMap(other=>{
+    if(other.id===id)return [];
+    const shared=other.dossier.sources.map(s=>refs.get(s.report?.id??s.ref.url)).filter(Boolean);
+    const reason=topic.verse===other.topic.verse?"Same verse · "+topic.verse:
+      shared.length?"Shared source · "+shared[0]:
+      d.parent===other.id||other.dossier.parent===id?"Parent and context study":
+      d.related===other.id||other.dossier.related===id?"Related dossier":
+      d.verses.includes(other.topic.verse)?"Related verse · "+other.topic.verse:"";
+    return reason?[{id:other.id,title:other.topic.name,reason}]:[];
+  });
+}
+export type Hit={title:string;detail:string;href:string};
+export type Section={name:string;hits:Hit[]};
+const aliases:Record<string,string>={
+  husayn:"Hussain Hussein حسين الحسين",ali:"علي علي بن أبي طالب",fatima:"Fatima Fatimah فاطمة الزهراء",
+  muhammad:"Muhammad Mohammed محمد",hasan:"Hassan الحسن",aisha:"Aisha عائشة",umar:"Omar عمر",
+  "abu-bakr":"Abubakr أبو بكر",uthman:"Osman عثمان",muawiyah:"معاوية"
+};
+export function discover(q:string,rows:Entry[],index:TextIndex|null):Section[]{
+  const input=westernDigits(q.trim());
+  const key=evidenceKey(input);
+  if(!key)return [];
+  const terms=key.split(" ");
+  const match=(...fields:string[])=>{
+    const value=evidenceKey(fields.join(" "));
+    return terms.every(t=>value.includes(t));
+  };
+  const exact=verseReference(input);
+  const locator=/^\d+\/\d+\/\d+\/\d+\/?$/.test(input);
+  const numeric=/^\d+[a-z]?$/i.test(input);
+  if(!exact&&!locator&&/^\d+\s*[:：/]\s*\d+$/.test(input))return [];
+  const hit=exact?index?.byRef.get(exact.surah+":"+exact.ayah):null;
+  if(exact&&!hit)return [];
+  const byId=new Set(rows.map(r=>r.id));
+  const verses=hit?[hit]:locator||numeric?[]:index?.lookup(input)??[];
+  const chapterHits=hit||locator?[]:findChapters(input);
+  const quran:Hit[]=[
+    ...chapterHits.map(c=>({title:c.name+" · "+c.arabic,detail:"Surah "+c.number+" · "+c.ayahCount+" verses",href:"/quran/"+c.number+"/"})),
+    ...verses.map(v=>({title:chapters[v.surah-1].name+" · "+v.ref,detail:"Read Arabic and English",href:readerURL(v.surah,v.ayah)}))
+  ];
+  const reports=findReports(input,"","","").filter(r=>r.links.some(l=>byId.has(l.topic.id)));
+  const mapped=new Set(reports.flatMap(r=>r.links.map(l=>l.topic.id)));
+  const topics=new Set(searchDossiers(input,"").map(s=>s.id));
+  const literal=!!exact||locator||numeric;
+  const names=(id:string)=>aliases[id]??"";
+  const foundPeople=people.filter(p=>!literal&&match(p.name,p.id,p.short,names(p.id)));
+  const selected=rows.filter(r=>mapped.has(r.id)||(!numeric&&!locator&&topics.has(r.id))||
+    (!literal&&foundPeople.some(p=>p.topics.includes(r.id))));
+  const scholars:Hit[]=[];
+  const seen=new Set<string>();
+  if(!literal){
+    for(const w of catalogue.works){
+      if(match(w.author,w.title,w.arabic))scholars.push({title:w.author,detail:w.title+" · "+w.arabic,href:w.url});
+    }
+    for(const r of rows)for(const {ref:f} of r.dossier.sources){
+      if(!match(f.work)&&!match(f.edition))continue;
+      if(seen.has(f.work))continue;
+      seen.add(f.work);
+      scholars.push({title:f.work,detail:f.edition+" · "+f.locator,href:f.url});
+    }
+  }
+  const book={name:"Reports",hits:reports.map(r=>({title:r.label,detail:r.tradition+" · "+(r.reading?.title??r.edition),href:reportPath(r.id)}))};
+  const scripture={name:"Quran",hits:quran};
+  const studies={name:"Studies",hits:selected.map(r=>({title:r.question,detail:r.topic.name+" · Quran "+r.topic.verse,href:compare(r.id)}))};
+  return [
+    ...((locator||numeric)?[book,scripture,studies]:exact?[scripture,studies,book]:[studies,scripture,book]),
+    {name:"People",hits:foundPeople.map(p=>({title:p.short,detail:p.years+" CE · Biography",href:"/people/"+p.id+"/"}))},
+    {name:"Events",hits:events.filter(e=>!exact&&!locator&&match(e[0],e[1],e[2],...e[3].map(id=>id+" "+names(id)),e[5]==="event-9"?"كربلاء":""))
+      .map(e=>({title:e[1],detail:e[0]+" CE · Timeline",href:url({view:"explore",event:e[5]})}))},
+    {name:"Authors & works",hits:scholars}
+  ].filter(s=>s.hits.length);
+}

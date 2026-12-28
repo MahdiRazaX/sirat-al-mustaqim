@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
+import { ReadingPlace } from "./my-path";
 import { BookmarkButton } from "./bookmarks";
 import { StudyVerse } from "./quran-reader";
 import { EvidenceBalance } from "./evidence-balance";
@@ -231,11 +232,12 @@ export function EvidenceDesk({study,topic,decision,mode,children}:{
           <strong>{data.mubahilah?"Mubāhalah":topic.name}</strong>
         </nav>
         <div className="desk-actions">
-          <Link href="/search/" aria-label="Search Quran and sources"><Icon name="search"/></Link>
+          <Link href="/research/?view=explore" aria-label="Search Quran and sources"><Icon name="search"/></Link>
           <BookmarkButton label={topic.name} href={"/mizan/"+study.id+"/"}/>
         </div>
       </header>
       <div className="desk-paper">
+        <ReadingPlace href={"/mizan/"+study.id+"/"} label={topic.name}/>
         <header className="desk-title">
           <div>
             <div className="desk-kicker"><Link href={readerURL(study.surah,study.ayah)}>{topic.related?"Related · ":""}{chapter.name} · {topic.verse}</Link>
@@ -261,6 +263,7 @@ export function EvidenceDesk({study,topic,decision,mode,children}:{
             <Link prefetch={false} href={"/turath/reports/?study="+study.id}>Explore hadith and transmission routes →</Link>
           </nav>}
           <nav className="study-links" aria-label="Evidence dossier">
+            <Link prefetch={false} href={"/research/?view=compare&study="+study.id}>Evidence map →</Link>
             <Link prefetch={false} href={"/turath/dossiers/"+study.id+"/#review"}>Cumulative AI review →</Link>
             <Link prefetch={false} href={"/turath/dossiers/"+study.id+"/"}>Read the evidence dossier →</Link>
           </nav>

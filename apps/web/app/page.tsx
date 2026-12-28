@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Resume } from "../components/my-path";
 import { Bookmarks } from "../components/bookmarks";
 import { Opening } from "../components/opening";
 import {topics} from "../lib/topics";
@@ -37,6 +38,13 @@ export default function Home() {
       </nav>
     </div>
     <div className="page-container entrance">
+      <nav className="rp-home" aria-label="Research and saved readings">
+        <Link href="/research/">Guided readings →</Link>
+        <Link href="/research/?view=explore">Explore history →</Link>
+        <Link href="/research/?view=compare">Compare evidence →</Link>
+        <Link href="/research/?view=path">My path →</Link>
+        <Resume/>
+      </nav>
       <nav className="sirat-highlights dl-home" aria-label="Featured readings">
         <Link href="/dalalah/mubahilah/"><span className="eyebrow">Dalālah · 3:61</span>Who is included in “ourselves”? <span aria-hidden="true">→</span></Link>
         <Link href="/mizan/prophetic-choice/"><span className="eyebrow">Mizan · Succession</span>Who was to lead after the Prophet? <span aria-hidden="true">→</span></Link>

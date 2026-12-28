@@ -31,7 +31,7 @@ export default async function ReviewIndex({searchParams}:{searchParams:Promise<P
   const rows=forStatus(selected);
   const query=(name:string)=>reviewPath+"?"+new URLSearchParams({...(q&&{q}),...(group&&{group}),...(name&&{status:name})});
   return <article className="rr fd fd-index">
-    <nav><Link href="/mizan/">← Mīzān</Link><Link href="/turath/dossiers/">Evidence dossiers</Link><Link href="/turath/chains/">Hadith chains</Link><Link href="/turath/witnesses/">Compare accounts</Link><Link href="/turath/witnesses/?view=tests">Test the evidence</Link></nav>
+    <nav><Link href="/mizan/">← Mīzān</Link><Link href="/research/?view=compare">Evidence map</Link><Link href="/turath/dossiers/">Evidence dossiers</Link><Link href="/turath/chains/">Hadith chains</Link><Link href="/turath/witnesses/">Compare accounts</Link><Link href="/turath/witnesses/?view=tests">Test the evidence</Link></nav>
     <header><p className="rr-tag">Mīzān · Cumulative AI review · {total} of {series.length} available</p>
       <h1>What holds up?</h1>
       <p>Compare each finding with the wider Sunni and Twelver evidence. Follow a question to its reasoning, strongest objection and source passages.</p>

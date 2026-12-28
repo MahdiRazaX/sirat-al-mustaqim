@@ -305,3 +305,15 @@
   .home-masthead .sirat-bar { grid-template-columns: minmax(0,1fr) auto; }
   .home-masthead .sirat-actions { grid-column: 2; }
 }
+
+.rp-home{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 22px;padding:12px 0;border-bottom:1px solid #cfc4aa}
+.rp-home a{display:flex;align-items:center;min-height:44px;font-size:18px;line-height:1.32;text-decoration:none}
+.rp-home a:hover{text-decoration:underline}
+.rp-home .rp-resume{width:100%;font-style:italic}
+.quran-source-verse .quran-verse-apparatus{gap:4px 9px;flex-wrap:wrap}
+.quran-source-verse .quran-copy-verse{margin-inline-start:auto}
+@media(max-width:680px){
+ .rp-home{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 9px}
+ .rp-home a{font-size:16px}
+ .rp-home .rp-resume{grid-column:1/-1}
+}
