@@ -7,6 +7,7 @@ import { StudyPassages } from "./quran-reader";
 import { ReadingGuide, PassageLinks } from "./study-guide";
 
 import {LinkedGuides} from "./turath-matches";
+import {reportKey,reportPath} from "../lib/report-path";
 import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { readerURL } from "../lib/quran-reference";
@@ -40,7 +41,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   const [,target,expected] = fragment.split("~");
   const hash = pinned ? target : fragment;
   const topic = hash ? topics.filter(t => hash === t.id || hash.startsWith(t.id + "-")).sort((a,b)=>b.id.length-a.id.length)[0] : undefined;
-  const sequence = mizan && topic && originals.has(topic.id) ? topics.filter(t=>originals.has(t.id)) : topics;
+  const sequence = mizan && originalsOnly ? topics.filter(t=>originals.has(t.id)) : topics;
   const nextTopic = topic ? sequence[(sequence.indexOf(topic) + 1) % sequence.length] : undefined;
 
   const comparisonTopic=crossReadings.find(r=>r.id===topic?.id)?.parent;
@@ -104,24 +105,32 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
   const backLinks=<nav className="study-links back-links" aria-label="Browse">
     {initialId ? <Link href="/mizan/">← All debates</Link>
       : <a href="#directory">← {mizan ? "All debates" : "Sources by topic"}</a>}
-    {mizan && topic && originals.has(topic.id) && <Link href="/mizan/verdicts/">All 16 verdicts</Link>}
+    {mizan && topic && originals.has(topic.id) && <Link href="/mizan/verdicts/">Original debates</Link>}
     {!mizan && !archive && <a href="#archive">All source records</a>}
     {topic && <Link href={mizan ? "/turath/#"+topic.id+"-sources" : "/mizan/"+topic.id+"/"}>{mizan ? "Sources in Turath" : "Debate verdict"}</Link>}
   </nav>;
   const body=<>
     {!mizan && <nav className="study-links" aria-label="Turath collections">
       <Link href="/turath/books/">Books</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link>
-      <Link href="/turath/stories/">Living history</Link>
-      <Link href="/turath/library/">Browse hadith by book</Link>
-      <Link href="/turath/hadith/">Hadith search</Link>
-      <Link href="/explore/">Quran studies</Link>
-      <Link href="/turath/readings/">Books and reports</Link>
-      <Link href="/turath/history/">Five historical comparisons</Link>
-      <Link href="/timeline/">Timeline and biographies</Link>
+      <Link href="/turath/dossiers/">Evidence dossiers</Link>
     </nav>}
     {directory ? <header className="reader-title">
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
-      <h1>{originalsOnly ? "16 cumulative verdicts" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
+      <h1>{originalsOnly ? "Original debates" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
+      {!mizan && <nav className="turath-start" aria-label="Find sources">
+        <Link href="/turath/reports/">Hadith records<small>Trace narrators and compare accounts</small></Link>
+        <Link href="/turath/hadith/">Search hadith<small>Search Sunni and Twelver Shia collections</small></Link>
+        <Link href="/turath/library/">Browse books<small>Find a Twelver Shia work or numbered report</small></Link>
+        <Link href="/timeline/">Explore history and people<small>Read the timeline and biographies</small></Link>
+      </nav>}
+      {!mizan && <details className="dl-fold"><summary>More reading collections</summary>
+        <nav className="study-links" aria-label="Reading collections">
+          <Link href="/turath/stories/">Illustrated stories</Link>
+          <Link href="/turath/history/">Historical comparisons</Link>
+          <Link href="/turath/readings/">Books and reports</Link>
+          <Link href="/explore/">Quran studies</Link>
+        </nav>
+      </details>}
     </header> : !desk && <>
       {backLinks}
       <h1 className="sr-only">{topic?.name ?? (mizan ? "Mizan" : "Turath")}</h1>
@@ -203,6 +212,7 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
             <p className="eyebrow">{ref.tradition} · {ref.edition}</p>
             <h4><a href={ref.url}>{ref.work}</a></h4>
             <p className="report-locator">{ref.locator}</p>
+            {study.edition && reportKey(ref.url) && <Link prefetch={false} href={reportPath(reportKey(ref.url)!)}>Report details and study links →</Link>}
             {(study.guide || ref.note) && <p>{ref.note ?? ref.question}</p>}
             <PassageLinks study={study} target={ref.id}/>
             <CitationLinks study={study} source={ref.id} mizan={mizan}/>

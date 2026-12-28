@@ -6,6 +6,7 @@ import { BookmarkButton } from "./bookmarks";
 import { StudyVerse } from "./quran-reader";
 import { EvidenceBalance } from "./evidence-balance";
 import { chapters } from "../lib/chapters";
+import {notesById, termPath,primaryFor} from "../lib/words";
 import { topics } from "../lib/topics";
 import { areas, reassessments, sourcesById } from "../lib/reassessment";
 import { people } from "../lib/history";
@@ -19,7 +20,7 @@ import "./evidence-desk.css";
 type Decision = NonNullable<ReturnType<typeof debateFor>>;
 type Topic = typeof topics[number];
 type RecordRef = VerseStudy["references"][number];
-type Pane = "Quran" | "Tafsir" | "Hadith" | "Accounts" | "Lives" | "Mizan";
+type Pane = "Words" | "Quran" | "Tafsir" | "Hadith" | "Accounts" | "Lives" | "Mizan";
 type Reading = {label:string;title:string;body?:string;href:string;link?:string};
 
 const symbols={
@@ -55,7 +56,7 @@ function Rail({study,area}:{study:VerseStudy;area:string}){
         </details>)}
       </nav>
       <nav className="desk-tools" aria-label="Study tools">
-        <Link href="/#bookmarks">Bookmarks</Link>
+        <Link href="/dalalah/">Dalālah · Word studies</Link><Link href="/#bookmarks">Bookmarks</Link>
         <Link href={"/contribute/?study="+study.id}><Icon name="upload"/>Contribute a source</Link>
       </nav>
     </div>
@@ -112,6 +113,7 @@ function material(study:VerseStudy,decision:Decision){
   const karbala=decision.reassessment.area==="Karbala";
   const profiles=people.filter(p=>p.topics.includes(study.id) || (mubahilah&&["ali","muhammad"].includes(p.id)) || (karbala&&p.id==="husayn"));
   const panes:Pane[]=["Quran"];
+  if(notesById.get(study.id)?.verse===study.surah+":"+study.ayah)panes.push("Words");
   if(commentary.length)panes.push("Tafsir");
   if(accounts.length)panes.push(history?"Accounts":"Hadith");
   if(profiles.length)panes.push("Lives");
@@ -122,6 +124,32 @@ function material(study:VerseStudy,decision:Decision){
 
 function EvidencePanel({study,decision,pane,data}:{study:VerseStudy;decision:Decision;pane:Pane;data:ReturnType<typeof material>}){
   const {mubahilah,karbala,commentary,accounts,reports,profiles}=data;
+  if(pane==="Words"){
+    const note=notesById.get(study.id);
+    if(!note)return null;
+    return <div className="dl-pane">
+      <span className="desk-kicker">Dalālah · Quran {note.verse}</span>
+      <h2><bdi lang="ar" dir="rtl">{note.form}</bdi> {note.gloss}</h2>
+      <p><strong>Root </strong><bdi lang="ar" dir="rtl">{[...note.root].join(" ")}</bdi> · {note.grammar}</p>
+      <p>{note.reading}</p>
+      <nav className="dl-links" aria-label="Study this word">
+        <Link prefetch={false} href={termPath(study.id)}>Open word study →</Link>
+        {note.deep&&note.deep!==study.id&&<Link prefetch={false} href={termPath(note.deep)}>Compare {notesById.get(note.deep)?.gloss} →</Link>}
+        {primaryFor(note.verse).filter(([k])=>k!==study.id&&k!==note.deep).map(([k,name])=><Link key={k} href={termPath(k)}>{name} →</Link>)}
+      </nav>
+      <details className="dl-fold"><summary>How the two readings affect this question</summary>
+        {(["shia","sunni"] as const).map(key=>{
+          const view=evidenceFor(study,key,decision);
+          if(!view)return null;
+          return <section key={key}><h3>{key==="shia"?"Twelver Shia":"Sunni"} evidence</h3>
+            <p>{view.reason}</p>
+            {view.records.map(r=><a key={r.id} href={r.url}>{r.work} · {r.locator} ↗</a>)}
+          </section>;
+        })}
+        <h3>What would change the finding?</h3><p>{decision.test}</p>
+      </details>
+    </div>;
+  }
   if(pane==="Quran"){
     const related=evidenceFor(study,"quran",decision)?.verses.slice(1)??[];
     return <>
@@ -158,7 +186,7 @@ function EvidencePanel({study,decision,pane,data}:{study:VerseStudy;decision:Dec
     }
     if(mubahilah){
       for(const item of items){
-        if(item.title.startsWith("Ibn Kathīr"))item.body="Ibn Kathīr places the invitation in the delegation’s dispute about Jesus (peace be upon him).";
+        if(item.title.startsWith("Ibn Kathīr") && item.href.includes("en-tafisr"))item.body="Ibn Kathīr places the invitation in the delegation’s dispute about Jesus (peace be upon him).";
         if(item.title==="An Enlightening Commentary")item.body="This commentary places Imam ʿAlī (peace be upon him) under “ourselves” in the invitation.";
       }
     }
@@ -218,17 +246,24 @@ export function EvidenceDesk({study,topic,decision,mode,children}:{
           <a className="desk-scale" href={matrix} aria-label="Go to the evidence scale"><EvidenceBalance direction="balanced"/></a>
         </header>
         {mode==="all"&&<>
-          <div className="desk-switch" role="group" aria-label="Study material">
+          <div className="desk-switch" data-size={data.panes.length} role="group" aria-label="Study material">
             {data.panes.map(p=><button key={p} type="button" aria-pressed={pane===p} aria-controls="desk-reading" onClick={()=>setPane(p)}>{p}</button>)}
           </div>
           <section className="desk-reading" aria-live="polite" id="desk-reading">
             <EvidencePanel study={study} decision={decision} data={data} pane={pane}/>
           </section>
           <Link className="desk-insight" href={data.mubahilah?"/turath/stories/mubahilah/#argument":matrix} prefetch={false}>
-            <span><span className="desk-kicker">The Twelver reading</span>
+            <span><span className="desk-kicker">{data.mubahilah?"The Twelver reading":"Weigh the arguments"}</span>
               {data.mubahilah?"Why does the choice of these four matter for guidance after the Prophet?":decision.reassessment.outcome==="open"?"Why does the combined evidence leave this question open?":"How do the sources support this finding?"}</span>
             <Icon name="arrow"/>
           </Link>
+          {data.reports.length>0 && !study.id.startsWith("context-") && <nav className="study-links" aria-label="Report research">
+            <Link prefetch={false} href={"/turath/reports/?study="+study.id}>Explore hadith and transmission routes →</Link>
+          </nav>}
+          <nav className="study-links" aria-label="Evidence dossier">
+            <Link prefetch={false} href={"/turath/dossiers/"+study.id+"/#review"}>Cumulative AI review →</Link>
+            <Link prefetch={false} href={"/turath/dossiers/"+study.id+"/"}>Read the evidence dossier →</Link>
+          </nav>
           <div className="desk-credit">
             <span>AI analysis · Source comparison</span>
             <BookmarkButton label={topic.name} href={"/mizan/"+study.id+"/"}/>

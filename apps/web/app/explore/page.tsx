@@ -1,5 +1,6 @@
 import {LinkedGuides} from "../../components/turath-matches";
 import Link from "next/link";
+import {WordHits} from "../../components/word-finder";
 import {chapters} from "../../lib/chapters";
 import {topics} from "../../lib/topics";
 import {stories} from "../../lib/stories";
@@ -7,7 +8,7 @@ import {westernDigits,verseReference} from "../../lib/quran-reference";
 import {studies,readingsFor,type ThemeStudy} from "../../lib/theme-studies";
 import {getReadings} from "../../lib/reading-index";
 import {boundaries,keyOf,openingChapters,type TextIndex,type VerseRow} from "../../lib/text-study";
-import {matchingReadings,Commentaries,RelatedMizan} from "../../components/explore-entry";
+import {WordLinks,matchingReadings,Commentaries,RelatedMizan} from "../../components/explore-entry";
 import {qlink,plink,wlink,format,VerseCard,PhraseIndex,TextMethod,SourceCredit} from "../../components/verse-lens";
 import "../fieldwork.css";
 
@@ -41,6 +42,7 @@ function VerseFile({index,row}:{index:TextIndex;row:VerseRow}){
  return <>
   <h2>{chapters[row.surah-1].name} · {row.ref}</h2>
   <VerseCard row={row} study={false}/>
+  <div className="dl-links"><WordLinks verse={row.ref}/></div>
   <nav className="fw-back">{prev&&<Link href={qlink(prev.ref)}>← {prev.ref}</Link>}{next&&<Link href={qlink(next.ref)}>{next.ref} →</Link>}</nav>
   {(articles.length>0||debates.length>0||accounts.length>0)&&<section>
    <h2>Linked research</h2>
@@ -150,9 +152,10 @@ export default async function Index({searchParams}:Props){
    <input id="verse-query" type="search" required dir="auto" name="q" placeholder="24:35, نور, the unseen…" defaultValue={params.get("ref")||params.get("q")||params.get("word")||params.get("pair")||""} maxLength={120}/>
    <button>Explore</button>
   </form>
-  <nav className="fw-back fw-quick"><Link href={qlink("24:35")}>24:35</Link><Link href={route+"?q=نور"} lang="ar" dir="rtl">نور</Link><Link href={route+"?view=letters"}>Opening letters</Link><Link href={route+"?view=pairs"}>Shared phrases</Link><Link href={plink("على نور")}>Compare “upon light”</Link></nav>
+  <WordHits query={params.get("word")||params.get("q")||params.get("pair")||""}/>
+  <nav className="fw-back fw-quick"><Link href="/dalalah/">Dalālah · Word studies</Link><Link href={qlink("24:35")}>24:35</Link><Link href={route+"?q=نور"} lang="ar" dir="rtl">نور</Link><Link href={route+"?view=letters"}>Opening letters</Link><Link href={route+"?view=pairs"}>Shared phrases</Link><Link href={plink("على نور")}>Compare “upon light”</Link></nav>
   <div id="results">{active?(data?<Results index={data.index} params={params}/>:<p role="status">The verified Quran snapshot is unavailable. <Link href={route}>Read the source studies</Link></p>):<>
-   <p>{studies.length} studies follow Quranic language through Twelver and Sunni sources. Each identifies what the reports add and where the evidence runs out.</p>
+   <p>These {studies.length} thematic readings are separate from the {topics.length} Mizan studies. They follow Quranic language through Twelver and Sunni sources. Each identifies what the reports add and where the evidence runs out.</p>
    <nav className="fw-back" aria-label="Reading sections">{sections.map(s=>
     <a href={"#"+s.key} key={s.key}>{s.title} · {s.items.length} ↓</a>)}</nav>
    {sections.map(s=><section key={s.key} id={s.key}><h2>{s.title}</h2>

@@ -6,14 +6,12 @@ import { useEffect, useRef, useState } from "react";
 import { BookmarkButton, OpeningVerse } from "./bookmarks";
 import { readerURL } from "../lib/quran-reference";
 
-const navigation = [["Quran", "/quran"], ["Mizan", "/mizan"], ["Turath", "/turath"]] as const;
+const navigation = [["Read Quran", "/quran"], ["Compare arguments", "/mizan"], ["Find sources", "/turath"]] as const;
 const browse = [
-  ["Search the collection","/search/"], ["Research index", "/explore/"],
-  ["Hadith library","/turath/hadith/"], ["Twelver report index","/turath/library/"],
-  ["Books","/turath/books/"], ["Duas","/turath/duas/"], ["Ziyarat","/turath/ziyarat/"],
-  ["Stories","/turath/stories/"],
-  ["History and people","/timeline/"], ["Bookmarks","/#bookmarks"],
-  ["Contribute","/contribute/"], ["Review desk","/review/"], ["Methodology","/methodology/"]
+  ["Read", [["Search the collection","/search/"],["Bookmarks","/#bookmarks"],["Stories","/turath/stories/"],["History and people","/timeline/"]]],
+  ["Research", [["Mīzān · Cumulative review","/mizan/review/"],["Dalālah · Word studies","/dalalah/"],["Research index","/explore/"],["Hadith library","/turath/hadith/"],["Twelver report index","/turath/library/"]]],
+  ["Turath", [["Books","/turath/books/"],["Duas","/turath/duas/"],["Ziyarat","/turath/ziyarat/"],["Evidence dossiers","/turath/dossiers/"]]],
+  ["Project", [["Methodology","/methodology/"],["Contribute","/contribute/"],["Review desk","/review/"]]]
 ] as const;
 const stories:Record<string,string>={
   "/turath/stories": "Turath stories",
@@ -53,12 +51,11 @@ export function Shell({children}:{children:React.ReactNode}) {
 
   const links=navigation.map(([label,href])=>indexLink(label,href));
   const toggle=<button type="button" className="sirat-menu" ref={menuButton}
-    aria-label={menuOpen?"Close":narrative?"Explore":"Menu"} aria-expanded={menuOpen}
+    aria-label={menuOpen?"Close":"Menu"} aria-expanded={menuOpen}
     aria-controls={menuOpen?"mobile-navigation":undefined} onClick={()=>setMenuOpen(!menuOpen)}>
     <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">
       <path d={menuOpen?"M5 5l14 14M5 19 19 5":"M2 7.5h20M2 15.5h20"}/>
     </svg>
-    {narrative&&<span>{menuOpen?"Close":"Explore"}</span>}
   </button>;
   return <>
     <a className="skip-link" href="#main-content" onClick={event=>{
@@ -67,32 +64,34 @@ export function Shell({children}:{children:React.ReactNode}) {
       main?.focus({preventScroll:true});
       main?.scrollIntoView({block:"start"});
     }}>Skip to content</a>
-    <header className={"site-header sirat-header"+(narrative?" story-masthead":home?" home-masthead":"")} onBlur={e=>{
+    <header className={"site-header sirat-header"+(home?" home-masthead":"")} onBlur={e=>{
       if(e.relatedTarget && !e.currentTarget.contains(e.relatedTarget))closeMenu();
     }} onKeyDown={event=>{
       if(menuOpen && event.key==="Escape"){closeMenu();menuButton.current?.focus();}
     }}>
       <div className="sirat-bar">
-        {narrative&&toggle}
         <Link href="/" className="sirat-wordmark" aria-label="Ṣirāṭ al-Mustaqīm home" onClick={closeMenu}>
           <strong>Ṣirāṭ al-Mustaqīm</strong>
           <span lang="ar" dir="rtl">الصراط المستقيم</span>
         </Link>
-        {!narrative&&<nav className="sirat-primary" aria-label="Primary">{links}</nav>}
+        <nav className="sirat-primary" aria-label="Primary">{links}</nav>
         <div className="sirat-actions">
-          {!home&&<Link href="/search/" aria-label="Search Quran and sources" onClick={closeMenu}>
+          {<Link href="/search/" aria-label="Search Quran and sources" onClick={closeMenu}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>
             </svg>
           </Link>}
           {home&&<BookmarkButton href={readerURL(1,ayah)} label={"Al-Fātiḥah · 1:"+ayah}/>}
           {narrative&&<BookmarkButton href={section+"/"} label={stories[section]??"Turath · "+section.split("/").pop()?.replaceAll("-"," ")}/>}
-          {!narrative&&toggle}
+          {toggle}
         </div>
       </div>
       {menuOpen&&<nav id="mobile-navigation" className="sirat-panel" aria-label="Explore the site">
         <div>{links}</div>
-        {browse.map(([label,href])=><Link key={href} href={href} onClick={closeMenu}>{label}</Link>)}
+        {browse.map(([label,items])=><section className="dl-menu" key={label}>
+          <p className="eyebrow">{label}</p>
+          {items.map(([name,href])=><Link key={href} href={href} onClick={closeMenu}>{name}</Link>)}
+        </section>)}
       </nav>}
     </header>
     <OpeningVerse.Provider value={{ayah,select}}>
@@ -106,7 +105,7 @@ export function Shell({children}:{children:React.ReactNode}) {
           <p className="muted"><i>Guide us to the Straight Path.</i><br/><Link href={readerURL(1,6)}>Al-Fātiḥah · 1:6</Link></p>
         </div>
         <div className="footer-links">
-          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/explore/">Research index</Link></div>
+          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/explore/">Research index</Link><Link href="/dalalah/">Dalālah</Link></div>
           <div><span className="eyebrow">About</span><Link href="/about/">About the project</Link><Link href="/methodology/">Methodology</Link><Link href="/licenses/">Licenses &amp; sources</Link><Link href="/#bookmarks">Bookmarks</Link></div>
         </div>
       </div>

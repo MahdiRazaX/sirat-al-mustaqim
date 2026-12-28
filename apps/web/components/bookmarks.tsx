@@ -31,7 +31,7 @@ function valid(value:unknown): value is Bookmark {
   if (!value || typeof value!=="object" || !("href" in value) || !("label" in value)) return false;
   return typeof value.href==="string" && typeof value.label==="string"
     && value.label.trim().length>0 && value.label.length<=240
-    && /^\/(?:mizan\/[a-z0-9-]+\/|turath\/stories\/(?:[a-z0-9-]+\/)?|quran\/\?surah=\d{1,3}&ayah=\d{1,3})$/.test(value.href);
+    && /^\/(?:(?:mizan|dalalah)\/[a-z0-9-]+\/|turath\/stories\/(?:[a-z0-9-]+\/)?|quran\/\?surah=\d{1,3}&ayah=\d{1,3})$/.test(value.href);
 }
 
 function parse(input:string|null) {

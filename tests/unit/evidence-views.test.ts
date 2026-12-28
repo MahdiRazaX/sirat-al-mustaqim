@@ -6,7 +6,7 @@ import updates from "../../research/editions/updates.json";
 import {validUpdates} from "../../apps/web/lib/research-updates";
 import {additionalEditions,extended,groups} from "../../apps/web/lib/expanded";
 import {authentication,evidenceFor,evidenceOptions} from "../../apps/web/lib/evidence-views";
-import {publishedStudies} from "../../apps/web/components/archive";
+import {publishedStudies} from "../../apps/web/lib/archive-records";
 import {chapters} from "../../apps/web/lib/chapters";
 import {reassessments,sourcesById,works,areas,sections,supplement} from "../../apps/web/lib/reassessment";
 import {debateFor,debates} from "../../apps/web/lib/debates";
@@ -88,10 +88,10 @@ test("all 500 reviewed views use the right scope and disappear on a new edition"
 });
 
 test("100 distinct reassessments commit to the source records and their underlying editions",()=>{
-  assert.deepEqual([reassessments.size,areas.length,sections.length,works.length,sourcesById.size],[100,7,22,15,97]);
+  assert.deepEqual([reassessments.size,areas.length,sections.length,works.length,sourcesById.size],[100,7,22,19,103]);
   const rows=[...reassessments.values()];
   assert.equal(new Set(rows.map(a=>a.reason)).size,100);
-  assert.equal(new Set(rows.flatMap(a=>a.refs)).size,97);
+  assert.equal(new Set(rows.flatMap(a=>a.refs)).size,103);
   assert.deepEqual(rows.filter(a=>a.outcome==="open").map(a=>a.id).sort(),["imamate","prophetic-choice","purification","succession","wilayah"]);
   assert.equal(rows.filter(a=>a.outcome==="same").length,95);
   for(const {revision,...r} of rows){

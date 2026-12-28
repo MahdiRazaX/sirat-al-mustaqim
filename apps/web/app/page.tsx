@@ -1,15 +1,16 @@
 import Link from "next/link";
 import { Bookmarks } from "../components/bookmarks";
 import { Opening } from "../components/opening";
-import { TopicList } from "../components/topic-list";
+import {topics} from "../lib/topics";
+import {areas} from "../lib/reassessment";
 import manifest from "../lib/library-works.json";
 import { publicChapter, released } from "../lib/public-reader";
 
 export const metadata={alternates:{canonical:"/"}};
 const doors = [
-  ["/quran/", "Quran", "القرآن", "Read in Arabic and English", "114 surahs · 6,236 verses"],
-  ["/mizan/", "Mizan", "الميزان", "Weigh the arguments", "100 studies · 7 subjects"],
-  ["/turath/", "Turath", "التراث", "Trace a claim to its source", manifest.count.toLocaleString("en-US")+" report links"],
+  ["/quran/", "Quran", "القرآن", "Read Quran in Arabic and English", "114 surahs · 6,236 verses"],
+  ["/mizan/", "Mizan", "الميزان", "Compare Sunni and Twelver Shia arguments", topics.length+" studies · "+areas.length+" subjects"],
+  ["/turath/", "Turath", "التراث", "Find hadith, books and historical sources", manifest.count.toLocaleString("en-US")+" report links"],
 ];
 
 export default function Home() {
@@ -36,33 +37,28 @@ export default function Home() {
       </nav>
     </div>
     <div className="page-container entrance">
+      <nav className="sirat-highlights dl-home" aria-label="Featured readings">
+        <Link href="/dalalah/mubahilah/"><span className="eyebrow">Dalālah · 3:61</span>Who is included in “ourselves”? <span aria-hidden="true">→</span></Link>
+        <Link href="/mizan/prophetic-choice/"><span className="eyebrow">Mizan · Succession</span>Who was to lead after the Prophet? <span aria-hidden="true">→</span></Link>
+      </nav>
+      <nav className="dl-start" aria-label="Reading shortcuts">
+        <div><h2>Read the Quran</h2>
+          <Link href="/quran/1/">Al-Fātiḥah</Link><Link href="/quran/?ref=2:255">Ayat al-Kursi</Link>
+          <Link href="/explore/">Verse and phrase index</Link>
+        </div>
+        <div><h2>Study an argument</h2>
+          <Link href="/mizan/">All {topics.length} Mizan studies</Link>
+          <Link href="/mizan/review/">Cumulative evidence review</Link>
+          <Link href="/dalalah/">Dalālah · Word studies</Link>
+          <Link href="/mizan/ghadir-khumm/">Ghadir Khumm</Link>
+        </div>
+        <div><h2>Follow the sources</h2>
+          <Link href="/turath/hadith/">Search hadith</Link>
+          <Link href="/turath/stories/">Read the stories</Link>
+          <Link href="/timeline/">Timeline and biographies</Link>
+        </div>
+      </nav>
       <Bookmarks/>
-      <nav className="sirat-highlights" aria-label="Featured readings">
-        <Link href="/explore/"><span className="eyebrow">Research index</span>Explore the Quran by verse <span aria-hidden="true">→</span></Link>
-        <Link href="/turath/stories/mubahilah/"><span className="eyebrow">Living history</span>Who came to Mubāhalah? <span aria-hidden="true">→</span></Link>
-      </nav>
-      <nav className="study-links" aria-label="Reading shortcuts">
-        <Link href="/quran/1/">Al-Fātiḥah</Link>
-        <Link href="/quran/?ref=2:255">Ayat al-Kursi</Link>
-        <Link href="/mizan/ghadir-khumm/">Ghadir Khumm</Link>
-        <Link href="/turath/hadith/">Search hadith</Link>
-        <Link href="/turath/library/">Twelver report index</Link>
-        <Link href="/turath/history/">Five historical comparisons</Link>
-        <Link href="/timeline/">Timeline and biographies</Link>
-      </nav>
-      <Link className="succession-feature" href="/mizan/prophetic-choice/">
-        <span><small>Succession · A cumulative assessment</small><strong>Who was to lead after the Prophet?</strong></span>
-        <span>Test the evidence →</span>
-      </Link>
-      <section aria-labelledby="studies-title" className="front-topics">
-        <p className="section-kicker">Mizan</p><h2 id="studies-title">Debates by topic</h2>
-        <p>Compare the evidence for each reading and see which questions remain open.</p>
-        <Link className="review-index-link" href="/mizan/verdicts/">Read the 16 cumulative verdicts →</Link>
-        <details className="all-home-studies">
-          <summary>Browse all 100 studies</summary>
-          <TopicList/>
-        </details>
-      </section>
       <aside className="perspective-note">
         <p>Our starting point is Twelver Shia. Each debate compares Sunni and Twelver Shia sources. AI wrote and checked the arguments. Independent scholarly review is pending.</p>
         <Link href="/methodology/">How we decide</Link>

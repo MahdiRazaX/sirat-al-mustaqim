@@ -1,0 +1,83 @@
+import {test,expect} from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import {mainWords} from "../../apps/web/lib/words";
+import catalogue from "../../research/editions/catalogue.json";
+import updates from "../../research/editions/updates.json";
+import {validUpdates} from "../../apps/web/lib/research-updates";
+import {createHash} from "node:crypto";
+
+const changes=validUpdates(updates,catalogue);
+const editions=catalogue.map(e=>{
+ const u=changes.find(x=>x.id===e.id);
+ return u?{...e,digest:createHash("sha256").update(JSON.stringify(u)).digest("hex"),issued:u.issued,analysis:{...e.analysis,...u.analysis}}:e;
+});
+const studies=editions.map(e=>{
+ const [surah,ayah]=e.verse.split(":").map(Number);
+ return {id:e.id,surah,ayah,scope:e.claim,title:e.question,review:"pending",method:e.method,
+   references:e.citations.map(r=>({...r,question:r.work}))};
+});
+test.use({viewport:{width:390,height:844},hasTouch:true,isMobile:true,reducedMotion:"reduce"});
+test("all word studies, both directions of text and the paired reading work on phone and desktop",async({page})=>{
+ test.setTimeout(90000);
+ const errors:string[]=[];
+ page.on("pageerror",e=>errors.push(e.message));
+ await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+ const audit=async()=>{
+   const a=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
+   expect(a.violations.map(v=>[v.id,v.nodes.map(n=>n.target)])).toEqual([]);
+ };
+ await page.goto("/mizan/");
+ await expect(page.locator(".dl-counts")).toContainText("95 Findings");
+ await page.locator(".dl-scope summary").tap();
+ await expect(page.locator(".dl-scope")).toContainText("34 verse studies and 50 further questions");
+ await page.locator(".dl-filter summary").tap();
+ for(const [name,count] of [["Original debates",16],["Verse studies",34],["Additional questions",50]] as const){
+   await page.getByLabel("Study area").selectOption(name);
+   await expect(page.locator(".directory-actions")).toContainText("of "+count+" studies");
+ }
+ await page.getByRole("button",{name:"Clear filters"}).tap();
+ await page.getByRole("button",{name:"5 Open"}).tap();
+ await expect(page.locator(".study-directory li")).toHaveCount(5);
+ await page.reload();
+ await expect(page.locator(".study-directory li")).toHaveCount(5);
+ await page.getByRole("button",{name:"Clear filters"}).tap();
+ await page.getByLabel("Find a topic or verse").fill("anfusana");
+ await page.locator('.study-directory h3 a[href="/mizan/mubahilah/"]').tap();
+ await page.getByRole("button",{name:"Words",exact:true}).tap();
+ await expect(page.locator(".dl-pane")).toContainText("ن ف س");
+ await page.locator(".dl-pane summary").tap();
+ await expect(page.locator(".dl-pane section")).toHaveCount(2);
+ await audit();
+ await page.getByRole("link",{name:"Open word study →"}).tap();
+ await page.getByRole("button",{name:/^Bookmark Dalālah/}).tap();
+ await expect(page.getByRole("button",{name:/^Bookmark Dalālah/})).toHaveAttribute("aria-pressed","true");
+ await expect(page.locator(".dl-context > div")).toHaveCount(5);
+ await expect(page.locator('.dl-context a[href*="wordmorphology"]')).toHaveCount(3);
+ await page.locator(".dl-article .dl-way a").last().tap();
+ await expect(page.locator("#weigh")).toBeInViewport();
+ await audit();
+ await page.goto("/dalalah/");
+ await expect(page.locator(".dl-index a")).toHaveCount(10);
+ await page.getByRole("searchbox").fill("نَفْس");
+ await expect(page.locator(".dl-index a")).toHaveCount(1);
+ await page.getByRole("searchbox").fill("٣:٦١");
+ await expect(page.locator(".dl-index a")).toHaveCount(1);
+ await page.getByRole("button",{name:"Clear",exact:true}).tap();
+ await expect(page.locator(".dl-groups a")).toHaveCount(100);
+ await audit();
+ for(const [id] of mainWords){
+   await page.goto("/dalalah/"+id+"/");
+   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
+   await page.locator("main details").evaluateAll(items=>items.forEach(item=>item.setAttribute("open","")));
+   for(const width of [320,390,768,1440]){
+     await page.setViewportSize({width,height:840});
+     await page.evaluate(async()=>{await document.fonts.ready;await new Promise<void>(r=>requestAnimationFrame(()=>r()));});
+     await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth),{message:id+" "+width}).toBeLessThanOrEqual(width);
+   }
+ }
+ await page.goto("/explore/?word=وانفسنا");
+ await expect(page.locator('nav[aria-label="Matching word studies"] a[href="/dalalah/mubahilah/"]')).toBeVisible();
+ await page.goto("/mizan/occultation/");
+ await expect(page.getByRole("link",{name:/^Next debate/}).first()).toHaveAttribute("href","/mizan/prophetic-choice/");
+ expect(errors).toEqual([]);
+});

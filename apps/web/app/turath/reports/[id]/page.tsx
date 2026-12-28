@@ -1,0 +1,66 @@
+import Link from "next/link";
+import {notFound} from "next/navigation";
+import {byId,reports,type ReportPage} from "../../../../lib/report-directory";
+import {reportPath} from "../../../../lib/report-path";
+import {readerURL} from "../../../../lib/quran-reference";
+import "../reports.css";
+
+type Props={params:Promise<{id:string}>};
+export function generateStaticParams(){return reports.map(({id})=>({id}));}
+export const dynamicParams=false;
+export async function generateMetadata({params}:Props){
+  const r=byId.get((await params).id);
+  if(!r)notFound();
+  return {title:(r.reading?.title??r.label)+" · Turāth",alternates:{canonical:reportPath(r.id)}};
+}
+function Chain({row,marks}:{row:ReportPage;marks:string[]}){
+  return <div className="rr-routes">{row.routes.map((route,i)=>
+    <ol key={i} aria-label={"Selected route "+(i+1)}>{route.map((name,j)=>
+      <li key={j}>{marks.includes(name)?<mark>{name} · shared</mark>:name}</li>)}</ol>)}</div>;
+}
+export default async function Report({params}:Props){
+  const r=byId.get((await params).id);
+  if(!r)notFound();
+  const note=r.reading;
+  const marks=note?.shared??[];
+  const parallel=(note?.parallels??[]).map(k=>byId.get(k)!);
+  const grade=note?.grade||r.assessment||r.passage?.grade;
+  return <article className="rr">
+    <nav><Link href="/turath/reports/">← All reports</Link><Link href="/turath/hadith/">Hadith search</Link></nav>
+    <header>
+      <p className="rr-tag">{r.tradition} · {note?note.focus:r.passage?.kind??"Source record"}</p>
+      <h1>{note?.title??r.work}</h1><p>{r.label}</p>
+      <nav><a href={r.url}>Open source edition ↗</a>
+        {r.url.startsWith("https://thaqalayn.com/hadith/")&&<a href={r.url.replace("/hadith/","/ar/hadith/")}>Arabic edition ↗</a>}</nav>
+      <small>{r.edition}</small>
+    </header>
+    {r.passage&&<p>Find in Arabic · <bdi lang="ar" dir="rtl">{r.passage.term}</bdi> · {r.passage.kind}</p>}
+    {note?<div className="rr-pair"><section><h2>What it supports</h2><p>{note.finding}</p></section>
+      <section><h2>Where the argument stops</h2><p>{note.limit}</p></section></div>:
+      <p>{r.passage?.summary||r.note||"This record locates the source. A close reading of this passage has yet to be added here."}</p>}
+    <section><h2>Transmission</h2>
+      {r.routes.length?<><p>Selected links run from later transmitters toward the attributed speaker or witness. Highlighted names identify overlap within the displayed routes or with a comparison below.</p>
+        <Chain row={r} marks={marks}/></>:<p>No chain has been mapped for this record. Its independence remains unassessed here.</p>}
+      <p><b>Grading and attribution</b> · {grade||"No individual grade recorded here."}</p>
+    </section>
+    {!!parallel.length&&<section><h2>Compare the accounts</h2>
+      <p>Compare the wording, speaker and occasion. Unmarked routes may still depend on each other.</p>
+      {parallel.map(p=>{
+        const overlap=marks.filter(n=>p.reading?.shared?.includes(n));
+        return <details key={p.id}><summary>{p.label}</summary>
+          {(p.reading?.finding||p.note)&&<p>{p.reading?.finding??p.note}</p>}
+          {!!p.routes.length&&<Chain row={p} marks={overlap}/>}
+          <Link href={reportPath(p.id)}>Read this record →</Link></details>;
+      })}</section>}
+    <section><h2>Related studies</h2>
+      <p>Links reflect the 27 December 2026 review. A thematic link is a reading suggestion. Dossier comparisons are supplementary. Check each current scale for its evidence.</p>
+      {r.links.map(({topic,role})=>{
+        const [s,a]=topic.verse.split(":").map(Number);
+        return <div key={topic.id} className="rr-study">
+          <Link href={"/mizan/"+topic.id+"/"}>{topic.name}</Link>
+          <small>{role}</small><Link prefetch={false} href={"/turath/dossiers/"+topic.id+"/"}>Evidence dossier</Link><Link href={readerURL(s,a)}>Quran {topic.verse}</Link></div>;
+      })}
+    </section>
+    <p className="rr-fine">AI research · OpenAI Codex · 27 December 2026 · No human endorsement. This record links to its digital edition. Grades apply to the cited version. Some entries are attributed addresses or Companion judgments. The chain display is selective and does not establish authenticity.</p>
+  </article>;
+}

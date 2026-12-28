@@ -33,7 +33,7 @@ export default async function Page({searchParams}:Props){
     shia?searchShia(q,language,shiaPage).catch(()=>null):null
   ]);
   return <article className="page-container library-page">
-    <nav className="study-links"><Link href="/turath/">← Turath</Link><Link href="/turath/library/">Twelver Shia report index</Link><Link href="/turath/readings/">Books and reports</Link><Link href="/turath/stories/">Living history</Link><Link href="/turath/#archive">Source index</Link><Link href="/timeline/">History and people</Link></nav>
+    <nav className="study-links"><Link href="/turath/">← Turath</Link><Link href="/turath/reports/">Hadith records and chains</Link><Link href="/turath/library/">Twelver Shia report index</Link><Link href="/turath/readings/">Books and reports</Link><Link href="/turath/stories/">Living history</Link><Link href="/turath/#archive">Source index</Link><Link href="/timeline/">History and people</Link></nav>
     <p className="section-kicker">Turath · التراث</p><h1>Hadith library</h1>
     <form action={route} role="search" key={source+":"+q}>
       <label htmlFor="hadith-query">Search in English or Arabic</label>
@@ -91,7 +91,7 @@ export default async function Page({searchParams}:Props){
         <h3>{pair.title}</h3>
         <div className="pair-links"><div><span>Sunni</span><a href={pair.sunniURL}>{pair.sunni}</a></div>
           <div><span>Twelver Shia</span><a href={pair.shiaURL}>{pair.shia}</a></div></div>
-        <nav className="study-links"><Link href={"/quran/?ref="+pair.topic.verse}>Quran {pair.topic.verse}</Link>
+        <nav className="study-links"><Link href={"/turath/reports/?study="+pair.topic.id}>Compare records</Link><Link href={"/quran/?ref="+pair.topic.verse}>Quran {pair.topic.verse}</Link>
           <Link prefetch={false} href={"/mizan/"+pair.topic.id+"/"}>Mizan · {pair.topic.name}</Link>
           <Link href={"/turath/#"+pair.topic.id+"-sources"}>Related sources</Link></nav>
       </section>)}

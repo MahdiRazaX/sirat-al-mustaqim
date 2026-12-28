@@ -1,0 +1,506 @@
+{
+  "context-1-5": {
+    "revision": "92e54827da46c21ea572f3570c6efab7b0393a20d6e5d029e5dfa39316e02835",
+    "related": "context-2-186",
+    "title": "A request and its object",
+    "reading": "If a teacher explains a duty, the pupil still asks God for help. To extend that example to an appeal to someone absent, first establish what the speaker believes the addressee can do."
+  },
+  "context-1-7": {
+    "revision": "fe8c0d019debc88e0f7ca9c5d4289b17ad65ba70fd18acdb15e8ab3b60a2ae85",
+    "related": "straight-path",
+    "title": "Examples and limits",
+    "reading": "Compare the classes named in 4:69 with a commentary that names one guide. The harder claim is that following anyone else would fall outside the prayer. Look for language of exclusion."
+  },
+  "context-2-186": {
+    "revision": "7677072a289928065bc2a72b0565b184bede044e40b3e8223e5166331f401a2b",
+    "related": "context-16-44",
+    "title": "Access and instruction",
+    "reading": "A person can be addressed directly by God and still need to learn how to fast. Read the surrounding instructions before treating nearness as an answer to who may teach."
+  },
+  "context-20-109": {
+    "revision": "b4378b33235f684def408bbeb96752c8b2b4ac4d300eed83f016806ae28fe2b8",
+    "related": "ayat-al-kursi",
+    "title": "Permission to intercede",
+    "reading": "Read the permission clause with 2:255. Even identifying someone whose intercession is accepted would leave the source of that permission unchanged."
+  },
+  "context-42-11": {
+    "revision": "ce9844ee8a0a60fa5327048a64a06ad4c6f99f16716996f19f50dd090501054c",
+    "related": "ayat-al-kursi",
+    "title": "The limits of an image",
+    "reading": "Distinguish the scale of a created object from a claim that its creator occupies a location. A description of the former needs a further premise to establish the latter."
+  },
+  "context-4-58": {
+    "revision": "736146099a4528eb2e340c94704e64331edc3509499c8fa4569183d5fbf1e02a",
+    "related": "obedience-scope",
+    "title": "A just ruling and a rightful judge",
+    "reading": "A rule that binds every judge could apply equally under several ways of choosing judges. Ask what a proposed appointment report adds to that rule."
+  },
+  "context-4-135": {
+    "revision": "377dbf76667d99753bcb5fce1c2926729a3f2395a034594c1415c285d8b48823",
+    "related": "context-5-8",
+    "title": "Evidence against one’s own side",
+    "reading": "Exchange the parties in the dispute. If an admission by a relative would count against a stranger, specify the evidentiary reason for treating it differently here."
+  },
+  "context-5-8": {
+    "revision": "344db635c23bca5ac7edbb430ee9fca5847af379ddaa665ee975003e7ac25845",
+    "related": "water-order",
+    "title": "Justice under hostility",
+    "reading": "Use the same test for a hostile witness and a sympathetic one. Distinguish what the witness could observe from what the witness infers about the opposing commander."
+  },
+  "context-2-177": {
+    "revision": "17cc1703cecb0b101b32cdc47496f116f3066e4347a4d3af7f66c5c40c29d422",
+    "related": "wilayah",
+    "title": "A portrait of righteousness",
+    "reading": "A description can be exemplified by an individual while remaining applicable to a class. The shift in grammatical number makes the occasion of a particular donation a separate historical question."
+  },
+  "context-19-6": {
+    "revision": "c2bb5b42bfc6dab8a7e33bda44f4451d3c2138c74a37c536c29243ca93b0d225",
+    "related": "fadak",
+    "title": "What passes to an heir?",
+    "reading": "Read the anxiety in 19:5 before assigning an object to the verb in 19:6. A concern about continuity of guidance can coexist with property, so identify which element the narrative requires."
+  },
+  "context-4-7": {
+    "revision": "55eb1f4ea6a589aaa9be6eaaac10f9eb4b445a37f30c5c8f50c7782f2c3e3733",
+    "related": "fadak",
+    "title": "Whose property enters the estate?",
+    "reading": "Start with the date of any alleged gift. Only after establishing ownership at death can an argument about the heirs’ shares decide the disposition of that asset."
+  },
+  "context-33-6": {
+    "revision": "0728c404cb3cbbaabb4e8e2cd3479ad11e89e75c585e23d40bccf94256df96d3",
+    "related": "household-heirs",
+    "title": "One family, several legal categories",
+    "reading": "Test the title given to the wives against a specific consequence in 33:53. Extending it to every inheritance or household rule requires a separate reason for each extension."
+  },
+  "context-5-3": {
+    "revision": "59fa2a038fc92f5850a498d95739b29511b941251228aa7f40f6a8ea653d9d1c",
+    "related": "ghadir-khumm",
+    "title": "When was completion announced?",
+    "reading": "Separate the reported date of revelation from the event a commentator believes completed the religion. Even a secure date may leave the object of completion contested."
+  },
+  "context-5-99": {
+    "revision": "9ecc53eb68d60fbe4abfdeed46b41ba9e9854a8e3cd6be6f5f926a5194fbf2a7",
+    "related": "context-16-44",
+    "title": "What does delivery require?",
+    "reading": "Ask whether faithful delivery could require the Messenger to explain an obligation. A statement limiting responsibility for the audience’s response may tell us little about how he taught."
+  },
+  "context-16-44": {
+    "revision": "ad0a46a1eafb636fec62a2c4c345a6b499974f20d2913e9c543e53f227328985",
+    "related": "infallibility",
+    "title": "Teaching by demonstration",
+    "reading": "Mālik’s prayer account in Bukhārī 631 describes a model to imitate. Al-Kāfī 1/4/64/1 uses the number of prayer units as an analogy for explained authority. Their overlap supports teaching beyond recital. The analogy’s extension to named leaders is a further claim."
+  },
+  "context-2-30": {
+    "revision": "ab117e3845639a5aea7a4df8889466d5e20bef4df5699fe0eb64ea6082eea139",
+    "related": "imamate",
+    "title": "Who makes the khalīfah?",
+    "reading": "Ibn Kathīr reads successive generations into the scene. Nūr al-Qurʾān develops human vicegerency through Adam. Both give God the initiative. Compare David’s named commission in 38:26 before treating the two passages as a single rule for every later vacancy."
+  },
+  "context-21-73": {
+    "revision": "ecf47f1ec04080ea78f1b8dfe57eafe5910d81f1d1b29476ac198fac6d2eea31",
+    "related": "succession",
+    "title": "When guidance carries authority",
+    "reading": "The divine command gives the guides their mandate. To establish political jurisdiction as well, look for a duty to judge or govern comparable to the charge given to David in 38:26."
+  },
+  "context-32-24": {
+    "revision": "faa1c31ce1fc2a5aafa485a3ba7eb83218e2178be5cc99bc4aea4157865b5820",
+    "related": "context-21-73",
+    "title": "The condition and the appointing act",
+    "reading": "Patience and certainty explain why leaders are commended. Reversing the statement would require evidence that every person with those qualities receives the office."
+  },
+  "context-53-4": {
+    "revision": "2e337245ec3746d705522905d3ca5b84d8ca5be7632e1e0f99b735270d1a5c78",
+    "related": "infallibility",
+    "title": "What is being revealed?",
+    "reading": "Trace the pronoun back through the preceding denial and forward to the teaching scene. Moving from the message under discussion to every utterance requires an account of why the scope widens."
+  },
+  "context-69-44": {
+    "revision": "c13b0a37a8540fd4921b1503a4626a89ecbe4db592dccec5ccd7956c1edf10ea",
+    "related": "context-53-4",
+    "title": "A conditional warning",
+    "reading": "A threatened consequence can guard the integrity of a message without narrating a breach. Look for a separate assertion that the condition was actually met."
+  },
+  "context-20-30": {
+    "revision": "1854e9da720a8602723bffc9926cfdf6a5b29735619f1db61442283992cb120a",
+    "related": "aaron-exception",
+    "title": "The brother in the analogy",
+    "reading": "Literal kinship is a useful test of the analogy’s limits. Explain why one feature of Aaron’s position transfers and another does not before inferring a full list of offices."
+  },
+  "context-20-32": {
+    "revision": "a1685eaf34b385cd75c7afbf1617e4a4d70f8b3de0e6cba94e8aeccdeaf7d3c5",
+    "related": "manzilah",
+    "title": "An office shared in time",
+    "reading": "Read the request alongside the joint mission in 20:42. Two people acting together can show delegated authority during a mission while leaving its duration after death unresolved."
+  },
+  "context-7-142": {
+    "revision": "756686edf419d83590bb56f16006916faf86bfbafb90efe5c0dfd79063a46991",
+    "related": "manzilah",
+    "title": "A deputy under pressure",
+    "reading": "Aaron’s response to dissent tests whether his charge carried real responsibility. The end of Moses’ absence supplies a separate limit on the example."
+  },
+  "context-3-59": {
+    "revision": "3c60eb2b919a7a01d35194af4d2e9e4214718afee5d6cbf5647e4efb810bdfef",
+    "related": "delegation-rank",
+    "title": "How much similarity is enough?",
+    "reading": "The comparison of Adam and Jesus works through a particular feature of creation. Ask which feature makes the comparison persuasive before extending equivalence to other attributes."
+  },
+  "context-3-64": {
+    "revision": "9424b8358714ef4f267e91760de5ecb20f87359b16b68637847eae51ed060cd2",
+    "related": "mubahilah",
+    "title": "What can opposing parties share?",
+    "reading": "An invitation to common worship can follow a disagreement that remains unresolved. Check whether the new appeal retracts any proposition at issue in the preceding encounter."
+  },
+  "context-33-32": {
+    "revision": "bda5a08610f733b8cab10cc9ea086404d3b1e3f02dae425dbf2b9ff8d17e0756",
+    "related": "purification",
+    "title": "Who hears the opening address?",
+    "reading": "Begin with the addressees named before the purification clause. A change in grammatical gender may accommodate additional people. Excluding the original audience would require a further step."
+  },
+  "context-33-34": {
+    "revision": "ca8e8229d648d6b34d9e11fd8585c0964a871b38ad4932e6666c5d9b60ee47e2",
+    "related": "purification",
+    "title": "What the return to the wives establishes",
+    "reading": "The instruction to remember what is recited in the homes fixes the audience here. Test whether the intervening clause can have a wider audience while the surrounding instructions remain coherent."
+  },
+  "context-28-4": {
+    "revision": "7c170973ba30078fe7943419aaac09dc5a617a007a30dee94575bd824345ce9e",
+    "related": "occultation",
+    "title": "Whom did Pharaoh oppress?",
+    "reading": "Follow the object of oppression into the following promise. A later application to another oppressed community can preserve that first reference while drawing a comparison."
+  },
+  "context-24-55": {
+    "revision": "ebad3978055aeaa5e2c1165ffc6a9f500021f56c20b9822fa0007a65ca94d087",
+    "related": "reappearance-date",
+    "title": "A promise without a date",
+    "reading": "A change from fear to security describes an outcome. Before treating any historical period as its exclusive fulfilment, identify a dating marker and show why competing applications fail."
+  },
+  "context-3-159": {
+    "revision": "e8491da35384a877e1aeecd6918efe321b4666a8dbe91a3d03030eff022121c6",
+    "related": "saqifah",
+    "title": "Counsel and final decision",
+    "reading": "Identify who is consulted and who resolves to act. A duty to hear counsel can coexist with an appointed leader. It cannot by itself supply a voting rule or a quorum."
+  },
+  "context-26-215": {
+    "revision": "c9fc51eed7b8fc2b649d22e4b2da6989bba1ebe72e0f83deb791b060e6ca0346",
+    "related": "succession",
+    "title": "Family and following",
+    "reading": "The adjacent appeal concerns followers as well as relatives. A report naming one relative for office would add something different from a command to treat believers gently."
+  },
+  "context-4-83": {
+    "revision": "b2dd4b590ac702d0abd601869ab98ec5aae01b6a7ff111df1164ee25a9a3ad6c",
+    "related": "obedience-scope",
+    "title": "Who can assess the news?",
+    "reading": "Expertise in evaluating a report is relevant to the duty of referral. A claim to binding authority in other matters must explain how that competence extends beyond the reported danger."
+  },
+  "context-5-13": {
+    "revision": "41c20de0213d6ddc1635e506e16eb9baa13c20ef2d773f8291f5178bbeade1cb",
+    "related": "twelve-successors",
+    "title": "Appointment and fidelity",
+    "reading": "Israel’s covenant provides a test of the inference from twelve representatives to collective faithfulness. A community can break a covenant even if its representatives were validly appointed."
+  },
+  "context-5-56": {
+    "revision": "2d64ad33e93f8692ce3100dcd467a845e07a8c5c2a04ed36b592098d6e833c08",
+    "related": "wilayah",
+    "title": "A group defined by allegiance",
+    "reading": "Read the beneficiaries of the promise alongside the object of their allegiance. A plural group of supporters could be loyal to a single leader or a wider community. The preceding verse must carry the identification."
+  },
+  "prophetic-choice": {
+    "revision": "cd19397cd5144d9563c21d76398008a35e0fd566b019b6d734a7f6b53df39676",
+    "related": "succession",
+    "title": "What remained for the community to decide?",
+    "reading": "Read ʿUmar’s procedural recollection alongside his role in securing the pledge. A participant can know how a decision was made and still dispute what should have happened. Test prior designation against the words attributed to the Prophet."
+  },
+  "prayer-leadership": {
+    "revision": "e94b91a26acc3eb1d1755d5ba9dbbe8036af3c64393c55d852cf611327e354de",
+    "related": "hurr-prayer",
+    "title": "Leading worship and governing",
+    "reading": "A leader of prayer may have a mandate for that service. Compare the road encounter with al-Ḥurr as a test of the inference. The two settings differ, so neither episode supplies the missing rule on succession."
+  },
+  "last-document": {
+    "revision": "11ed537d555cacb73c66ac71706fa93f1d25172a7790298d188cb47f9b1de7c9",
+    "related": "prophetic-choice",
+    "title": "Can a missing document be reconstructed?",
+    "reading": "Compare the speaker, intended audience and occasion of each account of writing. Reports of an intention in another conversation cannot supply the unrecorded contents of this one."
+  },
+  "obedience-scope": {
+    "revision": "db9c45c36b0eb15a7989a0c4777ba6a5b5aa517a6d3903914386be84ab6657f1",
+    "related": "context-4-83",
+    "title": "A commander and a continuing authority",
+    "reading": "Bukhārī 4584 preserves Ibn ʿAbbās’s link to an expedition. Al-Kāfī 1/4/64/1 names members of the Household and explains why a prophetic interpretation matters. Either reading must show whether its example defines the entire category."
+  },
+  "mawla-meaning": {
+    "revision": "9624932807f7f4fe510f8121f5f4a7b760dd89ab455fd5b2b62d0142e8f868b5",
+    "related": "ghadir-khumm",
+    "title": "Which words surround mawlā?",
+    "reading": "Compare the shorter formula with the version that first asks about priority. The stronger political inference depends partly on that preface. Its route deserves a separate assessment."
+  },
+  "two-trusts-words": {
+    "revision": "50637c1b212c784417d80e30f8062a6a6dfc69f13fda3680b5f377344a646e57",
+    "related": "thaqalayn",
+    "title": "Who is told to hold fast to what?",
+    "reading": "Separate the charge in the speech from a transmitter’s later answer about membership. A combined wording under two chains is poor evidence for the exact clauses each chain carried independently."
+  },
+  "household-heirs": {
+    "revision": "6d300afa2bf8d35648cd808f20af505fffd50def997551498715f3ea1d868b6a",
+    "related": "purification",
+    "title": "Two tests of membership",
+    "reading": "A restriction on receiving alms can extend through branches of kinship. Being gathered on a particular occasion answers a different question. Show why the two boundaries must coincide."
+  },
+  "aaron-exception": {
+    "revision": "eb49e7af60a0f19da073675c96fa123eefcb6232f2049c831a3ffdc0830c0814",
+    "related": "manzilah",
+    "title": "What does an express exception imply?",
+    "reading": "The exclusion of prophecy strengthens the comparison by giving it an explicit boundary. Whether it also transfers every other possible function depends on what problem the analogy originally answered."
+  },
+  "delegation-rank": {
+    "revision": "abeae8721842df4a10883e1c0e63f58676aae179b5a2242e43ce92273a50d0e1",
+    "related": "mubahilah",
+    "title": "Representation and equality",
+    "reading": "Taking ʿAlī with the Prophet gives the argument a specific participant. The step from inclusion under anfusanā to equal authority in each office still needs a stated principle linking representation to rank."
+  },
+  "pledge-kinship": {
+    "revision": "8f1014ec3e00a8fa9090ea0bb1014f0655be8f39202c7ea7e921ed2c39c6c341",
+    "related": "saqifah",
+    "title": "A claim from closer kinship",
+    "reading": "If proximity to the Prophet is decisive, compare relative proximity within Quraysh. If broader tribal acceptance is decisive, the argument has changed and needs different evidence."
+  },
+  "uhud-pardon": {
+    "revision": "9429c581be701e1d91a8797a2df52609a0b7db3a73185fbb01d517aecd0e66c4",
+    "related": "later-believers",
+    "title": "What forgiveness presupposes",
+    "reading": "Look for the event that makes pardon intelligible. A finding that someone was pardoned can coexist with a finding that a retreat occurred. Naming a participant requires a separate identification."
+  },
+  "hidden-hypocrisy": {
+    "revision": "b8fe4fd7196b34d5a57d609e5c6ea45750a3fd4501cabce986df1f0bff352bf3",
+    "related": "hatib-letter",
+    "title": "Can an unnamed group identify a person?",
+    "reading": "A warning that some identities are hidden limits what an observer can infer. Require individual evidence before assigning the description to a named Companion."
+  },
+  "civil-conflict": {
+    "revision": "ac8de2616099cdd93b2d88b3cf5d9920930b38c356d179bd0c2d83407c4dad37",
+    "related": "siffin-responsibility",
+    "title": "Faith and responsibility in battle",
+    "reading": "The instruction to reconcile the two sides remains meaningful alongside the instruction to restrain aggression. Membership in the community and culpability for a specific action can therefore be assessed separately."
+  },
+  "later-believers": {
+    "revision": "797a8d8cff1a04fb9c04b73c53263ea9cffe03b49063e1b3cc0b7acf2a81e0dc",
+    "related": "context-4-135",
+    "title": "Prayer and historical scrutiny",
+    "reading": "Test whether a prayer for earlier believers can be offered while reporting a documented wrong. The moral danger of resentment gives a reason to check the evidence even more carefully."
+  },
+  "hatib-letter": {
+    "revision": "b417b3fa2830ae1f4f8f6fd6f7974e2d1bac2249543dd13c044da6a28ad3bca3",
+    "related": "hidden-hypocrisy",
+    "title": "The deed and the stated motive",
+    "reading": "Distinguish what the letter establishes from what the sender says he intended. A judgment about allegiance must address the reported explanation as well as the act."
+  },
+  "slander-burden": {
+    "revision": "75a14f77b7e916c9488c8aadefd585c960f609a36e019417753487de8f1cf68e",
+    "related": "context-5-8",
+    "title": "The initiator and the repeater",
+    "reading": "Separate originating a claim, repeating it and declining to challenge it. The passage differentiates burdens. Attribution of any one action to a named person still needs testimony."
+  },
+  "basra-authority": {
+    "revision": "baf3d886f4ce08cea1125fc0374d339b821ab0fcf5f1bd7924983ab82b333479",
+    "related": "context-33-6",
+    "title": "Honour and command at Basra",
+    "reading": "Test two propositions separately. A person could acknowledge the standing of a Mother of the Believers and contest her political judgment. Look for a command that resolves the second question."
+  },
+  "siffin-responsibility": {
+    "revision": "46373833956220be80eaab52a87d2367aa382ce685ba028da909b36d594f6e3f",
+    "related": "civil-conflict",
+    "title": "From ʿAmmār’s death to individual blame",
+    "reading": "Muslim 2916a presents a direct address through Umm Salamah. ʿUyūn 31–270 presents a prediction through ʿAlī and refers back to an earlier chain. The shared group description cannot establish what each soldier knew."
+  },
+  "delayed-pledge": {
+    "revision": "d6edc19eaf1fa0cd074aca23f9d1784feeb1d3daabc02e4eaa37f4b2ff75572a",
+    "related": "saqifah",
+    "title": "The sequence of objection and cooperation",
+    "reading": "Compare the objection in Bukhārī 4240 with the reason given for later cooperation in Letter 62. An effort to preserve the community need not settle whether the original decision was accepted as fair."
+  },
+  "successor-precedents": {
+    "revision": "6afb21f6884c545fedc55fb1248c395d56a10e68d75efd4efe3397cf1b294d6d",
+    "related": "prophetic-choice",
+    "title": "What did ʿUmar consider possible?",
+    "reading": "The precedents occur within a discussion about his own decision. The fact that two procedures were considered helps reconstruct his reasoning. It does not independently establish the legality of either procedure."
+  },
+  "wudu-feet": {
+    "revision": "562f0e40ecb89b48e8b2c0964064a8b13d8467df6619da0cb03ba5d7cee331fd",
+    "related": "dry-ablution",
+    "title": "What counts as an explanation of the verse?",
+    "reading": "Compare the grammatical connection of the feet with the bodily action in each demonstration. A report about a covering or an unusual circumstance cannot resolve a claim specifically about bare feet without a further argument."
+  },
+  "dry-ablution": {
+    "revision": "26eddaaffb116cdad0d341bea4533d16bd35a984869057b10aa09ee9dd7aa6e6",
+    "related": "wudu-feet",
+    "title": "How much of the body is indicated?",
+    "reading": "A demonstration of dry purification after major impurity tests the assumption that every part washed with water must receive dust. Separate the parts indicated from disagreements over the number of strikes."
+  },
+  "combined-prayers": {
+    "revision": "3ff15a367244ef69026dc0f6db28924dd101cbd9ac7c87918ac316ce499d8ccb",
+    "related": "travel-prayer",
+    "title": "What does an exception establish?",
+    "reading": "A single well-attested combination without fear or rain would defeat a claim that those conditions are always necessary. A universal rule permitting combination on every occasion would need more evidence."
+  },
+  "temporary-marriage": {
+    "revision": "695c60a04e27090a2d2f1f58121a07789a106075c0d4c2f919f22dd4959c2eac",
+    "related": "context-5-3",
+    "title": "What would establish a later prohibition?",
+    "reading": "Arrange the reports by the event each identifies. A permission followed by a prohibition at a named event raises a further question about duration. An argument from the verse alone cannot supply that chronology."
+  },
+  "fasting-dawn": {
+    "revision": "de284c380aa7e805ef5eee126f4889788f20091be3ea938dec346252fb5bbd07",
+    "related": "context-16-44",
+    "title": "Reading the sky through a metaphor",
+    "reading": "Bukhārī 1916 presents the failed cord experiment. Al-Kāfī 4/2/18/5 describes spreading whiteness with a fabric comparison. The second image clarifies what to observe without making the same story an independent occurrence."
+  },
+  "travel-prayer": {
+    "revision": "55197b2d1dfe61f6b508067db8d743575daf0e96fbd717cd6ee9c66202a07587",
+    "related": "combined-prayers",
+    "title": "What happens when fear is absent?",
+    "reading": "Compare the military setting of 4:102 with the question about safe travel in Muslim 686a. An answer about whether danger is necessary leaves separate issues of distance and duration."
+  },
+  "khums-gains": {
+    "revision": "10fe9a6627a40409c795633637ff224a2926769e435020c2f4cd4de7aba7c6b3",
+    "related": "context-2-177",
+    "title": "Does gain include ordinary earnings?",
+    "reading": "Bukhārī 53 uses al-maghnam in an instruction to a delegation. Al-Kāfī 1/4/130/12 discusses fāʾidah in a written reply. The central question is how to connect the chapter’s tax category to the reply’s list of gains."
+  },
+  "food-scripture": {
+    "revision": "cb752bf1e49a6b387ef143a52a1565671246c3a02e6d8aa59b78a4f71b0f3962",
+    "related": "context-5-3",
+    "title": "The range of the word food",
+    "reading": "A reported use of food for grain can establish that grain is included. Exclusive restriction requires an argument that every other kind is excluded in this particular passage."
+  },
+  "divorce-home": {
+    "revision": "d3c4ac95c8335be0863d482e1fa7a64ce30d13dfe4641c103c3c0193f00616d3",
+    "related": "context-4-7",
+    "title": "Which kind of separation is under discussion?",
+    "reading": "In al-Kāfī 6/2/28/5 the questioner challenges a statement about a final separation by invoking the verse about residence. The reply changes the analysis according to whether a right of return remains."
+  },
+  "oath-expiation": {
+    "revision": "c7596889af3e246cbb9ca241d64362458143edc279f47f44dfa1378ba1a30a4b",
+    "related": "context-2-177",
+    "title": "When does fasting enter the sequence?",
+    "reading": "Read the alternatives in 5:89 before the condition about inability. Al-Kāfī 7/7/16/8 also conditions fasting on inability and adds a detail about consecutive days. These are separate propositions."
+  },
+  "kufa-letters": {
+    "revision": "1cd8281d59efa668a017980c07401bd0d877bb0d8c9a671e2a365a9f981cf4c9",
+    "related": "negotiation-terms",
+    "title": "Sheets, signatories and supporters",
+    "reading": "A packet can contain several sheets and one sheet can carry several names. Compare the dispatch stage in each account before treating a difference in totals as a conflict about the same population."
+  },
+  "hurr-prayer": {
+    "revision": "ce3b902002e7498879ddb320e332e1a57d75f3c7079287fad1f8a50a17d80284",
+    "related": "route-blocked",
+    "title": "Shared worship on the road",
+    "reading": "Compare the act of praying together with the subsequent restrictions on movement. Continuing to enforce orders after a shared prayer tests the inference that the force had changed allegiance."
+  },
+  "route-blocked": {
+    "revision": "a3b2c9a11ee02112c47cab0cbaa989d29a045b9a481760d9a4a8e70dfbf78101",
+    "related": "hurr-return",
+    "title": "Which choices were still available?",
+    "reading": "A traveller can negotiate a direction under constraint. Identify whether the caravan could return freely before treating its continued movement as proof of consent."
+  },
+  "yazid-pledge": {
+    "revision": "b61892eb5ca3cede0ea340fbb60f58f66bff195e8ba69c0a98b3fdb16661b97b",
+    "related": "water-order",
+    "title": "A demand with no stated guarantee",
+    "reading": "In al-Irshād 2:86 the response after a pledge remains for the governor to decide. Read that reservation before interpreting a demand for allegiance as an offer of safe passage."
+  },
+  "water-order": {
+    "revision": "2ad2f44efb9d44bb2bb30ab8459349115548afd6481fed392bf3de8f76179f52",
+    "related": "yazid-pledge",
+    "title": "Order, deployment and actual access",
+    "reading": "Al-Ṭabarī’s Dār al-Maʿārif text at 5:412 and al-Mufīd at 2:86 both describe an order and a deployment. Their close agreement calls for a dependence check. Blocking the watering place does not establish that no water reached anyone by any means."
+  },
+  "negotiation-terms": {
+    "revision": "eb283d0125e6f14e8776bcb0bebd67306c4c69e54bc4d18bcd247f97dba63e00",
+    "related": "kufa-letters",
+    "title": "Who heard the proposed terms?",
+    "reading": "Identify which version reaches a reported participant and which summarizes negotiations from outside. A list of options attributed to a commander may describe his proposal rather than the other party’s words."
+  },
+  "ashura-eve": {
+    "revision": "9d14455f27cc806a94ea620f25f6eb026e8a9aac13242358701bf6e8d7c47806",
+    "related": "companions-choice",
+    "title": "What was the delay for?",
+    "reading": "A request for time to pray explains the use of the night. To establish acceptance of terms, look for language of assent or a reported change in the military arrangement."
+  },
+  "companions-choice": {
+    "revision": "2570131b18ceb3fb36cfbd9da74ffedb38afe3e16ba92cbd798462653c2768f3",
+    "related": "ashura-eve",
+    "title": "Permission and practical freedom",
+    "reading": "Distinguish release from a personal obligation from a guarantee that the surrounding force would allow departure. The companions’ reported answers bear on their decisions under those conditions."
+  },
+  "hurr-return": {
+    "revision": "ff5425888c696710daecad18c1338d083dc21aa5bd72381b74438b84848e4a85",
+    "related": "route-blocked",
+    "title": "When did al-Ḥurr change course?",
+    "reading": "Place the earlier restriction beside the later crossing of lines. Courtesy to the family at an earlier stage is compatible with a subsequent change of allegiance."
+  },
+  "kufa-court": {
+    "revision": "f714b8de411ce275cb189f355c501d5e743bebe70888dd68ee54f4cce0122323",
+    "related": "water-order",
+    "title": "Which speaker was present?",
+    "reading": "Keep the named observer, action and response together in each version. Similar rebukes may preserve a common theme. Combining them into one speech would require evidence that the same person spoke on the same occasion."
+  },
+  "earth-inheritance": {
+    "revision": "eb64eabf3b93b659cf8069a4278a24d3ae7d79dc69da6ac0f4d28c50f62d14d1",
+    "related": "context-24-55",
+    "title": "A class and a particular fulfilment",
+    "reading": "A promise to the righteous can be applied to the Mahdi’s followers. The stronger claim of exclusivity must explain why other righteous recipients or an interpretation involving Paradise are excluded."
+  },
+  "religion-promise": {
+    "revision": "bfe677f2d478f7c786be68279651d4ec08576811eb37894e3640ed04cab31128",
+    "related": "earth-inheritance",
+    "title": "The outcome and the agent",
+    "reading": "Compare the promised reach of the religion with the report naming the Qāʾim. The report supplies an identification beyond the wording of the verse. Its transmission must carry that extra claim."
+  },
+  "selective-return": {
+    "revision": "6be90d593b9920df1f9841985b5150ae203008cb8022c5064e1d08b09c13d68c",
+    "related": "hour-knowledge",
+    "title": "A smaller gathering within a larger one?",
+    "reading": "Ask whether the gathering of a group could be one stage of a wider judgment. To establish a distinct return before resurrection, the temporal relation between the gatherings has to be shown."
+  },
+  "hour-knowledge": {
+    "revision": "b48d184fa8f7e09f87c5e96cfdb73f9dcca80c9db3221e3b7869d466681bcec0",
+    "related": "reappearance-date",
+    "title": "What information would fix a date?",
+    "reading": "A sign can indicate sequence without providing a measurable interval. A calendar prediction requires a dated starting point, a duration and evidence that both refer to the same event."
+  },
+  "jesus-death": {
+    "revision": "0fe112277cdacd438b14ed77c448bec27c02124a69f1bcd5128b3a1971273f22",
+    "related": "jesus-sign",
+    "title": "Who is the subject of death?",
+    "reading": "Substitute each proposed referent into the clause and compare the surrounding statements about Jesus. A report supporting his descent may favour a reading without resolving the pronoun by grammar alone."
+  },
+  "jesus-sign": {
+    "revision": "37b66c468a543d5fab3c56220941e1c09e3621204bde3c1d7f6f3e22d5a3248a",
+    "related": "jesus-death",
+    "title": "How can Jesus be a sign?",
+    "reading": "Separate the evidence for a future descent from the question of which event the verse invokes. A report can support the future event even if a reader understands the immediate comparison through Jesus’ birth."
+  },
+  "mahdi-lineage": {
+    "revision": "0a51e37899b759bfedde1ba14a8e34807339aa15166268dbc3e512165fd16352",
+    "related": "mahdi-name",
+    "title": "How far does lineage narrow the field?",
+    "reading": "Compare a descent claim through Fāṭimah with the more specific line through al-Ḥusayn. Each narrows the class. A unique identification still requires a distinguishing feature within the surviving line."
+  },
+  "mahdi-name": {
+    "revision": "74c795bef2d96ec8cd8f5e9534db18ec8f3255f198c6dbcd362c71cc00e3eade",
+    "related": "mahdi-lineage",
+    "title": "Which branch includes the father’s name?",
+    "reading": "Follow the wording attached to each route before reconstructing a single formula. A clause absent from a shorter version might reflect abbreviation. A claim of deliberate change requires evidence about the transmission itself."
+  },
+  "absence-birth": {
+    "revision": "a70a2edbd2958e223a518640027c7e9f4856c8525e7e1cb002426b8ef04d01bc",
+    "related": "occultation",
+    "title": "Prediction and independent confirmation",
+    "reading": "A prediction that a birth will be disputed can explain later uncertainty. It cannot independently date the birth. Look for a separately transmitted observation with a named witness and a defined time."
+  },
+  "reappearance-date": {
+    "revision": "18a498d44e3f7dbbcc99bfe73039a7fca62d0b0f897e867626b4a0a8a85c29e3",
+    "related": "hour-knowledge",
+    "title": "Can a stated number anchor a calendar?",
+    "reading": "Before adding a duration to a date, identify the event the number measures. A length of rule and a period before appearance would generate different calculations even if the number were secure."
+  }
+}
