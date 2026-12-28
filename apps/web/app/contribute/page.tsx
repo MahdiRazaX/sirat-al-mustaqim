@@ -37,7 +37,7 @@ export default async function Page({searchParams}:Props){
     </header>
     <noscript>This editor needs JavaScript. No submission is sent.</noscript>
     {citation&&<p>We filled in the reference for <strong>{citation.title}</strong>. Check the study, edition and exact passage before sending.</p>}
-    {brief&&<Link href={briefPath(brief.id)+"#citations"}>← Return to citations</Link>}
+    {brief&&<Link style={{minHeight:44,display:"inline-flex",alignItems:"center"}} href={briefPath(brief.id)+"#citations"}>← Return to citations</Link>}
     <Draft key={target?.context??initial+"-"+(entry?.id??"")} reviewContext={target?.context} initial={initial} citation={citation} options={communityStudies}/>
   </div>;
 }

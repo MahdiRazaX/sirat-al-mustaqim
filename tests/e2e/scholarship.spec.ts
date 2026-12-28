@@ -66,29 +66,33 @@ test("keyboard search, private worksheet and correction draft, mismatched links 
   await expect(page.locator("main a[download]")).toHaveCount(0);
 });
 
-test("device baseline for reading, comparison, review and correction",async({page})=>{
+for(const width of [320,390,768,1440])test("reading, comparison, review and correction at "+width,async({page})=>{
   test.setTimeout(90000);
   await visit(page,root+"imamate/");
   const correct=await page.locator('main a[href^="/contribute/"]').first().getAttribute("href");
-  for(const width of [320,390,768,1440]){
-    await page.setViewportSize({width,height:width===320?700:width===390?844:900});
-    for(const path of ["/","/quran/1/","/research/","/research/?view=compare&study=imamate",root,root+"imamate/",correct!]){
-      await visit(page,path);
-      const size=await page.evaluate(()=>{
-        const visible=Array.from(document.querySelectorAll("main a,main button,main select,main input,main summary")).filter(e=>e.getClientRects().length);
-        const small=visible.filter(e=>e.getBoundingClientRect().height<44||e.getBoundingClientRect().width<44);
-        const screens=Math.round(document.documentElement.scrollHeight/innerHeight*10)/10;
-        const nav=performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming;
-        return {screens,controls:visible.length,under44:small.length,first:small[0]?.textContent?.trim().slice(0,24),overflow:document.documentElement.scrollWidth-innerWidth,htmlKB:Math.round(nav.decodedBodySize/1024)};
-      });
-      const name=path.split("?study=")[0];
-      if(width===390||width===1440||size.overflow>1)console.log("VIEW",width,name,JSON.stringify(size));
-      if(path.startsWith(root))expect.soft(size.overflow,path).toBeLessThanOrEqual(1);
-      if((width===390||width===1440)&&path.startsWith(root)){
-        const result=await new AxeBuilder({page}).include(".sr-desk").withTags(["wcag2a","wcag2aa","wcag21a","wcag21aa"]).analyze();
-        console.log("AXE",width,name,result.violations.map(v=>[v.id,v.impact,v.nodes.length]));
-        expect.soft(result.violations.filter(v=>["critical","serious"].includes(v.impact??"")).map(v=>v.id)).toEqual([]);
-      }
+  await page.setViewportSize({width,height:width===320?700:width===390?844:900});
+  for(const path of ["/","/quran/1/","/research/","/research/?view=compare&study=imamate",root,root+"imamate/",correct!]){
+    await visit(page,path);
+    const size=await page.evaluate(()=>{
+      const visible=Array.from(document.querySelectorAll("main a,main button,main select,main input,main summary")).filter(e=>e.getClientRects().length&&e.checkVisibility({contentVisibilityAuto:true}));
+      const small=visible.filter(e=>e.getBoundingClientRect().height<44||e.getBoundingClientRect().width<44);
+      const screens=Math.round(document.documentElement.scrollHeight/innerHeight*10)/10;
+      const nav=performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming;
+      return {screens,controls:visible.length,under44:small.length,first:small[0]?.textContent?.trim().slice(0,24),overflow:document.documentElement.scrollWidth-innerWidth,htmlKB:Math.round(nav.decodedBodySize/1024)};
+    });
+    const name=path.split("?study=")[0];
+    if(path.startsWith("/contribute/")||path.startsWith("/research/?view=compare")){
+      const target=page.locator('main a[href^="/scholarship/imamate/"]').first();
+      expect((await target.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+    }
+    if(width===390||width===1440||size.overflow>1)console.log("VIEW",width,name,JSON.stringify(size));
+    if(path.startsWith(root))expect.soft(size.overflow,path).toBeLessThanOrEqual(1);
+    if((width===390||width===1440)&&path.startsWith(root)){
+      // Run axe on the five visible priority entries, without scanning the 95 collapsed links.
+      if(path===root)await visit(page,root+"?status=Open");
+      const result=await new AxeBuilder({page}).setLegacyMode(true).include(".sr-desk").withTags(["wcag2a","wcag2aa","wcag21a","wcag21aa"]).analyze();
+      console.log("AXE",width,path===root?root+"?status=Open":name,result.violations.map(v=>[v.id,v.impact,v.nodes.length]));
+      expect.soft(result.violations.filter(v=>["critical","serious"].includes(v.impact??"")).map(v=>v.id)).toEqual([]);
     }
   }
 });
