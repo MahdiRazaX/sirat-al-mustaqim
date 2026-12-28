@@ -93,7 +93,7 @@ export function Shell({children}:{children:React.ReactNode}) {
           <Link className="full-nav" href="/research/" aria-current={section==="/research"?"page":undefined}>Research</Link>
         </nav>
         <div className="sirat-actions">
-          <Link className="full-nav saved-path" aria-label="Saved readings" href="/research/?view=path" onClick={closeMenu}>My path</Link>
+          <Link className="full-nav saved-path" aria-label="My path and saved readings" href="/research/?view=path" onClick={closeMenu}>My path</Link>
           {<Link href="/research/?view=explore" aria-label="Search Quran and sources" onClick={closeMenu}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>

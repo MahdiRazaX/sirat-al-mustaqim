@@ -35,6 +35,7 @@ for(const width of [390,1440])test("public screens at "+width,async({page})=>{
     if(["home","chapter","comparison","research","reports","study"].includes(name)){
       const results=await new AxeBuilder({page}).setLegacyMode(true).withTags(["wcag2a","wcag2aa","wcag21a","wcag21aa"]).analyze();
       console.log("AUDIT",width,name,JSON.stringify(results.violations.map(v=>[v.id,v.nodes.length,v.nodes[0].target[0]])));
+      expect.soft(results.violations.map(v=>v.id),name+" at "+width).toEqual([]);
     }
     const row=await page.evaluate(()=>{
       const main=document.querySelector("main");
@@ -82,7 +83,7 @@ test("study selector, both readings, local citations and keyboard return",async(
       await expect(page.locator(".rp-pair section:visible")).toHaveCount(2);
     }
     if(width<=680)await page.getByRole("button",{name:"Close study selector"}).click();
-    const trigger=page.getByRole("button",{name:"Inspect Sunni sources"});
+    const trigger=page.getByRole("button",{name:/^\d+ sources? · Sunni$/});
     await trigger.focus();await page.keyboard.press("Enter");
     const area=width<=920?page.locator("dialog[open]"):page.locator(".rc-records");
     await expect(area.locator("li a").first()).toBeVisible();
@@ -140,6 +141,12 @@ test("long debate shortcuts and named steps return to a specific reading",async(
   test.setTimeout(45000);
   await page.setViewportSize({width:390,height:844});
   await page.goto("/mizan/imamate/");
+  const active=page.locator(".desk-switch button[aria-pressed=true]");
+  await expect(active).toHaveCSS("color","rgb(255, 255, 255)");
+  await expect(active).toHaveCSS("background-color","rgb(6, 77, 50)");
+  const rows=await page.locator(".desk-switch button").evaluateAll(items=>items.map(b=>b.offsetTop));
+  expect(new Set(rows).size).toEqual(2);
+  expect(rows.filter(y=>y===rows[0])).toHaveLength(3);
   for(const [label,id] of [["Sources","imamate-sources"],["Finding","imamate-matrix"],["Question","imamate"]]){
     await page.locator(".desk-jump").getByText(label,{exact:true}).click();
     await expect(page.locator("#"+id)).toBeInViewport();
@@ -149,4 +156,13 @@ test("long debate shortcuts and named steps return to a specific reading",async(
   await page.locator(".guided-outline a").nth(2).click();
   await expect(page.locator(".rp-reading h2")).toContainText("Who controlled the water?");
   await expect(page.locator(".guided-outline a").nth(2)).not.toBeVisible();
+});
+
+test("a devotion index link opens the requested titles and both language choices",async({page})=>{
+  await page.setViewportSize({width:390,height:844});
+  await page.goto("/turath/duas/");
+  await page.locator(".tc-jumps a[href^='#list-']").first().click();
+  const item=page.locator("details.tc-group[open] .tc-index").first();
+  await expect(item).toBeVisible();
+  await expect(item.locator("li").first().locator("a")).toHaveCount(2);
 });

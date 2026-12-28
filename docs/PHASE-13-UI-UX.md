@@ -1,26 +1,43 @@
-# Phase 13 · A full review of the mobile and desktop experience
+# Phase 13 · Mobile and desktop review
 
-**Scope agreed.** The goal is for someone to find a passage, understand a disagreement and check a source without losing their place. Evaluate phones and computers independently. A result on one device does not close the issue on the other.
+December 28, 2026 · Preview for review · [Design decisions](adr/0036-reader-layouts.md)
 
-## Early measurements from the Phase 12 preview
+The most disruptive problems appeared when readers tried to change a study or check a citation. A phone could fit the width of the page while the study label wrapped a letter at a time and part of Compare disappeared. On a large screen readers still had to leave the argument to inspect a reference. The preview changes navigation and layout while retaining both readings, their citations and the Phase 12 review status.
 
-A Chromium layout check on the initial implementation measured the full document height divided by the viewport height. Values include navigation and footer and represent initial page states. Each number is a prompt for investigation. A long page can work well if it helps a reader stay oriented.
+## Findings and changes in order of impact
 
-| Page | 390 × 844 phone layout | 1440 × 900 desktop layout |
+| Priority | Where readers lost time | Phone | Desktop |
+| --- | --- | --- | --- |
+| 1 | Switching studies and checking sources | Start on the question. Open Change study when needed. Select either tradition or both. A source opens above the passage, and closing it returns focus to the same button. | Keep both readings visible. Use the third column for the evidence map or the selected citations. |
+| 1 | Finding a section in a long debate | The question, finding and sources have jump links. Six material choices fit in two rows. Selected text stays legible against the green background. | Keep the section links within reach while scrolling and retain the wider row of material choices. |
+| 2 | Reaching a verse and continuing to read | Enlarge text, hide study tools or turn off English while retaining the Arabic. The bottom bar yields to text entry. | Place Arabic and translation in parallel. Retain source credits and controls above the text. |
+| 2 | Browsing hundreds of titles and reports | Show 12 reports per page. Expand devotional titles by group. Keep filters in links. | Preserve the filter row, result count and page links. A reader can return to a filtered result page. |
+| 3 | Knowing where to begin or resume | Keep the dark opening image and explain the three destinations. Add bottom navigation and named guided steps. | Keep Research and My path in view, with the wider collection menu available by keyboard. |
+
+## Measured page lengths
+
+Each value is the initial document height divided by the viewport height, including the header and footer. The numbers compare the published Phase 12 interface with the Phase 13 preview in Chromium. They measure scrolling distance, not comprehension or task time. The directory comparison covers the first page of results. All reports remain accessible.
+
+| Starting page | Phone 390 × 844, before → after | Desktop 1440 × 900, before → after |
 | --- | ---: | ---: |
-| Home | 3.2 screens | 2.2 screens |
-| Al-Fātiḥah | 5.9 | 4.8 |
-| First guided reading | 3.6 | 2.8 |
-| Compare the readings of 2:124 | 6.7 | 3.5 |
-| Independent review index | 3.1 | 2.0 |
+| Home | 3.2 → 2.6 | 2.2 → 2.0 |
+| Al-Fātiḥah | 5.9 → 6.0 | 4.8 → 4.5 |
+| Compare 2:124 | 6.7 → 5.1 | 3.5 → 2.6 |
+| Hadith reports | 39.5 → 5.5 | 20.3 → 3.1 |
 
-Start with the 2:124 comparison. On a phone, test whether a reader can switch readings, open evidence and return to the claim without retracing six screens. On desktop, check whether the two arguments and the selected passage can remain visible together. For Al-Fātiḥah, examine whether controls compete with the Arabic and translation. The visibility check flagged 13 visible links or controls smaller than 44 CSS pixels in at least one dimension at 390 pixels. Some are inline credits. Manually distinguish these from standalone controls and check actual tap areas.
+Al-Fātiḥah gained a tenth of a phone screen with the reading controls. Keeping the controls easy to reach takes priority over shortening that page. The dashboard and directories retain small inline links for credits. Verify those with touch and increased system text.
 
-Homepage navigation also deserves a first-click test. The three main destinations, research links, two featured readings and grouped shortcuts all compete to guide the first visit. Compare a simpler first viewport with the present design. Retain direct access to the deeper collections.
+## Evidence and limits
 
-The current phone layout hides the plain-language descriptions of Mīzān and Turāth and visually reduces guided step names to numbers. Test short action labels such as “Compare arguments” and “Find a source” under each name. Try a named next step alongside the progress number. On desktop, test the existing labels and side-by-side evidence map against a source panel that stays with the active claim.
+The browser suite checks 45 public routes and states at 390 and 1440 pixels. It includes empty results, an outdated review, a contributor gate and Arabic and English content. The comparison task adds small phones, landscape, tablet and wide displays from 320 to 1920 pixels. Six key pages at both main widths receive automated accessibility checks. Manual inspection of screenshots caught clipping and an active label that page width alone missed.
 
-These are browser measurements and design questions. Physical devices, observed reader sessions and the full visual audit are still ahead.
+These checks cover signed-out Chromium with synthetic activity. Remaining work for an in-person review includes actual Android and iOS keyboards, screen readers, zoom, low light, personal accounts, moderation, and observed tasks with Arabic-first and English-first readers. Connection speed and performance on physical hardware remain unmeasured. No contribution was submitted. Independent scholarly review remains separate.
+
+---
+
+## Original review brief and follow-up checklist
+
+Use the following scenarios for reader sessions and device testing. They describe the intended evaluation, including work that requires people or physical devices.
 
 ## First decide what the reader needs
 

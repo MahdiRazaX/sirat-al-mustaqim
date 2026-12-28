@@ -48,7 +48,7 @@ export function ReadingComparison({sources,heading,sunni,shia,extra,map}:Props){
         const count=sources.filter(r=>r.tradition===s).length;
         return <section key={s}>
           <h2>{s} reading</h2><p>{i===0?sunni:shia}</p>
-          <button type="button" aria-label={"Inspect "+s+" sources"} onClick={e=>inspect(i,e.currentTarget)}>
+          <button type="button" aria-label={count+(count===1?" source":" sources")+" · "+s} onClick={e=>inspect(i,e.currentTarget)}>
             {count} {count===1?"source":"sources"} <span aria-hidden="true">→</span>
           </button>
         </section>;
