@@ -14,9 +14,11 @@ A Chromium layout check on the initial implementation measured the full document
 | Compare the readings of 2:124 | 6.7 | 3.5 |
 | Independent review index | 3.1 | 2.0 |
 
-Start with the 2:124 comparison. On a phone, test whether a reader can switch readings, open evidence and return to the claim without retracing six screens. On desktop, check whether the two arguments and the selected passage can remain visible together. For Al-Fātiḥah, examine whether controls compete with the Arabic and translation. The initial scan flagged 16 links or controls smaller than 44 CSS pixels in at least one dimension at 390 pixels. Some are inline credits. Manually distinguish these from standalone controls and check actual tap areas.
+Start with the 2:124 comparison. On a phone, test whether a reader can switch readings, open evidence and return to the claim without retracing six screens. On desktop, check whether the two arguments and the selected passage can remain visible together. For Al-Fātiḥah, examine whether controls compete with the Arabic and translation. The visibility check flagged 13 visible links or controls smaller than 44 CSS pixels in at least one dimension at 390 pixels. Some are inline credits. Manually distinguish these from standalone controls and check actual tap areas.
 
 Homepage navigation also deserves a first-click test. The three main destinations, research links, two featured readings and grouped shortcuts all compete to guide the first visit. Compare a simpler first viewport with the present design. Retain direct access to the deeper collections.
+
+The current phone layout hides the plain-language descriptions of Mīzān and Turāth and visually reduces guided step names to numbers. Test short action labels such as “Compare arguments” and “Find a source” under each name. Try a named next step alongside the progress number. On desktop, test the existing labels and side-by-side evidence map against a source panel that stays with the active claim.
 
 These are browser measurements and design questions. Physical devices, observed reader sessions and the full visual audit are still ahead.
 
