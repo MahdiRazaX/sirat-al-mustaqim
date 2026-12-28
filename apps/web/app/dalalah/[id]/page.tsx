@@ -1,3 +1,4 @@
+import {familyOf,familyPath} from "../../../lib/word-families";
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import {getReadings} from "../../../lib/reading-index";
@@ -38,6 +39,7 @@ export default async function WordPage({params}:Props){
   const title=guide?.heading??topics.find(t=>t.id===id)?.name??gloss;
   const reading=related[0];
   const narrative=id==="mubahilah";
+  const family=familyOf(id);
   return <article className="fieldwork dl-page dl-article">
     <nav className="fw-back" aria-label="Word navigation">
       <Link href="/dalalah/">← Dalālah</Link><QuranLink verse={verse}/>
@@ -62,6 +64,9 @@ export default async function WordPage({params}:Props){
               <div key={ar}><dt><bdi lang="ar" dir="rtl">{ar}</bdi> <i>{en}</i></dt><dd>{gloss}</dd></div>)}
           </dl>}
           {guide&&<p>{guide.count}</p>}
+          {family&&<div className="dl-links"><Link href={familyPath+"?root="+family}>
+            {family==="nafs"?"Compare “ourselves” across the Quran":"Compare the verb and noun of purification"} →
+          </Link></div>}
           <nav className="dl-links" aria-label="Language sources">
             <a href={grammarPath(verse)}>Grammar of {verse} ↗</a>
             <a href={rootPath(root)}>Root concordance ↗</a>

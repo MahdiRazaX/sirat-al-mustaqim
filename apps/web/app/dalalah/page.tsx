@@ -20,6 +20,10 @@ export default function Page(){
       <div><p className="fw-label">Words in context</p><h1>Dalālah <span dir="rtl" lang="ar">دلالة</span></h1></div>
       <p>Follow a word from its letters to the verse, then compare how Sunni and Twelver Shia authors read it.</p>
     </header>
+    <nav className="fw-back" aria-label="Compare word families">
+      <Link href="/dalalah/compare/?root=nafs">Compare “ourselves” · 3:61 →</Link>
+      <Link href="/dalalah/compare/?root=purity">Compare purification · 33:33 →</Link>
+    </nav>
     <WordFinder/>
     <details className="fw-fold"><summary>What does Dalālah cover?</summary>
       <p>{mainWords.length} extended word studies and a language note for each of the {count} Mizan questions. Several questions can use the same verse. These notes add no extra votes or verdicts.</p>
