@@ -1,5 +1,6 @@
 "use client";
 
+import {hasComparison,witnessPath,witnessIndex} from "../lib/witness-path";
 import { StudyDirectory, HeritageAccount, DraftVersion } from "./study-directory";
 import { Verdict, Dossier, TafsirComparison } from "./dossier";
 import { publishedStudies, SourceAssessment, relationships, Archive, Routes, pairHash, SourcePair } from "./archive";
@@ -107,18 +108,19 @@ function ResearchView({fragment,mizan,initial,initialId,originalsOnly}:{original
       : <a href="#directory">← {mizan ? "All debates" : "Sources by topic"}</a>}
     {mizan && topic && originals.has(topic.id) && <Link href="/mizan/verdicts/">Original debates</Link>}
     {!mizan && !archive && <a href="#archive">All source records</a>}
+    {topic && hasComparison(topic.id) && <Link href={witnessPath(topic.id)}>Compare accounts</Link>}
     {topic && <Link href={mizan ? "/turath/#"+topic.id+"-sources" : "/mizan/"+topic.id+"/"}>{mizan ? "Sources in Turath" : "Debate verdict"}</Link>}
   </nav>;
   const body=<>
     {!mizan && <nav className="study-links" aria-label="Turath collections">
       <Link href="/turath/books/">Books</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link>
-      <Link href="/turath/dossiers/">Evidence dossiers</Link>
+      <Link href="/turath/dossiers/">Evidence dossiers</Link><Link href="/turath/reports/">Hadith records</Link>
     </nav>}
     {directory ? <header className="reader-title">
       <p className="section-kicker">{mizan ? "Mizan" : "Turath"}</p>
       <h1>{originalsOnly ? "Original debates" : mizan ? "Debates" : "Sources"} <span lang="ar" dir="rtl">{mizan ? "الميزان" : "التراث"}</span></h1>
       {!mizan && <nav className="turath-start" aria-label="Find sources">
-        <Link href="/turath/reports/">Hadith records<small>Trace narrators and compare accounts</small></Link>
+        <Link href={witnessIndex}>Compare accounts<small>Trace shared narrators and changes in wording</small></Link>
         <Link href="/turath/hadith/">Search hadith<small>Search Sunni and Twelver Shia collections</small></Link>
         <Link href="/turath/library/">Browse books<small>Find a Twelver Shia work or numbered report</small></Link>
         <Link href="/timeline/">Explore history and people<small>Read the timeline and biographies</small></Link>

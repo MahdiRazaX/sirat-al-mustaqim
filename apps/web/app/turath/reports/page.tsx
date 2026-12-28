@@ -18,7 +18,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
   const study=topics.find(t=>t.id===value("study"));
   const results=findReports(query,tradition,study?.id??"",level);
   return <article className="rr">
-    <nav><Link href="/turath/">← Turāth</Link><Link href="/turath/dossiers/">Evidence dossiers</Link><Link href="/turath/hadith/">Search external libraries</Link></nav>
+    <nav><Link href="/turath/">← Turāth</Link><Link href="/turath/dossiers/">Evidence dossiers</Link><Link href="/turath/hadith/">Search external libraries</Link><Link href="/turath/witnesses/">Compare accounts</Link></nav>
     <header><p className="rr-tag">Turāth · <span lang="ar" dir="rtl">الحديث والإسناد</span></p>
       <h1>{study?study.name:"Hadith and transmission"}</h1>
       <p>{study?"Report links for Quran "+study.verse+". The role of each source depends on the question being asked.":

@@ -1,3 +1,5 @@
+import {comparisonFor} from "../../../../lib/witnesses";
+import {witnessPath} from "../../../../lib/witness-path";
 import {chainReading} from "../../../../lib/chain-reading";
 import {ChainPanel} from "../../../../components/chain-panel";
 import {cumulative,reviewPath} from "../../../../lib/cumulative";
@@ -90,7 +92,7 @@ export default async function EvidenceFile({params}:Props){
           </div>)}
           <p>These locations may share a witness. See the full dossier for transmission and context.</p>
         </details></>:<p>The expanded evidence needs a matching review before a conclusion can be shown.</p>}
-      <nav>{chains&&<a href="#chains">Trace the reports ↓</a>}<Link href={reviewPath}>All cumulative reviews →</Link><a href="#sources">Full bibliography</a></nav>
+      <nav>{comparisonFor(note)&&<Link href={witnessPath(id)}>Compare accounts →</Link>}{chains&&<a href="#chains">Trace the reports ↓</a>}<Link href={reviewPath}>All cumulative reviews →</Link><a href="#sources">Full bibliography</a></nav>
     </section>
     {chains&&<ChainPanel reading={chains}/>}
     <p className="rr-tag">The argument</p><p>{test.reading}</p>

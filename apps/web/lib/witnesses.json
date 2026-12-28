@@ -1,0 +1,1355 @@
+{
+  "cards": [
+    {
+      "id": "kufa-letters",
+      "verse": "49:6",
+      "title": "How many people wrote from Kufa?",
+      "tags": "letters invitation Kufah الكوفة الصحف",
+      "refs": [
+        "sheets",
+        "dispatch"
+      ],
+      "context": "The verse calls for verification before acting on news. Here the first task is to identify what the chroniclers counted.",
+      "relation": "The messengers, the pause of two days and the grouping of senders align. Two retellings of the dispatch may preserve related material. The figures differ even before anyone tries to total the signatories.",
+      "result": "The invitation is better supported than its precise size. In either account one document can stand for several people. A document count cannot measure the crowd prepared to defend the Imam.",
+      "challenge": "Several waves of letters might explain different totals. Both figures, however, occupy the same position before the next messengers depart.",
+      "test": "Compare manuscript witnesses at the numeral and identify signatories and duplicates for that dispatch.",
+      "episode": ""
+    },
+    {
+      "id": "hurr-prayer",
+      "verse": "4:102",
+      "title": "Did praying together settle allegiance?",
+      "tags": "Hurr Hur prayer leadership الحر الصلاة",
+      "refs": [
+        "prayer",
+        "ranks",
+        "road",
+        "assembly"
+      ],
+      "context": "The verse describes collective prayer in danger. The identity of the leader on this journey comes from the histories.",
+      "relation": "Al-Ṭabarī and al-Mufīd place the prayer, the separation of ranks and the later claim of authority in closely matching order. Agreement on the scene may come from one narrative.",
+      "result": "Al-Ḥusayn’s reported claim for the Household gives political weight to the encounter. Al-Ḥurr’s deference in worship can express recognition while his force still carries out contrary orders.",
+      "challenge": "A public choice of prayer leader could signal allegiance. The obstruction when the party tried to leave tests that reading against subsequent conduct.",
+      "test": "An early account recording an oath or a change of command before the attempted departure would strengthen the political inference.",
+      "episode": "First meeting with al-Ḥurr · بعثت. He describes his mission and his fear of its consequences. This is context for the encounter."
+    },
+    {
+      "id": "route-blocked",
+      "verse": "4:97",
+      "title": "Was al-Ḥusayn free to turn back?",
+      "tags": "Hurr movement road الحر الرجوع",
+      "refs": [
+        "road",
+        "assembly",
+        "cross",
+        "return"
+      ],
+      "context": "The verse raises the question of ability to move. The historical test concerns what happened when the travellers tried to leave.",
+      "relation": "Advice to return in al-Amālī and physical obstruction in the chronicle concern different kinds of action. Both later confessions look back on the obstruction and may share a narrative source.",
+      "result": "The attempted departure and al-Ḥurr’s later admission favour actual restraint at that moment. His concern for al-Ḥusayn need not have been insincere.",
+      "challenge": "The offer of a third route suggests room for negotiation. It still excludes the requested return.",
+      "test": "A securely dated release order or a witness distinguishing the different stops could change the reconstruction.",
+      "episode": "Road encounter · ارجع. Al-Ḥurr advises returning to the sanctuary and predicts danger."
+    },
+    {
+      "id": "yazid-pledge",
+      "verse": "48:10",
+      "title": "Did a pledge guarantee safety?",
+      "tags": "Yazid Ibn Ziyad bayah يزيد بيعة",
+      "refs": [
+        "letter",
+        "pledge",
+        "assembly"
+      ],
+      "context": "A pledge to the Prophet in 48:10 provides a point of comparison. A governor’s specific terms must be established from his reported reply.",
+      "relation": "The reply and its reservation match closely. The witness’s patronymic appears as Fāʾid in one display and Qāʾid in the other. Keep the readings separate pending a check of the editions.",
+      "result": "The governor retains discretion after submission. That makes the letter poor evidence for a guarantee and explains the risk in accepting its terms.",
+      "challenge": "An invitation to pledge might have been understood as a practical offer of peace. The actual wording leaves the decision for later.",
+      "test": "A document granting safe conduct with identified parties and terms would bear directly on the question.",
+      "episode": "Medina · تبايع. The earlier demand concerns Yazīd’s accession. It cannot supply terms missing from the later reply."
+    },
+    {
+      "id": "water-order",
+      "verse": "5:8",
+      "title": "Who ordered the water blocked?",
+      "tags": "Abbas river thirst Euphrates water العطش العباس الماء",
+      "refs": [
+        "block",
+        "river",
+        "skins"
+      ],
+      "context": "The verse requires justice even in conflict. Assigning responsibility here depends on distinguishing an order, its execution and its effects.",
+      "relation": "At 4:311 al-Ṭabarī changes informants between the pledge and water letters. Follow the water report onto 4:312. Al-Mufīd’s similar sequence adds a parallel account whose independence remains uncertain.",
+      "result": "The governor’s instruction, the commander’s dispatch and the mounted guard support intentional obstruction. The reported return of filled skins is compatible with a blockade that was sometimes breached.",
+      "challenge": "A successful water expedition counts against the absolute claim that no water ever reached the camp. Its success alone cannot explain why armed resistance had to be overcome.",
+      "test": "An independent dispatch or a dated supply account could distinguish the duration of the blockade from periods of access.",
+      "episode": ""
+    },
+    {
+      "id": "negotiation-terms",
+      "verse": "49:6",
+      "title": "What was actually offered in private?",
+      "tags": "negotiations Yazid surrender Uqba عمر بن سعد يزيد",
+      "refs": [
+        "terms",
+        "denial",
+        "offer",
+        "outofearshot",
+        "assembly"
+      ],
+      "context": "The verification problem in 49:6 is especially sharp here. Who heard the conversation and who reported someone else’s description of it?",
+      "relation": "Abū Mikhnaf preserves incompatible accounts. Al-Mufīd gives the alternatives in ʿUmar’s letter. The report through Hāniʾ places observers out of earshot. Repetition of the letter adds no listener inside the meeting.",
+      "result": "The request to depart has stronger support than a personal offer to submit to Yazīd. ʿUqba expressly contests two terms. The competing report still deserves its place in the record.",
+      "challenge": "ʿUmar was a participant. His account deserves weight even though its aim may have been to secure agreement. Proximity alone cannot place ʿUqba inside every exchange.",
+      "test": "An independently transmitted statement from either participant specifying the terms and audience would change the balance.",
+      "episode": "Before Shimr’s dispatch · يسامر. The governor hears that conversations are taking place. Their precise content is left open."
+    },
+    {
+      "id": "ashura-eve",
+      "verse": "73:20",
+      "title": "Why ask for one more night?",
+      "tags": "Ashura Abbas prayer night Karbala ليلة عاشوراء العباس",
+      "refs": [
+        "night",
+        "delay",
+        "envoy",
+        "assembly"
+      ],
+      "context": "Night recitation in 73:20 gives the religious context. The reported request, the answer from the other camp and the address to companions are distinct acts.",
+      "relation": "Al-Ṭabarī’s request crosses a page break. The chain opening on 4:317 introduces the envoy’s ultimatum. Al-Mufīd places the request and reply together. Neither layout licenses moving the envoy’s chain back over the prayer request.",
+      "result": "Worship is the stated reason for the delay. The envoy still speaks conditionally about surrender the next morning. The reply therefore weighs against a claim that surrender had already been accepted.",
+      "challenge": "Extra time could also allow preparation and family arrangements. A stated devotional purpose does not exclude practical purposes.",
+      "test": "An earlier agreement specifying acceptance before the envoy arrived would directly challenge the chronology.",
+      "episode": "Announcement before the evening speech · أجلنا. The crier announces time granted and the narrative moves to the companions."
+    },
+    {
+      "id": "companions-choice",
+      "verse": "33:23",
+      "title": "Could the companions leave?",
+      "tags": "loyalty Zuhayr Abbas Ashura night companions أصحاب زهير",
+      "refs": [
+        "release",
+        "leave",
+        "condition",
+        "reply",
+        "assembly"
+      ],
+      "context": "The Quran honours fidelity to a covenant. Whether the companions still owed a pledge that evening is a separate historical question.",
+      "relation": "Al-Mufīd and the address in al-Ṭabarī name the same listener, ʿAlī ibn al-Ḥusayn. Al-Ḍaḥḥāk’s personal arrangement comes through another branch in al-Ṭabarī. Its terms cannot simply be assigned to everyone.",
+      "result": "The collective release makes the decision to stay especially significant. Parallel speeches ascribed to Zuhayr differ in their hypothetical counts. Their common force is willingness to sacrifice.",
+      "challenge": "Companions may still have felt a religious duty to remain. A release by the Imam and their own sense of obligation can coexist.",
+      "test": "A better-attested restriction on whom the release covered would narrow this conclusion. Collation is needed for the numerical wording.",
+      "episode": "Evening address and Zuhayr’s reply · بيعتي. The account explicitly lifts the pledge and gives a hundred imagined deaths in the reply."
+    },
+    {
+      "id": "hurr-return",
+      "verse": "39:53",
+      "title": "When did al-Ḥurr change sides?",
+      "tags": "Hurr repentance return الحر توبة",
+      "refs": [
+        "cross",
+        "return",
+        "combat",
+        "assembly",
+        "road"
+      ],
+      "context": "The verse offers hope of mercy. Historical sources can describe a change of conduct and a reported exchange about repentance.",
+      "relation": "The confession runs from al-Irshād 2:99 to 2:100. Its sequence overlaps closely with al-Ṭabarī. The shorter account in al-Amālī foregrounds the crossing and plea for repentance.",
+      "result": "The move between camps and acknowledgement of responsibility support a real change of conduct. The report of early hesitation deepens the account of the decision.",
+      "challenge": "Al-Ḥurr could have sympathised earlier. That would help explain his questions while leaving his earlier obstruction intact.",
+      "test": "Independent evidence that he had already disobeyed orders to protect the party would move the point of practical support earlier.",
+      "episode": "After the confrontation · أنيب. Al-Ḥurr crosses from ʿUmar’s force, seeks repentance and offers to fight."
+    },
+    {
+      "id": "kufa-court",
+      "verse": "33:33",
+      "title": "Who witnessed the scene in Kufa?",
+      "tags": "Karbala Husayn Hussein Yala childhood kiss Yaʿlā الحسين يعلى",
+      "refs": [
+        "play",
+        "love",
+        "yaala",
+        "play12",
+        "court",
+        "lineage"
+      ],
+      "context": "The Household’s standing gives the episode its gravity. The court scene and the Prophet’s earlier affection for al-Ḥusayn require different witnesses.",
+      "relation": "Ibn Mājah 144, al-Tirmidhī 3775 and Kāmil 11 converge on Yaʿlā ibn Murrah. Kāmil 12 shares Saʿīd ibn Abī Rāshid with 144 and uses the form Yaʿlā al-ʿĀmirī. Keep that form visible. The overlap counsels against counting a new eyewitness.",
+      "result": "The fuller play scene crosses the Sunni and Twelver collections. It helps explain why the later treatment was so grave. Anas supplies evidence about the court. Kāmil 10 concerns descent.",
+      "challenge": "The shared saying can be well preserved despite dependence. The play scene adds narrative detail without putting Yaʿlā in the court.",
+      "test": "Compare manuscripts for the spellings of Saʿīd and Yaḥyā. An independent court witness would be needed to settle disputed dialogue.",
+      "episode": ""
+    },
+    {
+      "id": "mahdi-lineage",
+      "verse": "33:33",
+      "title": "Which branch of the family is named?",
+      "tags": "Fatima Mahdi lineage Umm Salama المهدي فاطمة",
+      "refs": [
+        "fatima",
+        "lineage",
+        "fatima2",
+        "love"
+      ],
+      "context": "The verse supplies the Household theme. The genealogical statements belong to the reports.",
+      "relation": "Abū Dāwūd 4284 and Ibn Mājah 4086 converge from Ziyād through Umm Salama. Their displayed grades come from different evaluators. Kāmil 10 has a separate path through al-Bāqir. The adjacent report 11 is about love.",
+      "result": "The narrower Twelver description through al-Ḥusayn fits the broader descent through Fāṭimah. Only the narrower account here specifies the branch. Neither statement uniquely identifies a historical claimant.",
+      "challenge": "A compatible general statement cannot decide between descendants of al-Ḥasan and al-Ḥusayn. The more specific report needs its own chain assessment.",
+      "test": "A securely transmitted identification naming the branch and the individual would carry the argument further.",
+      "episode": ""
+    },
+    {
+      "id": "context-2-30",
+      "verse": "2:30",
+      "title": "Who makes a khalīfah?",
+      "tags": "Adam David divine appointment Allah caliph خليفة آدم",
+      "refs": [
+        "designation",
+        "first",
+        "stages"
+      ],
+      "context": "God initiates the appointment in 2:30. Read it with Abraham’s appointment in 2:124 and the charge to David to judge justly in 38:26. The repeated agent is important. The offices and settings differ.",
+      "relation": "Al-Riḍā’s criterion addresses a claimant to imamate. Abū Hurayrah’s report addresses competing pledges. One asks how to recognise authority, the other how to act once pledges exist.",
+      "result": "The repeated pattern gives divine selection real weight. The report from al-Riḍā explains how that principle could apply to an Imam. Priority between pledges cannot by itself establish a right to make the first appointment.",
+      "challenge": "God can establish a human responsibility while authorising a community to select its administrator. The crucial disputed premise is whether the same office continues after the Prophet.",
+      "test": "A source explicitly connecting the post-prophetic office to the appointment pattern, or expressly delegating the first choice, would test the competing premises.",
+      "episode": ""
+    },
+    {
+      "id": "imamate",
+      "verse": "2:124",
+      "title": "Does a past wrong bar a future Imam?",
+      "tags": "Abraham Ibrahim divine covenant justice إمامة إبراهيم",
+      "refs": [
+        "stages",
+        "covenant",
+        "fitness"
+      ],
+      "context": "After Abraham fulfils the trials, God appoints him and answers his question about descendants. The scope of the exclusion for wrongdoers is the point at issue.",
+      "relation": "The two al-Kāfī routes attribute a sequence of honours to different Imams. One has an unnamed link. Their similarity supports studying the teaching across reports while leaving its historical independence open.",
+      "result": "A distinct divine appointment after prior honours supports the Twelver argument. The exclusion of injustice also limits descent as a basis of entitlement. How long the bar lasts depends on how ‘wrongdoers’ is applied.",
+      "challenge": "Abū Dharr’s case shows that present fitness matters. It leaves open the status of a person who has repented. Equally, the verse does not expressly limit injustice to the instant of appointment.",
+      "test": "A well-attested explanation addressing repentance before accession could distinguish a lifelong condition from present fitness.",
+      "episode": ""
+    },
+    {
+      "id": "ghadir-khumm",
+      "verse": "5:67",
+      "title": "What does mawlā establish at Ghadīr?",
+      "tags": "Ali Ghadeer wali mawla authority غدير ولاية مولى",
+      "refs": [
+        "short",
+        "meaning",
+        "after",
+        "priority",
+        "explain"
+      ],
+      "context": "The verse requires the Prophet to convey what was sent. Identifying the message with ʿAlī’s authority depends on the reported occasion and commentary.",
+      "relation": "The short formula, the expedition complaint and the priority question have distinct routes. The word ‘after’ comes from the complaint account. The explicit interpretation as imamate comes in a question to ʿAlī ibn al-Ḥusayn.",
+      "result": "The breadth of the declaration, continuing allegiance in 3712 and the explanation attributed to al-Bāqir give the Twelver reading cumulative force. Even if the weak priority report is set aside, the claim extends beyond one grievance.",
+      "challenge": "A defence of ʿAlī could demand lasting loyalty without specifying a political transfer. Combining phrases from three accounts into one speech would hide the very point being tested.",
+      "test": "An early, securely connected account placing an explicit succession directive and its timing in the declaration itself would narrow the dispute.",
+      "episode": ""
+    },
+    {
+      "id": "mubahilah",
+      "verse": "3:61",
+      "title": "Who is meant by ‘ourselves’?",
+      "tags": "Mubahala Ali anfusana selves delegation المباهلة أنفسنا نفس",
+      "refs": [
+        "guests",
+        "family",
+        "self"
+      ],
+      "context": "In the dispute about Jesus, the challenge groups children, women and selves. The verse gives categories. Saʿd supplies names. The role assigned to ʿAlī is an interpretive step.",
+      "relation": "The two Sunni accounts share the route from Ḥātim to Saʿd. The debate ascribed to al-Riḍā is evidence for a specific reading of the category. It is a later interpretive setting.",
+      "result": "With the two boys and Fāṭimah accounting for the other categories, ʿAlī’s inclusion makes the representative reading of ‘ourselves’ compelling. It marks exceptional proximity. A claim to every office would require another premise.",
+      "challenge": "A plural expression can embrace one’s own party. The narrative of selection does not itself assign each person to a word, and collective language allows distinct people to remain distinct.",
+      "test": "An independently transmitted explicit allocation of the categories by the Prophet would strengthen the mapping. A claim about succession must also establish which authority follows from representation.",
+      "episode": ""
+    },
+    {
+      "id": "thaqalayn",
+      "verse": "4:59",
+      "title": "What are believers told to hold to?",
+      "tags": "Thaqalain two weighty things Zayd Quran Household الثقلين تمسكتم",
+      "refs": [
+        "joint",
+        "rope",
+        "book",
+        "house",
+        "dual"
+      ],
+      "context": "The Quran commands obedience and directs disputes back to God and the Messenger. The address concerning the Book and the Household is a separate source for the scope of guidance.",
+      "relation": "Al-Tirmidhī combines two paths into one wording. Its Abū Saʿīd branch overlaps with Maʿānī. Its other branch reaches Zayd, the witness in Muslim. Both Muslim versions pass through Yazīd ibn Ḥayyān.",
+      "result": "The joint formula and the dual pronoun in the excerpt support a teaching role for the Household. The repeated reminder in Muslim is compatible with that role, though the direct command there concerns the Book.",
+      "challenge": "A duty to protect and honour the Household could explain the reminder. Zayd’s different answers about wives are his responses. They cannot supply a uniform prophetic definition of exclusive teachers.",
+      "test": "Compare independently preserved wording from each branch before treating a combined formula as separately attested by both witnesses.",
+      "episode": ""
+    },
+    {
+      "id": "prophetic-choice",
+      "verse": "4:59",
+      "title": "Who could choose the next ruler?",
+      "tags": "Ali Umar Abu Bakr selection shura خلافة اختيار",
+      "refs": [
+        "precedent",
+        "prediction",
+        "obey",
+        "document",
+        "after"
+      ],
+      "context": "The verse names those with authority as objects of obedience. It leaves readers to ask how to identify them and what happens when authority is disputed.",
+      "relation": "The two accounts of ʿUmar’s reply share the path from Hishām to Ibn ʿUmar. The report from ʿĀʾisha also passes through ʿUrwah but attributes a different statement to a different speaker.",
+      "result": "The report naming the Household and the continuing walī language supply a case for prior direction. ʿUmar’s recollection is serious evidence of another understanding. It describes his view of a precedent.",
+      "challenge": "The contemplated document favouring Abū Bakr adds a distinct counterclaim. An expressed preference, a binding instruction and a completed appointment require separate evidence.",
+      "test": "A clear instruction identifying the chooser and binding the first succession, with a traceable route independent of later recollection, would be decisive.",
+      "episode": ""
+    },
+    {
+      "id": "succession",
+      "verse": "26:214",
+      "title": "Did the family summons designate a successor?",
+      "tags": "Ali invitation kin Yawm al Dar warning succession يوم الدار عشيرة",
+      "refs": [
+        "meal",
+        "kinsmen",
+        "summons",
+        "document",
+        "explain"
+      ],
+      "context": "The command concerns warning close relatives. A hilltop warning and an invitation at a family meal can both be responses to it.",
+      "relation": "Al-Aʿmash occurs in both Sunni paths but the settings, witnesses and propositions differ. Al-Ṭabrisī’s offer has additional titles. His page 322 stops within the sentence, so the rest cannot be supplied from Aḥmad.",
+      "result": "The family account gives the Twelver case a substantial question about delegated responsibility, especially alongside Khumm. The move from succession within the family to leadership of the whole community remains disputed.",
+      "challenge": "Silence about appointment at Ṣafā cannot rule out a meal. The qualified wording in a weak path cannot establish unrestricted authority either. Muslim preserves a rival expectation about Abū Bakr.",
+      "test": "A connected account with secure wording about scope, duration and acceptance of the offer would clarify whether the family commission extends to the whole community.",
+      "episode": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "sheets",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:262 · second dispatch",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/v/4/p/262",
+      "tradition": "Sunni",
+      "term": "ثلاثة وخمسين",
+      "detail": "The second group carries roughly 53 sheets. A single document may represent one, two or four senders.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "dispatch",
+      "work": "Al-Mufīd · al-Irshād",
+      "at": "2:38 · opening lines",
+      "edition": "Ahlulbayt Library · Dār al-Mufīd, Beirut · Arabic",
+      "url": "https://ablibrary.net/book_content/b/4068/38?lang=ar",
+      "tradition": "Twelver Shia",
+      "term": "مائة وخمسين",
+      "detail": "The corresponding batch has about 150 sheets. The same range of senders appears here. The page’s editorial notes discuss names in a later list.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "prayer",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:303 · noon and afternoon",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/v/4/p/303",
+      "tradition": "Sunni",
+      "term": "نصلي بصلاتك",
+      "detail": "Al-Ḥurr defers to al-Ḥusayn in prayer. His men return to formation. The later address asserts the Household’s stronger claim to authority.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "ranks",
+      "work": "Al-Mufīd · al-Irshād",
+      "at": "2:79 · prayer on the road",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/79",
+      "tradition": "Twelver Shia",
+      "term": "صفهم",
+      "detail": "Al-Ḥurr accepts al-Ḥusayn as prayer leader. The men regroup separately. The afternoon speech then argues for the Household’s priority.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "road",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:304 · attempted departure",
+      "edition": "Ahlulbayt Library · al-Aʿlamī, Beirut · Arabic",
+      "url": "https://ablibrary.net/book_content/b/6254/304",
+      "tradition": "Sunni",
+      "term": "الانصراف",
+      "detail": "The force stops the party turning back. Al-Ḥurr distinguishes escort orders from orders to fight and suggests a route avoiding Kufa and Medina.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "letter",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:311 · reply to ʿUmar",
+      "edition": "Ahlulbayt Library · al-Aʿlamī, Beirut · Arabic",
+      "url": "https://ablibrary.net/book_content/b/6254/311",
+      "tradition": "Sunni",
+      "term": "رأينا رأينا",
+      "detail": "The governor asks for allegiance to Yazīd and reserves a later decision. The witness to the letter is named Ḥassān ibn Fāʾid here.",
+      "via": [
+        "Hishām",
+        "Abū Mikhnaf",
+        "al-Naḍr ibn Ṣāliḥ",
+        "Ḥassān ibn Fāʾid"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "pledge",
+      "work": "Al-Mufīd · al-Irshād",
+      "at": "2:86 · first reply",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/86",
+      "tradition": "Twelver Shia",
+      "term": "قائد",
+      "detail": "The reply leaves the outcome after a pledge to the governor. This page has Ḥassān ibn Qāʾid. The next letter addresses water.",
+      "via": [
+        "Ḥassān ibn Qāʾid"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "block",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:311 · new report at the foot",
+      "edition": "Ahlulbayt Library · al-Aʿlamī, Beirut · Arabic",
+      "url": "https://ablibrary.net/book_content/b/6254/311",
+      "tradition": "Sunni",
+      "term": "الماء",
+      "detail": "Abū Mikhnaf introduces a new path for the letter about water. Ibn Ziyād directs ʿUmar ibn Saʿd to bar access. The account continues on p. 312.",
+      "via": [
+        "Abū Mikhnaf",
+        "Sulaymān ibn Abī Rāshid",
+        "Ḥumayd ibn Muslim"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "skins",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:312 · river and night expedition",
+      "edition": "Ahlulbayt Library · al-Aʿlamī, Beirut · Arabic",
+      "url": "https://ablibrary.net/book_content/b/6254/312",
+      "tradition": "Sunni",
+      "term": "القرب",
+      "detail": "Horsemen guard the bank. The same page describes a party under al-ʿAbbās bringing back filled water skins despite resistance.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "river",
+      "work": "Al-Mufīd · al-Irshād",
+      "at": "2:86 · second letter and deployment",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/86",
+      "tradition": "Twelver Shia",
+      "term": "الشريعة",
+      "detail": "A further message is followed by the dispatch of ʿAmr ibn al-Ḥajjāj with mounted men to the water. This is evidence about action as well as intent.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "outofearshot",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:312 · private meeting, final lines",
+      "edition": "Ahlulbayt Library · al-Aʿlamī, Beirut · Arabic",
+      "url": "https://ablibrary.net/book_content/b/6254/312",
+      "tradition": "Sunni",
+      "term": "لا نسمع",
+      "detail": "Hāniʾ places both entourages beyond hearing distance. He can attest a long encounter without reporting its terms.",
+      "via": [
+        "Abū Mikhnaf",
+        "Abū Janāb",
+        "Hāniʾ ibn Thubayt"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "terms",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:313 · three alternatives",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/v/4/p/313",
+      "tradition": "Sunni",
+      "term": "خصالا ثلاثا",
+      "detail": "After describing speculation, Abū Mikhnaf attributes three alternatives to several informants. He also transmits a letter setting them out. This path shows one of the named informants.",
+      "via": [
+        "Abū Mikhnaf",
+        "Mujālid ibn Saʿīd"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "denial",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:313 · ʿUqba’s objection",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/v/4/p/313",
+      "tradition": "Sunni",
+      "term": "عقبة",
+      "detail": "ʿUqba claims prolonged proximity. He rejects both a personal submission to Yazīd and a frontier posting, and reports a request for freedom of movement.",
+      "via": [
+        "Abū Mikhnaf",
+        "ʿAbd al-Raḥmān ibn Jundab",
+        "ʿUqba ibn Simʿān"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "offer",
+      "work": "Al-Mufīd · al-Irshād",
+      "at": "2:87 · ʿUmar’s letter",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/87",
+      "tradition": "Twelver Shia",
+      "term": "فتناجيا",
+      "detail": "The narrative moves from a private conversation to the commander’s letter to Ibn Ziyād. The three alternatives occur in the letter.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "night",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:316 · last lines",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/v/4/p/316",
+      "tradition": "Sunni",
+      "term": "ونستغفره",
+      "detail": "Al-Ḥusayn asks al-ʿAbbās to seek a delay until morning for prayer, supplication and forgiveness. This page breaks within the speech.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "envoy",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:317 · envoy, opening lines",
+      "edition": "Ahlulbayt Library · al-Aʿlamī, Beirut · Arabic",
+      "url": "https://ablibrary.net/book_content/b/6254/317",
+      "tradition": "Sunni",
+      "term": "استسلمتم",
+      "detail": "ʿAlī ibn al-Ḥusayn reports the envoy’s announcement. Submission is still framed as a future condition when the delay is granted.",
+      "via": [
+        "Abū Mikhnaf",
+        "al-Ḥārith ibn Ḥaṣīrah",
+        "ʿAbd Allāh ibn Sharīk",
+        "ʿAlī ibn al-Ḥusayn"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "delay",
+      "work": "Al-Mufīd · al-Irshād",
+      "at": "2:91 · before the assembly",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/91",
+      "tradition": "Twelver Shia",
+      "term": "أجلناكم",
+      "detail": "The request mentions worship and recitation. The reply fixes morning as the deadline and describes the consequences of each choice.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "release",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:317 · evening speech",
+      "edition": "Ahlulbayt Library · al-Aʿlamī, Beirut · Arabic",
+      "url": "https://ablibrary.net/book_content/b/6254/317",
+      "tradition": "Sunni",
+      "term": "ذمام",
+      "detail": "After two introductions to the gathering, ʿAlī ibn al-Ḥusayn recalls approaching while ill and hearing his father release everyone from obligation.",
+      "via": [
+        "Abū Mikhnaf",
+        "al-Ḥārith ibn Ḥaṣīrah",
+        "ʿAbd Allāh ibn Sharīk",
+        "ʿAlī ibn al-Ḥusayn"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "condition",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:317 · al-Ḍaḥḥāk’s account",
+      "edition": "Ahlulbayt Library · al-Aʿlamī, Beirut · Arabic",
+      "url": "https://ablibrary.net/book_content/b/6254/317",
+      "tradition": "Sunni",
+      "term": "مقاتلا",
+      "detail": "Al-Ḍaḥḥāk recalls negotiating his own conditions for departure before describing a general invitation to leave under cover of darkness.",
+      "via": [
+        "Abū Mikhnaf",
+        "ʿAbd Allāh ibn ʿĀṣim",
+        "al-Ḍaḥḥāk ibn ʿAbd Allāh"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "reply",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:318 · replies to the invitation",
+      "edition": "Ahlulbayt Library · al-Aʿlamī, Beirut · Arabic",
+      "url": "https://ablibrary.net/book_content/b/6254/318",
+      "tradition": "Sunni",
+      "term": "زهير",
+      "detail": "The family declines to leave. In the segment from al-Ḍaḥḥāk, Zuhayr imagines repeated deaths to protect the Household. The wording here uses thousands.",
+      "via": [
+        "Abū Mikhnaf",
+        "ʿAbd Allāh ibn ʿĀṣim",
+        "al-Ḍaḥḥāk ibn ʿAbd Allāh"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "leave",
+      "work": "Al-Mufīd · al-Irshād",
+      "at": "2:91 · after the envoy",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/91",
+      "tradition": "Twelver Shia",
+      "term": "أذنت",
+      "detail": "The account names ʿAlī ibn al-Ḥusayn as the ill listener. He reports permission to go. Al-ʿAbbās leads the response refusing to abandon al-Ḥusayn.",
+      "via": [
+        "ʿAlī ibn al-Ḥusayn"
+      ],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "cross",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "at": "4:325 · al-Ḥurr’s confession",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/v/4/p/325",
+      "tradition": "Sunni",
+      "term": "حبستك",
+      "detail": "Al-Ḥurr acknowledges preventing a return, describes his mistaken expectations and seeks repentance. The narrative distinguishes his earlier compliance from his final commitment.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "combat",
+      "work": "Al-Mufīd · al-Irshād",
+      "at": "2:99 · before crossing",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/99",
+      "tradition": "Twelver Shia",
+      "term": "أمقاتل",
+      "detail": "Al-Ḥurr asks whether fighting is certain. Qurra’s impression of what he might do is a bystander’s inference. The confession begins at the foot of this page.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "return",
+      "work": "Al-Mufīd · al-Irshād",
+      "at": "2:100 · continuation of the confession",
+      "edition": "Najaf Desert Library · Arabic",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/100",
+      "tradition": "Twelver Shia",
+      "term": "تائب",
+      "detail": "Al-Ḥurr recalls escorting the party and forcing a halt. He seeks repentance and offers to fight on horseback.",
+      "via": [],
+      "grade": "Historical narrative. No separate chain grade assigned.",
+      "record": ""
+    },
+    {
+      "id": "assembly",
+      "work": "Al-Ṣadūq · al-Amālī",
+      "at": "29/1/30/1 · assembly 30, report 1",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/29/1/30/1",
+      "tradition": "Twelver Shia",
+      "term": "منصور",
+      "detail": "Ibn Manṣūr asks al-Ṣādiq for the account of the killing. The introduction goes back through his father and grandfather. Episodes below share this framing transmission.",
+      "via": [
+        "Bahja bint al-Ḥārith",
+        "ʿAbd Allāh ibn Manṣūr",
+        "Jaʿfar al-Ṣādiq",
+        "Muḥammad al-Bāqir",
+        "ʿAlī ibn al-Ḥusayn"
+      ],
+      "grade": "No report grade verified here.",
+      "record": "thaqalayn-29-1-30-1"
+    },
+    {
+      "id": "court",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "at": "3748 · account of Anas",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/bukhari:3748",
+      "tradition": "Sunni",
+      "term": "طست",
+      "detail": "Anas describes the head brought before Ibn Ziyād and comments on resemblance to the Prophet. His observation concerns the court scene.",
+      "via": [
+        "Jarīr",
+        "Muḥammad",
+        "Anas ibn Mālik"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "bukhari-3748"
+    },
+    {
+      "id": "play",
+      "work": "Sunan Ibn Mājah",
+      "at": "Introduction · 144",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/ibnmajah:144",
+      "tradition": "Sunni",
+      "term": "السكة",
+      "detail": "The child plays in the street. Laughter and a kiss precede the saying about love. A second abbreviated route ends at Sufyān with a similarity marker.",
+      "via": [
+        "Yaḥyā ibn Sulaym",
+        "ʿAbd Allāh ibn ʿUthmān ibn Khuthaym",
+        "Saʿīd ibn Abī Rāshid",
+        "Yaʿlā ibn Murrah"
+      ],
+      "grade": "The English display appends ḥasan. It does not identify the grader there.",
+      "record": "ibnmajah-144"
+    },
+    {
+      "id": "love",
+      "work": "Kāmil al-Ziyārāt",
+      "at": "24/2/14/11",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/24/2/14/11",
+      "tradition": "Twelver Shia",
+      "term": "حسين",
+      "detail": "The report gives the bond and love saying without the street scene. This digital entry reads Sulaymān and spells the later name خيثم. Compare خثيم in Ibn Mājah.",
+      "via": [
+        "Yaḥyā ibn Sulaymān",
+        "ʿAbd Allāh ibn ʿUthmān ibn Khaytham",
+        "Saʿīd ibn Abī Rāshid",
+        "Yaʿlā ibn Murrah"
+      ],
+      "grade": "No report grade verified here.",
+      "record": "thaqalayn-24-2-14-11"
+    },
+    {
+      "id": "yaala",
+      "work": "Jāmiʿ al-Tirmidhī",
+      "at": "3775 · merits of the grandsons",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/tirmidhi:3775",
+      "tradition": "Sunni",
+      "term": "راشد",
+      "detail": "The shorter saying ends with the description of al-Ḥusayn as a sibṭ. The Arabic line names Saʿīd ibn Rāshid. The compiler notes multiple transmitters from Ibn Khuthaym.",
+      "via": [
+        "Ismāʿīl ibn ʿAyyāsh",
+        "ʿAbd Allāh ibn ʿUthmān ibn Khuthaym",
+        "Saʿīd ibn Rāshid",
+        "Yaʿlā ibn Murrah"
+      ],
+      "grade": "Al-Tirmidhī and Darussalam both give ḥasan.",
+      "record": "tirmidhi-3775"
+    },
+    {
+      "id": "play12",
+      "work": "Kāmil al-Ziyārāt",
+      "at": "24/2/14/12",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/24/2/14/12",
+      "tradition": "Twelver Shia",
+      "term": "العامري",
+      "detail": "The play and kiss reappear. This time the last name is Yaʿlā al-ʿĀmirī and the earlier ʿAbd Allāh is named more briefly. A bracketed alternative also occurs higher in the chain.",
+      "via": [
+        "Wahb",
+        "ʿAbd Allāh ibn ʿUthmān",
+        "Saʿīd ibn Abī Rāshid",
+        "Yaʿlā al-ʿĀmirī"
+      ],
+      "grade": "No report grade verified here.",
+      "record": ""
+    },
+    {
+      "id": "lineage",
+      "work": "Kāmil al-Ziyārāt",
+      "at": "24/2/14/10",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/24/2/14/10",
+      "tradition": "Twelver Shia",
+      "term": "المهدي",
+      "detail": "A teaching ascribed to the Prophet through al-Bāqir places guiding Imams and the Mahdi among al-Ḥusayn’s descendants. Its bracketed alternative concerns an earlier phrase about holding fast.",
+      "via": [
+        "Zakariyyā al-Muʾmin",
+        "Abū Muskān",
+        "Zayd, client of Ibn Hubayra",
+        "Muḥammad al-Bāqir"
+      ],
+      "grade": "No report grade verified here.",
+      "record": "thaqalayn-24-2-14-10"
+    },
+    {
+      "id": "fatima",
+      "work": "Sunan Abī Dāwūd",
+      "at": "4284 · Mahdi",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/abudawud:4284",
+      "tradition": "Sunni",
+      "term": "فاطمة",
+      "detail": "Umm Salama reports descent from Fāṭimah. A transmitter’s separate comment praises ʿAlī ibn Nufayl. That praise belongs to the chain discussion.",
+      "via": [
+        "Ziyād ibn Bayān",
+        "ʿAlī ibn Nufayl",
+        "Saʿīd ibn al-Musayyib",
+        "Umm Salama"
+      ],
+      "grade": "Al-Albānī gives ṣaḥīḥ in this edition.",
+      "record": "abudawud-4284"
+    },
+    {
+      "id": "fatima2",
+      "work": "Sunan Ibn Mājah",
+      "at": "4086 · tribulations",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/ibnmajah:4086",
+      "tradition": "Sunni",
+      "term": "المهدي",
+      "detail": "Saʿīd places himself in a discussion with Umm Salama. Her report identifies the maternal line through Fāṭimah. It leaves the next generation unspecified.",
+      "via": [
+        "Ziyād ibn Bayān",
+        "ʿAlī ibn Nufayl",
+        "Saʿīd ibn al-Musayyib",
+        "Umm Salama"
+      ],
+      "grade": "Darussalam gives ḥasan in this edition.",
+      "record": ""
+    },
+    {
+      "id": "guests",
+      "work": "Ṣaḥīḥ Muslim",
+      "at": "2404d · final merit",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/muslim/44/50",
+      "tradition": "Sunni",
+      "term": "أهلي",
+      "detail": "Saʿd explains why he will not disparage ʿAlī. The third episode identifies ʿAlī, Fāṭimah and their two sons at the challenge. Muslim has two openings into Ḥātim.",
+      "via": [
+        "Ḥātim ibn Ismāʿīl",
+        "Bukayr ibn Mismār",
+        "ʿĀmir ibn Saʿd",
+        "Saʿd ibn Abī Waqqāṣ"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "muslim-2404d"
+    },
+    {
+      "id": "family",
+      "work": "Jāmiʿ al-Tirmidhī",
+      "at": "2999 · commentary on 3:61",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/tirmidhi:2999",
+      "tradition": "Sunni",
+      "term": "فاطمة",
+      "detail": "The shorter telling names the same four and records the Prophet identifying his family. The narrator does not distribute the participants among the grammatical categories.",
+      "via": [
+        "Qutayba",
+        "Ḥātim ibn Ismāʿīl",
+        "Bukayr ibn Mismār",
+        "ʿĀmir ibn Saʿd",
+        "Saʿd ibn Abī Waqqāṣ"
+      ],
+      "grade": "Al-Tirmidhī combines ḥasan, gharīb and ṣaḥīḥ. Darussalam gives ṣaḥīḥ.",
+      "record": "tirmidhi-2999"
+    },
+    {
+      "id": "self",
+      "work": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā",
+      "at": "11/2/23/1 · third distinction",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/11/2/23/1",
+      "tradition": "Twelver Shia",
+      "term": "أنفسنا",
+      "detail": "In the debate at Marw, al-Riḍā answers an alternative reading focused on the Prophet himself. He identifies ʿAlī as the referent of ‘ourselves’. This is an argument about the event.",
+      "via": [
+        "Muḥammad ibn ʿAbd Allāh al-Ḥimyarī",
+        "his father",
+        "al-Rayyān ibn al-Ṣalt"
+      ],
+      "grade": "No report grade verified here.",
+      "record": "thaqalayn-11-2-23-1"
+    },
+    {
+      "id": "short",
+      "work": "Jāmiʿ al-Tirmidhī",
+      "at": "3713 · main path",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/tirmidhi:3713",
+      "tradition": "Sunni",
+      "term": "مولاه",
+      "detail": "The mawlā formula links the two relationships. Shuʿbah hesitates over the Companion’s identity. The compiler mentions a further path through Maymūn to Zayd.",
+      "via": [
+        "Shuʿbah",
+        "Salamah ibn Kuhayl",
+        "Abū al-Ṭufayl",
+        "Abū Sarīḥah or Zayd ibn Arqam"
+      ],
+      "grade": "Al-Tirmidhī gives ḥasan gharīb. Darussalam gives ṣaḥīḥ. The ambiguity in the main path remains.",
+      "record": "tirmidhi-3713"
+    },
+    {
+      "id": "after",
+      "work": "Jāmiʿ al-Tirmidhī",
+      "at": "3712 · expedition complaint",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/tirmidhi:3712",
+      "tradition": "Sunni",
+      "term": "بعدي",
+      "detail": "After four complaints the Prophet defends ʿAlī and describes him as walī of every believer after him. The setting and vocabulary differ from 3713.",
+      "via": [
+        "Jaʿfar ibn Sulaymān",
+        "Yazīd al-Rishk",
+        "Muṭarrif ibn ʿAbd Allāh",
+        "ʿImrān ibn Ḥuṣayn"
+      ],
+      "grade": "Al-Tirmidhī gives ḥasan gharīb. Darussalam gives ḥasan.",
+      "record": "tirmidhi-3712"
+    },
+    {
+      "id": "priority",
+      "work": "Sunan Ibn Mājah",
+      "at": "Introduction · 116",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/ibnmajah:116",
+      "tradition": "Sunni",
+      "term": "أولى",
+      "detail": "In a report set on the road, a question about the Prophet’s priority precedes a declaration concerning ʿAlī. The extra premise matters to the meaning of the declaration.",
+      "via": [
+        "Ḥammād ibn Salamah",
+        "ʿAlī ibn Zayd ibn Judʿān",
+        "ʿAdī ibn Thābit",
+        "al-Barāʾ ibn ʿĀzib"
+      ],
+      "grade": "Darussalam gives ḍaʿīf (weak). The added wording needs its own support.",
+      "record": "ibnmajah-116"
+    },
+    {
+      "id": "explain",
+      "work": "Al-Kāfī",
+      "at": "1/4/64/4 · Khumm and final duty",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/1/4/64/4",
+      "tradition": "Twelver Shia",
+      "term": "الجارود",
+      "detail": "Al-Bāqir links the command to explain authority to Khumm. Ibn Udhaynah excludes Abū al-Jārūd from the final section about the last obligation. Zurārah represents one path in the opening group.",
+      "via": [
+        "Ibn Abī ʿUmayr",
+        "ʿUmar ibn Udhaynah",
+        "Zurārah",
+        "Muḥammad al-Bāqir"
+      ],
+      "grade": "Al-Majlisī gives ḥasan in Mirʾāt 3/250. Thaqalayn marks non-inclusion by al-Behbūdī without a reason.",
+      "record": "thaqalayn-1-4-64-4"
+    },
+    {
+      "id": "meaning",
+      "work": "Al-Ṣadūq · al-Amālī",
+      "at": "29/1/26/2 · question about mawlā",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/29/1/26/2",
+      "tradition": "Twelver Shia",
+      "term": "الامام",
+      "detail": "Abū Isḥāq asks ʿAlī ibn al-Ḥusayn for the meaning of the formula. The attributed answer names subsequent leadership. It comments on the declaration.",
+      "via": [
+        "Zāfir ibn Sulaymān",
+        "Sharīk",
+        "Abū Isḥāq",
+        "ʿAlī ibn al-Ḥusayn"
+      ],
+      "grade": "No report grade verified here.",
+      "record": "thaqalayn-29-1-26-2"
+    },
+    {
+      "id": "book",
+      "work": "Ṣaḥīḥ Muslim",
+      "at": "2408a · address at Khumm",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/muslim:2408a",
+      "tradition": "Sunni",
+      "term": "واستمسكوا",
+      "detail": "Zayd describes a command to hold to the Book followed by repeated reminders about the Household. His discussion of spouses and families barred from charity follows the speech.",
+      "via": [
+        "Abū Ḥayyān",
+        "Yazīd ibn Ḥayyān",
+        "Zayd ibn Arqam"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "muslim-2408a"
+    },
+    {
+      "id": "house",
+      "work": "Ṣaḥīḥ Muslim",
+      "at": "2408d · follow-up question",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/muslim:2408d",
+      "tradition": "Sunni",
+      "term": "عصبته",
+      "detail": "In this version Zayd rejects the proposed identification with wives, appealing to kinship and the bar on charity. Compare the more qualified reply in 2408a. Both are answers from Zayd.",
+      "via": [
+        "Saʿīd ibn Masrūq",
+        "Yazīd ibn Ḥayyān",
+        "Zayd ibn Arqam"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "muslim-2408d"
+    },
+    {
+      "id": "joint",
+      "work": "Jāmiʿ al-Tirmidhī",
+      "at": "3788 · joined transmission",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/tirmidhi:3788",
+      "tradition": "Sunni",
+      "term": "تمسكتم",
+      "detail": "The holding-fast clause introduces the Book and the Household together. Al-Aʿmash joins a path through ʿAṭiyya from Abū Saʿīd with one through Ḥabīb from Zayd. The displayed path follows the first.",
+      "via": [
+        "Muḥammad ibn Fuḍayl",
+        "al-Aʿmash",
+        "ʿAṭiyya",
+        "Abū Saʿīd al-Khudrī"
+      ],
+      "grade": "Al-Tirmidhī gives ḥasan gharīb. Darussalam gives ṣaḥīḥ. One combined wording is transmitted here.",
+      "record": "tirmidhi-3788"
+    },
+    {
+      "id": "rope",
+      "work": "Al-Ṣadūq · Maʿānī al-akhbār",
+      "at": "28/1/33/1 · final question",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/28/1/33/1",
+      "tradition": "Twelver Shia",
+      "term": "عترته",
+      "detail": "A report of inseparability ends with a question to Abū Saʿīd. He identifies the family. The explanatory answer is his.",
+      "via": [
+        "Fuḍayl ibn Marzūq",
+        "ʿAṭiyya",
+        "Abū Saʿīd al-Khudrī"
+      ],
+      "grade": "No report grade verified here.",
+      "record": "thaqalayn-28-1-33-1"
+    },
+    {
+      "id": "dual",
+      "work": "Muʿjam al-Aḥādīth al-Muʿtabara",
+      "at": "9/2/5/12 · excerpt from al-Irshād",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/9/2/5/12",
+      "tradition": "Twelver Shia",
+      "term": "بهما",
+      "detail": "The excerpt attributed to al-Mufīd uses a dual pronoun for holding to both. The excerpt ends with an ellipsis. No chain appears in the displayed selection.",
+      "via": [],
+      "grade": "Anthology excerpt. A collection title cannot supply the missing transmission.",
+      "record": "thaqalayn-9-2-5-12"
+    },
+    {
+      "id": "obey",
+      "work": "Al-Kāfī",
+      "at": "1/4/64/1 · Abū Baṣīr’s question",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/1/4/64/1",
+      "tradition": "Twelver Shia",
+      "term": "الامر",
+      "detail": "Al-Ṣādiq identifies ʿAlī, al-Ḥasan and al-Ḥusayn. He compares explaining authority with explaining the units of prayer. The further route at the end again passes through Abū Baṣīr.",
+      "via": [
+        "Yūnus",
+        "Ibn Muskān",
+        "Abū Baṣīr",
+        "Jaʿfar al-Ṣādiq"
+      ],
+      "grade": "No report grade verified here.",
+      "record": "thaqalayn-1-4-64-1"
+    },
+    {
+      "id": "precedent",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "at": "7218 · request to ʿUmar",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/bukhari:7218",
+      "tradition": "Sunni",
+      "term": "أستخلف",
+      "detail": "ʿUmar is asked to nominate someone. His response treats Abū Bakr as a precedent for naming and the Prophet as a precedent for leaving the matter.",
+      "via": [
+        "Sufyān",
+        "Hishām ibn ʿUrwah",
+        "ʿUrwah ibn al-Zubayr",
+        "Ibn ʿUmar"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "bukhari-7218"
+    },
+    {
+      "id": "prediction",
+      "work": "Ṣaḥīḥ Muslim",
+      "at": "1823a · site alias 1823",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/muslim:1823",
+      "tradition": "Sunni",
+      "term": "استخلف",
+      "detail": "Ibn ʿUmar recalls his father’s contrast of precedents and adds his own prediction once the Prophet is mentioned.",
+      "via": [
+        "Abū Usāma",
+        "Hishām ibn ʿUrwah",
+        "ʿUrwah ibn al-Zubayr",
+        "Ibn ʿUmar"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "muslim-1823"
+    },
+    {
+      "id": "document",
+      "work": "Ṣaḥīḥ Muslim",
+      "at": "2387 · during illness",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/muslim:2387",
+      "tradition": "Sunni",
+      "term": "كتابا",
+      "detail": "ʿĀʾisha reports an intention to write in anticipation of rival claims and an expectation favouring Abū Bakr. The report supplies no completed instrument.",
+      "via": [
+        "al-Zuhrī",
+        "ʿUrwah ibn al-Zubayr",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "muslim-2387"
+    },
+    {
+      "id": "first",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "at": "3455 · successive rulers",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/bukhari:3455",
+      "tradition": "Sunni",
+      "term": "الأول",
+      "detail": "Abū Hurayrah reports an instruction to honour the earlier pledge where caliphs multiply. It presupposes an existing pledge.",
+      "via": [
+        "Furāt al-Qazzāz",
+        "Abū Ḥāzim",
+        "Abū Hurayrah"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "bukhari-3455"
+    },
+    {
+      "id": "designation",
+      "work": "ʿUyūn akhbār al-Riḍā",
+      "at": "12/1/16/1 · first exchange",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/12/1/16/1",
+      "tradition": "Twelver Shia",
+      "term": "بالنص",
+      "detail": "Al-Ḥasan ibn al-Jahm reports al-Riḍā’s answer about establishing a claimant’s imamate. Designation is joined with signs including knowledge.",
+      "via": [
+        "Aḥmad ibn ʿAlī al-Anṣārī",
+        "al-Ḥasan ibn al-Jahm"
+      ],
+      "grade": "No report grade verified here.",
+      "record": "thaqalayn-12-1-16-1"
+    },
+    {
+      "id": "stages",
+      "work": "Al-Kāfī",
+      "at": "1/4/2/2 · Zayd’s report",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/1/4/2/2",
+      "tradition": "Twelver Shia",
+      "term": "إماما",
+      "detail": "Al-Ṣādiq places Abraham’s imamate after his earlier honours. The Arabic preserves an unnamed intermediary at the start and a concluding observation on fitness.",
+      "via": [
+        "Muḥammad ibn al-Ḥasan",
+        "unnamed intermediary",
+        "Muḥammad ibn Khālid",
+        "Muḥammad ibn Sinān",
+        "Zayd al-Shaḥḥām",
+        "Jaʿfar al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī gives weak in Mirʾāt 2/285. Al-Behbūdī’s non-inclusion is a separate fact.",
+      "record": "thaqalayn-1-4-2-2"
+    },
+    {
+      "id": "covenant",
+      "work": "Al-Kāfī",
+      "at": "1/4/2/4 · Jābir’s report",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/1/4/2/4",
+      "tradition": "Twelver Shia",
+      "term": "عهدي",
+      "detail": "A second sequence attributed to al-Bāqir reaches the covenant through a different named path. Its ending stops at the exclusion of wrongdoers.",
+      "via": [
+        "Isḥāq ibn ʿAbd al-ʿAzīz",
+        "Jābir",
+        "Muḥammad al-Bāqir"
+      ],
+      "grade": "Thaqalayn records non-inclusion by al-Behbūdī. The reason is unspecified.",
+      "record": "thaqalayn-1-4-2-4"
+    },
+    {
+      "id": "fitness",
+      "work": "Ṣaḥīḥ Muslim",
+      "at": "1825 · request of Abū Dharr",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/muslim:1825",
+      "tradition": "Sunni",
+      "term": "أمانة",
+      "detail": "The Prophet warns Abū Dharr about his weakness and the responsibility of office. This judges a particular request for appointment.",
+      "via": [
+        "Ibn Ḥujayrah al-Akbar",
+        "Abū Dharr"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "muslim-1825"
+    },
+    {
+      "id": "summons",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "at": "4770 · Ṣafā",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/bukhari:4770",
+      "tradition": "Sunni",
+      "term": "الصفا",
+      "detail": "Ibn ʿAbbās recounts the summons to clans at Ṣafā in connection with 26:214. The address warns of punishment. Abū Lahab answers.",
+      "via": [
+        "al-Aʿmash",
+        "ʿAmr ibn Murrah",
+        "Saʿīd ibn Jubayr",
+        "Ibn ʿAbbās"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "bukhari-4770"
+    },
+    {
+      "id": "meal",
+      "work": "Musnad Aḥmad",
+      "at": "883 · family meal",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/ahmad:883",
+      "tradition": "Sunni",
+      "term": "خليفتي",
+      "detail": "In the account attributed to ʿAlī, he volunteers for obligations that include debts and promises. The succession phrase here is qualified by ‘among my family’.",
+      "via": [
+        "Sharīk",
+        "al-Aʿmash",
+        "al-Minhāl",
+        "ʿAbbād ibn ʿAbd Allāh",
+        "ʿAlī ibn Abī Ṭālib"
+      ],
+      "grade": "Darussalam gives ḍaʿīf (weak).",
+      "record": "ahmad-883"
+    },
+    {
+      "id": "kinsmen",
+      "work": "Al-Ṭabrisī · Iʿlām al-warā",
+      "at": "1:322 · final paragraph",
+      "edition": "Almntqim · digital Arabic",
+      "url": "https://almntqim.com/٣٦٩٥_إعلام-الورى-بأعلام-الهدى-الشيخ-الطبرسي-ج-١/٣٢٢_الصفحةالباب-الثاني-النصوص-الدالة-على-خلافته-ع",
+      "tradition": "Twelver Shia",
+      "term": "ووصيي",
+      "detail": "After quoting the warning to kin, the invitation links assistance with several titles including legatee and successor. The sentence runs onto the next page. Only the offer on this page is used here.",
+      "via": [],
+      "grade": "The paragraph does not supply a continuous chain. Attribution requires further work.",
+      "record": ""
+    }
+  ],
+  "tafsir": {
+    "2:30": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/2:30/tafsirs/en-tafisr-ibn-kathir",
+        "note": "Ibn Kathīr discusses generations succeeding one another. The closing legal discussion allows nomination and other procedures including selection and pledge."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/2/30",
+        "note": "Nūr al-Qurʾān emphasises divine vicegerency and the human capacity illustrated by Adam’s knowledge."
+      }
+    ],
+    "2:124": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir",
+        "note": "Ibn Kathīr excludes unjust descendants from the promise and cites a legal application to rulers."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/2/124",
+        "note": "Nūr al-Qurʾān takes the covenant to require divine selection and reads even earlier idolatry as disqualifying."
+      }
+    ],
+    "5:67": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/5:67/tafsirs/en-tafisr-ibn-kathir",
+        "note": "Ibn Kathīr stresses complete delivery of revelation and the promise of divine protection."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/5/67",
+        "note": "Nūr al-Qurʾān connects the command with Khumm and the declaration of ʿAlī’s authority."
+      }
+    ],
+    "3:61": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/3:61/tafsirs/en-tafisr-ibn-kathir",
+        "note": "The abridged Ibn Kathīr places the challenge in the encounter with the Najrān delegation and discusses their decision to withdraw from it."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/3/61",
+        "note": "Nūr al-Qurʾān names the participants and explicitly puts ʿAlī in the category of the Prophet’s self."
+      }
+    ],
+    "4:59": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/4:59/tafsirs/en-tafisr-ibn-kathir",
+        "note": "Ibn Kathīr qualifies obedience to those in authority by the duty to refuse sinful commands."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/4/59",
+        "note": "Nūr al-Qurʾān reasons from unrestricted obedience to the need for protection from error and identifies the Imams."
+      }
+    ],
+    "26:214": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/26:214/tafsirs/en-tafisr-ibn-kathir",
+        "note": "Ibn Kathīr recounts a public summons and warning at Ṣafā."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/26/214",
+        "note": "Nūr al-Qurʾān relates the family invitation, ʿAlī’s response and the offer of succession."
+      }
+    ]
+  }
+}

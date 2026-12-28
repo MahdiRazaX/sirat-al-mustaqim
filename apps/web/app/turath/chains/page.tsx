@@ -24,7 +24,7 @@ export default async function ChainIndex(){
   const reports=new Set(entries.flatMap(r=>r.reports.map(report=>report.id)));
   const sources=new Set(entries.flatMap(r=>r.links.map(source=>source.url)));
   return <article className="rr fd">
-    <nav><Link href="/turath/">← Turāth</Link><Link href={reviewPath+"?status=Open"}>Open questions</Link><Link href="/turath/reports/">Report directory</Link></nav>
+    <nav><Link href="/turath/">← Turāth</Link><Link href={reviewPath+"?status=Open"}>Open questions</Link><Link href="/turath/reports/">Report directory</Link><Link href="/turath/witnesses/">Compare accounts</Link></nav>
     <header><p className="rr-tag">Turāth · Hadith transmission</p>
       <h1>Who passed it on?</h1>
       <p>Two books can preserve one witness. Follow each chain, see where the wording changes and compare how critics judged the narrators.</p>

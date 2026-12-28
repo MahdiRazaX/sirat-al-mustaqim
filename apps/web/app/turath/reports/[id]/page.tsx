@@ -1,3 +1,5 @@
+import comparisonsIndex from "../../../../lib/witnesses.json";
+import {witnessPath} from "../../../../lib/witness-path";
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import {byId,reports,type ReportPage} from "../../../../lib/report-directory";
@@ -22,6 +24,7 @@ export default async function Report({params}:Props){
   const r=byId.get((await params).id);
   if(!r)notFound();
   const note=r.reading;
+  const comparisons=comparisonsIndex.cards.filter(c=>comparisonsIndex.sources.some(p=>p.record===r.id&&c.refs.includes(p.id)));
   const marks=note?.shared??[];
   const parallel=(note?.parallels??[]).map(k=>byId.get(k)!);
   const grade=note?.grade||r.assessment||r.passage?.grade;
@@ -34,6 +37,9 @@ export default async function Report({params}:Props){
         {r.url.startsWith("https://thaqalayn.com/hadith/")&&<a href={r.url.replace("/hadith/","/ar/hadith/")}>Arabic edition ↗</a>}</nav>
       <small>{r.edition}</small>
     </header>
+    {comparisons.length>0&&<details><summary>Compare accounts · {comparisons.length} {comparisons.length===1?"question":"questions"}</summary>
+      <nav>{comparisons.map(card=><Link key={card.id} href={witnessPath(card.id)} prefetch={false}>{card.title}</Link>)}</nav>
+    </details>}
     {r.passage&&<p>Find in Arabic · <bdi lang="ar" dir="rtl">{r.passage.term}</bdi> · {r.passage.kind}</p>}
     {note?<div className="rr-pair"><section><h2>What it supports</h2><p>{note.finding}</p></section>
       <section><h2>Where the argument stops</h2><p>{note.limit}</p></section></div>:
