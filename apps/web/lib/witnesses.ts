@@ -31,10 +31,17 @@ export function comparisonFor(note:Review, records:Data=data){
     !p.url.startsWith("https://")||!p.at||!p.grade||!p.term||
     (p.record&&byId.get(p.record)?.url!==p.url))||
     !["Sunni","Twelver Shia"].every(t=>passages.some(p=>p.tradition===t)))return null;
+  const check=card.recheck;
+  if(check&&(!check.label||!check.why||!check.remaining||!check.outcome||
+    !check.exclude.length||check.exclude.length>=card.refs.length||
+    new Set(check.exclude).size!==check.exclude.length||
+    check.exclude.some(key=>!card.refs.includes(key))))return null;
+  const setAside=check?passages.filter(p=>check.exclude.includes(p.id)):[];
+  const retained=passages.filter(p=>!setAside.includes(p));
   const snapshot=[note.id,note.status,note.pin,note.reason,note.refs,card,passages,commentary];
   if(createHash("sha256").update(JSON.stringify(snapshot)).digest("hex")!==seals[note.id])return null;
   const group=card.id==="mahdi-lineage"?groups[2]:commentary.length?groups[1]:groups[0];
-  return {card,topic,passages,commentary,group,note};
+  return {card,topic,passages,commentary,group,note,setAside,retained};
 }
 export type Comparison=NonNullable<ReturnType<typeof comparisonFor>>;
 

@@ -205,16 +205,31 @@
       "title": "Who makes a khalīfah?",
       "tags": "Adam David divine appointment Allah caliph خليفة آدم",
       "refs": [
+        "marw",
+        "marw2",
+        "household",
         "designation",
         "first",
-        "stages"
+        "stages",
+        "precedent",
+        "after"
       ],
       "context": "God initiates the appointment in 2:30. Read it with Abraham’s appointment in 2:124 and the charge to David to judge justly in 38:26. The repeated agent is important. The offices and settings differ.",
-      "relation": "Al-Riḍā’s criterion addresses a claimant to imamate. Abū Hurayrah’s report addresses competing pledges. One asks how to recognise authority, the other how to act once pledges exist.",
-      "result": "The repeated pattern gives divine selection real weight. The report from al-Riḍā explains how that principle could apply to an Imam. Priority between pledges cannot by itself establish a right to make the first appointment.",
-      "challenge": "God can establish a human responsibility while authorising a community to select its administrator. The crucial disputed premise is whether the same office continues after the Prophet.",
-      "test": "A source explicitly connecting the post-prophetic office to the appointment pattern, or expressly delegating the first choice, would test the competing premises.",
-      "episode": ""
+      "relation": "Both accounts of the Marw exchange return to ʿAbd al-ʿAzīz ibn Muslim reporting al-Riḍā. They explicitly connect Abraham’s covenant with ʿAlī. A separate account through al-Bāqir anticipates leaders from the Household. Al-Tirmidhī names ʿAlī as walī after the Prophet. These are three different claims.",
+      "result": "God’s initiative in 2:30, 2:124 and 38:26 gives divine appointment a clear Quranic basis. The Marw discourse makes the crucial further claim that the Prophet entrusted imamate to ʿAlī by divine command. That gives the Twelver case an explicit link in the reports. The identification comes from the discourse, beyond the wording of 2:30.",
+      "challenge": "Ibn Kathīr reads 2:30 in terms of successive generations. ʿUmar’s account supports leaving a successor unnamed, and walī can express loyalty in response to a complaint. Conversely, an instruction about priority between pledges in Bukhārī 3455 alone cannot authorise the very first choice.",
+      "test": "A separately transmitted account of the command naming ʿAlī in this office, or an explicit prophetic delegation of the first choice to the community, would bear directly on the disputed step.",
+      "episode": "",
+      "recheck": {
+        "label": "Without the Marw discourse",
+        "exclude": [
+          "marw",
+          "marw2"
+        ],
+        "why": "Both books trace this exchange to ʿAbd al-ʿAzīz. Removing one version of the account would leave the same witness in play.",
+        "outcome": "Narrower",
+        "remaining": "The Quranic pattern still stands. Al-Kāfī 1/4/25/1 identifies a family, and al-Tirmidhī 3712 singles out ʿAlī in language of walāyah. Connecting those claims to the same office remains an inference. The express transfer by divine command has lost its direct support here."
+      }
     },
     {
       "id": "imamate",
@@ -305,7 +320,17 @@
       "result": "The report naming the Household and the continuing walī language supply a case for prior direction. ʿUmar’s recollection is serious evidence of another understanding. It describes his view of a precedent.",
       "challenge": "The contemplated document favouring Abū Bakr adds a distinct counterclaim. An expressed preference, a binding instruction and a completed appointment require separate evidence.",
       "test": "A clear instruction identifying the chooser and binding the first succession, with a traceable route independent of later recollection, would be decisive.",
-      "episode": ""
+      "episode": "",
+      "recheck": {
+        "label": "Without Ibn ʿUmar’s two versions",
+        "exclude": [
+          "precedent",
+          "prediction"
+        ],
+        "why": "The two collections share the path through Hishām to Ibn ʿUmar. Test the Sunni case without either version of his recollection.",
+        "outcome": "Narrower",
+        "remaining": "Muslim 2387 still supports a preference for Abū Bakr. It no longer has the accompanying argument from ʿUmar for leaving the choice open. The Twelver identification in al-Kāfī and the language about ʿAlī in al-Tirmidhī remain to be weighed against that preference."
+      }
     },
     {
       "id": "succession",
@@ -325,6 +350,225 @@
       "challenge": "Silence about appointment at Ṣafā cannot rule out a meal. The qualified wording in a weak path cannot establish unrestricted authority either. Muslim preserves a rival expectation about Abū Bakr.",
       "test": "A connected account with secure wording about scope, duration and acceptance of the offer would clarify whether the family commission extends to the whole community.",
       "episode": ""
+    },
+    {
+      "id": "context-21-73",
+      "verse": "21:73",
+      "title": "Must a guide hold political power?",
+      "tags": "divine command imams imamate guidance امرنا أئمة",
+      "refs": [
+        "community",
+        "rulers",
+        "hearing",
+        "commands",
+        "household"
+      ],
+      "context": "After naming Isaac and Jacob, the passage describes leaders guiding by God’s command. It mentions good works, prayer and almsgiving. Does ruling a state belong to the same description?",
+      "relation": "Muslim’s two versions return to Ḥudhayfah. One names the community and its imam. The other adds obedience even under mistreatment. Al-Nawawī addresses the second route. In al-Kāfī the two adjacent reports have different narrators, verses and grades.",
+      "result": "The Twelver distinction between a rightful guide and a ruler in control explains how a Household leader could face oppression. The word imam can also describe a ruler who departs from prophetic guidance. Possession of power alone therefore tells us too little.",
+      "challenge": "The Sunni instruction to stay with the community and its imam makes public leadership consequential. Even so, conduct under an existing ruler and recognition of a divinely appointed guide answer different questions.",
+      "test": "A well-attested explanation making political control necessary for the kind of guidance in 21:73 would challenge the distinction.",
+      "episode": "",
+      "recheck": {
+        "label": "Without the disputed route through Abū Sallām",
+        "exclude": [
+          "rulers",
+          "hearing"
+        ],
+        "why": "Set aside both the additional wording and the commentary defending its use. The connected account must stand on its own terms.",
+        "outcome": "Still supported",
+        "remaining": "Muslim 1847a still counsels staying with the community and its imam. It supplies no matching instruction about enduring personal mistreatment. The Quranic description of guidance and the Household report still allow a guide without political control."
+      }
+    },
+    {
+      "id": "context-32-24",
+      "verse": "32:24",
+      "title": "Does perseverance establish a right to lead?",
+      "tags": "Moses Israel certainty patience صبر يقين",
+      "refs": [
+        "patience",
+        "fitness",
+        "commands",
+        "household"
+      ],
+      "context": "The preceding verse speaks of Moses and the Children of Israel. God makes leaders from among them. The verse relates that role to endurance and certainty.",
+      "relation": "The endurance account applies the passage to the Prophet’s family. The other al-Kāfī reports explain different verses. The contrast repeated in Nūr al-Qurʾān adds an interpretation of guidance, without supplying another chain for the endurance account.",
+      "result": "Patience and certainty explain fitness while God remains the one who appoints. The Twelver application has a further basis in the separate prediction about the Household. Neither account says that any patient claimant thereby holds office.",
+      "challenge": "Abū Dharr’s case shows that fitness for a task can be assessed in a specific setting. A Sunni reader can take 32:24 as a model for choosing exemplary teachers without assuming a continuing hereditary office.",
+      "test": "An explicit and well-supported application of both conditions to a particular successor would narrow the gap between a quality and a designation.",
+      "episode": "",
+      "recheck": {
+        "label": "Without the report about endurance",
+        "exclude": [
+          "patience"
+        ],
+        "why": "Al-Majlisī’s weak grading gives a reason to test the direct application to the Prophet’s descendants separately.",
+        "outcome": "Narrower",
+        "remaining": "The link between God’s appointment, patience and certainty remains in 32:24. Al-Kāfī 1/4/25/1 still speaks of the Household under 17:71. It supplies no direct gloss of 32:24 identifying those descendants."
+      }
+    },
+    {
+      "id": "context-24-55",
+      "verse": "24:55",
+      "title": "Can the promise of security be fulfilled twice?",
+      "tags": "Mahdi succession safety inheritance fear استخلاف أمن",
+      "refs": [
+        "journey",
+        "promise"
+      ],
+      "context": "The promise joins succession in the land with the establishment of religion and security after fear. It addresses believers who act rightly and speaks of worship.",
+      "relation": "ʿAdī describes a change in safety that he could observe. The brief report from al-Ṣādiq identifies recipients. Only the latter directly glosses the verse.",
+      "result": "Early security is evidence for a historical application. A fuller fulfilment under the Mahdi remains compatible with that application. The identification of the Imams adds a Twelver reading of who benefits, without fixing when.",
+      "challenge": "The early Muslim experience may explain the promise sufficiently. Conversely, one safe journey falls short of demonstrating every condition across the whole community.",
+      "test": "A reliable gloss limiting the promise to one period or explicitly rejecting earlier fulfilment would distinguish the readings.",
+      "episode": "",
+      "recheck": {
+        "label": "Without the brief identification of the Imams",
+        "exclude": [
+          "promise"
+        ],
+        "why": "Test what the verse and the report of safe travel establish without relying on the weakly graded gloss.",
+        "outcome": "Open",
+        "remaining": "The road account still supports a historical instance of safety. Nūr al-Qurʾān’s fuller application remains an interpretation. The timing and exclusive identity of any final beneficiaries cannot be settled from that journey."
+      }
+    },
+    {
+      "id": "context-3-159",
+      "verse": "3:159",
+      "title": "Does consultation bind the decision-maker to a vote?",
+      "tags": "shura majority Uhud Badr Uḥud consultation شورى",
+      "refs": [
+        "badr",
+        "advice",
+        "counsel"
+      ],
+      "context": "In the aftermath of a setback, the Prophet is directed to pardon, seek forgiveness and consult. The address then turns to his resolve and reliance on God.",
+      "relation": "Badr illustrates a practice of consultation in another episode. The portrait attributed to al-Ḥasan concerns the adviser. The answer attributed to ʿAlī concerns what a ruler should refer for advice.",
+      "result": "Consultation here has practical force. The exchange before Badr draws out a commitment still needed after two men speak. The text leaves open how to resolve a numerical split or whether the community may select a successor.",
+      "challenge": "Keeping consultation after a painful result gives the Sunni argument for real participation considerable weight. A Twelver reading must still show why succession would be settled before deliberation began.",
+      "test": "A report identifying a binding rule for disagreement and applying it to the first succession would change the scope of this finding.",
+      "episode": "",
+      "recheck": {
+        "label": "Without the two attributed speeches",
+        "exclude": [
+          "advice",
+          "counsel"
+        ],
+        "why": "Set aside the discontinuous account and the sermon whose chain is unavailable here. Test the claim from the verse and the Badr narrative.",
+        "outcome": "Still supported",
+        "remaining": "The command and Anas’s example still establish meaningful consultation. Neither specifies a majority threshold. Both leave room for rules of decision derived from other evidence."
+      }
+    },
+    {
+      "id": "saqifah",
+      "verse": "42:38",
+      "title": "Who took part in the first pledge?",
+      "tags": "Abu Bakr Ali Umar Ansar consultation allegiance السقيفة بيعة",
+      "refs": [
+        "haste",
+        "public",
+        "grievance",
+        "pressure"
+      ],
+      "context": "Quran 42:38 praises shared deliberation. To assess what happened at Saqīfah, distinguish the gathering, the general pledge and later reconciliation.",
+      "relation": "The three Bukhārī passages pass through al-Zuhrī, yet lead to different voices. ʿUmar explains urgency, Anas distinguishes two occasions and ʿĀʾishah preserves a grievance. The account attributed to al-Bāqir raises a separate question about coercion.",
+      "result": "The objection to treating the first pledge as fully representative is strong even within the Sunni narratives. Wider public recognition came later. The exact sequence of reported compulsion is harder to establish.",
+      "challenge": "A limited initial gathering could make a provisional choice during a crisis and obtain wider assent afterward. That defence depends on what later ratification could authorise and whether the office was open for selection.",
+      "test": "Evidence of prior authority to represent the absent parties, or a binding rule that later assent cures their exclusion, would materially change the procedural case.",
+      "episode": "",
+      "recheck": {
+        "label": "Without the account of compulsion",
+        "exclude": [
+          "pressure"
+        ],
+        "why": "The timing of the scene is disputed. The first question is whether the procedural objection needs it.",
+        "outcome": "Still supported",
+        "remaining": "ʿUmar’s description of those apart, Anas’s two occasions and ʿĀʾishah’s report of a complaint still undermine a claim of full initial participation. They leave the question of physical force unresolved."
+      }
+    },
+    {
+      "id": "successor-precedents",
+      "verse": "42:38",
+      "title": "Did ʿUmar leave succession entirely open?",
+      "tags": "council six successor nomination shura مجلس الشورى",
+      "refs": [
+        "precedent",
+        "prediction",
+        "six",
+        "designation",
+        "marw"
+      ],
+      "context": "The model of consultation in 42:38 leaves the membership of a council unstated. The choices attributed to ʿUmar allow a narrower question about how his own procedure worked.",
+      "relation": "The two versions of ʿUmar’s reply share Hishām, ʿUrwah and Ibn ʿUmar. ʿAmr ibn Maymūn describes the arrangements in practice. The two statements attributed to al-Riḍā link the competing principle of designation to a claim about ʿAlī.",
+      "result": "Leaving the winner unnamed can coexist with deciding who may choose. The account of the six supports that distinction. ʿUmar’s contrast is evidence of his reading of the Prophet’s precedent. It does not settle the contested history of designation.",
+      "challenge": "The Sunni case gains force from a prominent participant expressly recognising different precedents. The Twelver challenge requires weighing that recollection against the claim that the Prophet had already entrusted the office to ʿAlī.",
+      "test": "An independently transmitted instruction defining who could choose after the Prophet would test whether ʿUmar’s arrangement follows the first precedent.",
+      "episode": "",
+      "recheck": {
+        "label": "Without the two accounts of ʿUmar’s reply",
+        "exclude": [
+          "precedent",
+          "prediction"
+        ],
+        "why": "The common route could make a single recollection appear doubly attested. Remove it in both collections.",
+        "outcome": "Narrower",
+        "remaining": "ʿAmr’s account still shows a restricted council and no single named winner. The claim that ʿUmar himself invoked the Prophet as a precedent now lacks its explicit basis in this comparison."
+      }
+    },
+    {
+      "id": "delayed-pledge",
+      "verse": "42:38",
+      "title": "What did ʿAlī’s later pledge settle?",
+      "tags": "Ali Fatima reconciliation unity restraint allegiance إكراه فرقة",
+      "refs": [
+        "grievance",
+        "pressure",
+        "unity",
+        "public"
+      ],
+      "context": "Assess a later act of cooperation separately from participation in the first deliberation. The question is how far conduct reveals consent to the earlier decision.",
+      "relation": "Anas describes a public event on the next day. ʿĀʾishah’s account singles out ʿAlī months later. The reports of coercion and concern about division do different work. Neither gives a secure date for identifying all these scenes as one.",
+      "result": "The complaint and reconciliation can both be taken seriously. Later cooperation supports practical accommodation. It cannot decide by itself whether ʿAlī withdrew a claim to priority or accepted a procedure he had initially contested.",
+      "challenge": "The public recognition of merit and the pledge support a genuine change of position. Concern for unity can accompany that change. It cannot, on its own, establish hidden dissent.",
+      "test": "A securely dated statement explaining which claim ʿAlī relinquished or preserved when he pledged would discriminate between accommodation and full assent.",
+      "episode": "",
+      "recheck": {
+        "label": "Without the reports of pressure and restraint",
+        "exclude": [
+          "pressure",
+          "unity"
+        ],
+        "why": "Set aside both the disputed chronology and the later explanation of motive. Can the pledge alone settle the issue?",
+        "outcome": "Still supported",
+        "remaining": "Bukhārī 4240–4241 still puts a grievance beside a later pledge. Reconciliation has positive evidence. A motive of coercion, a strategy of unity and a full withdrawal of the earlier claim each need more."
+      }
+    },
+    {
+      "id": "pledge-kinship",
+      "verse": "42:38",
+      "title": "If Quraysh had priority, who within Quraysh?",
+      "tags": "family tribe household tree fruit kinship قريش",
+      "refs": [
+        "tribe",
+        "haste",
+        "fruit",
+        "grievance"
+      ],
+      "context": "Consultation can take place within a restricted group. The question is whether the reason given for restricting eligibility also identifies who has the strongest claim.",
+      "relation": "Muʿāwiyah reports a prophetic statement about Quraysh. ʿUmar describes political recognition. The complaint attributed to ʿAlī and the image of the fruit probe a further issue of priority within the tribe. Three Sunni accounts share al-Zuhrī but give different arguments.",
+      "result": "The reported religious condition strengthens the Sunni argument beyond political convenience. It still leaves multiple candidates. If closeness to the Prophet is the decisive reason, the Household has a strong objection to being bypassed.",
+      "challenge": "A rule of tribal eligibility need not rank qualified people by degree of kinship. The Twelver case for a named successor needs designation or another reason to prefer one eligible member.",
+      "test": "An early, well-attested explanation of how to choose between eligible Qurayshīs would test whether nearer kinship carried priority.",
+      "episode": "",
+      "recheck": {
+        "label": "Without the tree and fruit analogy",
+        "exclude": [
+          "fruit"
+        ],
+        "why": "The sermon excerpt has no continuous chain here. Test the kinship argument without its most memorable formulation.",
+        "outcome": "Still supported",
+        "remaining": "The complaint in Bukhārī 4240–4241 still invokes kinship. Bukhārī 7139 gives the stronger case for a condition about Quraysh. Neither supplies a rule ranking two qualified members of that tribe."
+      }
     }
   ],
   "sources": [
@@ -1277,6 +1521,354 @@
       "via": [],
       "grade": "The paragraph does not supply a continuous chain. Attribution requires further work.",
       "record": ""
+    },
+    {
+      "id": "commands",
+      "work": "Al-Kāfī",
+      "at": "1/4/25/2 · two sorts of leaders",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/1/4/25/2",
+      "tradition": "Twelver Shia",
+      "term": "بأمرنا",
+      "detail": "Al-Ṣādiq contrasts guidance under God’s command in 21:73 with the call to the Fire in 28:41. His test is which command takes precedence.",
+      "via": [
+        "Ṭalḥah ibn Zayd",
+        "Jaʿfar al-Ṣādiq"
+      ],
+      "grade": "Thaqalayn attributes the qualified judgement ḍaʿīf ka-l-muwaththaq to al-Majlisī, Mirʾāt 2/443. The preceding report has a different grade.",
+      "record": "thaqalayn-1-4-25-2"
+    },
+    {
+      "id": "patience",
+      "work": "Al-Kāfī",
+      "at": "2/1/47/3 · endurance and leadership",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/2/1/47/3",
+      "tradition": "Twelver Shia",
+      "term": "صبروا",
+      "detail": "A long account attributed to al-Ṣādiq moves from the Prophet’s endurance under opposition to the promise of leadership among his descendants. It invokes 32:24 in making that move.",
+      "via": [
+        "al-Qāsim ibn Muḥammad al-Iṣbahānī",
+        "Sulaymān ibn Dāwūd al-Minqārī",
+        "Ḥafṣ ibn Ghiyāth",
+        "Jaʿfar al-Ṣādiq"
+      ],
+      "grade": "Thaqalayn cites al-Majlisī, Mirʾāt 8/122, as grading it weak.",
+      "record": "thaqalayn-2-1-47-3"
+    },
+    {
+      "id": "journey",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "at": "3595 · journey from al-Ḥīrah",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/bukhari:3595",
+      "tradition": "Sunni",
+      "term": "الحيرة",
+      "detail": "ʿAdī recalls a prediction that a woman would travel from al-Ḥīrah to the Kaaba safely. He says he saw this come to pass. He does not identify this as an explanation of 24:55.",
+      "via": [
+        "Muḥill ibn Khalīfah",
+        "ʿAdī ibn Ḥātim"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "bukhari-3595"
+    },
+    {
+      "id": "promise",
+      "work": "Al-Kāfī",
+      "at": "1/4/12/3 · identity in 24:55",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/1/4/12/3",
+      "tradition": "Twelver Shia",
+      "term": "الأئمة",
+      "detail": "Al-Ṣādiq identifies the promised beneficiaries with the Imams. This short reply supplies neither a date nor a sequence of events.",
+      "via": [
+        "al-Washshāʾ",
+        "ʿAbd Allāh ibn Sinān",
+        "Jaʿfar al-Ṣādiq"
+      ],
+      "grade": "Thaqalayn cites al-Majlisī, Mirʾāt 2/351, as grading it weak.",
+      "record": "thaqalayn-1-4-12-3"
+    },
+    {
+      "id": "badr",
+      "work": "Ṣaḥīḥ Muslim",
+      "at": "1779 · counsel before Badr",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/muslim:1779",
+      "tradition": "Sunni",
+      "term": "شاور",
+      "detail": "Anas recounts consultation about the approaching caravan. After Abū Bakr and ʿUmar speak, Saʿd ibn ʿUbādah understands that his group’s response is sought and promises support.",
+      "via": [
+        "Ḥammād ibn Salamah",
+        "Thābit",
+        "Anas ibn Mālik"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "muslim-1779"
+    },
+    {
+      "id": "advice",
+      "work": "Al-Kāfī",
+      "at": "2/1/99/26 · qualities of a companion",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/2/1/99/26",
+      "tradition": "Twelver Shia",
+      "term": "النصيحة",
+      "detail": "In a speech attributed to al-Ḥasan, a man is commended for the sincerity of his advice when consulted. The portrait concerns character. It supplies no procedure for resolving a divided vote.",
+      "via": [
+        "unnamed Iraqi contributor",
+        "unlisted link to al-Ḥasan"
+      ],
+      "grade": "Al-Majlisī, Mirʾāt 9/258, gives mursal according to Thaqalayn. The attribution is discontinuous.",
+      "record": "thaqalayn-2-1-99-26"
+    },
+    {
+      "id": "haste",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "at": "6830 · ʿUmar’s account of the meeting",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/bukhari:6830",
+      "tradition": "Sunni",
+      "term": "فلتة",
+      "detail": "ʿUmar recalls the urgency of the first pledge, argues that Arabs would recognise Quraysh and names ʿAlī and al-Zubayr among those apart. He warns against a new pledge made without consultation.",
+      "via": [
+        "al-Zuhrī",
+        "ʿUbayd Allāh ibn ʿAbd Allāh",
+        "Ibn ʿAbbās",
+        "ʿUmar ibn al-Khaṭṭāb"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "bukhari-6830"
+    },
+    {
+      "id": "public",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "at": "7219 · the following day",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/bukhari:7219",
+      "tradition": "Sunni",
+      "term": "العامة",
+      "detail": "Anas distinguishes those who had pledged at the meeting from the general pledge at the pulpit. The wider gathering changes what can be said about public recognition.",
+      "via": [
+        "Maʿmar",
+        "al-Zuhrī",
+        "Anas ibn Mālik"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "bukhari-7219"
+    },
+    {
+      "id": "grievance",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "at": "4240–4241 · reconciliation after Fāṭimah’s death",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/bukhari:4240",
+      "tradition": "Sunni",
+      "term": "استبددت",
+      "detail": "ʿĀʾishah’s narrative joins a delay of months with ʿAlī’s recognition of Abū Bakr’s merits. It also preserves his complaint that the decision bypassed them despite their kinship with the Prophet.",
+      "via": [
+        "ʿUqayl",
+        "al-Zuhrī",
+        "ʿUrwah ibn al-Zubayr",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": "bukhari-4240"
+    },
+    {
+      "id": "pressure",
+      "work": "Al-Kāfī",
+      "at": "8/1/341/1 · account of the pledge",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/8/1/341/1",
+      "tradition": "Twelver Shia",
+      "term": "مكرها",
+      "detail": "An account attributed to al-Bāqir describes resistance and ʿAlī being brought under compulsion. Equating that scene with the later public reconciliation requires a further chronological argument.",
+      "via": [
+        "Ḥanān",
+        "Ḥanān’s father",
+        "Muḥammad al-Bāqir"
+      ],
+      "grade": "Thaqalayn cites al-Majlisī, Mirʾāt 16/213, with the alternatives ḥasan or muwaththaq.",
+      "record": "thaqalayn-8-1-341-1"
+    },
+    {
+      "id": "unity",
+      "work": "Al-Mufīd · al-Amālī",
+      "at": "13/19/6/1 · assembly 19, report 6",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/13/19/6/1",
+      "tradition": "Twelver Shia",
+      "term": "الفرقة",
+      "detail": "A speech attributed to ʿAlī as he prepares for Basra looks back on earlier claims and presents fear of division as a reason for restraint. This is a retrospective explanation.",
+      "via": [
+        "Muḥammad ibn ʿAmr al-Rāzī",
+        "al-Ḥusayn ibn al-Mubārak",
+        "al-Ḥasan ibn Salamah"
+      ],
+      "grade": "No independent grade verified for the speech or its attribution.",
+      "record": "thaqalayn-13-19-6-1"
+    },
+    {
+      "id": "fruit",
+      "work": "Nahj al-balāgha",
+      "at": "32/1/67/2 · sermon 67, second section",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/32/1/67/2",
+      "tradition": "Twelver Shia",
+      "term": "الشجرة",
+      "detail": "The reply attributed to ʿAlī tests the appeal to the Prophet’s tribe by contrasting a tree with its neglected fruit. The metaphor challenges the use of kinship without spelling out a full rule of succession.",
+      "via": [],
+      "grade": "The linked excerpt gives no continuous chain. Attribution remains a separate question.",
+      "record": "thaqalayn-32-1-67-2"
+    },
+    {
+      "id": "marw",
+      "work": "Al-Kāfī",
+      "at": "1/4/15/1 · Marw · Abraham and the succession",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/1/4/15/1",
+      "tradition": "Twelver Shia",
+      "term": "فقلدها",
+      "detail": "In the discourse attributed to al-Riḍā, the argument moves through 2:124, 21:72–73 and 3:68 to the Prophet entrusting the office to ʿAlī by God’s command. The final application belongs to the discourse.",
+      "via": [
+        "al-Qāsim ibn al-ʿAlāʾ",
+        "unlisted transmission",
+        "ʿAbd al-ʿAzīz ibn Muslim",
+        "ʿAlī al-Riḍā"
+      ],
+      "grade": "Thaqalayn cites al-Majlisī, Mirʾāt 2/376, as giving marfūʿ. The path here omits intervening transmission.",
+      "record": ""
+    },
+    {
+      "id": "marw2",
+      "work": "ʿUyūn akhbār al-Riḍā",
+      "at": "11/2/20/1 · vol. 1 · Marw discourse",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/11/2/20/1",
+      "tradition": "Twelver Shia",
+      "term": "فقلدها",
+      "detail": "This version also makes the move from Abraham’s covenant to ʿAlī. Al-Qāsim narrates from his brother ʿAbd al-ʿAzīz, who describes raising the dispute over imamate with al-Riḍā at Marw.",
+      "via": [
+        "al-Ḥasan ibn al-Qāsim al-Raqqām",
+        "al-Qāsim ibn Muslim",
+        "ʿAbd al-ʿAzīz ibn Muslim",
+        "ʿAlī al-Riḍā"
+      ],
+      "grade": "The longer route is evidence for the circulation of this account. Its transmitters require assessment. It cannot automatically fill the other book’s gap.",
+      "record": ""
+    },
+    {
+      "id": "household",
+      "work": "Al-Kāfī",
+      "at": "1/4/25/1 · discussion of 17:71",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/1/4/25/1",
+      "tradition": "Twelver Shia",
+      "term": "بإمامهم",
+      "detail": "Al-Bāqir attributes to the Prophet an explanation of 17:71 that anticipates divinely appointed leaders from his Household facing oppressive leaders after him. The report leaves the individual names unstated.",
+      "via": [
+        "al-Ḥasan ibn Maḥbūb",
+        "ʿAbd Allāh ibn Ghālib",
+        "Jābir",
+        "Muḥammad al-Bāqir"
+      ],
+      "grade": "Thaqalayn cites al-Majlisī, Mirʾāt 2/442, as grading this ṣaḥīḥ. Al-Behbūdī’s non-inclusion alone gives no reason.",
+      "record": ""
+    },
+    {
+      "id": "community",
+      "work": "Ṣaḥīḥ Muslim",
+      "at": "1847a · community in a time of strife",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/muslim:1847a",
+      "tradition": "Sunni",
+      "term": "جماعة",
+      "detail": "Ḥudhayfah asks how to respond to competing calls. The reply directs him to the Muslim community and its imam, and advises withdrawal from factions if both are absent.",
+      "via": [
+        "Busr ibn ʿUbayd Allāh",
+        "Abū Idrīs al-Khawlānī",
+        "Ḥudhayfah ibn al-Yamān"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": ""
+    },
+    {
+      "id": "rulers",
+      "work": "Ṣaḥīḥ Muslim",
+      "at": "1847b · obedience amid injustice",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/muslim:1847b",
+      "tradition": "Sunni",
+      "term": "أئمة",
+      "detail": "The answer reported through Abū Sallām describes leaders who depart from prophetic guidance and still enjoins obedience under personal mistreatment. That last instruction is specific to this version in the pair.",
+      "via": [
+        "Zayd ibn Sallām",
+        "Abū Sallām",
+        "Ḥudhayfah ibn al-Yamān"
+      ],
+      "grade": "Al-Nawawī takes up the objection to direct hearing here. See his commentary alongside 1847a.",
+      "record": ""
+    },
+    {
+      "id": "hearing",
+      "work": "Al-Nawawī · Sharḥ Ṣaḥīḥ Muslim",
+      "at": "1847 · final discussion of Abū Sallām",
+      "edition": "Dīwān al-Sunnah · Arabic",
+      "url": "https://diwanalsunnah.com/ar/hadith/muslim/3435",
+      "tradition": "Sunni",
+      "term": "الدارقطني",
+      "detail": "Al-Nawawī accepts al-Dāraquṭnī’s point about Abū Sallām lacking direct hearing from Ḥudhayfah. He defends Muslim’s use of the report as support by appealing to the preceding connected route.",
+      "via": [],
+      "grade": "This is a defence of the transmission in Muslim. It supplies no further eyewitness.",
+      "record": ""
+    },
+    {
+      "id": "counsel",
+      "work": "Nahj al-balāgha",
+      "at": "32/1/205/3 · sermon 205 · answer to two critics",
+      "edition": "Thaqalayn · Arabic",
+      "url": "https://thaqalayn.com/hadith/32/1/205/3",
+      "tradition": "Twelver Shia",
+      "term": "رأيكما",
+      "detail": "ʿAlī is portrayed as following scripture and prophetic precedent after being invited to govern. Where a matter proved unclear he would consult the two critics and others. The setting concerns decisions in office.",
+      "via": [],
+      "grade": "No continuous chain in this section. Its application to the first succession is analogical.",
+      "record": ""
+    },
+    {
+      "id": "tribe",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "at": "7139 · Muʿāwiyah’s response",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/bukhari:7139",
+      "tradition": "Sunni",
+      "term": "قريش",
+      "detail": "Muʿāwiyah attributes to the Prophet a claim about leadership in Quraysh with a condition concerning maintenance of religion. That goes beyond a prediction of political acceptance.",
+      "via": [
+        "al-Zuhrī",
+        "Muḥammad ibn Jubayr ibn Muṭʿim",
+        "Muʿāwiyah"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": ""
+    },
+    {
+      "id": "six",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "at": "3700 · ʿUmar’s council",
+      "edition": "Sunnah.com · Arabic",
+      "url": "https://sunnah.com/bukhari:3700",
+      "tradition": "Sunni",
+      "term": "الرهط",
+      "detail": "ʿAmr describes ʿUmar naming six men for the decision and assigning his son a place as witness without a share in the office. His account also describes how the choice was narrowed.",
+      "via": [
+        "Abū ʿAwānah",
+        "Ḥuṣayn",
+        "ʿAmr ibn Maymūn"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Collection status only.",
+      "record": ""
     }
   ],
   "tafsir": {
@@ -1350,6 +1942,66 @@
         "title": "Nūr al-Qurʾān · Thaqalayn, English",
         "url": "https://thaqalayn.com/quran/26/214",
         "note": "Nūr al-Qurʾān relates the family invitation, ʿAlī’s response and the offer of succession."
+      }
+    ],
+    "21:73": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/21:73/tafsirs/en-tafisr-ibn-kathir",
+        "note": "Ibn Kathīr reads the leaders as examples inviting others to God with His permission. Prayer and almsgiving give their guidance a concrete form."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/21/73",
+        "note": "Nūr al-Qurʾān distinguishes imamate from conveying revelation. It involves putting guidance into practice, with or without control of a government."
+      }
+    ],
+    "32:24": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/32:24/tafsirs/en-tafisr-ibn-kathir",
+        "note": "Ibn Kathīr reads the verse with the preceding account of Moses. Endurance in obedience and conviction made some among the Children of Israel examples for others."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/32/24",
+        "note": "Nūr al-Qurʾān treats endurance and certainty as requirements and appointment as God’s prerogative. It brings in the contrast between two kinds of leaders, also found in al-Kāfī."
+      }
+    ],
+    "24:55": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/24:55/tafsirs/en-tafisr-ibn-kathir",
+        "note": "Ibn Kathīr points to a community’s changing security and the expansion under Abū Bakr and ʿUmar as evidence of fulfilment."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/24/55",
+        "note": "Nūr al-Qurʾān includes the early Muslim experience and looks to the Mahdi for the promise’s fullest realisation. These applications can coexist in this reading."
+      }
+    ],
+    "3:159": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/3:159/tafsirs/en-tafisr-ibn-kathir",
+        "note": "Ibn Kathīr illustrates consultation with decisions in wartime. Involving the companions encourages their commitment. Resolve and trust in God follow counsel."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/3/159",
+        "note": "Nūr al-Qurʾān stresses that the experience of defeat did not cancel participation in consultation. The address to the Prophet then turns to decision and reliance on God."
+      }
+    ],
+    "42:38": [
+      {
+        "title": "Ibn Kathīr · Quran.com, abridged English",
+        "url": "https://quran.com/42:38/tafsirs/en-tafisr-ibn-kathir",
+        "note": "Ibn Kathīr illustrates consultation with collective decisions in war and with ʿUmar’s choice of six to deliberate over succession. The six are his historical illustration."
+      },
+      {
+        "title": "Nūr al-Qurʾān · Thaqalayn, English",
+        "url": "https://thaqalayn.com/quran/42/38",
+        "note": "Nūr al-Qurʾān invokes a reply attributed to ʿAlī distinguishing open questions from matters already governed by scripture and prophetic practice. That distinction makes prior designation material to the debate."
       }
     ]
   }

@@ -17,11 +17,11 @@ function read(id:string){
 }
 
 test("each question has a matching evidence review, readable citations and both traditions",()=>{
-  assert.equal(questions.length,18);
-  assert.equal(new Set(questions.map(c=>c.id)).size,18);
-  assert.equal(new Set(records.sources.map(p=>p.id)).size,58);
-  assert.equal(new Set(records.sources.map(p=>p.url)).size,51);
-  assert.equal(new Set(questions.flatMap(c=>c.refs)).size,58);
+  assert.equal(questions.length,26);
+  assert.equal(new Set(questions.map(c=>c.id)).size,26);
+  assert.equal(new Set(records.sources.map(p=>p.id)).size,79);
+  assert.equal(new Set(records.sources.map(p=>p.url)).size,72);
+  assert.equal(new Set(questions.flatMap(c=>c.refs)).size,79);
   assert.equal(questions.filter(c=>c.refs.includes("assembly")).length,7);
   for(const c of questions){
     assert.ok(hasComparison(c.id));
@@ -31,7 +31,7 @@ test("each question has a matching evidence review, readable citations and both 
     for(const p of r.passages){
       assert.ok(p.term&&p.grade&&p.at&&p.detail&&p.edition);
       if(p.record)assert.equal(reportKey(p.url),p.record);
-      assert.ok(["thaqalayn.com","sunnah.com","almntqim.com","najafdesertlibrary.com","ablibrary.net"].includes(new URL(p.url).hostname));
+      assert.ok(["thaqalayn.com","sunnah.com","almntqim.com","najafdesertlibrary.com","ablibrary.net","diwanalsunnah.com"].includes(new URL(p.url).hostname));
     }
   }
 });
@@ -98,4 +98,39 @@ test("a Quran locator cannot match a chapter or page number in a report",()=>{
   assert.deepEqual(query("144"),["kufa-court"]);
   assert.deepEqual(query("24/2/14/12"),["kufa-court"]);
   assert.deepEqual(query("24/2/14/1"),[]);
+});
+
+test("ten evidence tests split the pinned sources without dropping or double counting any",()=>{
+  const cards=questions.filter(c=>c.recheck);
+  assert.equal(cards.length,10);
+  for(const c of cards){
+    const r=read(c.id);
+    assert.equal(r.group,"Authority");
+    assert.deepEqual(new Set(r.setAside.map(p=>p.id)),new Set(c.recheck!.exclude));
+    assert.ok(r.retained.length>0);
+    assert.equal(r.retained.length+r.setAside.length,c.refs.length);
+    assert.ok(r.retained.every(p=>!r.setAside.includes(p)));
+    assert.deepEqual(r.commentary.map(t=>new URL(t.url).hostname),["quran.com","thaqalayn.com"]);
+    assert.ok(r.commentary[0].url.includes("/"+c.verse+"/"));
+    assert.ok(r.commentary[1].url.endsWith("/"+c.verse.replace(":","/")));
+    const copy=structuredClone(records);
+    copy.cards.find(x=>x.id===c.id)!.recheck!.remaining="altered finding";
+    assert.equal(comparisonFor(review(c.id),copy),null);
+  }
+  const copy=structuredClone(records);
+  copy.cards.find(x=>x.id==="context-2-30")!.recheck!.exclude=["marw"];
+  assert.equal(comparisonFor(review("context-2-30"),copy),null);
+  assert.ok(comparisonFor(review("saqifah"),copy));
+});
+test("retain shared paths and distinguish the two wordings of Muslim 1847",()=>{
+  const marw=read("context-2-30");
+  assert.deepEqual([...choosePair(marw.passages,"marw","marw2").shared],["ʿAbd al-ʿAzīz ibn Muslim","ʿAlī al-Riḍā"]);
+  assert.ok(matchesQuery(marw,"١١/٢/٢٠/١"));
+  const guides=read("context-21-73");
+  assert.ok(matchesQuery(guides,"١٨٤٧b"));
+  assert.equal(choosePair(guides.passages,"community","rulers").shared.size,1);
+  assert.ok(guides.retained.some(p=>p.id==="community"));
+  assert.ok(!guides.retained.some(p=>p.id==="rulers"));
+  assert.equal(questions.filter(c=>matchesQuery(read(c.id),"٤٢:٣٨")).length,4);
+  assert.deepEqual([...choosePair(read("saqifah").passages,"haste","public").shared],["al-Zuhrī"]);
 });

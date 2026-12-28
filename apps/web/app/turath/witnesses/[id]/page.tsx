@@ -49,7 +49,8 @@ export default async function Compare({params,searchParams}:Props){
   if(!data)return <article className="rr wit"><Link href={witnessIndex}>← Compare accounts</Link>
     <h1>Comparison withheld</h1><p>The edition, sources or cumulative review need a fresh check.</p>
     <Link href={dossierPath(id)}>Check the dossier →</Link></article>;
-  const {card,group,note,passages,commentary}=data;
+  const {card,group,note,passages,commentary,setAside,retained}=data;
+  const test=card.recheck;
   const {a,b}=await searchParams;
   const {first,second,shared,adjusted}=choosePair(passages,a,b);
   const path=witnessPath(id);
@@ -67,11 +68,12 @@ export default async function Compare({params,searchParams}:Props){
         {id==="context-2-30"&&<><Link href={verse("2:124")}>2:124</Link><Link href={verse("38:26")}>38:26</Link></>}
         {id==="mubahilah"&&<Link href="/dalalah/compare/">Explore <bdi dir="rtl" lang="ar">أنفسنا</bdi></Link>}
         <a href="#compare">Compare {passages.length} passages ↓</a><a href="#effect">Finding ↓</a>
+        {test&&<a href="#test">Test the evidence ↓</a>}
       </nav>
     </header>
     {commentary.length>0&&<details className="wit-tafsir">
       <summary>How two commentaries read {card.verse}</summary>
-      <div className="rr-pair">{commentary.map(t=><section key={t.title}><p>{t.note}</p><a href={t.url}>{t.title} · {card.verse} ↗</a></section>)}</div>
+      <div className="rr-pair">{commentary.map((t,i)=><section key={t.title} data-source-id={(i===0?"ibn-":"nur-")+id}><p>{t.note}</p><a href={t.url}>{t.title} · {card.verse} ↗</a></section>)}</div>
     </details>}
     <section id="compare">
       <h2>Where the accounts meet</h2>
@@ -102,6 +104,22 @@ export default async function Compare({params,searchParams}:Props){
       <h2>What the evidence supports</h2><p>{card.result}</p>
       <h3>Strongest objection</h3><p>{card.challenge}</p>
       <h3>What could change the conclusion?</h3><p>{card.test}</p>
+      {test&&<section id="test" className="wit-test">
+        <p className="rr-tag">Test the evidence · AI analysis</p>
+        <h3>{test.label}</h3>
+        <p>{test.why}</p>
+        <p><strong>Set aside for this test</strong></p>
+        <ul>{setAside.map(p=><li key={p.id}><a href={p.url}>{optionLabel(p)} ↗</a></li>)}</ul>
+        <details>
+          <summary>What still holds?</summary>
+          <p><strong>{test.outcome}</strong> · {test.remaining}</p>
+          <p>Read the remaining passages alongside Quran {card.verse}</p>
+          <ul>{retained.map(p=><li key={p.id}><a href={p.url}>{optionLabel(p)} ↗</a></li>)}</ul>
+          {retained.length>=2&&<Link prefetch={false} href={pair(retained[0].id,retained[1].id)}>Compare two remaining passages ↑</Link>}
+        </details>
+        <nav><a href="#effect">Full finding ↑</a><Link href={witnessIndex+"?view=tests#browse"}>All evidence tests →</Link></nav>
+        <p className="rr-fine">This exercise leaves the published Mīzān assessment unchanged. It uses the same exclusions whichever pair you select.</p>
+      </section>}
       <details><summary>Existing Mīzān review · {note.status}</summary>
         <p>{note.reason}</p><p>The comparison adds context. Selecting a pair leaves the review and evidence filters unchanged.</p>
       </details>
@@ -111,6 +129,6 @@ export default async function Compare({params,searchParams}:Props){
       <nav>{related.map(({card:c})=><Link key={c.id} prefetch={false} href={witnessPath(c.id)}>{c.title}</Link>)}</nav>
     </section>}
     {group==="Karbala"&&<nav><Link href="/people/husayn/">Imam al-Ḥusayn (peace be upon him)</Link><Link href="/turath/stories/karbala/">Karbala narrative</Link><Link href="/timeline/">Timeline</Link></nav>}
-    <p className="rr-fine">AI comparison v1 · Original analysis and self-review by OpenAI Codex · 27 December 2026 · Twelver Shia perspective with Sunni comparison. Names follow selected digital readings. Grades are attributed. No print collation, independent authentication or human endorsement is claimed.</p>
+    <p className="rr-fine">AI comparison {test?"v2":"v1"} · Original analysis and self-review by OpenAI Codex · 27 December 2026 · Twelver Shia perspective with Sunni comparison. Names follow selected digital readings. Grades are attributed. No print collation, independent authentication or human endorsement is claimed.</p>
   </article>;
 }

@@ -59,3 +59,12 @@
   .wit .wit-source small:first-child{display:block}
   .wit .wit-source>div:first-child small:before{counter-increment:source;content:"Source " counter(source) " · "}
 }
+
+.wit .wit-test{background:#edf2e9;color:#12392d;border-inline-start:3px solid #276749;margin-block:24px;padding:clamp(12px,3vw,26px)}
+.wit .wit-test h3{font-size:1.45rem;margin-top:6px}
+.wit .wit-test ul{padding-inline-start:1.2em;margin-block:4px}
+.wit .wit-test li a{display:inline-block;padding-block:9px}
+.wit .wit-test details{background:#fffdf6;padding:0 12px 10px}
+.wit .wit-test summary{padding-block:14px;cursor:pointer;color:#073e30}
+.wit .wit-test nav{margin-top:14px}
+.wit .wit-test .rr-fine{margin:8px 0 0}
