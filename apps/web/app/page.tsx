@@ -9,9 +9,9 @@ import { publicChapter, released } from "../lib/public-reader";
 
 export const metadata={alternates:{canonical:"/"}};
 const doors = [
-  ["/quran/", "Quran", "القرآن", "Read in Arabic and English", "114 surahs · 6,236 verses"],
-  ["/mizan/", "Mizan", "الميزان", "Compare Sunni and Twelver Shia readings", topics.length+" studies · "+areas.length+" subjects"],
-  ["/turath/", "Turath", "التراث", "Find hadith, books and history", manifest.count.toLocaleString("en-US")+" report links"],
+  ["/quran/", "Read the Quran", "القرآن", "Read in Arabic and English", "114 surahs · 6,236 verses"],
+  ["/mizan/", "Compare interpretations", "الميزان", "Compare Sunni and Twelver Shia readings", topics.length+" studies · "+areas.length+" subjects"],
+  ["/turath/", "Browse sources", "التراث", "Find hadith, books and history", manifest.count.toLocaleString("en-US")+" report links"],
 ];
 
 export default function Home() {
@@ -22,8 +22,23 @@ export default function Home() {
     verses:chapter.verses,english:chapter.english
   };
   return <>
-    <div className="sirat-cover">
-      <Opening initial={initial}/>
+    <div className="sirat-cover encyclopedia-cover">
+      <section className="page-container encyclopedia-search" aria-labelledby="encyclopedia-title">
+        <h1 id="encyclopedia-title">Ṣirāṭ al-Mustaqīm</h1>
+        <p>Read the Quran, compare interpretations, and trace the sources.</p>
+        <form action="/explore/" role="search" aria-label="Search the Quran research index">
+          <label htmlFor="encyclopedia-query">Search by verse, Quranic word, or research topic</label>
+          <div>
+            <input id="encyclopedia-query" name="q" type="search" dir="auto" required maxLength={120} placeholder="3:61, نور, the unseen…"/>
+            <button type="submit">Search</button>
+          </div>
+        </form>
+        <nav aria-label="Popular research starting points">
+          <Link href="/explore/?ref=3%3A61">Mubahalah · 3:61</Link>
+          <Link href="/explore/?ref=24%3A35">Verse of Light · 24:35</Link>
+          <Link href="/turath/hadith/">Hadith search</Link>
+        </nav>
+      </section>
       <nav className="sirat-pillars" aria-label="Start here">
         <div>
           {doors.map(([url,title,arabic,description,detail])=>
@@ -49,7 +64,7 @@ export default function Home() {
         <Link href="/dalalah/mubahilah/"><span className="eyebrow">Dalālah · 3:61</span>Who is included in “ourselves”? <span aria-hidden="true">→</span></Link>
         <Link href="/mizan/prophetic-choice/"><span className="eyebrow">Mizan · Succession</span>Who was to lead after the Prophet? <span aria-hidden="true">→</span></Link>
       </nav>
-      <details className="home-directory"><summary>Browse all collections</summary>
+      <section className="home-directory" aria-labelledby="browse-collections"><h2 id="browse-collections">Browse the encyclopedia</h2>
       <nav className="dl-start" aria-label="Reading shortcuts">
         <div><h2>Read the Quran</h2>
           <Link href="/quran/1/">Al-Fātiḥah</Link><Link href="/quran/?ref=2:255">Ayat al-Kursi</Link>
@@ -67,7 +82,8 @@ export default function Home() {
           <Link href="/timeline/">Timeline and biographies</Link>
         </div>
       </nav>
-      </details>
+      </section>
+      <details className="home-directory encyclopedia-opening"><summary>Read the opening chapter · Al-Fātiḥah</summary><Opening initial={initial}/></details>
       <Bookmarks/>
       <aside className="perspective-note">
         <p>Our starting point is Twelver Shia. Each debate compares Sunni and Twelver Shia sources. AI wrote and checked the arguments. Independent scholarly review is pending.</p>

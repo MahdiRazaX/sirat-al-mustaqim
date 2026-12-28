@@ -317,3 +317,19 @@
  .rp-home a{font-size:16px}
  .rp-home .rp-resume{grid-column:1/-1}
 }
+
+/* Encyclopedia entrance: a search-first starting point with a visible directory. */
+.encyclopedia-cover { min-height: auto; }
+.encyclopedia-search { padding-block: clamp(2rem, 7vw, 5rem); text-align: center; }
+.encyclopedia-search h1 { margin: 0; font-size: clamp(2.1rem, 6vw, 4.4rem); line-height: 1.08; }
+.encyclopedia-search p { margin: .7rem 0 1.5rem; }
+.encyclopedia-search form { max-width: 42rem; margin-inline: auto; text-align: start; }
+.encyclopedia-search label { display: block; margin-bottom: .4rem; }
+.encyclopedia-search form div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .45rem; }
+.encyclopedia-search input, .encyclopedia-search button { min-width: 0; min-height: 48px; border: 1px solid #82785f; border-radius: 6px; padding: .55rem .8rem; font: inherit; }
+.encyclopedia-search input { width: 100%; background: #fffdf6; color: #182f27; }
+.encyclopedia-search button { background: #064d32; color: white; cursor: pointer; }
+.encyclopedia-search :focus-visible { outline: 2px solid #064d32; outline-offset: 3px; }
+.encyclopedia-search nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 1rem; margin-top: .55rem; }
+.encyclopedia-search nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.encyclopedia-opening { margin-block: 1.5rem; }

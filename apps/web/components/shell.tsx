@@ -16,7 +16,7 @@ const browse = [
 const shortcuts=[
   ["Home","/","M3 11 12 3l9 8M5 10v11h5v-7h4v7h5V10"],
   ["Quran","/quran/","M12 6C9 4 6 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"],
-  ["Debates","/mizan/","M3 4h13v10H8l-4 4v-4H3zM19 9h2v9h-1v3l-4-3h-5"],
+  ["Studies","/mizan/","M3 4h13v10H8l-4 4v-4H3zM19 9h2v9h-1v3l-4-3h-5"],
   ["Sources","/turath/","M3 4h4v16H3zM7 4h4v16H7zM13 5l4-1 4 15-4 1z"],
   ["My path","/research/?view=path","M6 3h12v18l-6-4-6 4z"]
 ] as const;
@@ -94,7 +94,7 @@ export function Shell({children}:{children:React.ReactNode}) {
         </nav>
         <div className="sirat-actions">
           <Link className="full-nav saved-path" aria-label="My path and saved readings" href="/research/?view=path" onClick={closeMenu}>My path</Link>
-          {<Link href="/research/?view=explore" aria-label="Search Quran and sources" onClick={closeMenu}>
+          {<Link href="/explore/" aria-label="Search the Quran research index" onClick={closeMenu}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>
             </svg>
