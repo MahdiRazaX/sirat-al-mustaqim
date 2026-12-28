@@ -164,7 +164,11 @@ export function discover(q:string,rows:Entry[],index:TextIndex|null):Section[]{
   }
   const book={name:"Reports",hits:[...reports.map(r=>({title:r.label,detail:r.tradition+" · "+(r.reading?.title??r.edition),href:reportPath(r.id)})),...additional.values()]};
   const scripture={name:"Quran",hits:quran};
-  const studies={name:"Studies",hits:selected.map(r=>({title:r.question,detail:r.topic.name+" · Quran "+r.topic.verse,href:compare(r.id)}))};
+  const studies={name:"Studies",hits:selected.map(r=>{
+    const indirect=exact&&r.topic.verse!==hit?.ref;
+    const context=indirect?"Linked through a report · ":locator||numeric?"Report cited · ":"";
+    return {title:r.question,detail:context+r.topic.name+" · Quran "+r.topic.verse,href:compare(r.id)};
+  })};
   return [
     ...((locator||numeric)?[book,scripture,studies]:exact?[scripture,studies,book]:[studies,scripture,book]),
     {name:"People",hits:foundPeople.map(p=>({title:p.short,detail:p.years+" CE · Biography",href:"/people/"+p.id+"/"}))},

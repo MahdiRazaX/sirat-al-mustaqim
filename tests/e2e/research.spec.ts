@@ -12,6 +12,7 @@ async function fits(page:Page){
 }
 
 test.beforeEach(async({page})=>{
+  page.setDefaultTimeout(9000);
   await page.route("**/*",r=>new URL(r.request().url()).hostname==="127.0.0.1"?r.continue():r.abort());
 });
 
@@ -28,12 +29,13 @@ test("research layout, chronology and filtered links",async({page})=>{
     }
   }
   await open(page,route+"?view=explore");
-  await page.getByLabel("Follow a person",{exact:true}).selectOption("husayn");
+  await page.getByRole("combobox",{name:"Follow a person",exact:true}).selectOption("husayn");
   await page.getByRole("button",{name:"Show events"}).click();
   await expect(page.getByRole("heading",{name:"Karbala",exact:true})).toBeVisible();
   await expect(page.locator('.rp-timeline nav[aria-label="Select an event"] a')).toHaveCount(1);
   await open(page,route+"?view=compare&study=mubahilah");
-  await page.getByLabel("Find a study").fill("٣:١٥٩");
+  await page.getByRole("searchbox",{name:"Find a study"}).fill("٣:١٥٩");
+  await expect(page.locator('.rp-picker select')).toHaveValue("context-3-159");
   await page.getByRole("button",{name:"Compare",exact:true}).click();
   await expect(page).toHaveURL(/study=context-3-159/);
   await page.getByRole("link",{name:"Quran only",exact:true}).click();
@@ -89,4 +91,18 @@ test("disabled browser storage leaves navigation usable",async({page})=>{
   await expect(page.getByText(/Storage is unavailable/)).toBeVisible();
   await page.locator(".rp-head nav a").first().click();
   await expect(page.locator(".rp-lead h1")).toBeVisible();
+});
+
+test("direct and shared report locators are distinct from Quran references",async({page})=>{
+  await open(page,route+"?q="+encodeURIComponent("١١/٢/٢٠/١"));
+  test.skip(!await page.locator(".rp-hit").count()&&!process.env.SIRAT_RELEASE_CHECK,"Needs the licensed reading edition");
+  await expect(page.locator('.rp-hit a[href="https://thaqalayn.com/hadith/11/2/20/1"]')).toHaveCount(1);
+  await expect(page.locator('.rp-hit a[href*="study=context-2-30"]')).toHaveCount(1);
+  await open(page,route+"?q=2404d");
+  await expect(page.locator(".rp-hit a").first()).toHaveAttribute("href","/turath/reports/muslim-2404d/");
+  await open(page,route+"?q=3:61");
+  await expect(page.locator(".rp-hit a").first()).toHaveAttribute("href","/quran/?surah=3&ayah=61");
+  await open(page,route+"?view=compare&study=missing");
+  await expect(page.locator(".rp-pair")).toHaveCount(0);
+  await expect(page.getByText(/This study is unavailable/)).toBeVisible();
 });

@@ -17,9 +17,9 @@ export function Timeline({p,rows}:{p:Query;rows:Entry[]}){
     <h1>People &amp; events</h1>
     <form className="rp-person" action="/research/#chronology" method="get">
       <input type="hidden" name="view" value="explore"/>
-      <label>Follow a person<select key={person?.id} name="person" defaultValue={person?.id??""}>
+      <div className="rp-person-field"><label htmlFor="rp-person">Follow a person</label><select id="rp-person" key={person?.id} name="person" defaultValue={person?.id??""}>
         <option value="">Everyone</option>{people.map(t=><option value={t.id} key={t.id}>{t.short}</option>)}
-      </select></label>
+      </select></div>
       <button className="rp-action">Show events</button>
       {person&&<Link href={link(anchor,"")}>Clear filter</Link>}
     </form>

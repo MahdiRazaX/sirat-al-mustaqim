@@ -84,7 +84,8 @@
 .rp-copy{font-size:16px;justify-content:flex-start}
 .rp-copy span{max-width:100%;user-select:all}
 .rp .rp-person{display:flex;align-items:flex-end;flex-wrap:wrap;margin:16px 0 0;border:0;padding:0}
-.rp-person label{width:min(340px,100%)}
+.rp-person-field{width:min(340px,100%)}
+.rp-person-field select{margin-top:5px}
 .rp-person>a{align-self:flex-end;display:inline-block;padding-block:9px}
 .rp-timeline nav:first-child a{grid-template-columns:38px 1fr;padding-block:13px}
 .rp-year{font:italic 52px/1.1 var(--latin);color:var(--brass)}
