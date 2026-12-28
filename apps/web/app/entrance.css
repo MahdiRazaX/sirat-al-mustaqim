@@ -200,6 +200,16 @@
   .sirat-pillars .pillar-name svg { width: 16px; }
   .sirat-pillars a > span:nth-child(2) { font-size: 15px; }
 }
+@media screen and (max-width: 700px) {
+  .sirat-cover .opening { background: #bcc0a9; }
+  .opening .opening-verse[lang="ar"] { color: #082d23; text-shadow: none; }
+  .opening .opening-translation { color: #142a22; }
+  .opening .opening-controls :is(a, button), .opening .opening-credit { color: #282b1b; }
+  .opening .search-box { background: #eae4d1; border-color: #71664c; }
+  .opening .search-box input { background: transparent; }
+  .opening .search-box input::placeholder { color: #484636; }
+  .opening .opening-caption { background: #e2d8c0e8; color: #393524; }
+}
 @media (max-width: 700px) {
   .sirat-header, .sirat-cover { --bar-height: 75px; --side: max(16px,4vw); }
   .sirat-bar { gap: 6px; }

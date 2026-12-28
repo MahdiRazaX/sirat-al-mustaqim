@@ -27,16 +27,20 @@ export function Landscape({scene}: {scene: Scene}) {
 
 function paint(el: HTMLCanvasElement, scene: Scene) {
     const W = Math.min(1640, el.clientWidth), H = Math.min(780, el.clientHeight);
-    if (!W || !H || el.dataset.dim === scene + W + "-" + H)
+    const phone = W <= 700 && !!el.closest(".sirat-cover .opening");
+    const limit = phone ? Math.min(3, Math.sqrt(2400000 / Math.max(1,W*H))) : 2;
+    const k = Math.min(window.devicePixelRatio || 1, limit);
+    const size = [scene,W,H,k,phone].join("-");
+    if (!W || !H || el.dataset.dim === size)
         return;
-    el.dataset.dim = scene + W + '-' + H;
+    el.dataset.dim = size;
     const context = el.getContext("2d");
     if (!context)
         return;
-    const c = context, k = Math.min(window.devicePixelRatio || 1, 2), desert = scene === "oasis", small = W < 540;
-    el.width = W * k;
-    el.height = H * k;
-    c.scale(k, k);
+    const c = context, desert = scene === "oasis", small = W < 540;
+    el.width = Math.round(W * k);
+    el.height = Math.round(H * k);
+    c.scale(el.width / W, el.height / H);
     // Seed the grain and foliage so that the composition stays still on rerender.
     let seed = desert ? 1984 : 197;
     const R = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);
@@ -259,16 +263,28 @@ function paint(el: HTMLCanvasElement, scene: Scene) {
             }
             last = pts;
         }
-        const wash = c.createRadialGradient(W * .5, H * .34, H * .25, W * .5, H * .3, W * .54 + H * .22);
-        wash.addColorStop(0, '#fbf7ebf2');
-        wash.addColorStop(.37, '#fbf7ebcc');
-        wash.addColorStop(.83, '#fbf7eb21');
-        wash.addColorStop(1, '#fbf7eb00');
-        c.fillStyle = wash;
-        c.fillRect(0, 0, W, H);
-        if (small) {
-            c.fillStyle = gradient(0, H, ['#fbf7ebd6', '#fbf7ebd7', '#fbf7eb00']);
+        if (phone) {
+            // Muted sky behind the reading, with detail left in the foothills.
+            const skyTone = gradient(0, H, ['#274e49a6', '#606b596e', '#8a785f60', '#47564756', '#162f3042']);
+            c.fillStyle = skyTone;
             c.fillRect(0, 0, W, H);
+            const glow = c.createRadialGradient(W*.5,H*.39,0,W*.5,H*.39,Math.max(W*.55,H*.42));
+            glow.addColorStop(0, '#e9dbc06b');
+            glow.addColorStop(1, '#e9dbc000');
+            c.fillStyle = glow;
+            c.fillRect(0, 0, W, H);
+        } else {
+            const wash = c.createRadialGradient(W * .5, H * .34, H * .25, W * .5, H * .3, W * .54 + H * .22);
+            wash.addColorStop(0, '#fbf7ebf2');
+            wash.addColorStop(.37, '#fbf7ebcc');
+            wash.addColorStop(.83, '#fbf7eb21');
+            wash.addColorStop(1, '#fbf7eb00');
+            c.fillStyle = wash;
+            c.fillRect(0, 0, W, H);
+            if (small) {
+                c.fillStyle = gradient(0, H, ['#fbf7ebd6', '#fbf7ebd7', '#fbf7eb00']);
+                c.fillRect(0, 0, W, H);
+            }
         }
     }
     for (let j = 0; j < 6; j++) {
