@@ -12,7 +12,7 @@ export default async function Witnesses({searchParams}:{searchParams:Promise<Que
   await connection();
   const params=await searchParams;
   const q=typeof params.q==="string"?params.q.trim().slice(0,96):"";
-  const group=groups.find(g=>g===params.group)??"";
+  const group=params.view==="tests"?"":groups.find(g=>g===params.group)??"";
   const available=await availableComparisons();
   const tests=params.view==="tests";
   const matches=available.filter(row=>matchesQuery(row,q));
@@ -27,7 +27,7 @@ export default async function Witnesses({searchParams}:{searchParams:Promise<Que
         <h1>{tests?"Test the evidence":"Compare accounts"}</h1>
         {tests?<p>Set aside a disputed account or a shared route. See which claims about appointment and succession still hold and which need more evidence.</p>:
         <p>Two books can lead back to one witness. Compare the wording, trace the names and see what each account adds to the argument.</p>}
-        <small>{available.length} questions · {locations.size} linked source pages</small>
+        <small>{tests?available.filter(r=>r.card.recheck).length+" evidence tests · ":""}{available.length} comparisons · {locations.size} linked source pages</small>
       </div>
       <nav aria-label="Start with a question">{tests?<><Link href={witnessIndex}>Browse all comparisons →</Link>
         <Link href="/mizan/review/">Read the existing Mīzān reviews →</Link></>:<>
