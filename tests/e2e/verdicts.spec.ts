@@ -8,7 +8,7 @@ import assessments from "../../apps/web/lib/assessments.json";
 import reviews from "../../apps/web/lib/comparisons.json";
 import { validUpdates } from "../../apps/web/lib/research-updates";
 
-import {reassessments} from "../../apps/web/lib/reassessment";
+import {reassessments,works} from "../../apps/web/lib/reassessment";
 const changes = validUpdates(updates,catalogue);
 const editions = catalogue.map(row=>{
   const u = changes.find(item=>item.id===row.id);
@@ -59,7 +59,7 @@ test("the 16 verdicts, two readings and three tests are accessible from the phon
     expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth),item.id).toBeLessThanOrEqual(1);
     if(item.id==="succession")await verify();
   }
-  await page.getByRole("link",{name:"All 16 verdicts",exact:true}).tap();
+  await page.getByRole("link",{name:"Original debates",exact:true}).tap();
   await expect(page.locator(".study-directory li")).toHaveCount(16);
   expect(problems).toEqual([]);
 });
@@ -77,6 +77,7 @@ test("phone filters open a scoped finding and connect both traditions to people 
   test.setTimeout(75000);
   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
   await page.goto("/mizan/");
+  await page.getByRole("button",{name:"Show all 100 studies"}).tap();
   const current=[...assessments,...additionalAssessments].filter(a=>editions.some(e=>e.id===a.id&&e.digest===a.digest));
   await expect(page.locator(".study-directory li")).toHaveCount(100);
   await expect(page.locator(".verdict-confidence")).toHaveCount(current.length);
@@ -85,8 +86,11 @@ test("phone filters open a scoped finding and connect both traditions to people 
     await expect(row).toContainText("Verdict pending for this edition.");
     await expect(row.locator(".verdict-confidence,.outcome-preview")).toHaveCount(0);
   }
+  await page.locator(".dl-filter summary").tap();
   await page.getByLabel("Verdict confidence").selectOption("Limited");
-  await expect(page.locator(".verdict-confidence")).toHaveCount(current.filter(a=>a.confidence==="Limited"||reassessments.get(a.id)?.outcome==="open").length);
+  const limited=current.filter(a=>a.confidence==="Limited"||reassessments.get(a.id)?.outcome==="open").length;
+  if(limited>20)await page.getByRole("button",{name:"Show all "+limited+" studies"}).tap();
+  await expect(page.locator(".verdict-confidence")).toHaveCount(limited);
   await page.locator('a[href="/mizan/fadak/#fadak-criteria"]').tap();
   await expect(page.locator(".evidence-review dd").first()).toBeVisible();
   await expect(page.locator(".prior-title")).toContainText("Unresolved");
@@ -129,6 +133,7 @@ test("five study areas and every succession evidence view work by touch",async({
   const fits=async()=>expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
   for(const section of ["turath","mizan"]){
     await page.goto("/"+section+"/");
+    await page.locator(".dl-filter summary").tap();
     for(const group of groups){
       await page.getByLabel("Study area").selectOption(group);
       await expect(page.locator(".study-directory li")).toHaveCount(10);
@@ -167,7 +172,7 @@ test("phone users can narrow by subject, follow Husayn, and search the book inde
   await page.setViewportSize({width:360,height:800});
   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
   await page.goto("/mizan/");
-  await page.getByRole("button",{name:/^Karbala /}).tap();
+  await page.getByLabel("Subject",{exact:true}).selectOption("Karbala");
   await expect(page.locator(".study-directory li")).toHaveCount(10);
   await page.getByRole("button",{name:"Ashura and its aftermath"}).tap();
   await expect(page.locator(".study-directory li")).toHaveCount(5);
@@ -179,12 +184,15 @@ test("phone users can narrow by subject, follow Husayn, and search the book inde
   await expect(page.locator('#husayn a[href="https://sunnah.com/tirmidhi:3775"]')).toBeVisible();
   await expect(page.locator('#husayn a[href="https://thaqalayn.com/hadith/24/2/14/11"]')).toBeVisible();
   const input=page.getByLabel("Book, topic or verse");
-  await expect(page.locator("#books details")).toHaveCount(15);
+  await expect(page.locator("#books details")).toHaveCount(works.length);
   await input.fill("الميزان ٢:٢٥٥");
   await expect(page.locator("#books details")).toHaveCount(1);
   await expect(page.locator("#books article h3")).toHaveText(/2:255/);
   await input.fill("Tirmidhi 3775");
-  await expect(page.locator("#books article")).toHaveCount(2);
+  await expect(page.locator("#books article")).toHaveCount(3);
+  for(const url of ["https://sunnah.com/tirmidhi:3775","https://sunnah.com/ibnmajah:144","https://thaqalayn.com/hadith/24/2/14/11"]){
+    await expect(page.locator('#books article a[href="'+url+'"]')).toBeVisible();
+  }
   await expect(page.locator('#books article:has(a[href="https://sunnah.com/tirmidhi:3775"]) a[href="/mizan/kufa-court/"]')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
   const a=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();

@@ -70,26 +70,26 @@
     }
   },
   "purification": {
-    "digest": "5166cf85bd97560907bcef4ae328c32f17c0b0c833041f424743aafeef61163b",
+    "digest": "d2db8712fbdc824af850439c66a1f4c0de5c1f90925df756bac92d02a8ebf286",
     "also": [
       "33:32",
       "33:34"
     ],
     "quran": {
       "outcome": "open",
-      "reason": "The wives frame the passage and the pronouns change. The text alone does not name the five participants."
+      "reason": "The wives are addressed in 33:32 and 33:34. A masculine plural can include a mixed group, yet the grammatical change alone cannot supply a list of names."
     },
     "sunni": {
       "outcome": "same",
-      "reason": "Ibn Kathīr includes the wives through the surrounding address. Muslim 2424 and al-Tirmidhī 3787 identify the special gathering."
+      "reason": "The surrounding address leads Ibn Kathīr to include the wives. Muslim 2424 records the gathering and Tirmidhī 3787 distinguishes Umm Salamah’s place without expressly excluding her from the verse."
     },
     "shia": {
       "outcome": "reversed",
-      "reason": "Al-Kāfī 1:4:64:1 distinguishes those gathered from Umm Salamah. The pronoun shift strengthens the exclusive reading in this selection."
+      "reason": "Al-Kāfī 1/4/64/1 treats the gathering as clarification. The shift in address and al-Ṭabrisī’s argument from divine protection favour a restricted group in this reading."
     },
     "authenticated": {
       "outcome": "open",
-      "reason": "The cloak group is well attested. Establishing an exhaustive boundary requires more than the reports of the prayer."
+      "reason": "The selected reports give strong support for the five. A reply about joining them under the cloak cannot by itself define every addressee of 33:33."
     }
   },
   "thaqalayn": {

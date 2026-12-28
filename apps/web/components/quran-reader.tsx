@@ -12,6 +12,7 @@ import {BookmarkButton} from "./bookmarks";
 import {VerseConnections} from "./verse-connections";
 import {adjacentVerse} from "../lib/verse-connections";
 import "./verse-reader.css";
+import { useVersePosition } from "./my-path";
 import { ChapterIndex } from "./chapter-index";
 import { chapters } from "../lib/chapters";
 import { topics } from "../lib/topics";
@@ -155,6 +156,18 @@ function Reader({ requested, legacyWordLink = false, initial, canonical=false }:
   const router = useRouter();
   const [showEnglish, setShowEnglish] = useState(true);
   const [size,changeSize]=useState(0);
+  const [large,setLarge]=useState(false);
+  const [quiet,setQuiet]=useState(false);
+  // Keep the verse currently being read in place when lines reflow.
+  function reflow(change:()=>void){
+    const item=Array.from(reader.current?.querySelectorAll<HTMLElement>(".quran-source-verse")??[])
+      .find(el=>el.getBoundingClientRect().bottom>155);
+    const top=item?.getBoundingClientRect().top;
+    change();
+    if(item&&top!==undefined&&top<window.innerHeight-90)requestAnimationFrame(()=>{
+      if(item.isConnected)window.scrollBy({top:item.getBoundingClientRect().top-top,behavior:"instant"});
+    });
+  }
   const [retry, setRetry] = useState(0);
   const [load, setLoad] = useState<{ key: string; data: SourcePreview | null; error: string | null } | null>(() => initial ? {
     key: requested.surah + ":"+(requested.ayah??"all")+":valid:0", data: readPreview(initial, requested.surah, requested.ayah), error: null,
@@ -169,6 +182,7 @@ function Reader({ requested, legacyWordLink = false, initial, canonical=false }:
   const data = current?.data ?? null;
   const catalogue = load?.data?.surahs ?? [];
   const loading = !referenceError && !current;
+  useVersePosition(!!data,surah,ayah);
 
   useEffect(() => {
     if (referenceError || initial) return;
@@ -201,20 +215,50 @@ function Reader({ requested, legacyWordLink = false, initial, canonical=false }:
     else errorNotice.current?.focus();
   }, [data, current?.error, ayah]);
 
-  // A chapter may render after the router has already tried to resolve a verse fragment.
+  // A late font swap or hydration higher up a long chapter can shift a deep link
+  // by several verses. Keep the target aligned until the reader takes control.
   useEffect(() => {
     if (!data || ayah !== null) return;
-    const anchor = window.location.hash.slice(1);
-    if (!anchor.startsWith("verse-" + surah + "-")) return;
-    const target = document.getElementById(anchor);
-    if (!target || !reader.current?.contains(target)) return;
-    let cancelled = false;
-    void document.fonts.ready.then(() => {
-      if (cancelled || window.location.hash !== "#" + anchor) return;
-      target.querySelector<HTMLAnchorElement>(".quran-verse-reference")?.focus({ preventScroll: true });
-      target.scrollIntoView({ block: "start", behavior: "instant" });
-    });
-    return () => { cancelled = true; };
+    let clean=()=>{};
+    function land(){
+      clean();
+      const anchor=window.location.hash.slice(1);
+      if(!anchor.startsWith("verse-"+surah+"-"))return;
+      const target=document.getElementById(anchor);
+      const container=reader.current;
+      if(!target||!container?.contains(target))return;
+      const controller=new AbortController();
+      const signal=controller.signal;
+      let frame=0;
+      function align(){
+        if(!signal.aborted && window.location.hash==="#"+anchor && target?.isConnected){
+          target.scrollIntoView({block:"start",behavior:"instant"});
+        }
+      }
+      function schedule(){
+        cancelAnimationFrame(frame);
+        frame=requestAnimationFrame(align);
+      }
+      const watch=new ResizeObserver(schedule);
+      const limit=window.setTimeout(()=>controller.abort(),4500);
+      signal.addEventListener("abort",()=>{
+        watch.disconnect();
+        clearTimeout(limit);
+        cancelAnimationFrame(frame);
+      },{once:true});
+      clean=()=>controller.abort();
+      for(const kind of ["wheel","touchstart","pointerdown","keydown"]){
+        window.addEventListener(kind,clean,{signal,passive:true});
+      }
+      watch.observe(container);
+      target.querySelector<HTMLAnchorElement>(".quran-verse-reference")?.focus({preventScroll:true});
+      align();
+      void document.fonts.ready.then(()=>{if(!signal.aborted)schedule()});
+      window.addEventListener("load",schedule,{signal,once:true});
+    }
+    land();
+    window.addEventListener("hashchange",land);
+    return ()=>{clean();window.removeEventListener("hashchange",land)};
   }, [surah, ayah, data]);
 
   function navigate(nextSurah: number, nextAyah: number | null = null) {
@@ -291,7 +335,7 @@ function Reader({ requested, legacyWordLink = false, initial, canonical=false }:
     </div>;
   }
 
-  return <div className="page-container quran-source-page">
+  return <div className="page-container quran-source-page" data-size={large?"large":"standard"} data-quiet={quiet}>
     <header className="reader-title">
       <Link href="/quran/">← All surahs</Link>
       {referenceError ? <h1>Quran</h1> : <>
@@ -308,16 +352,22 @@ function Reader({ requested, legacyWordLink = false, initial, canonical=false }:
     {current?.error ? <div className="empty-state" ref={errorNotice} tabIndex={-1} role="alert"><h2>The source text is unavailable.</h2><p>{current.error}</p><p>No demonstration verse or generated text is substituted.</p><div className="form-actions"><button className="button outline" type="button" onClick={() => { focusRequested.current = true; setRetry(value => value + 1); }}>Retry source reader</button><Link className="text-link" href={readerURL(1)}>Open Surah 1</Link></div></div> : null}
 
     {data ? <>
+      <div className="reader-settings" role="group" aria-label="Reading options">
+        <button type="button" aria-pressed={large} onClick={()=>reflow(()=>setLarge(!large))}>Large text</button>
+        <button type="button" aria-pressed={quiet} onClick={()=>reflow(()=>setQuiet(!quiet))}>Reading mode</button>
+        {data.english&&<button type="button" aria-pressed={showEnglish} onClick={()=>reflow(()=>setShowEnglish(!showEnglish))}>English</button>}
+      </div>
       <div className="english-edition">{data.english ? <>
-        <label><input type="checkbox" checked={showEnglish} onChange={event => setShowEnglish(event.target.checked)}/> Show English translation</label>
+        {quiet&&<span>Reading mode · Turn off for study links.</span>}
         <span><a href={data.english.sourceUrl}>{data.english.credit}</a> · Allah Edition · <a href={data.english.licenseUrl}>{data.english.license}</a></span>
       </> : <span>English is unavailable for this selection.</span>}</div>
       <div className="quran-reader-layout"><section className="quran-source-reading" ref={reader} tabIndex={-1} aria-label={`Surah ${surah}${ayah === null ? "" : ` verse ${ayah}`} source text`}>
         <ol className="quran-source-verses" aria-label="Verses from the named source">{data.verses.map((verse, index) => <li className="quran-source-verse" id={`verse-${verse.surah}-${verse.ayah}`} key={`${data.source.id}-${verse.surah}-${verse.ayah}`}>
-          <div className="quran-verse-apparatus"><Link prefetch={false} className="quran-verse-reference" href={versePath(verse.surah, verse.ayah)} aria-label={`Open verse ${verse.surah}:${verse.ayah}`} onClick={() => { focusRequested.current = true; }}><bdi>{verse.surah}:{verse.ayah}</bdi></Link><button className="text-link quran-copy-verse" type="button" onClick={() => void copyVerse(verse)} aria-label={`Copy Arabic for verse ${verse.surah}:${verse.ayah}`}>Copy Arabic</button></div>
+          <div className="quran-verse-apparatus"><Link prefetch={false} className="quran-verse-reference" href={versePath(verse.surah, verse.ayah)} aria-label={`Open verse ${verse.surah}:${verse.ayah}`} onClick={() => { focusRequested.current = true; }}><bdi>{verse.surah}:{verse.ayah}</bdi></Link><button className="text-link quran-copy-verse" type="button" onClick={() => void copyVerse(verse)} aria-label={`Copy Arabic for verse ${verse.surah}:${verse.ayah}`}>Copy Arabic</button><BookmarkButton href={readerURL(verse.surah,verse.ayah)} label={"Quran "+verse.surah+":"+verse.ayah}/></div>
           {copyStatus?.locator === verse.locator && <p className="quran-copy-status" role="status">{copyStatus.message}</p>}
           <p className="quran-source-arabic" lang="ar" dir="rtl" translate="no">{verse.text}</p>
           {showEnglish && data.english && <p className="quran-source-english" lang="en" dir="ltr" translate="no">{data.english.verses[index]}</p>}
+          {!quiet&&<>
           {data.studies.filter(study => study.ayah === verse.ayah && study.surah === verse.surah).map(study =>
             <div key={study.id}><nav className="study-links verse-links" aria-label={`Related research for ${verse.surah}:${verse.ayah}`}>
               <strong>{topics.find(topic => topic.id === study.id)?.name}</strong>
@@ -326,6 +376,7 @@ function Reader({ requested, legacyWordLink = false, initial, canonical=false }:
           <StudyEntry refKey={verse.surah+":"+verse.ayah} expand={false}/>
           <ManuscriptLinks witnesses={data.witnesses} surah={verse.surah} ayah={verse.ayah}/>
           <ContextLinks contexts={data.contexts} surah={verse.surah} ayah={verse.ayah}/>
+          </>}
         </li>)}</ol>
         <nav className="chapter-ends" aria-label="Change surah">
           {previousSurah && <Link href={"/quran/"+(surah-1)+"/"}>← {chapters[surah-2].name}</Link>}

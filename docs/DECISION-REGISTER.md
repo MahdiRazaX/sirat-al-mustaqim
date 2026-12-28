@@ -100,3 +100,11 @@ The owner authorized a dedicated production database on the free plan and AI scr
 ## Owner review and Turath library · 27 December 2026
 
 [Decision 0024](adr/0024-owner-review-and-library.md) supersedes the editor and historian staffing requirements in 0023. AI prepares editorial checks and a separate historical reading for stories. Only the independent owner can release the exact community revision. The new Turath collections connect editions, verse comparisons and study questions, with reuse limited by the rights register.
+
+## Connected reader, research desk and recovery · 28 December 2026
+
+[Decision 0037](adr/0037-connected-reader.md) connects stable Quran addresses to the Turath catalogue, word studies, comparisons and the household timeline. The guide counts cover original questions and links. The owner retained sirat-al-mustaqim.vercel.app. No domain purchase is planned.
+
+[Decision 0038](adr/0038-private-research-desk.md) adds private AI proposals to the existing owner review process. A scheduled task can produce one question and objection a day from documented public guide metadata, subject to the free allowance. Neither AI screening nor a completed question issues a new Mizan finding. Publication of proposals and contributions requires the owner's decision on the exact reviewed version.
+
+[Decision 0039](adr/0039-community-recovery.md) defines encrypted backups and isolated recovery for the community database. Recovery excludes old sessions and invitations. Automatic offsite retention remains unconfigured.

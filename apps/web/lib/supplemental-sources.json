@@ -1065,5 +1065,71 @@
     "checked": "2026-12-27",
     "kind": "Tafsir",
     "note": "Verse locator for reading the surrounding commentary. The analytical conclusion is the study author’s."
+  },
+  {
+    "id": "kafi-1-4-2-2",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 1 · book 4 · chapter 2 · report 2",
+    "url": "https://thaqalayn.com/hadith/1/4/2/2",
+    "edition": "thaqalayn.com · digital edition",
+    "tradition": "Twelver Shia",
+    "checked": "2026-12-27",
+    "kind": "Hadith",
+    "note": "The report through Zayd al-Shaḥḥām places Abraham’s imamate after friendship with God. An intermediary is unnamed. Al-Majlisī grades it weak in Mirʾāt 2/285."
+  },
+  {
+    "id": "kafi-1-4-2-4",
+    "work": "Al-Kāfī",
+    "locator": "Vol. 1 · book 4 · chapter 2 · report 4",
+    "url": "https://thaqalayn.com/hadith/1/4/2/4",
+    "edition": "thaqalayn.com · digital edition",
+    "tradition": "Twelver Shia",
+    "checked": "2026-12-27",
+    "kind": "Hadith",
+    "note": "The attribution to al-Bāqir repeats the sequence and the covenant clause. The edition records non-inclusion by al-Behbūdī. That alone gives no grade."
+  },
+  {
+    "id": "ibn-ar-3-61",
+    "work": "Ibn Kathīr · Arabic tafsir",
+    "locator": "3:61 · concluding discussion of the Jābir and al-Shaʿbī routes",
+    "url": "https://quran.com/3:61/tafsirs/ar-tafsir-ibn-kathir",
+    "edition": "quran.com · digital edition",
+    "tradition": "Sunni",
+    "checked": "2026-12-27",
+    "kind": "Tafsir",
+    "note": "Ibn Kathīr transmits a gloss attributed to Jābir assigning the Prophet and ʿAlī to “ourselves”. He prefers a mursal route through al-Shaʿbī. The precise wording on that route needs separate verification."
+  },
+  {
+    "id": "muslim-1823",
+    "work": "Ṣaḥīḥ Muslim",
+    "locator": "Hadith 1823 · response to a request for a successor",
+    "url": "https://sunnah.com/muslim:1823",
+    "edition": "sunnah.com · digital edition",
+    "tradition": "Sunni",
+    "checked": "2026-12-27",
+    "kind": "Hadith",
+    "note": "Ibn ʿUmar distinguishes his father’s reply from his own prediction. The route shares Hishām, ʿUrwah and Ibn ʿUmar with Bukhārī 7218."
+  },
+  {
+    "id": "kamil-10",
+    "work": "Kāmil al-Ziyārāt",
+    "locator": "Book 2 · chapter 14 · report 10",
+    "url": "https://thaqalayn.com/hadith/24/2/14/10",
+    "edition": "thaqalayn.com · digital edition",
+    "tradition": "Twelver Shia",
+    "checked": "2026-12-27",
+    "kind": "Hadith",
+    "note": "This report through al-Bāqir places the Mahdi among al-Ḥusayn’s descendants. The next report concerns affection and has another chain. The first chain requires its own assessment."
+  },
+  {
+    "id": "ibnmajah-144",
+    "work": "Sunan Ibn Mājah",
+    "locator": "Introduction · Hadith 144",
+    "url": "https://sunnah.com/ibnmajah:144",
+    "edition": "sunnah.com · digital edition",
+    "tradition": "Sunni",
+    "checked": "2026-12-27",
+    "kind": "Hadith",
+    "note": "Yaʿlā recalls the Prophet playing with and embracing al-Ḥusayn. This supplies moral context and shares a witness with Tirmidhī 3775. It cannot identify a speaker in Kufa."
   }
 ]

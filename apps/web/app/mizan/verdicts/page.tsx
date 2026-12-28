@@ -4,8 +4,8 @@ import { publicResearch, released } from "../../../lib/public-reader";
 import { originals } from "../../../lib/debates";
 
 export const metadata = {
-  title:"The 16 cumulative verdicts · Mizan",
-  description:"Compare Sunni and Twelver Shia evidence in the original 16 debates, with a winner, loser and strongest objection for each.",
+  title:"Original debates · Mizan",
+  description:"Compare Sunni and Twelver Shia evidence in the first collection of Mizan debates. See current findings and open questions.",
   alternates:{canonical:"/mizan/verdicts/"}
 };
 

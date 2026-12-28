@@ -25,7 +25,10 @@ for(const width of [390,1366])test("connected Quran reading at "+width+"px",asyn
  await audit();
  await expect(page.locator('.vr-study a[href="/mizan/mubahilah/"]')).toBeVisible();
  const tab=(name:string)=>page.getByRole("button",{name,exact:true}).click();
+ await expect(page.locator('.vr-study a[href="/turath/dossiers/mubahilah/"]')).toBeVisible();
+ await expect(page.locator('.vr-study a[href="/research/?view=compare&study=mubahilah"]')).toBeVisible();
  await tab("Words");
+ await expect(page.locator('.vr-content a[href="/dalalah/mubahilah/"]').first()).toBeVisible();
  await tab("وَأَنفُسَنَا");
  await expect(page.locator(".vr-word")).toContainText("And ourselves");
  await expect(page.locator(".vr-word a").last()).toHaveAttribute("href",/3:61:17/);

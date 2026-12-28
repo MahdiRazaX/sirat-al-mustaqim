@@ -1,0 +1,2443 @@
+{
+  "passages": [
+    {
+      "id": "bukhari-687",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 687",
+      "url": "https://sunnah.com/bukhari:687",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "يأتم",
+      "summary": "ʿĀʾisha describes Abū Bakr following the seated Prophet while the congregation followed Abū Bakr. The congregation and its immediate leader have different models to follow.",
+      "route": [
+        "Mūsā ibn Abī ʿĀʾisha",
+        "ʿUbayd Allāh ibn ʿAbd Allāh",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-3-4-56-7",
+      "work": "Al-Kāfī",
+      "locator": "3/4/56/7",
+      "url": "https://thaqalayn.com/hadith/3/4/56/7",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "فيقدمه",
+      "summary": "In a ruling attributed to al-Ṣādiq, an ill prayer leader brings forward a late arrival. He completes the congregation’s prayer before making up what he missed.",
+      "route": [
+        "Ibn Abī ʿUmayr",
+        "Muʿāwiya ibn ʿAmmār",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 15/277 · مجهول كالصحيح · al-Behbūdī · Ṣaḥīḥ al-Kāfī 1:307 · صحيح"
+    },
+    {
+      "id": "bukhari-6830",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 6830",
+      "url": "https://sunnah.com/bukhari:6830",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Companion account",
+      "term": "قريش",
+      "summary": "In ʿUmar’s recollection, Abū Bakr argues that Arabs will recognize Quraysh. This is a claim about acceptance in a particular gathering.",
+      "route": [],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. Companion recollection."
+    },
+    {
+      "id": "bukhari-4240",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 4240–41",
+      "url": "https://sunnah.com/bukhari:4240",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Companion account",
+      "term": "لقرابتنا",
+      "summary": "ʿĀʾisha’s narrative presents both ʿAlī’s objection that his family expected a share on grounds of kinship and a subsequent rapprochement.",
+      "route": [
+        "Ibn Shihāb",
+        "ʿUrwa",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-32-1-67-2",
+      "work": "Nahj al-balāgha",
+      "locator": "Sermon 67 · segment 2 · 32/1/67/2",
+      "url": "https://thaqalayn.com/hadith/32/1/67/2",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Attributed speech",
+      "term": "الثمرة",
+      "summary": "The answer attributed to ʿAlī turns the appeal to the Prophet’s tree back on its proponents by asking what became of its fruit. The identification of that fruit is implicit.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "thaqalayn-8-1-341-1",
+      "work": "Al-Kāfī",
+      "locator": "8/1/341/1",
+      "url": "https://thaqalayn.com/hadith/8/1/341/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "مكرها",
+      "summary": "The refusal is plural. The Arabic then describes ʿAlī being brought unwillingly and pledging in the singular. The English shifts that last action to a group.",
+      "route": [
+        "Ḥanān",
+        "His father",
+        "Al-Bāqir"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 16/213 · حسن أو موثق"
+    },
+    {
+      "id": "bukhari-4066",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 4066",
+      "url": "https://sunnah.com/bukhari:4066",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Companion account",
+      "term": "فراره",
+      "summary": "Ibn ʿUmar acknowledges ʿUthmān’s retreat at Uḥud and invokes divine pardon in the same answer.",
+      "route": [
+        "Abū Ḥamza",
+        "ʿUthmān ibn Mawhab",
+        "Ibn ʿUmar"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-9-3-40-1",
+      "work": "Muʿjam al-aḥādīth al-muʿtabara",
+      "locator": "9/3/40/1 · ʿIlal al-sharāʾiʿ excerpt",
+      "url": "https://thaqalayn.com/hadith/9/3/40/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "انهزم",
+      "summary": "An account attributed to al-Ṣādiq singles out ʿAlī and Abū Dujāna as remaining with the Prophet during a rout. The digital anthology identifies its source as ʿIlal al-sharāʾiʿ.",
+      "route": [
+        "Ibn Abī ʿUmayr",
+        "Abān ibn ʿUthmān",
+        "Al-Ṣādiq"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "muslim-2779a",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2779a",
+      "url": "https://sunnah.com/muslim:2779a",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "منافقا",
+      "summary": "ʿAmmār relates via Ḥudhayfa a warning about twelve hypocrites among the Prophet’s companions. The report leaves their names unstated and signals incomplete recall about four.",
+      "route": [
+        "Qays",
+        "ʿAmmār",
+        "Ḥudhayfa"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-22-2-4-10",
+      "work": "Al-Nuʿmānī · Kitāb al-Ghayba",
+      "locator": "22/2/4/10",
+      "url": "https://thaqalayn.com/hadith/22/2/4/10",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "منافق",
+      "summary": "In Sulaym’s account, ʿAlī distinguishes deliberate invention by a professing believer from transmission mistakes. The argument concerns how people trust narrators. This route refers back to an earlier chain.",
+      "route": [
+        "Maʿmar",
+        "Abān",
+        "Sulaym ibn Qays",
+        "ʿAlī"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-2704",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 2704",
+      "url": "https://sunnah.com/bukhari:2704",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "فئتين",
+      "summary": "Abū Bakra reports a prediction about al-Ḥasan reconciling two Muslim groups. The Arabic names Abū Bakra here, despite the English rendering “Abu Bakr”.",
+      "route": [
+        "Al-Ḥasan al-Baṣrī",
+        "Abū Bakra"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-32-2-58-362",
+      "work": "Nahj al-balāgha",
+      "locator": "Letter 58 · segment 362 · 32/2/58/362",
+      "url": "https://thaqalayn.com/hadith/32/2/58/362",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Attributed letter",
+      "term": "ربنا واحد",
+      "summary": "The letter attributed to ʿAlī describes the apparent common faith of his men and the Syrians while locating their dispute in the case of ʿUthmān.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "muslim-3022a",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 3022a",
+      "url": "https://sunnah.com/muslim:3022a",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Companion comment",
+      "term": "يستغفروا",
+      "summary": "ʿĀʾisha reproaches those who insulted the Companions despite an instruction to ask forgiveness for them. Her remark does not cite a verse number.",
+      "route": [
+        "Hishām ibn ʿUrwa",
+        "ʿUrwa",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "sahifa-4",
+      "work": "Al-Ṣaḥīfa al-Sajjādiyya",
+      "locator": "Supplication 4 · segments 8–10 and 24–26",
+      "url": "https://thaqalayn.com/ar/duas/sahifa-sajjadiya-in-calling-down-blessings-upon-the-followers-of-and-the-attesters-to-the-messengers",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Supplication",
+      "term": "أحسنوا الصحابة",
+      "summary": "The prayer attributed to ʿAlī ibn al-Ḥusayn praises service to the Prophet and asks for reward for later believers who pray for their predecessors.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-4890",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 4890",
+      "url": "https://sunnah.com/bukhari:4890",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "صدقكم",
+      "summary": "In ʿAlī’s account the Prophet accepts Ḥāṭib’s explanation. The ending preserves a transmitter’s question about where the citation of the verse entered the account.",
+      "route": [
+        "Al-Ḥasan ibn Muḥammad",
+        "ʿUbayd Allāh ibn Abī Rāfiʿ",
+        "ʿAlī"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "safi-5-161",
+      "work": "Al-Ṣāfī · al-Fayḍ al-Kāshānī",
+      "locator": "5:161 · 60:1 · citing al-Qummī",
+      "url": "https://najafdesertlibrary.com/index.php/book/%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D9%8A/v/5/p/161",
+      "tradition": "Twelver Shia",
+      "edition": "Najaf Desert Library · digital Arabic",
+      "kind": "Tafsir report",
+      "term": "ما نافقت",
+      "summary": "Al-Fayḍ reproduces a narrative credited to al-Qummī. Ḥāṭib denies hypocrisy and refers to his family after recovery of the letter. Page 161 breaks off during his explanation.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-4750",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 4750",
+      "url": "https://sunnah.com/bukhari:4750",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "تولى الإفك",
+      "summary": "Ibn Shihāb assembles material through four informants from ʿĀʾisha. Her account singles out ʿAbd Allāh ibn Ubayy for taking the lead in spreading the accusation.",
+      "route": [
+        "Ibn Shihāb",
+        "ʿUrwa",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-2-1-148-2",
+      "work": "Al-Kāfī",
+      "locator": "2/1/148/2",
+      "url": "https://thaqalayn.com/hadith/2/1/148/2",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "تشيع",
+      "summary": "Al-Ṣādiq is reported to apply 24:19 to repeating damaging things even when seen or heard. The intermediary after Ibn Abī ʿUmayr is unnamed.",
+      "route": [
+        "Ibn Abī ʿUmayr",
+        "Unnamed associate",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · ḥasan ka-l-ṣaḥīḥ. The displayed volume 0 needs checking against print."
+    },
+    {
+      "id": "bukhari-7100",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 7100",
+      "url": "https://sunnah.com/bukhari:7100",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Companion speech",
+      "term": "تطيعون",
+      "summary": "Abū Maryam recalls ʿAmmār in Kufa affirming ʿĀʾisha’s enduring status as the Prophet’s wife while warning listeners about obedience to her appeal.",
+      "route": [
+        "Abū Ḥaṣīn",
+        "Abū Maryam",
+        "ʿAmmār"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-32-1-156-3",
+      "work": "Nahj al-balāgha",
+      "locator": "Sermon 156 · segment 3 · 32/1/156/3",
+      "url": "https://thaqalayn.com/hadith/32/1/156/3",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Attributed speech",
+      "term": "فلانة",
+      "summary": "The speech attributed to ʿAlī criticizes an unnamed woman while preserving her prior honour and leaving judgment to God. The editorial footnote identifies ʿĀʾisha.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-7218",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 7218",
+      "url": "https://sunnah.com/bukhari:7218",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Companion account",
+      "term": "أستخلف",
+      "summary": "Ibn ʿUmar reports that ʿUmar could name a successor following Abū Bakr or refrain following his own understanding of the Prophet’s precedent.",
+      "route": [
+        "Hishām ibn ʿUrwa",
+        "ʿUrwa",
+        "Ibn ʿUmar"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-1-4-126-1",
+      "work": "Al-Kāfī",
+      "locator": "1/4/126/1",
+      "url": "https://thaqalayn.com/hadith/1/4/126/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "الخضر",
+      "summary": "In al-Jawād’s account, a visitor later identified as al-Khiḍr attests to a line of successors. This is an embedded testimony, transmitted to the compiler through the Imam.",
+      "route": [
+        "Al-Barqī",
+        "Abū Hāshim al-Jaʿfarī",
+        "Al-Jawād"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 6/203 · صحيح"
+    },
+    {
+      "id": "muslim-1480a",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 1480a",
+      "url": "https://sunnah.com/muslim:1480a",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "البتة",
+      "summary": "Fāṭima bint Qays describes a final divorce. She is told to observe her waiting period elsewhere. The opening qualification matters when citing this case.",
+      "route": [
+        "ʿAbd Allāh ibn Yazīd",
+        "Abū Salama",
+        "Fāṭima bint Qays"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-6-2-28-5",
+      "work": "Al-Kāfī",
+      "locator": "6/2/28/5",
+      "url": "https://thaqalayn.com/hadith/6/2/28/5",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "الرجعة",
+      "summary": "Mūsā al-Kāẓim is reported to distinguish a final separation from one in which return remains possible when explaining the restriction on leaving home.",
+      "route": [
+        "Ibn Maḥbūb",
+        "Saʿd ibn Abī Khalaf",
+        "Mūsā al-Kāẓim"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 21/154 · صحيح"
+    },
+    {
+      "id": "malik-22-12",
+      "work": "Al-Muwaṭṭaʾ",
+      "locator": "Book 22 · Arabic 1024 · English 12",
+      "url": "https://sunnah.com/malik/22#:~:text=Book%2022%2C%20Hadith%201024",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Companion ruling",
+      "term": "فمن لم يجد",
+      "summary": "Ibn ʿUmar distinguishes emphatic and ordinary oaths. After specifying food, he assigns three days of fasting to the person without means. The ruling stops at the Companion.",
+      "route": [
+        "Mālik",
+        "Nāfiʿ",
+        "Ibn ʿUmar"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "thaqalayn-7-7-16-8",
+      "work": "Al-Kāfī",
+      "locator": "7/7/16/8",
+      "url": "https://thaqalayn.com/hadith/7/7/16/8",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "إذا لم يجد",
+      "summary": "A reply attributed to al-Ṣādiq lists food and manumission and conditions three consecutive fasts on inability. Clothing is absent from this enumeration.",
+      "route": [
+        "ʿAlī ibn al-Ḥakam",
+        "Abū Ḥamza al-Thumālī",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 24/339 · صحيح"
+    },
+    {
+      "id": "tabari-4-262",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "locator": "4:262 · second dispatch",
+      "url": "https://najafdesertlibrary.com/book/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/v/4/p/262",
+      "tradition": "Sunni",
+      "edition": "Najaf Desert Library · digital Arabic",
+      "kind": "Chronicle",
+      "term": "ثلاثة وخمسين",
+      "summary": "The digital text gives about 53 sheets in this dispatch and explicitly varies the number of senders per sheet.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "irshad-2-38",
+      "work": "Al-Mufīd · al-Irshād",
+      "locator": "2:38 · dispatch to Mecca",
+      "url": "https://ablibrary.net/book_content/b/4068/38?lang=ar",
+      "tradition": "Twelver Shia",
+      "edition": "Ahlulbayt Library · digital Arabic",
+      "kind": "History",
+      "term": "مائة وخمسين",
+      "summary": "The corresponding episode gives about 150 sheets and distinguishes one, two or four senders.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "tabari-4-303",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "locator": "4:303",
+      "url": "https://ablibrary.net/book_content/b/6254/303",
+      "tradition": "Sunni",
+      "edition": "Ahlulbayt Library · digital Arabic",
+      "kind": "Chronicle",
+      "term": "فصلى بالقوم",
+      "summary": "Al-Ḥusayn leads prayer. Al-Ḥurr disclaims authorship of the letters and describes orders to deliver him to Ibn Ziyād.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "tabari-4-304",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "locator": "4:304",
+      "url": "https://ablibrary.net/book_content/b/6254/304",
+      "tradition": "Sunni",
+      "edition": "Ahlulbayt Library · digital Arabic",
+      "kind": "Chronicle",
+      "term": "حال القوم",
+      "summary": "The force prevents the party from turning back. The ensuing exchange concerns where they can go.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "tabari-4-311",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "locator": "4:311",
+      "url": "https://ablibrary.net/book_content/b/6254/311",
+      "tradition": "Sunni",
+      "edition": "Ahlulbayt Library · digital Arabic",
+      "kind": "Chronicle",
+      "term": "رأينا رأينا",
+      "summary": "The governor’s reported reply requires a pledge to Yazīd and reserves his decision afterwards. A separate letter concerns access to water.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "tabari-4-312",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "locator": "4:312",
+      "url": "https://ablibrary.net/book_content/b/6254/312",
+      "tradition": "Sunni",
+      "edition": "Ahlulbayt Library · digital Arabic",
+      "kind": "Chronicle",
+      "term": "لا نسمع",
+      "summary": "The account describes both entourages standing too far away to hear the private conversation.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "tabari-4-313",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "locator": "4:313 · competing accounts",
+      "url": "https://najafdesertlibrary.com/book/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/v/4/p/313",
+      "tradition": "Sunni",
+      "edition": "Najaf Desert Library · digital Arabic",
+      "kind": "Chronicle",
+      "term": "ظنا",
+      "summary": "Abū Mikhnaf distinguishes conjecture, the three options transmitted through Mujālid and al-Ṣaqʿab, and a denial through ʿAbd al-Raḥmān ibn Jundab from ʿUqba ibn Simʿān.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "tabari-4-317",
+      "work": "Al-Ṭabarī · Tārīkh",
+      "locator": "4:317",
+      "url": "https://ablibrary.net/book_content/b/6254/317",
+      "tradition": "Sunni",
+      "edition": "Ahlulbayt Library · digital Arabic",
+      "kind": "Chronicle",
+      "term": "إلى غد",
+      "summary": "The envoy sets a deadline and makes surrender conditional. Abū Mikhnaf also reports a separate address to the companions through al-Ḍaḥḥāk and ʿAlī ibn al-Ḥusayn.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "irshad-2-99",
+      "work": "Al-Mufīd · al-Irshād",
+      "locator": "2:99 · al-Ḥurr questions ʿUmar",
+      "url": "https://ablibrary.net/book_content/b/4068/99?lang=ar",
+      "tradition": "Twelver Shia",
+      "edition": "Ahlulbayt Library · digital Arabic",
+      "kind": "History",
+      "term": "أمقاتل",
+      "summary": "Al-Ḥurr asks whether combat is certain and whether the proposal was acceptable. ʿUmar distinguishes his preference from his superior’s refusal.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "thaqalayn-29-1-30-1",
+      "work": "Al-Ṣadūq · al-Amālī",
+      "locator": "29/1/30/1 · assembly 30, report 1 · opening through al-Ḥurr’s crossing",
+      "url": "https://thaqalayn.com/hadith/29/1/30/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Maqtal report",
+      "term": "مقتل",
+      "summary": "ʿAbd Allāh ibn Manṣūr asks Jaʿfar al-Ṣādiq about al-Ḥusayn’s death. The extended narrative continues through the Imam’s father and grandfather. Its episodes share this framing route.",
+      "route": [
+        "Bahja bint al-Ḥārith",
+        "ʿAbd Allāh ibn Manṣūr",
+        "Jaʿfar al-Ṣādiq",
+        "Muḥammad al-Bāqir",
+        "ʿAlī ibn al-Ḥusayn"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "muslim-2889a",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2889a",
+      "url": "https://sunnah.com/muslim:2889a",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "ملكها",
+      "summary": "Thawbān’s report speaks of the reach of the community’s rule towards east and west. It neither quotes 21:105 nor defines every use of earth.",
+      "route": [
+        "Abū Qilāba",
+        "Abū Asmāʾ",
+        "Thawbān"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "qummi-21-105",
+      "work": "Tafsīr attributed to al-Qummī",
+      "locator": "21:105 · gloss on the righteous",
+      "url": "https://najafdesertlibrary.com/tafsir/qummi/21/105",
+      "tradition": "Twelver Shia",
+      "edition": "Najaf Desert Library · digital Arabic",
+      "kind": "Tafsir",
+      "term": "القائم",
+      "summary": "The gloss names the Qāʾim and his companions. The displayed verse entry offers no chain for the gloss and no argument for restricting the promise to them.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "muslim-2907a",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2907a",
+      "url": "https://sunnah.com/muslim:2907a",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "ليظهره",
+      "summary": "ʿĀʾisha invokes the promise of religious ascendancy when questioning a prediction of renewed idol worship. The answer allows a period of fulfilment followed by change.",
+      "route": [
+        "Al-Aswad ibn al-ʿAlāʾ",
+        "Abū Salama",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-39-2-55-16",
+      "work": "Al-Ṣadūq · Kamāl al-dīn",
+      "locator": "39/2/55/16",
+      "url": "https://thaqalayn.com/hadith/39/2/55/16",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "تأويلها",
+      "summary": "Al-Ṣādiq is reported to locate realization of the promise in the emergence of the Qāʾim. The Arabic explicitly names him in the explanation. The wording is shared by 9:33 and 61:9.",
+      "route": [
+        "ʿAlī ibn Abī Ḥamza",
+        "Abū Baṣīr",
+        "Al-Ṣādiq"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-6530",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 6530",
+      "url": "https://sunnah.com/bukhari:6530",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "بعث النار",
+      "summary": "Abū Saʿīd relates a scene where Adam is ordered to separate a contingent for the Fire. Selection can occur during judgment. This is an analogy to 27:83.",
+      "route": [
+        "Al-Aʿmash",
+        "Abū Ṣāliḥ",
+        "Abū Saʿīd"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "qummi-2-131",
+      "work": "Tafsīr attributed to al-Qummī",
+      "locator": "2:131 · 27:83",
+      "url": "https://najafdesertlibrary.com/index.php/book/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D9%85%D9%8A/v/2/p/131",
+      "tradition": "Twelver Shia",
+      "edition": "Najaf Desert Library · digital Arabic",
+      "kind": "Tafsir report",
+      "term": "يرجع",
+      "summary": "A report attributed to al-Ṣādiq connects the selected group with a return confined to extremes of faith or disbelief. The route includes Ibn Abī ʿUmayr and al-Mufaḍḍal.",
+      "route": [
+        "Ibn Abī ʿUmayr",
+        "Al-Mufaḍḍal",
+        "Al-Ṣādiq"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "qummi-2-36",
+      "work": "Tafsīr attributed to al-Qummī",
+      "locator": "2:36 · 18:47 and 27:83",
+      "url": "https://najafdesertlibrary.com/index.php/book/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D9%85%D9%8A/v/2/p/36",
+      "tradition": "Twelver Shia",
+      "edition": "Najaf Desert Library · digital Arabic",
+      "kind": "Tafsir report",
+      "term": "الرجعة",
+      "summary": "The reply attributed to al-Ṣādiq contrasts a group from each nation with the universal gathering in 18:47 and expressly names rajʿa. No complete local chain accompanies this exchange.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-50",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 50",
+      "url": "https://sunnah.com/bukhari:50",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "أشراطها",
+      "summary": "In the Gabriel report, the Prophet distinguishes knowing signs from knowing when the Hour will arrive. The recitation points to 31:34.",
+      "route": [
+        "Abū Ḥayyān",
+        "Abū Zurʿa",
+        "Abū Hurayra"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-39-2-33-6",
+      "work": "Al-Ṣadūq · Kamāl al-dīn",
+      "locator": "39/2/33/6",
+      "url": "https://thaqalayn.com/hadith/39/2/33/6",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "مثله مثل الساعة",
+      "summary": "In Diʿbil’s exchange with al-Riḍā, an embedded prophetic saying compares the timing of the Qāʾim with the Hour and invokes the language of 7:187.",
+      "route": [
+        "ʿAbd al-Salām al-Harawī",
+        "Diʿbil al-Khuzāʿī",
+        "Al-Riḍā"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "muslim-155a",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 155a",
+      "url": "https://sunnah.com/muslim:155a",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "ينزل",
+      "summary": "Abū Hurayra reports Jesus descending as a just judge. This wording does not resolve the referent of the pronoun in 4:159.",
+      "route": [
+        "Ibn Shihāb",
+        "Saʿīd ibn al-Musayyib",
+        "Abū Hurayra"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "bukhari-3448",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 3448",
+      "url": "https://sunnah.com/bukhari:3448",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "ثم يقول",
+      "summary": "After the prophetic description of descent the text changes speaker. Abū Hurayra invites listeners to read 4:159. This is a Companion’s application of the verse.",
+      "route": [
+        "Ibn Shihāb",
+        "Saʿīd ibn al-Musayyib",
+        "Abū Hurayra"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "muslim-156",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 156",
+      "url": "https://sunnah.com/muslim:156",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "أميرهم",
+      "summary": "Jābir reports Jesus descending and declining an invitation to lead the prayer. The community’s commander is unnamed.",
+      "route": [
+        "Ibn Jurayj",
+        "Abū al-Zubayr",
+        "Jābir ibn ʿAbd Allāh"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-27-1-30-6",
+      "work": "Al-Ṭūsī · Kitāb al-Ghayba",
+      "locator": "27/1/30/6 · report 154",
+      "url": "https://thaqalayn.com/hadith/27/1/30/6",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "يصلي خلفه",
+      "summary": "In a report addressed to Fāṭima the Mahdi is named as the one behind whom Jesus prays. The compiler expressly abridges a longer account and carries over an earlier chain.",
+      "route": [
+        "Al-Ḥusayn ibn ʿAlwān",
+        "Abū Hārūn al-ʿAbdī",
+        "Abū Saʿīd al-Khudrī"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "muslim-2725a",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2725a",
+      "url": "https://sunnah.com/muslim:2725a",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "اهدني",
+      "summary": "ʿAlī recounts the Prophet teaching him how to ask God for guidance and right direction.",
+      "route": [
+        "ʿĀṣim ibn Kulayb",
+        "Abū Burda",
+        "ʿAlī"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-1-4-1-1",
+      "work": "Al-Kāfī",
+      "locator": "1/4/1/1",
+      "url": "https://thaqalayn.com/hadith/1/4/1/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "حجة",
+      "summary": "In an argument attributed to al-Ṣādiq, divine transcendence and wisdom ground the need for messengers. The reasoning continues to the enduring need for a proof.",
+      "route": [
+        "Al-ʿAbbās ibn ʿAmr",
+        "Hishām ibn al-Ḥakam",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 2/256 · مجهول"
+    },
+    {
+      "id": "tirmidhi-2954",
+      "work": "Jāmiʿ al-Tirmidhī",
+      "locator": "Hadith 2954",
+      "url": "https://sunnah.com/tirmidhi:2954",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "مغضوب",
+      "summary": "ʿAdī reports an application of the two adverse descriptions to Jews and Christians. The report is presented as an excerpt from a longer narration.",
+      "route": [
+        "Simāk ibn Ḥarb",
+        "ʿAbbād ibn Ḥubaysh",
+        "ʿAdī ibn Ḥātim"
+      ],
+      "grade": "Darussalam · ḥasan as displayed by Sunnah.com."
+    },
+    {
+      "id": "thaqalayn-28-1-22-8",
+      "work": "Maʿānī al-akhbār",
+      "locator": "28/1/22/8",
+      "url": "https://thaqalayn.com/hadith/28/1/22/8",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "ولاية",
+      "summary": "This report applies the favoured path to the followers of ʿAlī through their allegiance. The positive identification and the scope of the two negative descriptions are separate questions.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "thaqalayn-1-2-2-2",
+      "work": "Al-Kāfī",
+      "locator": "1/2/2/2",
+      "url": "https://thaqalayn.com/hadith/1/2/2/2",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "ورثة",
+      "summary": "The report ascribed to al-Ṣādiq calls scholars prophetic heirs, specifying transmitted teachings rather than money. Its subject is the inheritance of knowledge.",
+      "route": [
+        "Muḥammad ibn Khālid",
+        "Abū al-Bakhtarī",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 1/103 · ضعيف"
+    },
+    {
+      "id": "bukhari-8",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 8",
+      "url": "https://sunnah.com/bukhari:8",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "بني",
+      "summary": "Ibn ʿUmar transmits a general account of Islam in which prayer and zakat appear together.",
+      "route": [
+        "ʿIkrima ibn Khālid",
+        "Ibn ʿUmar"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-1-4-64-1",
+      "work": "Al-Kāfī",
+      "locator": "1/4/64/1",
+      "url": "https://thaqalayn.com/hadith/1/4/64/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "أهل بيتي",
+      "summary": "Al-Ṣādiq is reported to identify the recipients of obedience, invoking the Prophet’s explanation of prayer and zakat and his gathering of the family under the cloak. The exchange with Umm Salama distinguishes her standing from this specific selection.",
+      "route": [
+        "Ibn Muskān",
+        "Abū Baṣīr",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · ṣaḥīḥ by both routes · Mirʾāt 3/213. Al-Behbūdī · ṣaḥīḥ · Ṣaḥīḥ al-Kāfī 1:33–35."
+    },
+    {
+      "id": "bukhari-1145",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 1145",
+      "url": "https://sunnah.com/bukhari:1145",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "يدعوني",
+      "summary": "Abū Hurayra relates the language of divine descent in the last third of the night, followed by an invitation to petition God.",
+      "route": [
+        "Ibn Shihāb",
+        "Abū Salama",
+        "Abū Hurayra"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-2-2-59-2",
+      "work": "Al-Kāfī",
+      "locator": "2/2/59/2",
+      "url": "https://thaqalayn.com/hadith/2/2/59/2",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "دعاء",
+      "summary": "In a teaching attributed through ʿAlī to the Prophet, a person learns a prayer asking God for help retaining the Quran. The transmission skips intervening names.",
+      "route": [],
+      "grade": "Al-Majlisī · Mirʾāt 12/448 · مرفوع وآخره مرسل"
+    },
+    {
+      "id": "bukhari-3455",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 3455",
+      "url": "https://sunnah.com/bukhari:3455",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "خلفاء",
+      "summary": "The report contrasts prophets governing Israel with later caliphs and addresses priority among pledges. It presupposes a succession and gives no complete selection procedure.",
+      "route": [
+        "Furāt al-Qazzāz",
+        "Abū Ḥāzim",
+        "Abū Hurayra"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-1-4-2-2",
+      "work": "Al-Kāfī",
+      "locator": "1/4/2/2",
+      "url": "https://thaqalayn.com/hadith/1/4/2/2",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "إماما",
+      "summary": "The reported sequence in Abraham’s life treats imamate as an additional divine appointment. An unnamed intermediary stands early in the route.",
+      "route": [
+        "Muḥammad ibn Sinān",
+        "Zayd al-Shaḥḥām",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 2/285 · ضعيف"
+    },
+    {
+      "id": "bukhari-6565",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 6565",
+      "url": "https://sunnah.com/bukhari:6565",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "اشفع",
+      "summary": "Anas describes repeated permission to intercede with limits set for those admitted.",
+      "route": [
+        "Qatāda",
+        "Anas"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-29-1-73-10",
+      "work": "Al-Ṣadūq · al-Amālī",
+      "locator": "29/1/73/10",
+      "url": "https://thaqalayn.com/hadith/29/1/73/10",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "شفاعتنا",
+      "summary": "Umm Ḥamīda recounts al-Ṣādiq gathering his relatives and warning them that treating prayer lightly bars access to the family’s intercession.",
+      "route": [
+        "Aḥmad ibn al-Ḥasan al-Maythamī",
+        "Abū Baṣīr",
+        "Umm Ḥamīda"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-4416",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 4416",
+      "url": "https://sunnah.com/bukhari:4416",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "استخلف",
+      "summary": "Saʿd places ʿAlī’s deputation at Tabūk and preserves the Aaron analogy with its explicit exception concerning prophethood.",
+      "route": [
+        "Al-Ḥakam",
+        "Muṣʿab ibn Saʿd",
+        "Saʿd ibn Abī Waqqāṣ"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-28-1-30-2",
+      "work": "Maʿānī al-akhbār",
+      "locator": "28/1/30/2",
+      "url": "https://thaqalayn.com/hadith/28/1/30/2",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "بمنزلة",
+      "summary": "The response attributed to ʿAlī ibn al-Ḥusayn argues for rank through the analogy. It cites Saʿīd ibn al-Musayyib from Saʿd inside the argument.",
+      "route": [
+        "Jaʿfar ibn Muḥammad ibn ʿUmāra",
+        "His father",
+        "Abū Khālid al-Kābulī"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "muslim-2404d",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2404d",
+      "url": "https://sunnah.com/muslim:2404d",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "هارون",
+      "summary": "Saʿd recalls three merits of ʿAlī. One is the Aaron comparison, another the summoning of the four members of the family at Mubāhalah.",
+      "route": [
+        "Bukayr ibn Mismār",
+        "ʿĀmir ibn Saʿd",
+        "Saʿd ibn Abī Waqqāṣ"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "muslim-1825",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 1825",
+      "url": "https://sunnah.com/muslim:1825",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "أمانة",
+      "summary": "Abū Dharr recalls asking for office. The Prophet calls the responsibility a trust and questions his capacity to bear it.",
+      "route": [
+        "Ibn Ḥujayra",
+        "Abū Dharr"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-1-4-25-2",
+      "work": "Al-Kāfī",
+      "locator": "1/4/25/2",
+      "url": "https://thaqalayn.com/hadith/1/4/25/2",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "بأمرنا",
+      "summary": "The Imam contrasts leaders who give God’s command priority with leaders who put their own wishes first. The wording connects the direction of guidance with its source.",
+      "route": [
+        "Ṭalḥa ibn Zayd",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 2/443 · ضعيف كالموثق"
+    },
+    {
+      "id": "bukhari-3595",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 3595",
+      "url": "https://sunnah.com/bukhari:3595",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "الحيرة",
+      "summary": "ʿAdī reports a prediction of a woman travelling safely from al-Ḥīra to the Kaaba, followed by his own recollection of seeing the journey realized.",
+      "route": [
+        "Maḥall ibn Khalīfa",
+        "ʿAdī ibn Ḥātim"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-1-4-12-3",
+      "work": "Al-Kāfī",
+      "locator": "1/4/12/3",
+      "url": "https://thaqalayn.com/hadith/1/4/12/3",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "هم الأئمة",
+      "summary": "Ibn Sinān’s report directly applies the opening of 24:55 to the Imams. Its compressed answer gives no date.",
+      "route": [
+        "Al-Washshāʾ",
+        "ʿAbd Allāh ibn Sinān",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 2/351 · ضعيف"
+    },
+    {
+      "id": "bukhari-4770",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 4770",
+      "url": "https://sunnah.com/bukhari:4770",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "عشيرتك",
+      "summary": "Ibn ʿAbbās places a public summons to several clans on Ṣafā after the command to warn near relatives in 26:214.",
+      "route": [
+        "Saʿīd ibn Jubayr",
+        "Ibn ʿAbbās"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-11-2-23-1",
+      "work": "ʿUyūn akhbār al-Riḍā",
+      "locator": "11/2/23/1",
+      "url": "https://thaqalayn.com/hadith/11/2/23/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Debate report",
+      "term": "عشيرتك",
+      "summary": "The discussion attributed to al-Riḍā treats the address to near kin as a distinction for the family. It also discusses the cloak and Mubāhalah. Claims about readings inside this debate require separate textual evidence.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-2004",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 2004",
+      "url": "https://sunnah.com/bukhari:2004",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "بني إسرائيل",
+      "summary": "In Ibn ʿAbbās’s account, the explanation offered in Medina for fasting commemorates the deliverance of Israel. The Prophet invokes his own closeness to Moses.",
+      "route": [
+        "Saʿīd ibn Jubayr",
+        "Ibn ʿAbbās"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-1-4-70-1",
+      "work": "Al-Kāfī",
+      "locator": "1/4/70/1",
+      "url": "https://thaqalayn.com/hadith/1/4/70/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "استضعفوا",
+      "summary": "Abū al-Ṣabāḥ describes al-Bāqir pointing to al-Ṣādiq as one of those included in the promise of 28:5. The scene offers a later application.",
+      "route": [
+        "Abān ibn ʿUthmān",
+        "Abū al-Ṣabāḥ al-Kinānī",
+        "Al-Bāqir"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 3/325 · ضعيف"
+    },
+    {
+      "id": "muslim-1779",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 1779",
+      "url": "https://sunnah.com/muslim:1779",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "شاور",
+      "summary": "Anas describes consultation on receiving news of Abū Sufyān. Saʿd ibn ʿUbāda responds with a pledge of readiness after other speakers have spoken.",
+      "route": [
+        "Ḥammād ibn Salama",
+        "Thābit",
+        "Anas"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-2-1-99-26",
+      "work": "Al-Kāfī",
+      "locator": "2/1/99/26",
+      "url": "https://thaqalayn.com/hadith/2/1/99/26",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Attributed speech",
+      "term": "النصيحة",
+      "summary": "A speech ascribed to al-Ḥasan praises a man who sought counsel from people he expected to advise sincerely. The chain passes through unnamed Iraqi transmitters.",
+      "route": [],
+      "grade": "Al-Majlisī · Mirʾāt 9/258 · مرسل"
+    },
+    {
+      "id": "muslim-2996",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2996",
+      "url": "https://sunnah.com/muslim:2996",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "خلق آدم",
+      "summary": "ʿĀʾisha reports distinctions among created beings by origin. The statement about Adam refers listeners to what they already know of his creation.",
+      "route": [
+        "Al-Zuhrī",
+        "ʿUrwa",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "qummi-1-130",
+      "work": "Tafsīr attributed to al-Qummī",
+      "locator": "1:130 · Najrān · 3:59–61",
+      "url": "https://najafdesertlibrary.com/book/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D9%85%D9%8A/v/1/p/130",
+      "tradition": "Twelver Shia",
+      "edition": "Najaf Desert Library · digital Arabic",
+      "kind": "Tafsir report",
+      "term": "فمن أبوه",
+      "summary": "The Najrān narrative answers the question about Jesus’ father by applying it to Adam. It later identifies the four accompanying the Prophet. The identification of ʿAlī as legatee is in the narrative, outside the verse.",
+      "route": [
+        "Al-Naḍr ibn Suwayd",
+        "Ibn Sinān",
+        "Al-Ṣādiq"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-7",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 7",
+      "url": "https://sunnah.com/bukhari:7",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "كلمة سواء",
+      "summary": "The letter to Heraclius in Abū Sufyān’s narrative cites 3:64 as an invitation to common worship in the context of an appeal to accept Islam.",
+      "route": [
+        "Ibn Shihāb",
+        "ʿUbayd Allāh ibn ʿAbd Allāh",
+        "Ibn ʿAbbās",
+        "Abū Sufyān"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-2-1-47-3",
+      "work": "Al-Kāfī",
+      "locator": "2/1/47/3",
+      "url": "https://thaqalayn.com/hadith/2/1/47/3",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "صبروا",
+      "summary": "Al-Ṣādiq is reported to connect perseverance in the Prophet’s mission and leadership in his family with the wording of 32:24.",
+      "route": [
+        "Sulaymān ibn Dāwūd al-Minqarī",
+        "Ḥafṣ ibn Ghiyāth",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 8/122 · ضعيف"
+    },
+    {
+      "id": "muslim-2424",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2424",
+      "url": "https://sunnah.com/muslim:2424",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "مرط",
+      "summary": "ʿĀʾisha describes the Prophet gathering al-Ḥasan, al-Ḥusayn, Fāṭima and ʿAlī under a garment and reciting the purification clause.",
+      "route": [
+        "Muṣʿab ibn Shayba",
+        "Ṣafiyya bint Shayba",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "tirmidhi-3787",
+      "work": "Jāmiʿ al-Tirmidhī",
+      "locator": "Hadith 3787",
+      "url": "https://sunnah.com/tirmidhi:3787",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "مكانك",
+      "summary": "ʿUmar ibn Abī Salama places the gathering in Umm Salama’s house. She asks to join and receives reassurance while being directed to remain where she is.",
+      "route": [
+        "Yaḥyā ibn ʿUbayd",
+        "ʿAṭāʾ ibn Abī Rabāḥ",
+        "ʿUmar ibn Abī Salama"
+      ],
+      "grade": "Darussalam · ṣaḥīḥ as displayed in the digital edition."
+    },
+    {
+      "id": "muslim-2408a",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2408a",
+      "url": "https://sunnah.com/muslim:2408a",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "نساؤه",
+      "summary": "Zayd’s reply includes wives in ordinary household language then distinguishes kin barred from alms. This explanation follows the prophetic address.",
+      "route": [
+        "Abū Ḥayyān",
+        "Yazīd ibn Ḥayyān",
+        "Zayd ibn Arqam"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "muslim-2408d",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2408d",
+      "url": "https://sunnah.com/muslim:2408d",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "عصبته",
+      "summary": "Here Zayd answers negatively and specifies blood relatives subject to the alms restriction. The question and the restricted class frame this answer.",
+      "route": [
+        "Saʿīd ibn Masrūq",
+        "Yazīd ibn Ḥayyān",
+        "Zayd ibn Arqam"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "bukhari-3475",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 3475",
+      "url": "https://sunnah.com/bukhari:3475",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "فاطمة",
+      "summary": "ʿĀʾisha recounts an objection to favouring the powerful in law. Fāṭima appears in a hypothetical illustration of impartiality.",
+      "route": [
+        "Ibn Shihāb",
+        "ʿUrwa",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-2-1-66-6",
+      "work": "Al-Kāfī",
+      "locator": "2/1/66/6",
+      "url": "https://thaqalayn.com/hadith/2/1/66/6",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "إنصاف",
+      "summary": "Al-Ṣādiq is reported to count giving others their due against oneself among the most demanding duties.",
+      "route": [
+        "Zurāra",
+        "Al-Ḥasan al-Bazzāz",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 8/344 · مجهول"
+    },
+    {
+      "id": "thaqalayn-1-4-59-1",
+      "work": "Al-Kāfī",
+      "locator": "1/4/59/1",
+      "url": "https://thaqalayn.com/hadith/1/4/59/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "الأمانات",
+      "summary": "Al-Bāqir is reported to read the trusts in 4:58 as books, knowledge and arms transmitted from one Imam to the next. The application links the trust to an office.",
+      "route": [
+        "Ibn Udhayna",
+        "Burayd al-ʿIjlī",
+        "Al-Bāqir"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 3/179 · ضعيف على المشهور"
+    },
+    {
+      "id": "thaqalayn-1-4-130-5",
+      "work": "Al-Kāfī",
+      "locator": "1/4/130/5",
+      "url": "https://thaqalayn.com/hadith/1/4/130/5",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "مظلمتنا",
+      "summary": "In the narrative attributed through ʿAlī ibn Asbāṭ, Mūsā al-Kāẓim argues that Fadak had already been granted to Fāṭima. An earlier link is uncertain.",
+      "route": [],
+      "grade": "Al-Majlisī · Mirʾāt 6/267 · مجهول"
+    },
+    {
+      "id": "muslim-1479a",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 1479a",
+      "url": "https://sunnah.com/muslim:1479a",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "يستنبطونه",
+      "summary": "ʿUmar reports investigating the rumour of divorce and relates his own ascertainment to 4:83. This is the Companion’s application.",
+      "route": [
+        "Abū Zumayl",
+        "Ibn ʿAbbās",
+        "ʿUmar"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-13-41-4-1",
+      "work": "Al-Mufīd · al-Amālī",
+      "locator": "13/41/4/1 · assembly 41, item 4",
+      "url": "https://thaqalayn.com/hadith/13/41/4/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Attributed speech",
+      "term": "يستنبطونه",
+      "summary": "A speech ascribed to al-Ḥasan after the pledge joins 4:59 and 4:83 in support of household authority and interpretation. The claimed direct hearing deserves scrutiny.",
+      "route": [
+        "Sufyān",
+        "Hishām ibn Ḥassān",
+        "Al-Ḥasan ibn ʿAlī"
+      ],
+      "grade": "No grade assigned. Check the identity and chronology of Hishām ibn Ḥassān before accepting direct hearing."
+    },
+    {
+      "id": "thaqalayn-1-3-19-1",
+      "work": "Al-Kāfī",
+      "locator": "1/3/19/1",
+      "url": "https://thaqalayn.com/hadith/1/3/19/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "لا ينزل",
+      "summary": "Abū Ibrāhīm is reported to reject descent on the ground that distance makes no difference to divine awareness. This gives a specific theological objection to spatial movement.",
+      "route": [
+        "Yaʿqūb ibn Jaʿfar",
+        "Abū Ibrāhīm"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 2/63 · ضعيف"
+    },
+    {
+      "id": "muslim-1821a",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 1821a",
+      "url": "https://sunnah.com/muslim:1821a",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "اثنا عشر",
+      "summary": "Jābir ibn Samura reports a count of twelve. His father supplies the clause about Quraysh which he did not hear clearly.",
+      "route": [
+        "Ḥuṣayn",
+        "Jābir ibn Samura"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-11-2-6-10",
+      "work": "ʿUyūn akhbār al-Riḍā",
+      "locator": "11/2/6/10",
+      "url": "https://thaqalayn.com/hadith/11/2/6/10",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "نقباء",
+      "summary": "A report through Masrūq has Ibn Masʿūd compare the number of successors with Israel’s representatives. This is a Companion route preserved in a Twelver collection.",
+      "route": [
+        "Mujālid",
+        "Al-Shaʿbī",
+        "Masrūq",
+        "Ibn Masʿūd"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-45",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 45",
+      "url": "https://sunnah.com/bukhari:45",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Companion account",
+      "term": "بعرفة",
+      "summary": "ʿUmar places the revelation of the completion clause at ʿArafāt on a Friday. This identifies an occasion without naming an officeholder.",
+      "route": [
+        "Qays ibn Muslim",
+        "Ṭāriq ibn Shihāb",
+        "ʿUmar"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-1-4-64-4",
+      "work": "Al-Kāfī",
+      "locator": "1/4/64/4",
+      "url": "https://thaqalayn.com/hadith/1/4/64/4",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "غير أبي الجارود",
+      "summary": "Al-Bāqir’s reported explanation connects 5:55 and 5:67 with ʿAlī at Ghadīr. Ibn Udhayna explicitly excepts Abū al-Jārūd from the group transmitting the concluding explanation of completion in 5:3.",
+      "route": [
+        "Ibn Abī ʿUmayr",
+        "ʿUmar ibn Udhayna",
+        "Zurāra",
+        "Al-Bāqir"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 3/250 · حسن"
+    },
+    {
+      "id": "tirmidhi-3713",
+      "work": "Jāmiʿ al-Tirmidhī",
+      "locator": "Hadith 3713",
+      "url": "https://sunnah.com/tirmidhi:3713",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "مولاه",
+      "summary": "The brief declaration links ʿAlī’s mawlā relationship with the Prophet’s. Shuʿba is uncertain which of two Companions was the source. Neither 5:55 nor 5:56 is quoted in this wording.",
+      "route": [
+        "Shuʿba",
+        "Salama ibn Kuhayl",
+        "Abū al-Ṭufayl"
+      ],
+      "grade": "Darussalam · ṣaḥīḥ, as displayed by Sunnah.com."
+    },
+    {
+      "id": "bukhari-2444",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 2444",
+      "url": "https://sunnah.com/bukhari:2444",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "ظالما",
+      "summary": "Anas relates a definition of assistance to an aggressor as restraining him. Solidarity can require intervention against one’s own side.",
+      "route": [
+        "Ḥumayd",
+        "Anas"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "bukhari-631",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 631",
+      "url": "https://sunnah.com/bukhari:631",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "صلوا",
+      "summary": "Mālik ibn al-Ḥuwayrith recalls the Prophet sending his group home to teach and directing them to reproduce the prayer they had seen.",
+      "route": [
+        "Ayyūb",
+        "Abū Qilāba",
+        "Mālik ibn al-Ḥuwayrith"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "muslim-2363",
+      "work": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2363",
+      "url": "https://sunnah.com/muslim:2363",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "دنياكم",
+      "summary": "The pollination account distinguishes practical expertise in cultivation. The displayed wording combines routes from ʿĀʾisha and Anas.",
+      "route": [
+        "Hishām ibn ʿUrwa",
+        "ʿUrwa",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-1-4-52-1",
+      "work": "Al-Kāfī",
+      "locator": "1/4/52/1",
+      "url": "https://thaqalayn.com/hadith/1/4/52/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "فوض",
+      "summary": "Al-Ṣādiq is reported to ground delegated prophetic authority in divine instruction and the duty to obey. This establishes the argument for authority in the domain discussed.",
+      "route": [
+        "ʿĀṣim ibn Ḥumayd",
+        "Abū Isḥāq al-Naḥwī",
+        "Al-Ṣādiq"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "bukhari-107",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 107",
+      "url": "https://sunnah.com/bukhari:107",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "كذب",
+      "summary": "Al-Zubayr cites the warning against falsely attributing speech to the Prophet to explain his caution in narrating.",
+      "route": [
+        "ʿĀmir ibn ʿAbd Allāh",
+        "ʿAbd Allāh ibn al-Zubayr",
+        "Al-Zubayr"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "burhan-2-197",
+      "work": "Al-Burhān fī tafsīr al-Qurʾān",
+      "locator": "2:197 · report 2831 · quoting ʿAlī ibn Ibrāhīm",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A8%D8%B1%D9%87%D8%A7%D9%86-%D9%81%D9%8A-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86/v/2/p/197",
+      "tradition": "Twelver Shia",
+      "edition": "Najaf Desert Library · digital Arabic",
+      "kind": "Tafsir report",
+      "term": "خلف المهدي",
+      "summary": "Shahr disputes al-Ḥajjāj’s individual deathbed interpretation, invoking Jesus’ descent and prayer behind the Mahdi. He credits al-Bāqir. The page cites al-Qummī 1:158, which could not be checked directly.",
+      "route": [
+        "Abū Ḥamza",
+        "Shahr ibn Ḥawshab",
+        "Al-Bāqir"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "thaqalayn-13-19-6-1",
+      "work": "Al-Mufīd · al-Amālī",
+      "locator": "13/19/6/1 · assembly 19, item 6",
+      "url": "https://thaqalayn.com/hadith/13/19/6/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Transmitted address",
+      "term": "مخافة الفرقة",
+      "summary": "An address attributed to ʿAlī presents the household’s prior claim and fear of division as a reason for restraint. In its immediate setting he opposes Ṭalḥa and al-Zubayr’s mobilization.",
+      "route": [
+        "Muḥammad ibn ʿAmr al-Rāzī",
+        "Al-Ḥusayn ibn al-Mubārak",
+        "Al-Ḥasan ibn Salama"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "thaqalayn-12-1-16-1",
+      "work": "ʿUyūn akhbār al-Riḍā",
+      "locator": "12/1/16/1",
+      "url": "https://thaqalayn.com/hadith/12/1/16/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Debate report",
+      "term": "بالنص",
+      "summary": "In al-Ḥasan ibn al-Jahm’s account, al-Riḍā gives criteria for office and rejects elevating created figures to divinity, invoking Jesus. Later replies affirm return and relate Jesus’ descent and prayer behind the Mahdi.",
+      "route": [
+        "Aḥmad ibn ʿAlī al-Anṣārī",
+        "Al-Ḥasan ibn al-Jahm",
+        "Al-Riḍā"
+      ],
+      "grade": ""
+    },
+    {
+      "id": "irshad-najaf-2-86",
+      "work": "Al-Mufīd · al-Irshād",
+      "locator": "2:86 · pledge request and water order",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/86",
+      "tradition": "Twelver Shia",
+      "edition": "Najaf Desert Library · digital Arabic",
+      "kind": "History",
+      "term": "ليزيد",
+      "summary": "Al-Mufīd reports that the governor would decide after a pledge. His account then introduces a further letter denying access to water and describes the deployment.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "irshad-najaf-2-91",
+      "work": "Al-Mufīd · al-Irshād",
+      "locator": "2:91 · delay and release",
+      "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/91",
+      "tradition": "Twelver Shia",
+      "edition": "Najaf Desert Library · digital Arabic",
+      "kind": "History",
+      "term": "نستغفره",
+      "summary": "The request concerns prayer, recitation and forgiveness. The reply allows until morning. ʿAlī ibn al-Ḥusayn then describes hearing his father release the companions.",
+      "route": [],
+      "grade": ""
+    },
+    {
+      "id": "thaqalayn-2-1-43-1",
+      "work": "Al-Kāfī",
+      "locator": "2/1/43/1",
+      "url": "https://thaqalayn.com/hadith/2/1/43/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "بنية",
+      "summary": "A maxim attributed to ʿAlī ibn al-Ḥusayn makes intention integral to assessing an act. It supplies a principle for inquiry without identifying any particular person’s purpose.",
+      "route": [
+        "Mālik ibn ʿAṭiyya",
+        "Abū Ḥamza",
+        "ʿAlī ibn al-Ḥusayn"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 8/88 · حسن كالصحيح"
+    },
+    {
+      "id": "thaqalayn-2-1-148-7",
+      "work": "Al-Kāfī",
+      "locator": "2/1/148/7",
+      "url": "https://thaqalayn.com/hadith/2/1/148/7",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "الغيبة",
+      "summary": "A report attributed to al-Ṣādiq distinguishes disclosure of concealed conduct, reference to an evident trait and false accusation. The examples concern what is already observable.",
+      "route": [
+        "Yūnus ibn ʿAbd al-Raḥmān",
+        "ʿAbd al-Raḥmān ibn Sayāba",
+        "Al-Ṣādiq"
+      ],
+      "grade": "Al-Majlisī · Mirʾāt 10/436 · مجهول"
+    },
+    {
+      "id": "bukhari-1393",
+      "work": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 1393",
+      "url": "https://sunnah.com/bukhari:1393",
+      "tradition": "Sunni",
+      "edition": "Sunnah.com · digital Arabic",
+      "kind": "Hadith",
+      "term": "لا تسبوا",
+      "summary": "ʿĀʾisha reports a prophetic prohibition on insulting the dead and an appeal to the consequences of what they did.",
+      "route": [
+        "Al-Aʿmash",
+        "Mujāhid",
+        "ʿĀʾisha"
+      ],
+      "grade": "Included in the compiler’s Ṣaḥīḥ. This identifies the collection’s standard."
+    },
+    {
+      "id": "thaqalayn-13-2-3-1",
+      "work": "Al-Mufīd · al-Amālī",
+      "locator": "13/2/3/1 · assembly 2, item 3",
+      "url": "https://thaqalayn.com/hadith/13/2/3/1",
+      "tradition": "Twelver Shia",
+      "edition": "Thaqalayn · digital Arabic",
+      "kind": "Hadith",
+      "term": "في حكمته",
+      "summary": "This report compares ʿAlī with different prophets in specified respects, including Noah in wisdom and Abraham in forbearance. The unvowelled expression for Adam requires more caution than the expanded English rendering.",
+      "route": [
+        "Sharīk",
+        "Abū Isḥāq",
+        "His father"
+      ],
+      "grade": ""
+    }
+  ],
+  "comparisons": [
+    {
+      "study": "prayer-leadership",
+      "revision": "e94b91a26acc3eb1d1755d5ba9dbbe8036af3c64393c55d852cf611327e354de",
+      "ids": [
+        "bukhari-687",
+        "thaqalayn-3-4-56-7"
+      ],
+      "fit": "Analogy",
+      "result": "Bukhārī describes the final illness. Al-Kāfī supplies a legal example of temporary substitution, with no claim to describe that illness. Both allow a prayer role with limited scope.",
+      "check": "Appointment to lead worship can signal trust. An explicit extension beyond that congregation would make the argument for succession stronger."
+    },
+    {
+      "study": "pledge-kinship",
+      "revision": "8f1014ec3e00a8fa9090ea0bb1014f0655be8f39202c7ea7e921ed2c39c6c341",
+      "ids": [
+        "bukhari-6830",
+        "bukhari-4240",
+        "thaqalayn-13-19-6-1",
+        "thaqalayn-32-1-67-2"
+      ],
+      "fit": "Historical dispute",
+      "result": "Recognition by the tribes answers who could gain acceptance. The argument from the household asks why the same kinship rationale would stop at Quraysh. ʿAlī’s reported objection also appears in Bukhārī.",
+      "check": "The two speeches attributed to ʿAlī cannot be counted as two eyewitnesses. Equal application of a kinship argument still requires showing whether descent was sufficient or just one qualification."
+    },
+    {
+      "study": "delayed-pledge",
+      "revision": "d6edc19eaf1fa0cd074aca23f9d1784feeb1d3daabc02e4eaa37f4b2ff75572a",
+      "ids": [
+        "bukhari-4240",
+        "thaqalayn-8-1-341-1",
+        "thaqalayn-13-19-6-1"
+      ],
+      "fit": "Historical dispute",
+      "result": "Bukhārī’s later meeting includes a grievance. Al-Kāfī emphasizes compulsion. The address in al-Amālī supplies a reason to avoid confrontation. Restraint and objection can coexist.",
+      "check": "An independently dated account could distinguish an earlier compelled pledge from a later public reconciliation. The wording alone cannot establish two ceremonies."
+    },
+    {
+      "study": "successor-precedents",
+      "revision": "6afb21f6884c545fedc55fb1248c395d56a10e68d75efd4efe3397cf1b294d6d",
+      "ids": [
+        "bukhari-7218",
+        "thaqalayn-1-4-126-1",
+        "thaqalayn-12-1-16-1"
+      ],
+      "fit": "Scope",
+      "result": "ʿUmar’s answer presents two precedents. Al-Jawād’s account and al-Riḍā’s stated criteria contest the premise that succession had been left open.",
+      "check": "What ʿUmar said and whether his historical premise was correct need separate judgments. A designation could challenge the premise while leaving the reported answer intact."
+    },
+    {
+      "study": "uhud-pardon",
+      "revision": "9429c581be701e1d91a8797a2df52609a0b7db3a73185fbb01d517aecd0e66c4",
+      "ids": [
+        "bukhari-4066",
+        "thaqalayn-9-3-40-1"
+      ],
+      "fit": "Same event",
+      "result": "The two accounts converge on retreat. Ibn ʿUmar expressly joins a named retreat to pardon. The report via Abān emphasizes those who stayed.",
+      "check": "The Twelver account does not name every person who left. A precise roll of defenders would require matching the moments of the battle being described."
+    },
+    {
+      "study": "hidden-hypocrisy",
+      "revision": "b8fe4fd7196b34d5a57d609e5c6ea45750a3fd4501cabce986df1f0bff352bf3",
+      "ids": [
+        "muslim-2779a",
+        "thaqalayn-22-2-4-10"
+      ],
+      "fit": "Scope",
+      "result": "A numerical warning and a description of an unreliable transmitter both challenge the assumption that public association proves sincerity. Neither gives a list for 9:101.",
+      "check": "The two propositions concern different groups unless a specific person can be tied to both by separate, reliable testimony. A contested action alone cannot supply the identification."
+    },
+    {
+      "study": "civil-conflict",
+      "revision": "ac8de2616099cdd93b2d88b3cf5d9920930b38c356d179bd0c2d83407c4dad37",
+      "ids": [
+        "bukhari-2704",
+        "thaqalayn-32-2-58-362"
+      ],
+      "fit": "Historical comparison",
+      "result": "A report concerning al-Ḥasan’s reconciliation and a letter about the Syrians both preserve shared communal identity amid serious conflict.",
+      "check": "The letter has no connected chain on this page. The events differ. Shared Muslim identity cannot establish equal responsibility or inner faith on either side."
+    },
+    {
+      "study": "later-believers",
+      "revision": "797a8d8cff1a04fb9c04b73c53263ea9cffe03b49063e1b3cc0b7acf2a81e0dc",
+      "ids": [
+        "muslim-3022a",
+        "sahifa-4",
+        "thaqalayn-2-1-148-7",
+        "bukhari-1393"
+      ],
+      "fit": "Reception",
+      "result": "ʿĀʾisha distinguishes prayer from abuse. The supplication praises those who served well and expressly takes up 59:10 in segments 24–25. These are different genres of evidence.",
+      "check": "The two Sunni texts share ʿĀʾisha. The report in al-Kāfī draws a boundary around private conduct, with an uncertain route. Neither insult nor disclosure of a secret is equivalent to careful examination of an already public act."
+    },
+    {
+      "study": "hatib-letter",
+      "revision": "b417b3fa2830ae1f4f8f6fd6f7974e2d1bac2249543dd13c044da6a28ad3bca3",
+      "ids": [
+        "bukhari-4890",
+        "safi-5-161",
+        "thaqalayn-2-1-43-1"
+      ],
+      "fit": "Same event",
+      "result": "Both accounts preserve the family explanation. The decisive acceptance of Ḥāṭib’s truthfulness is explicit in Bukhārī. The al-Ṣāfī page ends before that point.",
+      "check": "Al-Ṣāfī is a later quotation without a full local chain. The identity of the courier and the number sent in pursuit require separate comparison. Silence at a page break establishes no omission."
+    },
+    {
+      "study": "slander-burden",
+      "revision": "75a14f77b7e916c9488c8aadefd585c960f609a36e019417753487de8f1cf68e",
+      "ids": [
+        "bukhari-4750",
+        "thaqalayn-2-1-148-2"
+      ],
+      "fit": "Related verses",
+      "result": "Bukhārī’s composite narrative distinguishes a leading participant. The report on 24:19 warns that even passing on observed conduct can cause harm. This strengthens accountability beyond the originator.",
+      "check": "Al-Kāfī does not identify the parties in 24:11. Four informants contributing to one account from ʿĀʾisha do not establish four independent eyewitnesses to every detail."
+    },
+    {
+      "study": "basra-authority",
+      "revision": "baf3d886f4ce08cea1125fc0374d339b821ab0fcf5f1bd7924983ab82b333479",
+      "ids": [
+        "bukhari-7100",
+        "thaqalayn-13-19-6-1",
+        "thaqalayn-32-1-156-3"
+      ],
+      "fit": "Same conflict",
+      "result": "ʿAmmār explicitly joins continuing honour with a warning about obedience. The address attributed to ʿAlī concerns the mobilization. The sermon preserves respect even in severe dispute.",
+      "check": "The identification in the sermon comes from the note. The address focuses on Ṭalḥa and al-Zubayr. Neither supplies a direct transcript of ʿĀʾisha’s defence."
+    },
+    {
+      "study": "divorce-home",
+      "revision": "d3c4ac95c8335be0863d482e1fa7a64ce30d13dfe4641c103c3c0193f00616d3",
+      "ids": [
+        "muslim-1480a",
+        "thaqalayn-6-2-28-5"
+      ],
+      "fit": "Legal distinction",
+      "result": "The opening qualification in Muslim places the relocation in a final divorce. The distinction explained by Mūsā al-Kāẓim directly addresses why 65:1 can still protect residence during a revocable divorce.",
+      "check": "A comparable ruling expressly allowing removal while return remains possible would challenge the conclusion. Maintenance and residence require separate tests."
+    },
+    {
+      "study": "oath-expiation",
+      "revision": "c7596889af3e246cbb9ca241d64362458143edc279f47f44dfa1378ba1a30a4b",
+      "ids": [
+        "malik-22-12",
+        "thaqalayn-7-7-16-8"
+      ],
+      "fit": "Legal distinction",
+      "result": "Both formulations place inability before fasting. Ibn ʿUmar varies remedies by the kind of oath. The Imam’s answer specifies consecutive days. Compare the fuller list in 5:89.",
+      "check": "The shared condition is stronger than agreement on all details. The two lists differ and the Companion’s ruling cannot be promoted to prophetic speech."
+    },
+    {
+      "study": "jesus-death",
+      "revision": "0fe112277cdacd438b14ed77c448bec27c02124a69f1bcd5128b3a1971273f22",
+      "ids": [
+        "muslim-155a",
+        "bukhari-3448",
+        "burhan-2-197",
+        "thaqalayn-27-1-30-6"
+      ],
+      "fit": "Verse application",
+      "result": "Bukhārī adds an explicit application of 4:159 by Abū Hurayra. The report attributed to al-Bāqir addresses the rival deathbed reading directly. Together they strengthen the case for Jesus’ death beyond the prediction of descent alone.",
+      "check": "Muslim 155a and Bukhārī 3448 converge through Ibn Shihāb, Saʿīd and Abū Hurayra. A second book adds no second witness there. The quoted Twelver route still needs collation. The pronoun remains grammatically contested."
+    },
+    {
+      "study": "jesus-sign",
+      "revision": "37b66c468a543d5fab3c56220941e1c09e3621204bde3c1d7f6f3e22d5a3248a",
+      "ids": [
+        "muslim-155a",
+        "muslim-156",
+        "thaqalayn-27-1-30-6",
+        "thaqalayn-12-1-16-1"
+      ],
+      "fit": "Distinct claims",
+      "result": "Muslim 156 adds Jābir’s account of an unnamed commander. The two Twelver works supply the identification with the Mahdi. Al-Ṭūsī’s excerpt says Jesus prays behind him. The al-Riḍā account also specifies descent.",
+      "check": "Jābir and Abū Hurayra are different reported witnesses. Naming the commander requires additional evidence. None of the passages cited here by itself settles the pronoun in 43:61."
+    },
+    {
+      "study": "earth-inheritance",
+      "revision": "eb64eabf3b93b659cf8069a4278a24d3ae7d79dc69da6ac0f4d28c50f62d14d1",
+      "ids": [
+        "muslim-2889a",
+        "qummi-21-105",
+        "thaqalayn-12-1-16-1"
+      ],
+      "fit": "Verse application",
+      "result": "The al-Qummī gloss identifies the Qāʾim and his companions, giving a concrete Twelver reading. Thawbān’s account concerns the reach of rule and provides no direct gloss on 21:105.",
+      "check": "A named realization does not exclude all others. The unrestricted description of the righteous and the possibility of a different sense of earth remain relevant."
+    },
+    {
+      "study": "religion-promise",
+      "revision": "bfe677f2d478f7c786be68279651d4ec08576811eb37894e3640ed04cab31128",
+      "ids": [
+        "muslim-2907a",
+        "thaqalayn-39-2-55-16"
+      ],
+      "fit": "Verse application",
+      "result": "Al-Ṣādiq’s reported interpretation explicitly identifies the Qāʾim as the agent of realization. Muslim addresses how long triumph lasts. The answer permits later reversal.",
+      "check": "The same formula occurs in 9:33 and 61:9. Neither citation alone fixes which occurrence is intended. A future realization and a later decline could coexist. The agent is supplied by interpretation."
+    },
+    {
+      "study": "selective-return",
+      "revision": "6be90d593b9920df1f9841985b5150ae203008cb8022c5064e1d08b09c13d68c",
+      "ids": [
+        "bukhari-6530",
+        "qummi-2-131",
+        "qummi-2-36",
+        "thaqalayn-12-1-16-1"
+      ],
+      "fit": "Verse application",
+      "result": "The strongest Twelver argument contrasts the limited group in 27:83 with nobody left behind in 18:47. The commentary explicitly draws that contrast. The account in ʿUyūn supports return more generally.",
+      "check": "Selection within judgment is possible, as the report about Adam illustrates. It does not interpret 27:83. The decisive issue is whether the two gatherings must occur on different days. The two commentary passages share a work."
+    },
+    {
+      "study": "hour-knowledge",
+      "revision": "b48d184fa8f7e09f87c5e96cfdb73f9dcca80c9db3221e3b7869d466681bcec0",
+      "ids": [
+        "bukhari-50",
+        "thaqalayn-39-2-33-6"
+      ],
+      "fit": "Analogy",
+      "result": "Gabriel’s question separates signs from a date. Al-Riḍā’s reported answer uses 7:187 as an analogy for the undisclosed time of the Qāʾim.",
+      "check": "The comparison concerns the limits of human timing. Identifying the two events or calculating one from the other would require a separate chronological statement."
+    },
+    {
+      "study": "kufa-letters",
+      "revision": "1cd8281d59efa668a017980c07401bd0d877bb0d8c9a671e2a365a9f981cf4c9",
+      "ids": [
+        "tabari-4-262",
+        "irshad-2-38"
+      ],
+      "fit": "Textual discrepancy",
+      "result": "Al-Ṭabarī’s digital 4:262 reads about 53 sheets. Al-Irshād 2:38 reads about 150. Both allow one, two or four senders per sheet. The dispatch and the number of supporters are different questions.",
+      "check": "These are readings of two works. Establishing a change within either work would require collating identifiable copies of that work. A list of distinct signatories would still be needed."
+    },
+    {
+      "study": "hurr-prayer",
+      "revision": "ce3b902002e7498879ddb320e332e1a57d75f3c7079287fad1f8a50a17d80284",
+      "ids": [
+        "tabari-4-303",
+        "thaqalayn-29-1-30-1"
+      ],
+      "fit": "Same event",
+      "result": "Al-Ṣadūq’s noon encounter explicitly has al-Ḥusayn lead both groups. Al-Ṭabarī preserves prayer alongside al-Ḥurr’s insistence on orders. Compare the exchanges that follow the prayers before combining their chronology.",
+      "check": "Neither passage records a pledge by the force at prayer. An explicit promise or withdrawal of orders at that point would change the inference."
+    },
+    {
+      "study": "route-blocked",
+      "revision": "a3b2c9a11ee02112c47cab0cbaa989d29a045b9a481760d9a4a8e70dfbf78101",
+      "ids": [
+        "tabari-4-304",
+        "thaqalayn-29-1-30-1"
+      ],
+      "fit": "Historical tension",
+      "result": "Al-Ṭabarī describes physical obstruction when the caravan tries to leave. The early exchange in al-Amālī has al-Ḥurr acknowledge his mission yet urge al-Ḥusayn to turn back. His advice complicates a picture of constant personal hostility.",
+      "check": "Advice to return and actual freedom to choose a route are distinct. A dated report of permission to withdraw with the force standing aside would directly challenge the restriction."
+    },
+    {
+      "study": "yazid-pledge",
+      "revision": "b61892eb5ca3cede0ea340fbb60f58f66bff195e8ba69c0a98b3fdb16661b97b",
+      "ids": [
+        "tabari-4-311",
+        "thaqalayn-29-1-30-1",
+        "irshad-najaf-2-86"
+      ],
+      "fit": "Different settings",
+      "result": "Al-Ṭabarī records the governor reserving judgment even after the requested pledge. Al-Ṣadūq describes an earlier demand in Medina and a later coercive order concerning water. These are separate communications.",
+      "check": "Al-Ṭabarī 4:311 displays فائد in the witness name and al-Irshād 2:86 displays قائد. The overlapping wording counsels caution about independence. Compare manuscript or print witnesses before diagnosing a name change. Neither reading supplies safe conduct."
+    },
+    {
+      "study": "negotiation-terms",
+      "revision": "eb283d0125e6f14e8776bcb0bebd67306c4c69e54bc4d18bcd247f97dba63e00",
+      "ids": [
+        "tabari-4-312",
+        "tabari-4-313",
+        "thaqalayn-29-1-30-1"
+      ],
+      "fit": "Conflicting reports",
+      "result": "The entourage cannot hear the private discussion on 4:312. Page 313 distinguishes rumour, a three-option version and ʿUqba’s explicit denial of two options. Al-Ṣadūq reports conversations without giving these terms in the passage on the governor’s reaction.",
+      "check": "Proximity to al-Ḥusayn gives the denial weight but does not establish access to every private word. A mediator’s direct testimony or an authenticated text of the proposal would matter."
+    },
+    {
+      "study": "ashura-eve",
+      "revision": "9d14455f27cc806a94ea620f25f6eb026e8a9aac13242358701bf6e8d7c47806",
+      "ids": [
+        "tabari-4-317",
+        "thaqalayn-29-1-30-1",
+        "irshad-najaf-2-91"
+      ],
+      "fit": "Same event",
+      "result": "In the envoy’s announcement, time is granted and surrender remains a future condition. In al-Amālī the announcement precedes an address releasing the companions. Neither is an acceptance of surrender.",
+      "check": "Al-Irshād explicitly supplies the purpose of worship. Its account and al-Ṭabarī share the envoy’s conditional language. That agreement does not establish independent transmission. A separate acceptance would need its own witness."
+    },
+    {
+      "study": "companions-choice",
+      "revision": "2570131b18ceb3fb36cfbd9da74ffedb38afe3e16ba92cbd798462653c2768f3",
+      "ids": [
+        "tabari-4-317",
+        "thaqalayn-29-1-30-1",
+        "irshad-najaf-2-91"
+      ],
+      "fit": "Same event",
+      "result": "The address in al-Amālī explicitly releases the companions from their pledge before the reply of ʿAbd Allāh ibn Muslim. Al-Ṭabarī distinguishes a general invitation to leave and al-Ḍaḥḥāk’s personal condition.",
+      "check": "The accounts include a line back to ʿAlī ibn al-Ḥusayn. Their agreement cannot automatically be counted twice. A collective release says little about each person’s practical means of departure."
+    },
+    {
+      "study": "hurr-return",
+      "revision": "ff5425888c696710daecad18c1338d083dc21aa5bd72381b74438b84848e4a85",
+      "ids": [
+        "tabari-4-304",
+        "irshad-2-99",
+        "thaqalayn-29-1-30-1"
+      ],
+      "fit": "Change of conduct",
+      "result": "Al-Ṭabarī supplies the earlier obstruction. Al-Mufīd presents al-Ḥurr questioning the decision to fight. In al-Amālī he crosses the lines and asks whether repentance is possible.",
+      "check": "The explicit change in conduct is stronger evidence than a reconstruction of his private intentions. The intermediate question alone cannot prove that he had already defected."
+    },
+    {
+      "study": "context-1-5",
+      "revision": "92e54827da46c21ea572f3570c6efab7b0393a20d6e5d029e5dfa39316e02835",
+      "ids": [
+        "muslim-2725a",
+        "thaqalayn-1-4-1-1"
+      ],
+      "fit": "Scope",
+      "result": "ʿAlī learns from the Prophet how to request divine help. Al-Ṣādiq’s reported argument explains why human messengers are needed. Direct dependence on God and instruction coexist.",
+      "check": "Neither passage by itself identifies an exclusive guide after the Prophet. That requires a distinct argument about succession."
+    },
+    {
+      "study": "context-1-7",
+      "revision": "fe8c0d019debc88e0f7ca9c5d4289b17ad65ba70fd18acdb15e8ab3b60a2ae85",
+      "ids": [
+        "tirmidhi-2954",
+        "thaqalayn-28-1-22-8"
+      ],
+      "fit": "Verse application",
+      "result": "Al-Tirmidhī names examples for the adverse descriptions. The Twelver report identifies followers of ʿAlī on the favoured side. The reports address different parts of the verse.",
+      "check": "Named applications carry more weight than an unsupported identification. A claim that no other person can meet the description still needs an exclusive formulation and a defensible route."
+    },
+    {
+      "study": "context-19-6",
+      "revision": "c2bb5b42bfc6dab8a7e33bda44f4451d3c2138c74a37c536c29243ca93b0d225",
+      "ids": [
+        "bukhari-4240",
+        "thaqalayn-1-2-2-2"
+      ],
+      "fit": "Scope",
+      "result": "The dispute over Fadak concerns property. The Twelver scholars-as-heirs report makes a nonmaterial use of prophetic inheritance explicit. It therefore strengthens a possible reading of Zechariah’s request from within Twelver literature.",
+      "check": "The displayed grade is weak and the report is about scholars. Neither account identifies what Zechariah sought for his heir. A direct gloss on 19:6 would carry more weight."
+    },
+    {
+      "study": "context-2-177",
+      "revision": "17cc1703cecb0b101b32cdc47496f116f3066e4347a4d3af7f66c5c40c29d422",
+      "ids": [
+        "bukhari-8",
+        "thaqalayn-1-4-64-1"
+      ],
+      "fit": "Scope",
+      "result": "The two duties are general in Ibn ʿUmar’s formulation. The explanation attributed to al-Ṣādiq uses those same duties to show why general wording might still require prophetic specification.",
+      "check": "A general description can have a distinguished instance. The identity of a particular giver in 5:55 would depend on evidence about that verse."
+    },
+    {
+      "study": "context-2-186",
+      "revision": "7677072a289928065bc2a72b0565b184bede044e40b3e8223e5166331f401a2b",
+      "ids": [
+        "bukhari-1145",
+        "thaqalayn-2-2-59-2"
+      ],
+      "fit": "Scope",
+      "result": "One invites direct petition. The other depicts the Prophet teaching a petition for help remembering revelation. The teaching concerns the form of a request addressed to God.",
+      "check": "Neither example makes a human intermediary mandatory. The second account has gaps in transmission. Distinguish learning a prayer from whom one asks."
+    },
+    {
+      "study": "context-2-30",
+      "revision": "ab117e3845639a5aea7a4df8889466d5e20bef4df5699fe0eb64ea6082eea139",
+      "ids": [
+        "bukhari-3455",
+        "thaqalayn-1-4-2-2",
+        "thaqalayn-12-1-16-1"
+      ],
+      "fit": "Appointment",
+      "result": "God initiates the appointment in 2:30. Abraham’s appointment in 2:124 and David’s in 38:26 strengthen the analogy. Al-Riḍā’s reported criterion of designation makes the Twelver argument explicit. Bukhārī addresses competing pledges after succession arises.",
+      "check": "Priority among pledges cannot itself prove a right to choose the first ruler. Conversely, moving from particular appointments to every later vacancy needs a rule of transfer. A binding designation for the disputed office would address that gap."
+    },
+    {
+      "study": "context-20-109",
+      "revision": "b4378b33235f684def408bbeb96752c8b2b4ac4d300eed83f016806ae28fe2b8",
+      "ids": [
+        "bukhari-6565",
+        "thaqalayn-29-1-73-10"
+      ],
+      "fit": "Scope",
+      "result": "The prophetic account presents intercession under permission. The deathbed instruction ascribed to al-Ṣādiq places a condition even on relatives seeking the family’s intercession.",
+      "check": "A condition on beneficiaries does not identify everyone granted permission. Neither account establishes independent power to intercede."
+    },
+    {
+      "study": "context-20-30",
+      "revision": "1854e9da720a8602723bffc9926cfdf6a5b29735619f1db61442283992cb120a",
+      "ids": [
+        "bukhari-4416",
+        "thaqalayn-28-1-30-2"
+      ],
+      "fit": "Shared witness",
+      "result": "The deputy episode gives a concrete setting. The response ascribed to ʿAlī ibn al-Ḥusayn presses Aaron’s rank. Naming an exception for prophecy gives a wider reading a real textual argument.",
+      "check": "The embedded appeal is also to Saʿd. A shared witness cannot be added twice. The question is which features of Aaron’s relationship remain after the exception."
+    },
+    {
+      "study": "context-20-32",
+      "revision": "a1685eaf34b385cd75c7afbf1617e4a4d70f8b3de0e6cba94e8aeccdeaf7d3c5",
+      "ids": [
+        "muslim-2404d",
+        "thaqalayn-28-1-30-2"
+      ],
+      "fit": "Shared witness",
+      "result": "Saʿd’s recollection supports participation during a mission. The Twelver argument asks whether Aaron’s unique rank extends the comparison beyond a single task.",
+      "check": "Both appeals reach Saʿd. Sharing responsibility during the principal’s life would require an additional temporal link to establish succession after death."
+    },
+    {
+      "study": "context-21-73",
+      "revision": "ecf47f1ec04080ea78f1b8dfe57eafe5910d81f1d1b29476ac198fac6d2eea31",
+      "ids": [
+        "muslim-1825",
+        "thaqalayn-1-4-25-2"
+      ],
+      "fit": "Scope",
+      "result": "The report on leaders guided by God’s command gives moral and interpretive content to guidance. The warning to Abū Dharr shows that holding office entails a particular trust.",
+      "check": "The second passage addresses an applicant for office. It cannot decide the political powers of the named guides. Look for an explicit grant or exercise of jurisdiction."
+    },
+    {
+      "study": "context-24-55",
+      "revision": "ebad3978055aeaa5e2c1165ffc6a9f500021f56c20b9822fa0007a65ca94d087",
+      "ids": [
+        "bukhari-3595",
+        "thaqalayn-1-4-12-3"
+      ],
+      "fit": "Verse application",
+      "result": "Al-Kāfī explicitly identifies the Imams. The prediction recalled by ʿAdī illustrates security in travel without citing this verse. Both a future application and examples of earlier security can be considered.",
+      "check": "The identification has a weak displayed grade. The travel account cannot date the entire promise. A fixed timetable would require a stated interval or exclusive event."
+    },
+    {
+      "study": "context-26-215",
+      "revision": "c9fc51eed7b8fc2b649d22e4b2da6989bba1ebe72e0f83deb791b060e6ca0346",
+      "ids": [
+        "bukhari-4770",
+        "thaqalayn-11-2-23-1",
+        "thaqalayn-29-1-73-10"
+      ],
+      "fit": "Related verses",
+      "result": "The Ṣafā narrative concerns 26:214. The al-Riḍā discussion treats the family address as distinction. Al-Ṣādiq’s warning to relatives shows that privileged proximity still carries obligations.",
+      "check": "The distinction of those addressed does not confer authority on every relative. Claims about additional wording inside the debate are uncollated. The instruction to believing followers in 26:215 remains separate."
+    },
+    {
+      "study": "context-28-4",
+      "revision": "7c170973ba30078fe7943419aaac09dc5a617a007a30dee94575bd824345ce9e",
+      "ids": [
+        "bukhari-2004",
+        "thaqalayn-1-4-70-1"
+      ],
+      "fit": "Verse application",
+      "result": "The Moses narrative identifies the oppressed community. The report attributed to al-Bāqir applies the next verse to al-Ṣādiq. Its wording makes him one instance of the promise.",
+      "check": "The second reading can extend the pattern without displacing Israel. The first report concerns deliverance in a different setting and cannot decide the later application."
+    },
+    {
+      "study": "context-3-159",
+      "revision": "e8491da35384a877e1aeecd6918efe321b4666a8dbe91a3d03030eff022121c6",
+      "ids": [
+        "muslim-1779",
+        "thaqalayn-2-1-99-26"
+      ],
+      "fit": "Analogy",
+      "result": "Anas describes consultation that elicits a specific answer. The speech attributed to al-Ḥasan praises choosing a sincere adviser. Both draw attention to the quality of counsel.",
+      "check": "A discussion and a voting rule are distinct. The attributed speech has a broken route and neither text specifies how many responses bind the decision maker."
+    },
+    {
+      "study": "context-3-59",
+      "revision": "3c60eb2b919a7a01d35194af4d2e9e4214718afee5d6cbf5647e4efb810bdfef",
+      "ids": [
+        "muslim-2996",
+        "qummi-1-130",
+        "thaqalayn-13-2-3-1"
+      ],
+      "fit": "Verse application",
+      "result": "The Najrān account makes the missing father the point of the comparison. Muslim distinguishes created beings by origin. Neither makes Jesus and Adam interchangeable.",
+      "check": "The report in al-Amālī illustrates comparison by specific traits. It does not explain the verse. For 3:61 the corresponding question is which relationship ‘ourselves’ expresses and what follows from it."
+    },
+    {
+      "study": "context-3-64",
+      "revision": "9424b8358714ef4f267e91760de5ecb20f87359b16b68637847eae51ed060cd2",
+      "ids": [
+        "bukhari-7",
+        "qummi-1-130",
+        "thaqalayn-12-1-16-1"
+      ],
+      "fit": "Different settings",
+      "result": "The letter to Heraclius uses 3:64 as an invitation. The Najrān exchange still disputes the identity of Jesus. These are separate audiences within a shared theological argument.",
+      "check": "Al-Riḍā’s reported appeal to Jesus in 5:116 clarifies the boundary against deification. This later argument and the Najrān narrative cannot supply the setting of the letter to Heraclius."
+    },
+    {
+      "study": "context-32-24",
+      "revision": "faa1c31ce1fc2a5aafa485a3ba7eb83218e2178be5cc99bc4aea4157865b5820",
+      "ids": [
+        "muslim-1825",
+        "thaqalayn-2-1-47-3"
+      ],
+      "fit": "Verse application",
+      "result": "The account through Ḥafṣ explicitly links patient endurance with leadership in the family. Abū Dharr’s case illustrates why the qualifications of an officeholder matter.",
+      "check": "The connection strengthens the family application while leaving the appointment to God. To make endurance sufficient would require a statement granting office to everyone who displays it."
+    },
+    {
+      "study": "context-33-32",
+      "revision": "bda5a08610f733b8cab10cc9ea086404d3b1e3f02dae425dbf2b9ff8d17e0756",
+      "ids": [
+        "muslim-2424",
+        "thaqalayn-1-4-64-1"
+      ],
+      "fit": "Related verses",
+      "result": "ʿĀʾisha’s account identifies the people gathered under the cloak. The report through Abū Baṣīr adds Umm Salama’s question. These are positive identifications relevant to the next verse.",
+      "check": "The wives remain the addressees in 33:32. An act of inclusion alone does not settle exclusion. The reply to Umm Salama bears on this particular gathering."
+    },
+    {
+      "study": "context-33-34",
+      "revision": "ca8e8229d648d6b34d9e11fd8585c0964a871b38ad4932e6666c5d9b60ee47e2",
+      "ids": [
+        "tirmidhi-3787",
+        "thaqalayn-1-4-64-1"
+      ],
+      "fit": "Related verses",
+      "result": "Both place a specific gathering in Umm Salama’s home. The location strengthens the domestic setting while her question distinguishes being present from being gathered.",
+      "check": "The two accounts concern one scene and differ in the wording of the reply. The return to addressing the wives cannot by itself decide the intervening clause."
+    },
+    {
+      "study": "context-33-6",
+      "revision": "0728c404cb3cbbaabb4e8e2cd3479ad11e89e75c585e23d40bccf94256df96d3",
+      "ids": [
+        "muslim-2408a",
+        "muslim-2408d",
+        "thaqalayn-1-4-64-1"
+      ],
+      "fit": "Different definitions",
+      "result": "Muslim 2408a and 2408d give different answers about wives. Both discuss the alms restriction. The Twelver account distinguishes the group singled out under the cloak.",
+      "check": "The Muslim versions share Yazīd ibn Ḥayyān and Zayd ibn Arqam. A legal category, a prayer over a group and the maternal status in 33:6 cannot be substituted for one another."
+    },
+    {
+      "study": "context-4-135",
+      "revision": "377dbf76667d99753bcb5fce1c2926729a3f2395a034594c1415c285d8b48823",
+      "ids": [
+        "bukhari-3475",
+        "thaqalayn-2-1-66-6"
+      ],
+      "fit": "Legal analogy",
+      "result": "The prophetic illustration denies privileged treatment to close family. The instruction attributed to al-Ṣādiq puts fairness against oneself among the hardest duties.",
+      "check": "One concerns enforcement and the other ethics. The verse itself bears the direct obligation of testimony. A hypothetical example implies no accusation against Fāṭima."
+    },
+    {
+      "study": "context-4-58",
+      "revision": "736146099a4528eb2e340c94704e64331edc3509499c8fa4569183d5fbf1e02a",
+      "ids": [
+        "muslim-1825",
+        "thaqalayn-1-4-59-1"
+      ],
+      "fit": "Verse application",
+      "result": "The office sought by Abū Dharr is a trust. The report attributed to al-Bāqir goes further and specifies succession between Imams. This is a direct Twelver interpretation of the verse.",
+      "check": "The route’s displayed grade limits reliance on this specification. The general duty of justice does not independently identify a successor. A corroborating transmission would strengthen that step."
+    },
+    {
+      "study": "context-4-7",
+      "revision": "55eb1f4ea6a589aaa9be6eaaac10f9eb4b445a37f30c5c8f50c7782f2c3e3733",
+      "ids": [
+        "bukhari-4240",
+        "thaqalayn-1-4-130-5"
+      ],
+      "fit": "Competing claims",
+      "result": "Bukhārī records a claim to inheritance. Al-Kāfī presents a claim to a completed grant. A valid gift would mean the property never entered the estate.",
+      "check": "These accounts need not describe the same legal argument. Proof of possession and delivery during the donor’s life would help decide which rule governs Fadak."
+    },
+    {
+      "study": "context-4-83",
+      "revision": "b2dd4b590ac702d0abd601869ab98ec5aae01b6a7ff111df1164ee25a9a3ad6c",
+      "ids": [
+        "muslim-1479a",
+        "thaqalayn-13-41-4-1"
+      ],
+      "fit": "Verse application",
+      "result": "ʿUmar describes checking a rumour. The address attributed to al-Ḥasan joins 4:83 to 4:59 to ground household authority. The wider claim depends on the link between the verses.",
+      "check": "The speech’s stated direct hearing needs chronological verification. An example of successful inquiry cannot decide exclusive interpretive authority. A general command to obey requires its own basis."
+    },
+    {
+      "study": "context-42-11",
+      "revision": "ce9844ee8a0a60fa5327048a64a06ad4c6f99f16716996f19f50dd090501054c",
+      "ids": [
+        "bukhari-1145",
+        "thaqalayn-1-3-19-1"
+      ],
+      "fit": "Interpretive dispute",
+      "result": "One report uses descent language. The other expressly rejects divine descent because proximity and distance do not limit God. The Twelver objection targets spatial movement.",
+      "check": "The latter route is graded weak. Affirming the first wording need not specify a bodily mechanism. Both the language and any proposed account of how it occurs require separate scrutiny."
+    },
+    {
+      "study": "context-5-13",
+      "revision": "41c20de0213d6ddc1635e506e16eb9baa13c20ef2d773f8291f5178bbeade1cb",
+      "ids": [
+        "muslim-1821a",
+        "thaqalayn-11-2-6-10"
+      ],
+      "fit": "Numerical parallel",
+      "result": "Muslim gives a number and a Qurashī qualification. The Ibn Masʿūd report in a Twelver work explicitly compares the count with Israel’s representatives. This strengthens the numerical analogy.",
+      "check": "The two reports name different Companions. Preservation in a Twelver collection does not turn Ibn Masʿūd into a separate Imam witness. The comparison of numbers cannot guarantee collective fidelity."
+    },
+    {
+      "study": "context-5-3",
+      "revision": "59fa2a038fc92f5850a498d95739b29511b941251228aa7f40f6a8ea653d9d1c",
+      "ids": [
+        "bukhari-45",
+        "thaqalayn-1-4-64-4"
+      ],
+      "fit": "Competing occasions",
+      "result": "ʿUmar locates revelation at ʿArafāt. The report through Ibn Udhayna ties completion to the final obligation of allegiance after narrating Ghadīr. The Arabic explicitly removes Abū al-Jārūd from the concluding attribution.",
+      "check": "The other five students reach the reader through one collector of their statements. Dating an announcement and interpreting its significance are distinct. A claim of repeated revelation would need its own evidence."
+    },
+    {
+      "study": "context-5-56",
+      "revision": "2d64ad33e93f8692ce3100dcd467a845e07a8c5c2a04ed36b592098d6e833c08",
+      "ids": [
+        "tirmidhi-3713",
+        "thaqalayn-1-4-64-4"
+      ],
+      "fit": "Related verses",
+      "result": "The short mawlā formula names ʿAlī. Al-Kāfī connects him explicitly with the preceding verse. That identification can coexist with a plural body of supporters in 5:56.",
+      "check": "The short version gives no verse reference and its transmitter is uncertain which Companion reported it. The precise authority being asserted still depends on context and transmission."
+    },
+    {
+      "study": "context-5-8",
+      "revision": "344db635c23bca5ac7edbb430ee9fca5847af379ddaa665ee975003e7ac25845",
+      "ids": [
+        "bukhari-2444",
+        "thaqalayn-2-1-66-6"
+      ],
+      "fit": "Ethical analogy",
+      "result": "Restraining an ally who wrongs another and granting an opponent their due both test whether loyalty overrides justice. The second example applies the rule of fairness against oneself.",
+      "check": "Neither report narrates a particular dispute over 5:8. Responsibility in a historical conflict still needs a specific act and defensible attribution."
+    },
+    {
+      "study": "context-5-99",
+      "revision": "9ecc53eb68d60fbe4abfdeed46b41ba9e9854a8e3cd6be6f5f926a5194fbf2a7",
+      "ids": [
+        "bukhari-631",
+        "thaqalayn-1-4-64-4"
+      ],
+      "fit": "Related verses",
+      "result": "Practical teaching illustrates one way to convey a general duty. Al-Kāfī gives a particular application of 5:67 at Ghadīr. A general duty to deliver the message can include a specific instruction.",
+      "check": "The prayer example cannot identify the disputed instruction. That identification relies on the second report and requires separate evaluation of its route and occasion."
+    },
+    {
+      "study": "context-53-4",
+      "revision": "2e337245ec3746d705522905d3ca5b84d8ca5be7632e1e0f99b735270d1a5c78",
+      "ids": [
+        "muslim-2363",
+        "thaqalayn-1-4-52-1"
+      ],
+      "fit": "Scope",
+      "result": "The agricultural report preserves a distinction concerning practical judgment. The Twelver report grounds binding authority in divine delegation. Both matter when defining the scope of speech.",
+      "check": "The pronoun in 53:4 must be resolved in its own discourse. A practical observation and a binding religious command need not share the same status."
+    },
+    {
+      "study": "context-69-44",
+      "revision": "c13b0a37a8540fd4921b1503a4626a89ecbe4db592dccec5ccd7956c1edf10ea",
+      "ids": [
+        "bukhari-107",
+        "thaqalayn-22-2-4-10"
+      ],
+      "fit": "Different speakers",
+      "result": "Both passages warn about words falsely attributed to the Prophet. The Quranic condition concerns the Messenger attributing words to God. The direction of attribution changes.",
+      "check": "These warnings justify testing transmitters. They offer no evidence that the Prophet fulfilled the condition in 69:44. A specific allegation would need independent proof."
+    },
+    {
+      "study": "context-7-142",
+      "revision": "756686edf419d83590bb56f16006916faf86bfbafb90efe5c0dfd79063a46991",
+      "ids": [
+        "bukhari-4416",
+        "thaqalayn-28-1-30-2"
+      ],
+      "fit": "Shared witness",
+      "result": "Bukhārī uses a verb of deputation at Tabūk. The argument attributed to ʿAlī ibn al-Ḥusayn stresses the rank of the deputy. Temporary delegation can convey substantial authority.",
+      "check": "The embedded citation returns to Saʿd. A new application of his testimony does not supply a second witness. Duration beyond the return of the principal needs separate evidence."
+    }
+  ]
+}

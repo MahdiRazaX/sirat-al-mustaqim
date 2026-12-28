@@ -25,11 +25,12 @@ function GuideCard({entry:e}:{entry:Guide}){
     {pointer&&e.url.startsWith("https://thaqalayn.com/")&&<Link prefetch={false} href={"/turath/library/?q="+pointer}>View in report index</Link>}
    </div>
    <div><p>{e.description}</p><Link prefetch={false} href={guidePath(e)}>Read alongside the Quran →</Link>
+    <details className="tc-related"><summary>Related studies &amp; citation</summary>
     <nav aria-label={"Compare "+e.title} className="tc-links">
      {e.verses.map(ref=><Link key={ref} prefetch={false} href={"/explore/?ref="+ref}>Quran {ref}</Link>)}
      {e.related.map(id=>{const study=studyById.get(id);return study&&<Link key={id} prefetch={false} href={study.href}>{study.name}</Link>})}
     </nav>
-    <Link prefetch={false} className="tc-cite" href={"/contribute/?study="+e.related[0]+"&source="+e.id}>Use this citation in a contribution →</Link>
+    <Link prefetch={false} className="tc-cite" href={"/contribute/?study="+e.related[0]+"&source="+e.id}>Use this citation in a contribution →</Link></details>
    </div>
  </article>;
 }
@@ -66,16 +67,16 @@ export function Collection({section,query}:{section:Section;query?:string|string
    {reports.length>0&&<a href="#reports">Hadith ({reports.length})</a>}
   </nav>
   {!local.length&&!rows.length&&<p>No titles or guides matched. Try a shorter phrase or <Link href={"/search/?q="+encodeURIComponent(q)}>search the whole collection</Link>.</p>}
-  {groups.map(group=><section id={"list-"+group} key={group}>
-   <h2>{names[group]}</h2>
-   <ul className="tc-index">{rows.filter(t=>t.section===group).map(t=>{const guide=textGuide(t);return <li key={t.id} id={"text-"+t.id}>
+  {groups.map(group=><details className="tc-group" key={group+":"+q} open={!!q||rows.length<12}>
+   <summary>{names[group]} · {rows.filter(t=>t.section===group).length}</summary>
+   <ul className="tc-index" aria-label={names[group]} id={"list-"+group}>{rows.filter(t=>t.section===group).map(t=>{const guide=textGuide(t);return <li key={t.id} id={"text-"+t.id}>
      <span>{t.title}</span><span lang="ar" dir="rtl">{t.arabic}</span>
      <div><a href={devotionalURL(t.id)} aria-label={"English · "+t.title}>English ↗</a>
       <a href={devotionalURL(t.id,true)} aria-label={"Arabic · "+t.title}>Arabic ↗</a>
        {guide&&<Link prefetch={false} href={guidePath(guide)}>Study →</Link>}</div>
     </li>})}</ul>
    {group==="Dua"&&<a className="fw-more" href="#top">Back to search ↑</a>}
-  </section>)}
+  </details>)}
   {!!rows.length&&<p className="fw-muted">Arabic and English titles from <a href="https://thaqalayn.com/duas">Stichting Thaqalayn</a>, grouped here by type under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The texts open on Thaqalayn.</p>}
   {!!local.length&&<p className="tc-note">The Quran links suggest themes to compare. An attribution identifies how the edition presents a work. Assess its transmission separately.</p>}
   {categories.map(cat=><section id={"guide-"+cat} key={cat}>

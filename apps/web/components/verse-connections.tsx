@@ -7,7 +7,7 @@ import {type Guide,guidePath} from "../lib/turath-paths";
 import {householdFor} from "../lib/household";
 import {connectedVerse,grammarURL,wordNotes} from "../lib/verse-connections";
 import {tokenize} from "../lib/text-study";
-import {Commentaries} from "./explore-entry";
+import {Commentaries,WordLinks} from "./explore-entry";
 import {ContextLinks,ManuscriptLinks,WordNotes} from "./study-guide";
 
 type Verse={surah:number;ayah:number;text:string;textSha256:string};
@@ -51,6 +51,8 @@ function Studies({connections:c}:{connections:Connections}){
    <p>{c.direct.find(x=>x.id===d.id)?.title}</p>
    <div className="vr-links"><Link prefetch={false} href={"/mizan/"+d.id+"/#"+d.id+"-matrix"}>Mizan scale</Link>
     <Link prefetch={false} href={"/turath/#"+d.id+"-sources"}>Turath evidence</Link>
+    <Link prefetch={false} href={"/turath/dossiers/"+d.id+"/"}>Evidence dossier</Link>
+    <Link prefetch={false} href={"/research/?view=compare&study="+d.id}>Compare readings</Link>
     <Link prefetch={false} href={"/contribute/?study="+d.id}>Add a source or story</Link></div>
   </article>)}
   {c.readings.map(r=><article key={r.id} className="vr-study">
@@ -116,7 +118,7 @@ export function VerseConnections({verse,studies,witnesses,contexts}:{verse:Verse
      </aside>
     </div>
    </>}
-   {shown==="words"&&<><WordStudy verse={verse}/>{c.direct.map(d=><WordNotes key={d.id} study={d} verse={verse}/>)}</>}
+   {shown==="words"&&<><WordStudy verse={verse}/><div className="vr-links"><WordLinks verse={ref}/></div>{c.direct.map(d=><WordNotes key={d.id} study={d} verse={verse}/>)}</>}
    {shown==="tafsir"&&<section><h2>Commentaries on {ref}</h2><Commentaries verse={ref}/>
     <Guides guides={c.books.filter(b=>b.category==="Tafsir")} verse={ref}/></section>}
    {shown==="hadith"&&<section><h2>Reports in the related studies</h2>

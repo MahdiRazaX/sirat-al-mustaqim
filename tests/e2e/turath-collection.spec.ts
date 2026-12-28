@@ -4,13 +4,15 @@ import {AxeBuilder} from "@axe-core/playwright";
 test.use({viewport:{width:375,height:820}});
 test("read Kumayl in Arabic or follow a study, even with alternative spellings",async({page})=>{
  await page.goto("/turath/");
- await page.locator('[aria-label="Turath collections"] a[href="/turath/duas/"]').click();
+ await page.getByText("More reading collections",{exact:true}).click();
+ await page.locator('[aria-label="Reading collections"] a[href="/turath/duas/"]').click();
  const input=page.getByLabel("Search duas by title");
  await input.fill("Kumail");
  await input.press("Enter");
  await expect(page.locator(".tc-index li")).toHaveCount(1);
  await expect(page.locator("#text-dua-kumayl")).toContainText("كُميل");
  await expect(page.locator("#text-dua-kumayl a").nth(1)).toHaveAttribute("href","https://thaqalayn.com/ar/duas/dua-kumayl");
+ await page.locator("#dua-kumayl .tc-related summary").click();
  await expect(page.locator("#dua-kumayl")).toContainText("Quran 39:53");
  await expect(page.locator("#dua-kumayl a[href='/mizan/context-2-186/']")).toHaveCount(1);
  await expect(page.locator(".tc-card")).toHaveCount(1);

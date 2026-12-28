@@ -1,15 +1,17 @@
 import Link from "next/link";
+import { Resume } from "../components/my-path";
 import { Bookmarks } from "../components/bookmarks";
 import { Opening } from "../components/opening";
-import { TopicList } from "../components/topic-list";
+import {topics} from "../lib/topics";
+import {areas} from "../lib/reassessment";
 import manifest from "../lib/library-works.json";
 import { publicChapter, released } from "../lib/public-reader";
 
 export const metadata={alternates:{canonical:"/"}};
 const doors = [
-  ["/quran/", "Quran", "القرآن", "Read in Arabic and English", "114 surahs · 6,236 verses"],
-  ["/mizan/", "Mizan", "الميزان", "Weigh the arguments", "100 studies · 7 subjects"],
-  ["/turath/", "Turath", "التراث", "Trace a claim to its source", manifest.count.toLocaleString("en-US")+" report links"],
+  ["/quran/", "Read the Quran", "القرآن", "Read in Arabic and English", "114 surahs · 6,236 verses"],
+  ["/mizan/", "Compare interpretations", "الميزان", "Compare Sunni and Twelver Shia readings", topics.length+" studies · "+areas.length+" subjects"],
+  ["/turath/", "Browse sources", "التراث", "Find hadith, books and history", manifest.count.toLocaleString("en-US")+" report links"],
 ];
 
 export default function Home() {
@@ -20,8 +22,24 @@ export default function Home() {
     verses:chapter.verses,english:chapter.english
   };
   return <>
-    <div className="sirat-cover">
-      <Opening initial={initial}/>
+    <div className="sirat-cover encyclopedia-cover">
+      <section className="page-container encyclopedia-search" aria-labelledby="encyclopedia-title">
+        <h1 id="encyclopedia-title">Ṣirāṭ al-Mustaqīm</h1>
+        <p>Read the Quran, compare interpretations, and trace the sources.</p>
+        <form action="/explore/" role="search" aria-label="Search the Quran research index">
+          <label htmlFor="encyclopedia-query">Search by verse, Quranic word, or research topic</label>
+          <div>
+            <input type="hidden" name="from" value="home"/>
+            <input id="encyclopedia-query" name="q" type="search" dir="auto" required maxLength={120} placeholder="3:61, نور, the unseen…"/>
+            <button type="submit">Search</button>
+          </div>
+        </form>
+        <nav aria-label="Popular research starting points">
+          <Link href="/quran/3/61/">Mubahalah · 3:61</Link>
+          <Link href="/quran/24/35/">Verse of Light · 24:35</Link>
+          <Link href="/turath/hadith/">Hadith search</Link>
+        </nav>
+      </section>
       <nav className="sirat-pillars" aria-label="Start here">
         <div>
           {doors.map(([url,title,arabic,description,detail])=>
@@ -36,33 +54,38 @@ export default function Home() {
       </nav>
     </div>
     <div className="page-container entrance">
-      <Bookmarks/>
-      <nav className="sirat-highlights" aria-label="Featured readings">
-        <Link href="/explore/"><span className="eyebrow">Research index</span>Explore the Quran by verse <span aria-hidden="true">→</span></Link>
-        <Link href="/turath/stories/mubahilah/"><span className="eyebrow">Living history</span>Who came to Mubāhalah? <span aria-hidden="true">→</span></Link>
+      <Resume/>
+      <nav className="rp-home" aria-label="Research and saved readings">
+        <Link href="/research/">Guided readings →</Link>
+        <Link href="/research/?view=explore">Explore history →</Link>
+        <Link href="/research/?view=compare">Compare evidence →</Link>
+        <Link href="/scholarship/">Review a study →</Link>
       </nav>
-      <nav className="study-links" aria-label="Reading shortcuts">
-        <Link href="/quran/1/">Al-Fātiḥah</Link>
-        <Link href="/quran/?ref=2:255">Ayat al-Kursi</Link>
-        <Link href="/mizan/ghadir-khumm/">Ghadir Khumm</Link>
-        <Link href="/turath/hadith/">Search hadith</Link>
-        <Link href="/turath/library/">Twelver report index</Link>
-        <Link href="/turath/history/">Five historical comparisons</Link>
-        <Link href="/timeline/">Timeline and biographies</Link>
+      <nav className="sirat-highlights dl-home" aria-label="Featured readings">
+        <Link href="/dalalah/mubahilah/"><span className="eyebrow">Dalālah · 3:61</span>Who is included in “ourselves”? <span aria-hidden="true">→</span></Link>
+        <Link href="/mizan/prophetic-choice/"><span className="eyebrow">Mizan · Succession</span>Who was to lead after the Prophet? <span aria-hidden="true">→</span></Link>
       </nav>
-      <Link className="succession-feature" href="/mizan/prophetic-choice/">
-        <span><small>Succession · A cumulative assessment</small><strong>Who was to lead after the Prophet?</strong></span>
-        <span>Test the evidence →</span>
-      </Link>
-      <section aria-labelledby="studies-title" className="front-topics">
-        <p className="section-kicker">Mizan</p><h2 id="studies-title">Debates by topic</h2>
-        <p>Compare the evidence for each reading and see which questions remain open.</p>
-        <Link className="review-index-link" href="/mizan/verdicts/">Read the 16 cumulative verdicts →</Link>
-        <details className="all-home-studies">
-          <summary>Browse all 100 studies</summary>
-          <TopicList/>
-        </details>
+      <section className="home-directory" aria-labelledby="browse-collections"><h2 id="browse-collections">Browse the encyclopedia</h2>
+      <nav className="dl-start" aria-label="Reading shortcuts">
+        <div><h2>Read the Quran</h2>
+          <Link href="/quran/1/">Al-Fātiḥah</Link><Link href="/quran/?ref=2:255">Ayat al-Kursi</Link>
+          <Link href="/explore/">Verse and phrase index</Link>
+        </div>
+        <div><h2>Study an argument</h2>
+          <Link href="/mizan/">All {topics.length} Mizan studies</Link>
+          <Link href="/mizan/review/">Cumulative evidence review</Link>
+          <Link href="/dalalah/">Dalālah · Word studies</Link>
+          <Link href="/mizan/ghadir-khumm/">Ghadir Khumm</Link>
+        </div>
+        <div><h2>Follow the sources</h2>
+          <Link href="/turath/hadith/">Search hadith</Link>
+          <Link href="/turath/stories/">Read the stories</Link>
+          <Link href="/timeline/">Timeline and biographies</Link>
+        </div>
+      </nav>
       </section>
+      <details className="home-directory encyclopedia-opening"><summary>Read the opening chapter · Al-Fātiḥah</summary><Opening initial={initial}/></details>
+      <Bookmarks/>
       <aside className="perspective-note">
         <p>Our starting point is Twelver Shia. Each debate compares Sunni and Twelver Shia sources. AI wrote and checked the arguments. Independent scholarly review is pending.</p>
         <Link href="/methodology/">How we decide</Link>

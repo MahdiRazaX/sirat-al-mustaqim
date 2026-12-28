@@ -1,0 +1,71 @@
+import notes from "./word-notes.json";
+import {keyOf, type VerseRow, type TextIndex} from "./text-study";
+
+export type WordNote = {
+  verse:string; form:string; root:string; gloss:string; grammar:string;
+  parallel:string; reading:string; deep?:string;
+};
+export const notesById=new Map<string,WordNote>(Object.entries(notes));
+export const mainWords=[
+  ["mubahilah","Anfusanā","Ourselves","Mubāhalah"],
+  ["purification","Ahl al-bayt","The household","Purification"],
+  ["rijs","Rijs","Impurity","Purification"],
+  ["wilayah","Walī","Guardian or ally","Wilāyah"],
+  ["mawla","Mawlā","Patron or protector","Ghadīr"],
+  ["obedience-scope","Ulī al-amr","Holders of authority","Obedience"],
+  ["context-2-30","Khalīfah","Successor or deputy","Leadership"],
+  ["jaail","Jāʿil","One who appoints","Divine choice"],
+  ["imamate","Imām","Leader","Abraham"],
+  ["saqifah","Shūrā","Consultation","Saqīfah"],
+] as const;
+export const termPath=(id:string)=>"/dalalah/"+id+"/";
+export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(id)?.verse===verse);
+const also:Record<string,string[]>={rijs:["purification"],jaail:["context-2-30","imamate"]};
+export const relatedTo=(key:string)=>[
+  ...(also[key]??[]),...Array.from(notesById).filter(([id,note])=>id===key||note.deep===key).map(([id])=>id)
+];
+export const versePath=(ref:string)=>"/explore/?ref="+ref;
+export const grammarPath=(ref:string)=>{
+  const [c,v]=ref.split(":");
+  return "https://corpus.quran.com/wordbyword.jsp?chapter="+c+"&verse="+v;
+};
+const letters="أبتثجحخدذرزسشصضطظعغفقكلمنهوي";
+const keys="AbtvjHxd*rzs$SDTZEgfqklmnhwy";
+export function rootPath(root:string) {
+  const code=Array.from(root).map(ch=>keys[letters.indexOf(ch)]).join("");
+  return "https://corpus.quran.com/qurandictionary.jsp?q="+encodeURIComponent(code);
+}
+
+// Editorial labels use ordinary spelling. Only use an approved passage's own token keys
+// for comparison. Explicit witness spellings avoid a fuzzy search over unrelated words.
+const aliases:Record<string,string[]>={
+  "يَرِثُنِي":["يرثنى"], "أَخِي":["أخى"], "اخْلُفْنِي":["اخلفنى"], "اللَّيْلِ":["اليل"],
+  "إِمَامًا":["إمما"], "الصَّلَاةَ":["الصلوة"], "نِسَاءَ النَّبِيِّ":["ينساء النبي","ينساء النبى","نساء النبى"],
+  "وَأُولِي الْأَمْرِ":["وأولى الأمر"],
+  "أُمَّهَاتُهُمْ":["أمهتهم"], "الْبَلَاغُ":["البلغ"], "تَعْلَمُهُمْ":["تعلمهم"],
+  "لِآبَائِهِمْ":["لءابائهم","لآبائهم"], "بِالْمَوَدَّةِ":["بالمودة"],
+  "لِلسَّاعَةِ":["للسعة"], "شَنَآنُ":["شنان","شنـٔان"],
+  "لَيَسْتَخْلِفَنَّهُمْ":["ليستخلفنهم"], "أَطِيعُوا":["أطيعوا"],
+};
+export const wordForms=(note:WordNote)=>[note.form,...(aliases[note.form]??[])];
+export function focusOf(row:VerseRow,note:WordNote) {
+  if(row.ref!==note.verse)return null;
+  for(const label of wordForms(note)){
+    const keys=label.split(" ").map(keyOf);
+    const pos=row.keys.findIndex((_,i)=>keys.every((k,j)=>k===row.keys[i+j]));
+    if(pos>=0)return {pos,keys,form:row.tokens.slice(pos,pos+keys.length).map(t=>t.form).join(" ")};
+  }
+  return null;
+}
+export function concordance(index:TextIndex,note:WordNote){
+  const row=index.byRef.get(note.verse);
+  const focus=row&&focusOf(row,note);
+  if(!focus)return null;
+  const {keys}=focus;
+  const matches=Array.from(index.byWord.get(keys[0])??[]).flatMap(i=>{
+    const r=index.rows[i];
+    const positions=r.keys.flatMap((_,j)=>keys.every((k,m)=>r.keys[j+m]===k)?[j+1]:[]);
+    return positions.length?[{ref:r.ref,positions}]:[];
+  });
+  return {...focus,matches,total:matches.reduce((n,m)=>n+m.positions.length,0)};
+}

@@ -22,9 +22,13 @@ Provide the work and edition, exact locator, original language, translation prov
 
 Submit bibliographic metadata and source links when redistribution rights are unclear. Do not upload copyrighted source text, scans, translations, corpus dumps, personal information, or private submissions without the specific rights and authorization needed for that material. Accessibility of a website or API is not permission to ingest or republish its contents.
 
-Disclose conflicts and AI assistance in research prose. Check every citation against its actual source; prior assistant text is not evidence. Public knowledge requires independent human review of the exact revision and evidence snapshot, followed by a human release decision. Contributors cannot approve their own work. A numerical Mizan method, source import, or canonical-text change cannot bypass its review gates through a code pull request.
+### Suggest a source, story or correction
 
-See [docs/COMMUNITY-CONTRIBUTIONS.md](docs/COMMUNITY-CONTRIBUTIONS.md) and [docs/EDITORIAL-GOVERNANCE.md](docs/EDITORIAL-GOVERNANCE.md) for the intended editorial process. These specifications describe the target controls; they do not imply that production authentication or database enforcement is already complete.
+Open [Contribute](https://sirat-al-mustaqim.vercel.app/contribute/) or start from the relevant study. Identify one claim, name the edition and give a stable URL with a page, chapter or report number. For a historical account, distinguish the sequence in the source from the chronology you infer. Explain the strongest alternative reading and disclose conflicts or AI assistance. Check every citation against the actual edition.
+
+Draft locally until you are ready to submit. Review the consent notice before sending your evidence for AI screening. Use the passkey of the submitting account to follow the submission. Never send confidential evidence through a GitHub issue.
+
+AI screening can flag missing or conflicting information. The independent owner decides which community contributions and research proposals to publish. A contributor cannot approve their own submission. A code pull request cannot bypass review of numerical Mizan methods, imports or canonical text. [Owner review](docs/adr/0024-owner-review-and-library.md) and the [research desk](docs/adr/0038-private-research-desk.md) explain the process. The [AI edition policy](docs/adr/0014-ai-editions.md) separately governs corrections to eligible published studies.
 
 ## Credentials and private material
 

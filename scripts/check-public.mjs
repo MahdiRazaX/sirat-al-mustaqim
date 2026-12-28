@@ -12,6 +12,17 @@ async function get(path){
   return path.startsWith("/api/")?response.json():response.text();
 }
 for(const path of ["/","/mizan/","/turath/","/quran/","/search/","/turath/readings/"])assert.match(await get(path),/Ṣirāṭ/);
+const sitemap=await get("/sitemap.xml");
+const paths=Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g),match=>{
+ const url=new URL(match[1]);
+ assert.equal(url.origin,origin);
+ return url.pathname;
+});
+assert.equal(new Set(paths).size,paths.length);
+assert.equal(paths.filter(p=>/^\/quran\/\d+\/\d+\/$/.test(p)).length,6236);
+assert.ok(paths.filter(p=>p.startsWith("/turath/reading/")).length>=352);
+assert.equal(paths.filter(p=>/^\/timeline\/household\/[^/]+\/$/.test(p)).length,14);
+assert.ok(!paths.some(p=>/^\/(api|review|contribute)\//.test(p)));
 for(const [path,phrase] of [["books","al-Riḍā"],["duas","Kumayl"],["ziyarat","ʿĀshūrāʾ"]]){
  const markup=await get("/turath/"+path+"/");
  assert.ok(markup.includes(phrase)&&markup.includes("https://al-islam.org/"),path);
@@ -45,6 +56,13 @@ assert.ok(search.verses.some(v=>v.studies.includes("ayat-al-kursi")));
 for(const [path,marker] of [
   ["/contribute/?study=mubahilah","Prepare a contribution"],
   ["/review/","Review contributions"],
+  ["/quran/3/61/","/turath/dossiers/mubahilah/"],
+  ["/quran/114/6/","114:6"],
+  ["/timeline/household/","Fourteen lives"],
+  ["/timeline/household/hadi/","254 AH"],
+  ["/turath/reading/hayat-mubahilah-days/","The delegation from Najran"],
+  ["/turath/dossiers/","Evidence dossiers"],
+  ["/research/?view=compare&study=mubahilah","3:61"],
   ["/explore/?ref=24:35","Words in this verse"],
   ["/explore/?view=pairs","8,842"],
   ["/explore/light/","24:35"],
@@ -72,5 +90,8 @@ assert.equal(access.status,200);
 assert.match(access.headers.get("cache-control")||"",/no-store/);
 assert.deepEqual(await access.json(),{enabled:true,signedIn:false,role:null,receipts:[]});
 for(const action of ["queue","submit","decide"])assert.equal((await anonymous(action)).status,401);
+const cron=await fetch(origin+"/api/community/research-cron/",{redirect:"error",signal:AbortSignal.timeout(25000)});
+assert.equal(cron.status,401);
+console.log("Verified sitemap · "+paths.length+" distinct URLs · protected research scheduler");
 console.log("Community verification passed · access controls · public projection");
 console.log("Public site verified · 100 editions · 6,236 verses · English search · word index · reports · history · Mizan");

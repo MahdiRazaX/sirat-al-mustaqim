@@ -27,16 +27,20 @@ export function Landscape({scene}: {scene: Scene}) {
 
 function paint(el: HTMLCanvasElement, scene: Scene) {
     const W = Math.min(1640, el.clientWidth), H = Math.min(780, el.clientHeight);
-    if (!W || !H || el.dataset.dim === scene + W + "-" + H)
+    const mobile = W <= 700 && !!el.closest(".sirat-cover .opening");
+    const maxScale = mobile ? Math.min(3, Math.sqrt(2400000 / Math.max(1, W * H))) : 2;
+    const k = Math.min(window.devicePixelRatio || 1, maxScale);
+    const size = [scene, W, H, k, mobile].join("-");
+    if (!W || !H || el.dataset.dim === size)
         return;
-    el.dataset.dim = scene + W + '-' + H;
+    el.dataset.dim = size;
     const context = el.getContext("2d");
     if (!context)
         return;
-    const c = context, k = Math.min(window.devicePixelRatio || 1, 2), desert = scene === "oasis", small = W < 540;
-    el.width = W * k;
-    el.height = H * k;
-    c.scale(k, k);
+    const c = context, desert = scene === "oasis", small = W < 540;
+    el.width = mobile ? Math.round(W * k) : W * k;
+    el.height = mobile ? Math.round(H * k) : H * k;
+    c.scale(mobile ? el.width / W : k, mobile ? el.height / H : k);
     // Seed the grain and foliage so that the composition stays still on rerender.
     let seed = desert ? 1984 : 197;
     const R = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);
@@ -259,16 +263,18 @@ function paint(el: HTMLCanvasElement, scene: Scene) {
             }
             last = pts;
         }
-        const wash = c.createRadialGradient(W * .5, H * .34, H * .25, W * .5, H * .3, W * .54 + H * .22);
-        wash.addColorStop(0, '#fbf7ebf2');
-        wash.addColorStop(.37, '#fbf7ebcc');
-        wash.addColorStop(.83, '#fbf7eb21');
-        wash.addColorStop(1, '#fbf7eb00');
-        c.fillStyle = wash;
-        c.fillRect(0, 0, W, H);
-        if (small) {
-            c.fillStyle = gradient(0, H, ['#fbf7ebd6', '#fbf7ebd7', '#fbf7eb00']);
+        if (!mobile) {
+            const wash = c.createRadialGradient(W * .5, H * .34, H * .25, W * .5, H * .3, W * .54 + H * .22);
+            wash.addColorStop(0, '#fbf7ebf2');
+            wash.addColorStop(.37, '#fbf7ebcc');
+            wash.addColorStop(.83, '#fbf7eb21');
+            wash.addColorStop(1, '#fbf7eb00');
+            c.fillStyle = wash;
             c.fillRect(0, 0, W, H);
+            if (small) {
+                c.fillStyle = gradient(0, H, ['#fbf7ebd6', '#fbf7ebd7', '#fbf7eb00']);
+                c.fillRect(0, 0, W, H);
+            }
         }
     }
     for (let j = 0; j < 6; j++) {

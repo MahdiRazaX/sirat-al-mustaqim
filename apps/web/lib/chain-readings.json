@@ -1,0 +1,803 @@
+{
+  "studies": [
+    {
+      "id": "wilayah",
+      "verse": "5:55",
+      "title": "What did ʿAlī give during prayer?",
+      "result": "The identity of the donor, the object given and the scope of authority are three separate claims.",
+      "context": "The passage moves from allegiance in 5:51 to the group allied with God in 5:56. Nūr al-Qurʾān reads the ring as a sign of guardianship. The linked al-Qummī passage identifies the worshipper as ʿAlī without naming the gift. Ibn Kathīr disputes a route for the ring and preserves a broader reading.",
+      "sources": [
+        "light-5-55",
+        "qummi-55",
+        "kathir-ar-5-55"
+      ],
+      "reports": [
+        "garment",
+        "ring",
+        "khumm",
+        "mawla"
+      ],
+      "people": [
+        "mualla",
+        "udh"
+      ],
+      "overlap": "The six transmitters of al-Kāfī 64/4 converge at Ibn Udhayna. Their account concerns authority at Khumm. It cannot be counted six times in support of a ring. The neighbouring report about a garment has its own chain.",
+      "support": "A specific act by ʿAlī fits a plural description if he exemplifies the group. The explicit interpretation of authority at Khumm strengthens the case for leadership even if the object remains uncertain.",
+      "challenge": "A general duty of allegiance can include ʿAlī without excluding others. The short mawlā formula never identifies the gift. A general reading need not deny his generosity.",
+      "test": "Find an early connected account that identifies the gift and explains whether the address restricts authority to the donor. Resolve the differing objects before treating them as one incident."
+    },
+    {
+      "id": "purification",
+      "verse": "33:33",
+      "title": "Who was under the cloak?",
+      "result": "The participants are better attested than the claim that the verse excludes everyone else.",
+      "context": "The wives are addressed before and after the purification clause. Ibn Kathīr includes them by context while transmitting the cloak account. Nūr al-Qurʾān narrows the clause to the five. The shift in address allows a change of group but does not enumerate its members.",
+      "sources": [
+        "kathir-33-33",
+        "light-33-33"
+      ],
+      "reports": [
+        "aisha",
+        "umar",
+        "obey"
+      ],
+      "people": [
+        "musab",
+        "isa"
+      ],
+      "overlap": "ʿĀʾisha and ʿUmar b. Abī Salama supply distinct attributed accounts. Only the latter of these two gives Umm Salama’s question. Al-Kāfī offers the interpretation of al-Ṣādiq through Abū Baṣīr. It cannot turn him into another eyewitness at the house.",
+      "support": "The Prophet gathers four named relatives around himself. His response to Umm Salama distinguishes those inside the cloak. Al-Ṣādiq’s explanation connects the act to identification of the Household and its authority.",
+      "challenge": "A prayer for a defined group can single them out without exhausting the verse’s address. The surrounding commands to the wives make this alternative substantial.",
+      "test": "Compare early independent accounts of Umm Salama’s question. Look for an explicit distinction between joining the physical gathering and belonging to the verse’s addressees."
+    },
+    {
+      "id": "imamate",
+      "verse": "2:124",
+      "title": "What does the covenant exclude?",
+      "result": "The text names God as the one who appoints Abraham. The further claim about every repented wrong needs separate evidence.",
+      "context": "After Abraham fulfils his trials, God makes him a leader. Abraham asks about his descendants. Ibn Kathīr connects leadership with exemplary obedience and excludes unjust descendants. Nūr al-Qurʾān argues for a distinct divinely appointed office and applies the exclusion to prior idolatry.",
+      "sources": [
+        "kathir-imamate",
+        "nur-imamate"
+      ],
+      "reports": [
+        "idol",
+        "unnamed",
+        "jabir",
+        "trust"
+      ],
+      "people": [
+        "sahl"
+      ],
+      "overlap": "Reports 2 and 4 have distinct displayed lines to different Imams and similar sequences of honours. Report 1 adds the idol-worship application. The parallel transcription on page 175 checks wording. It adds no transmitter.",
+      "support": "The progression beyond prophethood gives the appointment distinct force. Report 1 directly addresses a person’s earlier worship. That is the clearest of these reports for a retrospective restriction.",
+      "challenge": "The explicit application has a weak displayed grade. Neither repetition of the sequence nor the warning to Abū Dharr extends a restriction on idolatry to all wrongdoing after repentance.",
+      "test": "A connected, independently supported explanation addressing a person who repented before appointment could distinguish past wrongdoing from present unfitness. Check the specific class of wrong it names."
+    },
+    {
+      "id": "succession",
+      "verse": "26:214",
+      "title": "Did the family invitation name a successor?",
+      "result": "The history and the commentary preserve different wording along one route. The succession title is precisely the disputed part.",
+      "context": "The verse commands a warning to close relatives. Ibn Kathīr’s abridgement highlights Ṣafā. His Arabic commentary also considers the meal. Nūr al-Qurʾān and al-Ṭabrisī preserve an explicit succession reading. The wording in al-Ṭabrisī’s invitation is a literary parallel without a full chain on the cited page.",
+      "sources": [
+        "kathir-succession",
+        "dIbn",
+        "nur-succession",
+        "dIm"
+      ],
+      "reports": [
+        "meal",
+        "companion",
+        "safa",
+        "khumm",
+        "document",
+        "pledge"
+      ],
+      "people": [
+        "abu"
+      ],
+      "overlap": "Al-Ṭabarī’s two works share the Ibn Isḥāq route. A separate account through Rabīʿa supports ʿAlī’s response. Muslim 2387 and Bukhārī 4240–41 describe different episodes through the same three transmitters nearest the events, al-Zuhrī, ʿUrwa and ʿĀʾisha.",
+      "support": "Accepting the explicit title would connect early support to promised authority. The later Khumm account gives that argument wider scope. ʿAlī’s reported objection to exclusion is compatible with a prior claim.",
+      "challenge": "A role among relatives need not confer rule over the whole community. The alternative meal wording, the report favouring Abū Bakr and ʿAlī’s later pledge all require explanation. A later accommodation can coexist with a prior objection.",
+      "test": "Compare dated witnesses of each work separately and seek an early route outside Abū Maryam that preserves both the title and its scope. The PDF page image was unavailable for independent collation."
+    },
+    {
+      "id": "prophetic-choice",
+      "verse": "4:59",
+      "title": "What authority continues after the Prophet?",
+      "result": "One report supplies the time reference, another supplies the interpretation. Combining them produces an argument, not a longer quotation.",
+      "context": "The verse directs believers to obey and refer disputes to God and the Messenger. Ibn Kathīr limits obedience to what is right. Nūr al-Qurʾān identifies the authorities as the protected Imams. The verse itself does not list personal names.",
+      "sources": [
+        "ibn-prophetic-choice",
+        "nur-prophetic-choice"
+      ],
+      "reports": [
+        "after",
+        "mawla",
+        "amali",
+        "obey",
+        "precedent",
+        "document",
+        "pledge"
+      ],
+      "people": [
+        "jafar",
+        "hisham",
+        "isa"
+      ],
+      "overlap": "The two Tirmidhī reports reach different Companion accounts and use different terms. The two collections reporting ʿUmar’s choice converge at Hishām. ʿUrwa also transmits from ʿĀʾisha in the document and pledge accounts, where the immediate informant changes.",
+      "support": "The time reference in 3712 reaches beyond the expedition. Al-Ṣadūq preserves an explicit interpretation of the mawlā formula. Al-Kāfī directly argues for ʿAlī’s priority after the Prophet. Taken together, these are stronger than an appeal to kinship alone.",
+      "challenge": "The first report answers a complaint. Lasting loyalty can extend beyond that occasion without designating the next ruler. ʿUmar’s understanding of precedent and ʿĀʾisha’s account of an intended document support a competing expectation.",
+      "test": "Look for independently preserved instructions connecting continuing authority to the first transfer of government. Check whether early participants cite those instructions in the dispute, and what kind of authority they understood."
+    }
+  ],
+  "reports": {
+    "khumm": {
+      "tradition": "Twelver Shia",
+      "label": "The obligation at Khumm",
+      "source": "kafi-1-4-64-4",
+      "paths": [
+        [
+          "ʿAlī b. Ibrāhīm",
+          "his father",
+          "Ibn Abī ʿUmayr",
+          "ʿUmar b. Udhayna",
+          "six named reporters",
+          "Abū Jaʿfar al-Bāqir"
+        ]
+      ],
+      "claim": "The opening connects the duty concerning ʿAlī to 5:55 and the public announcement at Khumm. The ending connects the last obligation to 5:3.",
+      "grade": "Thaqalayn lists al-Majlisī, Mirʾāt 3/250, as ḥasan. Al-Bihbūdī’s selection omits it.",
+      "detail": "Zurāra, al-Fuḍayl b. Yasār, Bukayr b. Aʿyan, Muḥammad b. Muslim, Burayd b. Muʿāwiya and Abū al-Jārūd appear together. In the Arabic, Ibn Udhayna excepts Abū al-Jārūd before the final passage. The English display runs words together there. Page 289 also shows the exception. Six names at one stage give us one collected account with a narrower ending.",
+      "sources": [
+        "print289",
+        "kbook"
+      ]
+    },
+    "garment": {
+      "tradition": "Twelver Shia",
+      "label": "A gift during prayer",
+      "source": "k643",
+      "paths": [
+        [
+          "al-Ḥusayn b. Muḥammad",
+          "Muʿallā b. Muḥammad",
+          "Aḥmad b. Muḥammad",
+          "al-Ḥasan b. Muḥammad al-Hāshimī",
+          "his father",
+          "Aḥmad b. ʿĪsā",
+          "Abū ʿAbd Allāh al-Ṣādiq"
+        ]
+      ],
+      "claim": "The account identifies the donor as ʿAlī, describes a garment and extends authority to the Imams among his descendants.",
+      "grade": "Al-Majlisī, Mirʾāt 3/249, weak by the prevailing assessment, as listed by Thaqalayn. Al-Bihbūdī omits it.",
+      "detail": "The object and chain differ from the ring narrative. The report makes a more specific claim about succession than simply identifying the donor. Its grade cannot be transferred to the adjacent Khumm report.",
+      "sources": []
+    },
+    "ring": {
+      "tradition": "Sunni",
+      "label": "The ring attributed to Ibn ʿAbbās",
+      "source": "kathir-ar-5-55",
+      "paths": [
+        [
+          "Sufyān al-Thawrī",
+          "Abū Sinān",
+          "al-Ḍaḥḥāk",
+          "Ibn ʿAbbās"
+        ]
+      ],
+      "claim": "Ibn Kathīr cites part of Ibn Mardawayh’s chain about a petitioner receiving a ring while ʿAlī bowed.",
+      "grade": "Ibn Kathīr says al-Ḍaḥḥāk never met Ibn ʿAbbās. That specific link is disputed on grounds of continuity.",
+      "detail": "This is the segment reproduced in the commentary. Ibn Kathīr also cites al-Suddī’s account in which a gift by ʿAlī can fit a verse addressing believers generally. One broken link does not decide all other accounts.",
+      "sources": []
+    },
+    "mawla": {
+      "tradition": "Sunni",
+      "label": "The short mawlā formula",
+      "source": "tirmidhi-3713",
+      "paths": [
+        [
+          "Muḥammad b. Bashshār",
+          "Muḥammad b. Jaʿfar",
+          "Shuʿba",
+          "Salama b. Kuhayl",
+          "Abū al-Ṭufayl",
+          "Abū Sarīḥa or Zayd b. Arqam"
+        ]
+      ],
+      "claim": "The formula gives ʿAlī the mawlā relationship invoked for the Prophet. The brief text does not name a ring, a verse or a date of accession.",
+      "grade": "Al-Tirmidhī calls it ḥasan gharīb. The Darussalam panel gives ṣaḥīḥ. These are assessments of a report, not additional chains.",
+      "detail": "Shuʿba is unsure which Companion stands at the end. The compiler also mentions a path through Maymūn to Zayd. It shares Shuʿba. An alternative name in the first chain does not create a second witness.",
+      "sources": []
+    },
+    "obey": {
+      "tradition": "Twelver Shia",
+      "label": "Obedience and the cloak",
+      "source": "kafi-1-4-64-1",
+      "paths": [
+        [
+          "ʿAlī b. Ibrāhīm",
+          "Muḥammad b. ʿĪsā",
+          "Yūnus",
+          "Ibn Muskān",
+          "Abū Baṣīr",
+          "al-Ṣādiq"
+        ],
+        [
+          "ʿAlī b. Muḥammad",
+          "Sahl b. Ziyād",
+          "Muḥammad b. ʿĪsā",
+          "Yūnus",
+          "Ibn Muskān",
+          "Abū Baṣīr",
+          "al-Ṣādiq"
+        ],
+        [
+          "Muḥammad b. Yaḥyā",
+          "Aḥmad b. Muḥammad b. ʿĪsā",
+          "Muḥammad b. Khālid and al-Ḥusayn b. Saʿīd",
+          "al-Naḍr b. Suwayd",
+          "Yaḥyā b. ʿImrān al-Ḥalabī",
+          "Ayyūb b. al-Ḥurr and ʿImrān b. ʿAlī al-Ḥalabī",
+          "Abū Baṣīr",
+          "al-Ṣādiq"
+        ]
+      ],
+      "claim": "Al-Ṣādiq identifies ʿAlī, al-Ḥasan and al-Ḥusayn under 4:59, explains prophetic specification by analogy with prayer, recounts the cloak and argues for ʿAlī’s priority after the Prophet.",
+      "grade": "Thaqalayn attributes ṣaḥīḥ by both chains to al-Majlisī, Mirʾāt 3/213, and ṣaḥīḥ to al-Bihbūdī, Ṣaḥīḥ al-Kāfī 1, pp. 33–35.",
+      "detail": "The first two openings merge at Muḥammad b. ʿĪsā. The appended route bypasses Yūnus but still passes through Abū Baṣīr. Its Arabic refers back to a similar account rather than spelling out the speech again. The three displayed paths unpack the branches. They preserve a single questioner.",
+      "sources": []
+    },
+    "aisha": {
+      "tradition": "Sunni",
+      "label": "ʿĀʾisha describes the cloak",
+      "source": "muslim-2424",
+      "paths": [
+        [
+          "Abū Bakr b. Abī Shayba and Muḥammad b. ʿAbd Allāh b. Numayr",
+          "Muḥammad b. Bishr",
+          "Zakariyyā",
+          "Muṣʿab b. Shayba",
+          "Ṣafiyya bt. Shayba",
+          "ʿĀʾisha"
+        ]
+      ],
+      "claim": "The Prophet gathers al-Ḥasan, al-Ḥusayn, Fāṭima and ʿAlī, then recites the purification clause.",
+      "grade": "Included in Ṣaḥīḥ Muslim. Muslim specifies the wording of Abū Bakr b. Abī Shayba. See the separate disagreement over Muṣʿab below.",
+      "detail": "Both teachers report through Muḥammad b. Bishr. This account identifies participants. It gives no exchange with Umm Salama and no explicit list of everyone outside the verse.",
+      "sources": []
+    },
+    "umar": {
+      "tradition": "Sunni",
+      "label": "Umm Salama’s question",
+      "source": "tirmidhi-3787",
+      "paths": [
+        [
+          "Qutayba b. Saʿīd",
+          "Muḥammad b. Sulaymān al-Iṣbahānī",
+          "Yaḥyā b. ʿUbayd",
+          "ʿAṭāʾ b. Abī Rabāḥ",
+          "ʿUmar b. Abī Salama"
+        ]
+      ],
+      "claim": "The Prophet’s stepson reports the gathering in Umm Salama’s house, the prayer for the family and her question about joining them.",
+      "grade": "Al-Tirmidhī describes this particular route as gharīb. Darussalam labels the report ṣaḥīḥ. Rarity and acceptance address different questions.",
+      "detail": "The narrator here is ʿUmar. Umm Salama speaks inside his account. Her reassurance and instruction to stay where she is distinguish her from the gathered group. The scope of the verse beyond that occasion remains an inference.",
+      "sources": []
+    },
+    "idol": {
+      "tradition": "Twelver Shia",
+      "label": "Prior idol worship",
+      "source": "k21",
+      "paths": [
+        [
+          "Muḥammad b. Yaḥyā",
+          "Aḥmad b. Muḥammad",
+          "Abū Yaḥyā al-Wāsiṭī",
+          "Hishām b. Sālim and Durust b. Abī Manṣūr",
+          "referent of ʿanhu unresolved",
+          "al-Ṣādiq"
+        ]
+      ],
+      "claim": "The closing application explicitly excludes someone who worshipped an idol from the Imamate. It is more specific than the sequence of honours in reports 2 and 4.",
+      "grade": "Al-Majlisī, Mirʾāt 2/280, weak as displayed by Thaqalayn. Al-Bihbūdī omits it.",
+      "detail": "The Arabic links names with a conjunction and a pronoun. This outline preserves that uncertainty. Page 175 confirms the closing application. Extending this bar to every repented fault needs a further argument.",
+      "sources": [
+        "kbook175",
+        "kbook"
+      ]
+    },
+    "unnamed": {
+      "tradition": "Twelver Shia",
+      "label": "A missing name in the sequence",
+      "source": "kafi-1-4-2-2",
+      "paths": [
+        [
+          "Muḥammad b. al-Ḥasan",
+          "unnamed intermediary",
+          "Muḥammad b. Khālid",
+          "Muḥammad b. Sinān",
+          "Zayd al-Shaḥḥām",
+          "al-Ṣādiq"
+        ]
+      ],
+      "claim": "Abraham receives leadership after earlier honours. The closing application contrasts the foolish with the pious.",
+      "grade": "Al-Majlisī, Mirʾāt 2/285, weak on Thaqalayn. Al-Bihbūdī omits it.",
+      "detail": "The wording ʿamman dhakarahu leaves a transmitter unidentified. The Arabic distinguishes the covenant clause from a closing comment. The English presentation on Thaqalayn compresses the two. The other accounts cannot supply this missing name.",
+      "sources": [
+        "kbook175"
+      ]
+    },
+    "jabir": {
+      "tradition": "Twelver Shia",
+      "label": "Jābir’s parallel account",
+      "source": "kafi-1-4-2-4",
+      "paths": [
+        [
+          "ʿAlī b. Muḥammad",
+          "Sahl b. Ziyād",
+          "Muḥammad b. al-Ḥusayn",
+          "Isḥāq b. ʿAbd al-ʿAzīz Abū al-Safātij",
+          "Jābir",
+          "al-Bāqir"
+        ]
+      ],
+      "claim": "A second Imam is credited with the sequence of honours. The account ends with the covenant clause.",
+      "grade": "The panel records omission from al-Bihbūdī’s selection. No explicit al-Majlisī grade was visible there.",
+      "detail": "The English changes al-Ḥusayn to al-Ḥasan and appears to add a separate narrator after Isḥāq. Both the displayed Arabic and the transcription on p. 175 attach the kunya directly to Isḥāq. This is a digital rendering discrepancy. No manuscript change has been shown.",
+      "sources": [
+        "kbook175",
+        "kbook"
+      ]
+    },
+    "trust": {
+      "tradition": "Sunni",
+      "label": "A request to hold office",
+      "source": "muslim-1825",
+      "paths": [
+        [
+          "ʿAbd al-Malik b. Shuʿayb",
+          "Shuʿayb b. al-Layth",
+          "al-Layth b. Saʿd",
+          "Yazīd b. Abī Ḥabīb",
+          "Bakr b. ʿAmr",
+          "al-Ḥārith b. Yazīd",
+          "Ibn Ḥujayra al-Akbar",
+          "Abū Dharr"
+        ]
+      ],
+      "claim": "Abū Dharr requests an appointment. The Prophet points to his weakness and the responsibilities of office.",
+      "grade": "Included in Ṣaḥīḥ Muslim. The weakness mentioned in the speech concerns suitability for office. It is not a grade of the narrator.",
+      "detail": "This gives a concrete example of fitness at the time of appointment. It is a comparison, not a transmitted explanation of Abraham’s covenant or a ruling about repentance.",
+      "sources": []
+    },
+    "meal": {
+      "tradition": "Sunni",
+      "label": "Two texts of the family invitation",
+      "source": "thist2",
+      "paths": [
+        [
+          "Ibn Ḥumayd",
+          "Salama",
+          "Ibn Isḥāq",
+          "ʿAbd al-Ghaffār b. al-Qāsim",
+          "al-Minhāl b. ʿAmr",
+          "ʿAbd Allāh b. al-Ḥārith",
+          "Ibn ʿAbbās",
+          "ʿAlī"
+        ]
+      ],
+      "claim": "In al-Ṭabarī’s history the family meal ends with terms for a legatee and a successor among the relatives. In his tafsir, the account has a placeholder after brother, followed by the instruction to listen and obey.",
+      "grade": "Ibn Kathīr rejects this wording’s route through Abū Maryam. Al-Najāshī rates that transmitter reliable. Neither position authenticates every link by itself.",
+      "detail": "Both passages lead through the same chain. The history reads waṣiyyī and khalīfatī fīkum where the commentary has kadhā wa-kadhā. The two digital texts establish a difference between works. They cannot tell us who abbreviated it or why. The PDF location is approximate. Search within the Ibn Ḥumayd account of 26:214.",
+      "sources": [
+        "dTab",
+        "dIbn"
+      ]
+    },
+    "companion": {
+      "tradition": "Sunni",
+      "label": "A different meal route",
+      "source": "dIbn",
+      "paths": [
+        [
+          "ʿAffān",
+          "Abū ʿAwāna",
+          "ʿUthmān b. al-Mughīra",
+          "Abū Ṣādiq",
+          "Rabīʿa b. Nājidh",
+          "ʿAlī"
+        ]
+      ],
+      "claim": "The Aḥmad account cited by Ibn Kathīr presents ʿAlī volunteering repeatedly. It uses the terms brother and companion.",
+      "grade": "No separate route grade is assigned here. Ibn Kathīr’s criticism of Abū Maryam targets a different path.",
+      "detail": "This path bypasses Abū Maryam but returns to ʿAlī. It supports the volunteering episode more readily than the precise succession title. The following meal report in al-Ṭabarī’s history also has inheritance language.",
+      "sources": [
+        "thist2"
+      ]
+    },
+    "safa": {
+      "tradition": "Sunni",
+      "label": "The public warning at Ṣafā",
+      "source": "bukhari-4770",
+      "paths": [
+        [
+          "ʿUmar b. Ḥafṣ",
+          "his father",
+          "al-Aʿmash",
+          "ʿAmr b. Murra",
+          "Saʿīd b. Jubayr",
+          "Ibn ʿAbbās"
+        ]
+      ],
+      "claim": "Ibn ʿAbbās connects the warning to a public call at Ṣafā and Abū Lahab’s response.",
+      "grade": "Included in Ṣaḥīḥ al-Bukhārī. This route reports a public address.",
+      "detail": "The family-meal account also names Ibn ʿAbbās, there reporting from ʿAlī. Distinct settings matter. Silence about appointment on the hill cannot refute a statement at a meal.",
+      "sources": []
+    },
+    "pledge": {
+      "tradition": "Sunni",
+      "label": "The delayed pledge",
+      "source": "bukhari-4240",
+      "paths": [
+        [
+          "Yaḥyā b. Bukayr",
+          "al-Layth",
+          "ʿUqayl",
+          "Ibn Shihāb al-Zuhrī",
+          "ʿUrwa",
+          "ʿĀʾisha"
+        ]
+      ],
+      "claim": "The account connects Fāṭima’s dispute over property with the interval before ʿAlī’s reconciliation. It reports his objection to exclusion from the decision as well as his later pledge.",
+      "grade": "Included as one linked account under Ṣaḥīḥ al-Bukhārī 4240–41.",
+      "detail": "This is conduct attributed to ʿAlī through ʿĀʾisha. Neither the later pledge nor the earlier objection uniquely decides what he believed about a binding prior designation.",
+      "sources": []
+    },
+    "document": {
+      "tradition": "Sunni",
+      "label": "The intention to write",
+      "source": "muslim-2387",
+      "paths": [
+        [
+          "ʿUbayd Allāh b. Saʿīd",
+          "Yazīd b. Hārūn",
+          "Ibrāhīm b. Saʿd",
+          "Ṣāliḥ b. Kaysān",
+          "al-Zuhrī",
+          "ʿUrwa",
+          "ʿĀʾisha"
+        ]
+      ],
+      "claim": "ʿĀʾisha reports a request to summon Abū Bakr and her brother so the Prophet could write, together with an expectation favouring Abū Bakr.",
+      "grade": "Included in Ṣaḥīḥ Muslim. The account contains no completed document.",
+      "detail": "A preference can carry real weight even without a document. The inferential step is whether the request itself constituted a public appointment.",
+      "sources": []
+    },
+    "after": {
+      "tradition": "Sunni",
+      "label": "Authority after the Prophet",
+      "source": "tirmidhi-3712",
+      "paths": [
+        [
+          "Qutayba",
+          "Jaʿfar b. Sulaymān al-Ḍubaʿī",
+          "Yazīd al-Rishk",
+          "Muṭarrif b. ʿAbd Allāh",
+          "ʿImrān b. Ḥuṣayn"
+        ]
+      ],
+      "claim": "In response to complaints about ʿAlī on an expedition, the Prophet describes him as walī of every believer after him.",
+      "grade": "Al-Tirmidhī calls it ḥasan gharīb and identifies the path through Jaʿfar. Darussalam gives ḥasan.",
+      "detail": "The phrase min baʿdī adds a time reference absent from 3713. Its scope across all believers weighs against reducing the answer to the four complainants alone. Whether walī specifies government remains disputed.",
+      "sources": []
+    },
+    "amali": {
+      "tradition": "Twelver Shia",
+      "label": "An explicit interpretation of mawlā",
+      "source": "amali-26-2",
+      "paths": [
+        [
+          "Muḥammad b. ʿUmar al-Ḥāfiẓ",
+          "Jaʿfar b. Muḥammad al-Ḥasanī",
+          "Muḥammad b. ʿAlī b. Khalaf",
+          "Sahl b. ʿĀmir",
+          "Zāfir b. Sulaymān",
+          "Sharīk",
+          "Abū Isḥāq",
+          "ʿAlī b. al-Ḥusayn"
+        ]
+      ],
+      "claim": "Abū Isḥāq asks what the mawlā statement means. The answer attributed to ʿAlī b. al-Ḥusayn explicitly interprets it as leadership after the Prophet.",
+      "grade": "No grade was visible on this Thaqalayn entry. Identity and continuity at each step remain to be checked.",
+      "detail": "The answer is a report of interpretation. It should not be inserted into the Prophet’s own words in 3713. Sahl b. ʿĀmir here is a different name from Sahl b. Ziyād.",
+      "sources": []
+    },
+    "precedent": {
+      "tradition": "Sunni",
+      "label": "ʿUmar weighs two precedents",
+      "source": "bukhari-7218",
+      "paths": [
+        [
+          "Muḥammad b. Yūsuf",
+          "Sufyān",
+          "Hishām b. ʿUrwa",
+          "ʿUrwa",
+          "Ibn ʿUmar",
+          "ʿUmar"
+        ],
+        [
+          "Abū Kurayb",
+          "Abū Usāma",
+          "Hishām b. ʿUrwa",
+          "ʿUrwa",
+          "Ibn ʿUmar",
+          "ʿUmar"
+        ]
+      ],
+      "claim": "Asked about succession, ʿUmar contrasts appointing a successor as Abū Bakr did with leaving the matter as he understood the Prophet to have done.",
+      "grade": "Appears in Ṣaḥīḥ al-Bukhārī 7218 and Ṣaḥīḥ Muslim 1823. The first path is Bukhārī’s. Muslim’s includes Ibn ʿUmar’s own inference at the end.",
+      "detail": "Both paths run through Hishām, his father and Ibn ʿUmar. The son records his father’s judgment about precedent. Neither route is a direct statement by the Prophet disclaiming an appointment.",
+      "sources": [
+        "muslim-1823"
+      ]
+    }
+  },
+  "people": {
+    "udh": {
+      "name": "ʿUmar b. Udhayna",
+      "arabic": "عمر بن أذينة",
+      "comment": "Al-Najāshī describes a leading Basran authority. The entry continues onto p. 284 with Ibn Abī ʿUmayr reporting his work. That helps identify the shared transmitter, without proving six independent copies of the Khumm report.",
+      "sources": [
+        "naj283",
+        "naj284"
+      ]
+    },
+    "mualla": {
+      "name": "Muʿallā b. Muḥammad",
+      "arabic": "معلى بن محمد",
+      "comment": "Al-Najāshī criticises the consistency of the Basran transmitter’s reports and views while qualifying his description of his books. If this is the same Muʿallā, the caution concerns the garment chain. A name match alone is provisional.",
+      "sources": [
+        "naj418"
+      ]
+    },
+    "musab": {
+      "name": "Muṣʿab b. Shayba",
+      "arabic": "مصعب بن شيبة",
+      "comment": "Ibn Abī Ḥātim records Ibn Maʿīn’s judgment of reliability, Aḥmad’s concern about some anomalous reports and Abū Ḥātim’s reservation about strength. The entry names Ṣafiyya as a teacher. None of these remarks singles out the cloak report.",
+      "sources": [
+        "musab2"
+      ]
+    },
+    "isa": {
+      "name": "Muḥammad b. ʿĪsā",
+      "arabic": "محمد بن عيسى",
+      "comment": "If this is Ibn ʿUbayd, al-Najāshī calls him trustworthy and records disagreement over Ibn al-Walīd’s objection to what he alone transmits from Yūnus. The appended Abū Baṣīr path matters because it bypasses that pair. Its short cross-reference cannot confirm each word independently.",
+      "sources": [
+        "naj333"
+      ]
+    },
+    "sahl": {
+      "name": "Sahl b. Ziyād",
+      "arabic": "سهل بن زياد",
+      "comment": "Al-Najāshī calls his transmission weak. Al-Khūʾī reproduces a positive reliability label from a listing among al-Hādī’s companions. Quoting that listing does not amount to al-Khūʾī endorsing it. This dispute matters most where a path depends on Sahl.",
+      "sources": [
+        "naj185",
+        "kh355"
+      ]
+    },
+    "abu": {
+      "name": "Abū Maryam, ʿAbd al-Ghaffār b. al-Qāsim",
+      "arabic": "عبد الغفار بن القاسم",
+      "comment": "Al-Najāshī calls him trustworthy. Ibn Abī Ḥātim records Abū Ḥātim’s rejection and Abū Zurʿa’s milder criticism. Ibn Kathīr specifically objects to his role in this account. These critics disagree about a transmitter. Sectarian affiliation alone cannot settle the wording.",
+      "sources": [
+        "ab246",
+        "dR",
+        "dIbn"
+      ]
+    },
+    "hisham": {
+      "name": "Hishām b. ʿUrwa",
+      "arabic": "هشام بن عروة",
+      "comment": "Ibn Saʿd treats him as a reliable authority. Al-ʿIrāqī quotes Yaʿqūb b. Shayba’s qualification about some later Iraqi transmissions from his father. Neither passage identifies a missing intermediary in this particular report.",
+      "sources": [
+        "hish4"
+      ]
+    },
+    "jafar": {
+      "name": "Jaʿfar b. Sulaymān al-Ḍubaʿī",
+      "arabic": "جعفر بن سليمان الضبعي",
+      "comment": "Al-Mizzī records Ibn Maʿīn’s positive rating and Ibn Saʿd’s qualified one. Ibn al-Madīnī’s concern about material from Thābit cannot automatically be applied to this route through Yazīd al-Rishk.",
+      "sources": [
+        "mizziJ"
+      ]
+    }
+  },
+  "sources": {
+    "kafi-1-4-64-4": {
+      "name": "Thaqalayn · Al-Kāfī 1/4/64/4",
+      "url": "https://thaqalayn.com/hadith/1/4/64/4"
+    },
+    "kafi-1-4-64-1": {
+      "name": "Thaqalayn · Al-Kāfī 1/4/64/1",
+      "url": "https://thaqalayn.com/hadith/1/4/64/1"
+    },
+    "kafi-1-4-2-2": {
+      "name": "Thaqalayn · Al-Kāfī 1/4/2/2",
+      "url": "https://thaqalayn.com/hadith/1/4/2/2"
+    },
+    "kafi-1-4-2-4": {
+      "name": "Thaqalayn · Al-Kāfī 1/4/2/4",
+      "url": "https://thaqalayn.com/hadith/1/4/2/4"
+    },
+    "k643": {
+      "name": "Thaqalayn · Al-Kāfī 1/4/64/3",
+      "url": "https://thaqalayn.com/hadith/1/4/64/3"
+    },
+    "k21": {
+      "name": "Thaqalayn · Al-Kāfī 1/4/2/1",
+      "url": "https://thaqalayn.com/hadith/1/4/2/1"
+    },
+    "amali-26-2": {
+      "name": "Thaqalayn · Al-Ṣadūq, al-Amālī 29/1/26/2",
+      "url": "https://thaqalayn.com/hadith/29/1/26/2"
+    },
+    "muslim-2424": {
+      "name": "Sunnah.com · Ṣaḥīḥ Muslim 2424",
+      "url": "https://sunnah.com/muslim:2424"
+    },
+    "muslim-1825": {
+      "name": "Sunnah.com · Ṣaḥīḥ Muslim 1825",
+      "url": "https://sunnah.com/muslim:1825"
+    },
+    "muslim-1823": {
+      "name": "Sunnah.com · Ṣaḥīḥ Muslim 1823",
+      "url": "https://sunnah.com/muslim:1823"
+    },
+    "muslim-2387": {
+      "name": "Sunnah.com · Ṣaḥīḥ Muslim 2387",
+      "url": "https://sunnah.com/muslim:2387"
+    },
+    "bukhari-7218": {
+      "name": "Sunnah.com · Ṣaḥīḥ al-Bukhārī 7218",
+      "url": "https://sunnah.com/bukhari:7218"
+    },
+    "bukhari-4240": {
+      "name": "Sunnah.com · Ṣaḥīḥ al-Bukhārī 4240–41",
+      "url": "https://sunnah.com/bukhari:4240"
+    },
+    "bukhari-4770": {
+      "name": "Sunnah.com · Ṣaḥīḥ al-Bukhārī 4770",
+      "url": "https://sunnah.com/bukhari:4770"
+    },
+    "tirmidhi-3712": {
+      "name": "Sunnah.com · Jāmiʿ al-Tirmidhī 3712",
+      "url": "https://sunnah.com/tirmidhi:3712"
+    },
+    "tirmidhi-3713": {
+      "name": "Sunnah.com · Jāmiʿ al-Tirmidhī 3713",
+      "url": "https://sunnah.com/tirmidhi:3713"
+    },
+    "tirmidhi-3787": {
+      "name": "Sunnah.com · Jāmiʿ al-Tirmidhī 3787",
+      "url": "https://sunnah.com/tirmidhi:3787"
+    },
+    "qummi-55": {
+      "name": "IslamBook · Tafsīr al-Qummī, 5:55, petitioner",
+      "url": "https://www.islambook.com/ar/tafsir/ayah/36/5/55"
+    },
+    "kathir-ar-5-55": {
+      "name": "KSU · Ibn Kathīr, Arabic 5:55, Ibn Mardawayh and al-Suddī",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya55.html"
+    },
+    "light-5-55": {
+      "name": "Al-Islam.org · Nūr al-Qurʾān 4, §8, 5:55–56",
+      "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-al-maidah-verses-51-56-relation-muslims-their-opponents"
+    },
+    "kathir-33-33": {
+      "name": "Quran.com · Ibn Kathīr, abridged, 33:33–34",
+      "url": "https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir"
+    },
+    "light-33-33": {
+      "name": "Al-Islam.org · Nūr al-Qurʾān 14, §4, 33:33",
+      "url": "https://al-islam.org/node/29668"
+    },
+    "kathir-imamate": {
+      "name": "Quran.com · Ibn Kathīr, abridged, 2:124",
+      "url": "https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir"
+    },
+    "nur-imamate": {
+      "name": "Thaqalayn · Nūr al-Qurʾān, 2:124, Imamate",
+      "url": "https://thaqalayn.com/quran/2/124"
+    },
+    "kathir-succession": {
+      "name": "Quran.com · Ibn Kathīr, abridged, 26:214, Ṣafā",
+      "url": "https://quran.com/26:214/tafsirs/en-tafisr-ibn-kathir"
+    },
+    "nur-succession": {
+      "name": "Thaqalayn · Nūr al-Qurʾān, 26:214, family meal",
+      "url": "https://thaqalayn.com/quran/26/214"
+    },
+    "ibn-prophetic-choice": {
+      "name": "Quran.com · Ibn Kathīr, abridged, 4:59",
+      "url": "https://quran.com/4:59/tafsirs/en-tafisr-ibn-kathir"
+    },
+    "nur-prophetic-choice": {
+      "name": "Thaqalayn · Nūr al-Qurʾān, 4:59, those in authority",
+      "url": "https://thaqalayn.com/quran/4/59"
+    },
+    "naj185": {
+      "name": "Rafed · Rijāl al-Najāshī, p. 185, no. 490",
+      "url": "https://books.rafed.net/view/574/page/185"
+    },
+    "naj333": {
+      "name": "Rafed · Rijāl al-Najāshī, p. 333, no. 896",
+      "url": "https://books.rafed.net/view/574/page/333"
+    },
+    "naj418": {
+      "name": "Rafed · Rijāl al-Najāshī, p. 418, no. 1117",
+      "url": "https://books.rafed.net/view/574/page/418"
+    },
+    "naj283": {
+      "name": "Rafed · Rijāl al-Najāshī, p. 283, no. 752",
+      "url": "https://books.rafed.net/view/574/page/283"
+    },
+    "ab246": {
+      "name": "Rafed · Rijāl al-Najāshī, p. 246, no. 649",
+      "url": "https://books.rafed.net/view/574/page/246"
+    },
+    "kh355": {
+      "name": "Almntqim · al-Khūʾī, Muʿjam rijāl al-ḥadīth 9, p. 355, no. 5639",
+      "url": "https://almntqim.com/٣٠٠٠_معجم-رجال-الحديث-السيد-الخوئي-ج-٩/٣٥٥_الصفحة٥٦٣٩-سهل-بن-زياد"
+    },
+    "musab2": {
+      "name": "Hawramani · Ibn Abī Ḥātim, al-Jarḥ wa-l-taʿdīl, Muṣʿab b. Shayba",
+      "url": "https://hadithtransmitters.hawramani.com/مصعب-بن-شيبة-بن-جبير-بن-بيان-الحجبي/"
+    },
+    "hish4": {
+      "name": "Hawramani · Ibn Saʿd, Ṭabaqāt and al-ʿIrāqī, Mudallisīn, Hishām b. ʿUrwa",
+      "url": "https://hadithtransmitters.hawramani.com/هشام-بن-عروة/"
+    },
+    "mizziJ": {
+      "name": "Islamweb · al-Mizzī, Tahdhīb al-kamāl 5, pp. 46–49, Jaʿfar b. Sulaymān",
+      "url": "https://islamweb.net/ar/library/content/1001/992/جعفر-بن-سليمان-الضبعي"
+    },
+    "dR": {
+      "name": "Hawramani · Ibn Abī Ḥātim, al-Jarḥ wa-l-taʿdīl, Abū Maryam",
+      "url": "https://hadithtransmitters.hawramani.com/عبد-الغفار-بن-القاسم-ابو-مريم-الانصاري/"
+    },
+    "dIbn": {
+      "name": "KSU · Ibn Kathīr, Arabic 26:214, Rabīʿa and Ibn Isḥāq routes",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura26-aya214.html"
+    },
+    "dIm": {
+      "name": "Almntqim · al-Ṭabrisī, Iʿlām al-warā 1, p. 322, last paragraph",
+      "url": "https://almntqim.com/٣٦٩٥_إعلام-الورى-بأعلام-الهدى-الشيخ-الطبرسي-ج-١/٣٢٢_الصفحةالباب-الثاني-النصوص-الدالة-على-خلافته-ع"
+    },
+    "dTab": {
+      "name": "Quran.com · al-Ṭabarī, Jāmiʿ al-bayān, Arabic 26:214, Salama route",
+      "url": "https://quran.com/ar/26%3A214/tafsirs/ar-tafsir-al-tabari"
+    },
+    "thist2": {
+      "name": "IslamicBook · al-Ṭabarī, Tārīkh al-rusul wa-l-mulūk, PDF near p. 420, Ibn Ḥumayd and following meal report",
+      "url": "https://www.islamicbook.ws/tarekh/tarikh-alrsl-.pdf#page=420"
+    },
+    "kbook": {
+      "name": "Almntqim · al-Kāfī 1, title page, Tehran, Dār al-Kutub al-Islāmiyya, 3rd ed., 1388 AH, ed. ʿAlī Akbar al-Ghaffārī",
+      "url": "https://almntqim.com/١١٢٢_الكافي-الشيخ-الكليني-ج-١/١_الصفحة"
+    },
+    "kbook175": {
+      "name": "Almntqim · al-Kāfī 1, p. 175, reports 1, 2 and 4",
+      "url": "https://almntqim.com/1122_الكافي-ج-١/175_الصفحة"
+    },
+    "print289": {
+      "name": "Almntqim · al-Kāfī 1, p. 289, report 4",
+      "url": "https://almntqim.com/١١٢٢_الكافي-ج-١/٢٨٩_الصفحة"
+    },
+    "naj284": {
+      "name": "Rafed · Rijāl al-Najāshī, p. 284, conclusion of no. 752",
+      "url": "https://books.rafed.net/view/574/page/284"
+    }
+  }
+}

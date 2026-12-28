@@ -1,0 +1,70 @@
+.wit{max-width:72rem;font:1.1rem/1.55 "Times New Roman",serif;--wit-line:#c5bea7;--wit-pale:#edf2e9}
+.wit :is(h1,h2,h3,label,button,input,select,.wit-list strong){font-family:inherit}
+.wit :is(h2,h3){color:#0a4733}
+.wit h3{font-size:1.28rem;line-height:1.22;margin:14px 0 6px}
+.wit :is(a,b,div,li,section,form){min-width:0;max-width:100%}
+.wit [lang=ar]{font:1.28em/1.6 Amiri,serif}
+.wit header{background:#073e30}
+.wit header h1{max-width:26ch}
+.wit header nav{margin-top:12px}
+.wit .wit-lead{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:6%}
+.wit .wit-lead nav{display:block;margin:0}
+.wit .wit-lead nav a{display:flex;justify-content:space-between;gap:8px;padding:12px 0;line-height:1.35;text-decoration:none;border-top:1px solid #719381}
+.wit .wit-lead nav a:hover{text-decoration:underline}
+.wit .wit-lead nav span{color:#f9db99}
+.wit .wit-lead nav a:last-child{border-bottom:1px solid #719381}
+.wit section[id]{scroll-margin-top:74px}
+.wit form{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;margin:24px 0 12px}
+.wit #browse form{grid-template-columns:minmax(0,1fr) auto}
+.wit :is(select,input,button){font-size:1.05rem}
+.wit select{overflow:hidden;text-overflow:ellipsis}
+.wit button:hover{background:#073729}
+.wit .wit-filter{gap:4px 14px;margin-bottom:24px}
+.wit .wit-filter a{padding:4px 6px;text-decoration:none;border-bottom:3px solid transparent}
+.wit .wit-filter span{margin-inline-start:8px;font-variant-numeric:tabular-nums}
+.wit .wit-filter :is([aria-current],a:hover){border-color:#0c533b;background:var(--wit-pale)}
+.wit .wit-list{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-bottom:30px}
+.wit .wit-list a{display:grid;align-content:start;gap:4px;padding:15px 6px;text-decoration:none;border-top:1px solid var(--wit-line)}
+.wit .wit-list a:hover,.wit .wit-list a:focus-visible{background:var(--wit-pale)}
+.wit .wit-list strong{font-size:1.35rem;line-height:1.25;font-weight:normal;color:#132f27}
+.wit .wit-list span{font-size:.94rem}
+.wit .wit-list span span{float:right}
+.wit .wit-summary,.wit .wit-episode{padding:14px 18px;background:var(--wit-pale);border-left:3px solid #276749;font-size:1rem}
+.wit .wit-summary p{margin:3px 0;max-width:85ch}
+.wit .wit-episode{max-width:78ch;background:#f2ebda;border-color:#9f7c3f}
+.wit .wit-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px;margin-block:18px}
+.wit .wit-source{display:grid;grid-template-rows:subgrid;grid-row:span 5;padding:0 clamp(14px,2vw,26px);background:#fffdf6;border:1px solid var(--wit-line);border-top:3px solid #1b5a44}
+.wit .wit-source>div{padding:14px 0}
+.wit .wit-source>div+div{border-top:1px solid #e2ddcc}
+.wit .wit-source h3{margin:4px 0;font-size:1.38rem}
+.wit .wit-source b{color:#66532f;font-weight:normal;font-size:1rem}
+.wit .wit-source p{margin:4px 0}
+.wit-chain ol{list-style:none;margin:10px 0 0 6px;padding:0 0 0 15px;border-left:1px solid #899e8c}
+.wit-chain li{position:relative;padding:3px 0;font-size:1rem}
+.wit-chain li:before{content:"";position:absolute;width:7px;height:7px;background:#276749;left:-19px;top:.75rem}
+.wit-chain mark{display:inline;color:#073b29;background:#dcebdc}
+.wit .wit-others>div{border-top:1px solid var(--wit-line);padding:12px 0 6px}
+.wit .wit-effect{background:#fffcf3;border-block:1px solid var(--wit-line);padding:clamp(16px,3vw,32px);margin:28px 0}
+.wit .wit-effect h2{margin-top:6px}
+.wit .wit-effect details{margin:16px 0 4px}
+@media(max-width:760px){
+  .wit .wit-lead,.wit .wit-list,.wit .wit-pair,.wit form,.wit #browse form{grid-template-columns:minmax(0,1fr)}
+  .wit .wit-lead,.wit .wit-pair{gap:14px}
+  .wit .wit-source{display:block;grid-row:auto}
+  .wit .wit-filter{gap:4px}
+  .wit .wit-filter span{margin-inline-start:5px}
+  .wit nav{column-gap:15px}
+  .wit header{padding:18px}
+  .wit .wit-pair{counter-reset:source}
+  .wit .wit-source small:first-child{display:block}
+  .wit .wit-source>div:first-child small:before{counter-increment:source;content:"Source " counter(source) " · "}
+}
+
+.wit .wit-test{background:#edf2e9;color:#12392d;border-inline-start:3px solid #276749;margin-block:24px;padding:clamp(12px,3vw,26px)}
+.wit .wit-test h3{font-size:1.45rem;margin-top:6px}
+.wit .wit-test ul{padding-inline-start:1.2em;margin-block:4px}
+.wit .wit-test li a{display:inline-block;padding-block:9px}
+.wit .wit-test details{background:#fffdf6;padding:0 12px 10px}
+.wit .wit-test summary{padding-block:14px;cursor:pointer;color:#073e30}
+.wit .wit-test nav{margin-top:14px}
+.wit .wit-test .rr-fine{margin:8px 0 0}

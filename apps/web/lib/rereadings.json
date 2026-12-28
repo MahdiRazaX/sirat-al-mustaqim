@@ -471,13 +471,15 @@
     "base": "b6b74373e273cb464a26c0d4ce957f2e9d5a86a1872a32f84abb90aa675ca290",
     "area": "Leadership",
     "section": "Divine appointment",
-    "reason": "Al-Mīzān distinguishes fitness for divine leadership from forgiveness of sin. Al-Burhān 613 explicitly addresses prior idolatry. A pardon in 25:70 does not by itself confer office. The report’s specific disqualification also cannot settle every kind of past wrong. Neither universal test is secure.",
+    "reason": "God appoints Abraham after trials in 2:124. Al-Kāfī 1/4/2/2 and 4 distinguish that office from earlier honours, as does Nūr al-Qurʾān. Ibn Kathīr stresses exemplary obedience. Al-Burhān 613 addresses prior idolatry. Extending that disqualification to every past wrong requires evidence about repentance and the timing of the covenant. The office alone cannot identify a later successor.",
     "outcome": "open",
     "refs": [
       "almizan-2-124",
-      "burhan-124"
+      "burhan-124",
+      "kafi-1-4-2-2",
+      "kafi-1-4-2-4"
     ],
-    "revision": "eafc7d5b9a5e10a7006824b92f180b3af52fbee045d885c82cc69b6b4664aca5"
+    "revision": "93c79f1228cdd98590621b309b60cfb920693b3e49bf49fb563f4c81a9bb42f3"
   },
   {
     "id": "infallibility",
@@ -508,12 +510,13 @@
     "base": "ca513e4e450fe26457a5f10202f1f49da66925608c61df6e99f0e37ccf0ac372",
     "area": "Ahlul Bayt",
     "section": "Mubahilah",
-    "reason": "Muslim 2404d names the people summoned. The explanation in ʿUyūn identifies the place of Imam ʿAlī (peace be upon him) in that delegation. This makes representation under “ourselves” a serious textual argument without transferring prophethood.",
+    "reason": "Saʿd’s account in Muslim 2404d and Tirmidhī 2999 names the four summoned. The Jābir gloss preserved by Ibn Kathīr in Arabic and the argument attributed to al-Riḍā in ʿUyūn make the case for including Imam ʿAlī under “ourselves” stronger than elimination alone. Ibn Kathīr prefers the disconnected route, so the gloss carries less weight than the list. Representation does not by itself convey every office.",
     "outcome": "same",
     "refs": [
-      "majma-3-61"
+      "majma-3-61",
+      "ibn-ar-3-61"
     ],
-    "revision": "7d4c4412508a243b94af0be1d73bd2e176d39b01862170fce6bc37f7cf726653"
+    "revision": "f910c1e0e1ac35ba948939f474512367b9df5dcc7fbfa0f6b460e1f13e42726b"
   },
   {
     "id": "occultation",
@@ -529,16 +532,15 @@
   },
   {
     "id": "purification",
-    "base": "5166cf85bd97560907bcef4ae328c32f17c0b0c833041f424743aafeef61163b",
+    "base": "d2db8712fbdc824af850439c66a1f4c0de5c1f90925df756bac92d02a8ebf286",
     "area": "Ahlul Bayt",
     "section": "The cloak and the Household",
-    "reason": "Muslim 2424 and Tirmidhī 3787 give the five a concrete place in the interpretation. Majmaʿ al-Bayān argues that the intended purification is effective, singling out those protected. That premise supports restriction. The domestic frame supports inclusion. A report naming those gathered cannot alone resolve the outer boundary.",
+    "reason": "The cloak reports establish the five as intended recipients. Al-Ṭabrisī reads effective divine protection as a reason to restrict the address. Ibn Kathīr instead gives weight to the wives in 33:32–34. The reply to Umm Salamah distinguishes those gathered, but the versions leave the scope of the clause itself open.",
     "outcome": "open",
     "refs": [
-      "majma-33-33",
-      "kamil-11"
+      "majma-33-33"
     ],
-    "revision": "c450379ea461ae8609eaf738e6b346d7aecca57390a477638794f8c44506ada7"
+    "revision": "684468b6169f8cc2f974f7f58a579f53f41642a5ace7e18e64bde8f973228148"
   },
   {
     "id": "saqifah",
@@ -623,15 +625,16 @@
     "base": "f8f538d18a98b75c6bc67abfa4382e72ab75f313d0a3949baa33076afd07e906",
     "area": "Leadership",
     "section": "The family summons",
-    "reason": "Tirmidhī 3712 describes a relationship that continues after the Prophet (peace and blessings be upon him and his family). Al-ʿAyyāshī applies 4:59 to named Imams. Read together, they give prior designation a basis distinct from later political success. Bukhārī 7218 records a participant’s contrary understanding. His account alone cannot turn an actual choice into permission to choose. The exact office at the first vacancy remains contested.",
+    "reason": "The language of continuing allegiance in Tirmidhī 3712 and the named guidance in al-Kāfī 1/4/64/4 support the Twelver case. Muslim 1823 gives real contrary testimony about ʿUmar’s understanding of succession, but shares Ibn ʿUmar’s account with Bukhārī 7218. Neither the political procedure nor the duty of allegiance alone establishes who had authority to make the first transfer.",
     "outcome": "open",
     "refs": [
       "almizan-4-59",
       "ayyashi-59",
       "qummi-55",
-      "burhan-124"
+      "burhan-124",
+      "muslim-1823"
     ],
-    "revision": "1652ba01e8632a4ebf1814e3b208a5c132045810e6c1598e8fedd1c770b798ac"
+    "revision": "cd19397cd5144d9563c21d76398008a35e0fd566b019b6d734a7f6b53df39676"
   },
   {
     "id": "prayer-leadership",
@@ -725,12 +728,13 @@
     "base": "6b6dbfa502518a19064349542404ae04b4ba84efe728b88bd43fe205d9c4dade",
     "area": "Ahlul Bayt",
     "section": "Mubahilah",
-    "reason": "Being summoned in Muslim 2404d establishes participation. ʿUyūn explains why being named under “ourselves” matters for rank. The representative’s distinction can be affirmed without transferring every function of the one represented.",
+    "reason": "Even accepting the assignment to “ourselves” in the Jābir gloss and ʿUyūn, representing the Prophet in the invocation establishes a function on that occasion. The personal trust involved is substantial. A transfer of every office still needs a separate statement about powers and duration.",
     "outcome": "same",
     "refs": [
-      "majma-3-61"
+      "majma-3-61",
+      "ibn-ar-3-61"
     ],
-    "revision": "3e38f1a2f38197f6716cab8fca7b8b62de5fbfd4087e67cacbdd658b1c45febf"
+    "revision": "abeae8721842df4a10883e1c0e63f58676aae179b5a2242e43ce92273a50d0e1"
   },
   {
     "id": "pledge-kinship",
@@ -857,12 +861,13 @@
     "base": "f6f035facd5b4ad8b9d1715f8ff982bcd6ccffd05c17a9f759abdc5ee00951e6",
     "area": "Leadership",
     "section": "Consultation and allegiance",
-    "reason": "Bukhārī 7218 records a comparison of precedents. It establishes how ʿUmar presented his options. A participant’s understanding of what happened cannot alone decide whether a prophetic designation had already bound the community.",
+    "reason": "Bukhārī 7218 and Muslim 1823 preserve the same contrast in ʿUmar’s answer through Ibn ʿUmar. Both nomination and leaving the choice are mentioned. The son’s expectation is a further inference. Bukhārī 7219 concerns the pledge and does not make nomination obligatory.",
     "outcome": "same",
     "refs": [
-      "almizan-42-38"
+      "almizan-42-38",
+      "muslim-1823"
     ],
-    "revision": "701c99274bb7d07483d26aa145b5905e8d63fa325c9a21e37e03284be88a891a"
+    "revision": "6afb21f6884c545fedc55fb1248c395d56a10e68d75efd4efe3397cf1b294d6d"
   },
   {
     "id": "wudu-feet",
@@ -1106,15 +1111,16 @@
     "base": "9bab7a5e377936356a7fbcc205d14decf572b4996e2ba09fdcec964aeafbb540",
     "area": "Karbala",
     "section": "Ashura and its aftermath",
-    "reason": "Bukhārī 3748 and al-Irshād preserve different details of the court response. The shared Yaʿlā report about love for Imam al-Ḥusayn (peace be upon him) helps explain the moral injury. It cannot identify the speaker of a disputed sentence in Kufa.",
+    "reason": "Bukhārī 3748 and al-Irshād 2/114–115 require separate speaker attributions. Ibn Mājah 144, Tirmidhī 3775 and Kāmil 2/14/11 converge on Yaʿlā for the Prophet’s affection for al-Ḥusayn. That bond explains the gravity of the scene. It supplies no further eyewitness to the words spoken in court.",
     "outcome": "same",
     "refs": [
       "majma-33-33",
       "tirmidhi-3775",
       "kamil-11",
-      "bihar-261"
+      "bihar-261",
+      "ibnmajah-144"
     ],
-    "revision": "24d40a1e1e76dee6a2d3d2b1e3325b15fc31822832805a73125e3496a6d48ce2"
+    "revision": "f714b8de411ce275cb189f355c501d5e743bebe70888dd68ee54f4cce0122323"
   },
   {
     "id": "earth-inheritance",
@@ -1193,12 +1199,13 @@
     "base": "496ee553231d177fea79991ea9b9999305228a36a35d72173196e9d4913c7f0d",
     "area": "The Imams and the future",
     "section": "The Twelve Imams",
-    "reason": "The descent report in Abū Dāwūd narrows the family. A named line in al-Kāfī does a different job. An identification using both depends on the second report as well as the first, even where descent is common ground.",
+    "reason": "Abū Dāwūd 4284 supplies a broad Fāṭimid descent claim. Kāmil al-Ziyārāt 2/14/10 narrows the line through al-Ḥusayn and requires separate scrutiny. Even this narrower family contains more than one possible descendant. A named identification depends on additional testimony such as al-Kāfī 1/4/126/1.",
     "outcome": "same",
     "refs": [
-      "majma-33-33"
+      "majma-33-33",
+      "kamil-10"
     ],
-    "revision": "646411ace5b0569fe1111ed51ad529dbf4a025dcfa528c10cc5f6c83911040b1"
+    "revision": "0a51e37899b759bfedde1ba14a8e34807339aa15166268dbc3e512165fd16352"
   },
   {
     "id": "mahdi-name",

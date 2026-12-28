@@ -14,6 +14,7 @@ export default function Timeline(){
  return <div className="page-container library-page timeline">
   <p className="section-kicker">Turath · 622–680 CE</p><h1>Early Islamic history</h1>
   <p>Follow twelve events and the lives connected to them. The dates link to historical references. The related debates explore questions of meaning and authority.</p>
+  <Link className="history-entry" href="/research/?view=explore">Follow one person through the timeline →</Link>
   <Link className="history-entry" href="/turath/history/">Compare five events in Sunni and Twelver Shia sources →</Link>
   <Link className="history-entry" href="/timeline/household/">Follow the Prophet and his household · Fourteen lives →</Link>
   <h2>Biographies</h2>

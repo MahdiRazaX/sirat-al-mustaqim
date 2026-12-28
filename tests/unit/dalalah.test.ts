@@ -1,0 +1,67 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {topics} from "../../apps/web/lib/topics";
+import {chapters} from "../../apps/web/lib/chapters";
+import {notesById,mainWords,concordance,rootPath,relatedTo} from "../../apps/web/lib/words";
+import {guides} from "../../apps/web/lib/word-guides";
+import {buildTextIndex} from "../../apps/web/lib/text-study";
+import {debates} from "../../apps/web/lib/debates";
+
+function valid(ref:string){
+  const [s,a]=ref.split(":").map(Number);
+  assert.ok(a>=1&&a<=chapters[s-1]?.ayahCount,ref);
+}
+test("every Mizan question has a language note at the matching verse, without creating additional debates",()=>{
+  assert.equal(topics.length,100);
+  assert.equal(new Set(topics.map(t=>t.verse)).size,82);
+  assert.equal(Object.keys(debates).length,topics.length);
+  for(const t of topics)assert.equal(notesById.get(t.id)?.verse,t.verse,t.id);
+  for(const [key,n] of notesById){
+    valid(n.verse);valid(n.parallel);
+    assert.notEqual(n.verse,n.parallel);
+    assert.equal(n.root.length,3);
+    assert.equal(new URL(rootPath(n.root)).searchParams.get("q")?.length,3);
+    assert.ok(n.grammar&&n.reading.length>65&&n.gloss&&n.form);
+    if(n.deep)assert.ok(guides[n.deep]);
+    assert.ok(Object.hasOwn(debates,key)||Object.hasOwn(guides,key));
+  }
+});
+test("each extended reading has specific external evidence for both sides and a challenge",()=>{
+  assert.equal(mainWords.length,10);
+  assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
+  for(const [id,guide] of Object.entries(guides)){
+    assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
+    assert.ok(guide.context.some(([v])=>v===notesById.get(id)?.verse));
+    for(const [ref] of guide.context)valid(ref);
+    assert.ok(guide.challenge&&guide.test&&guide.inference);
+    for(const witness of [guide.sunni,guide.shia]){
+      assert.ok(witness.text&&witness.sources.length);
+      for(const [title,url] of witness.sources)assert.ok(title&&new URL(url).protocol==="https:");
+    }
+  }
+  assert.equal(notesById.get("ghadir-khumm")?.root,"بلغ");
+  assert.equal(notesById.get("mawla")?.root,"ولي");
+  assert.match(guides.mubahilah.sunni.text,/omits the Companion/);
+});
+test("synthetic Arabic forms keep suffixes, conjunctions, repeated positions and word boundaries",()=>{
+  const form="وَأَنْفُسَنَا";
+  const index=buildTextIndex([form+" "+form,"أنفسنا وأنفسكم","وانفسنا"].map((text,i)=>({text,surah:3,ayah:61+i,en:""})));
+  const note=notesById.get("mubahilah")!;
+  const m=concordance(index,note);
+  assert.equal(m?.total,3);
+  assert.deepEqual(m?.matches,[{ref:"3:61",positions:[1,2]},{ref:"3:63",positions:[1]}]);
+  assert.equal(index.rows[0].text,form+" "+form);
+  assert.equal(concordance(index,{...note,verse:"3:62"}),null);
+  assert.equal(concordance(index,{...note,form:form+" "+form})?.total,1);
+});
+
+test("the label can use ordinary spelling while counts use only the approved spelling",()=>{
+  for (const [id,token] of [["context-19-6","يرثنى"],["context-20-30","أخى"],["context-7-142","اخلفنى"],["ashura-eve","اليل"]]){
+    const note=notesById.get(id)!;
+    const [surah,ayah]=note.verse.split(":").map(Number);
+    const index=buildTextIndex([token,note.form].map((text,i)=>({text,surah,ayah:ayah+i,en:""})));
+    const hit=concordance(index,note);
+    assert.equal(hit?.form,token);
+    assert.equal(hit?.total,1);
+  }
+});

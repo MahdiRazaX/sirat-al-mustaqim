@@ -26,6 +26,9 @@ test('public reading routes hydrate without errors and meet automated accessibil
 
 test('the public reader keeps local contribution drafts separate from private APIs', async ({ page }) => {
   await page.goto('/');
+  await expect(page.locator('.dl-start a[href="/mizan/"]')).toHaveText("All 100 Mizan studies");
+  await expect(page.locator('a[href*="account"], a[href*="studio"]')).toHaveCount(0);
+  await page.goto('/search/');
   await expect(page.locator('.topic-list li')).toHaveCount(100);
   await expect(page.locator('a[href*="account"], a[href*="studio"]')).toHaveCount(0);
   for (const route of ['/api/auth/service-status/', '/api/session/', '/api/reviews/', '/api/submissions/', '/api/ai/']) {
@@ -54,11 +57,12 @@ test("return from the archive, source comparison and legacy debate without losin
   await page.locator(".back-links").getByText("All source records").click();
   await expect(page.locator(".archive h2")).toBeVisible();
   await page.locator(".back-links a").first().click();
+  await page.getByRole("button",{name:"Show all 100 topics"}).click();
   await expect(page.locator(".study-directory li")).toHaveCount(100);
   await page.locator(".study-directory li h3 a").first().click();
   await expect(page.locator(".verse-study")).toBeVisible();
   await page.getByRole("button",{name:"Menu",exact:true}).click();
-  await page.getByRole("navigation",{name:"Explore the site"}).getByText("Turath",{exact:true}).click();
+  await page.getByRole("navigation",{name:"Explore the site"}).getByText("Find sources",{exact:true}).click();
   await expect(page.locator(".reader-title h1")).toContainText("Sources");
   await page.goto("/mizan/#straight-path");
   await page.locator(".back-links a").first().click();
@@ -117,16 +121,16 @@ test('mobile menu, reduced motion, a fixed cream palette and reflow across key w
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
   const primary = page.getByRole('navigation', { name: 'Start here', exact: true });
-  for (const label of ['Quran', 'Mizan', 'Turath']) {
+  for (const label of ['Read the Quran', 'Compare interpretations', 'Browse sources']) {
     await expect(primary.getByRole('link', { name: new RegExp(label) })).toBeVisible();
   }
   await page.getByRole('button', { name: 'Menu', exact: true }).click();
   const menu = page.getByRole('navigation', { name: 'Explore the site' });
-  for (const name of ['Quran', 'Mizan', 'Turath', 'Research index', 'Stories', 'Contribute', 'Bookmarks']) {
+  for (const name of ['Read Quran', 'Compare arguments', 'Find sources', 'Research index', 'Stories', 'Contribute', 'My path & bookmarks']) {
     await expect(menu.getByRole('link', { name, exact: true })).toBeVisible();
   }
   await expect(menu.getByRole('link', { name: 'Methodology' })).toBeVisible();
-  await menu.getByRole('link', { name: 'Quran', exact: true }).focus();
+  await menu.getByRole('link', { name: 'Read Quran', exact: true }).focus();
   await page.keyboard.press('Escape');
   await expect(menu).not.toBeVisible();
   await expect(primary).toBeVisible();
@@ -196,13 +200,15 @@ test("the opening keeps bookmarks private to the browser and navigates directly 
   await page.reload();
   await expect(bookmark).toHaveAttribute("aria-pressed","true");
   await page.getByRole("button",{name:"Menu",exact:true}).click();
-  await page.getByRole("navigation",{name:"Explore the site"}).getByText("Bookmarks").click();
+  await page.getByRole("navigation",{name:"Explore the site"}).getByText("My path & bookmarks").click();
   await expect(page.locator("#bookmarks li a")).toHaveAttribute("href","/quran/?surah=1&ayah=6");
-  await page.locator("#bookmarks li button").click();
+  await page.getByRole("button",{name:"Remove Al-Fātiḥah · 1:6"}).click();
+  await expect(page.locator("#bookmarks li")).toHaveCount(0);
+  await page.goto("/");
   await expect(bookmark).toHaveAttribute("aria-pressed","false");
-  await page.locator("#home-search").fill("٢:٢٥٥");
-  await page.locator("#home-search").press("Enter");
-  await expect(page).toHaveURL(/quran\/[?]surah=2&ayah=255/);
+  await page.locator("#encyclopedia-query").fill("٢:٢٥٥");
+  await page.locator("#encyclopedia-query").press("Enter");
+  await expect(page).toHaveURL(/quran\/2\/255\/$/);
 });
 
 test("private contribution drafts validate local text, keep it inert and download without submission",async({page})=>{
