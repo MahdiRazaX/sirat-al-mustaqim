@@ -174,7 +174,7 @@
         "court",
         "lineage"
       ],
-      "context": "The Household’s standing gives the episode its gravity. The court scene and the Prophet’s earlier affection for al-Ḥusayn require different witnesses.",
+      "context": "The Household’s standing gives the episode its gravity. The court scene and the Prophet’s earlier affection for Imam al-Ḥusayn (peace be upon him) require different witnesses.",
       "relation": "Ibn Mājah 144, al-Tirmidhī 3775 and Kāmil 11 converge on Yaʿlā ibn Murrah. Kāmil 12 shares Saʿīd ibn Abī Rāshid with 144 and uses the form Yaʿlā al-ʿĀmirī. Keep that form visible. The overlap counsels against counting a new eyewitness.",
       "result": "The fuller play scene crosses the Sunni and Twelver collections. It helps explain why the later treatment was so grave. Anas supplies evidence about the court. Kāmil 10 concerns descent.",
       "challenge": "The shared saying can be well preserved despite dependence. The play scene adds narrative detail without putting Yaʿlā in the court.",
@@ -262,8 +262,8 @@
         "family",
         "self"
       ],
-      "context": "In the dispute about Jesus, the challenge groups children, women and selves. The verse gives categories. Saʿd supplies names. The role assigned to ʿAlī is an interpretive step.",
-      "relation": "The two Sunni accounts share the route from Ḥātim to Saʿd. The debate ascribed to al-Riḍā is evidence for a specific reading of the category. It is a later interpretive setting.",
+      "context": "In the dispute about Jesus, the challenge groups children, women and selves. The verse gives categories. Saʿd names those the Prophet Muḥammad (peace and blessings be upon him and his family) called. The role assigned to ʿAlī is an interpretive step.",
+      "relation": "Al-Tirmidhī’s route matches Muslim’s Qutayba branch through to Saʿd. Muslim’s other opening also joins at Ḥātim. The debate ascribed to al-Riḍā is evidence for a specific reading of the category. It is a later interpretive setting.",
       "result": "With the two boys and Fāṭimah accounting for the other categories, ʿAlī’s inclusion makes the representative reading of ‘ourselves’ compelling. It marks exceptional proximity. A claim to every office would require another premise.",
       "challenge": "A plural expression can embrace one’s own party. The narrative of selection does not itself assign each person to a word, and collective language allows distinct people to remain distinct.",
       "test": "An independently transmitted explicit allocation of the categories by the Prophet would strengthen the mapping. A claim about succession must also establish which authority follows from representation.",
@@ -744,7 +744,7 @@
       "url": "https://thaqalayn.com/hadith/24/2/14/11",
       "tradition": "Twelver Shia",
       "term": "حسين",
-      "detail": "The report gives the bond and love saying without the street scene. This digital entry reads Sulaymān and spells the later name خيثم. Compare خثيم in Ibn Mājah.",
+      "detail": "The report gives the bond and love saying without the street scene. This digital entry reads Sulaymān and Khaytham where Ibn Mājah reads Sulaym and Khuthaym. The spellings alone leave the identities open.",
       "via": [
         "Yaḥyā ibn Sulaymān",
         "ʿAbd Allāh ibn ʿUthmān ibn Khaytham",
@@ -852,8 +852,9 @@
       "url": "https://sunnah.com/muslim/44/50",
       "tradition": "Sunni",
       "term": "أهلي",
-      "detail": "Saʿd explains why he will not disparage ʿAlī. The third episode identifies ʿAlī, Fāṭimah and their two sons at the challenge. Muslim has two openings into Ḥātim.",
+      "detail": "Saʿd explains why he will not disparage ʿAlī. The third episode identifies ʿAlī, Fāṭimah and their two sons at the challenge. Muslim has two openings into Ḥātim, through Qutayba and Muḥammad ibn ʿAbbād. The first appears here.",
       "via": [
+        "Qutayba",
         "Ḥātim ibn Ismāʿīl",
         "Bukayr ibn Mismār",
         "ʿĀmir ibn Saʿd",
@@ -1085,7 +1086,7 @@
         "Abū Baṣīr",
         "Jaʿfar al-Ṣādiq"
       ],
-      "grade": "No report grade verified here.",
+      "grade": "Thaqalayn cites al-Majlisī, Mirʾāt 3/213, as grading both paths ṣaḥīḥ and al-Behbūdī, Ṣaḥīḥ al-Kāfī 1:33–35, as ṣaḥīḥ. Both routes reach Abū Baṣīr.",
       "record": "thaqalayn-1-4-64-1"
     },
     {

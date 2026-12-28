@@ -79,7 +79,7 @@ test("choose only two distinct sources in the current question",()=>{
   }
 });
 test("route comparisons preserve disputed names and distinguish an ambiguous witness",()=>{
-  assert.equal(choosePair(read("mubahilah").passages,"guests","family").shared.size,4);
+  assert.equal(choosePair(read("mubahilah").passages,"guests","family").shared.size,5);
   assert.equal(choosePair(read("yazid-pledge").passages,"letter","pledge").shared.size,0);
   assert.equal(choosePair(read("prophetic-choice").passages,"prediction","precedent").shared.size,3);
   assert.equal(choosePair(read("mahdi-lineage").passages,"fatima","fatima2").shared.size,4);
@@ -88,4 +88,14 @@ test("route comparisons preserve disputed names and distinguish an ambiguous wit
   assert.ok(matchesQuery(read("kufa-court"),"Yala"));
   assert.ok(matchesQuery(read("kufa-court"),"٢٤/٢/١٤/١٢"));
   assert.ok(!matchesQuery(read("imamate"),"4086"));
+});
+
+test("a Quran locator cannot match a chapter or page number in a report",()=>{
+  const query=(s:string)=>questions.filter(c=>matchesQuery(read(c.id),s)).map(c=>c.id);
+  assert.deepEqual(query("٢:٣٠"),["context-2-30"]);
+  assert.deepEqual(query("2/124"),["imamate"]);
+  assert.deepEqual(query("٤:٥٩"),["thaqalayn","prophetic-choice"]);
+  assert.deepEqual(query("144"),["kufa-court"]);
+  assert.deepEqual(query("24/2/14/12"),["kufa-court"]);
+  assert.deepEqual(query("24/2/14/1"),[]);
 });

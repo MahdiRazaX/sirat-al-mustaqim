@@ -15,10 +15,20 @@ export async function generateMetadata({params}:Props){
   const {id}=await params;
   return {title:(questions.find(c=>c.id===id)?.title??"Compare accounts")+" · Turāth",robots:{index:false}};
 }
-function Source({p,shared,episode}:{p:Passage;shared:Set<string>;episode:string}){
+function optionLabel(p:Passage){
+  const work=p.work.split(" · ").pop();
+  const locator=p.at.replace("Introduction · ","");
+  if(/^[1-9]:[0-9]/.test(locator)){
+    const author=p.work.split(" · ")[0];
+    return author+" · "+locator;
+  }
+  return work+" · "+locator.split(" · ")[0];
+}
+
+function Source({p,shared}:{p:Passage;shared:Set<string>}){
   return <section className="wit-source" data-source={p.id}>
     <div><small>{p.tradition}</small><h3>{p.work}</h3><b>{p.at}</b></div>
-    <div><p>{p.detail}</p>{p.id==="assembly"&&<p>{episode}</p>}</div>
+    <div><p>{p.detail}</p>{p.id==="love"&&<p><bdi dir="rtl" lang="ar">خيثم</bdi> in Kāmil 11 · <bdi dir="rtl" lang="ar">خثيم</bdi> in Ibn Mājah 144</p>}</div>
     <div className="wit-chain">{p.via.length?<><strong>Selected transmission</strong>
       <ol>{p.via.map((name,i)=><li key={i}>{shared.has(name)?<mark>{name} · shared</mark>:name}</li>)}</ol></>:
       <p>No chain traced for this section.</p>}</div>
@@ -55,7 +65,7 @@ export default async function Compare({params,searchParams}:Props){
       <p>{card.context}</p>
       <nav><Link href={verse(card.verse)}>Read Quran {card.verse}</Link>
         {id==="context-2-30"&&<><Link href={verse("2:124")}>2:124</Link><Link href={verse("38:26")}>38:26</Link></>}
-        {id==="mubahilah"&&<Link href="/dalalah/compare/">Explore أنفسنا</Link>}
+        {id==="mubahilah"&&<Link href="/dalalah/compare/">Explore <bdi dir="rtl" lang="ar">أنفسنا</bdi></Link>}
         <a href="#compare">Compare {passages.length} passages ↓</a><a href="#effect">Finding ↓</a>
       </nav>
     </header>
@@ -66,11 +76,11 @@ export default async function Compare({params,searchParams}:Props){
     <section id="compare">
       <h2>Where the accounts meet</h2>
       <p>{card.relation}</p>
-      {card.episode&&<p className="wit-episode"><b>Al-Amālī · 29/1/30/1</b> · {card.episode} <a href={passages.find(p=>p.id==="assembly")?.url}>Read the episode ↗</a></p>}
+      {card.episode&&<p className="wit-episode"><b>Al-Amālī · 29/1/30/1</b> · {card.episode.split(/([\u0600-\u06ff]+)/u).map((part,i)=>/[\u0600-\u06ff]/u.test(part)?<bdi dir="rtl" lang="ar" key={i}>{part}</bdi>:part)} <a href={passages.find(p=>p.id==="assembly")?.url}>Read the episode ↗</a></p>}
       <form action={path+"#compare"} key={first.id+":"+second.id}>
         {([first,second] as const).map((source,i)=><label key={source.id}>Source {i+1}
           <select name={i?"b":"a"} defaultValue={source.id}>
-            {passages.map(p=><option key={p.id} value={p.id}>{p.work} · {p.at}</option>)}
+            {passages.map(p=><option key={p.id} value={p.id}>{optionLabel(p)}</option>)}
           </select></label>)}
         <button type="submit">Compare</button>
       </form>
@@ -81,7 +91,7 @@ export default async function Compare({params,searchParams}:Props){
         <p>Read from later transmitter to earlier source. Shared names alone cannot prove dependence. Different names cannot prove independence.</p>
         <nav><Link href={pair(first.id,second.id)}>Link to this pair</Link><a href="#effect">What follows ↓</a></nav>
       </div>
-      <div className="wit-pair">{[first,second].map(p=><Source key={p.id} p={p} shared={shared} episode={card.episode}/>)}</div>
+      <div className="wit-pair">{[first,second].map(p=><Source key={p.id} p={p} shared={shared}/>)}</div>
       {others.length>0&&<div className="wit-others"><h3>Other passages in this comparison</h3>
         {others.map(p=><div key={p.id}><b>{p.work} · {p.at}</b>
           <nav><Link prefetch={false} href={pair(first.id,p.id)}>Compare with source 1</Link><Link prefetch={false} href={pair(p.id,second.id)}>Compare with source 2</Link><a href={p.url}>Edition ↗</a></nav>

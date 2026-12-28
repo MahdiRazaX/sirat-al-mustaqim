@@ -3,6 +3,7 @@ import {cumulative} from "./cumulative";
 import {collectionDossier} from "./dossier-collection";
 import {publishedStudies} from "./archive-records";
 import {publicResearch,released} from "./public-reader";
+import {verseReference,westernDigits} from "./quran-reference";
 import {evidenceKey} from "./evidence-search";
 import {topics} from "./topics";
 import {byId} from "./report-directory";
@@ -50,6 +51,15 @@ export async function availableComparisons(){
 
 export function matchesQuery(row:Comparison,query:string){
   const {card,topic,passages,commentary}=row;
+  const digits=westernDigits(query.trim());
+  const ref=verseReference(digits);
+  if(ref)return card.verse===ref.surah+":"+ref.ayah;
+  if(/^\d+\/\d+\/\d+\/\d+\/?$/.test(digits)){
+    const locator=digits.replace(/\/$/,"");
+    return passages.some(p=>p.url==="https://thaqalayn.com/hadith/"+locator);
+  }
+  if(/^\d+[a-z]?$/i.test(digits))return passages.some(p=>
+    p.edition.startsWith("Sunnah.com")&&p.at.toLowerCase().split(/[^a-z0-9]+/).includes(digits.toLowerCase()));
   const haystack=evidenceKey([card.title,card.verse,card.tags,card.id,topic.name,...topic.aliases,card.episode,
     ...passages.flatMap(p=>[p.work,p.at,p.term,p.detail,...p.via,p.grade]),...commentary.map(t=>t.title)].join(" "));
   return evidenceKey(query).split(" ").every(token=>haystack.includes(token));
