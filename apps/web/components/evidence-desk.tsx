@@ -261,6 +261,7 @@ export function EvidenceDesk({study,topic,decision,mode,children}:{
             <Link prefetch={false} href={"/turath/reports/?study="+study.id}>Explore hadith and transmission routes →</Link>
           </nav>}
           <nav className="study-links" aria-label="Evidence dossier">
+            <Link prefetch={false} href={"/turath/dossiers/"+study.id+"/#review"}>Cumulative review · Preview →</Link>
             <Link prefetch={false} href={"/turath/dossiers/"+study.id+"/"}>Read the evidence dossier →</Link>
           </nav>
           <div className="desk-credit">

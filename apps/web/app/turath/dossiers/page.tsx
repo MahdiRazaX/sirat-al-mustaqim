@@ -17,7 +17,7 @@ export default async function Dossiers({searchParams}:{searchParams:Promise<Para
   const toggle=root+"?"+new URLSearchParams({...(checked?{}:{view:"passages"}),...(group?{group}:{}),...(q?{q}:{})});
   const href=(name:string)=>root+"?"+new URLSearchParams({...(checked?{view:"passages"}:{}),...(name?{group:name}:{}),...(q?{q}:{})});
   return <article className="rr fd fd-index">
-    <nav><Link href="/turath/reports/">Hadith and transmission</Link><Link href="/mizan/">Compare arguments</Link></nav>
+    <nav><Link href="/mizan/review/">Cumulative review</Link><Link href="/turath/reports/">Hadith and transmission</Link><Link href="/mizan/">Compare arguments</Link></nav>
     <header><p className="rr-tag">Turāth · {series.length} studies</p><h1>Evidence dossiers</h1>
       <p>Start with a verse or question. Compare Sunni and Twelver readings, trace their sources and see what could change the finding.</p>
     </header>

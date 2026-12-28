@@ -1,3 +1,4 @@
+import {cumulative,reviewPath} from "../../../../lib/cumulative";
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import {connection} from "next/server";
@@ -38,6 +39,7 @@ export default async function EvidenceFile({params}:Props){
     <Link href={mizan}>Check the current study →</Link></article>;
   const {decision:d,review,word,test,focus,reading,sources,verses,paired,related,parent}=dossier;
   const comparison=passageReading(id,d.reassessment.revision);
+  const note=cumulative(dossier);
   const further=series.filter(s=>s.id===parent||s.id===related);
   const reports=sources.filter(s=>s.report);
   const traditions=new Set(reports.map(s=>s.ref.tradition));
@@ -63,9 +65,30 @@ export default async function EvidenceFile({params}:Props){
       <small>AI analysis · {sources.length} source locations · {verses.length} Quran passages</small>
     </header>
     <nav className="fd-strip" aria-label="In this dossier">
-      <a href="#text">Wording</a><a href="#cases">Both readings</a>{focus&&<a href="#report">Report</a>}
+      <a href="#review">Review</a><a href="#text">Wording</a><a href="#cases">Both readings</a>{focus&&<a href="#report">Report</a>}
       {comparison&&<a href="#passages">Compare texts</a>}<a href="#finding">Mīzān</a><a href="#sources">Sources</a>
     </nav>
+    <section className="fd-focus" id="review">
+      <p className="rr-tag">Mīzān · AI review preview · {note?.status??"Withheld"}</p>
+      {note?<><h2>{d.question}</h2>
+        <p>{note.reason}</p>
+        <details><summary>Compare with the earlier finding</summary>
+          <p>{d.open?"Open question":d.winner}</p><p>{d.reassessment.reason}</p>
+          <a href="#finding">See both arguments and filters ↓</a>
+        </details>
+        <details><summary>Challenge this reading</summary>
+          <p>{comparison?.check??test.challenge}</p>
+          <h3>What could change it?</h3><p>{d.test}</p>
+        </details>
+        <details><summary>Key evidence · {note.evidence.length} locations</summary>
+          {note.evidence.map(r=><div key={r.id} className="fd-record">
+            <span className="fd-source">{r.tradition} · {r.edition}</span>
+            <nav><a href={r.url}>{r.work} · {r.locator} ↗</a></nav>
+          </div>)}
+          <p>These locations may share a witness. See the full dossier for transmission and context.</p>
+        </details></>:<p>The expanded evidence needs a matching review before a conclusion can be shown.</p>}
+      <nav><Link href={reviewPath}>All cumulative reviews →</Link><a href="#sources">Full bibliography</a></nav>
+    </section>
     <p className="rr-tag">The argument</p><p>{test.reading}</p>
     <section id="text"><h2>Quran and Dalālah</h2>
       <Link href={versePath(word.verse)}>Quran {word.verse} ↗</Link>
@@ -122,7 +145,7 @@ export default async function EvidenceFile({params}:Props){
       </nav>}
       <h3>Independence of the evidence</h3><p>{d.assessment.independence}</p>
     </section>
-    <section id="finding"><h2>{d.open?"Mīzān · Still open":"Mīzān · Current finding"}</h2>
+    <section id="finding"><h2>{d.open?"Mīzān · Still open":"Mīzān · Earlier finding"}</h2>
       <div className="rr-pair fd-claim"><section><span className="rr-tag">{d.open?"Argument A":"Stronger argument"}</span><p>{d.winner}</p></section>
         <section><span className="rr-tag">{d.open?"Argument B":"Weaker argument"}</span><p>{d.loser}</p></section></div>
       <p>{d.reassessment.reason}</p><h3>Challenge to the inference</h3><p>{test.challenge}</p>
@@ -142,7 +165,7 @@ export default async function EvidenceFile({params}:Props){
       <nav><Link href={mizan}>Test the evidence filters in Mīzān →</Link></nav>
     </section>
     <section id="sources"><h2>Trace the sources</h2>
-      <p>Each location is counted once in this dossier. Multiple records may share a witness. Additional comparisons leave the current finding unchanged.</p>
+      <p>Each location is counted once in this dossier. Multiple records may share a witness. The earlier scale excludes the additional comparisons.</p>
       {!!missing.length&&<p className="fd-gap">{reports.length?"No separate "+missing[0]+" entry in the hadith directory. See the source types listed in this dossier.":"No standalone hadith entry for this question. See the source genres above."} This describes the current bibliography. It does not establish that a report is absent from the tradition.</p>}
       {id==="water-order"&&<p className="fd-gap">Rechecked al-Ṭabarī <a href="https://ablibrary.net/book_content/b/6254/311">4:311</a> and <a href="https://ablibrary.net/book_content/b/6254/312">4:312</a>. The water order and the deployment appear across the page break. Dār al-Maʿārif 5:412 is another edition of the same work. Compare <a href="https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF/v/2/p/86">al-Irshād 2:86</a> in the Najaf digital edition. Its account also distinguishes the order from the deployment.</p>}
       {!!reports.length&&!focus&&<nav><Link href={"/turath/reports/?study="+id}>Browse related reports →</Link></nav>}

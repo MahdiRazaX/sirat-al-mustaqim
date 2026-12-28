@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "straight-path",
+    "status": "Upheld",
+    "refs": [
+      "muslim-395a",
+      "maani-22-3",
+      "muslim-2725a"
+    ],
+    "reason": "Recognising a guide and continuing to seek guidance are compatible. Muslim’s repeated petition and the prayer taught to ʿAlī both make sense after recognition. The personal reading in Maʿānī therefore cannot exhaust the request.",
+    "pin": "77145c967354a7f957a0d884ba09161791098dcb744b1d7ec9067a1ce89d59cf"
+  },
+  {
+    "id": "ayat-al-kursi",
+    "status": "Upheld",
+    "refs": [
+      "kathir-2-255",
+      "kafi-8-1-143-1",
+      "nur-ayat-al-kursi"
+    ],
+    "reason": "The verse itself explains the burden of preservation. Even if the reported hierarchy of Kursī and Throne is taken literally, a comparison of sizes alone cannot explain why preserving both worlds entails no fatigue.",
+    "pin": "1a746d2ffcd551b89df9dbe784746400df458be2637a9950520f6176c06409a3"
+  },
+  {
+    "id": "wilayah",
+    "status": "Open",
+    "refs": [
+      "kafi-1-4-64-4",
+      "qummi-55",
+      "kathir-ar-5-55",
+      "tirmidhi-3713"
+    ],
+    "reason": "The petitioner narrative gives ʿAlī a particular place in a way a general description of believers does not explain. Al-Kāfī supplies an explicit link to authority. The plural wording can still describe a community led by a specific person. Identifying that person and excluding every other bearer of authority require different evidence.",
+    "pin": "9096f4393223fde7325270405dd60ead0105e1a338f94894f5f2009c0e6ebd71"
+  },
+  {
+    "id": "purification",
+    "status": "Open",
+    "refs": [
+      "muslim-2424",
+      "kafi-1-4-64-1",
+      "kathir-33-33",
+      "tirmidhi-3787"
+    ],
+    "reason": "The cloak identifies the five more directly than a pronoun shift could. The address to the wives on either side remains real evidence of continuity. A distinction between Umm Salama and those gathered settles who joined the act, while the scope of the purification clause remains disputed.",
+    "pin": "9a2c4986a4950cf5f05436d82b3b996fc7d243267045de398c9682e342ab0178"
+  },
+  {
+    "id": "thaqalayn",
+    "status": "Narrowed",
+    "refs": [
+      "tirmidhi-3788",
+      "muslim-2408a",
+      "kafi-1-4-64-1",
+      "almizan-4-59"
+    ],
+    "reason": "The joint charge in Tirmidhī supports learning from the Household beyond a duty of care. Muslim gives the Book a more explicit directive. Counting Tirmidhī’s combined wording once still favours guidance, with no uniform command establishing an exclusive teaching office across versions.",
+    "pin": "3d262b8a88b364932b55fa53220a5f194583b126604000d15efc28253e4263f8"
+  },
+  {
+    "id": "mubahilah",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-2404d",
+      "ibn-ar-3-61",
+      "uyun-23-1"
+    ],
+    "reason": "Saʿd identifies the participants. The Jābir gloss and the argument attributed to al-Riḍā explain why ʿAlī fits anfusanā. Discounting the disputed route leaves a persuasive assignment of roles by context. The shared expression conveys representation without equating two people or all their offices.",
+    "pin": "aa8807e5459cd279670f01adcd468ed03c74df9c50498efa2cc12b014f327501"
+  },
+  {
+    "id": "ghadir-khumm",
+    "status": "Narrowed",
+    "refs": [
+      "tirmidhi-3713",
+      "tirmidhi-3712",
+      "ibnmajah-116",
+      "kafi-1-4-64-4",
+      "amali-26-2"
+    ],
+    "reason": "The grievance explains why a defence was needed. The scope of walī in Tirmidhī 3712 extends to every believer after the Prophet, which a one-time reconciliation explains poorly. This is a parallel report. Even setting aside Ibn Mājah 116’s weak route, 3713 and al-Kāfī favour continuing allegiance. The timing of political transfer needs its own proof.",
+    "pin": "07d64c982d7a49fde20f8c1e18cb57eb00a8bb3ac1e5d927c97bc336e72b7017"
+  },
+  {
+    "id": "manzilah",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-4416",
+      "maani-30-1",
+      "maani-30-2",
+      "muslim-2404b"
+    ],
+    "reason": "Delegation at Tabūk is the secure minimum. The express exception of prophecy makes an argument for wider rank credible. Maʿānī 30:1 places the extension beyond death in an attributed explanation, while 30:2 returns to Saʿd. Those limits prevent a finding either of permanent succession or of rank confined to one expedition.",
+    "pin": "126b37e69030405d54fd080152db9d09eaab5ec3f5b09c5482e39ccc757b9710"
+  },
+  {
+    "id": "saqifah",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-6830",
+      "bukhari-7219",
+      "bukhari-4240",
+      "thaqalayn-8-1-341-1"
+    ],
+    "reason": "The public pledge adds evidence for eventual assent. The complaint of exclusion and reports of resistance bear on who participated at the outset. Even if the accounts of compulsion cannot be reconciled, a mandate already representative at the first meeting is difficult to sustain.",
+    "pin": "d48977d95303cfed4f1b01ebddf7d367cf1151bd3ad6421f6c3e1a4b8e254eed"
+  },
+  {
+    "id": "fadak",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-1759a",
+      "bukhari-4240",
+      "kafi-130-5",
+      "baladhuri-116"
+    ],
+    "reason": "The reported estate rule favours continued administration only if the land remained in the estate. A gift already delivered would defeat that premise. The uncertainty in the route for the grant leaves title unresolved, and the estate rule cannot by itself justify the handling of Fāṭimah’s complaint.",
+    "pin": "ce21a7b3e82562073e8fbfeac21a28729bd58d83042bc0d63f03f1cd69b6eb23"
+  },
+  {
+    "id": "imamate",
+    "status": "Open",
+    "refs": [
+      "kathir-imamate",
+      "nur-imamate",
+      "kafi-1-4-2-2",
+      "kafi-1-4-2-4",
+      "burhan-124",
+      "muslim-1825"
+    ],
+    "reason": "The appointing agent in 2:124 is God. Al-Kāfī’s sequence of honours strengthens the case for a distinct office, although report 2 has an unnamed intermediary. The warning about wrongdoers leaves a different issue open. Even a bar on prior idolatry does not establish permanent ineligibility after every repented wrong. Abū Dharr’s case concerns fitness at appointment.",
+    "pin": "b2d8bbb4f13672c7dd503832ce9dd8749e5be73d0861577cf213c9dda7ccd125"
+  },
+  {
+    "id": "succession",
+    "status": "Open",
+    "refs": [
+      "burhan-124",
+      "kafi-1-4-64-4",
+      "bukhari-7218",
+      "muslim-2387",
+      "bukhari-7219",
+      "bukhari-3455",
+      "bukhari-4416",
+      "tirmidhi-3788"
+    ],
+    "reason": "Selection and a subsequent public pledge best describe how government changed hands. The duty owed before that meeting is harder to settle. Al-Kāfī links ʿAlī to divine instruction at Khumm, reinforced by delegation and Household guidance. Muslim 2387 supplies a serious counterclaim for Abū Bakr through an intended document. Neither an intention to write nor Bukhārī’s rule for rival pledges establishes authority to fill the first vacancy.",
+    "pin": "64d37f572e4a40376962e46348bf7d1688ef73114e363a803b03cd825454c4e2"
+  },
+  {
+    "id": "twelve-successors",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-1821a",
+      "kafi-126-1",
+      "ayyashi-59"
+    ],
+    "reason": "Jābir’s wording supports a sequence of Qurayshī leaders. Al-Kāfī supplies a distinctive family sequence, but matching the number cannot establish a unique identification. The same objection disqualifies a political list assembled by skipping inconvenient reigns. Actual possession of power as a necessary condition remains unproved.",
+    "pin": "87c4f3cb783254148bc5dd49284ac0c36a51bb958fb491310ae2225c3220c209"
+  },
+  {
+    "id": "divine-justice",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-6491",
+      "kafi-136-5",
+      "muslim-2577a"
+    ],
+    "reason": "An increase can leave every entitlement intact. The distinction between intention and action explains why a simple one-for-one calculation fails. Comparing unequal awards to two people would additionally require matching their circumstances.",
+    "pin": "33743cf0bd96e9485011871b0ad0b679b9b39e975b6ecb21f7d526323f98aa2e"
+  },
+  {
+    "id": "infallibility",
+    "status": "Narrowed",
+    "refs": [
+      "abudawud-3646",
+      "muslim-2363",
+      "thaqalayn-1-4-52-1"
+    ],
+    "reason": "Recording teaching and obeying delegated religious authority support reliability beyond recitation. The agricultural advice is a meaningful limit. The evidence supports binding exposition of revelation without deciding the status of every practical judgement or every later attribution.",
+    "pin": "c0d2350c0de980916c17a1e4c80c6495e2fe547da632de924189b3d7d4d238dd"
+  },
+  {
+    "id": "occultation",
+    "status": "Narrowed",
+    "refs": [
+      "kathir-occultation",
+      "abudawud-4284",
+      "kafi-80",
+      "nur-occultation"
+    ],
+    "reason": "Egypt supplies the first setting. Nūr al-Qurʾān gives a reason to consider a repeated pattern of deliverance. Reports on descent and absence address separate claims. The later application is intelligible without making 28:5 an independent record of a hidden birth.",
+    "pin": "1ca1a2430547ba81646feae0eb627dc2e017e6fb2ff2bb53a14b41148c6a9514"
+  },
+  {
+    "id": "context-1-5",
+    "status": "Upheld",
+    "refs": [
+      "muslim-2725a",
+      "thaqalayn-1-4-1-1"
+    ],
+    "reason": "ʿAlī receives instruction in how to seek help from God. The teaching relationship itself supplies a counterexample to the claim that learning from a person competes with worship.",
+    "pin": "2f6cb827f9487e8dc34418914c1f9dcec819767f075eae17df0e191f97855590"
+  },
+  {
+    "id": "context-1-7",
+    "status": "Upheld",
+    "refs": [
+      "tirmidhi-2954",
+      "thaqalayn-28-1-22-8"
+    ],
+    "reason": "Naming examples on different sides of the contrast does not close the category. The verse supplies a criterion that can be applied to those examples and to others.",
+    "pin": "0e90a321e3328df9942dd443876f612f724bb75e09250737f2b2b3d089c302e0"
+  },
+  {
+    "id": "context-2-186",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-1145",
+      "thaqalayn-2-2-59-2"
+    ],
+    "reason": "A teacher can supply words for a prayer while God alone receives it. Instruction about what to ask is compatible with direct access even if a particular formula is disputed.",
+    "pin": "6b17a45299e6a9795d70bad9d7dde857c29002d9a411ccff41bbe39b452fa0a1"
+  },
+  {
+    "id": "context-20-109",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-6565",
+      "thaqalayn-29-1-73-10"
+    ],
+    "reason": "Permission is a condition in the verse. Restrictions even on relatives seeking intercession make unrestricted discretion particularly hard to defend. The precise beneficiaries remain a separate question.",
+    "pin": "fc6a8c22e690e3fa9df8b2f04c91940321ff8dfc041aba9a86731ee1e8c2fa25"
+  },
+  {
+    "id": "context-42-11",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-1145",
+      "thaqalayn-1-3-19-1"
+    ],
+    "reason": "The descent report preserves a form of speech that the Twelver account directly challenges if read as movement. Divine incomparability weighs against assuming bodily motion. It leaves more than one way to explain the language of descent.",
+    "pin": "882b080a07f68fa8bb526b19ca3ea017b552c7da8e11d8306c3bb8b2b61372b2"
+  },
+  {
+    "id": "context-4-58",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-1825",
+      "thaqalayn-1-4-59-1"
+    ],
+    "reason": "Entrusting an office and judging fairly are distinguishable tasks. Al-Bāqir’s reported reading supplies a concrete succession from Imam to Imam. The general duty cannot identify a particular judge unaided, yet this interpretation makes appointment a real part of the debate.",
+    "pin": "45f0a4f06631fe4bb7cd0c74b1415aa5f62d417ca9dfaab5c5d5110cafa61389"
+  },
+  {
+    "id": "context-4-135",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-3475",
+      "thaqalayn-2-1-66-6"
+    ],
+    "reason": "A penalty and witness testimony are different legal acts. Both illustrations expose the same bias toward relatives. The explicit requirement to testify even against oneself is decisive here.",
+    "pin": "c956808e659f459aa6868cf6bdcfb7ba7d676f81709666818bcb79d8de620b36"
+  },
+  {
+    "id": "context-5-8",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-2444",
+      "thaqalayn-2-1-66-6"
+    ],
+    "reason": "Restraining an unjust ally is a practical way to honour the rights of a disliked opponent. Neither account supplies an exception allowing hostility to decide what is due.",
+    "pin": "51c8ab78d288da31f5adc22a51c85c12d773ba9a444145625e9daf6a23309f46"
+  },
+  {
+    "id": "context-2-177",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-8",
+      "thaqalayn-1-4-64-1"
+    ],
+    "reason": "In a list of virtues the conjunction of prayer and giving works as a general description. Al-Kāfī’s argument for prophetic specification leaves room for a named application of 5:55 without making the shared vocabulary itself a name.",
+    "pin": "01262ebd45ade24851c0d10d7ddff2f6dc3aece866f5251fd30e7f4477c0e8d9"
+  },
+  {
+    "id": "context-19-6",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-4240",
+      "thaqalayn-1-2-2-2"
+    ],
+    "reason": "A property claim at Fadak cannot define every use of inheritance. The scholars-as-heirs example confirms a nonmaterial use even within Twelver tradition. Zechariah’s request must still be read in its own family setting.",
+    "pin": "414237aed29e4e36d8854827682e3eb7e4c02a8195b91c438df732131a74da44"
+  },
+  {
+    "id": "context-4-7",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-4240",
+      "thaqalayn-1-4-130-5"
+    ],
+    "reason": "The inheritance rule can protect an heir even when the asset in dispute was given away earlier. The two accounts test different avenues to ownership. Neither a share calculation nor the mere assertion of a gift decides delivery.",
+    "pin": "99baab18bf42c14cd8ceaff5afba608ab8f44d06e8bc03278e4ce2066222ac04"
+  },
+  {
+    "id": "context-33-6",
+    "status": "Upheld",
+    "refs": [
+      "muslim-2408a",
+      "muslim-2408d",
+      "thaqalayn-1-4-64-1"
+    ],
+    "reason": "Maternal standing, an alms restriction and selection under the cloak each serve a different purpose. The variation in Zayd’s answers makes a single fixed boundary especially difficult to derive from the title alone.",
+    "pin": "e8a2910988cef80e9db72e48b2dee75b53976d230a01cce5c3db8d193e0b9a11"
+  },
+  {
+    "id": "context-5-3",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-45",
+      "thaqalayn-1-4-64-4"
+    ],
+    "reason": "ʿUmar explicitly locates revelation at ʿArafāt. The completion clause in al-Kāfī links the final duty to allegiance and excludes Abū al-Jārūd from that closing attribution. The former is more direct for dating, the latter for the Twelver explanation of completion. A second revelation cannot simply be assumed.",
+    "pin": "a4d35c5c70b46bc0aab05b9a98455ffb7a210c5206184e749fb397036b1e1a39"
+  },
+  {
+    "id": "context-5-99",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-631",
+      "thaqalayn-1-4-64-4"
+    ],
+    "reason": "A duty to convey everything includes any specific instruction that can be established. Teaching prayer illustrates that logic. Al-Kāfī supplies a claim about Khumm whose historical force depends on its own transmission.",
+    "pin": "e2d25ab0adb7a6c2a594b036b53513c6c0b13e9e21ad089aa385ba27861b7919"
+  },
+  {
+    "id": "context-16-44",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-631",
+      "thaqalayn-1-4-64-1"
+    ],
+    "reason": "Teaching others to pray as demonstrated requires action as well as recitation. That example supports the need for explanation in al-Kāfī’s argument while leaving each claimed explanation open to examination.",
+    "pin": "f057b50e62385d76ef03afbfb51ddb5da60e90efdc6ceacf6c00c24cd00d4ae0"
+  },
+  {
+    "id": "context-2-30",
+    "status": "Narrowed",
+    "refs": [
+      "ibn-context-2-30",
+      "nur-context-2-30",
+      "bukhari-3455",
+      "thaqalayn-1-4-2-2",
+      "thaqalayn-12-1-16-1"
+    ],
+    "reason": "God initiates the act in 2:30 and explicitly appoints Abraham in 2:124 and David in 38:26. The repeated pattern strengthens the case for divine designation. Nūr al-Qurʾān develops human vicegerency. The reply attributed to al-Riḍā requires designation and evidence. Ibn Kathīr’s closing discussion permits designation, council or pledge. Those procedures are commentary. Bukhārī 3455 prioritises competing pledges without deciding who may make the first one. Applying the pattern to ʿAlī requires evidence identifying him and the office.",
+    "pin": "e158d5a0a7a554981fdc809b1ba89449627376be476c3090fa6f6312ad9bebee"
+  },
+  {
+    "id": "context-21-73",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-1825",
+      "thaqalayn-1-4-25-2"
+    ],
+    "reason": "Guidance by God’s command includes a responsibility to direct others. A warning about the burdens of office illustrates the difference. An Imam can exercise guidance without coercive power, even if both functions can belong to one person.",
+    "pin": "b9c85985246e93a09cf50da5373cbff3af457be09329aa20520b2ee86f0bbc22"
+  },
+  {
+    "id": "context-32-24",
+    "status": "Upheld",
+    "refs": [
+      "muslim-1825",
+      "thaqalayn-2-1-47-3"
+    ],
+    "reason": "The link between endurance and leadership is stronger than a list of virtues. Still, God is the one making leaders. The verse gives no instruction to treat every person who perseveres as already appointed.",
+    "pin": "393ef06a85771097127bed04b923093c2f39b9fc1d4e1c49322c8df169e41379"
+  },
+  {
+    "id": "context-53-4",
+    "status": "Upheld",
+    "refs": [
+      "muslim-2363",
+      "thaqalayn-1-4-52-1"
+    ],
+    "reason": "Agricultural advice tests an unlimited reading. The account of delegation gives a basis for binding speech beyond recitation. Both require identifying the kind of speech at issue before applying the pronoun.",
+    "pin": "49e0dc50bd5564851572f5bccdf748e906937e8de33a8ef90dd58b20ea85c544"
+  },
+  {
+    "id": "context-69-44",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-107",
+      "thaqalayn-22-2-4-10"
+    ],
+    "reason": "The warning describes a consequence if fabrication occurred. The reports address people speaking falsely about the Prophet, reversing the direction of attribution. They cannot turn the condition into an admission.",
+    "pin": "6bd352bcf6cf2dec408bedecdfa4372231f9bc77f365d4094afb8061e6cfafce"
+  },
+  {
+    "id": "context-20-30",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-4416",
+      "thaqalayn-28-1-30-2"
+    ],
+    "reason": "Aaron’s relationship as brother need not transfer literally. The exception of prophecy makes substantial shared rank more plausible than a casual comparison, while the Tabūk setting identifies a concrete responsibility.",
+    "pin": "3a79ab51387a2eee7fcba6476481f2a5e3288d8c0ff0acf8e82959a9913497f0"
+  },
+  {
+    "id": "context-20-32",
+    "status": "Upheld",
+    "refs": [
+      "muslim-2404d",
+      "thaqalayn-28-1-30-2"
+    ],
+    "reason": "Sharing Moses’ work requires two active participants. Rank can explain why Aaron was chosen, but neither the request nor Saʿd’s account specifies what happens on the death of the principal.",
+    "pin": "462df35f1922e15dbbee1ffb0d1dc4d505f258f717fa1a863d4e6b09eb0238a3"
+  },
+  {
+    "id": "context-7-142",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-4416",
+      "thaqalayn-28-1-30-2"
+    ],
+    "reason": "Moses entrusts Aaron with a community during an absence. Tabūk makes the analogy concrete for ʿAlī. A wider rank could explain that choice, yet the occasion itself fixes no rule for a permanent vacancy.",
+    "pin": "0fd721c7ccd157bbf9a5a4ffce761d86b23dece9a19594c6565bd9df65630df3"
+  },
+  {
+    "id": "context-3-59",
+    "status": "Upheld",
+    "refs": [
+      "muslim-2996",
+      "qummi-1-130"
+    ],
+    "reason": "The creation comparison answers an objection about fatherlessness. Extending it to every attribute would erase the very differences that give the analogy its force. The same caution matters when interpreting representation in 3:61.",
+    "pin": "9b06cea64f24797222b45281d3c9126ae3cd9afbeb34abb3870f4b20639f6748"
+  },
+  {
+    "id": "context-3-64",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-7",
+      "qummi-1-130"
+    ],
+    "reason": "The invitation to Heraclius illustrates a starting point for argument. The Najrān dispute involves a different audience. An invitation to agree on worship cannot establish agreement on the identity of Jesus.",
+    "pin": "46fd56b873a5307585aff63a7890f59171b92bb785e7741c4141be20e9c80f29"
+  },
+  {
+    "id": "context-33-32",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-2424",
+      "thaqalayn-1-4-64-1"
+    ],
+    "reason": "Addressing the wives raises a genuine expectation of continuity. A specific family gathering associated with the next clause supplies positive evidence of a change in focus. The opening address alone cannot exclude it.",
+    "pin": "9a70642fa3558bc329dd45746f94d2a0cdc36d5e6020bb5fb757f071e271ff0e"
+  },
+  {
+    "id": "context-33-34",
+    "status": "Upheld",
+    "refs": [
+      "tirmidhi-3787",
+      "thaqalayn-1-4-64-1"
+    ],
+    "reason": "The domestic setting resumes and so strengthens continuity. Umm Salama’s question illustrates why owning or occupying the room and being singled out at the gathering are distinct facts.",
+    "pin": "556333dc1248479ff27a71894cd292687c9359901eb7874b6a361f35060d19e4"
+  },
+  {
+    "id": "context-28-4",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-2004",
+      "thaqalayn-1-4-70-1"
+    ],
+    "reason": "The oppression under Pharaoh identifies the people in the immediate narrative. Applying the promise to al-Ṣādiq depends on seeing a repeatable pattern and leaves the original referent intact.",
+    "pin": "c02728aab0a5827578ff437a569919f9c64854c89a11db54e69a85e8802d2664"
+  },
+  {
+    "id": "context-24-55",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-3595",
+      "thaqalayn-1-4-12-3"
+    ],
+    "reason": "The stated movement from fear to security can be recognised in more than one setting. Even accepting the identification of the Imams adds no interval from which to calculate a date.",
+    "pin": "7ca482b18d1ac24c67edc2008a5c2f85e89a67a0a78e313b0321c2b2f9add576"
+  },
+  {
+    "id": "context-3-159",
+    "status": "Upheld",
+    "refs": [
+      "muslim-1779",
+      "thaqalayn-2-1-99-26"
+    ],
+    "reason": "Anas’s account shows how counsel can elicit a missing perspective. The emphasis on a sincere adviser reinforces that function. The command to consult gives no method of tallying votes.",
+    "pin": "aeeda2c72f83b32288cb29c1fa29dc3ac80dc0e190deba0943f0e1c2349f4996"
+  },
+  {
+    "id": "context-26-215",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-4770",
+      "thaqalayn-11-2-23-1",
+      "thaqalayn-29-1-73-10"
+    ],
+    "reason": "A family singled out for warning has a special responsibility. The further address to believers and the warning to relatives make descent alone inadequate as a universal warrant to command.",
+    "pin": "d7327412dd0efde30765f55560a43e4d7f69fa7af56a8f49f8c3d3e0606f1e39"
+  },
+  {
+    "id": "context-4-83",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-1479a",
+      "thaqalayn-13-41-4-1"
+    ],
+    "reason": "Checking a rumour demonstrates a particular exercise of authority. The address attributed to al-Ḥasan strengthens the broader Household claim by joining 4:83 and 4:59. That reading requires an argument that both refer to the same holders of authority.",
+    "pin": "c162cc60b3b7cb41b9999035e8c2b2a0165a78f1c7f0c021349afa1a23228390"
+  },
+  {
+    "id": "context-5-13",
+    "status": "Upheld",
+    "refs": [
+      "muslim-1821a",
+      "thaqalayn-11-2-6-10"
+    ],
+    "reason": "An explicit comparison to Israel strengthens the numerical parallel. The ensuing breach of covenant shows why representation by twelve cannot guarantee what an entire people will do.",
+    "pin": "57459a275cfaeb1593c632b1a42cd8b3011bbacb936236086dc7103ab5e82f06"
+  },
+  {
+    "id": "context-5-56",
+    "status": "Narrowed",
+    "refs": [
+      "tirmidhi-3713",
+      "thaqalayn-1-4-64-4"
+    ],
+    "reason": "A body of supporters can be plural even when its leader is one person. The identification of ʿAlī in al-Kāfī gains context from the mawlā formula. The promise of victory itself names no individual.",
+    "pin": "1f4305cc220de5729b732a6ccc9be642466e0cde128dc780d2a3919efee5f27f"
+  },
+  {
+    "id": "prophetic-choice",
+    "status": "Open",
+    "refs": [
+      "tirmidhi-3712",
+      "bukhari-687",
+      "kafi-1-4-64-1",
+      "amali-26-2",
+      "muslim-2387",
+      "muslim-1823",
+      "bukhari-4416"
+    ],
+    "reason": "The case for prior designation gains force because continuing allegiance, delegated rank and a named interpretation of 4:59 converge on ʿAlī. ʿUmar’s alternative precedents and ʿĀʾisha’s account of an intended document favour a different expectation. Counting Ibn ʿUmar’s report once, neither side decisively establishes who could fill the first vacancy. A decision in practice cannot settle a contested duty.",
+    "pin": "e3a3c3d130ae41586f88e15b21062d47e68c46a35d452d0b92217514aa1c1f10"
+  },
+  {
+    "id": "prayer-leadership",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-678",
+      "muslim-418a",
+      "thaqalayn-3-4-56-7"
+    ],
+    "reason": "The change in who was following whom within the prayer is direct evidence that the role could pass back. The Twelver legal parallel confirms the possibility of substitution without independently narrating that illness.",
+    "pin": "5242c88044f30c36f22ebad4c5398962b96a0af7b5694ca8c93a0165099dcf2b"
+  },
+  {
+    "id": "last-document",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-4431",
+      "muslim-2387",
+      "kafi-1-4-126-1"
+    ],
+    "reason": "An intention concerning Abū Bakr and a list identifying the Imams each give readers a candidate for the missing content. Neither report identifies itself as the text of the interrupted Thursday request.",
+    "pin": "ecb31cec97c3c8bec3f67428aa01b73b959cfc4f9c014306490efa97536bb09b"
+  },
+  {
+    "id": "obedience-scope",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-4584",
+      "kafi-1-4-64-1",
+      "almizan-4-59",
+      "ayyashi-59"
+    ],
+    "reason": "The expedition account supplies an occasion and al-ʿAyyāshī transmits names. The argument that unrestricted obedience requires protection from error has force, yet each identification requires information beyond the wording of 4:59.",
+    "pin": "89e8c780fe7bfb277a13326898c625fcdb39a6c4d3f49034b8bd06b9334a19de"
+  },
+  {
+    "id": "mawla-meaning",
+    "status": "Narrowed",
+    "refs": [
+      "tirmidhi-3713",
+      "tirmidhi-3712",
+      "amali-26-2",
+      "kafi-1-4-64-4"
+    ],
+    "reason": "The short formula identifies ʿAlī. The separate report with a time marker and the leadership interpretation in al-Amālī make continuing authority a serious possibility. Neither addition can be silently inserted into the short form to specify an office.",
+    "pin": "78cab924462ff14e399088901061112cd7741a07f1014c3e297f4d51c5838eec"
+  },
+  {
+    "id": "two-trusts-words",
+    "status": "Upheld",
+    "refs": [
+      "muslim-2408a",
+      "tirmidhi-3788",
+      "maani-33-1",
+      "malik-46-3"
+    ],
+    "reason": "A responsibility towards the family and a command to hold fast to both trusts differ in practical scope. Tirmidhī supports the second reading. Muslim’s distinct allocation of duties defeats the claim of identical wording everywhere.",
+    "pin": "ff0659580252935a2b9a1e627d23a5e116bcc36622078ba63cdafb0f51408cad"
+  },
+  {
+    "id": "household-heirs",
+    "status": "Upheld",
+    "refs": [
+      "muslim-2408a",
+      "muslim-2424",
+      "kafi-1-4-64-1"
+    ],
+    "reason": "A broad kin group subject to an alms rule can contain a smaller group publicly honoured under the cloak. Disagreement over spouses in the legal discussion cannot undo the positive identification at the gathering.",
+    "pin": "fee1e325fb8d60d883bd75ad409466ec14b8bad560743df9b356e0200ddf35bc"
+  },
+  {
+    "id": "aaron-exception",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-4416",
+      "maani-30-1",
+      "muslim-2404d"
+    ],
+    "reason": "Explicitly reserving prophecy points to significant shared rank. The transfer of every other feature would include biological brotherhood. The posthumous interpretation therefore needs its own argument for duration.",
+    "pin": "75559e6fd76cbe7c5c1bcdd87928091399e2304bd0ab445b820c2f009e0fdd48"
+  },
+  {
+    "id": "delegation-rank",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-2404d",
+      "uyun-23-1",
+      "ibn-ar-3-61"
+    ],
+    "reason": "Calling ʿAlī with the other three gives the Twelver argument a named participant. Even granting the interpretation in ʿUyūn, sharing the speaker’s side in an invocation does not establish interchangeable powers in government.",
+    "pin": "cd0073e20a6a44dd34780c33ef9ba1fb5ab45d9f39dfca2e64e4e9758032ec9e"
+  },
+  {
+    "id": "pledge-kinship",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-6830",
+      "bukhari-4240",
+      "nahj-sermon-67"
+    ],
+    "reason": "Tribal acceptance may explain why a Qurayshī candidate could secure support. The complaint in Bukhārī and the reasoning in Sermon 67 expose the unanswered question of priority within that tribe.",
+    "pin": "0461852722aa16a71a83e3f44f1e3585f0be78025bd494332cd0f4173b7e6b97"
+  },
+  {
+    "id": "uhud-pardon",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-4066",
+      "thaqalayn-9-3-40-1"
+    ],
+    "reason": "A named retreat in one account and emphasis on steadfast participants in another are compatible. The pardon has an object. Acknowledging the lapse does not cancel the pardon.",
+    "pin": "a0cb01bfd83f399b312a120b1f02dca793c1b0586011203f37b9470530e53157"
+  },
+  {
+    "id": "hidden-hypocrisy",
+    "status": "Upheld",
+    "refs": [
+      "muslim-2779a",
+      "thaqalayn-22-2-4-10"
+    ],
+    "reason": "A warning that some companions hid hypocrisy defeats a presumption of universal transparency. A number or a description of unreliable transmission cannot identify an individual resident in 9:101.",
+    "pin": "565b18c5f674caee9e699a5ad70d73f039f1a5af4d8c110ec7657d3240ed9381"
+  },
+  {
+    "id": "civil-conflict",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-2704",
+      "thaqalayn-32-2-58-362"
+    ],
+    "reason": "The reconciliation attributed to al-Ḥasan and the letter concerning Syria both allow a shared religious identity during conflict. The command to resist aggression still requires distinguishing who wronged whom.",
+    "pin": "8433c3da1f549b0171637d899900e4f30b556184c9c489e7539c5316feaab0d0"
+  },
+  {
+    "id": "later-believers",
+    "status": "Upheld",
+    "refs": [
+      "muslim-3022a",
+      "sahifa-4",
+      "bukhari-1393"
+    ],
+    "reason": "A prohibition on abuse regulates how one speaks. The supplication commends service and invites goodwill while leaving disputed acts subject to historical scrutiny.",
+    "pin": "a907bb9f570a1d0cfa130ded134f05f89cee93c03dd1be9d8e079858655b0564"
+  },
+  {
+    "id": "hatib-letter",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-4890",
+      "safi-5-161",
+      "thaqalayn-2-1-43-1"
+    ],
+    "reason": "The account that preserves Ḥāṭib’s family motive also records acceptance of his explanation. Al-Ṣāfī confirms the explanation only within the cited passage. Its endpoint cannot count as a second verdict on his intention.",
+    "pin": "e450f9f1abc5906ad86d0d93ee874fffd70e13f25e0ba739bcc179e53e1b9306"
+  },
+  {
+    "id": "slander-burden",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-4750",
+      "thaqalayn-2-1-148-2"
+    ],
+    "reason": "The warning about repeating an allegation widens responsibility. The distinction in 24:11 between a leading actor and other participants prevents assigning them all an identical burden.",
+    "pin": "7f393c2bb61651daec7fe5e4696cc4f6ec218584dcc618a52f83ee281efda1eb"
+  },
+  {
+    "id": "basra-authority",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-7100",
+      "nahj-letter-1",
+      "thaqalayn-32-1-156-3"
+    ],
+    "reason": "ʿAmmār expressly maintains the honour while contesting the appeal. The accounts attributed to ʿAlī likewise allow sharp political disagreement alongside respect. The title therefore cannot decide whom to follow in battle.",
+    "pin": "71b8e0f7ac1808563aef8a85b70615c73661c0514bb15b158031893c50a9b491"
+  },
+  {
+    "id": "siffin-responsibility",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-2916a",
+      "nahj-letter-58",
+      "thaqalayn-12-1-1-270"
+    ],
+    "reason": "The prediction concerning ʿAmmār bears directly on the responsibility of a force. The variation between direct address and reported prediction leaves the separate question of what each soldier understood untouched.",
+    "pin": "4e84018a2d2c44a7abf42e416b7b222f9620350f385f34530a4ab47db7ff7cb3"
+  },
+  {
+    "id": "delayed-pledge",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-4240",
+      "nahj-letter-62",
+      "thaqalayn-8-1-341-1"
+    ],
+    "reason": "The grievance and later cooperation appear together in Bukhārī. Preserving communal stability offers a plausible reason for restraint even if the reported compulsion cannot be securely dated.",
+    "pin": "62496d3cc9c2ffa8fc1d4c04154b1deb09a8991a6f5b6f36a45ccb74c5137280"
+  },
+  {
+    "id": "successor-precedents",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-7218",
+      "almizan-42-38",
+      "thaqalayn-1-4-126-1",
+      "thaqalayn-12-1-16-1"
+    ],
+    "reason": "ʿUmar’s two precedents show how he understood his options. The two Sunni versions return to Ibn ʿUmar. The Twelver evidence for designation challenges his historical premise without changing what he presented as permissible.",
+    "pin": "9c3364b3957b7bf527dd220e95a1813ffd52541a589de65a8c02c3778710a30c"
+  },
+  {
+    "id": "wudu-feet",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-159",
+      "kafi-3-1-19-8",
+      "tebyan-5-6",
+      "tahdhib-28"
+    ],
+    "reason": "The syntactic argument and a demonstration together give wiping a substantive basis. The washing account remains significant counterevidence. Repetition in later collections adds evidence about legal reception without multiplying witnesses.",
+    "pin": "bdedba2c9dfac92495d7a5f70dae4651b1b72ce1282af8000351f650319cd887"
+  },
+  {
+    "id": "dry-ablution",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-338",
+      "kafi-3-1-40-1",
+      "faqih-dry"
+    ],
+    "reason": "A demonstration on limited areas answers the whole-body proposal more directly than analogy to washing. Remaining disagreements over technique do not restore the requirement to cover the body.",
+    "pin": "0c8734401e86270bdc256a002153f93e0d7d578002fc54d325de980292b95b2a"
+  },
+  {
+    "id": "combined-prayers",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-705d",
+      "kafi-3-4-9-1"
+    ],
+    "reason": "A report expressly excluding fear and rain defeats their universal necessity. The Twelver combination account supports the practice. The permissible circumstances and the regularity of combination remain distinct legal questions.",
+    "pin": "7b14d87d65d702058ceeffaa8a8185a1dd90b4f98a56b981cb14e4b75f909741"
+  },
+  {
+    "id": "temporary-marriage",
+    "status": "Upheld",
+    "refs": [
+      "muslim-1406d",
+      "kafi-5-3-94-3",
+      "tebyan-4-24"
+    ],
+    "reason": "The prohibition report supplies a chronology that the verse lacks. The rival account of continuing permission makes the date and scope of repeal consequential. The wording in 4:24 alone cannot establish a subsequent prohibition.",
+    "pin": "afc1c56bdb9828f10879124a1a814f53661b87be6843db6ae81405dda0ff006a"
+  },
+  {
+    "id": "fasting-dawn",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-1916",
+      "thaqalayn-4-2-18-5"
+    ],
+    "reason": "The correction of the cord experiment and the comparison to spread fabric agree on what the worshipper observes. The image concerns the horizon. Identifying that event locally still requires observation or a reliable timetable.",
+    "pin": "e01c0077484627dbf2be857a803d9ed360b232f67c1fb115d5d6e48e5aaf7f51"
+  },
+  {
+    "id": "travel-prayer",
+    "status": "Upheld",
+    "refs": [
+      "muslim-686a",
+      "faqih-travel"
+    ],
+    "reason": "A direct response to the safe-travel case weighs more than inferring necessity from a description of danger. Distance, duration and whether shortening is mandatory remain outside this result.",
+    "pin": "5c4e93ab6b5322ba9842d7536a639dcb9e76feb54062c68aa2b1581d3cca6a13"
+  },
+  {
+    "id": "khums-gains",
+    "status": "Narrowed",
+    "refs": [
+      "kafi-1-4-130-12",
+      "tebyan-8-41",
+      "bukhari-53"
+    ],
+    "reason": "The income cases in al-Kāfī supply a concrete extension beyond battle. Bukhārī’s delegation account uses a term for gain whose English heading favours booty. It offers limited support for a general duty and cannot independently establish an annual calculation.",
+    "pin": "9400d1a906048c1abb66c64c8d22f523cd8405851a1671bbda1f0235d3c727d5"
+  },
+  {
+    "id": "food-scripture",
+    "status": "Narrowed",
+    "refs": [
+      "kafi-6-5-16-2",
+      "bukhari-5507",
+      "tebyan-5-5"
+    ],
+    "reason": "A grain gloss can restrict legal practice within a tradition. The broader term in the verse does not itself contain that restriction. Particular foods still require examination under the other dietary rules.",
+    "pin": "0ddcb4715f4b52c2874abe62db486b71391b78f45edc3f91af4b2caf8218f8f3"
+  },
+  {
+    "id": "divorce-home",
+    "status": "Upheld",
+    "refs": [
+      "muslim-1480a",
+      "thaqalayn-6-2-28-5"
+    ],
+    "reason": "Final divorce explains why the relocation account need not govern a revocable separation. The distinction in the Imam’s response preserves the force of the residence protection during the waiting period.",
+    "pin": "7716ec5110cc7eefe29c0bee423f2ac259d4f546bc6390a367dfbc80cda224a2"
+  },
+  {
+    "id": "oath-expiation",
+    "status": "Upheld",
+    "refs": [
+      "malik-22-12",
+      "thaqalayn-7-7-16-8"
+    ],
+    "reason": "Both applications retain the inability condition even as they discuss different details of expiation. Variation over the remedies or consecutive days cannot make fasting an unrestricted first choice.",
+    "pin": "5091701ef701202bf29292368751642dec50ec8ea6541aaaeeb10516cabd1a77"
+  },
+  {
+    "id": "kufa-letters",
+    "status": "Upheld",
+    "refs": [
+      "tarikh-4-262",
+      "irshad-2-38",
+      "tabari-4-262"
+    ],
+    "reason": "The disagreement between about 53 and 150 sheets prevents a precise document count. Even agreement on sheets could not yield a headcount without knowing which senders shared or repeated a letter.",
+    "pin": "2e4b89882868a9127b76e151c8a6852b9597a9e81ac34223cca93728e9ca7b32"
+  },
+  {
+    "id": "hurr-prayer",
+    "status": "Upheld",
+    "refs": [
+      "tarikh-4-303",
+      "tarikh-4-304",
+      "thaqalayn-29-1-30-1"
+    ],
+    "reason": "Leadership of both groups in prayer is compatible with al-Ḥurr’s continuing orders. Conduct after prayer is a better test of military allegiance than the arrangement of the congregation.",
+    "pin": "0a99cd9d476a8d41a72c99a47742fa8d5709a41da51dc14083e2baf32f612d25"
+  },
+  {
+    "id": "route-blocked",
+    "status": "Narrowed",
+    "refs": [
+      "tarikh-4-303",
+      "tarikh-4-304",
+      "thaqalayn-29-1-30-1"
+    ],
+    "reason": "Advice to turn back and obstruction at a particular moment can coexist. The attempted departure is the stronger test of freedom to withdraw. It cannot establish identical conduct by al-Ḥurr throughout the journey.",
+    "pin": "28642a53046a63e014ca5f5235b952e345bf16a5d5a20e7da86316c30084915b"
+  },
+  {
+    "id": "yazid-pledge",
+    "status": "Upheld",
+    "refs": [
+      "tarikh-4-311",
+      "irshad-2-86",
+      "thaqalayn-29-1-30-1"
+    ],
+    "reason": "A reservation of judgment after a pledge defeats the proposed guarantee. Neither the earlier demand in Medina nor the later water order supplies missing terms of safe passage.",
+    "pin": "ce852a88aa3c1354bc0087b07a6bef88cf604068e30c4b38ed5704e8269afeef"
+  },
+  {
+    "id": "water-order",
+    "status": "Narrowed",
+    "refs": [
+      "tabari-water-5-412",
+      "irshad-2-86",
+      "tarikh-4-311",
+      "tarikh-4-312"
+    ],
+    "reason": "An instruction followed by a deployment is strong evidence of deliberate obstruction. Agreement may reflect a shared account. Alternate editions of al-Ṭabarī cannot establish independent corroboration or prove that no water ever passed.",
+    "pin": "497ad81e6de75e1ef383561b1d2e52d44213b4d5914f05dee6f62bfebed621a2"
+  },
+  {
+    "id": "negotiation-terms",
+    "status": "Upheld",
+    "refs": [
+      "tarikh-4-312",
+      "tarikh-4-313",
+      "irshad-2-87",
+      "thaqalayn-29-1-30-1"
+    ],
+    "reason": "The reported inability to hear the negotiation weakens claims to precise terms. ʿUqba’s denial directly contests two proposals. A later account of the governor’s reaction cannot settle what was privately offered.",
+    "pin": "8b2667fcc0e4e4373c53a5099114747333467dc5a577caba0681e5bbc0e380ba"
+  },
+  {
+    "id": "ashura-eve",
+    "status": "Upheld",
+    "refs": [
+      "tarikh-4-316",
+      "tarikh-4-317",
+      "thaqalayn-29-1-30-1"
+    ],
+    "reason": "The announcement leaves submission as a future condition. A request for time and the subsequent release of companions give no basis to infer that surrender had already been accepted.",
+    "pin": "c4d473ffc6314792f5fb538119c823b47b0457f4afea27e92ab583c893e33e67"
+  },
+  {
+    "id": "companions-choice",
+    "status": "Upheld",
+    "refs": [
+      "tarikh-4-318",
+      "irshad-2-91",
+      "thaqalayn-29-1-30-1"
+    ],
+    "reason": "The general release gives the companions a new choice. A personal condition agreed with one participant may explain his departure without turning loyalty into an order binding everyone.",
+    "pin": "e025583833aa12737ef7e30ff4ef0a331dc816c8c72f8b2713eae56c44b9a40d"
+  },
+  {
+    "id": "hurr-return",
+    "status": "Upheld",
+    "refs": [
+      "tarikh-4-304",
+      "irshad-2-99",
+      "thaqalayn-29-1-30-1"
+    ],
+    "reason": "The early obstruction and later crossing explain why repentance appears in the story. Sympathy before the change is possible, but continuous practical support would leave the obstruction unexplained.",
+    "pin": "c6d45c56925ff7ffb90987d2c247078df66ce8abc855aec4ab41b40e9d601366"
+  },
+  {
+    "id": "kufa-court",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-3748",
+      "irshad-2-114",
+      "irshad-2-115",
+      "tirmidhi-3775",
+      "kamil-11",
+      "ibnmajah-144"
+    ],
+    "reason": "Accounts of the court require separate speakers. The reports of the Prophet’s affection converge on Yaʿlā. They illuminate the gravity of the encounter without supplying an additional witness to its dialogue.",
+    "pin": "9c89b6795d33d255ff866a2606a9dc80139dd221a0fbfd5b15befbd9900e7316"
+  },
+  {
+    "id": "earth-inheritance",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-2889a",
+      "qummi-21-105",
+      "ibn-earth-inheritance"
+    ],
+    "reason": "The al-Qummī gloss gives a definite Mahdist application. A prediction about the reach of rule is less direct as interpretation of this verse. Restricting all righteous inheritors to the named group still needs an explicit limit.",
+    "pin": "1a358c747ffb31e9646997b97b689b3c581561f540a256a9605821797737c5e9"
+  },
+  {
+    "id": "religion-promise",
+    "status": "Upheld",
+    "refs": [
+      "muslim-2907a",
+      "thaqalayn-39-2-55-16"
+    ],
+    "reason": "The agent appears in al-Ṣādiq’s reported explanation. A Sunni report about the duration of triumph addresses a different question. It cannot confirm or refute that identification from the wording of 9:33.",
+    "pin": "b0a5cac9fce354dd8f5666e5e85185ae75b4dfd75ce752884422a510328b3cb3"
+  },
+  {
+    "id": "selective-return",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-6530",
+      "qummi-2-131",
+      "qummi-2-36",
+      "thaqalayn-12-1-16-1"
+    ],
+    "reason": "The contrast with the universal gathering in 18:47 gives selective return a textual rationale. A subgroup called forward during a larger judgement also fits selection. The cited contrast does not fix the order of events conclusively.",
+    "pin": "6ab96d137ee945af26b2e7173a6ae5062bf1cb8b4971624f170435c99961491c"
+  },
+  {
+    "id": "hour-knowledge",
+    "status": "Upheld",
+    "refs": [
+      "bukhari-50",
+      "thaqalayn-39-2-33-6"
+    ],
+    "reason": "The distinction between signs and exact time remains intact in the Gabriel account. The analogy concerning the Qāʾim extends the warning against date setting without equating the two events.",
+    "pin": "b5a6c8697d3a72b8264cdd14c49e0a16f99bccc9e80ee564d0b5508b332bfbf2"
+  },
+  {
+    "id": "jesus-death",
+    "status": "Narrowed",
+    "refs": [
+      "bukhari-3448",
+      "burhan-2-197",
+      "muslim-155a"
+    ],
+    "reason": "The context and the interpretation attributed to al-Bāqir favour Jesus’ death. Abū Hurayra’s application reinforces that reading as Companion interpretation. A descent prediction by itself cannot decide the pronoun, and the individual deathbed reading remains grammatically possible.",
+    "pin": "5febdd3b9bc99239783d1e789438569c92d9bfb196bf38b785244dc774316c8b"
+  },
+  {
+    "id": "jesus-sign",
+    "status": "Narrowed",
+    "refs": [
+      "muslim-156",
+      "thaqalayn-27-1-30-6",
+      "thaqalayn-12-1-16-1"
+    ],
+    "reason": "Jābir’s report gives evidence of a future appearance independently of the birth argument. The identification of the commander as the Mahdi comes through the Twelver passages. The Sunni account leaves him unnamed.",
+    "pin": "41f86d9f355b509225fc3c79f0d7dec0087f40544d7eec97b7f078127a635911"
+  },
+  {
+    "id": "mahdi-lineage",
+    "status": "Upheld",
+    "refs": [
+      "abudawud-4284",
+      "kafi-1-4-126-1",
+      "kamil-10"
+    ],
+    "reason": "A narrower line through al-Ḥusayn can refine the description through Fāṭimah. The detailed succession narrative adds identifying information. Its specificity cannot be attributed to the lineage clause alone.",
+    "pin": "84b0cef3540d9745b926220b6f9e181af059822484b82bb259e7b925249f621d"
+  },
+  {
+    "id": "mahdi-name",
+    "status": "Upheld",
+    "refs": [
+      "abudawud-4282",
+      "abudawud-4284",
+      "kafi-1-4-126-1"
+    ],
+    "reason": "The naming clause varies across the cited forms. A family list can support a proposed identification without supplying missing words in a shorter transmission. The variation does not demonstrate intentional editing.",
+    "pin": "0ee3d9aeb2d9575dff0e2bc42d1c43420707d64c7cebcbeb7711a91a8c85320c"
+  },
+  {
+    "id": "absence-birth",
+    "status": "Upheld",
+    "refs": [
+      "abudawud-4284",
+      "kafi-1-4-80-1",
+      "kafi-1-4-80-5",
+      "kafi-1-4-126-1"
+    ],
+    "reason": "Predictions of disagreement make later uncertainty intelligible. Neither those predictions nor an ancestry description supplies the separate, dated observation necessary to attest a particular birth.",
+    "pin": "bedc4336222a7591144fdffbdc3ea2e245a2f1545d40a0cd67a93c7a82c718ac"
+  },
+  {
+    "id": "reappearance-date",
+    "status": "Upheld",
+    "refs": [
+      "kafi-1-4-82-1",
+      "abudawud-4285"
+    ],
+    "reason": "A duration of rule would start after the appearance being predicted. A warning against date setting adds a further objection. The reports supply no defensible starting point for a present deadline.",
+    "pin": "e9c765b7e5cbd017757ca3892ac403d07b77dcb0171b0c6d8eea077d58d1ef16"
+  }
+]

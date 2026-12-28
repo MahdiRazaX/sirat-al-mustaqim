@@ -78,6 +78,7 @@ function Directory({studies,mizan,heritage,originalsOnly=false}:DirectoryProps) 
             <strong>{count}</strong> {label}
           </button>)}
       </div>
+      <Link href="/mizan/review/">Review the findings with expanded evidence →</Link>
       {!originalsOnly&&<details className="dl-fold dl-scope">
         <summary>How do the {originals.size} original debates fit in?</summary>
         <p>The collection began with {originals.size} debates. We added {verseCount} verse studies and {extended.size} further questions. Each of the {topics.length} studies weighs one claim. A finding favours an argument on that claim. An open question has no clear winner.</p>

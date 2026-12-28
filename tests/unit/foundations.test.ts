@@ -1,3 +1,5 @@
+import {cumulative} from "../../apps/web/lib/cumulative";
+import proposals from "../../apps/web/lib/cumulative.json";
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
@@ -143,4 +145,27 @@ test("All sixty comparisons resolve to two traditions and a matching review",()=
   assert.equal(byId.get("thaqalayn-29-1-30-1")?.links.length,7);
   assert.equal(byId.get("malik-22-12")?.locator,"Book 22 · Arabic 1024 · English 12");
   assert.equal(reportKey("https://sunnah.com/malik/22"),undefined);
+});
+
+test("cumulative findings match the exact dossier, both traditions and all 100 study IDs",()=>{
+  assert.equal(proposals.length,100);
+  assert.equal(new Set(proposals.map(r=>r.reason)).size,100);
+  assert.deepEqual(new Set(proposals.map(r=>r.id)),new Set(series.map(s=>s.id)));
+  const counts=new Map<string,number>();
+  for(const s of rows){
+    const d=collectionDossier(s)!;
+    const note=cumulative(d);
+    assert.ok(note,s.id);
+    assert.equal(note.status==="Open",d.decision.open);
+    counts.set(note.status,(counts.get(note.status)??0)+1);
+    assert.equal(new Set(note.refs).size,note.refs.length);
+    assert.ok(["Sunni","Twelver Shia"].every(t=>note.evidence.some(r=>r.tradition===t)));
+    assert.ok(note.evidence.every(r=>r.edition&&r.locator&&r.url.startsWith("https://")));
+    assert.ok(d.test.challenge&&d.decision.test);
+    const stale=structuredClone(d);
+    stale.sources[0].ref.locator+=" (changed)";
+    assert.equal(cumulative(stale),null);
+    assert.equal(cumulative({...d,decision:{...d.decision,winner:"Changed"}}),null);
+  }
+  assert.deepEqual(Object.fromEntries(counts),{Upheld:61,Narrowed:34,Open:5});
 });
