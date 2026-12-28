@@ -40,16 +40,29 @@ export function useVersePosition(ready:boolean,surah:number,ayah:number|null){
     const save=(verse:number)=>remember({label:"Quran "+surah+":"+verse,href:readerURL(surah,verse)});
     if(ayah){save(ayah);return}
     const rows=Array.from(document.querySelectorAll<HTMLElement>('.quran-source-verse[id^="verse-'+surah+'-"]'));
-    let timer=0;
+    let timer=0,anchored=false;
+    function anchor(){
+      const target=rows.find(el=>"#"+el.id===location.hash);
+      anchored=!!target;
+      if(target)save(Number(target.id.split("-").pop()));
+    }
+    function release(){anchored=false}
     function read(){
+      if(anchored)return;
       const line=window.innerHeight*.32;
       const current=rows.find(el=>{const box=el.getBoundingClientRect();return box.top<=line&&box.bottom>line});
       if(current)save(Number(current.id.split("-").pop()));
     }
     function schedule(){window.clearTimeout(timer);timer=window.setTimeout(read,260)}
+    const controller=new AbortController(),signal=controller.signal;
+    anchor();
     schedule();
-    window.addEventListener("scroll",schedule,{passive:true});
-    return ()=>{window.clearTimeout(timer);window.removeEventListener("scroll",schedule)};
+    for(const type of ["wheel","touchstart","pointerdown","keydown"]){
+      window.addEventListener(type,release,{passive:true,signal});
+    }
+    window.addEventListener("hashchange",anchor,{signal});
+    window.addEventListener("scroll",schedule,{passive:true,signal});
+    return ()=>{window.clearTimeout(timer);controller.abort()};
   },[ready,surah,ayah]);
 }
 

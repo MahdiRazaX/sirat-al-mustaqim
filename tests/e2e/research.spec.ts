@@ -74,7 +74,13 @@ test("browser-only history, bookmarks and notes",async({page})=>{
   await expect(page.locator("#verse-33-33")).toBeVisible();
   await fits(page);
   await open(page,"/quran/2/#verse-2-255");
+  await page.evaluate(()=>document.fonts.ready);
+  const position=()=>page.locator("#verse-2-255").evaluate(el=>Math.abs(el.getBoundingClientRect().top));
+  await expect.poll(position).toBeLessThan(100);
   await expect.poll(()=>page.evaluate(()=>localStorage.getItem("sirat:recent:v1"))).toContain("surah=2&ayah=255");
+  await page.keyboard.press("ArrowDown");
+  await page.locator("#verse-2-256").evaluate(el=>el.scrollIntoView({block:"start",behavior:"instant"}));
+  await expect.poll(()=>page.evaluate(()=>localStorage.getItem("sirat:recent:v1"))).toContain("surah=2&ayah=256");
   await open(page,route+"?view=path");
   await page.getByRole("button",{name:"Turn off and erase history"}).click();
   await expect(page.getByRole("button",{name:"Remember my place"})).toBeVisible();

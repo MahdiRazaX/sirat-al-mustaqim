@@ -193,20 +193,50 @@ function Reader({ requested, legacyWordLink = false, initial }: { requested: Req
     else errorNotice.current?.focus();
   }, [data, current?.error]);
 
-  // A chapter may render after the router has already tried to resolve a verse fragment.
+  // A late font swap or hydration higher up a long chapter can shift a deep link
+  // by several verses. Keep the target aligned until the reader takes control.
   useEffect(() => {
     if (!data || ayah !== null) return;
-    const anchor = window.location.hash.slice(1);
-    if (!anchor.startsWith("verse-" + surah + "-")) return;
-    const target = document.getElementById(anchor);
-    if (!target || !reader.current?.contains(target)) return;
-    let cancelled = false;
-    void document.fonts.ready.then(() => {
-      if (cancelled || window.location.hash !== "#" + anchor) return;
-      target.querySelector<HTMLAnchorElement>(".quran-verse-reference")?.focus({ preventScroll: true });
-      target.scrollIntoView({ block: "start", behavior: "instant" });
-    });
-    return () => { cancelled = true; };
+    let clean=()=>{};
+    function land(){
+      clean();
+      const anchor=window.location.hash.slice(1);
+      if(!anchor.startsWith("verse-"+surah+"-"))return;
+      const target=document.getElementById(anchor);
+      const container=reader.current;
+      if(!target||!container?.contains(target))return;
+      const controller=new AbortController();
+      const signal=controller.signal;
+      let frame=0;
+      function align(){
+        if(!signal.aborted && window.location.hash==="#"+anchor && target?.isConnected){
+          target.scrollIntoView({block:"start",behavior:"instant"});
+        }
+      }
+      function schedule(){
+        cancelAnimationFrame(frame);
+        frame=requestAnimationFrame(align);
+      }
+      const watch=new ResizeObserver(schedule);
+      const limit=window.setTimeout(()=>controller.abort(),4500);
+      signal.addEventListener("abort",()=>{
+        watch.disconnect();
+        clearTimeout(limit);
+        cancelAnimationFrame(frame);
+      },{once:true});
+      clean=()=>controller.abort();
+      for(const kind of ["wheel","touchstart","pointerdown","keydown"]){
+        window.addEventListener(kind,clean,{signal,passive:true});
+      }
+      watch.observe(container);
+      target.querySelector<HTMLAnchorElement>(".quran-verse-reference")?.focus({preventScroll:true});
+      align();
+      void document.fonts.ready.then(()=>{if(!signal.aborted)schedule()});
+      window.addEventListener("load",schedule,{signal,once:true});
+    }
+    land();
+    window.addEventListener("hashchange",land);
+    return ()=>{clean();window.removeEventListener("hashchange",land)};
   }, [surah, ayah, data]);
 
   function navigate(nextSurah: number, nextAyah: number | null = null) {
