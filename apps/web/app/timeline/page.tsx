@@ -1,5 +1,6 @@
 import {EraNavigation} from "./era-navigation";
 import {forTimeline} from "../../lib/calendar-context";
+import {CalendarLinks} from "../../components/prophet-connections";
 import Link from "next/link";
 import {events,people} from "../../lib/history";
 import {topics} from "../../lib/topics";
@@ -17,6 +18,7 @@ export default function Timeline(){
   <EraNavigation current="history"/>
   <p className="section-kicker">Turath · 622–680 CE</p><h1>Early Islamic history</h1>
   <p>Follow twelve events and the lives connected to them. The dates link to historical references. The related debates explore questions of meaning and authority.</p>
+  <nav className="cross-time" aria-label="Other timelines"><Link href="/prophets/">Lives of the Prophets →</Link><Link href="/calendar/">Islamic calendar →</Link></nav>
   <Link className="history-entry" href="/research/?view=explore">Follow one person through the timeline →</Link>
   <Link className="history-entry" href="/turath/history/">Compare five events in Sunni and Twelver Shia sources →</Link>
   <Link className="history-entry" href="/timeline/household/">Follow the Prophet and his household · Fourteen lives →</Link>
@@ -28,6 +30,7 @@ export default function Timeline(){
     <h2>{title}</h2><p>{text}</p>
     {account && <Link className="history-entry" href={"/turath/history/#"+account}>Compare the accounts →</Link>}
     <HistoricalLinks items={eventCitations(anchor,year)}/>
+    <CalendarLinks event={anchor}/>
     <nav className="study-links" aria-label={title+" · related pages"}>
       {ids.map(id=><Link key={id} href={"/people/"+id+"/"}>{people.find(p=>p.id===id)?.short}</Link>)}
       {forTimeline(anchor).map(e=><Link key={e.id} prefetch={false} href={"/calendar/"+e.id+"/"}>{e.rule} · {e.title}</Link>)}
@@ -36,3 +39,4 @@ export default function Timeline(){
   </article>)}
  </div>;
 }
+

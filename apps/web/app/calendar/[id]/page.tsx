@@ -58,6 +58,6 @@ export default async function Occasion(props:Props){
     <details><summary>Calendar record</summary><p>Shia Jafari Calendar · 29 December 2026 export · Recurring observances, line {e.line}. Civil Hijri calculation · {occurrences.filter(r=>r.event.id===e.id).length} occurrences in 2025–2032. AI-assisted reference check. Local practice can differ.</p></details>
    </aside>
   </div>
-  <nav className="cal-links" aria-label="Browse further"><Link href="/calendar/">Upcoming dates</Link><Link href="/calendar/?view=all">All occasions</Link><Link href="/timeline/">Timeline</Link><Link href="/quran/stories/">Quran stories</Link></nav>
+  <nav className="cal-links" aria-label="Browse further"><Link href="/calendar/">Upcoming dates</Link><Link href="/calendar/?view=all">All occasions</Link><Link href="/calendar/readings/">Connected calendar readings</Link><Link href="/book/">Illustrated book</Link><Link href="/timeline/">Timeline</Link><Link href="/quran/stories/">Quran stories</Link></nav>
  </div>;
 }

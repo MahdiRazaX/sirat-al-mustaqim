@@ -146,3 +146,7 @@
   .chronicle-line button { font-size:14px; }
   .chronicle .chronicle-kicker { font-size:11px; }
 }
+
+.chronicle-plate { margin:5px 0 14px }
+.chronicle-plate img { display:block; width:100%; height:auto; aspect-ratio:756/329 }
+.chronicle-plate figcaption { text-align:right; color:#635743; font-size:14px; font-style:italic; margin:3px 0 }

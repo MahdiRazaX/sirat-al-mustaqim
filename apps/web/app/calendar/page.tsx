@@ -16,6 +16,7 @@ export default function CalendarPage(){
    <div><p>Turath · Commemorations</p><h1>Shia calendar</h1></div>
    <span lang="ar" dir="rtl">التقويم الهجري</span>
   </header>
+  <nav className="cal-links" aria-label="Calendar collections"><Link href="/calendar/readings/">Explore connected calendar readings →</Link></nav>
   <Suspense fallback={<p className="cal-intro">Calculated Hijri dates · Local sightings may differ.</p>}><Calendar/></Suspense>
   <noscript><h2>All occasions by Hijri month</h2>
    {months.map((month,i)=><section key={month}><h3>{month}</h3>
@@ -28,7 +29,7 @@ export default function CalendarPage(){
    <h2>About these dates</h2>
    <p>We use the civil Hijri calculation for 2025–2032. Check local moon announcements before observing a date. A named night starts at local sunset on the Gregorian date shown. No sunset time is inferred.</p>
    <p>Each entry links to a calendar or text that records its observance. Anniversaries can differ from historical accounts. Only entries with a supporting reference appear here.</p>
-   <nav><Link href="/timeline/">Historical timeline</Link><Link href="/quran/stories/">Quran story index</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link></nav>
+   <nav><Link href="/calendar/readings/">Connected calendar readings</Link><Link href="/book/">Illustrated book</Link><Link href="/prophets/">Lives of the Prophets</Link><Link href="/timeline/">Historical timeline</Link><Link href="/quran/stories/">Quran story index</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link></nav>
   </footer>
  </div>;
 }

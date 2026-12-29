@@ -22,6 +22,7 @@ export default function Page(){
     </header>
     <nav className="fw-back" aria-label="Compare word families">
       <Link href="/dalalah/compare/?root=nafs">Compare “ourselves” · 3:61 →</Link>
+      <Link href="/book/salih-and-the-calf/#compare">One man or a group? · 54:29 and 26:157 →</Link>
       <Link href="/dalalah/compare/?root=purity">Compare purification · 33:33 →</Link>
     </nav>
     <WordFinder/>

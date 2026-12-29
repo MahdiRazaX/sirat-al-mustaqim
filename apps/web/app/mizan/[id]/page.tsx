@@ -1,3 +1,7 @@
+import {studyLinks} from "../../../lib/collection-index";
+import {ReadingLinks} from "../../../components/reading-links";
+import {BookLinks} from "../../../components/book-links";
+import {CalendarLinks} from "../../../components/prophet-connections";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
@@ -28,5 +32,5 @@ export default async function Page(props: Props) {
     studies: data.studies.filter(s => s.id === topic.id),
     editions: data.editions.filter(e => e.id === topic.id),
   };
-  return <SourceStudies module="Mizan" initialId={topic.id} initial={initial}/>;
+  return <><SourceStudies module="Mizan" initialId={topic.id} initial={initial}/><div className="cross-studies"><BookLinks study={topic.id}/><ReadingLinks items={studyLinks.get(topic.id)} label="Related episodes and readings"/><CalendarLinks study={topic.id}/></div></>;
 }

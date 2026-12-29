@@ -1,3 +1,5 @@
+import {verseLinks} from "../../../lib/collection-index";
+import {chaptersByVerse,chapterPath} from "../../../lib/book";
 import {familyOf,familyPath} from "../../../lib/word-families";
 import Link from "next/link";
 import {notFound} from "next/navigation";
@@ -109,6 +111,8 @@ export default async function WordPage({params}:Props){
         {reading&&<Link href={"/turath/#"+reading.id+"-sources"}>Sources in Turath</Link>}
         {note.deep&&note.deep!==id&&<Link href={termPath(note.deep)}>Extended study · {notesById.get(note.deep)?.gloss}</Link>}
         {siblings.filter(([key])=>key!==note.deep).map(([key,name])=><Link key={key} href={termPath(key)}>{name} · {verse}</Link>)}
+        {chaptersByVerse.get(verse)?.map(c=><Link key={c.id} href={chapterPath(c)} prefetch={false}>Book · {c.title}</Link>)}
+        {verseLinks.get(verse)?.filter(l=>l.href.startsWith("/book/imams/")).map(l=><Link key={l.href} href={l.href} prefetch={false}>{l.label}</Link>)}
         <Link href="/dalalah/">All word studies →</Link>
       </aside>
     </div>

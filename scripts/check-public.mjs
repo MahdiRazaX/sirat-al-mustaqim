@@ -23,7 +23,7 @@ assert.equal(paths.filter(p=>/^\/quran\/\d+\/\d+\/$/.test(p)).length,6236);
 assert.ok(paths.filter(p=>p.startsWith("/turath/reading/")).length>=352);
 assert.equal(paths.filter(p=>/^\/timeline\/household\/[^/]+\/$/.test(p)).length,14);
 const calendar=JSON.parse(await readFile("apps/web/lib/observances-data.json","utf8"));
-assert.equal(paths.filter(p=>/^\/calendar\/[^/]+\/$/.test(p)).length,calendar.entries.length);
+assert.equal(paths.filter(p=>/^\/calendar\/[^/]+\/$/.test(p)&&p!=="/calendar/readings/").length,calendar.entries.length);
 for(const e of calendar.entries)assert.ok(paths.includes("/calendar/"+e.id+"/"),e.id);
 assert.equal(paths.filter(p=>/^\/quran\/stories\/[^/]+\/$/.test(p)).length,39);
 for(const [path,marker] of [["/","Upcoming dates"],["/calendar/","Shia calendar"],

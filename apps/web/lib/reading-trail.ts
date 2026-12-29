@@ -3,7 +3,7 @@ export type Visit={href:string;label:string};
 export function validPlace(href:string){
   const v=/^\/quran\/\?surah=(\d{1,3})&ayah=(\d{1,3})$/.exec(href);
   if(v)return Number(v[2])>0&&Number(v[2])<=(chapters[Number(v[1])-1]?.ayahCount??0);
-  return /^\/(?:mizan|dalalah|turath\/(?:reports|dossiers|witnesses))\/[a-z0-9-]+\/$/.test(href)||
+  return /^\/book\/[a-z0-9-]{1,70}\/$/.test(href)||/^\/(?:mizan|dalalah|turath\/(?:reports|dossiers|witnesses))\/[a-z0-9-]+\/$/.test(href)||
     /^\/research\/\?(?:path=[a-z-]+&step=[1-9]|view=compare&study=[a-z0-9-]+(?:&mode=(?:sunni|shia|quran|authenticated))?)$/.test(href);
 }
 export function trail(raw:string|null):Visit[]{

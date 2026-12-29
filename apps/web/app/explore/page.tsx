@@ -1,6 +1,7 @@
 import {searchQuranStories,storyPath} from "../../lib/quran-stories";
 import {observances} from "../../lib/observances";
 import {occasionMatches,occasionLink} from "../../lib/calendar";
+import {TimeSearch,VerseJourneys} from "../../components/prophet-connections";
 import {LinkedGuides} from "../../components/turath-matches";
 import Link from "next/link";
 import {WordHits} from "../../components/word-finder";
@@ -54,6 +55,7 @@ function VerseFile({index,row}:{index:TextIndex;row:VerseRow}){
    {debates.length>0&&<RelatedMizan ids={debates}/>}
    {accounts.length>0&&<nav className="fw-back">{accounts.map(a=><Link key={a.href} href={a.href}>{a.name} →</Link>)}</nav>}
   </section>}
+  <VerseJourneys verse={row.ref}/>
   <LinkedGuides verse={row.ref}/>
   <section><h2>Read the commentaries</h2><Commentaries verse={row.ref}/></section>
   <section><h2>Words in this verse</h2>
@@ -167,6 +169,7 @@ export default async function Index({searchParams}:Props){
    {dates.slice(0,2).map(e=><Link key={e.id} prefetch={false} href={occasionLink(e.id)}>{e.title} · {e.rule}</Link>)}
    {dates.length>2&&<Link href={"/calendar/?q="+encodeURIComponent(query)}>All {dates.length} occasions →</Link>}
   </nav>}
+  <TimeSearch query={params.get("q")||""}/>
   <WordHits query={params.get("word")||params.get("q")||params.get("pair")||""}/>
   <nav className="fw-back fw-quick"><Link href="/dalalah/">Dalālah · Word studies</Link><Link href={qlink("24:35")}>24:35</Link><Link href={route+"?q=نور"} lang="ar" dir="rtl">نور</Link><Link href={route+"?view=letters"}>Opening letters</Link><Link href={route+"?view=pairs"}>Shared phrases</Link><Link href={plink("على نور")}>Compare “upon light”</Link></nav>
   <div id="results">{active?(data?<Results index={data.index} params={params}/>:<p role="status">The verified Quran snapshot is unavailable. <Link href={route}>Read the source studies</Link></p>):<>
@@ -185,3 +188,4 @@ export default async function Index({searchParams}:Props){
   <TextMethod/><SourceCredit/>
  </div>;
 }
+

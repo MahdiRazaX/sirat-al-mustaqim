@@ -1,4 +1,7 @@
 import {forPerson} from "../../../../lib/calendar-context";
+import {imams} from "../../../../lib/collection-index";
+import {BookLinks} from "../../../../components/book-links";
+import {CalendarLinks} from "../../../../components/prophet-connections";
 import {notFound} from "next/navigation";
 import Link from "next/link";
 import {household} from "../../../../lib/household";
@@ -63,6 +66,12 @@ export default async function Life(props:Props){
      <nav aria-label="Compare the chapter opening" className="hh-links">
       {dates.map((item,i)=><a key={item.url} href={item.url}>Al-Kāfī 1/4/{life.chapter} · {i===0?"English":"Arabic"} ↗</a>)}
      </nav>
+    {imams.filter(r=>r.id===p.id).map(r=><div className="cross-dates" key={r.id}><p>The Quran and the Twelve Imams</p>
+     <Link href={r.href}>{r.title} · {r.verses[0]} →</Link></div>)}
+    <BookLinks person={p.id}/>
+     <CalendarLinks person={p.id}/>
+     {p.id==="husayn"&&<Link href="/prophets/husayn/">The Prophets and Imam Ḥusayn →</Link>}
+     {p.id==="muhammad"&&<Link href="/prophets/muhammad/">Read his life through the Quran →</Link>}
     </section>
    </div>
    <aside id="hh-sources" aria-label="Evidence">
@@ -102,3 +111,4 @@ export default async function Life(props:Props){
   </footer>
  </article>;
 }
+

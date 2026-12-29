@@ -1,3 +1,4 @@
+import {VerseJourneys} from "../../../../components/prophet-connections";
 import {notFound} from "next/navigation";
 import {chapters} from "../../../../lib/chapters";
 import {publicChapter,released} from "../../../../lib/public-reader";
@@ -22,5 +23,5 @@ export async function generateMetadata(props:Props){
 }
 export default async function Page(props:Props){
  const {book,ayah}=await read(props);
- return <SingleVerse chapter={book.number} ayah={ayah} initial={released?publicChapter(book.number,ayah):null}/>;
+ return <SingleVerse journeys={<VerseJourneys verse={book.number+":"+ayah}/>} chapter={book.number} ayah={ayah} initial={released?publicChapter(book.number,ayah):null}/>;
 }

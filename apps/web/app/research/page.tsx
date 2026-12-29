@@ -26,7 +26,8 @@ function Journey({path,step,rows,active}:{path:typeof paths[number];step:number;
       <div className="rp-overline">Guided reading</div>
       <h1>{path.title}</h1>
       <p>{path.intro}</p>
-      <nav className="rp-tabs" aria-label="Choose a reading journey">{paths.map(g=>
+      <nav className="rp-tabs" aria-label="Choose a reading journey">
+        <Link href="/book/">Illustrated book</Link>{paths.map(g=>
         <Link key={g.id} prefetch={false} href={readAt(g.id,1)} aria-current={g===path?"page":undefined}>{g.label}</Link>)}</nav>
     </header>
     <div className="rp-layout rp-reading" id="passage">

@@ -120,3 +120,26 @@
 }
 @media screen and (max-width:355px) { .phone-links a { font-size: 14px; } }
 @media print { .collection-rail,.phone-links { display:none; } }
+
+/* Date, biography and story links shared by the reading collections. */
+.site-main .cross-dates {
+ display:flex; flex-wrap:wrap; align-items:center; gap:0 22px; padding:15px 0;
+ line-height:1.32; border-top:1px solid var(--collection-line); margin-top:16px;
+}
+.site-main .cross-dates p {
+ width:100%; font:400 14px/1.4 var(--latin); letter-spacing:.09em;
+ text-transform:uppercase; color:#73542b; margin:0 0 5px;
+}
+.site-main .cross-dates a { display:inline-flex; align-items:center; min-height:44px; font-size:18px; padding:6px 0; }
+.site-main .cross-dates a:focus-visible { outline-color:var(--emerald); }
+.site-main .cross-studies { max-width:1150px; padding:0 var(--gutter) 32px; margin:auto; }
+.site-main .cross-verse .cross-dates { margin-top:10px; }
+.site-main .cross-verse .cross-dates a { font-size:17px; }
+.site-main .cross-time { display:flex; flex-wrap:wrap; gap:0 20px; margin-block:6px 18px; }
+.site-main .cross-time a { display:inline-flex; align-items:center; min-height:44px; }
+.home-collection .encyclopedia-search nav { flex-wrap:wrap; }
+.home-collection .encyclopedia-search nav a { display:inline-flex; min-height:44px; align-items:center; }
+.fb-related.cross-dates>p>a { display:inline; color:var(--emerald); padding:0; font:inherit; letter-spacing:inherit }
+.fb-related.cross-dates>a small { display:block; color:#635033; font-size:15px; line-height:1.4; margin:2px 0 6px; text-decoration:none }
+.site-main .fb-related.cross-dates>a { display:block }
+.quran-source-verse .fb-ayah { display:flex; align-items:center; min-height:44px; font:17px/1.4 var(--latin); padding-block:6px; color:var(--emerald) }

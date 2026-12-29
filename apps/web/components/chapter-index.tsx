@@ -26,6 +26,7 @@ export function ChapterIndex() {
       <Link href="/quran/3/61/">Mubāhalah · 3:61</Link>
       <Link href="/quran/24/35/">Light · 24:35</Link>
       <Link href="/search/">Search the translation</Link>
+      <Link href="/book/">Imam Ḥusayn in the Quran · Illustrated book</Link>
     </nav>
     <form className="surah-filter" onSubmit={event => {
       event.preventDefault();
@@ -51,3 +52,4 @@ export function ChapterIndex() {
     <p className="muted">Arabic text and chapter data from <a href="https://tanzil.net/docs/Quran_Metadata">Tanzil</a>. Human verification is pending. <Link href="/licenses/">Editions and credits</Link></p>
   </div>;
 }
+
