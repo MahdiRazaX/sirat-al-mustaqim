@@ -1,0 +1,31 @@
+.karbala-guide .hg-status,.hg-method p { color:var(--prophet-muted); font-size:16px }
+.karbala-guide .prophet-contents button { width:100%; min-height:44px; color:var(--emerald); font:inherit; font-size:18px; line-height:1.28; text-align:left; background:none; padding:10px 0; border:0; cursor:pointer }
+.karbala-guide .prophet-contents button[aria-pressed=true] { font-weight:bold; text-decoration:underline; text-underline-offset:.2em }
+.karbala-guide :is(summary,button):hover { text-decoration:underline; text-underline-offset:.17em }
+.karbala-guide summary { cursor:pointer; color:var(--emerald); padding:12px 0; font-size:17px }
+.karbala-guide .prophet-reading { margin-top:28px }
+.karbala-guide .hg-readings { grid-column:1; grid-row:1; min-width:0 }
+.hg-method p { padding-bottom:10px }
+.hg-item,.hg-start { border-top:1px solid var(--prophet-rail) }
+.hg-item>summary { list-style:none; position:relative; padding:18px 1.8em 19px 0 }
+.hg-item>summary::-webkit-details-marker { display:none }
+.hg-item>summary::after { position:absolute; right:0; top:50%; transform:translateY(-50%); font-size:26px; content:"+" }
+.hg-item[open]>summary::after { content:"−" }
+.hg-item>summary span { display:block }
+.hg-item>summary span:last-child,.hg-start h2 { font-size:clamp(25px,3cqi,34px); line-height:1.13; margin-top:6px; letter-spacing:-.02em }
+.hg-start { padding:20px 0 }
+.hg-start h2 { margin-bottom:12px }
+.hg-ranges .prophet-sources { margin-top:0 }
+.hg-item .prophet-links { border:0; gap:0 1em }
+.hg-item .prophet-links a { min-height:44px; display:inline-flex; align-items:center; padding-block:4px }
+.hg-item .hg-limit,.hg-pending { margin:12px 0 22px; padding:12px 18px; border-inline-start:2px solid var(--prophet-rail); background:#efecde; font-size:18px }
+.hg-limit b { display:block; color:var(--deep); margin-bottom:4px }
+.hg-item ul { list-style:none; padding:0; margin:6px 0 24px }
+.hg-item li a { display:inline-block; font-size:17px; line-height:1.35; padding-block:7px; text-underline-offset:4px }
+@container prophetic (max-width: 780px) {
+ .karbala-guide .prophet-reading { display:flex; flex-direction:column; margin-top:16px }
+ .karbala-guide .prophet-contents { order:2; width:100%; margin:26px 0 10px }
+ .karbala-guide .prophet-contents ol,.karbala-guide .prophet-contents h2 { display:none }
+ .karbala-guide .prophet-filters select { width:100%; max-width:100%; text-overflow:ellipsis }
+ .hg-item .hg-limit,.hg-pending { font-size:17px }
+}

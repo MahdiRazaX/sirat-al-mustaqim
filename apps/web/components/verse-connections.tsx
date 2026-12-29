@@ -67,7 +67,7 @@ function Studies({connections:c}:{connections:Connections}){
    </details>
   </article>)}</>;
 }
-export function VerseConnections({verse,studies,witnesses,contexts}:{verse:Verse;studies:VerseStudy[];witnesses:unknown;contexts:unknown}){
+export function VerseConnections({verse,studies,witnesses,contexts,journeys}:{journeys?:React.ReactNode;verse:Verse;studies:VerseStudy[];witnesses:unknown;contexts:unknown}){
  const ref=verse.surah+":"+verse.ayah;
  const c=connectedVerse(ref,studies);
  const people=householdFor({verse:ref});
@@ -123,6 +123,7 @@ export function VerseConnections({verse,studies,witnesses,contexts}:{verse:Verse
       <div className="vr-caption">Quran · {ref}</div>
       <h2>{count?"Read alongside this verse":"Explore this verse"}</h2>
       <Studies connections={c}/>
+      {journeys}
       {!count&&<p>Start with the wording and its context. Follow a word through the Quran, then compare how different commentators read this passage.</p>}
       <ContextLinks contexts={contexts} surah={verse.surah} ayah={verse.ayah}/>
       <ManuscriptLinks witnesses={witnesses} surah={verse.surah} ayah={verse.ayah}/>

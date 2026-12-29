@@ -1,3 +1,4 @@
+import {CalendarLinks} from "../../../../components/prophet-connections";
 import {notFound} from "next/navigation";
 import Link from "next/link";
 import {household} from "../../../../lib/household";
@@ -58,6 +59,9 @@ export default async function Life(props:Props){
      <nav aria-label="Compare the chapter opening" className="hh-links">
       {dates.map((item,i)=><a key={item.url} href={item.url}>Al-Kāfī 1/4/{life.chapter} · {i===0?"English":"Arabic"} ↗</a>)}
      </nav>
+    <CalendarLinks person={p.id}/>
+     {p.id==="husayn"&&<Link href="/prophets/husayn/">The Prophets and Imam Ḥusayn →</Link>}
+     {p.id==="muhammad"&&<Link href="/prophets/muhammad/">Read his life through the Quran →</Link>}
     </section>
    </div>
    <aside id="hh-sources" aria-label="Evidence">

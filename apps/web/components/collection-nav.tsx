@@ -14,11 +14,12 @@ const destinations = [
   ["research","Research","/research/","M10 3a7 7 0 1 0 0 14a7 7 0 0 0 0-14ZM15 15l6 6M7 10h6M10 7v6"]
 ] as const;
 const sections = new Map<string,Section>([
-  ["quran","quran"],["search","quran"],["dalalah","quran"],["explore","research"],
+  ["calendar","turath"],["prophets","quran"],["quran","quran"],["search","quran"],["dalalah","quran"],["explore","research"],
   ["mizan","mizan"],["turath","turath"],["people","turath"],["timeline","turath"],
   ["research","research"],["scholarship","research"],["methodology","research"]
 ]);
 const names:Record<string,string>={
+  calendar:"Islamic calendar",husayn:"Imam Ḥusayn",prophets:"Lives of the Prophets",
   quran:"Quran",mizan:"Mizan",turath:"Turath",research:"Research",explore:"Research index",
   dalalah:"Word studies",timeline:"Timeline",people:"Biographies",dossiers:"Evidence dossiers",
   search:"Verse search",scholarship:"Independent review",witnesses:"Report comparisons",
@@ -70,21 +71,25 @@ export function Primary({here,phone=false}:{here:Here;phone?:boolean}){
 
 const collections:Record<Section,readonly [string,readonly Entry[]]>={
   home:["Explore",[
+    ["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],
     ["Word studies","/dalalah/"],["Hadith search","/turath/hadith/"],["Illustrated stories","/turath/stories/"],
     ["Timeline & people","/timeline/"],["Guided readings","/research/"]
   ]],
   quran:["Read and study",[
+    ["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],
     ["All surahs","/quran/"],["Word studies","/dalalah/"],["Verse & phrase index","/explore/"],["Advanced search","/search/"]
   ]],
   mizan:["Study by subject",[
     ["All studies","/mizan/"],["Cumulative review","/mizan/review/"]
   ]],
   turath:["Collections",[
+    ["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],
     ["Hadith search","/turath/hadith/"],["Reports & chains","/turath/reports/"],["Evidence dossiers","/turath/dossiers/"],
     ["Books","/turath/books/"],["History & people","/timeline/"],["Illustrated stories","/turath/stories/"],
     ["Duas","/turath/duas/"],["Ziyarat","/turath/ziyarat/"]
   ]],
   research:["Research tools",[
+    ["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],
     ["Guided readings","/research/"],["Research index","/explore/"],["Compare evidence","/research/?view=compare"],
     ["Explore history","/research/?view=explore"],["Word studies","/dalalah/"],["Independent review","/scholarship/"]
   ]]

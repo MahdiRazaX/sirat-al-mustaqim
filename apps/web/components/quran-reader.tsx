@@ -148,11 +148,11 @@ export function ChapterReader({chapter, initial}:{chapter:number; initial:unknow
   return <Reader key={chapter} requested={{surah:chapter, ayah:null, error:null}} initial={initial}/>;
 }
 
-export function SingleVerse({chapter,ayah,initial}:{chapter:number;ayah:number;initial:unknown}){
- return <Reader key={chapter+":"+ayah} requested={{surah:chapter,ayah,error:null}} initial={initial} canonical/>;
+export function SingleVerse({chapter,ayah,initial,journeys}:{chapter:number;ayah:number;initial:unknown;journeys?:React.ReactNode}){
+ return <Reader key={chapter+":"+ayah} requested={{surah:chapter,ayah,error:null}} initial={initial} journeys={journeys} canonical/>;
 }
 
-function Reader({ requested, legacyWordLink = false, initial, canonical=false }: { canonical?:boolean; requested: RequestedReference; legacyWordLink?: boolean; initial?: unknown }) {
+function Reader({ requested, legacyWordLink = false, initial, canonical=false, journeys }: { journeys?:React.ReactNode; canonical?:boolean; requested: RequestedReference; legacyWordLink?: boolean; initial?: unknown }) {
   const router = useRouter();
   const [showEnglish, setShowEnglish] = useState(true);
   const [size,changeSize]=useState(0);
@@ -320,7 +320,7 @@ function Reader({ requested, legacyWordLink = false, initial, canonical=false }:
        <VerseJump key={ref} id="quran-reference" label="Go to a verse" catalogue={catalogue} onOpen={navigate}/>
        <Link prefetch={false} href={"/quran/"+surah+"/#verse-"+surah+"-"+ayah}>Read the full surah →</Link>
       </div>
-      <VerseConnections key={ref} verse={verse} studies={data.studies} witnesses={data.witnesses} contexts={data.contexts}/>
+      <VerseConnections journeys={journeys} key={ref} verse={verse} studies={data.studies} witnesses={data.witnesses} contexts={data.contexts}/>
       <nav className="chapter-ends" aria-label="Continue reading">
        {prev&&<Link prefetch={false} href={versePath(prev.s,prev.v)}>← {prev.s}:{prev.v}</Link>}
        <a href={"#verse-"+surah+"-"+ayah}>Back to {ref}</a>
