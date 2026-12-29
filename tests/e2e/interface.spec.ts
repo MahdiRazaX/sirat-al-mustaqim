@@ -117,7 +117,12 @@ test("report pagination keeps filters, mobile Quran controls preserve the Arabic
   expect(await text.textContent()).toEqual(original);
   await expect(page.locator(".quran-source-arabic")).toHaveCount(7);
   await expect(page.locator(".phone-links")).toBeVisible();
+  await expect(page.locator(".phone-links a")).toHaveText(["Home","Quran","Mizan","Turath","Research"]);
   await page.locator(".phone-links a").last().click();
+  await expect(page).toHaveURL(/\/research\/$/);
+  await page.locator(".sirat-menu").click();
+  await page.locator("#mobile-navigation").getByRole("link",{name:"My path & bookmarks",exact:true}).click();
+  await expect(page).toHaveURL(/\/research\/\?view=path$/);
   await expect(page.locator(".rp-personal")).toBeVisible();
 });
 test("wide menu, short landscape and mobile focus",async({page})=>{
@@ -131,7 +136,18 @@ test("wide menu, short landscape and mobile focus",async({page})=>{
     expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
     await page.keyboard.press("Escape");
     await expect(toggle).toBeFocused();
-    await expect(page.locator(".sirat-pillars a > span:nth-child(2)").first()).toBeVisible();
+    await expect(page.locator("#mobile-navigation")).toBeHidden();
+    await expect(page.getByRole("heading",{name:"Browse the encyclopedia"})).toBeVisible();
+    const doors=page.locator(".home-doors a");
+    await expect(doors).toHaveCount(4);
+    for(const section of ["quran","mizan","turath","research"]){
+      await expect(page.locator('.home-doors a[href="/'+section+'/"] > span:nth-child(2)')).toBeVisible();
+    }
+    const rail=page.locator(".collection-rail");
+    if(width>=1024){
+      await expect(rail).toBeVisible();
+      await expect(rail.locator('a[href="/research/?view=path"]')).toBeVisible();
+    }else await expect(rail).toBeHidden();
     await page.locator("#encyclopedia-query").focus();
     await expect(page.locator(".phone-links")).toBeHidden();
   }
@@ -141,16 +157,28 @@ test("long debate shortcuts and named steps return to a specific reading",async(
   test.setTimeout(45000);
   await page.setViewportSize({width:390,height:844});
   await page.goto("/mizan/imamate/");
-  const active=page.locator(".desk-switch button[aria-pressed=true]");
-  await expect(active).toHaveCSS("color","rgb(255, 255, 255)");
-  await expect(active).toHaveCSS("background-color","rgb(6, 77, 50)");
-  const rows=await page.locator(".desk-switch button").evaluateAll(items=>items.map(b=>b.offsetTop));
-  expect(new Set(rows).size).toEqual(2);
-  expect(rows.filter(y=>y===rows[0])).toHaveLength(3);
-  for(const [label,id] of [["Sources","imamate-sources"],["Finding","imamate-matrix"],["Question","imamate"]]){
-    await page.locator(".desk-jump").getByText(label,{exact:true}).click();
+  const jumps=page.locator(".desk-jump");
+  await expect(jumps.locator("a")).toHaveText(["Question","Evidence","Finding","Compare"]);
+  await expect(jumps.locator('[aria-current="location"]')).toHaveText("Evidence");
+  const rows=await jumps.locator("a").evaluateAll(items=>items.map(b=>b.offsetTop));
+  expect(new Set(rows).size).toEqual(1);
+  const material=page.getByRole("combobox",{name:"Study material"});
+  await expect(material).toBeVisible();
+  expect((await material.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+  await page.locator(".desk-filter").getByRole("link",{name:/^All sources/}).click();
+  await expect(page.locator("#imamate-sources")).toBeInViewport();
+  for(const [label,id] of [["Finding","imamate-matrix"],["Question","imamate"],["Evidence","imamate-reading"]]){
+    await jumps.getByText(label,{exact:true}).click();
+    await expect(jumps.locator('[aria-current="location"]')).toHaveText(label);
     await expect(page.locator("#"+id)).toBeInViewport();
   }
+  await material.selectOption("Quran");
+  await expect(page).toHaveURL(/\/mizan\/imamate\/\?pane=quran#imamate-reading$/);
+  await jumps.getByText("Compare",{exact:true}).click();
+  await expect(page).toHaveURL(/\/research\/\?view=compare&study=imamate$/);
+  await page.goBack();
+  await expect(material).toHaveValue("Quran");
+  await expect(page.locator("#desk-reading h2").first()).toContainText("Quran");
   await page.goto("/research/?path=karbala&step=1");
   await page.locator(".guided-outline summary").click();
   await page.locator(".guided-outline a").nth(2).click();

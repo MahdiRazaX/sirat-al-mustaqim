@@ -1,0 +1,142 @@
+/* Size the entrance against the reading column, including when the rail is open. */
+.home-collection {
+  container: collection / inline-size;
+  --bronze: #795629;
+  --hairline: #cfc4aa;
+  --reading: #182f27;
+  --parchment: #fffcf4;
+  color: var(--reading);
+}
+.home-collection .encyclopedia-search {
+  padding-block: clamp(22px, 4cqi, 48px) 8px;
+}
+.home-collection .encyclopedia-search h1 {
+  color: var(--deep);
+  font-size: clamp(34px, 5.5cqi, 60px);
+  letter-spacing: -.035em;
+}
+.home-collection .encyclopedia-search form {
+  max-width: 46rem;
+  margin-block: 10px 0;
+}
+.home-collection .encyclopedia-search label {
+  font-size: clamp(17px, 2.2cqi, 21px);
+  text-align: center;
+  text-wrap: balance;
+  margin-bottom: 15px;
+}
+.home-collection .encyclopedia-search form div {
+  gap: 0;
+}
+.home-collection .encyclopedia-search :is(input, button) {
+  border-radius: 0;
+  min-height: clamp(50px, 6cqi, 60px);
+  padding-inline: clamp(12px, 2cqi, 20px);
+}
+.home-collection .encyclopedia-search input {
+  border-inline-end: 0;
+  font-size: clamp(17px, 2.2cqi, 21px);
+}
+.home-collection .encyclopedia-search button {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  padding-inline: clamp(16px, 4cqi, 36px);
+}
+.home-collection .encyclopedia-search button:hover { background: var(--deep); }
+.home-collection .encyclopedia-search nav {
+  gap: 0 clamp(14px, 3cqi, 28px);
+  font-size: clamp(16px, 1.9cqi, 18px);
+  margin-top: 3px;
+}
+
+.home-collection #browse-collections {
+  color: var(--deep);
+  font-size: clamp(24px, 3cqi, 32px);
+  font-weight: 400;
+  margin-block: 16px;
+  letter-spacing: -.02em;
+}
+.home-doors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.home-doors a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px clamp(9px, 2cqi, 24px);
+  text-decoration: none;
+  color: var(--reading);
+  border-top: 1px solid var(--hairline);
+  font-size: clamp(16px, 1.9cqi, 18px);
+  line-height: 1.3;
+}
+.home-doors a:nth-child(even) { border-inline-start: 1px solid var(--hairline); }
+.home-door-title {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 10px;
+  color: var(--emerald);
+  font-size: clamp(24px, 3.2cqi, 32px);
+  letter-spacing: -.025em;
+}
+.home-door-title [lang=ar] { color: var(--bronze); font-size: .8em; line-height: 1.35; }
+.home-doors small {
+  font-size: 16px;
+  color: #615740;
+  padding-top: 6px;
+  margin-top: auto;
+}
+.home-doors a:hover, .home-doors a:focus-visible { background: var(--parchment); }
+.home-doors a:hover .home-door-title, .home-journey a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.home-journey {
+  margin-block: clamp(20px, 3.2cqi, 38px) 8px;
+  padding: 18px clamp(16px, 3.5cqi, 42px);
+  border-inline-start: 3px solid var(--emerald);
+  background: var(--pale);
+  display: grid;
+  gap: 12px;
+  align-items: center;
+}
+.home-journey .eyebrow { color: var(--bronze); }
+.home-journey h2 {
+  margin-top: 6px;
+  font-weight: 400;
+  letter-spacing: -.025em;
+  font-size: clamp(26px, 3.6cqi, 40px);
+  color: var(--deep);
+}
+.home-journey ol { margin: 0; padding-inline-start: 24px; font-size: clamp(17px, 2cqi, 19px); }
+.home-journey li::marker { color: var(--bronze); font-variant-numeric: tabular-nums; }
+.home-journey li + li { border-block-start: 1px solid #c4d3c7; }
+.home-journey a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: var(--target-min);
+  line-height: 1.25;
+  text-decoration: none;
+}
+.home-collection .encyclopedia-opening { margin-block: 0; }
+.home-collection .perspective-note a { display: inline-flex; align-items: center; min-height: var(--target-min); }
+
+@container collection (max-width: 380px) {
+  .home-door-title { flex-direction: column; }
+}
+@container collection (max-width: 550px) {
+  .home-doors small { display: none; }
+}
+@container collection (min-width: 600px) {
+  .home-journey { grid-template-columns: 1fr 1fr; gap: 5%; }
+}
+@container collection (min-width: 696px) {
+  .home-doors { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .home-doors a { padding-block: 20px; }
+  .home-doors a + a { border-inline-start: 1px solid var(--hairline); }
+}

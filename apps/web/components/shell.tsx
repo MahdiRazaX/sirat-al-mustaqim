@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { BookmarkButton, OpeningVerse } from "./bookmarks";
+import { CollectionRail, Breadcrumbs, Primary, LocalLinks, locationFor, type Subject } from "./collection-nav";
 import { readerURL } from "../lib/quran-reference";
 
 const navigation = [["Read Quran", "/quran"], ["Compare arguments", "/mizan"], ["Find sources", "/turath"]] as const;
@@ -13,21 +14,6 @@ const browse = [
   ["Turath", [["Books","/turath/books/"],["Duas","/turath/duas/"],["Ziyarat","/turath/ziyarat/"],["Evidence dossiers","/turath/dossiers/"]]],
   ["Project", [["Methodology","/methodology/"],["Independent review","/scholarship/"],["Contribute","/contribute/"],["Review desk","/review/"]]]
 ] as const;
-const shortcuts=[
-  ["Home","/","M3 11 12 3l9 8M5 10v11h5v-7h4v7h5V10"],
-  ["Quran","/quran/","M12 6C9 4 6 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"],
-  ["Studies","/mizan/","M3 4h13v10H8l-4 4v-4H3zM19 9h2v9h-1v3l-4-3h-5"],
-  ["Sources","/turath/","M3 4h4v16H3zM7 4h4v16H7zM13 5l4-1 4 15-4 1z"],
-  ["My path","/research/?view=path","M6 3h12v18l-6-4-6 4z"]
-] as const;
-function PhoneLinks({section}:{section:string}){
-  return <nav className="phone-links" aria-label="Quick access">
-    {shortcuts.map(([name,href,icon])=><Link prefetch={false} key={href} href={href}
-      aria-current={(href==="/"?section==="":section===href.slice(0,-1)||section.startsWith(href))?"page":undefined}>
-      <svg width="21" height="21" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round" viewBox="0 0 24 24" aria-hidden="true"><path d={icon}/></svg>{name}
-    </Link>)}
-  </nav>;
-}
 const stories:Record<string,string>={
   "/turath/stories": "Turath stories",
   "/turath/stories/mubahilah": "Mubāhalah",
@@ -35,11 +21,13 @@ const stories:Record<string,string>={
   "/turath/stories/prophet": "The life of the Prophet"
 };
 
-export function Shell({children}:{children:React.ReactNode}) {
+export function Shell({children,subjects}:{children:React.ReactNode;subjects:Subject[]}) {
   const pathname=usePathname();
   const section=pathname.replace(/\/$/,"");
+  const here=locationFor(section,subjects);
   const home=section==="";
   const narrative=section==="/turath/stories" || section.startsWith("/turath/stories/");
+  const [back,setBack]=useState<{to:string;href:string;label:string}|null>(null);
   const [menuOpen,setMenuOpen]=useState(false);
   const [ayah,select]=useState(6);
   const menuButton=useRef<HTMLButtonElement>(null);
@@ -79,26 +67,29 @@ export function Shell({children}:{children:React.ReactNode}) {
       main?.focus({preventScroll:true});
       main?.scrollIntoView({block:"start"});
     }}>Skip to content</a>
-    <header className={"site-header sirat-header"+(home?" home-masthead":"")} onBlur={e=>{
+    <CollectionRail here={here} subjects={subjects}/>
+    <header className="site-header sirat-header collection-header" onBlur={e=>{
       if(e.relatedTarget && !e.currentTarget.contains(e.relatedTarget))closeMenu();
     }} onKeyDown={event=>{
       if(menuOpen && event.key==="Escape"){closeMenu();menuButton.current?.focus();}
     }}>
-      <div className="sirat-bar">
+      <div className="collection-bar">
         <Link href="/" className="sirat-wordmark" aria-label="Ṣirāṭ al-Mustaqīm home" onClick={closeMenu}>
           <strong>Ṣirāṭ al-Mustaqīm</strong>
           <span lang="ar" dir="rtl">الصراط المستقيم</span>
         </Link>
-        <nav className="sirat-primary" aria-label="Primary">{links}
-          <Link className="full-nav" href="/research/" aria-current={section==="/research"?"page":undefined}>Research</Link>
-        </nav>
+        <Breadcrumbs here={here}/>
         <div className="sirat-actions">
-          <Link className="full-nav saved-path" aria-label="My path and saved readings" href="/research/?view=path" onClick={closeMenu}>My path</Link>
-          {<Link href="/explore/" aria-label="Search the Quran research index" onClick={closeMenu}>
+          {back?.to===pathname && <Link className="collection-return" href={back.href} aria-label={back.label} onClick={()=>setBack(null)}>
+            <span className="return-full">← {back.label}</span><span className="return-short">← Back</span>
+          </Link>}
+          <Link href="/explore/" aria-label="Search the Quran research index" onClick={closeMenu}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>
             </svg>
-          </Link>}
+            <span className="collection-search-label">Search</span>
+          </Link>
+          {here.root==="mizan"&&here.study&&<BookmarkButton href={"/mizan/"+here.study.id+"/"} label={here.study.name}/>}
           {home&&<BookmarkButton href={readerURL(1,ayah)} label={"Al-Fātiḥah · 1:"+ayah}/>}
           {narrative&&<BookmarkButton href={section+"/"} label={stories[section]??"Turath · "+section.split("/").pop()?.replaceAll("-"," ")}/>}
           {toggle}
@@ -106,6 +97,9 @@ export function Shell({children}:{children:React.ReactNode}) {
       </div>
       {menuOpen&&<nav id="mobile-navigation" className="sirat-panel" aria-label="Explore the site">
         <div>{links}</div>
+        {!home&&<div className="collection-drawer">
+          <LocalLinks here={here} subjects={subjects} close={closeMenu}/>
+        </div>}
         {browse.map(([label,items])=><section className="dl-menu" key={label}>
           <p className="eyebrow">{label}</p>
           {items.map(([name,href])=><Link key={href} href={href} onClick={closeMenu}>{name}</Link>)}
@@ -113,7 +107,25 @@ export function Shell({children}:{children:React.ReactNode}) {
       </nav>}
     </header>
     <OpeningVerse.Provider value={{ayah,select}}>
-      <main id="main-content" className="site-main" tabIndex={-1}>{children}</main>
+      <main id="main-content" className="site-main" tabIndex={-1} onClickCapture={event=>{
+        // A single return link in memory, scoped to a public reading. Never store a search or a form.
+        if (event.button!==0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+        const link=event.target instanceof Element?event.target.closest("a"):null;
+        if(!link || link.target || link.hasAttribute("download") || link.origin!==location.origin || link.pathname===pathname)return;
+        if(!/^\/(?:quran\/\d+\/\d+|mizan\/[a-z0-9-]+|dalalah\/[a-z0-9-]+|turath\/dossiers\/[a-z0-9-]+)\/$/.test(pathname)){
+          setBack(null);
+          return;
+        }
+        const url=new URL(pathname,location.origin);
+        const params=new URLSearchParams(location.search);
+        for(const key of ["pane","position"]){
+          const value=params.get(key);
+          if(value&&/^[a-z0-9-]{1,24}$/.test(value))url.searchParams.set(key,value);
+        }
+        if(/^#[a-z0-9-]+$/.test(location.hash))url.hash=location.hash;
+        const label=here.chapter?here.crumbs.at(-1)?.[0]:here.root==="dalalah"?"Word study":here.root==="turath"?"Dossier":"Study";
+        setBack({to:link.pathname,href:url.pathname+url.search+url.hash,label:"Back to "+label});
+      }}>{children}</main>
     </OpeningVerse.Provider>
     <footer className="site-footer"><div className="page-container">
       <div className="footer-top">
@@ -129,6 +141,6 @@ export function Shell({children}:{children:React.ReactNode}) {
       </div>
       <div className="footer-bottom"><span>Free public access · Twelver Shia perspective</span><span>Reading edition · 2026</span></div>
     </div></footer>
-    <PhoneLinks section={section}/>
+    <Primary here={here} phone/>
   </>;
 }

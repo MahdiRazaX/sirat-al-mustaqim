@@ -1,10 +1,21 @@
 import type { Metadata, Viewport } from "next";
 import { Shell } from "../components/shell";
+import { areas, reassessments } from "../lib/reassessment";
+import { topics } from "../lib/topics";
 import "./globals.css";
 import "./reader.css";
 import "./entrance.css";
 import "./dalalah.css";
 import "./reading-layout.css";
+import "./collection.css";
+import "./verse-layout.css";
+import "./home-collection.css";
+
+// Pass the public index only. The full reviews stay out of the shared client bundle.
+const subjects = areas.map(area => ({
+  area, items: topics.filter(t => reassessments.get(t.id)?.area === area)
+    .map(({id,name}) => ({id,name:id==="mubahilah"?"Mubāhalah":name}))
+}));
 
 export const viewport: Viewport = { colorScheme: "only light", themeColor: "#F8F4E9" };
 
@@ -17,5 +28,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body><Shell>{children}</Shell></body></html>;
+  return <html lang="en"><body><Shell subjects={subjects}>{children}</Shell></body></html>;
 }

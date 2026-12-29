@@ -110,8 +110,6 @@
 .dl-pane .dl-fold {padding-block:0;}
 .dl-pane [lang=ar] {font:normal 24px/1.6 var(--ar);letter-spacing:0;color:var(--deep);}
 .dl-pane h2 [lang=ar] {font-size:1.25em;margin-inline-end:12px;}
-.evidence-desk .desk-switch {gap:clamp(6px,2vw,38px);flex-wrap:wrap;}
-.evidence-desk .desk-switch button {min-width:44px;}
 @media(max-width:880px){
  .dl-body,.dl-catalogue {grid-template-columns:minmax(0,1fr);gap:22px;}
  .dl-body aside {border:0;padding:14px 0;}
@@ -146,9 +144,6 @@
  .dl-catalogue {margin-top:15px;}
  .study-layout .directory-actions p {font-size:15px;}
  .dl-article .dl-body {margin-top:16px;}
- .evidence-desk .desk-switch {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 6px;}
- .evidence-desk .desk-switch[data-size="4"] {grid-template-columns:repeat(2,minmax(0,1fr));}
- .evidence-desk .desk-switch button[aria-pressed=true] {color:var(--emerald);background:var(--pale);}
 }
 @media (max-width:370px){
  .dl-index bdi {font-size:24px;}

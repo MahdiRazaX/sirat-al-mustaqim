@@ -1,17 +1,12 @@
 /* Reading and discovery across the public collection. */
-.phone-links,.sirat-header .full-nav{display:none}
+.phone-links{display:none}
 .site-header.sirat-header{z-index:30}
-.sirat-header.home-masthead .sirat-primary a:first-child{box-shadow:none;color:var(--reading)}
 .site-footer .footer-links a,.site-footer .footer-brand a{min-height:44px;display:inline-flex;align-items:center}
 .home-directory{border-bottom:1px solid #cfc4aa}
 .home-directory>summary{color:var(--emerald);font-size:21px;cursor:pointer;padding:18px 0}
 .home-directory .dl-start{border-bottom:0}
 .entrance>.rp-resume{display:block;font-size:19px;padding:14px 0;color:var(--emerald);border-bottom:1px solid #cfc4aa}
 @media screen and (min-width:1024px){
-  .sirat-header .sirat-bar{grid-template-columns:auto 1fr auto;column-gap:clamp(18px,3vw,65px)}
-  .sirat-header .sirat-primary{justify-content:center;gap:clamp(18px,2.5vw,46px)}
-  .sirat-header .full-nav{display:inline-flex}
-  .sirat-header .saved-path{font-size:18px;padding-inline:10px}
   .sirat-header .sirat-panel{width:min(calc(100% - 2 * var(--side)),1080px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding:14px 30px 22px;background:var(--paper);border-top:3px solid var(--emerald)}
   .sirat-panel>div{display:none}
   .sirat-header .sirat-panel .dl-menu+.dl-menu{border-top:0}
@@ -24,7 +19,6 @@
 }
 @media screen and (max-width:700px){
   .sirat-header,.sirat-cover{--bar-height:64px}
-  .sirat-header .sirat-bar{grid-template-columns:minmax(0,1fr) auto;gap:3px}
   .sirat-header .sirat-actions{grid-column:2}
   .sirat-header .sirat-panel{inset-inline:0;top:100%;max-height:calc(100dvh - 66px);width:100%;border-inline:0;padding:6px max(18px,5vw) calc(18px + env(safe-area-inset-bottom))}
   .sirat-cover{min-height:clamp(564px,calc(100svh - var(--bar-height) - 62px),820px)}
@@ -45,14 +39,6 @@
   .site-footer .footer-links a{font-size:16px;line-height:1.25}
   .site-main :is(button,input,textarea,select){scroll-margin-block:75px 96px}
   .site-main input:not([type=checkbox],[type=radio]),.site-main select,.site-main textarea{font-size:max(16px,1em)}
-}
-@media screen and (max-width:700px) and (min-height:521px){
-  html{scroll-padding-bottom:calc(72px + env(safe-area-inset-bottom))}
-  body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
-  .phone-links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;inset:auto 0 0;z-index:22;background:var(--paper);border-top:1px solid #bcae91;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 18px #0b352110}
-  .phone-links a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:15px/1.1 var(--latin);color:#364439;text-decoration:none;min-height:58px;text-align:center}
-  .phone-links [aria-current],body:has(.rp-personal) .phone-links a:last-child{box-shadow:inset 0 3px var(--emerald);background:#e5eee5;color:var(--deep);font-weight:bold}
-  body:has(.sirat-menu[aria-expanded=true],input:focus,textarea:focus,select:focus,dialog[open]) .phone-links{display:none}
 }
 @media screen and (max-width:355px){
   .sirat-header .sirat-wordmark{font-size:18px}
@@ -131,7 +117,7 @@
 .desk-jump a{display:flex;align-items:center;justify-content:center;min-height:44px;color:var(--emerald);text-underline-offset:4px;font-size:16px;text-decoration:none}
 .desk-jump a:is(:hover,:focus-visible){text-decoration:underline}
 @media screen and (min-height:600px){
- .evidence-desk .desk-jump{position:sticky;top:0}
+ .evidence-desk .desk-jump{position:sticky;top:var(--collection-bar,60px)}
 }
 @media screen and (min-width:768px){
  .evidence-desk .desk-jump{justify-content:flex-start;gap:32px}
@@ -141,10 +127,6 @@
  .evidence-desk .desk-title h1{line-height:1.16}
  .evidence-desk .desk-kicker>a{min-height:44px;display:inline-flex;align-items:center}
  .evidence-desk .desk-jump{gap:2px}
- .evidence-desk .desk-switch[data-size]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;padding:8px 0;border:0}
- .evidence-desk .desk-switch[data-size="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}
- .evidence-desk .desk-switch[data-size] button{min-height:44px;background:#ede7d7;border:0}
- .evidence-desk .desk-switch[data-size] button[aria-pressed=true]{background:#064d32;color:white;box-shadow:none}
  .evidence-desk :is(h2,h3,li,section)[id]{scroll-margin-top:58px}
 }
 @media(max-width:355px){.desk-jump a{font-size:15px}}

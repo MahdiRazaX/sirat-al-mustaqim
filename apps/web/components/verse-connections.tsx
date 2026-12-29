@@ -13,10 +13,11 @@ import {ContextLinks,ManuscriptLinks,WordNotes} from "./study-guide";
 type Verse={surah:number;ayah:number;text:string;textSha256:string};
 type Connections=ReturnType<typeof connectedVerse>;
 
-function WordStudy({verse}:{verse:Verse}){
+function WordStudy({verse,selected,select}:{verse:Verse;selected:number;select:(index:number)=>void}){
  const ref=verse.surah+":"+verse.ayah;
  const tokens=tokenize({...verse,en:""});
- const [position,select]=useState(()=>Math.max(0,tokens.findIndex((t,i)=>wordNotes[ref+":"+(i+1)]?.[0]===t.key)));
+ const position=selected>=0&&selected<tokens.length?selected:
+  Math.max(0,tokens.findIndex((t,i)=>wordNotes[ref+":"+(i+1)]?.[0]===t.key));
  const current=tokens[position];
  if(!current)return null;
  const note=wordNotes[ref+":"+(position+1)];
@@ -71,28 +72,49 @@ export function VerseConnections({verse,studies,witnesses,contexts}:{verse:Verse
  const c=connectedVerse(ref,studies);
  const people=householdFor({verse:ref});
  const [active,setActive]=useState("study");
+ const [selected,setSelected]=useState(-1);
  const tabs=[
   ["study","Study",true],["words","Words",true],["tafsir","Tafsir",true],
   ["hadith","Hadith",c.reports.length],["history","History",c.episodes.length+c.timeline.length+people.length],
   ["books","Books",c.books.length],["prayers","Duas & ziyarat",c.prayers.length]
  ] as const;
  useEffect(()=>{
-  const read=()=>setActive(window.location.hash.slice(1)||"study");
+  const read=()=>{
+   const url=new URL(window.location.href);
+   const position=url.searchParams.get("position");
+   setSelected(position&&/^[1-9]\d{0,3}$/.test(position)?Number(position)-1:-1);
+   setActive(url.hash.slice(1)||"study");
+  };
   const frame=requestAnimationFrame(read);
   window.addEventListener("hashchange",read);
-  return ()=>{cancelAnimationFrame(frame);window.removeEventListener("hashchange",read)};
+  window.addEventListener("popstate",read);
+  return ()=>{
+   cancelAnimationFrame(frame);
+   window.removeEventListener("hashchange",read);
+   window.removeEventListener("popstate",read);
+  };
  },[]);
  const shown=tabs.some(([id,,show])=>show&&id===active)?active:"study";
  const select=(key:string)=>{
   setActive(key);
   const hash="#"+key;
-  if(window.location.hash!==hash)window.history.replaceState(null,"",hash);
+  if(window.location.hash!==hash)window.history.replaceState(window.history.state,"",hash);
  };
+ // Use the same one-based position as the grammar link. Preserve the current
+ // history entry so Back from a source restores the tab and the exact word.
+ const selectWord=(index:number)=>{
+  const url=new URL(window.location.href);
+  url.searchParams.set("position",String(index+1));
+  url.hash=shown;
+  setSelected(index);
+  window.history.replaceState(window.history.state,"",url);
+ };
+ const words=<WordStudy verse={verse} selected={selected} select={selectWord}/>;
  const first=c.episodes[0];
  const count=c.debates.length+c.readings.length;
  return <div className="vr-explore" id="research">
   <nav aria-label="Explore this verse" className="vr-tabs">
-   {tabs.map(([id,title,show])=>show?<button key={id} type="button" aria-pressed={shown===id} onClick={()=>select(id)}>{title}</button>:null)}
+   {tabs.map(([id,title,show])=>show?<button id={id} key={id} type="button" aria-pressed={shown===id} onClick={()=>select(id)}>{title}</button>:null)}
   </nav>
   <div className="vr-content" key={shown}>
    {shown==="study"&&<>
@@ -104,7 +126,7 @@ export function VerseConnections({verse,studies,witnesses,contexts}:{verse:Verse
       {!count&&<p>Start with the wording and its context. Follow a word through the Quran, then compare how different commentators read this passage.</p>}
       <ContextLinks contexts={contexts} surah={verse.surah} ayah={verse.ayah}/>
       <ManuscriptLinks witnesses={witnesses} surah={verse.surah} ayah={verse.ayah}/>
-      {!count&&<WordStudy verse={verse}/>}
+      {!count&&words}
      </section>
      <aside>
       <div className="vr-caption">Turath · Further reading</div>
@@ -118,7 +140,7 @@ export function VerseConnections({verse,studies,witnesses,contexts}:{verse:Verse
      </aside>
     </div>
    </>}
-   {shown==="words"&&<><WordStudy verse={verse}/><div className="vr-links"><WordLinks verse={ref}/></div>{c.direct.map(d=><WordNotes key={d.id} study={d} verse={verse}/>)}</>}
+   {shown==="words"&&<>{words}<div className="vr-links"><WordLinks verse={ref}/></div>{c.direct.map(d=><WordNotes key={d.id} study={d} verse={verse}/>)}</>}
    {shown==="tafsir"&&<section><h2>Commentaries on {ref}</h2><Commentaries verse={ref}/>
     <Guides guides={c.books.filter(b=>b.category==="Tafsir")} verse={ref}/></section>}
    {shown==="hadith"&&<section><h2>Reports in the related studies</h2>
