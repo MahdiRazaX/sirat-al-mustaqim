@@ -9,7 +9,7 @@ import { readerURL } from "../lib/quran-reference";
 
 const navigation = [["Read Quran", "/quran"], ["Compare arguments", "/mizan"], ["Find sources", "/turath"]] as const;
 const browse = [
-  ["Read", [["Guided readings","/research/"],["My path & bookmarks","/research/?view=path"],["Advanced verse search","/search/"],["Stories","/turath/stories/"],["History and people","/timeline/"],["The Prophet’s household","/timeline/household/"]]],
+  ["Read", [["Guided readings","/research/"],["My path & bookmarks","/research/?view=path"],["Advanced verse search","/search/"],["Story index","/quran/stories/"],["Stories","/turath/stories/"],["Shia calendar","/calendar/"],["History and people","/timeline/"],["The Prophet’s household","/timeline/household/"]]],
   ["Research", [["Compare evidence","/research/?view=compare"],["Mīzān · Cumulative review","/mizan/review/"],["Dalālah · Word studies","/dalalah/"],["Research index","/explore/"],["Hadith library","/turath/hadith/"],["Twelver report index","/turath/library/"]]],
   ["Turath", [["Books","/turath/books/"],["Duas","/turath/duas/"],["Ziyarat","/turath/ziyarat/"],["Evidence dossiers","/turath/dossiers/"]]],
   ["Project", [["Methodology","/methodology/"],["Independent review","/scholarship/"],["Contribute","/contribute/"],["Review desk","/review/"]]]
@@ -135,7 +135,7 @@ export function Shell({children,subjects}:{children:React.ReactNode;subjects:Sub
           <p className="muted"><i>Guide us to the Straight Path.</i><br/><Link href={readerURL(1,6)}>Al-Fātiḥah · 1:6</Link></p>
         </div>
         <div className="footer-links">
-          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/research/">Research</Link><Link href="/explore/">Verse index</Link><Link href="/dalalah/">Dalālah</Link></div>
+          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/research/">Research</Link><Link href="/explore/">Verse index</Link><Link href="/dalalah/">Dalālah</Link><Link href="/calendar/">Calendar</Link><Link href="/quran/stories/">Quran stories</Link></div>
           <div><span className="eyebrow">About</span><Link href="/about/">About the project</Link><Link href="/methodology/">Methodology</Link><Link href="/scholarship/">Independent review</Link><Link href="/licenses/">Licenses &amp; sources</Link><Link href="/#bookmarks">Bookmarks</Link></div>
         </div>
       </div>

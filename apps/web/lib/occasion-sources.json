@@ -1,0 +1,476 @@
+{
+  "1st Muharram — Islamic New Year": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-muharram-1448-a-h",
+    "label": "IMAM-US · Muharram 1448 AH",
+    "locator": "First day of Muharram · announcement"
+  },
+  "Imam al-Hussain (as) arrives in Karbala": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-muharram-1448-a-h",
+    "label": "IMAM-US · Muharram 1448 AH",
+    "locator": "Monthly events · 2 Muharram"
+  },
+  "Water cut off from Imam al-Hussain (as), his family and companions": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-muharram-1448-a-h",
+    "label": "IMAM-US · Muharram 1448 AH",
+    "locator": "Monthly events · 7 Muharram"
+  },
+  "Tasu'a — Bravery of al-Abbas (as)": {
+    "url": "https://al-islam.org/maqtal-al-mutahhar-sufferings-prophets-descendants-murtadha-mutahhari/majlis-39",
+    "label": "Muṭahharī · Maqtal al-Muṭahhar",
+    "locator": "Majlis 39 · Tāsūʿāʾ, 9 Muharram"
+  },
+  "Ashura — Martyrdom of Imam al-Hussain (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-muharram-1448-a-h",
+    "label": "IMAM-US · Muharram 1448 AH",
+    "locator": "Monthly events · 10 Muharram"
+  },
+  "Martyrdom of Habib ibn Mazahir & Zuhayr ibn Qayn (ra)": {
+    "url": "https://al-islam.org/articles/brief-chronology-events-day-ashura-syed-ali-imran",
+    "label": "Syed Ali Imran · Chronology of ʿĀshūrāʾ",
+    "locator": "Noon prayer and the following section, approximately 1 pm",
+    "note": "The author reconstructs the sequence. The times are estimates."
+  },
+  "Ziyarat Ashura — most emphasized today": {
+    "url": "https://www.duas.org/ashura/ashura.htm",
+    "label": "Duas.org · ʿĀshūrāʾ",
+    "locator": "10 Muharram · Ziarat-e-Ashura link"
+  },
+  "Burial of Imam al-Hussain (as) and the martyrs of Karbala": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-muharram-1448-a-h",
+    "label": "IMAM-US · Muharram 1448 AH",
+    "locator": "Monthly events · 13 Muharram"
+  },
+  "Martyrdom of Imam Zayn al-Abidin (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-muharram-1448-a-h",
+    "label": "IMAM-US · Muharram 1448 AH",
+    "locator": "Monthly events · 25 Muharram"
+  },
+  "Martyrdom of Lady Ruqayya bint al-Hussain (as)": {
+    "url": "https://shiawaves.com/english/news/islam/85462-international-day-of-lady-ruqayah-peace-be-upon-her/",
+    "label": "Shia Waves · International Day of Lady Ruqayah",
+    "locator": "Opening paragraph · commemoration on 5 Safar",
+    "note": "A report of a contemporary commemoration. The historical date remains a separate question."
+  },
+  "Birth of Imam Musa al-Kadhim (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-safar-1448-a-h",
+    "label": "IMAM-US · Safar 1448 AH",
+    "locator": "Monthly events · 7 Safar · birth"
+  },
+  "Martyrdom of Imam al-Hasan al-Mujtaba (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-safar-1448-a-h",
+    "label": "IMAM-US · Safar 1448 AH",
+    "locator": "Monthly events · 7 Safar · martyrdom",
+    "note": "Another commemoration falls on 28 Safar."
+  },
+  "Battle of Nahrawan — Imam Ali (as) defeats the Kharijites": {
+    "url": "https://al-islam.org/sacred-effusion-volume-2-muhammad-m-khalfan/chapter-10",
+    "label": "M. M. Khalfan · The Sacred Effusion, vol. 2",
+    "locator": "Ch. 10 · chronology, entry for 39 AH, 9 Safar",
+    "note": "Khalfan’s chronology gives this day for the victory."
+  },
+  "Martyrdom of Imam Ali al-Ridha (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-safar-1448-a-h",
+    "label": "IMAM-US · Safar 1448 AH",
+    "locator": "Monthly events · 17 Safar"
+  },
+  "Arba'een — 40th day of Imam al-Hussain (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-safar-1448-a-h",
+    "label": "IMAM-US · Safar 1448 AH",
+    "locator": "Monthly events · 20 Safar"
+  },
+  "Ziyarat Arba'een — Pilgrimage to Karbala": {
+    "url": "https://www.duas.org/safar/arbaeen.htm",
+    "label": "Duas.org · Ziyarat Arbaeen",
+    "locator": "Opening line · 20 Safar"
+  },
+  "Death of Prophet Muhammad (s) & Martyrdom of Imam al-Hasan (as)": {
+    "url": "https://al-islam.org/islam-faith-practice-history-sayyid-muhammad-rizvi/lesson-17-twelve-caliphs-or-imams",
+    "label": "S. M. Rizvi · Islam, Faith, Practice and History",
+    "locator": "Lesson 17 · first and second Imams",
+    "note": "Rizvi dates the Prophet’s passing to 28 Safar and records both 7 and 28 Safar for Imam al-Ḥasan."
+  },
+  "Martyrdom of Imam al-Hasan al-Askari (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rabi-al-awwal-1448-a-h",
+    "label": "IMAM-US · Rabi al-Awwal 1448 AH",
+    "locator": "Monthly events · 8 Rabi al-Awwal",
+    "note": "The minor occultation account by Pooya instead dates the passing to 9 Rabi al-Awwal."
+  },
+  "Eid al-Zahra — Start of 12th Imam's Imamate": {
+    "url": "https://al-islam.org/essence-holy-quran-eternal-light-mirza-mahdi-pooya/chapter-4-occultation-divine",
+    "label": "M. M. Pooya · Essence of the Holy Qur’an",
+    "locator": "Ch. 4 · After the list of four deputies, 9 Rabi al-Awwal 260 AH",
+    "note": "The passage dates the commemoration of the accession. It does not give the festival name."
+  },
+  "Minor Occultation of Imam al-Mahdi (atfs) begins — 260 AH": {
+    "url": "https://al-islam.org/essence-holy-quran-eternal-light-mirza-mahdi-pooya/chapter-4-occultation-divine",
+    "label": "M. M. Pooya · Essence of the Holy Qur’an",
+    "locator": "Ch. 4 · After the list of four deputies, 9 Rabi al-Awwal 260 AH",
+    "note": "Pooya links the start to al-ʿAskarī’s death on the ninth. IMAM-US observes his death on the eighth."
+  },
+  "Hijrah — Migration of Prophet (s) to Madinah": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rabi-al-awwal-1448-a-h",
+    "label": "IMAM-US · Rabi al-Awwal 1448 AH",
+    "locator": "Monthly events · 12 Rabi al-Awwal · arrival in Medina",
+    "note": "The bulletin dates the arrival in Medina, a separate event from the departure."
+  },
+  "Birth of Imam Ja'far al-Sadiq (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rabi-al-awwal-1448-a-h",
+    "label": "IMAM-US · Rabi al-Awwal 1448 AH",
+    "locator": "Monthly events · 17 Rabi al-Awwal · Imam Jafar"
+  },
+  "Birth of Prophet Muhammad (s)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rabi-al-awwal-1448-a-h",
+    "label": "IMAM-US · Rabi al-Awwal 1448 AH",
+    "locator": "Monthly events · 17 Rabi al-Awwal · Prophet Muhammad"
+  },
+  "Establishment of Masjid al-Nabi in Madinah": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rabi-al-awwal-1448-a-h",
+    "label": "IMAM-US · Rabi al-Awwal 1448 AH",
+    "locator": "Monthly events · 18 Rabi al-Awwal"
+  },
+  "Birth of Imam al-Hasan al-Askari (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rabi-al-akhir-1448-a-h",
+    "label": "IMAM-US · Rabi al-Akhir 1448 AH",
+    "locator": "Monthly events · 8 Rabi al-Akhir"
+  },
+  "Martyrdom of Fatima al-Zahra (as) — 1st narration": {
+    "url": "https://www.duas.org/mobile/Calendar.html",
+    "label": "Duas.org · Islamic Calendar",
+    "locator": "Rabi al-Thani · day 8, forty-day tradition",
+    "note": "Compare the other commemorations on 13 Jumada al-Awwal and 3 Jumada al-Thani."
+  },
+  "Death of Lady Fatima al-Masuma (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rabi-al-akhir-1448-a-h",
+    "label": "IMAM-US · Rabi al-Akhir 1448 AH",
+    "locator": "Monthly events · 10 Rabi al-Akhir"
+  },
+  "Birth of Lady Zainab bint Ali (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-jumada-al-ula-1448-a-h",
+    "label": "IMAM-US · Jumada al-Ula 1448 AH",
+    "locator": "Monthly events · 5 Jumada al-Ula"
+  },
+  "Battle of Jamal": {
+    "url": "https://imammahdiac.org/wp-content/uploads/2023/01/25.pdf#page=62",
+    "label": "M. M. Khalfan · The Sacred Effusion, vol. 2",
+    "locator": "PDF · printed p. 44, chronology, 36 AH",
+    "note": "This edition dates the battle to 10 Jumada al-Awwal. Other accounts differ."
+  },
+  "Martyrdom of Fatima al-Zahra (as) — 2nd narration": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-jumada-al-ula-1448-a-h",
+    "label": "IMAM-US · Jumada al-Ula 1448 AH",
+    "locator": "Monthly events · 13 Jumada al-Ula",
+    "note": "The bulletin follows the second account, distinct from 8 Rabi al-Thani and 3 Jumada al-Thani."
+  },
+  "Martyrdom of Fatima al-Zahra (as) — 3rd narration": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-jumada-al-akhira-1448-a-h",
+    "label": "IMAM-US · Jumada al-Akhira 1448 AH",
+    "locator": "Monthly events · 3 Jumada al-Akhira",
+    "note": "The bulletin follows the third account."
+  },
+  "Death of Lady Umm al-Banin (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-jumada-al-akhira-1448-a-h",
+    "label": "IMAM-US · Jumada al-Akhira 1448 AH",
+    "locator": "Monthly events · 13 Jumada al-Akhira"
+  },
+  "Birth of Lady Fatima al-Zahra (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-jumada-al-akhira-1448-a-h",
+    "label": "IMAM-US · Jumada al-Akhira 1448 AH",
+    "locator": "Monthly events · 20 Jumada al-Akhira"
+  },
+  "Birth of Imam Muhammad al-Baqir (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rajab-1448-a-h",
+    "label": "IMAM-US · Rajab 1448 AH",
+    "locator": "Monthly events · 1 Rajab"
+  },
+  "Birth of Imam Ali al-Hadi (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rajab-1448-a-h",
+    "label": "IMAM-US · Rajab 1448 AH",
+    "locator": "Monthly events · 2 Rajab",
+    "note": "Compare the same publisher’s 15 Dhu al-Hijjah entry for the other reported birthday."
+  },
+  "Martyrdom of Imam Ali al-Hadi (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rajab-1448-a-h",
+    "label": "IMAM-US · Rajab 1448 AH",
+    "locator": "Monthly events · 3 Rajab"
+  },
+  "Birth of Imam Muhammad al-Jawad (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rajab-1448-a-h",
+    "label": "IMAM-US · Rajab 1448 AH",
+    "locator": "Monthly events · 10 Rajab"
+  },
+  "Laylat al-Raghaib — First Thursday night of Rajab": {
+    "url": "https://al-islam.org/media/salah-laylat-al-raghaib-night-wishes-authentic-should-we-pray-it",
+    "label": "Al-Islam.org · Laylat al-Raghāʾib",
+    "locator": "Video transcript · opening discussion of the first Thursday of Rajab",
+    "note": "The speaker describes the chain of transmission as weak."
+  },
+  "Ayyam al-Bid — White Days begin (fasting recommended)": {
+    "url": "https://www.sistani.org/files-new/book-pdf/english-islamic-laws-2023.pdf",
+    "label": "Al-Sistani · Islamic Laws, 2023 PDF",
+    "locator": "Ruling 1716, items 2–3 · PDF p. 435",
+    "note": "The ruling covers the 13th–15th of each lunar month."
+  },
+  "Birth of Imam Ali (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rajab-1448-a-h",
+    "label": "IMAM-US · Rajab 1448 AH",
+    "locator": "Monthly events · 13 Rajab"
+  },
+  "Ayyam al-Bid — second White Day (fasting recommended)": {
+    "url": "https://www.sistani.org/files-new/book-pdf/english-islamic-laws-2023.pdf",
+    "label": "Al-Sistani · Islamic Laws, 2023 PDF",
+    "locator": "Ruling 1716, items 2–3 · PDF p. 435",
+    "note": "The ruling covers the 13th–15th of each lunar month."
+  },
+  "Ayyam al-Bid — third White Day (fasting recommended)": {
+    "url": "https://www.sistani.org/files-new/book-pdf/english-islamic-laws-2023.pdf",
+    "label": "Al-Sistani · Islamic Laws, 2023 PDF",
+    "locator": "Ruling 1716, items 2–3 · PDF p. 435",
+    "note": "The ruling covers the 13th–15th of each lunar month."
+  },
+  "Death of Lady Zainab (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rajab-1448-a-h",
+    "label": "IMAM-US · Rajab 1448 AH",
+    "locator": "Monthly events · 15 Rajab"
+  },
+  "Dua Umm Dawud — recommended on 15 Rajab": {
+    "url": "https://www.duas.org/ummedawoodline.htm",
+    "label": "Duas.org · Umm Dāwūd",
+    "locator": "15 Rajab · Introductory instructions attributed to al-Ṭūsī"
+  },
+  "Martyrdom of Imam Musa al-Kadhim (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rajab-1448-a-h",
+    "label": "IMAM-US · Rajab 1448 AH",
+    "locator": "Monthly events · 25 Rajab"
+  },
+  "First revelation of the Holy Qur'an": {
+    "url": "https://al-islam.org/life-muhammad-prophet-sayyid-saeed-akhtar-rizvi/dawn-prophethood",
+    "label": "S. S. Akhtar Rizvi · The Life of Muhammad the Prophet",
+    "locator": "The Dawn of Prophethood · paragraph following the first revealed verses",
+    "note": "Rizvi places the first verses on 27 Rajab. This is one account of the timing."
+  },
+  "Mab'ath — Prophethood of Prophet Muhammad (s)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-rajab-1448-a-h",
+    "label": "IMAM-US · Rajab 1448 AH",
+    "locator": "Monthly events · 27 Rajab"
+  },
+  "Birth of Imam al-Hussain (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-shaban-1447-a-h",
+    "label": "IMAM-US · Shaban 1447 AH",
+    "locator": "Monthly events · 3 Shaban"
+  },
+  "Birth of al-Abbas ibn Ali (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-shaban-1447-a-h",
+    "label": "IMAM-US · Shaban 1447 AH",
+    "locator": "Monthly events · 4 Shaban"
+  },
+  "Birth of Imam Ali Zayn al-Abidin (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-shaban-1447-a-h",
+    "label": "IMAM-US · Shaban 1447 AH",
+    "locator": "Monthly events · 5 Shaban"
+  },
+  "Birth of Ali al-Akbar ibn al-Hussain (as)": {
+    "url": "https://alkafeel.net/news/index?id=12743&lang=en",
+    "label": "Al-Kafeel · Al-Abbas Shrine",
+    "locator": "Birth anniversary of ʿAlī al-Akbar · opening paragraph, 11 Shaban"
+  },
+  "Birth of Imam al-Mahdi (atfs) — Mid-Sha'ban": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-shaban-1447-a-h",
+    "label": "IMAM-US · Shaban 1447 AH",
+    "locator": "Monthly events · 15 Shaban"
+  },
+  "Dua Kumayl — especially recommended tonight": {
+    "url": "https://www.duas.org/shaaban-15.html",
+    "label": "Duas.org · 15 Shaban",
+    "locator": "Middle night · Duʿāʾ Kumayl section"
+  },
+  "Major Occultation of Imam al-Mahdi (atfs) begins — 329 AH": {
+    "url": "https://al-islam.org/haqq-al-yaqin-muhammad-baqir-al-majlisi/eighth-objective-occultation-twelfth-imam",
+    "label": "Al-Majlisī · Ḥaqq al-Yaqīn",
+    "locator": "Eighth Objective · death of the fourth deputy, 15 Shaban 329 AH"
+  },
+  "Ziyarat of Imam al-Hussain (as) — highly recommended": {
+    "url": "https://al-islam.org/revolution-imam-al-husayn-shaykh-muhammad-mahdi-shams-ad-din-al-amili/ziyara",
+    "label": "Shams al-Dīn · The Revolution of Imam al-Husayn",
+    "locator": "The Ziyara · list of special times following the account of visiting from afar",
+    "note": "The list includes 15 Shaban. It does not restrict the visit to a specific hour."
+  },
+  "1st of Ramadan (approx.) — Month of fasting begins": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-holy-month-of-ramadan-1447-a-h",
+    "label": "IMAM-US · Ramadan 1447 AH",
+    "locator": "First day of Ramadan · announcement"
+  },
+  "Death of Lady Khadijah al-Kubra (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-holy-month-of-ramadan-1447-a-h",
+    "label": "IMAM-US · Ramadan 1447 AH",
+    "locator": "Monthly events · 10 Ramadan"
+  },
+  "Martyrdom of Mukhtar al-Thaqafi (ra) — Avenger of Karbala": {
+    "url": "https://al-islam.org/printpdf/book/export/html/14103",
+    "label": "Kamal al-Sayyid · Mukhtar al-Thaqafy",
+    "locator": "PDF pp. 16–17 · departure from the palace, 14 Ramadan"
+  },
+  "Birth of Imam al-Hasan al-Mujtaba (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-holy-month-of-ramadan-1447-a-h",
+    "label": "IMAM-US · Ramadan 1447 AH",
+    "locator": "Monthly events · 15 Ramadan"
+  },
+  "Battle of Badr — First major military victory of Islam": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-holy-month-of-ramadan-1447-a-h",
+    "label": "IMAM-US · Ramadan 1447 AH",
+    "locator": "Monthly events · 17 Ramadan"
+  },
+  "Dua Jawshan Kabir": {
+    "url": "https://www.duas.org/mobile/ramadan-dua-jawshan-kabeer.html",
+    "label": "Duas.org · Jawshan Kabīr",
+    "locator": "Opening note · 19, 21 and 23 Ramadan",
+    "note": "This guide also lists the 21st and 23rd."
+  },
+  "Laylat al-Qadr (19th Night) — Night of Power": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-holy-month-of-ramadan-1447-a-h",
+    "label": "IMAM-US · Ramadan 1447 AH",
+    "locator": "Monthly events · 19 Ramadan · first observance"
+  },
+  "Wounding of Imam Ali (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-holy-month-of-ramadan-1447-a-h",
+    "label": "IMAM-US · Ramadan 1447 AH",
+    "locator": "Monthly events · 19 Ramadan · attack in Kufa"
+  },
+  "Conquest of Mecca (Fath al-Makkah)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-holy-month-of-ramadan-1447-a-h",
+    "label": "IMAM-US · Ramadan 1447 AH",
+    "locator": "Monthly events · 20 Ramadan"
+  },
+  "Laylat al-Qadr (21st Night)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-holy-month-of-ramadan-1447-a-h",
+    "label": "IMAM-US · Ramadan 1447 AH",
+    "locator": "Monthly events · 21 Ramadan · second observance"
+  },
+  "Martyrdom of Imam Ali (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-holy-month-of-ramadan-1447-a-h",
+    "label": "IMAM-US · Ramadan 1447 AH",
+    "locator": "Monthly events · 21 Ramadan · martyrdom in Kufa"
+  },
+  "Dua al-Iftitah — recited nightly in Ramadan": {
+    "url": "https://www.duas.org/iftitah.desktop.htm",
+    "label": "Duas.org · Duʿāʾ al-Iftitāḥ",
+    "locator": "Opening paragraph · nights of Ramadan",
+    "note": "The 23rd is a calendar reminder. This guide lists the prayer throughout Ramadan."
+  },
+  "Laylat al-Qadr (23rd Night) — most emphasized": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-holy-month-of-ramadan-1447-a-h",
+    "label": "IMAM-US · Ramadan 1447 AH",
+    "locator": "Monthly events · 23 Ramadan · third observance"
+  },
+  "Eid al-Fitr": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-shawwal-1447-a-h",
+    "label": "IMAM-US · Shawwal 1447 AH",
+    "locator": "Monthly events · 1 Shawwal"
+  },
+  "Commemoration of the destruction of the shrines of Jannat al-Baqi": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-shawwal-1447-a-h",
+    "label": "IMAM-US · Shawwal 1447 AH",
+    "locator": "Monthly events · 8 Shawwal"
+  },
+  "Battle of Uhud — Martyrdom of Hamza & Companions": {
+    "url": "https://al-islam.org/role-holy-imams-revival-religion-vol-3-sayyid-murtadha-al-askari/migration-medina",
+    "label": "Al-ʿAskarī · The Role of the Holy Imams, vol. 3",
+    "locator": "Migration to Medina · Battle of Uhud, 15 Shawwal 3 AH"
+  },
+  "Martyrdom of Hamza ibn Abd al-Muttalib (as) — Uncle of Prophet (s)": {
+    "url": "https://al-islam.org/role-holy-imams-revival-religion-vol-3-sayyid-murtadha-al-askari/migration-medina",
+    "label": "Al-ʿAskarī · The Role of the Holy Imams, vol. 3",
+    "locator": "Migration to Medina · Battle of Uhud, 15 Shawwal 3 AH · aftermath on the battlefield"
+  },
+  "Martyrdom of Imam Ja'far al-Sadiq (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-shawwal-1447-a-h",
+    "label": "IMAM-US · Shawwal 1447 AH",
+    "locator": "Monthly events · 25 Shawwal"
+  },
+  "Birth of Fatima al-Masuma (as)": {
+    "url": "https://al-islam.org/printpdf/book/export/html/16384",
+    "label": "Lady Fatima Masuma of Qum",
+    "locator": "Section 1.2 · reported birth date, traditions 1–2",
+    "note": "The author presents the date as a reported tradition."
+  },
+  "Birth of Imam Ali al-Ridha (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-qidah-1447-a-h",
+    "label": "IMAM-US · Dhu al-Qidah 1447 AH",
+    "locator": "Monthly events · 11 Dhu al-Qidah"
+  },
+  "Dahw al-Ard — Spreading of the Earth": {
+    "url": "https://al-islam.org/ask/i-know-that-there-are-many-days-in-the-islamic-calendar-when-it-is-recommended-to-fast-what-are-those-days-that-are-especially-recommended-and-are-the-wiladat-days-of-the-ahlulbayt-included-in-them/sayyed-mohammad-al-musawi",
+    "label": "Sayyed Mohammad Al-Musawi · Al-Islam.org",
+    "locator": "Answer on recommended fasts · item 5, 25 Dhu al-Qidah"
+  },
+  "Martyrdom of Imam Muhammad al-Jawad (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-qidah-1447-a-h",
+    "label": "IMAM-US · Dhu al-Qidah 1447 AH",
+    "locator": "Monthly events · End of Dhu al-Qidah",
+    "note": "The bulletin leaves the last day subject to the month’s observed length."
+  },
+  "Marriage of Imam Ali (as) & Fatima al-Zahra (as)": {
+    "url": "https://al-islam.org/printpdf/book/export/html/19371",
+    "label": "From Marriage to Parenthood · The Heavenly Path",
+    "locator": "The Wedding · PDF p. 9, notes 13–14",
+    "note": "The authors report both 1 and 6 Dhu al-Hijjah, 2 AH."
+  },
+  "Martyrdom of Imam Muhammad al-Baqir (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-hijjah-1447-a-h",
+    "label": "IMAM-US · Dhu al-Hijjah 1447 AH",
+    "locator": "Monthly events · 7 Dhu al-Hijjah"
+  },
+  "Day of Tarwiyah — Hajj begins, pilgrims gather at Mina": {
+    "url": "https://al-islam.org/al-mizan-exegesis-quran-volume-3-sayyid-muhammad-husayn-tabatabai/surah-al-baqarah-verses-196-203",
+    "label": "Al-Ṭabāṭabāʾī · al-Mīzān, vol. 3",
+    "locator": "Quran 2:196–203 · report on fasting before tarwiyah, 8 Dhu al-Hijjah"
+  },
+  "Imam al-Hussain (as) departs Mecca toward Kufa": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-hijjah-1447-a-h",
+    "label": "IMAM-US · Dhu al-Hijjah 1447 AH",
+    "locator": "Monthly events · 8 Dhu al-Hijjah",
+    "note": "The bulletin specifies the departure from Mecca towards Iraq."
+  },
+  "Day of Arafat — Hajj climax": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-hijjah-1447-a-h",
+    "label": "IMAM-US · Dhu al-Hijjah 1447 AH",
+    "locator": "Monthly events · 9 Dhu al-Hijjah · Day of Arafah"
+  },
+  "Dua Arafah of Imam al-Hussain (as)": {
+    "url": "https://www.duas.org/zilhajj/",
+    "label": "Duas.org · Day of ʿArafah",
+    "locator": "9 Dhu al-Hijjah · Imam al-Ḥusayn’s supplication, following the bath"
+  },
+  "Martyrdom of Muslim ibn Aqil (as) & Hani ibn Urwa (as)": {
+    "url": "https://al-islam.org/hidden-truth-about-karbala-ak-ahmed-bsc-bl/chapter-16-muslim-bin-aqeel-imam-husayns-ambassador-kufa",
+    "label": "A. K. Ahmed · The Hidden Truth about Karbala",
+    "locator": "Ch. 16 · account of Hāniʾ, 9 Dhu al-Hijjah 60 AH",
+    "note": "Ahmed also records the 10th as an alternative date."
+  },
+  "Eid al-Adha — Day of Sacrifice": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-hijjah-1447-a-h",
+    "label": "IMAM-US · Dhu al-Hijjah 1447 AH",
+    "locator": "Monthly events · 10 Dhu al-Hijjah"
+  },
+  "Hajj rites at Mina & Mecca — Days of Tashreeq": {
+    "url": "https://www.sistani.org/english/book/46/2038/",
+    "label": "Al-Sistani · A Code of Practice for Muslims in the West",
+    "locator": "Hajj · obligatory acts of tamattuʿ, stoning and sacrifice at Mina",
+    "note": "The 10th is Eid. This source distinguishes it from the days of tashrīq on the 11th–13th."
+  },
+  "Birth of Imam Ali al-Hadi (as) — alternate narration": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-hijjah-1447-a-h",
+    "label": "IMAM-US · Dhu al-Hijjah 1447 AH",
+    "locator": "Monthly events · 15 Dhu al-Hijjah",
+    "note": "The bulletin identifies this as an alternative to the Rajab date."
+  },
+  "Eid al-Ghadir — Declaration of Imam Ali (as)": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-hijjah-1447-a-h",
+    "label": "IMAM-US · Dhu al-Hijjah 1447 AH",
+    "locator": "Monthly events · 18 Dhu al-Hijjah"
+  },
+  "Eid al-Mubahala": {
+    "url": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-hijjah-1447-a-h",
+    "label": "IMAM-US · Dhu al-Hijjah 1447 AH",
+    "locator": "Monthly events · 24 Dhu al-Hijjah"
+  }
+}

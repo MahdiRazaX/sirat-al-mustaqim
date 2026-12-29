@@ -1,0 +1,2722 @@
+{
+  "months": [
+    "Muharram",
+    "Safar",
+    "Rabi al-Awwal",
+    "Rabi al-Thani",
+    "Jumada al-Awwal",
+    "Jumada al-Thani",
+    "Rajab",
+    "Sha'ban",
+    "Ramadan",
+    "Shawwal",
+    "Dhu al-Qi'dah",
+    "Dhu al-Hijjah"
+  ],
+  "periods": [
+    {
+      "month": 7,
+      "year": 1446,
+      "start": "2025-01-01",
+      "end": "2025-01-30"
+    },
+    {
+      "month": 8,
+      "year": 1446,
+      "start": "2025-01-31",
+      "end": "2025-02-28"
+    },
+    {
+      "month": 9,
+      "year": 1446,
+      "start": "2025-03-01",
+      "end": "2025-03-30"
+    },
+    {
+      "month": 10,
+      "year": 1446,
+      "start": "2025-03-31",
+      "end": "2025-04-28"
+    },
+    {
+      "month": 11,
+      "year": 1446,
+      "start": "2025-04-29",
+      "end": "2025-05-28"
+    },
+    {
+      "month": 12,
+      "year": 1446,
+      "start": "2025-05-29",
+      "end": "2025-06-26"
+    },
+    {
+      "month": 1,
+      "year": 1447,
+      "start": "2025-06-27",
+      "end": "2025-07-26"
+    },
+    {
+      "month": 2,
+      "year": 1447,
+      "start": "2025-07-27",
+      "end": "2025-08-24"
+    },
+    {
+      "month": 3,
+      "year": 1447,
+      "start": "2025-08-25",
+      "end": "2025-09-23"
+    },
+    {
+      "month": 4,
+      "year": 1447,
+      "start": "2025-09-24",
+      "end": "2025-10-22"
+    },
+    {
+      "month": 5,
+      "year": 1447,
+      "start": "2025-10-23",
+      "end": "2025-11-21"
+    },
+    {
+      "month": 6,
+      "year": 1447,
+      "start": "2025-11-22",
+      "end": "2025-12-20"
+    },
+    {
+      "month": 7,
+      "year": 1447,
+      "start": "2025-12-21",
+      "end": "2026-01-19"
+    },
+    {
+      "month": 8,
+      "year": 1447,
+      "start": "2026-01-20",
+      "end": "2026-02-17"
+    },
+    {
+      "month": 9,
+      "year": 1447,
+      "start": "2026-02-18",
+      "end": "2026-03-19"
+    },
+    {
+      "month": 10,
+      "year": 1447,
+      "start": "2026-03-20",
+      "end": "2026-04-17"
+    },
+    {
+      "month": 11,
+      "year": 1447,
+      "start": "2026-04-18",
+      "end": "2026-05-17"
+    },
+    {
+      "month": 12,
+      "year": 1447,
+      "start": "2026-05-18",
+      "end": "2026-06-16"
+    },
+    {
+      "month": 1,
+      "year": 1448,
+      "start": "2026-06-17",
+      "end": "2026-07-16"
+    },
+    {
+      "month": 2,
+      "year": 1448,
+      "start": "2026-07-17",
+      "end": "2026-08-14"
+    },
+    {
+      "month": 3,
+      "year": 1448,
+      "start": "2026-08-15",
+      "end": "2026-09-13"
+    },
+    {
+      "month": 4,
+      "year": 1448,
+      "start": "2026-09-14",
+      "end": "2026-10-12"
+    },
+    {
+      "month": 5,
+      "year": 1448,
+      "start": "2026-10-13",
+      "end": "2026-11-11"
+    },
+    {
+      "month": 6,
+      "year": 1448,
+      "start": "2026-11-12",
+      "end": "2026-12-10"
+    },
+    {
+      "month": 7,
+      "year": 1448,
+      "start": "2026-12-11",
+      "end": "2027-01-09"
+    },
+    {
+      "month": 8,
+      "year": 1448,
+      "start": "2027-01-10",
+      "end": "2027-02-07"
+    },
+    {
+      "month": 9,
+      "year": 1448,
+      "start": "2027-02-08",
+      "end": "2027-03-09"
+    },
+    {
+      "month": 10,
+      "year": 1448,
+      "start": "2027-03-10",
+      "end": "2027-04-07"
+    },
+    {
+      "month": 11,
+      "year": 1448,
+      "start": "2027-04-08",
+      "end": "2027-05-07"
+    },
+    {
+      "month": 12,
+      "year": 1448,
+      "start": "2027-05-08",
+      "end": "2027-06-05"
+    },
+    {
+      "month": 1,
+      "year": 1449,
+      "start": "2027-06-06",
+      "end": "2027-07-05"
+    },
+    {
+      "month": 2,
+      "year": 1449,
+      "start": "2027-07-06",
+      "end": "2027-08-03"
+    },
+    {
+      "month": 3,
+      "year": 1449,
+      "start": "2027-08-04",
+      "end": "2027-09-02"
+    },
+    {
+      "month": 4,
+      "year": 1449,
+      "start": "2027-09-03",
+      "end": "2027-10-01"
+    },
+    {
+      "month": 5,
+      "year": 1449,
+      "start": "2027-10-02",
+      "end": "2027-10-31"
+    },
+    {
+      "month": 6,
+      "year": 1449,
+      "start": "2027-11-01",
+      "end": "2027-11-29"
+    },
+    {
+      "month": 7,
+      "year": 1449,
+      "start": "2027-11-30",
+      "end": "2027-12-29"
+    },
+    {
+      "month": 8,
+      "year": 1449,
+      "start": "2027-12-30",
+      "end": "2028-01-27"
+    },
+    {
+      "month": 9,
+      "year": 1449,
+      "start": "2028-01-28",
+      "end": "2028-02-26"
+    },
+    {
+      "month": 10,
+      "year": 1449,
+      "start": "2028-02-27",
+      "end": "2028-03-26"
+    },
+    {
+      "month": 11,
+      "year": 1449,
+      "start": "2028-03-27",
+      "end": "2028-04-25"
+    },
+    {
+      "month": 12,
+      "year": 1449,
+      "start": "2028-04-26",
+      "end": "2028-05-24"
+    },
+    {
+      "month": 1,
+      "year": 1450,
+      "start": "2028-05-25",
+      "end": "2028-06-23"
+    },
+    {
+      "month": 2,
+      "year": 1450,
+      "start": "2028-06-24",
+      "end": "2028-07-22"
+    },
+    {
+      "month": 3,
+      "year": 1450,
+      "start": "2028-07-23",
+      "end": "2028-08-21"
+    },
+    {
+      "month": 4,
+      "year": 1450,
+      "start": "2028-08-22",
+      "end": "2028-09-19"
+    },
+    {
+      "month": 5,
+      "year": 1450,
+      "start": "2028-09-20",
+      "end": "2028-10-19"
+    },
+    {
+      "month": 6,
+      "year": 1450,
+      "start": "2028-10-20",
+      "end": "2028-11-17"
+    },
+    {
+      "month": 7,
+      "year": 1450,
+      "start": "2028-11-18",
+      "end": "2028-12-17"
+    },
+    {
+      "month": 8,
+      "year": 1450,
+      "start": "2028-12-18",
+      "end": "2029-01-15"
+    },
+    {
+      "month": 9,
+      "year": 1450,
+      "start": "2029-01-16",
+      "end": "2029-02-14"
+    },
+    {
+      "month": 10,
+      "year": 1450,
+      "start": "2029-02-15",
+      "end": "2029-03-15"
+    },
+    {
+      "month": 11,
+      "year": 1450,
+      "start": "2029-03-16",
+      "end": "2029-04-14"
+    },
+    {
+      "month": 12,
+      "year": 1450,
+      "start": "2029-04-15",
+      "end": "2029-05-14"
+    },
+    {
+      "month": 1,
+      "year": 1451,
+      "start": "2029-05-15",
+      "end": "2029-06-13"
+    },
+    {
+      "month": 2,
+      "year": 1451,
+      "start": "2029-06-14",
+      "end": "2029-07-12"
+    },
+    {
+      "month": 3,
+      "year": 1451,
+      "start": "2029-07-13",
+      "end": "2029-08-11"
+    },
+    {
+      "month": 4,
+      "year": 1451,
+      "start": "2029-08-12",
+      "end": "2029-09-09"
+    },
+    {
+      "month": 5,
+      "year": 1451,
+      "start": "2029-09-10",
+      "end": "2029-10-09"
+    },
+    {
+      "month": 6,
+      "year": 1451,
+      "start": "2029-10-10",
+      "end": "2029-11-07"
+    },
+    {
+      "month": 7,
+      "year": 1451,
+      "start": "2029-11-08",
+      "end": "2029-12-07"
+    },
+    {
+      "month": 8,
+      "year": 1451,
+      "start": "2029-12-08",
+      "end": "2030-01-05"
+    },
+    {
+      "month": 9,
+      "year": 1451,
+      "start": "2030-01-06",
+      "end": "2030-02-04"
+    },
+    {
+      "month": 10,
+      "year": 1451,
+      "start": "2030-02-05",
+      "end": "2030-03-05"
+    },
+    {
+      "month": 11,
+      "year": 1451,
+      "start": "2030-03-06",
+      "end": "2030-04-04"
+    },
+    {
+      "month": 12,
+      "year": 1451,
+      "start": "2030-04-05",
+      "end": "2030-05-03"
+    },
+    {
+      "month": 1,
+      "year": 1452,
+      "start": "2030-05-04",
+      "end": "2030-06-02"
+    },
+    {
+      "month": 2,
+      "year": 1452,
+      "start": "2030-06-03",
+      "end": "2030-07-01"
+    },
+    {
+      "month": 3,
+      "year": 1452,
+      "start": "2030-07-02",
+      "end": "2030-07-31"
+    },
+    {
+      "month": 4,
+      "year": 1452,
+      "start": "2030-08-01",
+      "end": "2030-08-29"
+    },
+    {
+      "month": 5,
+      "year": 1452,
+      "start": "2030-08-30",
+      "end": "2030-09-28"
+    },
+    {
+      "month": 6,
+      "year": 1452,
+      "start": "2030-09-29",
+      "end": "2030-10-27"
+    },
+    {
+      "month": 7,
+      "year": 1452,
+      "start": "2030-10-28",
+      "end": "2030-11-26"
+    },
+    {
+      "month": 8,
+      "year": 1452,
+      "start": "2030-11-27",
+      "end": "2030-12-25"
+    },
+    {
+      "month": 9,
+      "year": 1452,
+      "start": "2030-12-26",
+      "end": "2031-01-24"
+    },
+    {
+      "month": 10,
+      "year": 1452,
+      "start": "2031-01-25",
+      "end": "2031-02-22"
+    },
+    {
+      "month": 11,
+      "year": 1452,
+      "start": "2031-02-23",
+      "end": "2031-03-24"
+    },
+    {
+      "month": 12,
+      "year": 1452,
+      "start": "2031-03-25",
+      "end": "2031-04-22"
+    },
+    {
+      "month": 1,
+      "year": 1453,
+      "start": "2031-04-23",
+      "end": "2031-05-22"
+    },
+    {
+      "month": 2,
+      "year": 1453,
+      "start": "2031-05-23",
+      "end": "2031-06-20"
+    },
+    {
+      "month": 3,
+      "year": 1453,
+      "start": "2031-06-21",
+      "end": "2031-07-20"
+    },
+    {
+      "month": 4,
+      "year": 1453,
+      "start": "2031-07-21",
+      "end": "2031-08-18"
+    },
+    {
+      "month": 5,
+      "year": 1453,
+      "start": "2031-08-19",
+      "end": "2031-09-17"
+    },
+    {
+      "month": 6,
+      "year": 1453,
+      "start": "2031-09-18",
+      "end": "2031-10-16"
+    },
+    {
+      "month": 7,
+      "year": 1453,
+      "start": "2031-10-17",
+      "end": "2031-11-15"
+    },
+    {
+      "month": 8,
+      "year": 1453,
+      "start": "2031-11-16",
+      "end": "2031-12-14"
+    },
+    {
+      "month": 9,
+      "year": 1453,
+      "start": "2031-12-15",
+      "end": "2032-01-13"
+    },
+    {
+      "month": 10,
+      "year": 1453,
+      "start": "2032-01-14",
+      "end": "2032-02-11"
+    },
+    {
+      "month": 11,
+      "year": 1453,
+      "start": "2032-02-12",
+      "end": "2032-03-12"
+    },
+    {
+      "month": 12,
+      "year": 1453,
+      "start": "2032-03-13",
+      "end": "2032-04-11"
+    },
+    {
+      "month": 1,
+      "year": 1454,
+      "start": "2032-04-12",
+      "end": "2032-05-11"
+    },
+    {
+      "month": 2,
+      "year": 1454,
+      "start": "2032-05-12",
+      "end": "2032-06-09"
+    },
+    {
+      "month": 3,
+      "year": 1454,
+      "start": "2032-06-10",
+      "end": "2032-07-09"
+    },
+    {
+      "month": 4,
+      "year": 1454,
+      "start": "2032-07-10",
+      "end": "2032-08-07"
+    },
+    {
+      "month": 5,
+      "year": 1454,
+      "start": "2032-08-08",
+      "end": "2032-09-06"
+    },
+    {
+      "month": 6,
+      "year": 1454,
+      "start": "2032-09-07",
+      "end": "2032-10-05"
+    },
+    {
+      "month": 7,
+      "year": 1454,
+      "start": "2032-10-06",
+      "end": "2032-11-04"
+    },
+    {
+      "month": 8,
+      "year": 1454,
+      "start": "2032-11-05",
+      "end": "2032-12-03"
+    },
+    {
+      "month": 9,
+      "year": 1454,
+      "start": "2032-12-04",
+      "end": "2032-12-31"
+    }
+  ],
+  "entries": [
+    {
+      "id": "new-year",
+      "title": "Islamic New Year",
+      "heading": "1st Muharram — Islamic New Year",
+      "category": "other",
+      "month": 1,
+      "rule": "1 Muharram",
+      "line": 54,
+      "arabic": "رأس السنة الهجرية",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-27",
+        "2026-06-17",
+        "2027-06-06",
+        "2028-05-25",
+        "2029-05-15",
+        "2030-05-04",
+        "2031-04-23",
+        "2032-04-12"
+      ]
+    },
+    {
+      "id": "karbala-arrival",
+      "title": "Arrival at Karbala",
+      "heading": "Imam al-Hussain (as) arrives in Karbala",
+      "category": "other",
+      "month": 1,
+      "rule": "2 Muharram",
+      "line": 61,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-28",
+        "2026-06-18",
+        "2027-06-07",
+        "2028-05-26",
+        "2029-05-16",
+        "2030-05-05",
+        "2031-04-24",
+        "2032-04-13"
+      ]
+    },
+    {
+      "id": "karbala-water",
+      "title": "Water at Karbala",
+      "heading": "Water cut off from Imam al-Hussain (as), his family and companions",
+      "category": "history",
+      "month": 1,
+      "rule": "7 Muharram",
+      "line": 67,
+      "arabic": "",
+      "source": "https://imam-us.org/the-crescent-moon-of-the-month-of-muharram-1448-a-h",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-07-03",
+        "2026-06-23",
+        "2027-06-12",
+        "2028-05-31",
+        "2029-05-21",
+        "2030-05-10",
+        "2031-04-29",
+        "2032-04-18"
+      ]
+    },
+    {
+      "id": "tasua",
+      "title": "Tāsūʿāʾ",
+      "heading": "Tasu'a — Bravery of al-Abbas (as)",
+      "category": "other",
+      "month": 1,
+      "rule": "9 Muharram",
+      "line": 74,
+      "arabic": "تاسوعاء",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-07-05",
+        "2026-06-25",
+        "2027-06-14",
+        "2028-06-02",
+        "2029-05-23",
+        "2030-05-12",
+        "2031-05-01",
+        "2032-04-20"
+      ]
+    },
+    {
+      "id": "ashura",
+      "title": "ʿĀshūrāʾ",
+      "heading": "Ashura — Martyrdom of Imam al-Hussain (as)",
+      "category": "death",
+      "month": 1,
+      "rule": "10 Muharram",
+      "line": 81,
+      "arabic": "عاشوراء",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-07-06",
+        "2026-06-26",
+        "2027-06-15",
+        "2028-06-03",
+        "2029-05-24",
+        "2030-05-13",
+        "2031-05-02",
+        "2032-04-21"
+      ]
+    },
+    {
+      "id": "habib-zuhayr",
+      "title": "Ḥabīb and Zuhayr",
+      "heading": "Martyrdom of Habib ibn Mazahir & Zuhayr ibn Qayn (ra)",
+      "category": "death",
+      "month": 1,
+      "rule": "10 Muharram",
+      "line": 88,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-07-06",
+        "2026-06-26",
+        "2027-06-15",
+        "2028-06-03",
+        "2029-05-24",
+        "2030-05-13",
+        "2031-05-02",
+        "2032-04-21"
+      ]
+    },
+    {
+      "id": "ziyarat-ashura",
+      "title": "Ziyārat ʿĀshūrāʾ",
+      "heading": "Ziyarat Ashura — most emphasized today",
+      "category": "ziyarat",
+      "month": 1,
+      "rule": "10 Muharram",
+      "line": 94,
+      "arabic": "زيارة عاشوراء",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-07-06",
+        "2026-06-26",
+        "2027-06-15",
+        "2028-06-03",
+        "2029-05-24",
+        "2030-05-13",
+        "2031-05-02",
+        "2032-04-21"
+      ]
+    },
+    {
+      "id": "karbala-burial",
+      "title": "Burial at Karbala",
+      "heading": "Burial of Imam al-Hussain (as) and the martyrs of Karbala",
+      "category": "history",
+      "month": 1,
+      "rule": "13 Muharram",
+      "line": 102,
+      "arabic": "",
+      "source": "https://imam-us.org/the-crescent-moon-of-the-month-of-muharram-1448-a-h",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-07-09",
+        "2026-06-29",
+        "2027-06-18",
+        "2028-06-06",
+        "2029-05-27",
+        "2030-05-16",
+        "2031-05-05",
+        "2032-04-24"
+      ]
+    },
+    {
+      "id": "sajjad-passing",
+      "title": "Passing of Imam Zayn al-ʿĀbidīn",
+      "heading": "Martyrdom of Imam Zayn al-Abidin (as)",
+      "category": "death",
+      "month": 1,
+      "rule": "25 Muharram",
+      "line": 117,
+      "arabic": "شهادة الإمام السجاد (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-07-21",
+        "2026-07-11",
+        "2027-06-30",
+        "2028-06-18",
+        "2029-06-08",
+        "2030-05-28",
+        "2031-05-17",
+        "2032-05-06"
+      ]
+    },
+    {
+      "id": "ruqayya",
+      "title": "Lady Ruqayyah",
+      "heading": "Martyrdom of Lady Ruqayya bint al-Hussain (as)",
+      "category": "death",
+      "month": 2,
+      "rule": "5 Safar",
+      "line": 126,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-07-31",
+        "2026-07-21",
+        "2027-07-10",
+        "2028-06-28",
+        "2029-06-18",
+        "2030-06-07",
+        "2031-05-27",
+        "2032-05-16"
+      ]
+    },
+    {
+      "id": "kadhim-birth",
+      "title": "Birth of Imam Mūsā al-Kāẓim",
+      "heading": "Birth of Imam Musa al-Kadhim (as)",
+      "category": "birth",
+      "month": 2,
+      "rule": "7 Safar",
+      "line": 132,
+      "arabic": "مولد الإمام الكاظم (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-08-02",
+        "2026-07-23",
+        "2027-07-12",
+        "2028-06-30",
+        "2029-06-20",
+        "2030-06-09",
+        "2031-05-29",
+        "2032-05-18"
+      ]
+    },
+    {
+      "id": "hasan-passing",
+      "title": "Passing of Imam al-Ḥasan",
+      "heading": "Martyrdom of Imam al-Hasan al-Mujtaba (as)",
+      "category": "death",
+      "month": 2,
+      "rule": "7 Safar",
+      "line": 139,
+      "arabic": "شهادة الإمام الحسن (ع)",
+      "source": null,
+      "variants": [
+        "prophet-hasan"
+      ],
+      "evening": false,
+      "dates": [
+        "2025-08-02",
+        "2026-07-23",
+        "2027-07-12",
+        "2028-06-30",
+        "2029-06-20",
+        "2030-06-09",
+        "2031-05-29",
+        "2032-05-18"
+      ]
+    },
+    {
+      "id": "nahrawan",
+      "title": "Battle of Nahrawān",
+      "heading": "Battle of Nahrawan — Imam Ali (as) defeats the Kharijites",
+      "category": "history",
+      "month": 2,
+      "rule": "9 Safar",
+      "line": 146,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-08-04",
+        "2026-07-25",
+        "2027-07-14",
+        "2028-07-02",
+        "2029-06-22",
+        "2030-06-11",
+        "2031-05-31",
+        "2032-05-20"
+      ]
+    },
+    {
+      "id": "rida-passing",
+      "title": "Passing of Imam al-Riḍā",
+      "heading": "Martyrdom of Imam Ali al-Ridha (as)",
+      "category": "death",
+      "month": 2,
+      "rule": "17 Safar",
+      "line": 152,
+      "arabic": "شهادة الإمام الرضا (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-08-12",
+        "2026-08-02",
+        "2027-07-22",
+        "2028-07-10",
+        "2029-06-30",
+        "2030-06-19",
+        "2031-06-08",
+        "2032-05-28"
+      ]
+    },
+    {
+      "id": "arbaeen",
+      "title": "Arbaʿīn",
+      "heading": "Arba'een — 40th day of Imam al-Hussain (as)",
+      "category": "other",
+      "month": 2,
+      "rule": "20 Safar",
+      "line": 159,
+      "arabic": "الأربعين",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-08-15",
+        "2026-08-05",
+        "2027-07-25",
+        "2028-07-13",
+        "2029-07-03",
+        "2030-06-22",
+        "2031-06-11",
+        "2032-05-31"
+      ]
+    },
+    {
+      "id": "ziyarat-arbaeen",
+      "title": "Ziyārat Arbaʿīn",
+      "heading": "Ziyarat Arba'een — Pilgrimage to Karbala",
+      "category": "ziyarat",
+      "month": 2,
+      "rule": "20 Safar",
+      "line": 166,
+      "arabic": "زيارة الأربعين",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-08-15",
+        "2026-08-05",
+        "2027-07-25",
+        "2028-07-13",
+        "2029-07-03",
+        "2030-06-22",
+        "2031-06-11",
+        "2032-05-31"
+      ]
+    },
+    {
+      "id": "prophet-hasan",
+      "title": "The Prophet and Imam al-Ḥasan",
+      "heading": "Death of Prophet Muhammad (s) & Martyrdom of Imam al-Hasan (as)",
+      "category": "death",
+      "month": 2,
+      "rule": "28 Safar",
+      "line": 180,
+      "arabic": "وفاة النبي محمد (ص)",
+      "source": null,
+      "variants": [
+        "hasan-passing"
+      ],
+      "evening": false,
+      "dates": [
+        "2025-08-23",
+        "2026-08-13",
+        "2027-08-02",
+        "2028-07-21",
+        "2029-07-11",
+        "2030-06-30",
+        "2031-06-19",
+        "2032-06-08"
+      ]
+    },
+    {
+      "id": "askari-passing",
+      "title": "Passing of Imam al-ʿAskarī",
+      "heading": "Martyrdom of Imam al-Hasan al-Askari (as)",
+      "category": "death",
+      "month": 3,
+      "rule": "8 Rabi al-Awwal",
+      "line": 189,
+      "arabic": "شهادة الإمام العسكري (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-09-01",
+        "2026-08-22",
+        "2027-08-11",
+        "2028-07-30",
+        "2029-07-20",
+        "2030-07-09",
+        "2031-06-28",
+        "2032-06-17"
+      ]
+    },
+    {
+      "id": "eid-zahra",
+      "title": "Eid al-Zahrāʾ",
+      "heading": "Eid al-Zahra — Start of 12th Imam's Imamate",
+      "category": "other",
+      "month": 3,
+      "rule": "9 Rabi al-Awwal",
+      "line": 196,
+      "arabic": "عيد الزهراء",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-09-02",
+        "2026-08-23",
+        "2027-08-12",
+        "2028-07-31",
+        "2029-07-21",
+        "2030-07-10",
+        "2031-06-29",
+        "2032-06-18"
+      ]
+    },
+    {
+      "id": "minor-occultation",
+      "title": "Minor Occultation",
+      "heading": "Minor Occultation of Imam al-Mahdi (atfs) begins — 260 AH",
+      "category": "history",
+      "month": 3,
+      "rule": "9 Rabi al-Awwal",
+      "line": 203,
+      "arabic": "",
+      "source": "https://al-islam.org/essence-holy-quran-eternal-light-mirza-mahdi-pooya/chapter-4-occultation-divine",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-09-02",
+        "2026-08-23",
+        "2027-08-12",
+        "2028-07-31",
+        "2029-07-21",
+        "2030-07-10",
+        "2031-06-29",
+        "2032-06-18"
+      ]
+    },
+    {
+      "id": "hijrah",
+      "title": "Hijrah to Medina",
+      "heading": "Hijrah — Migration of Prophet (s) to Madinah",
+      "category": "other",
+      "month": 3,
+      "rule": "12 Rabi al-Awwal",
+      "line": 209,
+      "arabic": "الهجرة النبوية",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-09-05",
+        "2026-08-26",
+        "2027-08-15",
+        "2028-08-03",
+        "2029-07-24",
+        "2030-07-13",
+        "2031-07-02",
+        "2032-06-21"
+      ]
+    },
+    {
+      "id": "sadiq-birth",
+      "title": "Birth of Imam al-Ṣādiq",
+      "heading": "Birth of Imam Ja'far al-Sadiq (as)",
+      "category": "birth",
+      "month": 3,
+      "rule": "17 Rabi al-Awwal",
+      "line": 216,
+      "arabic": "مولد الإمام الصادق (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-09-10",
+        "2026-08-31",
+        "2027-08-20",
+        "2028-08-08",
+        "2029-07-29",
+        "2030-07-18",
+        "2031-07-07",
+        "2032-06-26"
+      ]
+    },
+    {
+      "id": "prophet-birth",
+      "title": "Birth of Prophet Muḥammad",
+      "heading": "Birth of Prophet Muhammad (s)",
+      "category": "birth",
+      "month": 3,
+      "rule": "17 Rabi al-Awwal",
+      "line": 223,
+      "arabic": "المولد النبوي الشريف",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-09-10",
+        "2026-08-31",
+        "2027-08-20",
+        "2028-08-08",
+        "2029-07-29",
+        "2030-07-18",
+        "2031-07-07",
+        "2032-06-26"
+      ]
+    },
+    {
+      "id": "masjid-nabi",
+      "title": "The Prophet’s Mosque",
+      "heading": "Establishment of Masjid al-Nabi in Madinah",
+      "category": "history",
+      "month": 3,
+      "rule": "18 Rabi al-Awwal",
+      "line": 230,
+      "arabic": "",
+      "source": "https://imam-us.org/the-crescent-moon-of-the-month-of-rabi-al-awwal-1448-a-h",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-09-11",
+        "2026-09-01",
+        "2027-08-21",
+        "2028-08-09",
+        "2029-07-30",
+        "2030-07-19",
+        "2031-07-08",
+        "2032-06-27"
+      ]
+    },
+    {
+      "id": "askari-birth",
+      "title": "Birth of Imam al-ʿAskarī",
+      "heading": "Birth of Imam al-Hasan al-Askari (as)",
+      "category": "birth",
+      "month": 4,
+      "rule": "8 Rabi al-Thani",
+      "line": 257,
+      "arabic": "مولد الإمام العسكري (ع)",
+      "source": "https://imam-us.org/the-crescent-moon-of-the-month-of-rabi-al-akhir-1448-a-h",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-10-01",
+        "2026-09-21",
+        "2027-09-10",
+        "2028-08-29",
+        "2029-08-19",
+        "2030-08-08",
+        "2031-07-28",
+        "2032-07-17"
+      ]
+    },
+    {
+      "id": "fatima-rabi",
+      "title": "Fāṭimah al-Zahrāʾ · first account",
+      "heading": "Martyrdom of Fatima al-Zahra (as) — 1st narration",
+      "category": "death",
+      "month": 4,
+      "rule": "8 Rabi al-Thani",
+      "line": 264,
+      "arabic": "",
+      "source": null,
+      "variants": [
+        "fatima-jumada-awwal",
+        "fatima-jumada-thani"
+      ],
+      "evening": false,
+      "dates": [
+        "2025-10-01",
+        "2026-09-21",
+        "2027-09-10",
+        "2028-08-29",
+        "2029-08-19",
+        "2030-08-08",
+        "2031-07-28",
+        "2032-07-17"
+      ]
+    },
+    {
+      "id": "masuma-passing",
+      "title": "Passing of Fāṭimah al-Maʿṣūmah",
+      "heading": "Death of Lady Fatima al-Masuma (as)",
+      "category": "death",
+      "month": 4,
+      "rule": "10 Rabi al-Thani",
+      "line": 270,
+      "arabic": "وفاة السيدة المعصومة (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-10-03",
+        "2026-09-23",
+        "2027-09-12",
+        "2028-08-31",
+        "2029-08-21",
+        "2030-08-10",
+        "2031-07-30",
+        "2032-07-19"
+      ]
+    },
+    {
+      "id": "zaynab-birth",
+      "title": "Birth of Lady Zaynab",
+      "heading": "Birth of Lady Zainab bint Ali (as)",
+      "category": "birth",
+      "month": 5,
+      "rule": "5 Jumada al-Awwal",
+      "line": 298,
+      "arabic": "مولد السيدة زينب (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-10-27",
+        "2026-10-17",
+        "2027-10-06",
+        "2028-09-24",
+        "2029-09-14",
+        "2030-09-03",
+        "2031-08-23",
+        "2032-08-12"
+      ]
+    },
+    {
+      "id": "jamal",
+      "title": "Battle of the Camel",
+      "heading": "Battle of Jamal",
+      "category": "history",
+      "month": 5,
+      "rule": "10 Jumada al-Awwal",
+      "line": 311,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-11-01",
+        "2026-10-22",
+        "2027-10-11",
+        "2028-09-29",
+        "2029-09-19",
+        "2030-09-08",
+        "2031-08-28",
+        "2032-08-17"
+      ]
+    },
+    {
+      "id": "fatima-jumada-awwal",
+      "title": "Fāṭimah al-Zahrāʾ · second account",
+      "heading": "Martyrdom of Fatima al-Zahra (as) — 2nd narration",
+      "category": "death",
+      "month": 5,
+      "rule": "13 Jumada al-Awwal",
+      "line": 317,
+      "arabic": "شهادة السيدة الزهراء (ع)",
+      "source": null,
+      "variants": [
+        "fatima-rabi",
+        "fatima-jumada-thani"
+      ],
+      "evening": false,
+      "dates": [
+        "2025-11-04",
+        "2026-10-25",
+        "2027-10-14",
+        "2028-10-02",
+        "2029-09-22",
+        "2030-09-11",
+        "2031-08-31",
+        "2032-08-20"
+      ]
+    },
+    {
+      "id": "fatima-jumada-thani",
+      "title": "Fāṭimah al-Zahrāʾ · third account",
+      "heading": "Martyrdom of Fatima al-Zahra (as) — 3rd narration",
+      "category": "death",
+      "month": 6,
+      "rule": "3 Jumada al-Thani",
+      "line": 332,
+      "arabic": "",
+      "source": null,
+      "variants": [
+        "fatima-rabi",
+        "fatima-jumada-awwal"
+      ],
+      "evening": false,
+      "dates": [
+        "2025-11-24",
+        "2026-11-14",
+        "2027-11-03",
+        "2028-10-22",
+        "2029-10-12",
+        "2030-10-01",
+        "2031-09-20",
+        "2032-09-09"
+      ]
+    },
+    {
+      "id": "umm-banin",
+      "title": "Umm al-Banīn",
+      "heading": "Death of Lady Umm al-Banin (as)",
+      "category": "death",
+      "month": 6,
+      "rule": "13 Jumada al-Thani",
+      "line": 344,
+      "arabic": "وفاة السيدة أم البنين (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-12-04",
+        "2026-11-24",
+        "2027-11-13",
+        "2028-11-01",
+        "2029-10-22",
+        "2030-10-11",
+        "2031-09-30",
+        "2032-09-19"
+      ]
+    },
+    {
+      "id": "fatima-birth",
+      "title": "Birth of Fāṭimah al-Zahrāʾ",
+      "heading": "Birth of Lady Fatima al-Zahra (as)",
+      "category": "birth",
+      "month": 6,
+      "rule": "20 Jumada al-Thani",
+      "line": 351,
+      "arabic": "مولد السيدة الزهراء (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-12-11",
+        "2026-12-01",
+        "2027-11-20",
+        "2028-11-08",
+        "2029-10-29",
+        "2030-10-18",
+        "2031-10-07",
+        "2032-09-26"
+      ]
+    },
+    {
+      "id": "baqir-birth",
+      "title": "Birth of Imam al-Bāqir",
+      "heading": "Birth of Imam Muhammad al-Baqir (as)",
+      "category": "birth",
+      "month": 7,
+      "rule": "1 Rajab",
+      "line": 366,
+      "arabic": "مولد الإمام الباقر (ع)",
+      "source": "https://imam-us.org/the-crescent-moon-of-the-month-of-rajab-1447-a-h",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-01",
+        "2025-12-21",
+        "2026-12-11",
+        "2027-11-30",
+        "2028-11-18",
+        "2029-11-08",
+        "2030-10-28",
+        "2031-10-17",
+        "2032-10-06"
+      ]
+    },
+    {
+      "id": "hadi-birth",
+      "title": "Birth of Imam al-Hādī",
+      "heading": "Birth of Imam Ali al-Hadi (as)",
+      "category": "birth",
+      "month": 7,
+      "rule": "2 Rajab",
+      "line": 373,
+      "arabic": "مولد الإمام الهادي (ع)",
+      "source": null,
+      "variants": [
+        "hadi-birth-dhul-hijjah"
+      ],
+      "evening": false,
+      "dates": [
+        "2025-01-02",
+        "2025-12-22",
+        "2026-12-12",
+        "2027-12-01",
+        "2028-11-19",
+        "2029-11-09",
+        "2030-10-29",
+        "2031-10-18",
+        "2032-10-07"
+      ]
+    },
+    {
+      "id": "hadi-passing",
+      "title": "Passing of Imam al-Hādī",
+      "heading": "Martyrdom of Imam Ali al-Hadi (as)",
+      "category": "death",
+      "month": 7,
+      "rule": "3 Rajab",
+      "line": 380,
+      "arabic": "شهادة الإمام الهادي (ع)",
+      "source": "https://imam-us.org/the-crescent-moon-of-the-month-of-rajab-1447-a-h",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-03",
+        "2025-12-23",
+        "2026-12-13",
+        "2027-12-02",
+        "2028-11-20",
+        "2029-11-10",
+        "2030-10-30",
+        "2031-10-19",
+        "2032-10-08"
+      ]
+    },
+    {
+      "id": "jawad-birth",
+      "title": "Birth of Imam al-Jawād",
+      "heading": "Birth of Imam Muhammad al-Jawad (as)",
+      "category": "birth",
+      "month": 7,
+      "rule": "10 Rajab",
+      "line": 387,
+      "arabic": "مولد الإمام الجواد (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-10",
+        "2025-12-30",
+        "2026-12-20",
+        "2027-12-09",
+        "2028-11-27",
+        "2029-11-17",
+        "2030-11-06",
+        "2031-10-26",
+        "2032-10-15"
+      ]
+    },
+    {
+      "id": "raghaib",
+      "title": "Laylat al-Raghāʾib",
+      "heading": "Laylat al-Raghaib — First Thursday night of Rajab",
+      "category": "dua",
+      "month": 7,
+      "rule": "First Thursday evening of Rajab",
+      "line": 394,
+      "arabic": "ليلة الرغائب",
+      "source": "https://al-islam.org/media/salah-laylat-al-raghaib-night-wishes-authentic-should-we-pray-it",
+      "variants": [],
+      "evening": true,
+      "dates": [
+        "2025-01-02",
+        "2025-12-25",
+        "2026-12-17",
+        "2027-12-02",
+        "2028-11-23",
+        "2029-11-08",
+        "2030-10-31",
+        "2031-10-23",
+        "2032-10-07"
+      ]
+    },
+    {
+      "id": "rajab-white-13",
+      "title": "White Days · first day",
+      "heading": "Ayyam al-Bid — White Days begin (fasting recommended)",
+      "category": "quran",
+      "month": 7,
+      "rule": "13 Rajab",
+      "line": 401,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-13",
+        "2026-01-02",
+        "2026-12-23",
+        "2027-12-12",
+        "2028-11-30",
+        "2029-11-20",
+        "2030-11-09",
+        "2031-10-29",
+        "2032-10-18"
+      ]
+    },
+    {
+      "id": "ali-birth",
+      "title": "Birth of Imam ʿAlī",
+      "heading": "Birth of Imam Ali (as)",
+      "category": "birth",
+      "month": 7,
+      "rule": "13 Rajab",
+      "line": 407,
+      "arabic": "مولد الإمام علي (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-13",
+        "2026-01-02",
+        "2026-12-23",
+        "2027-12-12",
+        "2028-11-30",
+        "2029-11-20",
+        "2030-11-09",
+        "2031-10-29",
+        "2032-10-18"
+      ]
+    },
+    {
+      "id": "rajab-white-14",
+      "title": "White Days · second day",
+      "heading": "Ayyam al-Bid — second White Day (fasting recommended)",
+      "category": "quran",
+      "month": 7,
+      "rule": "14 Rajab",
+      "line": 414,
+      "arabic": "",
+      "source": "https://www.sistani.org/files-new/book-pdf/english-islamic-laws-2023.pdf",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-14",
+        "2026-01-03",
+        "2026-12-24",
+        "2027-12-13",
+        "2028-12-01",
+        "2029-11-21",
+        "2030-11-10",
+        "2031-10-30",
+        "2032-10-19"
+      ]
+    },
+    {
+      "id": "rajab-white-15",
+      "title": "White Days · third day",
+      "heading": "Ayyam al-Bid — third White Day (fasting recommended)",
+      "category": "quran",
+      "month": 7,
+      "rule": "15 Rajab",
+      "line": 421,
+      "arabic": "",
+      "source": "https://www.sistani.org/files-new/book-pdf/english-islamic-laws-2023.pdf",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-15",
+        "2026-01-04",
+        "2026-12-25",
+        "2027-12-14",
+        "2028-12-02",
+        "2029-11-22",
+        "2030-11-11",
+        "2031-10-31",
+        "2032-10-20"
+      ]
+    },
+    {
+      "id": "zaynab-passing",
+      "title": "Passing of Lady Zaynab",
+      "heading": "Death of Lady Zainab (as)",
+      "category": "death",
+      "month": 7,
+      "rule": "15 Rajab",
+      "line": 428,
+      "arabic": "وفاة السيدة زينب (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-15",
+        "2026-01-04",
+        "2026-12-25",
+        "2027-12-14",
+        "2028-12-02",
+        "2029-11-22",
+        "2030-11-11",
+        "2031-10-31",
+        "2032-10-20"
+      ]
+    },
+    {
+      "id": "dua-ummdawud",
+      "title": "Duʿāʾ Umm Dāwūd",
+      "heading": "Dua Umm Dawud — recommended on 15 Rajab",
+      "category": "dua",
+      "month": 7,
+      "rule": "15 Rajab",
+      "line": 435,
+      "arabic": "دعاء أم داود",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-15",
+        "2026-01-04",
+        "2026-12-25",
+        "2027-12-14",
+        "2028-12-02",
+        "2029-11-22",
+        "2030-11-11",
+        "2031-10-31",
+        "2032-10-20"
+      ]
+    },
+    {
+      "id": "kadhim-passing",
+      "title": "Passing of Imam Mūsā al-Kāẓim",
+      "heading": "Martyrdom of Imam Musa al-Kadhim (as)",
+      "category": "death",
+      "month": 7,
+      "rule": "25 Rajab",
+      "line": 457,
+      "arabic": "شهادة الإمام الكاظم (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-25",
+        "2026-01-14",
+        "2027-01-04",
+        "2027-12-24",
+        "2028-12-12",
+        "2029-12-02",
+        "2030-11-21",
+        "2031-11-10",
+        "2032-10-30"
+      ]
+    },
+    {
+      "id": "first-revelation",
+      "title": "First revelation",
+      "heading": "First revelation of the Holy Qur'an",
+      "category": "quran",
+      "month": 7,
+      "rule": "27 Rajab",
+      "line": 464,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-27",
+        "2026-01-16",
+        "2027-01-06",
+        "2027-12-26",
+        "2028-12-14",
+        "2029-12-04",
+        "2030-11-23",
+        "2031-11-12",
+        "2032-11-01"
+      ]
+    },
+    {
+      "id": "mabath",
+      "title": "Mabʿath",
+      "heading": "Mab'ath — Prophethood of Prophet Muhammad (s)",
+      "category": "other",
+      "month": 7,
+      "rule": "27 Rajab",
+      "line": 470,
+      "arabic": "المبعث النبوي الشريف",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-01-27",
+        "2026-01-16",
+        "2027-01-06",
+        "2027-12-26",
+        "2028-12-14",
+        "2029-12-04",
+        "2030-11-23",
+        "2031-11-12",
+        "2032-11-01"
+      ]
+    },
+    {
+      "id": "husayn-birth",
+      "title": "Birth of Imam al-Ḥusayn",
+      "heading": "Birth of Imam al-Hussain (as)",
+      "category": "birth",
+      "month": 8,
+      "rule": "3 Sha'ban",
+      "line": 479,
+      "arabic": "مولد الإمام الحسين (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-02-02",
+        "2026-01-22",
+        "2027-01-12",
+        "2028-01-01",
+        "2028-12-20",
+        "2029-12-10",
+        "2030-11-29",
+        "2031-11-18",
+        "2032-11-07"
+      ]
+    },
+    {
+      "id": "abbas-birth",
+      "title": "Birth of al-ʿAbbās",
+      "heading": "Birth of al-Abbas ibn Ali (as)",
+      "category": "birth",
+      "month": 8,
+      "rule": "4 Sha'ban",
+      "line": 486,
+      "arabic": "مولد العباس بن علي (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-02-03",
+        "2026-01-23",
+        "2027-01-13",
+        "2028-01-02",
+        "2028-12-21",
+        "2029-12-11",
+        "2030-11-30",
+        "2031-11-19",
+        "2032-11-08"
+      ]
+    },
+    {
+      "id": "sajjad-birth",
+      "title": "Birth of Imam Zayn al-ʿĀbidīn",
+      "heading": "Birth of Imam Ali Zayn al-Abidin (as)",
+      "category": "birth",
+      "month": 8,
+      "rule": "5 Sha'ban",
+      "line": 493,
+      "arabic": "مولد الإمام السجاد (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-02-04",
+        "2026-01-24",
+        "2027-01-14",
+        "2028-01-03",
+        "2028-12-22",
+        "2029-12-12",
+        "2030-12-01",
+        "2031-11-20",
+        "2032-11-09"
+      ]
+    },
+    {
+      "id": "ali-akbar-birth",
+      "title": "Birth of ʿAlī al-Akbar",
+      "heading": "Birth of Ali al-Akbar ibn al-Hussain (as)",
+      "category": "birth",
+      "month": 8,
+      "rule": "11 Sha'ban",
+      "line": 500,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-02-10",
+        "2026-01-30",
+        "2027-01-20",
+        "2028-01-09",
+        "2028-12-28",
+        "2029-12-18",
+        "2030-12-07",
+        "2031-11-26",
+        "2032-11-15"
+      ]
+    },
+    {
+      "id": "mahdi-birth",
+      "title": "Birth of Imam al-Mahdī",
+      "heading": "Birth of Imam al-Mahdi (atfs) — Mid-Sha'ban",
+      "category": "birth",
+      "month": 8,
+      "rule": "15 Sha'ban",
+      "line": 506,
+      "arabic": "مولد الإمام المهدي (عج)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-02-14",
+        "2026-02-03",
+        "2027-01-24",
+        "2028-01-13",
+        "2029-01-01",
+        "2029-12-22",
+        "2030-12-11",
+        "2031-11-30",
+        "2032-11-19"
+      ]
+    },
+    {
+      "id": "dua-kumayl",
+      "title": "Duʿāʾ Kumayl",
+      "heading": "Dua Kumayl — especially recommended tonight",
+      "category": "dua",
+      "month": 8,
+      "rule": "Night of 15 Sha'ban",
+      "line": 513,
+      "arabic": "دعاء كميل",
+      "source": null,
+      "variants": [],
+      "evening": true,
+      "dates": [
+        "2025-02-13",
+        "2026-02-02",
+        "2027-01-23",
+        "2028-01-12",
+        "2028-12-31",
+        "2029-12-21",
+        "2030-12-10",
+        "2031-11-29",
+        "2032-11-18"
+      ]
+    },
+    {
+      "id": "major-occultation",
+      "title": "Major Occultation",
+      "heading": "Major Occultation of Imam al-Mahdi (atfs) begins — 329 AH",
+      "category": "history",
+      "month": 8,
+      "rule": "15 Sha'ban",
+      "line": 522,
+      "arabic": "",
+      "source": "https://al-islam.org/haqq-al-yaqin-muhammad-baqir-al-majlisi/eighth-objective-occultation-twelfth-imam",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-02-14",
+        "2026-02-03",
+        "2027-01-24",
+        "2028-01-13",
+        "2029-01-01",
+        "2029-12-22",
+        "2030-12-11",
+        "2031-11-30",
+        "2032-11-19"
+      ]
+    },
+    {
+      "id": "ziyarat-husayn-shaban",
+      "title": "Ziyārat of Imam al-Ḥusayn",
+      "heading": "Ziyarat of Imam al-Hussain (as) — highly recommended",
+      "category": "ziyarat",
+      "month": 8,
+      "rule": "15 Sha'ban",
+      "line": 529,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-02-14",
+        "2026-02-03",
+        "2027-01-24",
+        "2028-01-13",
+        "2029-01-01",
+        "2029-12-22",
+        "2030-12-11",
+        "2031-11-30",
+        "2032-11-19"
+      ]
+    },
+    {
+      "id": "ramadan",
+      "title": "Start of Ramadan",
+      "heading": "1st of Ramadan (approx.) — Month of fasting begins",
+      "category": "other",
+      "month": 9,
+      "rule": "1 Ramadan",
+      "line": 538,
+      "arabic": "شهر رمضان المبارك",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-03-01",
+        "2026-02-18",
+        "2027-02-08",
+        "2028-01-28",
+        "2029-01-16",
+        "2030-01-06",
+        "2030-12-26",
+        "2031-12-15",
+        "2032-12-04"
+      ]
+    },
+    {
+      "id": "khadija-passing",
+      "title": "Passing of Lady Khadījah",
+      "heading": "Death of Lady Khadijah al-Kubra (as)",
+      "category": "death",
+      "month": 9,
+      "rule": "10 Ramadan",
+      "line": 551,
+      "arabic": "وفاة السيدة خديجة (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-03-10",
+        "2026-02-27",
+        "2027-02-17",
+        "2028-02-06",
+        "2029-01-25",
+        "2030-01-15",
+        "2031-01-04",
+        "2031-12-24",
+        "2032-12-13"
+      ]
+    },
+    {
+      "id": "mukhtar",
+      "title": "Mukhtār al-Thaqafī",
+      "heading": "Martyrdom of Mukhtar al-Thaqafi (ra) — Avenger of Karbala",
+      "category": "death",
+      "month": 9,
+      "rule": "14 Ramadan",
+      "line": 564,
+      "arabic": "",
+      "source": "https://al-islam.org/printpdf/book/export/html/14103",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-03-14",
+        "2026-03-03",
+        "2027-02-21",
+        "2028-02-10",
+        "2029-01-29",
+        "2030-01-19",
+        "2031-01-08",
+        "2031-12-28",
+        "2032-12-17"
+      ]
+    },
+    {
+      "id": "hasan-birth",
+      "title": "Birth of Imam al-Ḥasan",
+      "heading": "Birth of Imam al-Hasan al-Mujtaba (as)",
+      "category": "birth",
+      "month": 9,
+      "rule": "15 Ramadan",
+      "line": 570,
+      "arabic": "مولد الإمام الحسن (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-03-15",
+        "2026-03-04",
+        "2027-02-22",
+        "2028-02-11",
+        "2029-01-30",
+        "2030-01-20",
+        "2031-01-09",
+        "2031-12-29",
+        "2032-12-18"
+      ]
+    },
+    {
+      "id": "badr",
+      "title": "Battle of Badr",
+      "heading": "Battle of Badr — First major military victory of Islam",
+      "category": "history",
+      "month": 9,
+      "rule": "17 Ramadan",
+      "line": 577,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-03-17",
+        "2026-03-06",
+        "2027-02-24",
+        "2028-02-13",
+        "2029-02-01",
+        "2030-01-22",
+        "2031-01-11",
+        "2031-12-31",
+        "2032-12-20"
+      ]
+    },
+    {
+      "id": "dua-jawshan",
+      "title": "Duʿāʾ Jawshan Kabīr",
+      "heading": "Dua Jawshan Kabir",
+      "category": "dua",
+      "month": 9,
+      "rule": "Night of 19 Ramadan",
+      "line": 583,
+      "arabic": "دعاء الجوشن الكبير",
+      "source": null,
+      "variants": [],
+      "evening": true,
+      "dates": [
+        "2025-03-18",
+        "2026-03-07",
+        "2027-02-25",
+        "2028-02-14",
+        "2029-02-02",
+        "2030-01-23",
+        "2031-01-12",
+        "2032-01-01",
+        "2032-12-21"
+      ]
+    },
+    {
+      "id": "qadr-19",
+      "title": "Laylat al-Qadr · 19th night",
+      "heading": "Laylat al-Qadr (19th Night) — Night of Power",
+      "category": "quran",
+      "month": 9,
+      "rule": "Night of 19 Ramadan",
+      "line": 592,
+      "arabic": "ليلة القدر",
+      "source": null,
+      "variants": [
+        "qadr-21",
+        "qadr-23"
+      ],
+      "evening": true,
+      "dates": [
+        "2025-03-18",
+        "2026-03-07",
+        "2027-02-25",
+        "2028-02-14",
+        "2029-02-02",
+        "2030-01-23",
+        "2031-01-12",
+        "2032-01-01",
+        "2032-12-21"
+      ]
+    },
+    {
+      "id": "ali-wounding",
+      "title": "Wounding of Imam ʿAlī",
+      "heading": "Wounding of Imam Ali (as)",
+      "category": "death",
+      "month": 9,
+      "rule": "19 Ramadan",
+      "line": 600,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-03-19",
+        "2026-03-08",
+        "2027-02-26",
+        "2028-02-15",
+        "2029-02-03",
+        "2030-01-24",
+        "2031-01-13",
+        "2032-01-02",
+        "2032-12-22"
+      ]
+    },
+    {
+      "id": "mecca",
+      "title": "Conquest of Mecca",
+      "heading": "Conquest of Mecca (Fath al-Makkah)",
+      "category": "history",
+      "month": 9,
+      "rule": "20 Ramadan",
+      "line": 606,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-03-20",
+        "2026-03-09",
+        "2027-02-27",
+        "2028-02-16",
+        "2029-02-04",
+        "2030-01-25",
+        "2031-01-14",
+        "2032-01-03",
+        "2032-12-23"
+      ]
+    },
+    {
+      "id": "qadr-21",
+      "title": "Laylat al-Qadr · 21st night",
+      "heading": "Laylat al-Qadr (21st Night)",
+      "category": "quran",
+      "month": 9,
+      "rule": "Night of 21 Ramadan",
+      "line": 612,
+      "arabic": "",
+      "source": null,
+      "variants": [
+        "qadr-19",
+        "qadr-23"
+      ],
+      "evening": true,
+      "dates": [
+        "2025-03-20",
+        "2026-03-09",
+        "2027-02-27",
+        "2028-02-16",
+        "2029-02-04",
+        "2030-01-25",
+        "2031-01-14",
+        "2032-01-03",
+        "2032-12-23"
+      ]
+    },
+    {
+      "id": "ali-passing",
+      "title": "Passing of Imam ʿAlī",
+      "heading": "Martyrdom of Imam Ali (as)",
+      "category": "death",
+      "month": 9,
+      "rule": "21 Ramadan",
+      "line": 619,
+      "arabic": "شهادة الإمام علي (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-03-21",
+        "2026-03-10",
+        "2027-02-28",
+        "2028-02-17",
+        "2029-02-05",
+        "2030-01-26",
+        "2031-01-15",
+        "2032-01-04",
+        "2032-12-24"
+      ]
+    },
+    {
+      "id": "dua-iftitah",
+      "title": "Duʿāʾ al-Iftitāḥ",
+      "heading": "Dua al-Iftitah — recited nightly in Ramadan",
+      "category": "dua",
+      "month": 9,
+      "rule": "23 Ramadan",
+      "line": 626,
+      "arabic": "دعاء الافتتاح",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-03-23",
+        "2026-03-12",
+        "2027-03-02",
+        "2028-02-19",
+        "2029-02-07",
+        "2030-01-28",
+        "2031-01-17",
+        "2032-01-06",
+        "2032-12-26"
+      ]
+    },
+    {
+      "id": "qadr-23",
+      "title": "Laylat al-Qadr · 23rd night",
+      "heading": "Laylat al-Qadr (23rd Night) — most emphasized",
+      "category": "quran",
+      "month": 9,
+      "rule": "Night of 23 Ramadan",
+      "line": 634,
+      "arabic": "ليلة القدر",
+      "source": null,
+      "variants": [
+        "qadr-19",
+        "qadr-21"
+      ],
+      "evening": true,
+      "dates": [
+        "2025-03-22",
+        "2026-03-11",
+        "2027-03-01",
+        "2028-02-18",
+        "2029-02-06",
+        "2030-01-27",
+        "2031-01-16",
+        "2032-01-05",
+        "2032-12-25"
+      ]
+    },
+    {
+      "id": "eid-fitr",
+      "title": "Eid al-Fiṭr",
+      "heading": "Eid al-Fitr",
+      "category": "other",
+      "month": 10,
+      "rule": "1 Shawwal",
+      "line": 650,
+      "arabic": "عيد الفطر المبارك",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-03-31",
+        "2026-03-20",
+        "2027-03-10",
+        "2028-02-27",
+        "2029-02-15",
+        "2030-02-05",
+        "2031-01-25",
+        "2032-01-14"
+      ]
+    },
+    {
+      "id": "baqi",
+      "title": "Jannat al-Baqīʿ",
+      "heading": "Commemoration of the destruction of the shrines of Jannat al-Baqi",
+      "category": "history",
+      "month": 10,
+      "rule": "8 Shawwal",
+      "line": 663,
+      "arabic": "ذكرى هدم قبور أئمة البقيع",
+      "source": "https://imam-us.org/the-crescent-moon-of-the-month-of-shawwal-1447-a-h",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-04-07",
+        "2026-03-27",
+        "2027-03-17",
+        "2028-03-05",
+        "2029-02-22",
+        "2030-02-12",
+        "2031-02-01",
+        "2032-01-21"
+      ]
+    },
+    {
+      "id": "uhud",
+      "title": "Battle of Uḥud",
+      "heading": "Battle of Uhud — Martyrdom of Hamza & Companions",
+      "category": "history",
+      "month": 10,
+      "rule": "15 Shawwal",
+      "line": 671,
+      "arabic": "",
+      "source": "https://al-islam.org/role-holy-imams-revival-religion-vol-3-sayyid-murtadha-al-askari/migration-medina",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-04-14",
+        "2026-04-03",
+        "2027-03-24",
+        "2028-03-12",
+        "2029-03-01",
+        "2030-02-19",
+        "2031-02-08",
+        "2032-01-28"
+      ]
+    },
+    {
+      "id": "hamza",
+      "title": "Ḥamzah ibn ʿAbd al-Muṭṭalib",
+      "heading": "Martyrdom of Hamza ibn Abd al-Muttalib (as) — Uncle of Prophet (s)",
+      "category": "death",
+      "month": 10,
+      "rule": "15 Shawwal",
+      "line": 677,
+      "arabic": "",
+      "source": "https://al-islam.org/role-holy-imams-revival-religion-vol-3-sayyid-murtadha-al-askari/migration-medina",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-04-14",
+        "2026-04-03",
+        "2027-03-24",
+        "2028-03-12",
+        "2029-03-01",
+        "2030-02-19",
+        "2031-02-08",
+        "2032-01-28"
+      ]
+    },
+    {
+      "id": "sadiq-passing",
+      "title": "Passing of Imam al-Ṣādiq",
+      "heading": "Martyrdom of Imam Ja'far al-Sadiq (as)",
+      "category": "death",
+      "month": 10,
+      "rule": "25 Shawwal",
+      "line": 689,
+      "arabic": "شهادة الإمام الصادق (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-04-24",
+        "2026-04-13",
+        "2027-04-03",
+        "2028-03-22",
+        "2029-03-11",
+        "2030-03-01",
+        "2031-02-18",
+        "2032-02-07"
+      ]
+    },
+    {
+      "id": "masuma-birth",
+      "title": "Birth of Fāṭimah al-Maʿṣūmah",
+      "heading": "Birth of Fatima al-Masuma (as)",
+      "category": "birth",
+      "month": 11,
+      "rule": "1 Dhu al-Qi'dah",
+      "line": 698,
+      "arabic": "مولد السيدة فاطمة المعصومة (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-04-29",
+        "2026-04-18",
+        "2027-04-08",
+        "2028-03-27",
+        "2029-03-16",
+        "2030-03-06",
+        "2031-02-23",
+        "2032-02-12"
+      ]
+    },
+    {
+      "id": "rida-birth",
+      "title": "Birth of Imam al-Riḍā",
+      "heading": "Birth of Imam Ali al-Ridha (as)",
+      "category": "birth",
+      "month": 11,
+      "rule": "11 Dhu al-Qi'dah",
+      "line": 719,
+      "arabic": "مولد الإمام الرضا (ع)",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-05-09",
+        "2026-04-28",
+        "2027-04-18",
+        "2028-04-06",
+        "2029-03-26",
+        "2030-03-16",
+        "2031-03-05",
+        "2032-02-22"
+      ]
+    },
+    {
+      "id": "dahw-al-ard",
+      "title": "Daḥw al-Arḍ",
+      "heading": "Dahw al-Ard — Spreading of the Earth",
+      "category": "other",
+      "month": 11,
+      "rule": "25 Dhu al-Qi'dah",
+      "line": 732,
+      "arabic": "دحو الأرض",
+      "source": "https://al-islam.org/ask/i-know-that-there-are-many-days-in-the-islamic-calendar-when-it-is-recommended-to-fast-what-are-those-days-that-are-especially-recommended-and-are-the-wiladat-days-of-the-ahlulbayt-included-in-them/sayyed-mohammad-al-musawi",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-05-23",
+        "2026-05-12",
+        "2027-05-02",
+        "2028-04-20",
+        "2029-04-09",
+        "2030-03-30",
+        "2031-03-19",
+        "2032-03-07"
+      ]
+    },
+    {
+      "id": "jawad-passing",
+      "title": "Passing of Imam al-Jawād",
+      "heading": "Martyrdom of Imam Muhammad al-Jawad (as)",
+      "category": "death",
+      "month": 11,
+      "rule": "Final day of Dhu al-Qi'dah",
+      "line": 740,
+      "arabic": "شهادة الإمام الجواد (ع)",
+      "source": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-qidah-1445-a-h",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-05-28",
+        "2026-05-17",
+        "2027-05-07",
+        "2028-04-25",
+        "2029-04-14",
+        "2030-04-04",
+        "2031-03-24",
+        "2032-03-12"
+      ]
+    },
+    {
+      "id": "ali-fatima",
+      "title": "Marriage of Imam ʿAlī and Fāṭimah",
+      "heading": "Marriage of Imam Ali (as) & Fatima al-Zahra (as)",
+      "category": "other",
+      "month": 12,
+      "rule": "1 Dhu al-Hijjah",
+      "line": 755,
+      "arabic": "",
+      "source": "https://al-islam.org/printpdf/book/export/html/19371",
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-05-29",
+        "2026-05-18",
+        "2027-05-08",
+        "2028-04-26",
+        "2029-04-15",
+        "2030-04-05",
+        "2031-03-25",
+        "2032-03-13"
+      ]
+    },
+    {
+      "id": "baqir-passing",
+      "title": "Passing of Imam al-Bāqir",
+      "heading": "Martyrdom of Imam Muhammad al-Baqir (as)",
+      "category": "death",
+      "month": 12,
+      "rule": "7 Dhu al-Hijjah",
+      "line": 761,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-04",
+        "2026-05-24",
+        "2027-05-14",
+        "2028-05-02",
+        "2029-04-21",
+        "2030-04-11",
+        "2031-03-31",
+        "2032-03-19"
+      ]
+    },
+    {
+      "id": "tarwiyah",
+      "title": "Day of Tarwiyah",
+      "heading": "Day of Tarwiyah — Hajj begins, pilgrims gather at Mina",
+      "category": "ziyarat",
+      "month": 12,
+      "rule": "8 Dhu al-Hijjah",
+      "line": 767,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-05",
+        "2026-05-25",
+        "2027-05-15",
+        "2028-05-03",
+        "2029-04-22",
+        "2030-04-12",
+        "2031-04-01",
+        "2032-03-20"
+      ]
+    },
+    {
+      "id": "husayn-departure",
+      "title": "Imam al-Ḥusayn leaves Mecca",
+      "heading": "Imam al-Hussain (as) departs Mecca toward Kufa",
+      "category": "history",
+      "month": 12,
+      "rule": "8 Dhu al-Hijjah",
+      "line": 773,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-05",
+        "2026-05-25",
+        "2027-05-15",
+        "2028-05-03",
+        "2029-04-22",
+        "2030-04-12",
+        "2031-04-01",
+        "2032-03-20"
+      ]
+    },
+    {
+      "id": "arafah",
+      "title": "Day of ʿArafah",
+      "heading": "Day of Arafat — Hajj climax",
+      "category": "ziyarat",
+      "month": 12,
+      "rule": "9 Dhu al-Hijjah",
+      "line": 779,
+      "arabic": "يوم عرفة",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-06",
+        "2026-05-26",
+        "2027-05-16",
+        "2028-05-04",
+        "2029-04-23",
+        "2030-04-13",
+        "2031-04-02",
+        "2032-03-21"
+      ]
+    },
+    {
+      "id": "dua-arafah",
+      "title": "Duʿāʾ ʿArafah",
+      "heading": "Dua Arafah of Imam al-Hussain (as)",
+      "category": "dua",
+      "month": 12,
+      "rule": "9 Dhu al-Hijjah",
+      "line": 786,
+      "arabic": "دعاء عرفة",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-06",
+        "2026-05-26",
+        "2027-05-16",
+        "2028-05-04",
+        "2029-04-23",
+        "2030-04-13",
+        "2031-04-02",
+        "2032-03-21"
+      ]
+    },
+    {
+      "id": "muslim-hani",
+      "title": "Muslim ibn ʿAqīl and Hāniʾ",
+      "heading": "Martyrdom of Muslim ibn Aqil (as) & Hani ibn Urwa (as)",
+      "category": "death",
+      "month": 12,
+      "rule": "9 Dhu al-Hijjah",
+      "line": 794,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-06",
+        "2026-05-26",
+        "2027-05-16",
+        "2028-05-04",
+        "2029-04-23",
+        "2030-04-13",
+        "2031-04-02",
+        "2032-03-21"
+      ]
+    },
+    {
+      "id": "eid-adha",
+      "title": "Eid al-Aḍḥā",
+      "heading": "Eid al-Adha — Day of Sacrifice",
+      "category": "other",
+      "month": 12,
+      "rule": "10 Dhu al-Hijjah",
+      "line": 800,
+      "arabic": "عيد الأضحى",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-07",
+        "2026-05-27",
+        "2027-05-17",
+        "2028-05-05",
+        "2029-04-24",
+        "2030-04-14",
+        "2031-04-03",
+        "2032-03-22"
+      ]
+    },
+    {
+      "id": "tashriq",
+      "title": "Pilgrimage at Mina and Mecca",
+      "heading": "Hajj rites at Mina & Mecca — Days of Tashreeq",
+      "category": "ziyarat",
+      "month": 12,
+      "rule": "10 Dhu al-Hijjah",
+      "line": 807,
+      "arabic": "",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-07",
+        "2026-05-27",
+        "2027-05-17",
+        "2028-05-05",
+        "2029-04-24",
+        "2030-04-14",
+        "2031-04-03",
+        "2032-03-22"
+      ]
+    },
+    {
+      "id": "hadi-birth-dhul-hijjah",
+      "title": "Birth of Imam al-Hādī · alternate date",
+      "heading": "Birth of Imam Ali al-Hadi (as) — alternate narration",
+      "category": "birth",
+      "month": 12,
+      "rule": "15 Dhu al-Hijjah",
+      "line": 813,
+      "arabic": "مولد الإمام الهادي (ع)",
+      "source": "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-hijjah-1447-a-h",
+      "variants": [
+        "hadi-birth"
+      ],
+      "evening": false,
+      "dates": [
+        "2025-06-12",
+        "2026-06-01",
+        "2027-05-22",
+        "2028-05-10",
+        "2029-04-29",
+        "2030-04-19",
+        "2031-04-08",
+        "2032-03-27"
+      ]
+    },
+    {
+      "id": "ghadir",
+      "title": "Eid al-Ghadīr",
+      "heading": "Eid al-Ghadir — Declaration of Imam Ali (as)",
+      "category": "other",
+      "month": 12,
+      "rule": "18 Dhu al-Hijjah",
+      "line": 821,
+      "arabic": "عيد الغدير الأغر",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-15",
+        "2026-06-04",
+        "2027-05-25",
+        "2028-05-13",
+        "2029-05-02",
+        "2030-04-22",
+        "2031-04-11",
+        "2032-03-30"
+      ]
+    },
+    {
+      "id": "mubahilah",
+      "title": "Eid al-Mubāhalah",
+      "heading": "Eid al-Mubahala",
+      "category": "other",
+      "month": 12,
+      "rule": "24 Dhu al-Hijjah",
+      "line": 842,
+      "arabic": "عيد المباهلة",
+      "source": null,
+      "variants": [],
+      "evening": false,
+      "dates": [
+        "2025-06-21",
+        "2026-06-10",
+        "2027-05-31",
+        "2028-05-19",
+        "2029-05-08",
+        "2030-04-28",
+        "2031-04-17",
+        "2032-04-05"
+      ]
+    }
+  ]
+}

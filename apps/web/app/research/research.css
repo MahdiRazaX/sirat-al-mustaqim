@@ -239,6 +239,5 @@ html:has(.rc dialog[open]){overflow:hidden}
   .rp-view-compare .rp-body{padding-block-start:4px}
 }
 @media screen and (max-width:680px) and (min-height:521px){
-  .rp .rp-head nav a:last-child{display:none}
-  .rp .rp-head nav a{flex:1}
+  .rp .rp-head nav a{flex:1 0 auto}
 }

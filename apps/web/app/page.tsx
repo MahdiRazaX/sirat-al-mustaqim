@@ -1,3 +1,4 @@
+import {Upcoming} from "../components/upcoming";
 import Link from "next/link";
 import { Resume } from "../components/my-path";
 import { Bookmarks } from "../components/bookmarks";
@@ -43,10 +44,12 @@ export default function Home() {
           </div>
         </form>
         <nav aria-label="Popular research starting points">
+          <Link href="/quran/stories/">Quran story index</Link>
           <Link href="/quran/24/35/">Verse of Light · 24:35</Link>
           <Link href="/turath/hadith/">Hadith search</Link>
         </nav>
       </section>
+      <Upcoming/>
       <Resume/>
       <section className="home-directory" aria-labelledby="browse-collections">
         <h2 id="browse-collections">Browse the encyclopedia</h2>
@@ -91,6 +94,7 @@ export default function Home() {
           <div>
             <h2>Follow the sources</h2>
             <Link href="/turath/stories/">Read the stories</Link>
+            <Link href="/calendar/">Shia calendar</Link>
             <Link href="/timeline/">Timeline and biographies</Link>
             <Link href="/research/?view=explore">Explore history</Link>
             <Link href="/research/?view=compare">Compare evidence</Link>

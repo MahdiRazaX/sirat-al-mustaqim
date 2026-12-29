@@ -1,3 +1,5 @@
+import {EraNavigation} from "./era-navigation";
+import {forTimeline} from "../../lib/calendar-context";
 import Link from "next/link";
 import {events,people} from "../../lib/history";
 import {topics} from "../../lib/topics";
@@ -12,6 +14,7 @@ export const metadata={
 
 export default function Timeline(){
  return <div className="page-container library-page timeline">
+  <EraNavigation current="history"/>
   <p className="section-kicker">Turath · 622–680 CE</p><h1>Early Islamic history</h1>
   <p>Follow twelve events and the lives connected to them. The dates link to historical references. The related debates explore questions of meaning and authority.</p>
   <Link className="history-entry" href="/research/?view=explore">Follow one person through the timeline →</Link>
@@ -27,6 +30,7 @@ export default function Timeline(){
     <HistoricalLinks items={eventCitations(anchor,year)}/>
     <nav className="study-links" aria-label={title+" · related pages"}>
       {ids.map(id=><Link key={id} href={"/people/"+id+"/"}>{people.find(p=>p.id===id)?.short}</Link>)}
+      {forTimeline(anchor).map(e=><Link key={e.id} prefetch={false} href={"/calendar/"+e.id+"/"}>{e.rule} · {e.title}</Link>)}
       <Link href={"/mizan/"+study+"/"}>Debate · {topics.find(t=>t.id===study)?.name}</Link>
     </nav>
   </article>)}

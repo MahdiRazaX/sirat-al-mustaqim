@@ -16,8 +16,10 @@ const executablePath=await chromium.executablePath();
 const baseURL="http://127.0.0.1:3000";
 const env=Object.fromEntries(["PATH","LD_LIBRARY_PATH","FONTCONFIG_PATH","HOME","TMPDIR"]
   .flatMap(key=>process.env[key]?[[key,process.env[key]]]:[]));
-export default {
+const config={
   testDir:"./e2e",testMatch:["research.spec.ts","scholarship.spec.ts","interface.spec.ts"],workers:1,reporter:"list",retries:0,
   use:{baseURL,launchOptions:{executablePath,env,args}},
   webServer:{command:"npm run preview",cwd:process.cwd(),url:baseURL,timeout:60000}
 };
+
+export default config;

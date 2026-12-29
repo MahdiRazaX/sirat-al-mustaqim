@@ -9,6 +9,8 @@ An open-source Islamic research platform built around three permanent pillars: *
 
 [Search the English Quran](https://sirat-al-mustaqim.vercel.app/search/?q=slumber) across 6,236 Arabic and English verse pairs. Follow linked verses to [Mizan](https://sirat-al-mustaqim.vercel.app/mizan/) for the competing readings and [Turath](https://sirat-al-mustaqim.vercel.app/turath/) for source records. The [100 AI studies](research/editions/catalogue.json) include 16 original debates, 34 direct verse comparisons and 50 further studies in five areas. [Test the succession assessment](https://sirat-al-mustaqim.vercel.app/mizan/prophetic-choice/) against five selections of evidence. [Read the method](docs/adr/0020-evidence-views.md). Human endorsement is optional. Explore [history and people](https://sirat-al-mustaqim.vercel.app/timeline/) or [search Sunni and Twelver Shia reports](https://sirat-al-mustaqim.vercel.app/turath/hadith/). [Publication method](docs/adr/0014-ai-editions.md) · [Reading edition](docs/adr/0005-reading-edition.md).
 
+Find a passage in the [Quran story index](https://sirat-al-mustaqim.vercel.app/quran/stories/) or follow a date from the [Shia calendar](https://sirat-al-mustaqim.vercel.app/calendar/) to its sources, people and readings. The [timeline](https://sirat-al-mustaqim.vercel.app/timeline/) separates prophetic narratives, early history and periods of Imamate. See the [calendar notes](scripts/calendar/README.md) for calculation and source checks.
+
 ## Run locally
 
 Use Node.js 24 and npm. The package pins Node.js 24; CI uses Node.js 24.14.0. Run these commands from the repository root:

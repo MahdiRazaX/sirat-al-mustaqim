@@ -2,7 +2,7 @@
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 GENERATED={'MASTER-SPECIFICATION.md','FILE-MANIFEST.json'}
-EXCLUDED_DIRS={'.git','__pycache__','node_modules','.next','out','dist','test-results','playwright-report','.venv','venv','data','backups','work','outputs','.vercel','.supabase'}
+EXCLUDED_DIRS={'.git','.codex-attachments','__pycache__','node_modules','.next','out','dist','test-results','playwright-report','.venv','venv','data','backups','work','outputs','.vercel','.supabase'}
 BINARY_EXTENSIONS={'.pdf','.pptx','.zip','.ttf','.woff','.woff2','.png','.jpg','.webp','.ico'}
 
 def package_files(include_generated=False):

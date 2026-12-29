@@ -15,7 +15,7 @@ const destinations = [
 ] as const;
 const sections = new Map<string,Section>([
   ["quran","quran"],["search","quran"],["dalalah","quran"],["explore","research"],
-  ["mizan","mizan"],["turath","turath"],["people","turath"],["timeline","turath"],
+  ["mizan","mizan"],["turath","turath"],["people","turath"],["timeline","turath"],["calendar","turath"],
   ["research","research"],["scholarship","research"],["methodology","research"]
 ]);
 const names:Record<string,string>={
@@ -23,7 +23,7 @@ const names:Record<string,string>={
   dalalah:"Word studies",timeline:"Timeline",people:"Biographies",dossiers:"Evidence dossiers",
   search:"Verse search",scholarship:"Independent review",witnesses:"Report comparisons",
   reports:"Hadith reports",library:"Report index",review:"Review",verdicts:"Original debates",
-  mubahilah:"Mubāhalah",ziyarat:"Ziyarat",duas:"Duas",licenses:"Licenses and sources"
+  calendar:"Calendar",imams:"The Twelve Imams",prophets:"Prophetic narratives",mubahilah:"Mubāhalah",ziyarat:"Ziyarat",duas:"Duas",licenses:"Licenses and sources"
 };
 function title(key:string) {
   return Object.hasOwn(names,key)?names[key]:key.charAt(0).toUpperCase()+key.slice(1).replaceAll("-"," ");
@@ -70,18 +70,19 @@ export function Primary({here,phone=false}:{here:Here;phone?:boolean}){
 
 const collections:Record<Section,readonly [string,readonly Entry[]]>={
   home:["Explore",[
+    ["Quran stories","/quran/stories/"],["Calendar","/calendar/"],
     ["Word studies","/dalalah/"],["Hadith search","/turath/hadith/"],["Illustrated stories","/turath/stories/"],
     ["Timeline & people","/timeline/"],["Guided readings","/research/"]
   ]],
   quran:["Read and study",[
-    ["All surahs","/quran/"],["Word studies","/dalalah/"],["Verse & phrase index","/explore/"],["Advanced search","/search/"]
+    ["All surahs","/quran/"],["Quran stories","/quran/stories/"],["Word studies","/dalalah/"],["Verse & phrase index","/explore/"],["Advanced search","/search/"]
   ]],
   mizan:["Study by subject",[
     ["All studies","/mizan/"],["Cumulative review","/mizan/review/"]
   ]],
   turath:["Collections",[
     ["Hadith search","/turath/hadith/"],["Reports & chains","/turath/reports/"],["Evidence dossiers","/turath/dossiers/"],
-    ["Books","/turath/books/"],["History & people","/timeline/"],["Illustrated stories","/turath/stories/"],
+    ["Books","/turath/books/"],["History & people","/timeline/"],["Calendar","/calendar/"],["Illustrated stories","/turath/stories/"],
     ["Duas","/turath/duas/"],["Ziyarat","/turath/ziyarat/"]
   ]],
   research:["Research tools",[

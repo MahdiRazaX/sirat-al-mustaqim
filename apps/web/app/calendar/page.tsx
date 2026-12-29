@@ -1,0 +1,34 @@
+import {Suspense} from "react";
+import Link from "next/link";
+import Calendar from "./reader";
+import {months,observances} from "../../lib/observances";
+import {occasionLink} from "../../lib/calendar";
+import "./calendar.css";
+
+export const metadata={
+ title:"Shia calendar · Hijri observances and connected readings",
+ description:"Browse Twelver Shia anniversaries, nights of worship and ziyarat. Check calculated dates against the cited traditions and follow their stories.",
+ alternates:{canonical:"/calendar/"}
+};
+export default function CalendarPage(){
+ return <div className="page-container cal">
+  <header className="cal-hero">
+   <div><p>Turath · Commemorations</p><h1>Shia calendar</h1></div>
+   <span lang="ar" dir="rtl">التقويم الهجري</span>
+  </header>
+  <Suspense fallback={<p className="cal-intro">Calculated Hijri dates · Local sightings may differ.</p>}><Calendar/></Suspense>
+  <noscript><h2>All occasions by Hijri month</h2>
+   {months.map((month,i)=><section key={month}><h3>{month}</h3>
+    <ul>{observances.filter(e=>e.month===i+1).map(e=><li key={e.id}>
+     <a href={occasionLink(e.id)}>{e.rule} · {e.title}</a>
+    </li>)}</ul>
+   </section>)}
+  </noscript>
+  <footer className="cal-note">
+   <h2>About these dates</h2>
+   <p>We use the civil Hijri calculation for 2025–2032. Check local moon announcements before observing a date. A named night starts at local sunset on the Gregorian date shown. No sunset time is inferred.</p>
+   <p>Each entry links to a calendar or text that records its observance. Anniversaries can differ from historical accounts. Only entries with a supporting reference appear here.</p>
+   <nav><Link href="/timeline/">Historical timeline</Link><Link href="/quran/stories/">Quran story index</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link></nav>
+  </footer>
+ </div>;
+}

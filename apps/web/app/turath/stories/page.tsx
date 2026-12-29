@@ -16,7 +16,7 @@ export default function Stories(){
       <div className="chronicle-limit">
         <div className="chronicle-copy">
           <nav aria-label="Turath collections" className="chronicle-kicker">
-            <Link href="/turath/">Turath</Link><span>/</span><Link href="/timeline/">Timeline</Link>
+            <Link href="/turath/">Turath</Link><span>/</span><Link href="/timeline/">Timeline</Link><span>/</span><Link href="/quran/stories/">Quran stories</Link>
           </nav>
           <h1>Living history</h1>
           <p>Follow the Prophet and his Household through the accounts of those who remembered them.</p>
