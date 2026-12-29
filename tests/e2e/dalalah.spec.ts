@@ -43,7 +43,7 @@ test("all word studies, both directions of text and the paired reading work on p
  await page.getByRole("button",{name:"Clear filters"}).tap();
  await page.getByLabel("Find a topic or verse").fill("anfusana");
  await page.locator('.study-directory h3 a[href="/mizan/mubahilah/"]').tap();
- await page.getByRole("button",{name:"Words",exact:true}).tap();
+ await page.getByRole("combobox",{name:"Study material"}).selectOption("Words");
  await expect(page.locator(".dl-pane")).toContainText("ن ف س");
  await page.locator(".dl-pane summary").tap();
  await expect(page.locator(".dl-pane section")).toHaveCount(2);

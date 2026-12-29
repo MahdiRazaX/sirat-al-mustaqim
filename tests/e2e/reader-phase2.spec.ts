@@ -24,15 +24,52 @@ for(const width of [390,1366])test("connected Quran reading at "+width+"px",asyn
  };
  await audit();
  await expect(page.locator('.vr-study a[href="/mizan/mubahilah/"]')).toBeVisible();
+ const bounds=async(selector:string)=>page.locator(selector).evaluate(el=>{
+  const {left,right,top,bottom}=el.getBoundingClientRect();
+  return {left,right,top,bottom};
+ });
+ const jump=await bounds(".vr-find");
+ for(const selector of [".vr-tabs",".vr-split"]){
+  const area=await bounds(selector);
+  expect(Math.abs(area.left-jump.left)).toBeLessThan(1);
+  expect(Math.abs(area.right-jump.right)).toBeLessThan(1);
+ }
+ const study=await bounds(".vr-split > section");
+ const further=await bounds(".vr-split > aside");
+ if(width>=768)expect(further.left).toBeGreaterThan(study.right);
+ else expect(further.top).toBeGreaterThanOrEqual(study.bottom);
  const tab=(name:string)=>page.getByRole("button",{name,exact:true}).click();
  await expect(page.locator('.vr-study a[href="/turath/dossiers/mubahilah/"]')).toBeVisible();
  await expect(page.locator('.vr-study a[href="/research/?view=compare&study=mubahilah"]')).toBeVisible();
  await tab("Words");
- await expect(page.locator('.vr-content a[href="/dalalah/mubahilah/"]').first()).toBeVisible();
+ const wordStudy=page.locator('.vr-content a[href="/dalalah/mubahilah/"]').first();
+ await expect(wordStudy).toBeVisible();
  await tab("وَأَنفُسَنَا");
  await expect(page.locator(".vr-word")).toContainText("And ourselves");
  await expect(page.locator(".vr-word a").last()).toHaveAttribute("href",/3:61:17/);
+ await expect(page).toHaveURL(/\/quran\/3\/61\/\?position=17#words$/);
  await fit();
+ // Position 17 is also the default. Use another word so a reset cannot pass.
+ const otherWord=page.locator(".vr-tokens button").nth(1);
+ const expectPosition=async()=>{
+  await expect(page).toHaveURL(/\/quran\/3\/61\/\?position=2#words$/);
+  await expect(page.locator(".vr-tabs #words")).toHaveAttribute("aria-pressed","true");
+  await expect(otherWord).toHaveAttribute("aria-pressed","true");
+  await expect(page.locator(".vr-word a").last()).toHaveAttribute("href",/3:61:2\)$/);
+ };
+ await otherWord.click();
+ await tab("Tafsir");
+ await tab("Words");
+ await expectPosition();
+ await wordStudy.click();
+ await expect(page.locator(".dl-inscription")).toBeVisible();
+ await page.goBack();
+ await expectPosition();
+ await page.reload();
+ await expectPosition();
+ await page.goto("/quran/3/61/?position=9999#words");
+ await expect(page.locator(".vr-word")).toContainText("And ourselves");
+ await expect(page.locator(".quran-source-arabic")).toHaveText(original.text);
  await tab("Tafsir");
  await expect(page.locator(".exegetes a")).toHaveCount(6);
  await tab("Hadith");

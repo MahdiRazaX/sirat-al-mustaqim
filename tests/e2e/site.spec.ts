@@ -117,12 +117,32 @@ test('legacy synthetic word links never fall through to real source verses', asy
   expect(sourceRequests, 'Legacy fixture identifiers must not request a real source chapter').toBe(0);
 });
 
+test('homepage connects the four Mubāhalah steps and sends topical searches to the Quran index', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('heading', {name:'Browse the encyclopedia'})).toBeVisible();
+  const steps = page.getByRole('region', {name:/Who is included/}).getByRole('link');
+  const paths = ['/quran/3/61/', '/dalalah/mubahilah/', '/mizan/mubahilah/', '/turath/dossiers/mubahilah/'];
+  await expect(steps).toHaveCount(paths.length);
+  for (const [i, path] of paths.entries()) {
+    await expect(steps.nth(i)).toBeVisible();
+    await expect(steps.nth(i)).toHaveAttribute('href', path);
+  }
+  const search = page.getByRole('main').getByLabel('Search by verse, Quranic word, or research topic');
+  await search.fill('mubahalah');
+  await search.press('Enter');
+  await expect(page).toHaveURL(url => url.pathname === '/explore/' && url.searchParams.get('q') === 'mubahalah');
+  await expect(page.locator('#verse-query')).toHaveValue('mubahalah');
+});
+
 test('mobile menu, reduced motion, a fixed cream palette and reflow across key widths', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
   const primary = page.getByRole('navigation', { name: 'Start here', exact: true });
-  for (const label of ['Read the Quran', 'Compare interpretations', 'Browse sources']) {
-    await expect(primary.getByRole('link', { name: new RegExp(label) })).toBeVisible();
+  await expect(primary.getByRole('link')).toHaveCount(4);
+  for (const label of ['Quran', 'Mizan', 'Turath', 'Research']) {
+    const destination = primary.getByRole('link', { name: new RegExp('^' + label) });
+    await expect(destination).toBeVisible();
+    await expect(destination).toHaveAttribute('href', '/' + label.toLowerCase() + '/');
   }
   await page.getByRole('button', { name: 'Menu', exact: true }).click();
   const menu = page.getByRole('navigation', { name: 'Explore the site' });
@@ -258,4 +278,31 @@ test("private contribution drafts validate local text, keep it inert and downloa
   await expect(page.locator("#draft-excerpt")).toHaveValue("");
   await expect(page.locator("#draft-claim")).toHaveValue("");
   expect(writes).toEqual([]);
+});
+
+test("the encyclopedia keeps the same main sections and offers local reading tools", async ({page})=>{
+  const rail=page.getByRole("complementary",{name:"Encyclopedia"});
+  const crumbs=page.getByRole("navigation",{name:"Breadcrumb"});
+  const destinations=["Home","Quran","Mizan","Turath","Research"];
+  await page.setViewportSize({width:1280,height:800});
+  await page.goto("/");
+  await expect(crumbs).toHaveText("Home");
+  await expect(rail.locator(".collection-primary a")).toHaveText(destinations);
+  await rail.getByRole("link",{name:"Quran",exact:true}).click();
+  await rail.getByText("Jump to surah").click();
+  await expect(rail.locator("details a")).toHaveCount(114);
+  await rail.getByRole("link",{name:"Mizan",exact:true}).click();
+  await expect(rail.locator("details a")).toHaveCount(100);
+  await rail.locator("details").filter({hasText:"Mubāhalah"}).first().locator("summary").click();
+  await rail.locator('a[href="/mizan/mubahilah/"]').click();
+  await expect(crumbs.locator("a")).toHaveText(["Home","Mizan","Ahlul Bayt"]);
+  await expect(crumbs.locator('[aria-current="page"]')).toHaveText("Mubāhalah");
+  await page.setViewportSize({width:320,height:720});
+  await expect(rail).toBeHidden();
+  await expect(page.locator(".phone-links a")).toHaveText(destinations);
+  await page.getByRole("button",{name:"Menu",exact:true}).click();
+  await expect(page.locator(".collection-drawer summary")).toHaveCount(7);
+  await page.keyboard.press("Escape");
+  await page.getByRole("link",{name:"Search the Quran research index",exact:true}).click();
+  await expect(page).toHaveURL(/\/explore\/$/);
 });
