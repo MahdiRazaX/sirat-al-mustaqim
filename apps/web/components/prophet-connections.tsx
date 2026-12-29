@@ -1,3 +1,6 @@
+import {BookLinks} from "./book-links";
+import {narrativeSurvey} from "../lib/book-survey";
+import {chaptersByVerse,verseKeys} from "../lib/book";
 import Link from "next/link";
 import {prophetRecords} from "../lib/prophet-records";
 import {topics} from "../lib/topics";
@@ -9,6 +12,10 @@ import {passageBounds} from "../app/prophets/references";
 import {readingPaths} from "../lib/prophet-paths";
 import {furtherPassages} from "../lib/prophet-passages";
 
+const questions=new Map<string,typeof narrativeSurvey>();
+for(const entry of narrativeSurvey)for(const key of verseKeys(entry.verses)){
+ questions.set(key,[...(questions.get(key)??[]),entry]);
+}
 const index=new Map<string,typeof readingPaths>();
 for(const path of readingPaths){
  for(const passage of furtherPassages[path.id]){
@@ -65,6 +72,7 @@ export function ProphetConnections({id}:{id:string}){
   {related.length>0&&<div className="cross-dates"><p>Studies on these verses</p>
    {related.map(t=><Link key={t.id} prefetch={false} href={"/mizan/"+t.id+"/"}>{t.name} · {t.verse} →</Link>)}
   </div>}
+  <BookLinks prophet={id}/>
   <ReadingLinks items={readingPaths.filter(item=>item.lives.includes(id))}/>
   <CalendarLinks prophet={id}/>
  </div>;
@@ -73,12 +81,16 @@ export function ProphetConnections({id}:{id:string}){
 export function VerseJourneys({verse}:{verse:string}){
  const links=prophetRecords.flatMap(p=>p.chapters.flatMap((c,i)=>
   c.passages.some(ref=>inPassage(verse,ref))?[{href:"/prophets/"+p.id+"/#chapter-"+(i+1),name:p.name+" · "+c.title}]:[]));
- if(!links.length&&!index.has(verse)&&!dates.some(d=>d.verses?.includes(verse)))return null;
+ if(!links.length&&!questions.has(verse)&&!chaptersByVerse.has(verse)&&!index.has(verse)&&!dates.some(d=>d.verses?.includes(verse)))return null;
  return <div className="cross-verse">
+  <BookLinks verse={verse}/>
   {links.length>0&&<div className="cross-dates"><p>Lives of the Prophets</p>
    {links.map(l=><Link key={l.href} href={l.href} prefetch={false}>{l.name} →</Link>)}
   </div>}
   <ReadingLinks items={index.get(verse)??[]}/>
+  {questions.has(verse)&&<div className="cross-dates"><p>Quran story index · Research questions</p>
+   {questions.get(verse)?.map(row=><Link key={row.id} href={"/book/stories/#"+row.id} prefetch={false}>{row.title} →</Link>)}
+  </div>}
   <CalendarLinks verse={verse}/>
  </div>;
 }
@@ -89,8 +101,9 @@ export function TimeSearch({query}:{query:string}){
  const lives=prophetRecords.filter(p=>[p.id,p.name,p.arabic,p.aliases].some(n=>normalizeReading(n).split(" ").includes(term)||normalizeReading(n)===term));
  const days=dates.filter(d=>linkedDate(d).terms.includes(term));
  const collection=["hussain","husayn","husain","hussein","karbala","الحسين","كربلاء","the prophets and imam husayn","imam husayn","imam hussain"].includes(term);
- if(!lives.length&&!days.length&&!collection)return null;
+ if(!lives.length&&!days.length&&!collection)return <BookLinks query={query}/>;
  return <section className="cross-dates" aria-label="Lives and dates">
+  <BookLinks query={query}/>
   <p>Lives and dates</p>
   {collection&&<Link href="/prophets/husayn/">The Prophets and Imam Ḥusayn →</Link>}
   {lives.map(p=><Link key={p.id} href={"/prophets/"+p.id+"/"}>Life of {p.name} →</Link>)}

@@ -110,3 +110,11 @@ export function CopyView({href,title}:{href:string;title:string}){
   return <div className="rp-copy"><button type="button" onClick={copy}>{title}</button>
     <span role="status">{result}</span></div>;
 }
+
+export function ResumeBook({pages}:{pages:string[]}){
+ const place=trail(useTrail()).find(v=>pages.includes(v.href));
+ const chapter=place?pages.indexOf(place.href)+1:1;
+ return <Link className="fb-start" href={place?.href??pages[0]} prefetch={false}>
+  {place?"Resume chapter "+chapter:"Begin reading"} →
+ </Link>;
+}

@@ -1,3 +1,4 @@
+import {chaptersByVerse,chapterPath} from "../../../lib/book";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ChapterReader } from "../../../components/quran-reader";
@@ -25,5 +26,7 @@ export default async function Page(props: Props) {
   const item = await getChapter(props);
   const initial = released ? publicChapter(item.number, null) : null;
   if (released && initial?.verses.length !== item.ayahCount) throw Error("Chapter count mismatch");
-  return <ChapterReader chapter={item.number} initial={initial}/>;
+  const bookRefs=Object.fromEntries([...chaptersByVerse].filter(([ref])=>ref.startsWith(item.number+":"))
+    .map(([ref,links])=>[ref,links.map(c=>({title:c.title,href:chapterPath(c)}))]));
+  return <ChapterReader chapter={item.number} initial={initial} bookRefs={bookRefs}/>;
 }

@@ -1,3 +1,4 @@
+import {BookLinks} from "../../../components/book-links";
 import {CalendarLinks} from "../../../components/prophet-connections";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -29,5 +30,5 @@ export default async function Page(props: Props) {
     studies: data.studies.filter(s => s.id === topic.id),
     editions: data.editions.filter(e => e.id === topic.id),
   };
-  return <><SourceStudies module="Mizan" initialId={topic.id} initial={initial}/><div className="cross-studies"><CalendarLinks study={topic.id}/></div></>;
+  return <><SourceStudies module="Mizan" initialId={topic.id} initial={initial}/><div className="cross-studies"><BookLinks study={topic.id}/><CalendarLinks study={topic.id}/></div></>;
 }

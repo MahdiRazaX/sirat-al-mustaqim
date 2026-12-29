@@ -1,0 +1,23 @@
+import Link from "next/link";
+import {chaptersByVerse,chapterPath,verseKeys} from "../../../lib/book";
+import {narrativeSurvey} from "../../../lib/book-survey";
+import {prophetRecords} from "../../../lib/prophet-records";
+import Survey from "./survey";
+
+export const metadata={title:"Quran story index · The prophets and the Imams",alternates:{canonical:"/book/stories/"}};
+const rows=narrativeSurvey.map(s=>{
+ const keys=verseKeys(s.verses);
+ const matches=Array.from(new Set(keys.flatMap(key=>chaptersByVerse.get(key)??[])));
+ const lives=prophetRecords.filter(p=>s.lives.includes(p.id));
+ return {...s,aliases:lives.map(p=>p.aliases+" "+p.arabic).join(" "),keys,
+  matches:matches.map(c=>({title:c.title,href:chapterPath(c),shared:keys.find(k=>chaptersByVerse.get(k)?.includes(c))!}))};
+});
+export default function Stories(){
+ return <article className="fb-survey">
+  <Link className="fb-back" href="/book/">← Back to the book</Link>
+  <p className="fb-label">Research in progress</p>
+  <h1>Quran story index</h1>
+  <p>Explore {rows.length} selected accounts, from brief mentions to extended stories. Each question proposes a comparison with the Ahl al-Bayt. A chapter link means the readings share a verse. The question may still be open.</p>
+  <Survey rows={rows}/>
+ </article>;
+}

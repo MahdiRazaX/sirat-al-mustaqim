@@ -158,6 +158,9 @@ export default function Calendar(props:Props){
       <p className="hc-source"><a href={source.url}>{source.title} ↗</a><br/>{r.locator}</p>
       {r.additionalSource&&<p className="hc-source"><a href={calendarSources[r.additionalSource.source].url}>{calendarSources[r.additionalSource.source].title} ↗</a><br/>{r.additionalSource.locator}</p>}
       {r.links.length>0&&<nav aria-label={r.title+" · linked reading"}>
+       {r.id==="ashura"&&<Link href="/book/night/">One more night · Illustrated chapter →</Link>}
+       {r.id==="karbala-water"&&<Link href="/book/water/">A handful of water · Illustrated chapter →</Link>}
+       {r.id==="mubahalah"&&<Link href="/book/mubahalah/">Whom he brought · Illustrated chapter →</Link>}
        {r.id==="ashura"&&<Link href="/prophets/husayn/">The Prophets and Imam Ḥusayn →</Link>}
        {r.id==="karbala-water"&&<Link href="/prophets/husayn/?path=water">Water, deliverance and thirst →</Link>}
        {r.links.map(({href,text})=><Link key={href} prefetch={false} href={href}>{text} →</Link>)}

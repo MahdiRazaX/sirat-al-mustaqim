@@ -9,7 +9,7 @@ import { readerURL } from "../lib/quran-reference";
 
 const navigation = [["Read Quran", "/quran"], ["Compare arguments", "/mizan"], ["Find sources", "/turath"]] as const;
 const browse = [
-  ["Read", [["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],["Guided readings","/research/"],["My path & bookmarks","/research/?view=path"],["Advanced verse search","/search/"],["Stories","/turath/stories/"],["History and people","/timeline/"],["The Prophet’s household","/timeline/household/"]]],
+  ["Read", [["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],["Guided readings","/research/"],["My path & bookmarks","/research/?view=path"],["Advanced verse search","/search/"],["Stories","/turath/stories/"],["History and people","/timeline/"],["The Prophet’s household","/timeline/household/"]]],
   ["Research", [["Compare evidence","/research/?view=compare"],["Mīzān · Cumulative review","/mizan/review/"],["Dalālah · Word studies","/dalalah/"],["Research index","/explore/"],["Hadith library","/turath/hadith/"],["Twelver report index","/turath/library/"]]],
   ["Turath", [["Books","/turath/books/"],["Duas","/turath/duas/"],["Ziyarat","/turath/ziyarat/"],["Evidence dossiers","/turath/dossiers/"]]],
   ["Project", [["Methodology","/methodology/"],["Independent review","/scholarship/"],["Contribute","/contribute/"],["Review desk","/review/"]]]
@@ -112,22 +112,26 @@ export function Shell({children,subjects}:{children:React.ReactNode;subjects:Sub
         if (event.button!==0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
         const link=event.target instanceof Element?event.target.closest("a"):null;
         if(!link || link.target || link.hasAttribute("download") || link.origin!==location.origin || link.pathname===pathname)return;
-        if(!/^\/(?:calendar|prophets\/[a-z0-9-]+|quran\/\d+\/\d+|mizan\/[a-z0-9-]+|dalalah\/[a-z0-9-]+|turath\/dossiers\/[a-z0-9-]+)\/$/.test(pathname)){
+        if(!/^\/(?:calendar|book(?:\/[a-z0-9-]+)?|prophets\/[a-z0-9-]+|quran\/\d+(?:\/\d+)?|mizan\/[a-z0-9-]+|dalalah\/[a-z0-9-]+|turath\/dossiers\/[a-z0-9-]+)\/$/.test(pathname)){
           setBack(null);
           return;
         }
         const url=new URL(pathname,location.origin);
         const params=new URLSearchParams(location.search);
-        for(const key of (here.root==="calendar"?["year","month","day","zone","event","view"]:["pane","position"])){
+        for(const key of (here.root==="calendar"?["year","month","day","zone","event","view"]:["pane","position","path"])){
           const value=params.get(key);
           if(value&&(key==="zone"?/^[A-Za-z_]{1,25}\/[A-Za-z_]{1,25}$|^UTC$/:/^[a-z0-9-]{1,60}$/).test(value))url.searchParams.set(key,value);
         }
         if(/^#[a-z0-9-]+$/.test(location.hash))url.hash=location.hash;
+        if(here.root==="quran"&&here.chapter){
+          const key=link.closest(".quran-source-verse")?.id;
+          if(key&&/^verse-\d+-\d+$/.test(key))url.hash=key;
+        }
         if(here.root==="prophets"){
           const chapter=link.closest(".prophet-chapter")?.id;
           if(chapter&&/^chapter-\d+$/.test(chapter))url.hash=chapter;
         }
-        const label=here.root==="calendar"?"Calendar":here.root==="prophets"?here.crumbs.at(-1)?.[0]:here.chapter?here.crumbs.at(-1)?.[0]:here.root==="dalalah"?"Word study":here.root==="turath"?"Dossier":"Study";
+        const label=here.root==="book"?"book":here.root==="calendar"?"Calendar":here.root==="prophets"?here.crumbs.at(-1)?.[0]:here.chapter?here.crumbs.at(-1)?.[0]:here.root==="dalalah"?"Word study":here.root==="turath"?"Dossier":"Study";
         setBack({to:link.pathname,href:url.pathname+url.search+url.hash,label:"Back to "+label});
       }}>{children}</main>
     </OpeningVerse.Provider>
@@ -139,7 +143,7 @@ export function Shell({children,subjects}:{children:React.ReactNode;subjects:Sub
           <p className="muted"><i>Guide us to the Straight Path.</i><br/><Link href={readerURL(1,6)}>Al-Fātiḥah · 1:6</Link></p>
         </div>
         <div className="footer-links">
-          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/research/">Research</Link><Link href="/calendar/">Calendar</Link><Link href="/prophets/">Prophets</Link><Link href="/explore/">Verse index</Link><Link href="/dalalah/">Dalālah</Link></div>
+          <div><span className="eyebrow">The collection</span><Link href="/quran/">Quran</Link>{indexLink("Debates · Mizan","/mizan")}{indexLink("Sources · Turath","/turath")}<Link href="/research/">Research</Link><Link href="/calendar/">Calendar</Link><Link href="/prophets/">Prophets</Link><Link href="/book/">Illustrated book</Link><Link href="/explore/">Verse index</Link><Link href="/dalalah/">Dalālah</Link></div>
           <div><span className="eyebrow">About</span><Link href="/about/">About the project</Link><Link href="/methodology/">Methodology</Link><Link href="/scholarship/">Independent review</Link><Link href="/licenses/">Licenses &amp; sources</Link><Link href="/#bookmarks">Bookmarks</Link></div>
         </div>
       </div>

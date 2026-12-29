@@ -25,6 +25,7 @@ export function ChapterIndex() {
       <Link href="/quran/3/61/">Mubāhalah · 3:61</Link>
       <Link href="/quran/24/35/">Light · 24:35</Link>
       <Link href="/search/">Search the translation</Link>
+      <Link href="/book/">Imam Ḥusayn in the Quran · Illustrated book</Link>
     </nav>
     <form className="surah-filter" onSubmit={event => {
       event.preventDefault();

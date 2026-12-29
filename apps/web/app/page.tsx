@@ -43,6 +43,7 @@ export default function Home() {
           </div>
         </form>
         <nav aria-label="Popular research starting points">
+          <Link href="/book/">Illustrated book</Link>
           <Link href="/calendar/">Islamic calendar</Link>
           <Link href="/prophets/">Lives of the Prophets</Link>
           <Link href="/quran/24/35/">Verse of Light · 24:35</Link>

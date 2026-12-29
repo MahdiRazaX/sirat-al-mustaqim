@@ -22,6 +22,7 @@ export default async function Collection({searchParams}:{searchParams:Promise<Re
    <p className="prophet-lead">How do the stories of the prophets illuminate Karbala? Trace a connection to Imam al-Ḥusayn ibn ʿAlī (peace be upon him) from the verse to the source that makes it.</p>
   </header>
   <nav className="prophet-links" aria-label="Around Karbala">
+   <Link href="/book/">Read the illustrated book →</Link>
    <Link href="/prophets/">All prophets</Link>
    <Link href="/timeline/household/husayn/">Life of al-Ḥusayn</Link>
    <Link href="/turath/stories/karbala/">The Karbala narrative</Link>

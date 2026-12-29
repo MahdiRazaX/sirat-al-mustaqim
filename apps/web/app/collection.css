@@ -139,3 +139,7 @@
 .site-main .cross-time a { display:inline-flex; align-items:center; min-height:44px; }
 .home-collection .encyclopedia-search nav { flex-wrap:wrap; }
 .home-collection .encyclopedia-search nav a { display:inline-flex; min-height:44px; align-items:center; }
+.fb-related.cross-dates>p>a { display:inline; color:var(--emerald); padding:0; font:inherit; letter-spacing:inherit }
+.fb-related.cross-dates>a small { display:block; color:#635033; font-size:15px; line-height:1.4; margin:2px 0 6px; text-decoration:none }
+.site-main .fb-related.cross-dates>a { display:block }
+.quran-source-verse .fb-ayah { display:flex; align-items:center; min-height:44px; font:17px/1.4 var(--latin); padding-block:6px; color:var(--emerald) }

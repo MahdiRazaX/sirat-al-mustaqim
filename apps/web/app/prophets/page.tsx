@@ -25,6 +25,7 @@ export default function Prophets() {
       <p className="prophet-lead">Explore {lives.length} lives in {count} story chapters, each linked to the Quran.</p>
     </header>
     <nav className="prophet-links" aria-label="Related timelines">
+      <Link href="/book/">Read the illustrated book →</Link>
       <Link href="/prophets/husayn/">The Prophets and Imam Ḥusayn →</Link>
       <Link href="/calendar/">Islamic calendar →</Link>
       <Link href="/timeline/">Early Islamic history →</Link>
