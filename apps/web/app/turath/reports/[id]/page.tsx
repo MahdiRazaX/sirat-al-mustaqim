@@ -1,3 +1,5 @@
+import {citedBy} from "../../../../lib/collection-index";
+import {ReadingLinks} from "../../../../components/reading-links";
 import comparisonsIndex from "../../../../lib/witnesses.json";
 import {witnessPath} from "../../../../lib/witness-path";
 import Link from "next/link";
@@ -58,6 +60,7 @@ export default async function Report({params}:Props){
           {!!p.routes.length&&<Chain row={p} marks={overlap}/>}
           <Link href={reportPath(p.id)}>Read this record →</Link></details>;
       })}</section>}
+    <ReadingLinks label="Readings that cite this report" items={citedBy.get(r.id)}/>
     <section><h2>Related studies</h2>
       <p>Links reflect the 27 December 2026 review. A thematic link is a reading suggestion. Dossier comparisons are supplementary. Check each current scale for its evidence.</p>
       {r.links.map(({topic,role})=>{

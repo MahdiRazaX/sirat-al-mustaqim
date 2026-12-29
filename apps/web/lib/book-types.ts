@@ -13,6 +13,7 @@ export type BookChapter = {
  connection:string;
  reflection:string;
  limit:string;
+ comparisons?:[string,string][];
  sources:[string,string][];
  studies:string[];
  related?:string[];

@@ -1,3 +1,4 @@
+import {linkedChapters,sourceLinks,wordLinks} from "../../../lib/collection-index";
 import {notFound} from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
@@ -28,6 +29,7 @@ export default async function Chapter(props:Props){
  const c=await read(props);
  const pos=book.indexOf(c),prev=book[pos-1],next=book[pos+1],art=plate(c);
  const {notes,sources,paths}=evidenceFor(c);
+ const extensions=[...linkedChapters.get(c.id)??[],...sourceLinks.get(chapterPath(c))??[],...wordLinks(c.verses)];
  const focal=passageBounds(c.verses[0]);
  const people=household.filter(p=>c.people.includes(p.id));
  const lives=prophetRecords.filter(p=>c.lives.includes(p.id));
@@ -57,7 +59,7 @@ export default async function Chapter(props:Props){
      <div className="fb-reflection"><h2>Reflection</h2><p className="fb-prose">{c.reflection}</p></div>
      <h2>Where the evidence stops</h2>
      <p className="fb-prose">{c.limit}</p>
-     <nav className="fb-loci" aria-label="Chapter references"><a href="#passages">Read the verses ↓</a><a href="#sources">Check the sources ↓</a></nav>
+     <nav className="fb-loci" aria-label="Chapter references"><a href="#passages">Read the verses ↓</a>{c.comparisons&&<a href="#compare">Compare accounts ↓</a>}<a href="#sources">Check the sources ↓</a></nav>
      <span className="fb-folio" aria-hidden="true">{2*pos+2}</span>
     </section>
    </div>
@@ -65,6 +67,13 @@ export default async function Chapter(props:Props){
     <Link href={prev?chapterPath(prev):"/book/"} prefetch={false}><small>← {prev?"Previous":"Book"}</small>{prev?.title??"Front cover"}</Link>
     <Link href={next?chapterPath(next):"/book/stories/"} prefetch={false}><small>{next?"Next chapter":"Explore"} →</small>{next?.title??"Quran story index"}</Link>
    </nav>
+   {c.comparisons&&<section className="fb-variants" id="compare">
+    <p className="fb-label">Reading the Arabic · Ṣāliḥ and Thamūd</p>
+    <h2>What each account says</h2>
+    <p>Look at the verb. In <Link href="/quran/54/29/">54:29</Link>, <span lang="ar" dir="rtl">فَعَقَرَ</span> describes one man’s act. In <Link href="/quran/26/157/">26:157</Link>, <span lang="ar" dir="rtl">فَعَقَرُوهَا</span> describes what they did to her. The root is <span lang="ar" dir="rtl">ع ق ر</span>. The shift in number raises a question about responsibility. The calf enters the discussion through later accounts.</p>
+    {c.comparisons.map(([title,detail])=><details key={title}><summary>{title}</summary><p>{detail}</p></details>)}
+    <Link className="fb-study" href="/dalalah/">Dalālah · Explore Quranic words →</Link>
+   </section>}
    <div className="fb-notes">
     <section id="passages">
      <p className="fb-label">Read in context</p>
@@ -76,6 +85,9 @@ export default async function Chapter(props:Props){
       {lives.map(p=><Link key={p.id} prefetch={false} href={"/prophets/"+p.id+"/"}>{p.name} →</Link>)}
       {people.map(p=><Link key={p.id} prefetch={false} href={p.href}>{p.name} →</Link>)}
      </div>
+     {extensions.length>0&&<nav aria-label="Follow the evidence"><h3>Follow the evidence</h3>
+      {extensions.map(l=><Link className="fb-study" prefetch={false} key={l.href} href={l.href}>{l.label} →</Link>)}
+     </nav>}
     </section>
     <section id="sources">
      <p className="fb-label">{c.kind}</p>

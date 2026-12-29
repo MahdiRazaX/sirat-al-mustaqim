@@ -1,9 +1,12 @@
+import Image from "next/image";
+import {karbalaArt} from "../../../../lib/collection-index";
+import {book,chapterPath} from "../../../../lib/book";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createHash } from "node:crypto";
 import { Landscape } from "../../../../components/landscape";
 import { people } from "../../../../lib/history";
-import { readerURL } from "../../../../lib/quran-reference";
+import { versePath } from "../../../../lib/quran-reference";
 import { stories, storyEdition, storySources } from "../../../../lib/stories";
 import { topics } from "../../../../lib/topics";
 import { Chapters } from "../chapters";
@@ -23,11 +26,12 @@ export async function generateMetadata(props:Props){
 }
 function verseLink(verse:string){
   const [surah,ayah]=verse.split(":").map(Number);
-  return readerURL(surah,ayah);
+  return versePath(surah,ayah);
 }
 
 export default async function Page(props:Props){
   const story=await lookup(props);
+  const journey=story.id==="karbala";
   const menu=story.chapters.map(({title,entries})=>({title,entries:entries.map(({id,title})=>({id,title}))}));
   const passages=story.chapters.flatMap(c=>c.entries);
   const citations=[...new Set(passages.flatMap(p=>p.sources))];
@@ -42,6 +46,7 @@ export default async function Page(props:Props){
             <Link href={verseLink(story.verse)}>Quran {story.verse}</Link>
           </nav>
           <h1>{story.title} <span dir="rtl" lang="ar">{story.arabic}</span></h1>
+          {journey&&<p className="chronicle-kicker">The Illustrated Journey · {passages.length} episodes</p>}
           <p>{story.description}</p>
           <a className="chronicle-action" href={"#"+passages[0].id}>Read the story <span aria-hidden="true">→</span></a>
         </div>
@@ -64,6 +69,7 @@ export default async function Page(props:Props){
       <div className="chronicle-note">
         <span>Original AI analysis · Twelver Shia perspective · <a href="#edition">{citations.length} references</a></span>
         <p>{story.caution}</p>
+        {journey&&<p>Symbolic AI illustrations accompany the account. They do not establish the appearance of any person or place. <Link href="/book/">Explore the three collections →</Link></p>}
         <nav aria-label="People in this account">
           {story.people.map(id=><Link key={id} href={"/people/"+id+"/"}>{people.find(p=>p.id===id)?.short}</Link>)}
         </nav>
@@ -72,12 +78,15 @@ export default async function Page(props:Props){
         {story.chapters.map(({title,entries},chapter)=>
           <section key={title} aria-label={title}>
             {entries.map((passage,index)=>{
+              const art=journey?karbalaArt[passage.id]:undefined;
               const study=topics.find(t=>t.id===passage.study);
               return <section key={passage.id} id={passage.id} className="chronicle-passage" tabIndex={-1}>
                 <div className="chronicle-stage">
                   <div className="chronicle-kicker">{title} · {chapter+1} / {story.chapters.length}</div>
                   <a href="#contents">Contents ↑</a>
                 </div>
+                {art&&<figure className="chronicle-plate"><Image src={"/folio/"+art[0]+".webp"} width={756} height={329} alt={art[1]} unoptimized/>
+                 <figcaption>Artistic interpretation</figcaption></figure>}
                 {index===0?<h2>{passage.title}</h2>:<h3>{passage.title}</h3>}
                 <p>{passage.narrative}</p>
                 <aside><span className="chronicle-kicker">Reading the evidence</span><p>{passage.reading}</p></aside>
@@ -94,6 +103,7 @@ export default async function Page(props:Props){
                 </details>
                 <nav className="chronicle-related" aria-label={"Related reading for "+passage.title}>
                   <Link href={verseLink(passage.verse)}>Quran {passage.verse}</Link>
+                  {art&&book.filter(c=>art[2].includes(c.id)).map(c=><Link key={c.id} prefetch={false} href={chapterPath(c)}>Book · {c.title} →</Link>)}
                   {study&&<Link prefetch={false} href={"/mizan/"+study.id+"/"}>Mizan · {study.name}</Link>}
                 </nav>
               </section>;

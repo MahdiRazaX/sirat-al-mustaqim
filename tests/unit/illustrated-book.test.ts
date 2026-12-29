@@ -10,10 +10,10 @@ import {prophetRecords} from "../../apps/web/lib/prophet-records";
 import {validPlace} from "../../apps/web/lib/reading-trail";
 
 test("illustrated chapters have distinct plates, sources and an exact route back from each verse",()=>{
- assert.deepEqual(parts.map(p=>p.chapters.length),[13,6]);
- assert.equal(new Set(book.map(c=>c.id)).size,19);
+ assert.deepEqual(parts.map(p=>p.chapters.length),[13,6,12]);
+ assert.equal(new Set(book.map(c=>c.id)).size,31);
  assert.equal(new Set(book.map(c=>plate(c).url)).size,book.length);
- assert.equal(chaptersByVerse.size,144);
+ assert.equal(chaptersByVerse.size,247);
  assert.deepEqual(new Set(book.flatMap(c=>c.related??[])),new Set(evidenceItems.map(e=>e.id)));
  for(const c of book){
   assert.ok(validPlace(chapterPath(c)));
@@ -43,6 +43,38 @@ test("story survey and reading themes preserve open questions independently of c
   for(const id of r.lives)assert.ok(prophetRecords.some(p=>p.id===id));
  }
  assert.ok(narrativeSurvey.some(r=>!verseKeys(r.verses).some(ref=>chaptersByVerse.has(ref))));
- assert.equal(themes.length,12);
+ assert.equal(themes.length,13);
  for(const [,id] of themes)assert.ok(id.includes("#")?narrativeSurvey.some(r=>r.id===id.split("#")[1]):book.some(c=>c.id===id));
+});
+
+import {stories} from "../../apps/web/lib/stories";
+import {imams,verseLinks,citedBy,sourceLinks,karbalaArt,linkedChapters,wordLinks} from "../../apps/web/lib/collection-index";
+
+test("three collections link the 25 lives, 16 Karbala passages and 12 distinct Imam readings",()=>{
+ const known=new Set(book.map(c=>c.id));
+ assert.deepEqual(new Set(book.flatMap(c=>c.lives)),new Set(prophetRecords.map(p=>p.id)));
+ assert.equal(narrativeSurvey.filter(s=>verseKeys(s.verses).some(v=>chaptersByVerse.has(v))).length,30);
+ assert.deepEqual(imams.map(i=>i.id),household.slice(2).map(p=>p.id));
+ for(const r of imams){
+  assert.ok(r.limit&&r.reading&&r.title&&r.sources.length>=2);
+  for(const [label,url] of r.sources)assert.ok(label.trim()&&new URL(url).protocol==="https:");
+  for(const id of r.chapters)assert.ok(known.has(id),id);
+  for(const v of verseKeys(r.verses))assert.ok(verseLinks.get(v)?.some(l=>l.href===r.href));
+ }
+ const episodes=stories.find(s=>s.id==="karbala")!.chapters.flatMap(c=>c.entries);
+ assert.equal(episodes.length,16);
+ assert.deepEqual(new Set(Object.keys(karbalaArt)),new Set(episodes.map(e=>e.id)));
+ assert.equal(new Set(Object.values(karbalaArt).map(([art])=>art)).size,16);
+ for(const e of episodes){
+  const [art,caption,ids]=karbalaArt[e.id];
+  assert.ok(caption&&existsSync(new URL("../../apps/web/public/folio/"+art+".webp",import.meta.url)));
+  const href="/turath/stories/karbala/#"+e.id;
+  assert.ok(verseLinks.get(e.verse)?.some(l=>l.href===href));
+  for(const id of ids)assert.ok(known.has(id)&&linkedChapters.get(id)?.some(l=>l.href===href),id);
+ }
+ assert.equal(new Set([...verseLinks.keys(),...chaptersByVerse.keys()]).size,280);
+ assert.ok(citedBy.get("muslim-2404d")?.some(l=>l.href==="/book/imams/#rida"));
+ for(const [key,links] of citedBy)for(const l of links)assert.ok(sourceLinks.get(l.href)?.some(a=>a.href==="/turath/reports/"+key+"/"));
+ assert.ok(wordLinks(["3:59-61"]).some(l=>l.href==="/dalalah/mubahilah/"));
+ assert.equal(wordLinks(["12:93"]).length,0);
 });

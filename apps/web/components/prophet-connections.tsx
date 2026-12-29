@@ -1,3 +1,5 @@
+import {verseLinks} from "../lib/collection-index";
+import {ReadingLinks as RelatedReadings} from "./reading-links";
 import {BookLinks} from "./book-links";
 import {narrativeSurvey} from "../lib/book-survey";
 import {chaptersByVerse,verseKeys} from "../lib/book";
@@ -81,9 +83,10 @@ export function ProphetConnections({id}:{id:string}){
 export function VerseJourneys({verse}:{verse:string}){
  const links=prophetRecords.flatMap(p=>p.chapters.flatMap((c,i)=>
   c.passages.some(ref=>inPassage(verse,ref))?[{href:"/prophets/"+p.id+"/#chapter-"+(i+1),name:p.name+" · "+c.title}]:[]));
- if(!links.length&&!questions.has(verse)&&!chaptersByVerse.has(verse)&&!index.has(verse)&&!dates.some(d=>d.verses?.includes(verse)))return null;
+ if(!links.length&&!verseLinks.has(verse)&&!questions.has(verse)&&!chaptersByVerse.has(verse)&&!index.has(verse)&&!dates.some(d=>d.verses?.includes(verse)))return null;
  return <div className="cross-verse">
   <BookLinks verse={verse}/>
+  <RelatedReadings items={verseLinks.get(verse)} label="Karbala and the Imams · Related readings"/>
   {links.length>0&&<div className="cross-dates"><p>Lives of the Prophets</p>
    {links.map(l=><Link key={l.href} href={l.href} prefetch={false}>{l.name} →</Link>)}
   </div>}

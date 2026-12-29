@@ -31,9 +31,20 @@ export default function Book(){
     </div>
    </div>
   </header>
+  <section className="fb-volumes" aria-label="Three collections">
+   {[
+     ["/book/prophets/","camel","The Prophets and Imam Ḥusayn","25 lives · Additional figures"],
+     ["/turath/stories/karbala/","standard","Karbala — The Illustrated Journey","16 episodes · From Kufa’s letters to the survivors"],
+     ["/book/imams/","niche","The Quran and the Twelve Imams","12 readings · Reports and commentaries"]
+   ].map(([href,image,title,note])=><Link key={href} prefetch={false} href={href}>
+    <Image src={"/folio/"+image+".webp"} width={756} height={329} alt="" unoptimized/>
+    <span>{title} →</span><small>{note}</small>
+   </Link>)}
+  </section>
   <nav className="fb-shelf" aria-label="Study the book">
    <Link href="/book/stories/">Quran story index →</Link>
    <Link href="/prophets/husayn/">Evidence register →</Link>
+   <Link href="/book/salih-and-the-calf/">Ṣāliḥ and the calf →</Link>
    <Link href="/prophets/">Lives of the Prophets →</Link>
   </nav>
   <details className="fb-themes">
@@ -44,7 +55,7 @@ export default function Book(){
   <section id="contents" className="fb-toc">
    <header><h2>Contents</h2><span>{book.length} chapters</span></header>
    {parts.map((part,i)=><section key={part.title}>
-    <h3><small>Part {i===0?"I":"II"}</small>{part.title}</h3>
+    <h3><small>Part {["I","II","III"][i]}</small>{part.title}</h3>
     <ol>{part.chapters.map(c=><li key={c.id}>
      <Link href={chapterPath(c)} prefetch={false}>
       <span className="fb-num">{leaf(c)}</span>

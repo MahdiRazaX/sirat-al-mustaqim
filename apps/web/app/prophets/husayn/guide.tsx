@@ -55,12 +55,14 @@ export default function Guide({initial,names}:{initial:string;names:Record<strin
    <div className="hg-readings" key={path+kind}>
     {current&&<section className="hg-start">
      <p className="prophet-label">Reading path</p><h2>{current.title}</h2><p>{current.question}</p>
+     {current.id==="shith"&&<Link href="/book/prophets/#shith">Compare the accounts of Shīth →</Link>}
+     {current.id==="salih"&&<Link href="/book/salih-and-the-calf/">Compare the reports about the calf →</Link>}
      {current.lives.length>0&&<nav className="prophet-links" aria-label="Read the lives">{current.lives.map(id=><Link prefetch={false} key={id} href={"/prophets/"+id+"/"}>{names[id]} →</Link>)}</nav>}
      {furtherPassages[path].length>0&&<details className="hg-ranges">
       <summary>Quran passages · {furtherPassages[path].length}</summary>
       <ul className="prophet-sources">{furtherPassages[path].map(ref=><Passage key={ref} value={ref}/>)}</ul>
      </details>}
-     {!rows.length&&<p className="hg-pending">Open research question. No specific transmitted connection to al-Ḥusayn is established here.</p>}
+     {!rows.length&&<p className="hg-pending">{current.id==="salih"?"The account of a calf in a prayer attributed to al-Ḥusayn is examined in the illustrated book. Its precise wording and chain remain open.":"Open research question. No specific transmitted connection to al-Ḥusayn is established here."}</p>}
     </section>}
     {rows.map((e,i)=><details className="hg-item" key={e.id} open={i===0}>
      <summary><span className="prophet-label">{e.kind} · {e.verses[0]}</span><span>{e.title}</span></summary>

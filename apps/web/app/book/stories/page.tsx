@@ -18,6 +18,9 @@ export default function Stories(){
   <p className="fb-label">Research in progress</p>
   <h1>Quran story index</h1>
   <p>Explore {rows.length} selected accounts, from brief mentions to extended stories. Each question proposes a comparison with the Ahl al-Bayt. A chapter link means the readings share a verse. The question may still be open.</p>
+  <nav className="fb-shelf" aria-label="Connected collections">
+   <Link href="/book/prophets/">25 prophetic lives →</Link><Link href="/turath/stories/karbala/">Karbala · 16 episodes →</Link><Link href="/book/imams/">Twelve Imams →</Link>
+  </nav>
   <Survey rows={rows}/>
  </article>;
 }

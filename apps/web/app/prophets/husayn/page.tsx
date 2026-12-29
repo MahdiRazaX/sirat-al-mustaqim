@@ -23,7 +23,9 @@ export default async function Collection({searchParams}:{searchParams:Promise<Re
   </header>
   <nav className="prophet-links" aria-label="Around Karbala">
    <Link href="/book/">Read the illustrated book →</Link>
-   <Link href="/prophets/">All prophets</Link>
+   <Link href="/book/prophets/">Browse 25 lives and Shīth</Link>
+   <Link href="/book/salih-and-the-calf/">Ṣāliḥ and the calf</Link>
+   <Link href="/book/imams/">The Twelve Imams</Link>
    <Link href="/timeline/household/husayn/">Life of al-Ḥusayn</Link>
    <Link href="/turath/stories/karbala/">The Karbala narrative</Link>
    <Link href="/calendar/?event=ashura">ʿĀshūrāʾ</Link>

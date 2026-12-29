@@ -1,3 +1,4 @@
+import {encounters} from "./book-encounters";
 import {storyChapters} from "./book-stories";
 import {imamChapters} from "./book-imams";
 import {passageBounds} from "../app/prophets/references";
@@ -8,7 +9,8 @@ import type {BookChapter} from "./book-types";
 export const bookTitle="Imam Ḥusayn in the Quran";
 export const parts=[
  {title:"The prophets and Karbala",chapters:storyChapters},
- {title:"The Imams and the Quran",chapters:imamChapters}
+ {title:"The Imams and the Quran",chapters:imamChapters},
+ {title:"Water, justice and witness",chapters:encounters}
 ];
 export const book=parts.flatMap(part=>part.chapters);
 export const chapterPath=(chapter:BookChapter)=>"/book/"+chapter.id+"/";
@@ -38,6 +40,18 @@ export function evidenceFor(chapter:BookChapter){
 }
 
 const plates:Record<string,[string,string]>={
+ "salih-and-the-calf":["camel", "A she-camel and her calf beside a desert pool"],
+ "salih-and-ali":["niche", "Light falling on an empty prayer niche"],
+ "adam-arrow":["raven", "A raven beside freshly turned soil"],
+ "hud-trust":["bridle", "A bridle beside a straight road through the hills"],
+ "lut-refuge":["door", "An open doorway with a lamp in the courtyard"],
+ "three-patient":["cypress", "Three trees in a rainstorm above a valley"],
+ "ayyub-and-the-spring":["spring", "A clear spring emerging from rocks"],
+ "shuayb-in-the-market":["scales", "A balance and a basket of dates in the market"],
+ "dawud-and-the-dispute":["ewes", "A lone ewe and a flock beneath a walled sanctuary"],
+ "sulayman-and-the-letter":["hoopoe", "A hoopoe beside a rolled and tied letter"],
+ "ilyas-and-the-greeting":["temple", "Ancient columns on a hill beyond a cedar branch"],
+ "alyasa-and-the-sign":["olive", "A walking stick beside an arch overlooking an olive grove"],
  "yusuf-shirt":["shirt","A woven shirt beside a well"],
  "musa-road":["road","A winding road between two hills"],
  "water":["river","Palms growing along a river"],
@@ -65,10 +79,10 @@ export function plate(chapter:BookChapter){
 
 // A theme can point to a completed chapter or an open research question.
 export const themes=[
- ["Water and thirst","water"],["Migration and exile","musa-road"],["The night before","night"],
+ ["Ṣāliḥ and Thamūd","salih-and-ali"],["Water and thirst","water"],["Migration and exile","musa-road"],["The night before","night"],
  ["The bloodstained shirt","yusuf-shirt"],["The great sacrifice","sacrifice"],
  ["The faithful minority","companions"],["The heads of Yaḥyā and al-Ḥusayn","yahya"],
- ["Children at Karbala","stories/#pharaoh-wife"],["The courts of tyrants","stories/#pharaoh-believer"],
+ ["Children at Karbala","salih-and-the-calf"],["The courts of tyrants","stories/#pharaoh-believer"],
  ["Repentance and redemption","allegiance"],["The tears of the prophets","tears-of-yaqub"],
  ["Divine appointment and guidance","aaron-at-tabuk"]
 ] as const;

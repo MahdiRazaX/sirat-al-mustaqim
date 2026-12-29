@@ -42,7 +42,7 @@ export function locationFor(path:string,subjects:Subject[]){
   if(root)crumbs.push([root==="book"&&part?"Book":title(root),root==="people"?"/timeline/":"/"+root+"/"]);
   if(group&&root==="mizan")crumbs.push([group.area,"/mizan/?subject="+encodeURIComponent(group.area)]);
   if(root==="turath"&&part==="reading")crumbs.push(["Readings","/turath/readings/"]);
-  else if(root==="book"&&part)crumbs.push([part==="stories"?"Quran story index":"Chapter","/book/"+part+"/"]);
+  else if(root==="book"&&part)crumbs.push([part==="stories"?"Quran story index":part==="imams"?"The Twelve Imams":part==="prophets"?"The Prophets and Imam Ḥusayn":"Chapter","/book/"+part+"/"]);
   else if(part)crumbs.push([chapter?.name??(root==="mizan"&&study?study.name:title(part)),"/"+root+"/"+part+"/"]);
   if(detail)crumbs.push([chapter?part+":"+detail:study?.name??title(detail),path+"/"]);
   return {active,root,chapter,study,group,crumbs,path};

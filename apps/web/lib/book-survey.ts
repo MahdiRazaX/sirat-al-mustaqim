@@ -9,19 +9,19 @@ export const narrativeSurvey:{id:string;title:string;verses:string[];lives:strin
   },
   {
     id:"idris",title:"Idrīs and a high station",verses:["19:56-57","21:85-86"],lives:["idris"],
-    question:"Which description of Idrīs, truthfulness or patience, could we test against a specific encounter in the life of Imam al-Ṣādiq? What would the Imam’s title alone leave unanswered?"
+    question:"What was taken from the landowner in the account attributed to Imam al-Bāqir? What does the Quran itself tell us about the patience of Idrīs?"
   },
   {
     id:"nuh",title:"Nūḥ calls across the water",verses:["11:36-48"],lives:["nuh"],
     question:"How does the exchange between Nūḥ and his son complicate a reading of the ark as a symbol of the household of ʿAlī? Who exactly is included in the reported comparison?"
   },
   {
-    id:"hud",title:"Hūd questions the builders",verses:["26:123-135"],lives:["hud"],
-    question:"Hūd moves from buildings to abuses of power. Do any reliably attributed instructions from Imam ʿAlī to a governor make a comparable connection?"
+    id:"hud",title:"Hūd questions the builders",verses:["26:123-135","11:53-56"],lives:["hud"],
+    question:"How does the challenge of Hūd echo in accounts of the address at Karbala? Which words did an editor supply?"
   },
   {
-    id:"salih",title:"Ṣāliḥ and a share of the water",verses:["26:155-158","54:27-31"],lives:["salih"],
-    question:"Who controls the turns at the water in Thamūd? What would we need to know about the orders affecting al-Ḥusayn’s camp before comparing the two scenes?"
+    id:"salih",title:"Ṣāliḥ and a share of the water",verses:["26:155-158","54:27-31","91:11-15","7:73-79"],lives:["salih"],
+    question:"Which account mentions a calf? What words in the prayer attributed to Imam al-Ḥusayn appear in parentheses in a later work? Compare the separate report about ʿAlī."
   },
   {
     id:"ibrahim",title:"Ibrāhīm asks his son",verses:["37:99-107","37:112-113"],lives:["ibrahim"],
@@ -29,7 +29,7 @@ export const narrativeSurvey:{id:string;title:string;verses:string[];lives:strin
   },
   {
     id:"lut",title:"Lūṭ pleads for his guests",verses:["11:77-81"],lives:["lut"],
-    question:"What protection can Lūṭ offer his guests? How would a report of al-Ḥusayn’s treatment of a party blocking his way change the question of who owes care to whom?"
+    question:"Which refuge did Lūṭ already have? What does the report attributed to Imam al-Ṣādiq add about the companions of al-Qāʾim?"
   },
   {
     id:"ismail",title:"Ismāʿīl keeps his word",verses:["19:54-55"],lives:["ismail"],
@@ -65,7 +65,7 @@ export const narrativeSurvey:{id:string;title:string;verses:string[];lives:strin
   },
   {
     id:"dhul-kifl",title:"Dhū al-Kifl among the patient",verses:["21:85-86","38:48"],lives:["dhul-kifl"],
-    question:"These lists give a quality but no episode. Can an account of Imam al-Kāẓim’s response to hardship illustrate patience without filling in a story for Dhū al-Kifl?"
+    question:"A letter attributed to Imam al-Jawād calls Dhū al-Kifl a messenger and a judge. What do the two Quranic lists establish on their own?"
   },
   {
     id:"dawud",title:"Dāwūd hears a dispute",verses:["38:21-26"],lives:["dawud"],
@@ -77,11 +77,11 @@ export const narrativeSurvey:{id:string;title:string;verses:string[];lives:strin
   },
   {
     id:"ilyas",title:"Ilyās challenges inherited worship",verses:["37:123-132"],lives:["ilyas"],
-    question:"How does Ilyās appeal to the God of earlier generations? Can we trace a similar appeal in an argument about worship attributed to Imam al-Riḍā?"
+    question:"Does the greeting return to Ilyās, or does it honour the family of Yā Sīn? How do Imam al-Riḍā and al-Ṭabarī use the earlier greetings?"
   },
   {
     id:"alyasa",title:"Al-Yasaʿ in a list of the guided",verses:["6:85-90","38:48"],lives:["alyasa"],
-    question:"The passage asks its hearer to follow the guidance of those named. Does any report show Imam al-Hādī invoking al-Yasaʿ in explaining a particular choice?"
+    question:"Why does Imam al-Riḍā bring al-Yasaʿ into a discussion of ʿĪsā’s miracles? Which deeds are described in the report alone?"
   },
   {
     id:"yunus",title:"Yūnus calls out in darkness",verses:["21:87-88","37:139-148"],lives:["yunus"],
