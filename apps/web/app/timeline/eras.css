@@ -1,0 +1,26 @@
+.era{padding-block:clamp(14px,3vw,42px) 68px;container:era/inline-size;color:#183c2a}
+.eras{display:flex;flex-wrap:wrap;align-items:center;gap:0 clamp(14px,2.5vw,34px);border-block:1px solid var(--collection-line);margin-bottom:24px}
+.eras a,.era-lives nav a{display:inline-flex;align-items:center;min-height:44px;font-size:18px}
+.eras a{text-decoration:none}
+.eras a[aria-current]{box-shadow:inset 0 -3px var(--emerald);font-weight:bold}
+.eras a:hover,.era-lives h2 a:hover{text-decoration:underline}
+.era header{background:linear-gradient(117deg,#e2ebdf,#f1ecdd);padding:clamp(16px,4cqi,44px)}
+.era h1{font-size:clamp(36px,6cqi,60px);line-height:1.12;margin-block:7px 14px;color:var(--deep)}
+.era header p:first-child,.era-source{font-size:17px;color:#705126}
+.era header p:last-child,.era-source p{max-width:65ch;line-height:1.45}
+.era-source{margin-block:20px}
+.era-source p+p{margin-top:8px}
+.era-lives{list-style:none;padding:0 0 0 18px;margin:26px 0;border-left:1px solid #ac986f}
+.era-lives li{position:relative;display:grid;grid-template-columns:minmax(93px,19%) 1fr;gap:9px;align-items:start;border-top:1px solid var(--collection-line);padding-block:18px 12px;scroll-margin-top:0}
+.era-lives li:before{content:"";position:absolute;left:-23px;top:27px;width:9px;height:9px;border-radius:50%;background:var(--emerald)}
+.era-lives li>div:first-child{color:#7b5524;font-size:clamp(18px,2.7cqi,25px);line-height:1.3}
+.era-lives small{display:block;font-size:16px;margin-top:3px}
+.era-lives h2{font-weight:400;font-size:clamp(22px,3.4cqi,31px);line-height:1.2}
+.era-lives h2 a{text-decoration:none}
+.era-lives bdi[lang]{font:400 .87em/1.45 var(--ar-display);margin-inline:9px}
+.era-lives nav{display:flex;flex-wrap:wrap;gap:0 22px}
+.era-lives p{font-size:18px;margin-top:5px}
+@container era (max-width:510px){.era-lives li{grid-template-columns:1fr}.era-lives small{display:inline;margin-left:12px}.era-lives nav a,.eras a{font-size:16px}}
+.timeline .study-links a{display:inline-flex;align-items:center;min-height:44px;padding-inline:4px;line-height:1.3}
+.timeline .study-links{gap:3px 15px}
+.timeline article[id]{scroll-margin-top:0}

@@ -1,3 +1,6 @@
+import {searchQuranStories,storyPath} from "../../lib/quran-stories";
+import {observances} from "../../lib/observances";
+import {occasionMatches,occasionLink} from "../../lib/calendar";
 import {TimeSearch,VerseJourneys} from "../../components/prophet-connections";
 import {LinkedGuides} from "../../components/turath-matches";
 import Link from "next/link";
@@ -144,6 +147,9 @@ export default async function Index({searchParams}:Props){
  }
  const exact=input.from==="home"?verseReference(params.get("q")??""):null;
  if(exact&&exact.ayah<=chapters[exact.surah-1].ayahCount)redirect(versePath(exact.surah,exact.ayah));
+ const query=params.get("q")||"";
+ const guides=query?searchQuranStories(query):[];
+ const dates=query?observances.filter(e=>occasionMatches(e,query)):[];
  const data=getReadings(),active=["view","q","ref","word","pair"].some(k=>params.has(k));
  return <div className="fieldwork">
   <nav className="fw-back">{active?<Link href={route}>← Research index</Link>:<Link href="/quran/">← Quran</Link>}<Link href="/mizan/">Mizan</Link><Link href="/turath/library/">Report index</Link><Link href="/turath/stories/">Living history</Link></nav>
@@ -157,6 +163,12 @@ export default async function Index({searchParams}:Props){
    <input id="verse-query" type="search" required dir="auto" name="q" placeholder="24:35, نور, the unseen…" defaultValue={params.get("ref")||params.get("q")||params.get("word")||params.get("pair")||""} maxLength={120}/>
    <button>Explore</button>
   </form>
+  {!!(guides.length||dates.length)&&<nav className="fw-back" aria-label="Stories and dates">
+   {guides.slice(0,3).map(s=><Link key={s.id} prefetch={false} href={storyPath(s.id)}>Quran story · {s.title}</Link>)}
+   {guides.length>3&&<Link href={"/quran/stories/?q="+encodeURIComponent(query)}>All {guides.length} stories →</Link>}
+   {dates.slice(0,2).map(e=><Link key={e.id} prefetch={false} href={occasionLink(e.id)}>{e.title} · {e.rule}</Link>)}
+   {dates.length>2&&<Link href={"/calendar/?q="+encodeURIComponent(query)}>All {dates.length} occasions →</Link>}
+  </nav>}
   <TimeSearch query={params.get("q")||""}/>
   <WordHits query={params.get("word")||params.get("q")||params.get("pair")||""}/>
   <nav className="fw-back fw-quick"><Link href="/dalalah/">Dalālah · Word studies</Link><Link href={qlink("24:35")}>24:35</Link><Link href={route+"?q=نور"} lang="ar" dir="rtl">نور</Link><Link href={route+"?view=letters"}>Opening letters</Link><Link href={route+"?view=pairs"}>Shared phrases</Link><Link href={plink("على نور")}>Compare “upon light”</Link></nav>
@@ -176,3 +188,4 @@ export default async function Index({searchParams}:Props){
   <TextMethod/><SourceCredit/>
  </div>;
 }
+

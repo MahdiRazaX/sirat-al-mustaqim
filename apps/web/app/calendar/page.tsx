@@ -1,36 +1,35 @@
+import {Suspense} from "react";
 import Link from "next/link";
-import {dates,linkedDate} from "../../lib/calendar-index";
 import Calendar from "./reader";
+import {months,observances} from "../../lib/observances";
+import {occasionLink} from "../../lib/calendar";
 import "./calendar.css";
 
 export const metadata={
- title:"Islamic calendar · Dates and commemorations",
- description:"Browse Hijri months, examine alternative dates and follow commemorations into the Quran, biographies and historical evidence.",
+ title:"Shia calendar · Hijri observances and connected readings",
+ description:"Browse Twelver Shia anniversaries, nights of worship and ziyarat. Check calculated dates against the cited traditions and follow their stories.",
  alternates:{canonical:"/calendar/"}
 };
-const entries=dates.map(linkedDate);
-type Props={searchParams:Promise<Record<string,string|string[]|undefined>>};
-export default async function CalendarPage({searchParams}:Props){
- const input=await searchParams;
- const picked:Record<string,string>={};
- for(const key of ["event","year","month","day","zone","view"]){
-  const value=input[key];
-  if(typeof value==="string"&&value.length<90)picked[key]=value;
- }
- return <article className="hc-page">
-  <header className="hc-intro">
-   <div><p className="hc-kicker">Turath · Days of remembrance</p>
-   <h1>Islamic calendar</h1></div>
-   <nav aria-label="Read across time"><Link href="/prophets/">Lives of the Prophets →</Link>
-    <Link href="/timeline/">Early Islamic history →</Link></nav>
+export default function CalendarPage(){
+ return <div className="page-container cal">
+  <header className="cal-hero">
+   <div><p>Turath · Commemorations</p><h1>Shia calendar</h1></div>
+   <span lang="ar" dir="rtl">التقويم الهجري</span>
   </header>
-  <Calendar key={JSON.stringify(picked)} params={picked} records={entries} now={new Date().getTime()}/>
-  <details id="date-method" className="hc-method">
-   <summary>How dates and sources work</summary>
-   <p>The civil Hijri calculation uses a repeating 30-year cycle with 11 leap years. Gregorian dates identify the daytime part of each observance. A night begins at local sunset on the preceding civil day. The calendar clock changes at midnight in the selected time zone.</p>
-   <p>Local moon sightings can shift the dates. Consult your community for observance times. The original Hijri day and month remain attached to the source. A historical account may differ from the annual commemoration.</p>
-   <p>The dates are drawn from the sources named on each entry. Verses and studies offer context. They do not by themselves establish the date. Links to prayers and devotional texts identify readings, without prescribing a practice.</p>
-   <p>Original AI reading guide · 28 December 2026 · <Link href="/methodology/">Methodology</Link> · <Link href="/licenses/">Source rights</Link></p>
-  </details>
- </article>;
+  <nav className="cal-links" aria-label="Calendar collections"><Link href="/calendar/readings/">Explore connected calendar readings →</Link></nav>
+  <Suspense fallback={<p className="cal-intro">Calculated Hijri dates · Local sightings may differ.</p>}><Calendar/></Suspense>
+  <noscript><h2>All occasions by Hijri month</h2>
+   {months.map((month,i)=><section key={month}><h3>{month}</h3>
+    <ul>{observances.filter(e=>e.month===i+1).map(e=><li key={e.id}>
+     <a href={occasionLink(e.id)}>{e.rule} · {e.title}</a>
+    </li>)}</ul>
+   </section>)}
+  </noscript>
+  <footer className="cal-note">
+   <h2>About these dates</h2>
+   <p>We use the civil Hijri calculation for 2025–2032. Check local moon announcements before observing a date. A named night starts at local sunset on the Gregorian date shown. No sunset time is inferred.</p>
+   <p>Each entry links to a calendar or text that records its observance. Anniversaries can differ from historical accounts. Only entries with a supporting reference appear here.</p>
+   <nav><Link href="/calendar/readings/">Connected calendar readings</Link><Link href="/book/">Illustrated book</Link><Link href="/prophets/">Lives of the Prophets</Link><Link href="/timeline/">Historical timeline</Link><Link href="/quran/stories/">Quran story index</Link><Link href="/turath/duas/">Duas</Link><Link href="/turath/ziyarat/">Ziyarat</Link></nav>
+  </footer>
+ </div>;
 }

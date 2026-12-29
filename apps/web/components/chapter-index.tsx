@@ -22,6 +22,7 @@ export function ChapterIndex() {
     </header>
     <nav className="study-links" aria-label="Start reading">
       <Link className="start-link" href="/quran/1/">Start with Al-Fātiḥah →</Link>
+      <Link href="/quran/stories/">Quran story index</Link>
       <Link href="/quran/3/61/">Mubāhalah · 3:61</Link>
       <Link href="/quran/24/35/">Light · 24:35</Link>
       <Link href="/search/">Search the translation</Link>
@@ -51,3 +52,4 @@ export function ChapterIndex() {
     <p className="muted">Arabic text and chapter data from <a href="https://tanzil.net/docs/Quran_Metadata">Tanzil</a>. Human verification is pending. <Link href="/licenses/">Editions and credits</Link></p>
   </div>;
 }
+

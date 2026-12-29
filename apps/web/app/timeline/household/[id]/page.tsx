@@ -1,3 +1,4 @@
+import {forPerson} from "../../../../lib/calendar-context";
 import {imams} from "../../../../lib/collection-index";
 import {BookLinks} from "../../../../components/book-links";
 import {CalendarLinks} from "../../../../components/prophet-connections";
@@ -38,6 +39,7 @@ export default async function Life(props:Props){
  const next=person(biographies[count+1]?.id);
  const dates=[chronologyWitness(life),chronologyWitness(life,true)];
  const imam=household.indexOf(p)-1;
+ const anniversaries=forPerson(p.id);
  const role=p.id==="muhammad"?"The Prophet":p.id==="fatima"?"The Prophet’s daughter":"Imam "+imam+" of 12";
  const honor=p.id==="muhammad"?"peace and blessings be upon him and his family":p.id==="fatima"?"peace be upon her":"peace be upon him";
  return <article className="hh-page">
@@ -56,6 +58,9 @@ export default async function Life(props:Props){
     <p>{life.account}</p>
     <p>{life.reading}</p>
     <div className="hh-question"><h3>Weigh the evidence</h3><p>{life.challenge}</p></div>
+    {anniversaries.length>0&&<section><h2>Calendar</h2>
+     <nav className="hh-links" aria-label="Related observances">{anniversaries.map(e=><Link key={e.id} prefetch={false} href={"/calendar/"+e.id+"/"}>{e.title} · {e.rule}</Link>)}</nav>
+    </section>}
     <section id="hh-dates">
      <h2>Dates in the sources</h2><p>{life.dates}</p>
      <nav aria-label="Compare the chapter opening" className="hh-links">
@@ -106,3 +111,4 @@ export default async function Life(props:Props){
   </footer>
  </article>;
 }
+

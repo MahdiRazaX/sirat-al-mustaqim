@@ -2,7 +2,7 @@ import {test} from "node:test";
 import assert from "node:assert/strict";
 import {monthLength,localHijri,daylight} from "../../apps/web/lib/hijri";
 import {dates,linkedDate} from "../../apps/web/lib/calendar-index";
-import {calendarSources} from "../../apps/web/lib/observances";
+import {calendarSources} from "../../apps/web/lib/prophet-observances";
 import {guidePath,researchGuides} from "../../apps/web/lib/turath-paths";
 import {household} from "../../apps/web/lib/household";
 import {prophetRecords} from "../../apps/web/lib/prophet-records";

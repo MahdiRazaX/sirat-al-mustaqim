@@ -28,7 +28,7 @@ export default async function Collection({searchParams}:{searchParams:Promise<Re
    <Link href="/book/imams/">The Twelve Imams</Link>
    <Link href="/timeline/household/husayn/">Life of al-Ḥusayn</Link>
    <Link href="/turath/stories/karbala/">The Karbala narrative</Link>
-   <Link href="/calendar/?event=ashura">ʿĀshūrāʾ</Link>
+   <Link href="/calendar/readings/?event=ashura">ʿĀshūrāʾ</Link>
   </nav>
   <Guide key={path} initial={path} names={names}/>
   <footer className="prophet-note">

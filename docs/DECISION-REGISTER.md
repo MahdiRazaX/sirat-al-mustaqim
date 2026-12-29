@@ -108,3 +108,7 @@ The owner authorized a dedicated production database on the free plan and AI scr
 [Decision 0038](adr/0038-private-research-desk.md) adds private AI proposals to the existing owner review process. A scheduled task can produce one question and objection a day from documented public guide metadata, subject to the free allowance. Neither AI screening nor a completed question issues a new Mizan finding. Publication of proposals and contributions requires the owner's decision on the exact reviewed version.
 
 [Decision 0039](adr/0039-community-recovery.md) defines encrypted backups and isolated recovery for the community database. Recovery excludes old sessions and invitations. Automatic offsite retention remains unconfigured.
+
+## Quran stories and the Shia calendar · 29 December 2026
+
+[Decision 0041](adr/0041-stories-and-calendar.md) connects Quran passages, sourced annual commemorations and historical reading paths. It separates narrative order, historical chronology and calculated calendar dates. The release includes 89 documented observances and holds 25 for better date evidence.

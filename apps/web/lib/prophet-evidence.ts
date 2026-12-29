@@ -15,7 +15,7 @@ export const evidenceItems:EvidenceItem[]=[
    ["Ṣaḥīḥ Muslim · 2404d · third merit","https://sunnah.com/muslim:2404d"],
    ["Al-Tirmidhī · 2999 · commentary on Āl ʿImrān","https://sunnah.com/tirmidhi:2999"],
    ["Dalālah · Anfusanā","/dalalah/mubahilah/"],["Mizan · Mubāhalah","/mizan/mubahilah/"],
-   ["Calendar · 24 Dhū al-Ḥijjah","/calendar/?event=mubahalah"]
+   ["Calendar · 24 Dhū al-Ḥijjah","/calendar/readings/?event=mubahalah"]
   ]
  },
  {
@@ -58,7 +58,7 @@ export const evidenceItems:EvidenceItem[]=[
   id:"PH-TAL-01",kind:"Thematic comparison",title:"A river and a denied water supply",verses:["2:249","2:250","2:251"],
   reading:"Ṭālūt tests his army by limiting how much water they may take. At Karbala the question is who prevented access to water. Reading the accounts together draws attention to the difference between restraint and deprivation.",
   limit:"A link to al-ʿAbbās would require evidence about his actions and a source making the interpretive connection. The river episode alone supplies neither.",
-  sources:[["Mizan · The order concerning water","/mizan/water-order/"],["Calendar · Access to water","/calendar/?event=karbala-water"]]
+  sources:[["Mizan · The order concerning water","/mizan/water-order/"],["Calendar · Access to water","/calendar/readings/?event=karbala-water"]]
  },
  {
   id:"PH-HUR-01",kind:"Thematic comparison",title:"Changing allegiance under threat",verses:["7:124","7:125","7:126"],

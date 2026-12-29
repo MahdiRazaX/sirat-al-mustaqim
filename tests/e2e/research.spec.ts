@@ -75,8 +75,13 @@ test("browser-only history, bookmarks and notes",async({page})=>{
   await fits(page);
   await open(page,"/quran/2/#verse-2-255");
   await page.evaluate(()=>document.fonts.ready);
-  const position=()=>page.locator("#verse-2-255").evaluate(el=>Math.abs(el.getBoundingClientRect().top));
-  await expect.poll(position).toBeLessThan(100);
+  // The sticky collection bar and the reading controls both remain above the verse.
+  const gap=()=>page.locator("#verse-2-255").evaluate(el=>{
+    const controls=document.querySelector(".reader-settings")!;
+    return el.getBoundingClientRect().top-controls.getBoundingClientRect().bottom;
+  });
+  await expect.poll(gap).toBeGreaterThanOrEqual(0);
+  await expect.poll(gap).toBeLessThan(32);
   await expect.poll(()=>page.evaluate(()=>localStorage.getItem("sirat:recent:v1"))).toContain("surah=2&ayah=255");
   await page.keyboard.press("ArrowDown");
   await page.locator("#verse-2-256").evaluate(el=>el.scrollIntoView({block:"start",behavior:"instant"}));

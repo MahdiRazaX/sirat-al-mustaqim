@@ -111,6 +111,6 @@ export function TimeSearch({query}:{query:string}){
   {collection&&<Link href="/prophets/husayn/">The Prophets and Imam Ḥusayn →</Link>}
   {lives.map(p=><Link key={p.id} href={"/prophets/"+p.id+"/"}>Life of {p.name} →</Link>)}
   {days.slice(0,4).map(d=><Link key={d.id} href={calendarLink(d.id)} prefetch={false}>{hijriLabel(d)} · {d.title} →</Link>)}
-  {days.length>4&&<Link href="/calendar/?view=list">Browse all dates →</Link>}
+  {days.length>4&&<Link href="/calendar/readings/?view=list">Browse all dates →</Link>}
  </section>;
 }

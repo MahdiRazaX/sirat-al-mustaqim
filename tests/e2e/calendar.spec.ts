@@ -1,105 +1,71 @@
-import {test,expect} from "@playwright/test";
-import AxeBuilder from "@axe-core/playwright";
+import {expect,test} from "@playwright/test";
+import {AxeBuilder} from "@axe-core/playwright";
 
-for(const width of [390,1440])test("calendar connects the day to a verse, a prophetic life and a study at "+width,async({page})=>{
- test.setTimeout(95000);
- await page.setViewportSize({width,height:880});
- const problems:string[]=[];
- page.on("pageerror",err=>problems.push(err.message));
- const audit=async()=>{
-  const check=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa"]).analyze();
-  expect(check.violations.map(v=>[v.id,v.nodes[0].target,v.nodes[0].failureSummary])).toEqual([]);
- };
- const fit=async()=>expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- await page.goto("/");
- await page.locator(".encyclopedia-search a[href='/calendar/']").click();
- await expect(page.locator(".hc-day").first()).toBeVisible();
- await page.goto("/calendar/?year=1447&event=mubahalah");
- await expect(page.locator(".hc-panel")).toContainText("10 June 2026");
- await expect(page.locator(".hc-reading a[href='/quran/3/61/']")).toBeVisible();
- await expect(page.locator(".hc-reading a[href='/mizan/mubahilah/']")).toBeVisible();
- await fit();await audit();
- await page.locator(".hc-reading a[href='/prophets/muhammad/']").click();
- await expect(page.locator("#chapter-4")).toContainText("Mubāhalah");
- await page.locator("#chapter-4 .prophet-verses summary").first().click();
- await expect(page.locator("#chapter-4 a[href='/quran/3/61/']")).toBeVisible();
- await fit();await audit();
- await page.locator("header .collection-return").click();
- await expect(page.locator(".hc-panel")).toContainText("10 June 2026");
- await page.getByRole("button",{name:"All dates"}).click();
- await page.getByRole("searchbox").fill("Ashura");
- await page.locator(".hc-list .hc-entry").first().click();
- await expect(page.locator(".hc-panel")).toContainText("Karbala");
- await page.getByRole("button",{name:"Next month"}).click();
- await page.locator(".hc-day").nth(6).click();
- await expect(page.locator(".hc-reading")).toHaveCount(2);
- await page.locator(".hc-alternate button").first().click();
- await expect(page.locator(".hc-panel")).toContainText("28 Ṣafar");
- await page.reload();
- await expect(page.locator(".hc-panel")).toContainText("28 Ṣafar");
- await page.goto("/prophets/");
- await expect(page.locator(".prophet-row")).toHaveCount(25);
- await page.locator("#prophet-search").fill("٣:٦١");
- await expect(page.locator("#life-muhammad a")).toHaveAttribute("href","/prophets/muhammad/#chapter-4");
- await page.locator("#prophet-search").fill("Moses");
- await page.locator("#life-musa a").click();
- await expect(page.locator(".prophet-chapter")).toHaveCount(5);
- await fit();
- await page.goto("/explore/?q=Yusuf");
- await expect(page.locator("main .cross-dates a[href='/prophets/yusuf/']")).toBeVisible();
- expect(problems).toEqual([]);
+test.beforeEach(async({page})=>{
+ await page.clock.setFixedTime(new Date("2027-05-24T16:00:00Z"));
 });
 
-test("month grid, list, Arabic names and biography links fit small displays",async({page})=>{
- test.setTimeout(90000);
- for(const path of ["/calendar/?event=ashura","/calendar/?view=list","/prophets/","/prophets/ibrahim/","/timeline/household/ali/"]){
+test("go from upcoming dates to the shared day, readings and other reported dates",async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.goto("/");
+ const dates=page.locator(".upcoming nav a");
+ await expect(dates).toHaveCount(3);
+ await expect(dates.first()).toHaveAttribute("href","/calendar/ghadir/?date=2027-05-25");
+ await expect(dates.nth(1)).toHaveAttribute("href","/calendar/mubahilah/?date=2027-05-31");
+ await page.locator(".up-top a").click();
+ await page.locator(".cal-tabs").getByText("Month",{exact:true}).click();
+ const month=page.getByLabel("Hijri month");
+ await expect(month).toHaveValue("1448-12");
+ await page.getByLabel("Next month",{exact:true}).click();
+ await expect(month).toHaveValue("1449-01");
+ await page.getByLabel("Previous month",{exact:true}).click();
+ await page.locator('.cal-grid a[href="/calendar/?date=2027-05-31"]').click();
+ await expect(page.locator(".cal-selected .cal-row")).toHaveCount(1);
+ await page.locator(".cal-selected .cal-row").click();
+ await expect(page.getByLabel("Occurrence date")).toHaveValue("2027-05-31");
+ for(const dest of ["/quran/3/61/","/quran/stories/mubahilah/","/turath/reading/hayat-mubahilah-days/","/mizan/mubahilah/","/explore/cloak/"]){
+  await expect(page.locator('.cal-read a[href="'+dest+'"]')).toBeVisible();
+ }
+ await expect(page.locator(".cal-source a").first()).toHaveAttribute("href",/^https:\/\//);
+ await page.getByLabel("Occurrence date").selectOption({index:0});
+ await expect(page).toHaveURL(/mubahilah\/\?date=2025-/);
+ await page.locator(".cal-picked a").click();
+ await expect(page.locator(".cal-selected .cal-row")).toHaveCount(1);
+ await page.goto("/calendar/hadi-birth/");
+ await page.getByRole("navigation",{name:"Other dates"}).getByRole("link").first().click();
+ await expect(page).toHaveURL(/hadi-birth-dhul-hijjah\//);
+});
+
+test("calendar filters, named evenings and local time zones",async({page})=>{
+ await page.goto("/calendar/?view=all");
+ await page.locator(".cal-clock summary").click();
+ await page.getByRole("combobox",{name:"Time zone",exact:true}).selectOption("Asia/Tokyo");
+ await expect(page.locator(".cal-status")).toContainText("25 May 2027");
+ await page.getByLabel("Find an occasion").fill("٢٤ Dhu al-Hijjah");
+ await page.locator(".cal-form button").click();
+ await expect(page.locator(".cal-row")).toHaveCount(1);
+ await expect(page.locator(".cal-row")).toHaveAttribute("href","/calendar/mubahilah/");
+ await expect(page.locator(".cal-clock summary")).toContainText("Asia/Tokyo");
+ await page.goto("/calendar/?date=2027-02-25");
+ await expect(page.locator(".cal-selected")).toContainText("From local sunset");
+ await page.goto("/calendar/?date=2032-02-30");
+ await expect(page.locator(".cal [role=status]")).toContainText("outside the calendar");
+});
+
+test("date and historical views fit narrow screens with accessible controls",async({page})=>{
+ test.setTimeout(75000);
+ for(const [path,selector] of [["/",".upcoming"],["/calendar/?month=1448-12",".cal"],["/calendar/?view=all",".cal"],["/calendar/mubahilah/",".cal"],["/timeline/prophets/",".era"],["/timeline/imams/",".era"]]){
   await page.goto(path);
-  for(const width of [320,768,1024,1440]){
-   await page.setViewportSize({width,height:850});
-   expect(await page.evaluate(()=>document.documentElement.scrollWidth),path+" at "+width).toBeLessThanOrEqual(width);
+  await expect(page.locator(selector+" a").first()).toBeVisible();
+  if(path.startsWith("/timeline/"))await expect(page.locator(".era-lives > li")).toHaveCount(path.includes("imams")?12:25);
+  for(const width of [320,390,768,1024,1440]){
+   await page.setViewportSize({width,height:844});
+   await page.evaluate(()=>document.fonts.ready);
+   expect.soft(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth),path+" at "+width).toBeLessThanOrEqual(1);
+   if(width===390||width===1440){
+    const scan=await new AxeBuilder({page}).include(selector).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
+    expect.soft(scan.violations.map(v=>[v.id,v.nodes[0].target]),path+" at "+width).toEqual([]);
+   }
   }
  }
- await page.goto("/calendar/?year=1447&month=12");
- await page.getByRole("button",{name:"Next month"}).click();
- await expect(page.getByRole("combobox",{name:"Hijri year",exact:true})).toHaveValue("1448");
- await expect(page.getByRole("combobox",{name:"Hijri month",exact:true})).toHaveValue("1");
- await page.getByRole("combobox",{name:"Time zone"}).selectOption("America/Vancouver");
- await page.reload();
- await expect(page.getByRole("combobox",{name:"Time zone"})).toHaveValue("America/Vancouver");
-});
-
-for(const width of [320,1366])test("Karbala connections and Quran links at "+width,async({page})=>{
- test.setTimeout(90000);
- await page.setViewportSize({width,height:800});
- const failures:string[]=[];
- page.on("pageerror",error=>failures.push(error.message));
- await page.goto("/calendar/?event=ashura");
- await page.locator('.hc-reading a[href="/prophets/husayn/"]').click();
- await expect(page.locator(".hg-item")).toHaveCount(14);
- const fit=async()=>expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- await fit();
- const paths=page.getByRole("combobox",{name:"Reading path"});
- const kind=page.getByRole("combobox",{name:"Connection"});
- await kind.selectOption({label:"Identification"});
- await expect(page.locator(".hg-item")).toHaveCount(1);
- await expect(page.locator('.hg-item a[href="/quran/3/61/"]')).toBeVisible();
- await paths.selectOption("shith");
- await expect(page.locator(".hg-pending")).toBeVisible();
- await expect(page.locator(".hg-item")).toHaveCount(0);
- await fit();
- await paths.selectOption("pregnancy");
- await page.reload();
- await expect(page.locator(".hg-item")).toContainText("note 9");
- await expect(page.locator(".hg-item a[href*='page=505']")).toBeVisible();
- await paths.selectOption("yusuf");
- await page.locator(".hg-ranges > summary").click();
- await expect(page.locator(".hg-ranges .prophet-passage")).toHaveCount(5);
- await page.locator(".hg-ranges .prophet-verses").first().locator("summary").click();
- await expect(page.locator('.hg-ranges a[href="/quran/12/27/"]')).toBeVisible();
- await fit();
- const scan=await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21aa"]).analyze();
- expect(scan.violations.map(v=>[v.id,v.nodes[0].target,v.nodes[0].failureSummary])).toEqual([]);
- await page.locator(".hg-start a[href='/prophets/yusuf/']").click();
- await expect(page.locator('.cross-dates a[href="/prophets/husayn/?path=yusuf"]')).toBeVisible();
- expect(failures).toEqual([]);
 });

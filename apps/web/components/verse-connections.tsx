@@ -1,5 +1,6 @@
 "use client";
 
+import {storiesForVerse,storyPath} from "../lib/quran-stories";
 import Link from "next/link";
 import {useEffect,useState} from "react";
 import {type VerseStudy} from "../lib/verse-study";
@@ -70,6 +71,7 @@ function Studies({connections:c}:{connections:Connections}){
 export function VerseConnections({verse,studies,witnesses,contexts,journeys}:{journeys?:React.ReactNode;verse:Verse;studies:VerseStudy[];witnesses:unknown;contexts:unknown}){
  const ref=verse.surah+":"+verse.ayah;
  const c=connectedVerse(ref,studies);
+ const narratives=storiesForVerse(ref);
  const people=householdFor({verse:ref});
  const [active,setActive]=useState("study");
  const [selected,setSelected]=useState(-1);
@@ -130,6 +132,8 @@ export function VerseConnections({verse,studies,witnesses,contexts,journeys}:{jo
       {!count&&words}
      </section>
      <aside>
+      {!!narratives.length&&<><div className="vr-caption">Quran stories</div>
+       {narratives.map(s=><Link key={s.id} className="vr-row" prefetch={false} href={storyPath(s.id)}>{s.title} · {s.subtitle} →</Link>)}</>}
       <div className="vr-caption">Turath · Further reading</div>
       {first&&<><h3><a href={first.href}>{first.story} →</a></h3><p>{first.passage.title}</p></>}
       {people.length>0&&<nav className="vr-links" aria-label="People in related accounts">{people.map(p=><Link prefetch={false} href={p.href} key={p.id}>{p.name}</Link>)}</nav>}
@@ -164,3 +168,4 @@ export function VerseConnections({verse,studies,witnesses,contexts,journeys}:{jo
   </div>
  </div>;
 }
+

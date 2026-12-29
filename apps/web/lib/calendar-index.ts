@@ -1,4 +1,4 @@
-import {observances,type Observance} from "./observances";
+import {observances,type Observance} from "./prophet-observances";
 import {topics} from "./topics";
 import {household} from "./household";
 import {events} from "./history";
@@ -6,7 +6,7 @@ import {prophetRecords} from "./prophet-records";
 import {hijriMonths,normalizeReading} from "./hijri";
 
 export const dates=[...observances].sort((a,b)=>a.month-b.month||a.day-b.day);
-export const calendarLink=(id:string)=>"/calendar/?event="+encodeURIComponent(id);
+export const calendarLink=(id:string)=>"/calendar/readings/?event="+encodeURIComponent(id);
 export const hijriLabel=(item:Observance)=>item.day+" "+hijriMonths[item.month-1][0];
 export type DateEntry=Observance&{links:{text:string;href:string}[];terms:string};
 

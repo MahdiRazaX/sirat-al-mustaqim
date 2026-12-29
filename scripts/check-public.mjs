@@ -22,6 +22,16 @@ assert.equal(new Set(paths).size,paths.length);
 assert.equal(paths.filter(p=>/^\/quran\/\d+\/\d+\/$/.test(p)).length,6236);
 assert.ok(paths.filter(p=>p.startsWith("/turath/reading/")).length>=352);
 assert.equal(paths.filter(p=>/^\/timeline\/household\/[^/]+\/$/.test(p)).length,14);
+const calendar=JSON.parse(await readFile("apps/web/lib/observances-data.json","utf8"));
+assert.equal(paths.filter(p=>/^\/calendar\/[^/]+\/$/.test(p)&&p!=="/calendar/readings/").length,calendar.entries.length);
+for(const e of calendar.entries)assert.ok(paths.includes("/calendar/"+e.id+"/"),e.id);
+assert.equal(paths.filter(p=>/^\/quran\/stories\/[^/]+\/$/.test(p)).length,39);
+for(const [path,marker] of [["/","Upcoming dates"],["/calendar/","Shia calendar"],
+ ["/calendar/mubahilah/","/turath/reading/hayat-mubahilah-days/"],
+ ["/quran/stories/","Quran story index"],["/quran/stories/mubahilah/","/quran/3/61/"],
+ ["/timeline/imams/","Imamate"],["/timeline/prophets/","/quran/stories/"]]){
+ assert.ok((await get(path)).includes(marker),path);
+}
 assert.ok(!paths.some(p=>/^\/(api|review|contribute)\//.test(p)));
 for(const [path,phrase] of [["books","al-Riḍā"],["duas","Kumayl"],["ziyarat","ʿĀshūrāʾ"]]){
  const markup=await get("/turath/"+path+"/");
@@ -94,4 +104,4 @@ const cron=await fetch(origin+"/api/community/research-cron/",{redirect:"error",
 assert.equal(cron.status,401);
 console.log("Verified sitemap · "+paths.length+" distinct URLs · protected research scheduler");
 console.log("Community verification passed · access controls · public projection");
-console.log("Public site verified · 100 editions · 6,236 verses · English search · word index · reports · history · Mizan");
+console.log("Public site verified · 100 editions · 6,236 verses · English search · word index · reports · history · Mizan · Quran stories · calendar");

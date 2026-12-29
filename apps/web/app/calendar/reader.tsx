@@ -1,179 +1,143 @@
 "use client";
-
 import Link from "next/link";
+import {useSearchParams,useRouter} from "next/navigation";
 import {useEffect,useRef,useState} from "react";
-import {dateZones,daylight,dateLabel,hijriMonths,localHijri,minYear,maxYear,monthLength,normalizeReading,type HijriDate} from "../../lib/hijri";
-import {calendarSources} from "../../lib/observances";
-import type {DateEntry} from "../../lib/calendar-index";
-import {westernDigits} from "../../lib/quran-reference";
+import {categories,groupDates,hijriDate,hijriMonths,months,nextDates,observances,occurrences,type CalendarDay} from "../../lib/observances";
+import {civilLabel,matchDate,monthCells,monthKey,namedMonth,occasionLink,occasionMatches} from "../../lib/calendar";
+import {useCalendarClock,setCalendarZone} from "../../components/calendar-clock";
 
-type Settings=HijriDate&{zone:string;view:"month"|"list";event:string};
-type Props={records:DateEntry[];params:Record<string,string>;now:number};
-function initial({records,params,now}:Props):Settings{
- const zone=dateZones.find(([,z])=>z===params.zone)?.[1]??dateZones[0][1];
- const today=localHijri(new Date(now),zone);
- const item=records.find(r=>r.id===params.event);
- const valid=(key:string,min:number,max:number,fallback:number)=>{
-  const n=Number(params[key]);
-  return Number.isInteger(n)&&n>=min&&n<=max?n:fallback;
+type Period=typeof hijriMonths[number];
+const monthId=(m:Period)=>monthKey(m.month,m.year);
+const calendarURL=(params:Record<string,string>)=>{
+ const query=new URLSearchParams(Object.entries(params).filter(([,value])=>value)).toString();
+ return "/calendar/"+(query?"?"+query:"");
+};
+const byCivilDay=new Map(groupDates(occurrences).map(g=>[g.date,g]));
+function Dates({days}:{days:CalendarDay[]}){
+ return <div className="cal-days">{days.map(d=>
+  <section key={d.date} className="cal-day">
+   <h3><time dateTime={d.date}>{civilLabel(d.date)}</time></h3>
+   <div>{d.items.map(({event:e,hijri})=>
+    <Link href={occasionLink(e.id,d.date)} prefetch={false} className="cal-row" key={e.id}>
+     <span><small>{hijri} AH{e.evening?" · From local sunset":""}</small>
+      <strong>{e.title}</strong></span>
+     <span className="cal-type">{categories[e.category]}</span>
+     <span aria-hidden="true">→</span>
+    </Link>)}</div>
+  </section>)}</div>;
+}
+
+function CalendarGrid({period,today,selected,kind,q}:{period:Period;today:string;selected:string;kind:string;q:string}){
+ const cells=monthCells(period.start,period.end);
+ return <div className="cal-grid" role="group" aria-label="Choose a day">
+  {["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].map(w=><span key={w}>{w}</span>)}
+  {cells.map((date,i)=>{
+   if(!date)return <span className="cal-blank" key={i}/>;
+   const n=byCivilDay.get(date)?.items.filter(({event})=>(!kind||event.category===kind)&&occasionMatches(event,q)).length||0;
+   const number=hijriDate(date)!.day;
+   return <Link key={date} prefetch={false} href={calendarURL({date,kind,q})} scroll={false}
+     className={(n?"cal-mark ":"")+(today===date?"cal-now":"")} aria-current={selected===date?"date":undefined}
+     aria-label={number+" "+months[period.month-1]+", "+civilLabel(date)+", "+n+" observances"+(today===date?", today":"")}>
+     <span>{number}</span><small>{civilLabel(date,true)}</small>
+   </Link>;
+  })}
+ </div>;
+}
+function TimeZone({saved,zone,today}:{saved:string;zone:string;today:string}){
+ const [all,setAll]=useState<string[]>([]);
+ return <details className="cal-clock" onToggle={e=>{
+  if(e.currentTarget.open&&!all.length)setAll(["UTC",...(Intl.supportedValuesOf?.("timeZone")??[zone]).filter(v=>v!=="UTC"&&v)]);
+ }}>
+  <summary>Time zone · {zone?.replaceAll("_"," ")||"Device time"}</summary>
+  <p>Local moon sightings may differ. The time zone sets which day counts as today. Your choice stays on this device.</p>
+  <label>Time zone <select aria-label="Time zone" value={saved} onChange={e=>setCalendarZone(e.target.value)}>
+   <option value="">Use device time</option>
+   {all.map(v=><option key={v} value={v}>{v.replaceAll("_"," ")}</option>)}
+  </select></label>
+  {today&&<span>Local date · {civilLabel(today)}</span>}
+ </details>;
+}
+export default function Calendar(){
+ const clock=useCalendarClock(),{today}=clock;
+ const params=useSearchParams(),router=useRouter();
+ const date=matchDate(params.get("date")||"");
+ const q=(params.get("q")||"").trim().slice(0,80);
+ const k=params.get("kind")||"",kind=Object.hasOwn(categories,k)?k:"";
+ const active=hijriMonths.find(m=>date>=m.start&&date<=m.end)??hijriMonths.find(m=>monthId(m)===params.get("month"));
+ const view=active?"month":params.get("view")==="all"||q||kind?"all":"upcoming";
+ const current=hijriMonths.find(m=>today>=m.start&&today<=m.end);
+ const period=active??current??(today>hijriMonths.at(-1)!.end?hijriMonths.at(-1)!:hijriMonths[0]);
+ const index=hijriMonths.indexOf(period);
+ const matching=observances.filter(e=>(!kind||kind===e.category)&&occasionMatches(e,q));
+ const monthRows=occurrences.filter(o=>(date?o.date===date:o.date>=period.start&&o.date<=period.end)&&matching.includes(o.event));
+ const selected=groupDates(monthRows);
+ const upcoming=nextDates(today,8);
+ const next=(p:Period)=>calendarURL({month:monthId(p),q,kind});
+ const span=(delta:number)=>{
+  const m=hijriMonths[index+delta],label=delta>0?"Next month":"Previous month";
+  return m?<Link scroll={false} aria-label={label} href={next(m)} prefetch={false}>{delta>0?"→":"←"}</Link>:<span aria-hidden="true">·</span>;
  };
- const year=valid("year",minYear,maxYear,today.year);
- const month=item?.month??valid("month",1,12,today.month);
- const same=year===today.year&&month===today.month;
- const day=item?.day??valid("day",1,monthLength(year,month),same?today.day:1);
- return {year,month,day,zone,view:params.view==="list"?"list":"month",event:item?.id??""};
-}
-function shortDate(r:DateEntry){return r.day+" "+hijriMonths[r.month-1][0]}
-function hrefFor(s:Settings){
- const p=new URLSearchParams({year:String(s.year),month:String(s.month),day:String(s.day)});
- if(s.event)p.set("event",s.event);
- if(s.view==="list")p.set("view","list");
- if(s.zone!==dateZones[0][1])p.set("zone",s.zone);
- return "/calendar/?"+p.toString();
-}
-export default function Calendar(props:Props){
- const {records}=props;
- const [selected,set]=useState(()=>initial(props));
- const [clock,tick]=useState(props.now);
- const [query,find]=useState("");
- const [kind,filter]=useState("");
- const panel=useRef<HTMLElement>(null);
- const {year,month,day,zone,view}=selected;
- const today=localHijri(new Date(clock),zone);
- const current=month===today.month&&year===today.year;
- const length=monthLength(year,month);
- const first=daylight(year,month,1),last=daylight(year,month,length);
- const [name,arabic]=hijriMonths[month-1];
- const rows=records.filter(r=>r.month===month&&r.day<=length);
- const onDay=rows.filter(r=>r.day===day);
- const focus=onDay.find(r=>r.id===selected.event);
- const entries=focus?[focus,...onDay.filter(r=>r!==focus)]:onDay;
- const nextEntry=records.find(item=>item.month>month||(item.month===month&&item.day>day));
- const monthLabel=(d:Date)=>dateLabel(d,{month:"short",year:"numeric"});
- const words=normalizeReading(westernDigits(query)).split(" ").filter(Boolean);
- const matches=records.filter(r=>(!kind||r.kind===kind)&&words.every(word=>r.terms.includes(word)));
+ const now=hijriDate(today);
+ const selectedRef=useRef<HTMLElement>(null);
  useEffect(()=>{
-  const id=setInterval(()=>tick(Date.now()),60000);
-  return ()=>clearInterval(id);
- },[]);
- function change(state:Partial<Settings>,reveal=false){
-  const update={...selected,event:"",...state};
-  set(update);
-  window.history.replaceState(window.history.state,"",hrefFor(update));
-  if(reveal)requestAnimationFrame(()=>{
-   panel.current?.focus({preventScroll:true});
-   if(window.innerWidth<960||(panel.current?.getBoundingClientRect().top??0)<60||(panel.current?.getBoundingClientRect().top??0)>window.innerHeight-120)panel.current?.scrollIntoView({block:"start"});
-  });
- }
- function open(r:DateEntry){
-  change({day:r.day,month:r.month,event:r.id,view:"month"},true);
- }
- function move(newMonth:number,newYear=year){
-  const year=newYear+(newMonth<1?-1:newMonth>12?1:0);
-  const month=newMonth<1?12:newMonth>12?1:newMonth;
-  if(year<minYear||year>maxYear)return;
-  const nearest=records.find(r=>r.month===month&&r.day<=monthLength(year,month));
-  change({year,month,day:nearest?.day??1});
- }
- function showDate(d:number){
-  const time=daylight(year,month,d);
-  const items=rows.filter(r=>r.day===d);
-  const active=d===day;
-  const isToday=current&&today.day===d;
-  const label=d+" "+name+" · "+dateLabel(time)+(items.length?" · "+items.map(i=>i.title).join(", "):"");
-  return <button key={d} type="button" aria-pressed={active} aria-label={label}
-   className={"hc-day"+(items.length?" hc-marked":"")} aria-current={isToday?"date":undefined}
-   style={d===1?{gridColumnStart:first.getUTCDay()+1}:undefined}
-   onClick={()=>change({day:d},true)}>
-    <span>{d}</span>
-    <small>{dateLabel(time,time.getUTCDate()===1||d===1?{day:"numeric",month:"short"}:{day:"numeric"})}</small>
-    {items.length>0&&<i aria-hidden="true"/>}
-   </button>;
- }
- function eventLink(r:DateEntry){
-  const occurs=r.day<=monthLength(year,r.month);
-  return <li key={r.id}>
-   <button type="button" className="hc-entry" onClick={()=>open(r)} disabled={!occurs}>
-    <span>{shortDate(r)}<small>{occurs?dateLabel(daylight(year,r.month,r.day)):"No corresponding day"}</small></span>
-    <span>{r.title}<small>{r.kind}</small></span><span aria-hidden="true">→</span>
-   </button>
-  </li>;
- }
+  const panel=selectedRef.current;
+  if(date&&panel&&panel.getBoundingClientRect().top<60)panel.scrollIntoView({block:"start"});
+ },[date]);
+ const search=(
+  <form className="cal-form" method="get" action="/calendar/" role="search" aria-label="Calendar search" key={q+":"+kind}>
+   {active?<input type="hidden" name="month" value={monthId(active)}/>:<input type="hidden" name="view" value="all"/>}
+   <label>Find an occasion<input name="q" type="search" dir="auto" defaultValue={q} maxLength={80} placeholder="Ashura, رجب, 24 Dhu al-Hijjah…"/></label>
+   <label>Type<select name="kind" defaultValue={kind}><option value="">All types</option>
+    {Object.entries(categories).map(([key,name])=><option key={key} value={key}>{name}</option>)}
+   </select></label><button>Search</button>
+  </form>);
+ const invalid=(params.has("month")||params.has("date"))&&!active;
  return <>
-  <div className="hc-tools">
-   <div className="hc-switch" role="group" aria-label="Calendar view">
-    <button type="button" aria-pressed={view==="month"} onClick={()=>change({view:"month"})}>Month</button>
-    <button type="button" aria-pressed={view==="list"} onClick={()=>change({view:"list"})}>All dates</button>
-   </div>
-   <div className="hc-place">
-    <label><span className="sr-only">Time zone</span>
-     <select value={zone} onChange={e=>{
-      const zone=e.target.value;
-      const followToday=current&&day===today.day&&!selected.event;
-      change({zone,...(followToday?localHijri(new Date(clock),zone):{event:selected.event})});
-     }}>{dateZones.map(([label,z])=><option value={z} key={z}>{label}</option>)}</select>
-    </label>
-    <button type="button" onClick={()=>change({...localHijri(new Date(),zone),view:"month"})}>Today</button>
-   </div>
+  <div className="cal-status">
+   {now&&<p>{now.day} {namedMonth(now.month,now.year)} AH · {civilLabel(today)}</p>}
+   <TimeZone {...clock}/>
   </div>
-  <p className="hc-estimate">Calculated Hijri dates · Local sightings may differ. <a href="#date-method">Method</a></p>
-  <div className="hc-heading">
-   <button type="button" aria-label={view==="month"?"Previous month":"Previous year"} disabled={year===minYear&&(month===1||view==="list")} onClick={()=>view==="month"?move(month-1):change({year:year-1,day:1})}>←</button>
-   <div>
-    {view==="month"&&<label><span className="sr-only">Hijri month</span><select value={month} onChange={e=>move(Number(e.target.value))}>{hijriMonths.map(([n],i)=><option key={n} value={i+1}>{n}</option>)}</select></label>}
-    <label><span className="sr-only">Hijri year</span><select value={year} onChange={e=>move(month,Number(e.target.value))}>
-     {Array.from({length:maxYear-minYear+1},(_,i)=><option key={i} value={minYear+i}>{minYear+i} AH</option>)}
-    </select></label>
+  <nav className="cal-tabs" aria-label="Calendar views">
+   <Link scroll={false} aria-current={view==="upcoming"?"page":undefined} href="/calendar/">Upcoming</Link>
+   <Link scroll={false} aria-current={view==="month"?"page":undefined} href={calendarURL({month:monthId(period)})}>Month</Link>
+   <Link scroll={false} aria-current={view==="all"?"page":undefined} href="/calendar/?view=all">All occasions</Link>
+  </nav>
+  {invalid&&<p role="status">This date is outside the calendar. Choose a date between 2025 and 2032.</p>}
+  {active?<details className="cal-month-filter"><summary>Filter this month</summary>{search}</details>:search}
+  {(q||kind)&&<p className="cal-reset">Filtered by {[q,kind&&categories[kind]].filter(Boolean).join(" · ")} · <Link href={calendarURL(active?{month:monthId(active)}:{view:"all"})}>Clear filters</Link></p>}
+  {view==="upcoming"?<>
+   <h2>Next dates</h2>
+   {upcoming.length?<Dates days={upcoming}/>:<p>{today?"No later dates in this edition. Browse all occasions for 2025–2032.":"Checking your local date…"}</p>}
+  </>:view==="month"?<>
+   <div className="cal-month">
+    <section>
+     <div className="cal-steps">{span(-1)}
+      <select aria-label="Hijri month" value={monthId(period)} onChange={e=>router.push(calendarURL({month:e.target.value,kind,q}),{scroll:false})}>
+       {hijriMonths.map(m=><option value={monthId(m)} key={monthId(m)}>{namedMonth(m.month,m.year)}</option>)}
+      </select>{span(1)}
+     </div>
+     <p className="cal-range">{civilLabel(period.start)} – {civilLabel(period.end)}</p>
+     <CalendarGrid period={period} today={today} selected={date} kind={kind} q={q}/>
+     <p className="cal-key">A dot marks an observance. Night entries appear on the evening they begin.</p>
+     {current&&<Link prefetch={false} scroll={false} href={calendarURL({date:today})}>Go to today</Link>}
+    </section>
+    <section ref={selectedRef} aria-live="polite" className={date?"cal-selected cal-single":"cal-selected"}>
+     <div className="cal-caption"><h2>{date?"Selected date":"This month"}</h2>
+      {date&&<Link scroll={false} href={next(period)}>See whole month</Link>}</div>
+     {selected.length?<Dates days={selected}/>:<p>{date?civilLabel(date)+" · ":""}No matching observances in this edition.</p>}
+    </section>
    </div>
-   <button type="button" aria-label={view==="month"?"Next month":"Next year"} disabled={year===maxYear&&(month===12||view==="list")} onClick={()=>view==="month"?move(month+1):change({year:year+1,day:1})}>→</button>
-  </div>
-  {view==="list"?<section className="hc-list">
-   <h2>Dates across the year</h2>
-   <div className="hc-filters">
-    <label>Search events and people<input dir="auto" type="search" placeholder="Ghadir, Husayn, Ramadan…" value={query} onChange={e=>find(e.target.value)}/></label>
-    <label>Type<select value={kind} onChange={e=>filter(e.target.value)}>
-     <option value="">All types</option>{Array.from(new Set(records.map(r=>r.kind))).sort().map(type=><option key={type}>{type}</option>)}
-    </select></label>
-   </div>
-   <p role="status">{matches.length} {matches.length===1?"entry":"entries"}{!matches.length&&" · Try another name or month."}</p>
-   <ul>{matches.map(eventLink)}</ul>
-  </section>:<div className="hc-layout">
-   <section aria-label={name+" "+year+" AH"}>
-    <div className="hc-caption"><span lang="ar" dir="rtl">{arabic}</span><span>{monthLabel(first)}{monthLabel(first)!==monthLabel(last)&&" – "+monthLabel(last)}</span></div>
-    <div className="hc-week" aria-hidden="true">{["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].map(label=><span key={label}>{label}</span>)}</div>
-    <div className="hc-grid" role="group" aria-label="Choose a day">{Array.from({length},(_,i)=>showDate(i+1))}</div>
-    <div className="hc-key"><span><i/> Linked date</span><span>Large · Hijri</span><span>Small · Gregorian</span></div>
-   </section>
-   <section className="hc-panel" ref={panel} tabIndex={-1} aria-label="Selected day">
-    <p className="hc-kicker" aria-live="polite">{day} {name} {year} AH</p>
-    <p className="hc-selected">{dateLabel(daylight(year,month,day),{weekday:"long",day:"numeric",month:"long",year:"numeric"})}</p>
-    <p className="hc-eve">Begins at sunset on {dateLabel(new Date(daylight(year,month,day).valueOf()-86400000),{day:"numeric",month:"short"})}.</p>
-    {entries.map(r=>{
-     const source=calendarSources[r.source];
-     const other=r.related?records.filter(a=>a.related===r.related&&a.id!==r.id):[];
-     return <article key={r.id} className="hc-reading">
-      <p className="hc-kicker">{r.kind}</p><h2>{r.title}</h2><p>{r.note}</p>
-      {other.length>0&&<div className="hc-alternate">{r.related==="qadr"?"Other nights of Qadr":"Related dates in the sources"}
-       {other.map(alt=><button key={alt.id} type="button" onClick={()=>open(alt)}>{shortDate(alt)} →</button>)}</div>}
-      <p className="hc-source"><a href={source.url}>{source.title} ↗</a><br/>{r.locator}</p>
-      {r.additionalSource&&<p className="hc-source"><a href={calendarSources[r.additionalSource.source].url}>{calendarSources[r.additionalSource.source].title} ↗</a><br/>{r.additionalSource.locator}</p>}
-      {r.links.length>0&&<nav aria-label={r.title+" · linked reading"}>
-       {r.id==="ashura"&&<Link href="/book/night/">One more night · Illustrated chapter →</Link>}
-       {r.id==="karbala-water"&&<Link href="/book/water/">A handful of water · Illustrated chapter →</Link>}
-       {r.id==="mubahalah"&&<Link href="/book/mubahalah/">Whom he brought · Illustrated chapter →</Link>}
-       {r.id==="ashura"&&<Link href="/prophets/husayn/">The Prophets and Imam Ḥusayn →</Link>}
-       {r.id==="karbala-water"&&<Link href="/prophets/husayn/?path=water">Water, deliverance and thirst →</Link>}
-       {r.links.map(({href,text})=><Link key={href} prefetch={false} href={href}>{text} →</Link>)}
-      </nav>}
-     </article>;
-    })}
-    {!entries.length&&<div className="hc-none"><p>No entry is linked to this day.</p>
-     {nextEntry?<><p className="hc-kicker">Next in the calendar</p><ul>{eventLink(nextEntry)}</ul></>:<button type="button" onClick={()=>change({view:"list"})}>Browse the year</button>}
-    </div>}
-   </section>
-   <section className="hc-month-list"><h2>In {name}</h2>
-    {rows.length?<ul>{rows.map(eventLink)}</ul>:<p>No dated entries for this month in this edition.</p>}
-   </section>
-  </div>}
+  </>:<>
+    <h2>{matching.length} {matching.length===1?"occasion":"occasions"}</h2>
+    {matching.length?<><nav className="cal-jump" aria-label="Months with results">{months.map((name,i)=>matching.some(e=>e.month===i+1)?<a key={name} href={"#month-"+(i+1)}>{name}</a>:null)}</nav>
+     {months.map((name,i)=>{
+      const list=matching.filter(e=>e.month===i+1);
+      if(!list.length)return null;
+      return <section className="cal-day" key={name} id={"month-"+(i+1)}><h3>{name}</h3><div>
+       {list.map(e=><Link className="cal-row" href={occasionLink(e.id)} prefetch={false} key={e.id}>
+        <span><small>{e.rule}</small><strong>{e.title}</strong></span><span className="cal-type">{categories[e.category]}</span><span aria-hidden="true">→</span></Link>)}
+      </div></section>;
+     })}</>:<p>No matching dates. Try the name of a person or a Hijri month.</p>}
+  </>}
  </>;
 }

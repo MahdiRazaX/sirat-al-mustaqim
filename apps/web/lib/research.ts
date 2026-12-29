@@ -1,3 +1,6 @@
+import {searchQuranStories,storyPath} from "./quran-stories";
+import {observances} from "./observances";
+import {occasionLink,occasionMatches} from "./calendar";
 import {publishedStudies} from "./archive-records";
 import {collectionDossier,series,searchDossiers} from "./dossier-collection";
 import {cumulative} from "./cumulative";
@@ -195,6 +198,8 @@ export function discover(q:string,rows:Entry[],index:TextIndex|null):Section[]{
   })};
   return [
     ...((locator||numeric)?[book,scripture,studies]:exact?[scripture,studies,book]:[studies,scripture,book]),
+    {name:"Quran stories",hits:locator||numeric?[]:searchQuranStories(hit?.ref??input).map(s=>({href:storyPath(s.id),title:s.title,detail:s.subtitle+" · "+s.focus}))},
+    {name:"Calendar",hits:literal?[]:observances.filter(e=>occasionMatches(e,input)).map(e=>({href:occasionLink(e.id),title:e.title,detail:"Annual observance · "+e.rule}))},
     {name:"Reading guides",hits:guideHits},
     {name:"People",hits:personHits},
     {name:"Events",hits:events.filter(e=>!exact&&!locator&&match(e[0],e[1],e[2],...e[3].map(id=>id+" "+names(id)),e[5]==="event-9"?"كربلاء":""))

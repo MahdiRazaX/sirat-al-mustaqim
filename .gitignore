@@ -62,3 +62,6 @@ data/staging/
 *.sql.gz
 *.tar.gz
 *.tgz
+
+# Owner attachments are local inputs, never release assets
+/.codex-attachments/
