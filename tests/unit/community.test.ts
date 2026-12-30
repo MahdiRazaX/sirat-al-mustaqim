@@ -4,8 +4,11 @@ import {communityStudies,type Submission} from "../../apps/web/lib/community";
 import {evidenceFor,parseSubmission,revision} from "../../apps/web/lib/community-validation";
 
 const example:Submission={study:"reading-light",kind:"source",title:"Synthetic book",author:"Example",locator:"2.3",edition:"One",url:"https://example.org/source",objection:"Missing evidence",excerpt:"نُورٌ",claim:"An illustrative description.",consent:true,requestId:"00000000-0000-4000-8000-000000000000",attachment:null};
-test("all 116 study targets accept a cited note and a story",()=>{
- assert.equal(new Set(communityStudies.map(s=>s.id)).size,116);
+test("all 119 study targets accept a cited note and a story",()=>{
+ assert.equal(new Set(communityStudies.map(s=>s.id)).size,119);
+ for(const id of ["reading-awaited-sign","reading-receding-water","reading-promise-of-guidance"]){
+  assert.ok(communityStudies.some(t=>t.id===id),id);
+ }
  for(const t of communityStudies)for(const kind of ["source","story"]){
    assert.equal(parseSubmission({...example,study:t.id,kind}).kind,kind);
  }
