@@ -33,3 +33,6 @@
 .rr :focus-visible{outline:3px solid #a16b14;outline-offset:4px}
 .rr header :focus-visible{outline-color:#f9dc91}
 @media(max-width:760px){.rr form,.rr-list,.rr-pair{grid-template-columns:1fr}.rr-routes ol{display:block}.rr-routes li:not(:last-child)::after{display:block;content:"↓"}.rr-study{display:grid;gap:0}.rr form{gap:8px}}
+
+.report-method{margin:1rem 0;padding:1rem 1.15rem;border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);background:color-mix(in srgb,var(--paper) 84%,var(--accent) 16%);line-height:1.5}.report-method p{margin:.3rem 0 0}
+@media(max-width:640px){.report-method{font-size:.94rem;padding:.85rem 1rem}}
