@@ -3,10 +3,14 @@ import {verseIndex} from "../../../lib/verse-evidence";
 import {studies} from "../../../lib/theme-studies";
 import {evidenceKey} from "../../../lib/evidence-search";
 import {topics} from "../../../lib/topics";
+import supplemental from "../../../lib/supplemental-sources.json";
 
 export const metadata={title:"Tafsir by verse",alternates:{canonical:"/quran/tafsir/"}};
 const index=verseIndex();
 const close=index.filter(r=>r.note);
+const directComparisons=close.filter(r=>r.note?.sunni&&r.note?.shia).length;
+const supplementalTafsir=supplemental.filter(r=>r.kind==="Tafsir");
+const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.test(r.note||"")).length;
 const subjects=[
  ["Divine appointment",["2:30","2:124","38:26"]],
  ["The Prophet’s household",["3:61","5:55","33:33"]],
@@ -34,6 +38,7 @@ export default async function TafsirIndex({searchParams}:{searchParams:Promise<{
    <label htmlFor="taf-query">Verse, surah or topic</label>
    <div><input id="taf-query" name="q" dir="auto" defaultValue={q} placeholder="3:61, al-Qāʾim, authority…" maxLength={100}/><button>Search</button></div>
   </form>
+  <aside className="taf-coverage" aria-label="Tafsir coverage"><strong>{close.length} in-context close readings</strong><p>{directComparisons} include separate Sunni and Twelver Shia commentary fields. The library also records {supplementalTafsir.length} supplemental tafsir leads, including {locatorOnly} locator-only entries. A locator is a reading lead, not an in-context quotation or an independent witness.</p></aside>
   {!q&&<section>
    <h2>{close.length} close readings</h2>
    <p>Read Ibn Kathīr and Nūr al-Qurʾān side by side. Each page separates the surrounding verses, the two commentaries and the inference drawn from reports.</p>
