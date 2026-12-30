@@ -22,9 +22,9 @@ export const events=[
   ["644","The next caliphate","Abū Luʾluʾa attacks ʿUmar, who dies of his wounds. The caliph’s son later kills Hormozān after accusing him of involvement. The accusation does not establish complicity. ʿUthmān succeeds ʿUmar.",["umar","uthman"],"succession","event-4",null],
   ["656","ʿAlī becomes caliph","Following the killing of ʿUthmān, ʿAlī is chosen as caliph.",["uthman","ali"],"imamate","event-5",null],
   ["656","Jamal · The Battle of the Camel","ʿĀʾishah, Ṭalḥah and al-Zubayr go to Basra. ʿAlī seeks support in Kufa. His forces prevail near Basra.",["ali","aisha","hasan"],"context-33-6","event-jamal","jamal"],
-  ["657","Ṣiffīn","The armies of ʿAlī and Muʿāwiyah confront one another without a decisive military outcome.",["ali","muawiyah"],"imamate","event-6","siffin"],
+  ["657","Ṣiffīn","The armies of ʿAlī and Muʿāwiyah meet late in 36 AH. The main fighting follows in Ṣafar 37 AH. Both dates fall in 657 CE. The sources give different dates for these stages of the same confrontation.",["ali","muawiyah"],"imamate","event-6","siffin"],
   ["658","Nahrawān","ʿAlī confronts the Khārijites at Nahrawān.",["ali"],"imamate","event-7",null],
-  ["661","Kufa and the succession","ʿAlī is killed in Kufa. Al-Ḥasan relinquishes his claim and Muʿāwiyah takes office.",["ali","hasan","muawiyah"],"succession","event-8",null],
+  ["661","Kufa and the succession","Following ʿAlī’s death in Kufa, al-Ḥasan receives the pledge. Later in 661 he reaches an agreement with Muʿāwiyah. The agreement and its public confirmation are separate moments in the account.",["ali","hasan","muawiyah"],"succession","event-8",null],
   ["680","Karbala","Muʿāwiyah’s rule ends. Yazīd succeeds him. Al-Ḥusayn is killed at Karbala.",["muawiyah","husayn"],"purification","event-9","karbala"],
 ] as const;
 

@@ -23,6 +23,7 @@ export default function Timeline(){
   <Link className="history-entry" href="/turath/history/">Compare five events in Sunni and Twelver Shia sources →</Link>
   <Link className="history-entry" href="/timeline/household/">Follow the Prophet and his household · Fourteen lives →</Link>
   <h2>Biographies</h2>
+  <Link className="history-entry" href="/people/">Find a person by name in Arabic or English →</Link>
   <nav className="study-links" aria-label="Biographies">{people.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}</nav>
   <p className="credit">One correction concerns 644. The general Iranica chronology names Hormozān as ʿUmar’s attacker. The two specialist biographies linked at <a href="#event-4">the 644 entry</a> distinguish the attacker from the man accused afterwards.</p>
   {events.map(([year,title,text,ids,study,anchor,account])=><article key={anchor} className="library-report" id={anchor} tabIndex={-1}>

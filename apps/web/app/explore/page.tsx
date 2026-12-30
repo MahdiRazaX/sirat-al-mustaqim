@@ -171,7 +171,7 @@ export default async function Index({searchParams}:Props){
    {dates.slice(0,2).map(e=><Link key={e.id} prefetch={false} href={occasionLink(e.id)}>{e.title} · {e.rule}</Link>)}
    {dates.length>2&&<Link href={"/calendar/?q="+encodeURIComponent(query)}>All {dates.length} occasions →</Link>}
   </nav>}
-  <TimeSearch query={params.get("q")||""}/>
+  <TimeSearch peopleListed query={params.get("q")||""}/>
   <WordHits query={params.get("word")||params.get("q")||params.get("pair")||""}/>
   <nav className="fw-back fw-quick"><Link href="/dalalah/">Dalālah · Word studies</Link><Link href={qlink("24:35")}>24:35</Link><Link href={route+"?q=نور"} lang="ar" dir="rtl">نور</Link><Link href={route+"?view=letters"}>Opening letters</Link><Link href={route+"?view=pairs"}>Shared phrases</Link><Link href={plink("على نور")}>Compare “upon light”</Link></nav>
   <div id="results">{active?(data?<Results index={data.index} params={params}/>:<p role="status">The verified Quran snapshot is unavailable. <Link href={route}>Read the source studies</Link></p>):<>

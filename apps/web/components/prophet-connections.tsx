@@ -101,10 +101,10 @@ export function VerseJourneys({verse}:{verse:string}){
  </div>;
 }
 
-export function TimeSearch({query}:{query:string}){
+export function TimeSearch({query,peopleListed=false}:{query:string;peopleListed?:boolean}){
  const term=normalizeReading(westernDigits(query)).replace(/^prophet /,"");
  if(term.length<2||verseReference(query))return null;
- const lives=prophetRecords.filter(p=>[p.id,p.name,p.arabic,p.aliases].some(n=>normalizeReading(n).split(" ").includes(term)||normalizeReading(n)===term));
+ const lives=prophetRecords.filter(p=>(!peopleListed||p.id==="muhammad"||term.length<3)&&[p.id,p.name,p.arabic,p.aliases].some(n=>normalizeReading(n).split(" ").includes(term)||normalizeReading(n)===term));
  const days=dates.filter(d=>linkedDate(d).terms.includes(term));
  const collection=["hussain","husayn","husain","hussein","karbala","الحسين","كربلاء","the prophets and imam husayn","imam husayn","imam hussain"].includes(term);
  if(!lives.length&&!days.length&&!collection)return <BookLinks query={query}/>;
