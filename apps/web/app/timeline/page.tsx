@@ -26,18 +26,23 @@ export default function Timeline(){
   <Link className="history-entry" href="/people/">Find a person by name in Arabic or English →</Link>
   <nav className="study-links" aria-label="Biographies">{people.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}</nav>
   <p className="credit">One correction concerns 644. The general Iranica chronology names Hormozān as ʿUmar’s attacker. The two specialist biographies linked at <a href="#event-4">the 644 entry</a> distinguish the attacker from the man accused afterwards.</p>
-  {events.map(([year,title,text,ids,study,anchor,account])=><article key={anchor} className="library-report" id={anchor} tabIndex={-1}>
+  {events.map(([year,title,text,ids,study,anchor,account])=>{
+    const subjects=people.filter(p=>ids.includes(p.id));
+    return <article key={anchor} className="library-report" id={anchor} tabIndex={-1}>
     <p className="eyebrow">{year} CE</p>
     <h2>{title}</h2><p>{text}</p>
+    <p className="event-subjects"><strong>Named subjects:</strong>{" "}
+      {subjects.map((person,index)=><span key={person.id}>{index>0?", ":""}<Link href={"/people/"+person.id+"/"}>{person.short}</Link></span>)}
+    </p>
     {account && <Link className="history-entry" href={"/turath/history/#"+account}>Compare the accounts →</Link>}
     <HistoricalLinks items={eventCitations(anchor,year)}/>
     <CalendarLinks event={anchor}/>
     <nav className="study-links" aria-label={title+" · related pages"}>
-      {ids.map(id=><Link key={id} href={"/people/"+id+"/"}>{people.find(p=>p.id===id)?.short}</Link>)}
+      {subjects.map(person=><Link key={person.id} href={"/people/"+person.id+"/"}>{person.short}</Link>)}
       {forTimeline(anchor).map(e=><Link key={e.id} prefetch={false} href={"/calendar/"+e.id+"/"}>{e.rule} · {e.title}</Link>)}
       <Link href={"/mizan/"+study+"/"}>Debate · {topics.find(t=>t.id===study)?.name}</Link>
     </nav>
-  </article>)}
+  </article>})}
  </div>;
 }
 
