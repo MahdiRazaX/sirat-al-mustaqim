@@ -4,7 +4,7 @@ import Link from "next/link";
 import {normalizeReading} from "../../../lib/hijri";
 import {verseReference,westernDigits} from "../../../lib/quran-reference";
 import {passageBounds} from "../../prophets/references";
-type Row={id:string;title:string;verses:string[];aliases:string;keys:string[];question:string;matches:{title:string;href:string;shared:string}[]};
+type Row={id:string;title:string;verses:string[];aliases:string;keys:string[];question:string;matches:{title:string;href:string;shared:string}[];verseCount:number;chapterCount:number};
 export default function Survey({rows}:{rows:Row[]}){
  const [filter,select]=useState("all");
  const [q,query]=useState("");
@@ -25,8 +25,14 @@ export default function Survey({rows}:{rows:Row[]}){
    <button type="button" onClick={()=>{select("all");query("")}}>Reset</button>
   </div>
   <p role="status">{results.length} of {rows.length} readings</p>
+  <div className="fb-survey-summary" aria-label="Index coverage">
+   <p><strong>{rows.filter(r=>r.matches.length).length}</strong> proposals already share a Quran verse with a chapter</p>
+   <p><strong>{rows.filter(r=>!r.matches.length).length}</strong> remain open questions without a chapter</p>
+   <p><strong>{rows.reduce((n,r)=>n+r.verseCount,0)}</strong> verse references are listed across the proposals</p>
+  </div>
   <ol>{results.map(r=><li key={r.id} id={r.id}>
-   <div><p className="fb-label">{r.matches.length?"Shares a verse":"No chapter yet"}</p><h2>{r.title}</h2>
+   <div><p className="fb-label">{r.matches.length?"Shared verse · chapter available":"Open proposal · no chapter yet"}</p><h2>{r.title}</h2>
+    <small>{r.verseCount} Quran reference{r.verseCount===1?"":"s"} · {r.chapterCount} linked chapter{r.chapterCount===1?"":"s"}</small>
    <nav aria-label={"Quran passages for "+r.title}>{r.verses.map(v=>{
     const {surah,first,last,label}=passageBounds(v);
     return <Link prefetch={false} href={last===first?"/quran/"+surah+"/"+first+"/":"/quran/"+surah+"/#verse-"+surah+"-"+first} key={v}>Quran {label} →</Link>;

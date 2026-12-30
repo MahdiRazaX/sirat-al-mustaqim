@@ -110,3 +110,11 @@
  .cal-steps select{font-size:16px;padding-inline:3px}
  .cal-hero p{font-size:15px}
 }
+
+
+.cal-audit{margin:1.25rem 0;padding:1rem clamp(.9rem,3vw,1.5rem);background:var(--pale,#e8f1ec);border-inline-start:3px solid var(--emerald,#064d32);overflow-wrap:anywhere}
+.cal-audit h2{margin:.1rem 0 .45rem;font-size:clamp(1.2rem,2.8vw,1.7rem)}
+.cal-audit p{max-width:68ch}
+.cal-audit ul{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin:.8rem 0 0;padding-inline-start:1.2rem}
+.cal-audit li{min-width:min(100%,14rem)}
+.cal-audit strong{font-size:1.15em}
