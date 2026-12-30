@@ -27,7 +27,7 @@ export default function Timeline(){
   <nav className="study-links" aria-label="Biographies">{people.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.short}</Link>)}</nav>
   <p className="credit">One correction concerns 644. The general Iranica chronology names Hormozān as ʿUmar’s attacker. The two specialist biographies linked at <a href="#event-4">the 644 entry</a> distinguish the attacker from the man accused afterwards.</p>
   {events.map(([year,title,text,ids,study,anchor,account])=>{
-    const subjects=people.filter(p=>ids.includes(p.id));
+    const subjects=people.filter(p=>ids.some(id=>id===p.id));
     return <article key={anchor} className="library-report" id={anchor} tabIndex={-1}>
     <p className="eyebrow">{year} CE</p>
     <h2>{title}</h2><p>{text}</p>
