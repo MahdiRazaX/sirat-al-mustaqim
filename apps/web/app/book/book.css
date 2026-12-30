@@ -221,3 +221,7 @@
  .fb-volumes small {font-size:15px}
 }
 @container folio (max-width:450px){.fb-names{grid-template-columns:1fr}}
+
+/* Coverage summary */
+.fb-coverage{margin:1.25rem 0;padding:1rem 1.15rem;border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);background:color-mix(in srgb,var(--paper) 84%,var(--accent) 16%);line-height:1.5}.fb-coverage strong{font-family:var(--serif)}
+@media(max-width:640px){.fb-coverage{font-size:.94rem;padding:.85rem 1rem}}
