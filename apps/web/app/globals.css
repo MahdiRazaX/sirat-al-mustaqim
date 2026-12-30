@@ -1004,3 +1004,7 @@ button.text-link { background: transparent; border: 0; padding: 8px 0; min-heigh
 .early-life section{margin-top:2rem}
 .early-life h2{margin-block:.45rem .9rem;line-height:1.18}
 .early-life li{margin-block:.8rem}
+
+/* Tafsir coverage boundary */
+.taf-coverage{margin:1.25rem 0;padding:1rem 1.15rem;border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);background:color-mix(in srgb,var(--paper) 84%,var(--accent) 16%);line-height:1.5}.taf-coverage strong{font-family:var(--serif)}.taf-coverage p{max-width:72ch;margin:.35rem 0 0}
+@media(max-width:640px){.taf-coverage{font-size:.94rem;padding:.85rem 1rem}}
