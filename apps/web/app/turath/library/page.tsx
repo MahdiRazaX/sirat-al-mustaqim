@@ -1,3 +1,4 @@
+import {notesByVerse} from "../../../lib/verse-evidence";
 import {alternate,closeReadings,imprint} from "../../../lib/edition-matches";
 import {lives,periodId} from "../../../lib/life-stories";
 import {household} from "../../../lib/household";
@@ -22,6 +23,9 @@ const related=new Map<string,Map<string,string>>();
 function connect(source:string,href:string,title:string){
   if(!source.startsWith("https://thaqalayn.com/hadith/"))return;
   const links=related.get(source)??new Map<string,string>();links.set(href,title);related.set(source,links);
+}
+for(const [ref,note] of Object.entries(notesByVerse)){
+ for(const source of note.sources)connect(source.url,"/quran/"+ref.replace(":","/")+"/#tafsir",ref+" · "+note.title);
 }
 for(const p of household){
  const bio=lives[p.id];

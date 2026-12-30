@@ -43,3 +43,26 @@ for(const width of [320,390,768,1440]){
   await expect(page.locator('#life-period-7 a[href="https://thaqalayn.com/hadith/39/2/43/45"]')).toBeVisible();
  });
 }
+
+for(const width of [320,390,768,1440]){
+ test("Find a commentary by verse at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/quran/tafsir/");
+  await expect(page.locator(".ve-groups a")).toHaveCount(9);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  await page.locator("#taf-query").fill("٣:٦١");
+  await page.locator(".ve-index form button").click();
+  const item=page.locator(".ve-index ol li a");
+  await expect(item).toHaveCount(1);
+  await expect(item).toHaveAttribute("href","/quran/3/61/#tafsir");
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await item.click();
+   await expect(page.locator(".ve-note")).toBeVisible();
+   await expect(page.locator(".ve-note")).toContainText("Nūr al-Qurʾān");
+   await page.locator("button#hadith").click();
+   await page.locator(".ve-tab:visible .ve-review").first().locator("summary").first().click();
+   await expect(page.locator(".ve-tab:visible")).toContainText("Which witnesses overlap?");
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  }
+ });
+}

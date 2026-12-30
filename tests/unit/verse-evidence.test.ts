@@ -1,0 +1,65 @@
+import {createHash} from "node:crypto";
+import {validUpdates} from "../../apps/web/lib/research-updates";
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {publishedStudies} from "../../apps/web/lib/archive-records";
+import {studySources} from "../../apps/web/lib/reassessment";
+import {atVerse,notesByVerse,verseIndex} from "../../apps/web/lib/verse-evidence";
+import {chapters} from "../../apps/web/lib/chapters";
+import {studies} from "../../apps/web/lib/theme-studies";
+
+test("the tafsir index counts each focal verse once and distinguishes related passages",()=>{
+ const rows=verseIndex();
+ assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
+ assert.equal(rows.flatMap(r=>r.questions).length,100);
+ assert.equal(rows.filter(r=>r.questions.length).length,82);
+ assert.equal(rows.filter(r=>r.note).length,9);
+ assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
+ for(const r of rows){
+  assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
+  assert.equal(r.href,"/quran/"+r.s+"/"+r.a+"/#tafsir");
+ }
+ for(const item of Object.values(notesByVerse)){
+  assert.ok(item.sunni&&item.shia&&item.test&&item.context&&item.title);
+  assert.ok(item.sources.length>=3);
+  assert.equal(new URL(item.sources[0].url).hostname,"quran.com");
+  assert.equal(new URL(item.sources[1].url).hostname,"al-islam.org");
+  for(const link of item.sources)assert.ok(link.name&&link.locator&&new URL(link.url).protocol==="https:");
+ }
+});
+
+type Edition={id:string;verse:string;question:string;claim:string;method:string;digest:string;citations:{id:string;tradition:string;work:string;locator:string}[];analysis:{answer:string}};
+test("only matched study records reach a verse, and missing or stale evidence stays withheld",()=>{
+ const baseline:Edition[]=JSON.parse(readFileSync("research/editions/catalogue.json","utf8"));
+ const updates=validUpdates(JSON.parse(readFileSync("research/editions/updates.json","utf8")),baseline);
+ const editions=baseline.map(e=>{
+  const u=updates.find(entry=>entry.id===e.id);
+  return u?{...e,digest:createHash("sha256").update(JSON.stringify(u)).digest("hex"),issued:u.issued,analysis:{...e.analysis,...u.analysis}}:e;
+ });
+ const records=editions.map(e=>{
+  const [surah,ayah]=e.verse.split(":").map(Number);
+  const citations=e.citations.map(c=>({...c,question:c.work+" · "+c.locator}));
+  return {id:e.id,surah,ayah,title:e.question,scope:e.claim,comparison:e.analysis.answer,method:e.method,review:"pending",references:[...citations,...studySources(e.id,e.digest)]};
+ });
+ const all=publishedStudies({studies:records,editions});
+ assert.equal(all.length,100);
+ let contexts=0,paired=0;
+ for(const s of all){
+  const ref=s.surah+":"+s.ayah;
+  const row=atVerse(s,ref);
+  assert.ok(row,s.id);
+  assert.ok(row.context&&row.reading&&row.test&&row.challenge,s.id);
+  if(s.id.startsWith("context-")){
+   contexts++;
+   assert.deepEqual(row.direct.map(x=>x.id),["ibn-"+s.id,"nur-"+s.id]);
+   assert.ok(row.direct.every(x=>x.note),s.id);
+   assert.equal(atVerse({...s,references:s.references.filter(x=>x.id!=="nur-"+s.id)},ref),null);
+  }
+  paired+=row.pairs.length;
+  assert.equal(atVerse(s,"0:0"),null);
+  assert.equal(atVerse({...s,edition:{...s.edition!,digest:"0".repeat(64)}},ref),null);
+ }
+ assert.equal(contexts,34);
+ assert.equal(paired,19);
+});

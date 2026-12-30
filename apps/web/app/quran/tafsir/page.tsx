@@ -1,0 +1,60 @@
+import Link from "next/link";
+import {verseIndex} from "../../../lib/verse-evidence";
+import {studies} from "../../../lib/theme-studies";
+import {evidenceKey} from "../../../lib/evidence-search";
+import {topics} from "../../../lib/topics";
+
+export const metadata={title:"Tafsir by verse",alternates:{canonical:"/quran/tafsir/"}};
+const index=verseIndex();
+const close=index.filter(r=>r.note);
+const subjects=[
+ ["Divine appointment",["2:30","2:124","38:26"]],
+ ["The Prophet’s household",["3:61","5:55","33:33"]],
+ ["The promised inheritance",["24:55","28:5","21:105"]]
+] as const;
+export default async function TafsirIndex({searchParams}:{searchParams:Promise<{q?:string}>}){
+ const params=await searchParams;
+ const q=typeof params.q==="string"?params.q.trim().slice(0,100):"";
+ const ref=q.replace(/[٠-٩]/g,d=>String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).replace(/[۰-۹]/g,d=>String("۰۱۲۳۴۵۶۷۸۹".indexOf(d)));
+ const words=evidenceKey(q).split(" ").filter(Boolean);
+ const rows=index.filter(r=>{
+  if(/^\d+:\d+$/.test(ref))return ref===r.ref;
+  const content=evidenceKey([r.ref,r.surah,r.note?.title,r.note?.context,r.note?.test,
+   ...r.questions.flatMap(t=>[t.name,...t.aliases]),...r.readings.flatMap(t=>[t.title,t.search])].join(" "));
+  return words.every(w=>content.includes(w));
+ });
+ return <article className="ve-index">
+  <Link href="/quran/">← All surahs</Link>
+  <header>
+   <small>Quran · Comparative reading</small>
+   <h1>Tafsir by verse</h1>
+   <p>Begin with a passage. Compare the commentaries, trace the reports and see which questions remain open.</p>
+  </header>
+  <form action="/quran/tafsir/" role="search">
+   <label htmlFor="taf-query">Verse, surah or topic</label>
+   <div><input id="taf-query" name="q" dir="auto" defaultValue={q} placeholder="3:61, al-Qāʾim, authority…" maxLength={100}/><button>Search</button></div>
+  </form>
+  {!q&&<section>
+   <h2>{close.length} close readings</h2>
+   <p>Read Ibn Kathīr and Nūr al-Qurʾān side by side. Each page separates the surrounding verses, the two commentaries and the inference drawn from reports.</p>
+   <div className="ve-groups">{subjects.map(([label,refs])=><section key={label}>
+    <h3>{label}</h3>
+    {refs.map(ref=>{
+     const row=close.find(x=>x.ref===ref);
+     return row?<Link key={ref} prefetch={false} href={row.href}><small>{ref} · {row.surah}</small>{row.note.title} →</Link>:null;
+    })}
+   </section>)}</div>
+  </section>}
+  <section>
+   <h2>{q?rows.length+(rows.length===1?" match for “":" matches for “")+q+"”":"Passages in Quran order"}</h2>
+   {q?<Link href="/quran/tafsir/">Clear search</Link>:<p>{topics.length} Mizan questions and {studies.length} thematic readings share some verses. A related passage gives context. External lookup links alone are excluded from this index.</p>}
+   {rows.length===0&&<p>There is no matching entry here. <Link href={"/explore/?q="+encodeURIComponent(q)}>Search the full Quran →</Link></p>}
+   <ol>{rows.map(row=><li key={row.ref}>
+    <Link prefetch={false} href={row.href}><span>{row.ref} · {row.surah}</span>
+     <span>{[row.note?.title,...row.questions.map(t=>t.name),...row.readings.map(t=>(t.verses[0]===row.ref?"Reading · ":"Related passage · ")+t.title)].filter(Boolean).join(" / ")}</span>
+    </Link>
+   </li>)}</ol>
+  </section>
+  <small>Original AI analysis · Independent review pending</small>
+ </article>;
+}

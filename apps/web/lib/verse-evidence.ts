@@ -1,0 +1,53 @@
+import {publishedStudies,grade} from "./archive-records";
+import {authentication} from "./evidence-views";
+import {debateFor} from "./debates";
+import type {VerseStudy} from "./verse-study";
+import {reportPairs} from "./report-pairs";
+import {topics} from "./topics";
+import {studies as themes} from "./theme-studies";
+import {chapters} from "./chapters";
+import notes from "./tafsir-readings.json";
+
+export interface CloseReading {
+ editionNote?:string;title:string;context:string;sunni:string;shia:string;test:string;
+ sources:{name:string;url:string;locator:string}[];
+}
+export const notesByVerse:Record<string,CloseReading>=notes;
+const pairs=reportPairs();
+const approvedHost=(url:string)=>["thaqalayn.com","sunnah.com"].includes(new URL(url).hostname);
+
+export function atVerse(study:VerseStudy,ref:string){
+ if(ref!==study.surah+":"+study.ayah)return null;
+ const decision=debateFor(study);
+ if(!decision)return null;
+ const pair=["ibn-"+study.id,"nur-"+study.id].map(id=>decision.records.find(r=>r.id===id));
+ if(study.id.startsWith("context-")&&(!pair[0]||!pair[1]))return null;
+ const direct=pair[0]&&pair[1]?[pair[0],pair[1]]:[];
+ const extra=decision.further.filter(s=>s.kind==="Tafsir");
+ const notes=study.references.filter(s=>!direct.includes(s)&&!extra.some(x=>x.id===s.id)
+  &&/Ibn Kathīr|Nūr al-Qurʾān|Light of the Quran|An Enlightening Commentary/.test(s.work));
+ const reports=study.references.filter(r=>approvedHost(r.url)).map(r=>({...r,grade:grade(r.id)??authentication(r)}));
+ return {id:study.id,question:decision.question,context:decision.assessment.quran,
+  reading:decision.reassessment.reason,challenge:decision.objection,test:decision.test,
+  reportNote:decision.assessment.reports,overlap:decision.assessment.independence,
+  direct,extra,notes,reports,pairs:pairs.filter(p=>p.topic.id===study.id)};
+}
+export type StudyEvidence=NonNullable<ReturnType<typeof atVerse>>;
+
+export function verseEvidence(data:{studies:unknown;editions?:unknown},ref:string){
+ return publishedStudies(data).flatMap(s=>{
+  const row=atVerse(s,ref);
+  return row?[row]:[];
+ });
+}
+
+export function verseIndex(){
+ const keys=new Set([...Object.keys(notesByVerse),...topics.map(t=>t.verse),...themes.flatMap(s=>s.verses)]);
+ return [...keys].map(ref=>{
+  const [s,a]=ref.split(":").map(Number);
+  const questions=topics.filter(t=>t.verse===ref);
+  const readings=themes.filter(t=>t.verses.includes(ref));
+  const note=notesByVerse[ref];
+  return {ref,s,a,surah:chapters[s-1].name,questions,readings,note,href:"/quran/"+s+"/"+a+"/#tafsir"};
+ }).sort((a,b)=>a.s-b.s||a.a-b.a);
+}

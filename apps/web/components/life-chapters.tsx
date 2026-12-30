@@ -1,4 +1,5 @@
 import Link from "next/link";
+import {notesByVerse} from "../lib/verse-evidence";
 import {periodId,type LifeStory} from "../lib/life-stories";
 import {readingsByPerson,guidesByPerson} from "../lib/reading-people";
 import {studies} from "../lib/theme-studies";
@@ -47,7 +48,12 @@ export function LifeQuran({p,bio}:{p:HouseholdPerson;bio:LifeStory}){
  const r=imams.find(i=>i.id===p.id);
  const readings=(readingsByPerson[p.id]??[]).flatMap(id=>studies.filter(s=>s.id===id));
  const books=(guidesByPerson[p.id]??[]).flatMap(id=>researchGuides.filter(g=>g.id===id));
- const passages=[...new Set([...bio.periods.flatMap(period=>period.verses),...p.verses,...(r?verseKeys(r.verses):[]),...readings.map(s=>s.verses[0])])];
+ const focus:Record<string,string[]>={
+  muhammad:["3:61","33:33"],fatima:["3:61","33:33"],ali:["3:61","33:33","5:55","2:124"],hasan:["3:61","33:33"],husayn:["3:61","33:33"],
+  baqir:["5:55","21:105"],sadiq:["2:124","38:26","24:55"],rida:["3:61"],mahdi:["24:55","28:5","21:105","38:26"]
+ };
+ const selected=focus[p.id]??[];
+ const passages=[...new Set([...selected,...bio.periods.flatMap(period=>period.verses),...p.verses,...(r?verseKeys(r.verses):[]),...readings.map(s=>s.verses[0])])];
  return <section id="life-quran" className="life-quran">
   <div className="hh-eyebrow">Quran · {p.name}</div>
   <h2>{p.id==="mahdi"?"Al-Qāʾim in the Quran and the reports":"Read the verses in context"}</h2>
@@ -65,6 +71,10 @@ export function LifeQuran({p,bio}:{p:HouseholdPerson;bio:LifeStory}){
    <h3><Link prefetch={false} href={"/explore/"+s.id+"/"}>{s.title} →</Link></h3>
    <p>{s.argument}</p>
   </div>)}</div>}
+  {selected.length>0&&<><h3>Compare the commentaries</h3>
+   <nav className="life-books" aria-label="Commentaries discussed in relation to this life">{selected.map(ref=>
+    <Link key={ref} href={toVerse(ref)+"#tafsir"} prefetch={false}>{ref} · {notesByVerse[ref].title} →</Link>)}</nav>
+  </>}
   <h3>Open a verse</h3>
   <nav className="life-verses" aria-label="Verses across the biography">{passages.map(v=><Link key={v} prefetch={false} href={toVerse(v)}>{v}</Link>)}</nav>
   {books.length>0&&<><h3>Books and devotional readings</h3>
