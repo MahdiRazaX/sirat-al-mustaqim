@@ -26,6 +26,7 @@ export default function Imams(){
     <div><p className="fb-label">Imam {r.number} of 12</p>
      <h2>{r.person.name}</h2><p lang="ar" dir="rtl">{r.person.arabic}</p>
      <Link className="fb-study" href={r.person.href}>Biography and sources →</Link>
+     <Link className="fb-study" href={r.person.href+"#life-quran"}>{r.id==="mahdi"?"Al-Qāʾim and the verses":"More verses in this life"} →</Link>
      <a className="fb-back" href="#imams">All twelve ↑</a>
     </div>
     <div>

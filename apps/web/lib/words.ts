@@ -16,6 +16,7 @@ export const mainWords=[
   ["context-2-30","Khalīfah","Successor or deputy","Leadership"],
   ["jaail","Jāʿil","One who appoints","Divine choice"],
   ["imamate","Imām","Leader","Abraham"],
+  ["religion-promise","Li-yuẓhirahu","To make it prevail","The promised outcome"],
   ["saqifah","Shūrā","Consultation","Saqīfah"],
 ] as const;
 export const termPath=(id:string)=>"/dalalah/"+id+"/";

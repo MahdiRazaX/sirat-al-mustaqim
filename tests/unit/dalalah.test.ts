@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,10);
+  assert.equal(mainWords.length,11);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));

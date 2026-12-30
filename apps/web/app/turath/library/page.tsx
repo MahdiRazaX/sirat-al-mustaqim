@@ -1,3 +1,6 @@
+import {alternate,closeReadings,imprint} from "../../../lib/edition-matches";
+import {lives,periodId} from "../../../lib/life-stories";
+import {household} from "../../../lib/household";
 import {guidePath,researchGuides} from "../../../lib/turath-paths";
 import Link from "next/link";
 import {library,atVolume,parsePointer,listVolume,findWorks,sizeOf} from "../../../lib/library";
@@ -19,6 +22,19 @@ const related=new Map<string,Map<string,string>>();
 function connect(source:string,href:string,title:string){
   if(!source.startsWith("https://thaqalayn.com/hadith/"))return;
   const links=related.get(source)??new Map<string,string>();links.set(href,title);related.set(source,links);
+}
+for(const p of household){
+ const bio=lives[p.id];
+ bio.periods.forEach((part,i)=>{
+  for(const n of part.refs)connect(bio.sources[n-1].url,p.href+"#"+periodId(i),p.name+" · "+part.title);
+ });
+ for(const n of bio.legacyRefs)connect(bio.sources[n-1].url,p.href+"#life-legacy",p.name+" · Legacy");
+}
+for(const group of ["karbala","guides"] as const){
+ for(const [id,reading] of Object.entries(closeReadings[group])){
+  const target=group==="karbala"?"/turath/stories/karbala/#"+id:"/turath/reading/"+id+"/";
+  for(const item of reading.sources)connect(item.url,target,reading.title);
+ }
 }
 for(const e of researchGuides){
  const pointer=e.locator.match(/^\d+\/\d+\/\d+\/\d+(?= · |$)/)?.[0];
@@ -56,6 +72,7 @@ export default async function Library({searchParams}:Props){
    {selection&&result?<section>
       <p className="fw-label">Thaqalayn · Volume {selection.volume.number}</p>
       <h2><a href={selection.work.url}>{selection.work.title}</a> <bdi lang="ar">{selection.work.arabic}</bdi></h2>
+      {String(pointer[0])==="24"&&<p><a href={imprint}>Kāmil al-Ziyārāt · al-Qayyūmī edition, 1417 AH ↗</a> · Matched pages are linked first. Other entries retain their original digital references.</p>}
       <p>{selection.work.author}{selection.work.translator&&" · Translation credited to "+selection.work.translator}</p>
       <nav className="fw-back fw-quick">{selection.work.volumes.map(v=><Link prefetch={false} key={v.pointer} href={url(v.pointer)} aria-current={v.pointer===pointer[0]?"page":undefined}>Vol. {v.number}</Link>)}</nav>
       <p>Reference order follows the provider’s volume ID, book, chapter and report. A volume ID can differ from the printed volume number.</p>
@@ -64,8 +81,9 @@ export default async function Library({searchParams}:Props){
         <div className="fw-numbers">{(pointer.length===1?result.sections:result.chapters).map(n=><Link key={n} prefetch={false} href={url([...pointer,n].join("/"))}>{n}</Link>)}</div></details>}
       {result.ids.length?<><p className="fw-muted">{fmt(result.total)} report {result.total===1?"page":"pages"} · Page {page} of {result.pages}</p>
        <div className="fw-reports">{result.ids.map(id=>{
+         const original=alternate[id];
          const source="https://thaqalayn.com/hadith/"+id;
-         return <article key={id}><Link prefetch={false} href={url(id)}>{id}</Link><span><a href={source}>English ↗</a> <a href={"https://thaqalayn.com/ar/hadith/"+id} lang="ar" dir="rtl">العربية</a></span>
+         return <article key={id}><Link prefetch={false} href={url(id)}>{id}</Link>{original&&<details className="fw-fold"><summary>Arabic comparison · {original.locator}</summary><p><a href={original.url}>{original.edition} ↗</a></p><p>{original.note}</p></details>}<span><a href={source}>English ↗</a> <a href={"https://thaqalayn.com/ar/hadith/"+id} lang="ar" dir="rtl">العربية</a></span>
           {[...(related.get(source)??[])].map(([href,title])=><Link key={href} prefetch={false} href={href}>{title} →</Link>)}</article>;
        })}</div>
        <nav className="fw-back">{page>1&&<Link href={url(query,page-1)}>← Previous reports</Link>}{page<result.pages&&<Link href={url(query,page+1)}>More reports →</Link>}</nav></>:<p role="status">No report at this location. <Link href={url(pointer[0])}>Browse the volume</Link></p>}

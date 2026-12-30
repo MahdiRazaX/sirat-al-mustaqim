@@ -125,6 +125,7 @@ export function VerseConnections({verse,studies,witnesses,contexts,journeys}:{jo
       <div className="vr-caption">Quran · {ref}</div>
       <h2>{count?"Read alongside this verse":"Explore this verse"}</h2>
       <Studies connections={c}/>
+      {["9:33","48:28","61:9"].includes(ref)&&<div className="vr-links"><Link href="/dalalah/religion-promise/">Compare the purpose clause in three surahs →</Link></div>}
       {journeys}
       {!count&&<p>Start with the wording and its context. Follow a word through the Quran, then compare how different commentators read this passage.</p>}
       <ContextLinks contexts={contexts} surah={verse.surah} ayah={verse.ayah}/>
@@ -146,7 +147,11 @@ export function VerseConnections({verse,studies,witnesses,contexts,journeys}:{jo
     </div>
    </>}
    {shown==="words"&&<>{words}<div className="vr-links"><WordLinks verse={ref}/></div>{c.direct.map(d=><WordNotes key={d.id} study={d} verse={verse}/>)}</>}
-   {shown==="tafsir"&&<section><h2>Commentaries on {ref}</h2><Commentaries verse={ref}/>
+   {shown==="tafsir"&&<section><h2>Commentaries on {ref}</h2>
+    {c.readings.map(s=><Link key={s.id} href={"/explore/"+s.id+"/"} className="vr-row">Comparative reading · {s.title} →</Link>)}
+    {c.debates.map(d=><Link key={d.id} href={"/turath/dossiers/"+d.id+"/"} className="vr-row">Evidence dossier · {d.name} →</Link>)}
+    <p>These six links open external commentaries. A lookup alone does not mean the passage has been reviewed here.</p>
+    <Commentaries verse={ref}/>
     <Guides guides={c.books.filter(b=>b.category==="Tafsir")} verse={ref}/></section>}
    {shown==="hadith"&&<section><h2>Reports in the related studies</h2>
     <p>These citations come from connected readings and historical accounts. Some concern the same theme without mentioning this verse.</p>

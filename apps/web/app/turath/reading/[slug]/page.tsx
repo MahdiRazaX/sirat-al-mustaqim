@@ -1,7 +1,10 @@
+import {PassageComparison,EditionNote} from "../../../../components/passage-comparison";
+import {kamilEdition} from "../../../../lib/edition-matches";
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import {researchGuides,sections,sectionOf,cardURL,guidePath} from "../../../../lib/turath-paths";
-import {householdFor} from "../../../../lib/household";
+import {guidesByPerson,relatedPeople} from "../../../../lib/reading-people";
+import {household,householdFor} from "../../../../lib/household";
 import {communityStudies} from "../../../../lib/community";
 import {PrimaryVerse,SourceCredit} from "../../../../components/verse-lens";
 import "../../../fieldwork.css";
@@ -17,8 +20,11 @@ export async function generateMetadata(props:Props){
 }
 export default async function Reading(props:Props){
  const e=await getGuide(props);
+ const arabic=kamilEdition(e.locator);
+ const edition=arabic??e;
  const related=communityStudies.filter(s=>e.related.includes(s.id));
- const people=[...new Map(e.related.flatMap(study=>householdFor({study})).map(p=>[p.id,p])).values()];
+ const named=relatedPeople(guidesByPerson,e.id);
+ const people=household.filter(p=>named.includes(p.id)||e.related.some(study=>householdFor({study}).some(hit=>hit.id===p.id)));
  const more=researchGuides.filter(x=>x.id!==e.id&&x.verses.some(v=>e.verses.includes(v)))
   .sort((a,b)=>Number(b.category===e.category)-Number(a.category===e.category)).slice(0,4);
  return <div className="fieldwork">
@@ -28,8 +34,10 @@ export default async function Reading(props:Props){
    <div className="fw-label">{e.category} · Guided reading</div>
    <h1>{e.title}</h1><p>{e.author}</p><p>{e.description}</p>
   </header>
-  <p><a href={e.url}>Open the cited edition ↗</a> · {e.edition}</p>
-  <p className="fw-muted">{e.locator}</p>
+  <p><a href={edition.url}>{arabic?"Open the Arabic edition":"Open the cited edition"} ↗</a> · {edition.edition}</p>
+  <p className="fw-muted">{edition.locator}</p>
+  <EditionNote guide={e}/>
+  <PassageComparison collection="guides" id={e.id}/>
   <nav className="fw-back">
     {e.verses.map(v=><a href={"#v-"+v} key={v}>{v}</a>)}
     <a href="#links">Connected studies</a><Link href={"/contribute/?study="+e.related[0]+"&source="+e.id} prefetch={false}>Contribute evidence</Link>
@@ -39,7 +47,7 @@ export default async function Reading(props:Props){
   <section id="links"><h2>Connected studies</h2>
    {related.map(s=><div key={s.id} className="fw-back"><Link prefetch={false} href={s.href}>{s.name} · {s.verse} →</Link>
     <Link href={"/contribute/?study="+s.id+"&source="+e.id} prefetch={false}>Use this source</Link></div>)}
-   {!!people.length&&<><h3>People in these studies</h3><nav className="fw-back">{people.map(p=><Link prefetch={false} key={p.id} href={p.href}>{p.name}</Link>)}</nav></>}
+   {!!people.length&&<><h3>Related biographies</h3><nav className="fw-back">{people.map(p=><Link prefetch={false} key={p.id} href={p.href}>{p.name}</Link>)}</nav></>}
   </section>
   {!!more.length&&<section><h2>More on these verses</h2>{more.map(m=><div className="fw-back" key={m.id}><Link prefetch={false} href={guidePath(m)}>{m.title} →</Link></div>)}</section>}
   <SourceCredit/>
