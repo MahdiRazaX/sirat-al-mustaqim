@@ -2,7 +2,7 @@
 
 30 December 2026
 
-The Quran remains a separate source. On the Tafsir tab, place a close reading first when one exists. Name each commentator and link the precise passage. Give the editorial inference and the strongest objection separately. At 38:26 the last Arabic clause of al-Kāfī 1/4/99/1 and its linked English differ. Use only their shared comparison with David and Solomon when discussing the report. Check printed editions before making a claim about its textual history.
+The Quran remains a separate source. On the Tafsir tab, place a close reading first when one exists. Name each commentator and link the precise passage. Give the editorial inference and the strongest objection separately. At 38:26 the last Arabic clause of al-Kāfī 1/4/99/1 and its linked English differ. Use only their shared comparison with David and Solomon when discussing the report. WOFIS, Tehran 1994/1414, vol. 1, part 3, ch. 99, 1038/1, PDF pp. 36–37 preserves the same negation in its Arabic and English. Two matching Arabic pages and a differing English rendering do not resolve how the digital English arose.
 
 The nine original readings concern 2:30, 2:124, 38:26, 3:61, 5:55, 33:33, 24:55, 28:5 and 21:105. These are outside the Mizan total. Count 100 questions on 82 different focal verses. The additional thematic reading index also links context passages. Label these separately. External entry points alone never count as authored studies.
 

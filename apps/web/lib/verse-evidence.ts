@@ -9,7 +9,7 @@ import {chapters} from "./chapters";
 import notes from "./tafsir-readings.json";
 
 export interface CloseReading {
- title:string;context:string;sunni:string;shia:string;test:string;
+ editionNote?:string;title:string;context:string;sunni:string;shia:string;test:string;
  sources:{name:string;url:string;locator:string}[];
 }
 export const notesByVerse:Record<string,CloseReading>=notes;

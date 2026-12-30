@@ -1,3 +1,5 @@
+import {createHash} from "node:crypto";
+import {validUpdates} from "../../apps/web/lib/research-updates";
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
@@ -27,9 +29,14 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  }
 });
 
-type Edition={id:string;verse:string;question:string;claim:string;method:string;digest:string;citations:{work:string;locator:string}[];analysis:{answer:string}};
+type Edition={id:string;verse:string;question:string;claim:string;method:string;digest:string;citations:{id:string;tradition:string;work:string;locator:string}[];analysis:{answer:string}};
 test("only matched study records reach a verse, and missing or stale evidence stays withheld",()=>{
- const editions:Edition[]=JSON.parse(readFileSync("research/editions/catalogue.json","utf8"));
+ const baseline:Edition[]=JSON.parse(readFileSync("research/editions/catalogue.json","utf8"));
+ const updates=validUpdates(JSON.parse(readFileSync("research/editions/updates.json","utf8")),baseline);
+ const editions=baseline.map(e=>{
+  const u=updates.find(entry=>entry.id===e.id);
+  return u?{...e,digest:createHash("sha256").update(JSON.stringify(u)).digest("hex"),issued:u.issued,analysis:{...e.analysis,...u.analysis}}:e;
+ });
  const records=editions.map(e=>{
   const [surah,ayah]=e.verse.split(":").map(Number);
   const citations=e.citations.map(c=>({...c,question:c.work+" · "+c.locator}));

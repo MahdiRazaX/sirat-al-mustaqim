@@ -163,15 +163,21 @@
       },
       {
         "name": "Al-Kulaynī · al-Kāfī, Thaqalayn",
-        "locator": "1/4/99/1 · Abū ʿUbaydah’s question, succession and the comparison with David and Solomon. In the closing sentence the Arabic negates a request for evidence. The linked English says a witness will be called. This digital discrepancy leaves the procedure unresolved pending a print check.",
+        "locator": "1/4/99/1 · Abū ʿUbaydah’s question, succession and the comparison with David and Solomon",
         "url": "https://thaqalayn.com/hadith/1/4/99/1"
       },
       {
         "name": "Sunan Abī Dāwūd · Sunnah.com",
         "locator": "3582 · ʿAlī on judging in Yemen, graded ḥasan by al-Albānī",
         "url": "https://sunnah.com/abudawud:3582"
+      },
+      {
+        "name": "Al-Kāfī · WOFIS, Tehran, first edition 1994/1414",
+        "locator": "Vol. 1, al-Uṣūl part 3, The Book of Divine Proof 2 (II), ch. 99, report 1038/1, PDF pp. 36–37. Compare the final line of the Arabic and English on PDF p. 37.",
+        "url": "https://www.wofis.com/pdfs/books/18/AL-KAFI%20The%20Book%20of%20Divine%20Proof%202%28II%29.pdf#page=37"
       }
-    ]
+    ],
+    "editionNote": "Both the Arabic on Thaqalayn and the WOFIS printing end with lā yasʾalu bayyinatan. The negative lā matters. WOFIS renders the judge as proceeding without asking for evidence. Thaqalayn’s English has him call a witness. The difference lies in the English on these pages. The two Arabic readings agree here. The comparison gives no reason to infer how the English diverged."
   },
   "24:55": {
     "title": "When is the promise of security fulfilled?",

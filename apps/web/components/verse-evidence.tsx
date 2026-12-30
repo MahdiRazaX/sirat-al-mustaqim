@@ -14,6 +14,7 @@ export function ReadTogether({note}:{note:CloseReading}){
   </div>)}</div>
   <h4>What follows from the comparison?</h4>
   <p>{note.test}</p>
+  {note.editionNote&&<aside className="ve-related"><h4>Check the translation</h4><p>{note.editionNote}</p></aside>}
   {note.sources.length>2&&<ul>{note.sources.slice(2).map(s=>
    <li key={s.url+s.locator}><a href={s.url}>{s.name} · {s.locator} ↗</a></li>)}</ul>}
   <small>Editorial paraphrases · Independent review pending</small>
