@@ -33,7 +33,8 @@ export function Timeline({p,rows}:{p:Query;rows:Entry[]}){
           {account&&<Link href={"/turath/history/#"+account}>Compare accounts →</Link>}
           {account==="karbala"&&<Link href="/turath/stories/karbala/">Read the story →</Link>}
         </nav>
-        <h3>People in this entry</h3>
+        <h3>Named subjects in this event</h3>
+        <p className="rp-muted">These people are named by the event record. Their biographies and the timeline filter are separate links so a search result is not mistaken for a Quran occurrence.</p>
         {people.filter(t=>ids.some(k=>k===t.id)).map(t=><div className="rp-line" key={t.id}>
           <Link href={"/people/"+t.id+"/"}>{t.short} · Biography</Link>
           <Link href={link(anchor,t.id)} aria-label={"Follow "+t.short+" on the timeline"}>Follow on timeline →</Link>
