@@ -21,6 +21,9 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
   const total=Math.ceil(results.length/size);
   const number=/^[1-9]\d{0,4}$/.test(value("page"))?Math.min(Number(value("page")),total||1):1;
   const offset=(number-1)*size;
+  const routeCount=reports.filter(r=>r.routes.length>0).length;
+  const passageCount=reports.filter(r=>Boolean(r.passage)).length;
+  const gradeCount=reports.filter(r=>Boolean(r.reading?.grade||r.assessment||r.passage?.grade)).length;
   function address(n:number){
     const q=new URLSearchParams();
     if(query)q.set("q",query);
@@ -43,6 +46,16 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
         reports.length+" source locations from Sunni and Twelver works. Start with the "+readings.size+" close readings or find a report by narrator, study or reference."}</p>
       {study&&<Link href={"/mizan/"+study.id+"/"}>Return to the study →</Link>}
     </header>
+    <section className="rr-audit" aria-label="Evidence coverage">
+      <h2>How the index is weighted</h2>
+      <p>These counts describe documentation in this index. A route, passage check or named grade is evidence about the record’s documentation, not a conclusion about authenticity.</p>
+      <ul>
+       <li><strong>{readings.size}</strong> close readings with a finding and limitation</li>
+       <li><strong>{routeCount}</strong> of {reports.length} records show at least one selected transmission route</li>
+       <li><strong>{passageCount}</strong> records include an Arabic passage check</li>
+       <li><strong>{gradeCount}</strong> records carry a named grade in the linked edition</li>
+      </ul>
+    </section>
     <form action={path} role="search" key={JSON.stringify([query,tradition,level,study?.id])}>
       {study&&<input type="hidden" name="study" value={study.id}/>}
       <label>Search reports<input type="search" name="q" dir="auto" maxLength={100} placeholder="3:61, Saʿd, الكساء, Muslim 1823" defaultValue={query}/></label>

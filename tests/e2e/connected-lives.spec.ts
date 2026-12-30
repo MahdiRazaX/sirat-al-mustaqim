@@ -83,3 +83,21 @@ for(const width of [320,390,768,1440]){
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
  });
 }
+
+
+for(const width of [320,390,768,1440]){
+ test("Coverage panels stay readable on mobile and desktop at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  for(const [path,selector,terms] of [
+   ["/book/stories/"," .fb-survey-summary",["share a Quran verse","remain open questions"]],
+   ["/turath/reports/"," .rr-audit",["close readings","selected transmission route"]],
+   ["/calendar/"," .cal-audit",["linked citation","reported date variants"]]
+  ] as const){
+   await page.goto(path);
+   const panel=page.locator(selector.trim());
+   await expect(panel).toBeVisible();
+   for(const term of terms)await expect(panel).toContainText(term);
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  }
+ });
+}

@@ -10,7 +10,8 @@ const rows=narrativeSurvey.map(s=>{
  const matches=Array.from(new Set(keys.flatMap(key=>chaptersByVerse.get(key)??[])));
  const lives=prophetRecords.filter(p=>s.lives.includes(p.id));
  return {...s,aliases:lives.map(p=>p.aliases+" "+p.arabic).join(" "),keys,
-  matches:matches.map(c=>({title:c.title,href:chapterPath(c),shared:keys.find(k=>chaptersByVerse.get(k)?.includes(c))!}))};
+  matches:matches.map(c=>({title:c.title,href:chapterPath(c),shared:keys.find(k=>chaptersByVerse.get(k)?.includes(c))!})),
+  verseCount:keys.length,chapterCount:matches.length};
 });
 export default function Stories(){
  return <article className="fb-survey">
