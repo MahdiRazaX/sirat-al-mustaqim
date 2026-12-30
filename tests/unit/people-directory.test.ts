@@ -19,7 +19,7 @@ test("the people directory counts each person once and includes five early histo
   for(const [i,part] of bio.episodes.entries()){
    assert.ok(part.when&&part.text&&part.sources.length);
    for(const s of part.sources)assert.ok(s.name&&s.locator&&new URL(s.url).protocol==="https:");
-   if("verses" in part)for(const ref of part.verses){
+   if("verses" in part&&Array.isArray(part.verses))for(const ref of part.verses){
     assert.ok(momentsByVerse.get(ref)?.some(m=>m.href==="/people/"+id+"/#period-"+(i+1)),id);
    }
   }

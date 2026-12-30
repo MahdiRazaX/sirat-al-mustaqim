@@ -26,7 +26,7 @@ for(const [id,bio] of Object.entries(early)){
  const person=people.find(p=>p.id===id);
  if(!person)continue;
  bio.episodes.forEach((e,i)=>{
-  if(!("verses" in e))return;
+  if(!("verses" in e)||!Array.isArray(e.verses))return;
   for(const ref of e.verses){
    const moments=momentsByVerse.get(ref)??[];
    moments.push({label:person.short+" · "+e.title,href:"/people/"+id+"/#period-"+(i+1)});
