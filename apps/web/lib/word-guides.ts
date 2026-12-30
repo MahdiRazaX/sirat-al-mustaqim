@@ -122,6 +122,17 @@ export const guides:Record<string,Guide>={
     challenge:"A moral charge and a guarantee of protection have different consequences. The range of the noun elsewhere cannot decide which applies.",
     test:"An explanation addressing duration and whether error as well as sin falls within this removal would directly affect the argument."
   },
+  "religion-promise":{
+    heading:"Does the verb identify who brings the promise about?",
+    count:"In 9:33, 48:28 and 61:9 the eighth word has the same structure. The opening lām expresses purpose. Yuẓhira is a form IV verb in the subjunctive. The final -hu is its masculine singular object, read here as the religion of truth.",
+    context:[["9:33","Read the purpose clause after the attempt to extinguish God’s light.",8],["48:28","The same expression follows a promised entry into the Sacred Mosque and ends with God as witness.",8],["61:9","The form recurs after the image of light. Compare the end of the verse with 9:33.",8]],
+    sunni:{text:"Ibn Kathīr at 9:33 illustrates the reach of the mission through reports of its spread. At 61:9 he refers back to that treatment.",sources:[["Ibn Kathīr · English abridgement · 9:33","https://quran.com/9:33/tafsirs/en-tafisr-ibn-kathir"],["Ibn Kathīr · English abridgement · 61:9","https://quran.com/61:9/tafsirs/en-tafisr-ibn-kathir"]]},
+    shia:{text:"Nūr al-Qurʾān distinguishes the spread of the message from its eventual completion. A report through Abū Baṣīr attributes the final realization to the rising of al-Qāʾim.",sources:[nur("9:33"),nur("61:9"),["Al-Ṣadūq · Kamāl al-Dīn · 39/2/55/16","https://thaqalayn.com/hadith/39/2/55/16"]]},
+    inference:"A statement of purpose can accommodate several stages. The object pronoun refers to what is made to prevail. Identifying the agent of a later stage requires evidence beyond the pronoun.",
+    challenge:"An authoritative interpretation can identify a particular fulfilment even when the grammatical form is general. Repetition of the form does not establish the authority of the reported interpretation.",
+    test:"Check for an independent route giving the same identification and for an early explanation of whether the fulfilment is partial or final.",
+    further:[["Quranic Arabic Corpus · 9:33:8","https://corpus.quran.com/wordbyword.jsp?chapter=9&verse=33"],["Quranic Arabic Corpus · 48:28:8","https://corpus.quran.com/wordbyword.jsp?chapter=48&verse=28"],["Quranic Arabic Corpus · 61:9:8","https://corpus.quran.com/wordbyword.jsp?chapter=61&verse=9"]]
+  },
   saqifah:{
     heading:"What does consultation require?",
     count:"The corpus records four forms from this root. Shūrā itself occurs once. A connected verb and a second noun illuminate the practice.",

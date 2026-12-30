@@ -1,3 +1,4 @@
+import {kamilEdition} from "../lib/edition-matches";
 import Link from "next/link";
 import {communityStudies} from "../lib/community";
 import {type Guide,type Section,sections,textGuide,guidePath,devotionalURL,destination,sectionOf,findTexts,devotionalReports} from "../lib/turath-paths";
@@ -15,14 +16,16 @@ const lead={
 const studyById=new Map(communityStudies.map(s=>[s.id,s]));
 function GuideCard({entry:e}:{entry:Guide}){
  const report=devotionalReports.includes(e);
+ const arabic=kamilEdition(e.locator);
+ const edition=arabic??e;
  const pointer=e.locator.match(/^\d+\/\d+\/\d+(?:\/\d+)?(?= · |$)/)?.[0];
  return <article className="tc-card" id={e.id}>
    <div>
-    <h3><a href={e.url}>{e.title} ↗</a></h3>
+    <h3><a href={edition.url}>{e.title} ↗</a></h3>
     <div>{e.author}</div>
-    <p className="fw-muted">{e.edition}</p>
-    <p className="tc-location">{report?"Report ":""}{e.locator}</p>
-    {pointer&&e.url.startsWith("https://thaqalayn.com/")&&<Link prefetch={false} href={"/turath/library/?q="+pointer}>View in report index</Link>}
+    <p className="fw-muted">{edition.edition}</p>
+    <p className="tc-location">{report&&!arabic?"Report ":""}{edition.locator}</p>
+    {pointer&&e.url.startsWith("https://thaqalayn.com/")&&<Link prefetch={false} href={"/turath/library/?q="+pointer}>View in report index{arabic?" · "+pointer:""}</Link>}
    </div>
    <div><p>{e.description}</p><Link prefetch={false} href={guidePath(e)}>Read alongside the Quran →</Link>
     <details className="tc-related"><summary>Related studies &amp; citation</summary>

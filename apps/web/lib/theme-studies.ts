@@ -1,6 +1,7 @@
 // Original readings, with links to the specific editions consulted. No corpus text.
 export type ReadingSource=[string,string];
 export interface ThemeStudy {
+  revised?:string;
   id:string;title:string;word:string;category:string;verses:string[];search:string;related:string[];
   comparison?:{question:string;entries:[[string,string],[string,string]];method:string};
   scene:string;shia:string;sunni:string;argument:string;limit:string;sources:ReadingSource[];
@@ -38,15 +39,21 @@ export const studies:ThemeStudy[]=[
   sources:[mizan(3),ik("16:68"),["Al-Burhān · commentary on 16:68–69","https://www.altafsir.com/Tafasir.asp?LanguageId=1&UserProfile=0&tAyahNo=68&tDisplay=yes&tMadhNo=4&tSoraNo=16&tTafsirNo=110"]]
  },
  {
-  id:"unseen",category:"Belief",word:"الغيب",title:"What counts as belief in the unseen?",
-  verses:["2:3","2:4","10:20","72:26","72:27"],search:"ghayb hidden proof occultation Mahdi ghayba غيبة القائم",
+  revised:"30 December 2026",id:"unseen",category:"Belief",word:"الغيب",title:"What counts as belief in the unseen?",
+  verses:["2:3","2:4","10:20","72:26","72:27"],search:"Qaim al-Qāʾim ghayb hidden proof occultation Mahdi ghayba غيبة القائم",
   related:["occultation","absence-birth","reappearance-date"],
   scene:"At the start of al-Baqarah, faith in what is unseen appears alongside prayer and spending. The next verse names earlier revelation and the hereafter. The description moves between an unseen reality and practices others can see.",
-  shia:"In Kamāl al-Dīn 39/1/5/3, a question put to Imam al-Ṣādiq (peace be upon him) receives a particular application. The faithful are identified with the followers of ʿAlī and the unseen with God’s hidden proof. The report brings 10:20 into the argument about waiting for a sign.",
+  shia:"In Kamāl al-Dīn 39/1/5/3, a question put to Imam al-Ṣādiq (peace be upon him) receives a particular application. The faithful are identified with the followers of ʿAlī and the unseen with God’s hidden proof. The report brings 10:20 into the argument about waiting for a sign. Nūr al-Qurʾān also explains that the word has broad scope and covers realities beyond the senses.",
   sunni:"Ibn Kathīr collects readings that include God, angels, resurrection and the final meeting with God. He treats these as examples of a wider category. A reader need not witness an event personally to believe reliable testimony about it.",
   argument:"A general class can have a specific instance. If a hidden Imam is established on independent grounds, the first reading explains how waiting faithfully can have a place within the verse. The practices named beside belief give that waiting a visible shape.",
   limit:"The logic cannot run backwards. The existence of things unseen does not establish the birth, identity or present state of a specific person. Those questions need their own evidence.",
-  sources:[th("39/1/5/3","Al-Ṣadūq · Kamāl al-Dīn"),ik("2:3")]
+  comparison:{
+   question:"Do the two references supply two independent witnesses?",
+   entries:[["https://thaqalayn.com/hadith/39/1/5/2","Al-Ṣadūq records a response attributed to Imam al-Ṣādiq (peace be upon him) which applies belief in the unseen to affirming the rising of al-Qāʾim."],
+    ["https://thaqalayn.com/hadith/39/2/31/19","The second occurrence quotes the shorter clause at 2:3 and gives the same application. Its English rendering uses the language of an uprising."]],
+   method:"Count one route. Both transmissions pass through Muḥammad ibn Mūsā ibn al-Mutawakkil, Muḥammad ibn Yaḥyā al-ʿAṭṭār, Aḥmad ibn Muḥammad ibn ʿĪsā, ʿUmar ibn ʿAbd al-ʿAzīz and unnamed intermediaries before Dāwūd al-Raqqī. Identifying those intermediaries could change the assessment. The adjacent report about the hidden proof follows a different route and makes a different claim."
+  },
+  sources:[th("39/1/5/3","Al-Ṣadūq · Kamāl al-Dīn"),th("39/1/5/2","Al-Ṣadūq · Kamāl al-Dīn"),th("39/2/31/19","Al-Ṣadūq · Kamāl al-Dīn"),ik("2:3"),["Nūr al-Qurʾān · English · scope of the unseen at 2:3","https://thaqalayn.com/quran/2/3"]]
  },
  {
   id:"openings",category:"Letters",word:"الم",title:"Why begin with Alif, Lām, Mīm?",
@@ -210,6 +217,135 @@ export const studies:ThemeStudy[]=[
   argument:"Quran 33:21 asks readers to see an example in the Messenger. Read against Karbala, this remembered conduct asks how a community should have treated the person he publicly cherished. The moral question has force even before disagreements about political office are resolved.",
   limit:"Three collection entries share a witness. They cannot be counted as three eyewitnesses. To describe killing al-Ḥusayn as striking at the Prophet’s mission is an inference, distinct from the wording of these narrations.",
   sources:[narration("ibnmajah:144","Ibn Mājah 144"),narration("tirmidhi:3775","Al-Tirmidhī 3775"),th("24/2/14/11","Kāmil al-Ziyārāt"),th("24/2/14/10","Kāmil al-Ziyārāt · separate report")]
- }
+ },
+{
+  "id": "awaited-sign",
+  "revised": "30 December 2026",
+  "category": "Belief",
+  "word": "آيات",
+  "title": "When does belief come too late?",
+  "verses": [
+    "6:158"
+  ],
+  "search": "Mahdi Qaim Qaem signs al-Qāʾim judgement rising القائم المهدي جعفر الصادق",
+  "related": [
+    "occultation",
+    "reappearance-date"
+  ],
+  "scene": "At the close of al-Anʿām the audience has already received a book and clear guidance. What more are they waiting to see? The question turns on a point of no return. If belief begins only after certain signs arrive, what has the person freely chosen?",
+  "shia": "In Kamāl al-Dīn, al-Ṣadūq transmits through his father, Saʿd ibn ʿAbd Allāh, Muḥammad ibn al-Ḥusayn ibn Abī al-Khaṭṭāb, al-Ḥasan ibn Maḥbūb and ʿAlī ibn Riʾāb. The answer attributed to Imam al-Ṣādiq (peace be upon him) identifies the signs with the Imams and the awaited sign with al-Qāʾim. The later discussion of Yūsuf on that page is al-Ṣadūq’s own argument. Nūr al-Qurʾān explains the closing of repentance at the threshold of resurrection, when circumstances compel assent.",
+  "sunni": "Ibn Kathīr brings together reports about signs of the Hour, including the sun rising from the west. The force of the warning is already intelligible if an unmistakable sign removes the choice to believe before seeing it.",
+  "argument": "The strongest Twelver evidence here is the particular identification attributed to al-Ṣādiq. It gives a practical meaning to recognition before the rising. The more general reading preserves the warning’s force across other signs.",
+  "limit": "The verse gives no personal name. A second early route with the same identification or evidence about the reliability of this chain would change its weight. Even a reliable application would leave open whether other signs are included. No date follows from it.",
+  "sources": [
+    [
+      "Al-Ṣadūq · Kamāl al-Dīn · 39/1/5/4, opening report and subsequent author’s comment",
+      "https://thaqalayn.com/hadith/39/1/5/4"
+    ],
+    [
+      "Nūr al-Qurʾān · English · vol. 5, section 18, at 6:158",
+      "https://al-islam.org/fr/node/29395"
+    ],
+    [
+      "Ibn Kathīr · abridged English · signs of the Hour at 6:158",
+      "https://quran.com/al-anam/158/tafsirs/en-tafisr-ibn-kathir"
+    ]
+  ]
+},
+{
+  "id": "receding-water",
+  "revised": "30 December 2026",
+  "category": "Belief",
+  "word": "ماء",
+  "title": "What if the water sank out of reach?",
+  "verses": [
+    "67:30"
+  ],
+  "search": "Imamate Qaim Mahdi water absence hidden Imam Musa Kazim Baqir ghayba occultation القائم ماء غورا",
+  "related": [
+    "occultation",
+    "absence-birth"
+  ],
+  "scene": "The final question of al-Mulk starts with something a household can lose. Water has receded below the reach of those who depend on it. Who could bring running water back? Two reports apply that question to access to guidance.",
+  "comparison": {
+    "question": "What does each report add to the image?",
+    "entries": [
+      [
+        "https://thaqalayn.com/hadith/27/1/27/3",
+        "Through Abū Baṣīr, Imam al-Bāqir (peace be upon him) is reported to apply the verse to Imamate. The explanation asks who could bring a visible Imam able to convey knowledge of divine law."
+      ],
+      [
+        "https://thaqalayn.com/hadith/27/1/27/5",
+        "ʿAlī ibn Jaʿfar reports a question from his brother Imam Mūsā al-Kāẓim (peace be upon him). What would the listeners do if they lost sight of their Imam? The question puts the burden on the listeners."
+      ]
+    ],
+    "method": "Both routes pass through Saʿd ibn ʿAbd Allāh. One reaches Abū Baṣīr through ʿAlī ibn Abī Ḥamza. The other reaches ʿAlī ibn Jaʿfar through a different sequence. The reports have a shared transmitter, different speakers and different claims."
+  },
+  "shia": "Nūr al-Qurʾān preserves the ordinary sense of life-giving water and presents a further transmitted reading. An Imam’s knowledge and justice sustain society. The commentary connects the comparison to the promised Imam. The wording displayed in reports 115 and 117 speaks more generally about losing access to an Imam.",
+  "sunni": "Ibn Kathīr describes water sinking so deep that human tools cannot reach it. God alone can make it flow again. The chapter ends by testing the listener’s confidence in control over a necessity of life.",
+  "argument": "The image makes dependence vivid. An inaccessible source of guidance can still exist. The traditional application gives that distinction a place in the experience of occultation.",
+  "limit": "The analogy alone leaves the identity and lifespan of the Imam undecided. An early report naming a specific Imam in this context would narrow the application. The two routes still need evaluation before making a historical claim.",
+  "sources": [
+    [
+      "Al-Ṭūsī · Kitāb al-Ghayba · no. 115 · 27/1/27/3",
+      "https://thaqalayn.com/hadith/27/1/27/3"
+    ],
+    [
+      "Al-Ṭūsī · Kitāb al-Ghayba · no. 117 · 27/1/27/5",
+      "https://thaqalayn.com/hadith/27/1/27/5"
+    ],
+    [
+      "Nūr al-Qurʾān · vol. 18, final commentary at 67:30",
+      "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-18/surah-al-mulk-chapter-67"
+    ],
+    [
+      "Ibn Kathīr · abridged English · 67:30",
+      "https://quran.com/al-mulk/30/tafsirs/en-tafisr-ibn-kathir"
+    ]
+  ]
+},
+{
+  "id": "promise-of-guidance",
+  "revised": "30 December 2026",
+  "category": "Belief",
+  "word": "ليظهره",
+  "title": "When is the promise fulfilled?",
+  "verses": [
+    "9:33",
+    "61:9"
+  ],
+  "search": "Mahdi Qaem Qaim universal mission ascendancy promised guidance li yuzhirahu victory القائم المهدي",
+  "related": [
+    "religion-promise",
+    "earth-inheritance"
+  ],
+  "scene": "In two surahs the effort to put out God’s light is followed by the same statement about the Messenger and the religion of truth. The repeated words establish the aim of the mission. Can its spread already be visible while its full realization is still ahead?",
+  "shia": "Al-Ṣadūq transmits a report through Ibn Abī ʿUmayr, ʿAlī ibn Abī Ḥamza and Abū Baṣīr, attributed to Imam al-Ṣādiq (peace be upon him). It places the full realization of the promise at the rising of al-Qāʾim. Nūr al-Qurʾān at 9:33 relates an application to the Mahdī from al-Bāqir. At 61:9 it distinguishes the spread already witnessed from its final stage.",
+  "sunni": "Ibn Kathīr cites reports about the geographical reach of the community and the spread of its message at 9:33. At 61:9 he directs the reader back to the earlier discussion in al-Tawbah. This is a single interpretive argument across two passages.",
+  "argument": "The Twelver account makes room for historical expansion and a future culmination. Its distinctive claim rests on the reports identifying a future agent. The purpose clause itself describes what the mission is to accomplish.",
+  "limit": "Because the same clause occurs twice, the quotation alone cannot decide which occurrence the speaker had in mind. The report counts once. A dated independent route identifying the agent or evidence that the author treats the outcome as already complete would alter this assessment.",
+  "sources": [
+    [
+      "Al-Ṣadūq · Kamāl al-Dīn · 39/2/55/16 · Abū Baṣīr’s account",
+      "https://thaqalayn.com/hadith/39/2/55/16"
+    ],
+    [
+      "Ibn Kathīr · abridged English · 9:33",
+      "https://quran.com/9:33/tafsirs/en-tafisr-ibn-kathir"
+    ],
+    [
+      "Nūr al-Qurʾān · English · 9:33",
+      "https://thaqalayn.com/quran/9/33"
+    ],
+    [
+      "Ibn Kathīr · abridged English · 61:9",
+      "https://quran.com/61:9/tafsirs/en-tafisr-ibn-kathir"
+    ],
+    [
+      "Nūr al-Qurʾān · English · 61:9",
+      "https://thaqalayn.com/quran/61/9"
+    ]
+  ]
+}
 ];
 export function readingsFor(ref:string){return studies.filter(s=>s.verses.includes(ref))}

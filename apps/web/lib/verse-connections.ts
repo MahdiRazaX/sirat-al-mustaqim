@@ -21,6 +21,9 @@ export const grammarURL=(ref:string,n:number)=>"https://corpus.quran.com/wordmor
 // Short original reading questions. Position keys use the named edition's tokens.
 // These are editorial prompts, separate from the source text and third-party glosses.
 export const wordNotes:Record<string,[string,string,string]>={
+ "9:33:8":["ليظهره","To make it prevail","Compare 9:33, 48:28 and 61:9. What does the final object pronoun refer to? Does the purpose clause identify a future person?"],
+ "48:28:8":["ليظهره","To make it prevail","Compare 9:33, 48:28 and 61:9. What does the final object pronoun refer to? Does the purpose clause identify a future person?"],
+ "61:9:8":["ليظهره","To make it prevail","Compare 9:33, 48:28 and 61:9. What does the final object pronoun refer to? Does the purpose clause identify a future person?"],
  "1:6:1":["اهدنا","Guide us","Who is included in the plural request? Compare the preceding verse."],
  "1:6:2":["الصرط","The path","What does the next verse tell us about the people who follow it?"],
  "1:6:3":["المستقيم","Straight","Which quality does this word add to the path?"],

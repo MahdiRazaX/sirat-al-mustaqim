@@ -1,3 +1,5 @@
+import {LifeChapters,LifeQuran} from "../../../../components/life-chapters";
+import {lives} from "../../../../lib/life-stories";
 import {forPerson} from "../../../../lib/calendar-context";
 import {imams} from "../../../../lib/collection-index";
 import {BookLinks} from "../../../../components/book-links";
@@ -20,8 +22,8 @@ async function getLife({params}:Props){
  return {life,p};
 }
 export async function generateMetadata(props:Props){
- const {p,life}=await getLife(props);
- return {title:p.name+" · "+life.title,description:life.account,alternates:{canonical:p.href}};
+ const {p}=await getLife(props);
+ return {title:p.name+" · Life and sources",description:lives[p.id].intro,alternates:{canonical:p.href}};
 }
 function Source({item}:{item:Witness}){
  return <li>
@@ -34,6 +36,7 @@ function Source({item}:{item:Witness}){
 function person(id:string){return household.find(p=>p.id===id)}
 export default async function Life(props:Props){
  const {p,life}=await getLife(props);
+ const bio=lives[p.id];
  const count=biographies.indexOf(life);
  const prev=person(biographies[count-1]?.id);
  const next=person(biographies[count+1]?.id);
@@ -45,16 +48,20 @@ export default async function Life(props:Props){
  return <article className="hh-page">
   <nav className="hh-nav" aria-label="Biography">
    <Link href={"/timeline/household/#life-"+p.id}>← Fourteen lives</Link>
-   <a href="#hh-dates">Dates</a><a href="#hh-sources">Sources</a><a href="#hh-study">Quran and Mizan</a>
+   <a href="#hh-life">Life</a><a href="#life-quran">Quran</a><a href="#hh-dates">Dates</a><a href="#hh-case">Key report</a><a href="#hh-study">Mizan</a>
   </nav>
   <header className="hh-intro hh-person">
    <div className="hh-eyebrow">{role} · {life.place}</div>
    <h1>{p.id==="fatima"?"Lady ":imam>0?"Imam ":""}{p.name} <span lang="ar" dir="rtl">{p.arabic}</span></h1>
    <div className="hh-blessing">({honor})</div>
+   <p>{bio.intro}</p>
+   <div className="life-meta">AI research · {bio.periods.length} chapters · {bio.sources.length} source entries · Independent review pending</div>
   </header>
-  <div className="hh-body">
+  <LifeChapters p={p} bio={bio}/>
+  <LifeQuran p={p} bio={bio}/>
+  <div className="hh-body" id="hh-case">
    <div>
-    <h2>{life.title}</h2>
+    <div className="hh-eyebrow">One report in focus</div><h2>{life.title}</h2>
     <p>{life.account}</p>
     <p>{life.reading}</p>
     <div className="hh-question"><h3>Weigh the evidence</h3><p>{life.challenge}</p></div>
@@ -93,7 +100,7 @@ export default async function Life(props:Props){
   </section>
   <section>
    <h2>Follow the connections</h2>
-   <nav className="hh-links" aria-label="Linked lives">{life.connections.map(id=>{
+   <nav className="hh-links" aria-label="Linked lives">{[...new Set([...life.connections,...bio.related])].map(id=>{
     const relation=person(id);
     return relation&&<Link key={id} href={relation.href}>{relation.name}</Link>;
    })}</nav>
@@ -106,7 +113,7 @@ export default async function Life(props:Props){
     {prev?<Link href={prev.href}>← {prev.name}</Link>:<Link href="/timeline/household/">← All lives</Link>}
     {next?<Link href={next.href}>{next.name} →</Link>:<Link href="/timeline/household/">All lives →</Link>}
    </nav>
-   <p>Original AI research · Twelver Shia perspective · <Link href="/methodology/">{householdEdition.method}</Link> · Revision {householdEdition.version} · <time dateTime={householdEdition.date}>27 December 2026</time></p>
+   <p>Original AI research · Twelver Shia perspective · <Link href="/methodology/">{householdEdition.method}</Link> · Revision {householdEdition.version} · <time dateTime={householdEdition.date}>30 December 2026</time></p>
    <p>Sources checked in the linked editions. Independent scholarly endorsement is unrecorded. <Link href={"/contribute/?study="+p.studies[0]}>Offer a correction to the related study</Link></p>
   </footer>
  </article>;

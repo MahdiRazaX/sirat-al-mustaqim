@@ -73,25 +73,25 @@ export function Primary({here,phone=false}:{here:Here;phone?:boolean}){
 const collections:Record<Section,readonly [string,readonly Entry[]]>={
   home:["Explore",[
     ["Quran stories","/quran/stories/"],
-    ["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],
+    ["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],["The Prophet & household","/timeline/household/"],
     ["Word studies","/dalalah/"],["Hadith search","/turath/hadith/"],["Illustrated stories","/turath/stories/"],
     ["Timeline & people","/timeline/"],["Guided readings","/research/"]
   ]],
   quran:["Read and study",[
-    ["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],
+    ["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],["The Prophet & household","/timeline/household/"],
     ["All surahs","/quran/"],["Quran stories","/quran/stories/"],["Word studies","/dalalah/"],["Verse & phrase index","/explore/"],["Advanced search","/search/"]
   ]],
   mizan:["Study by subject",[
     ["All studies","/mizan/"],["Cumulative review","/mizan/review/"]
   ]],
   turath:["Collections",[
-    ["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],
+    ["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],["The Prophet & household","/timeline/household/"],
     ["Hadith search","/turath/hadith/"],["Reports & chains","/turath/reports/"],["Evidence dossiers","/turath/dossiers/"],
     ["Books","/turath/books/"],["History & people","/timeline/"],["Illustrated stories","/turath/stories/"],
     ["Duas","/turath/duas/"],["Ziyarat","/turath/ziyarat/"]
   ]],
   research:["Research tools",[
-    ["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],
+    ["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],["The Prophet & household","/timeline/household/"],
     ["Guided readings","/research/"],["Research index","/explore/"],["Compare evidence","/research/?view=compare"],
     ["Explore history","/research/?view=explore"],["Word studies","/dalalah/"],["Independent review","/scholarship/"]
   ]]

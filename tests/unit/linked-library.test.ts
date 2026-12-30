@@ -50,8 +50,8 @@ test("the six commentary routes are well-formed for all Quran references in the 
  assert.equal(openingChapters.length,29);
 });
 test("all new readings have specific evidence, counterarguments and working study links",()=>{
- assert.equal(studies.length,16);
- assert.equal(studies.filter(s=>s.comparison).length,4);
+ assert.equal(studies.length,19);
+ assert.equal(studies.filter(s=>s.comparison).length,6);
  assert.equal(new Set(studies.map(s=>s.id)).size,studies.length);
  for(const s of studies){
    assert.ok(s.sources.length>=2&&s.sources.every(([label,url])=>label.length>6&&new URL(url).protocol==="https:"));

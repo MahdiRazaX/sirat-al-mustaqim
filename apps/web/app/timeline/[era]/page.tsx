@@ -48,9 +48,9 @@ export default async function Era(props:Props){
      <li key={p.id} id={p.id}>
       <div>{periods[i]} AH<small>Imam {i+1}</small></div>
       <div><h2><Link href={p.href} prefetch={false}>{p.name} <bdi lang="ar" dir="rtl">{p.arabic}</bdi></Link></h2>
-       <nav><Link href={p.href+"#hh-dates"} prefetch={false}>Compare dates</Link>
+       <nav><Link href={p.href} prefetch={false}>Read biography</Link><Link href={p.href+"#hh-dates"} prefetch={false}>Compare dates</Link>
         {forPerson(p.id).filter(e=>e.category==="birth"||e.category==="death").map(e=>
-         <Link key={e.id} href={occasionLink(e.id)} prefetch={false}>{e.rule} · {e.category==="birth"?"Birth":"Passing"}</Link>)}
+         <Link key={e.id} href={occasionLink(e.id)} prefetch={false}>{e.rule} · {e.title}</Link>)}
        </nav></div>
      </li>)}</ol>
     <Link href="/timeline/household/">Explore all fourteen lives →</Link>

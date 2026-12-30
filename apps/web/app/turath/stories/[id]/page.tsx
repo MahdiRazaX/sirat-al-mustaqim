@@ -1,3 +1,4 @@
+import {PassageComparison} from "../../../../components/passage-comparison";
 import Image from "next/image";
 import {karbalaArt} from "../../../../lib/collection-index";
 import {book,chapterPath} from "../../../../lib/book";
@@ -90,6 +91,7 @@ export default async function Page(props:Props){
                 {index===0?<h2>{passage.title}</h2>:<h3>{passage.title}</h3>}
                 <p>{passage.narrative}</p>
                 <aside><span className="chronicle-kicker">Reading the evidence</span><p>{passage.reading}</p></aside>
+                {journey&&<PassageComparison collection="karbala" id={passage.id}/>}
                 <details>
                   <summary>Check the sources ({passage.sources.length})</summary>
                   <ul>{passage.sources.map(key=>{

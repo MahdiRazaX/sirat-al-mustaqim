@@ -116,7 +116,7 @@ export default async function WordPage({params}:Props){
         <Link href="/dalalah/">All word studies →</Link>
       </aside>
     </div>
-    <p className="fw-muted">OpenAI Codex · Original AI analysis and self-review · 27 December 2026 · Language notes v1. Independent review pending. Glosses are study aids. The Arabic witness and the Mizan edition remain separate.</p>
+    <p className="fw-muted">OpenAI Codex · Original AI analysis and self-review · {id==="religion-promise"?"30 December 2026 · Language notes v2":"27 December 2026 · Language notes v1"}. Independent review pending. Glosses are study aids. The Arabic witness and the Mizan edition remain separate.</p>
     <SourceCredit/>
   </article>;
 }

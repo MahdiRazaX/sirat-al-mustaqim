@@ -1,0 +1,45 @@
+import {expect,test} from "@playwright/test";
+
+for(const width of [320,390,768,1440]){
+ test("Find a person and follow the evidence at "+width,async({page})=>{
+  await page.setViewportSize({width,height:870});
+  for(const url of ["/explore/?from=home&q=Qaim","/search/?q=Imam%20Mahdi"]){
+   await page.goto(url);
+   const people=page.getByRole("navigation",{name:"Matching biographies"});
+   await expect(people.getByRole("link")).toHaveCount(1);
+   await expect(people.getByRole("link")).toHaveAttribute("href","/timeline/household/mahdi/");
+   await people.getByRole("link").click();
+   await expect(page.locator("#hh-dates")).toContainText("255 AH");
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  }
+ });
+}
+test("timeline names the event and the person commemorated",async({page})=>{
+ await page.goto("/timeline/imams/");
+ for(const [id,occasion,text] of [["ali","ali-wounding","Wounding of Imam"],["ali","ali-passing","Passing of Imam"],["husayn","muslim-hani","Muslim ibn"],["husayn","habib-zuhayr","Ḥabīb and Zuhayr"],["sajjad","ashura","ʿĀshūrāʾ"]]){
+  await expect(page.locator("#"+id+' a[href="/calendar/'+occasion+'/"]')).toContainText(text);
+ }
+});
+
+for(const width of [320,390,768,1440]){
+ test("Follow the verse, report and reading at "+width,async({page})=>{
+  await page.setViewportSize({width,height:850});
+  for(const path of ["/","/timeline/household/muhammad/","/book/imams/","/explore/awaited-sign/","/turath/reading/ziyarat-al-yasin/","/quran/67/30/","/turath/stories/karbala/","/turath/reading/report-24-2-71-1/"]){
+   await page.goto(path);
+   await page.evaluate(()=>document.fonts.ready);
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth),path).toBeLessThanOrEqual(width);
+  }
+  // Public GitHub checkouts ship an empty edition. On a populated reader exercise the whole route.
+  if(process.env.SIRAT_EMPTY_EDITION==="1"){
+   await page.goto("/explore/awaited-sign/");
+  }else{
+   await page.goto("/quran/6/158/");
+   await page.locator('main .vr-study a[href="/explore/awaited-sign/"]').first().click();
+  }
+  const back=page.locator('main a[href="/timeline/household/mahdi/#life-quran"]');
+  await back.click();
+  await expect(page.locator("#life-quran h2")).toContainText("Al-Qāʾim");
+  await page.locator("#life-period-7 summary").click();
+  await expect(page.locator('#life-period-7 a[href="https://thaqalayn.com/hadith/39/2/43/45"]')).toBeVisible();
+ });
+}

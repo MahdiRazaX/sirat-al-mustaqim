@@ -155,5 +155,5 @@ export const biographies:Profile[]=[
  }
 ];
 
-export const householdEdition={date:"2026-12-27",version:"1",method:"AI comparison v1"};
+export const householdEdition={date:"2026-12-30",version:"2",method:"AI comparison v1"};
 export function evidenceForPerson(id:string){return biographies.find(row=>row.id===id)}
