@@ -66,3 +66,20 @@ for(const width of [320,390,768,1440]){
   }
  });
 }
+
+for(const width of [320,390,768,1440]){
+ test("Find a historical life in Arabic at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/people/");
+  await expect(page.locator(".person-cards a")).toHaveCount(43);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  await page.locator("#person-name").fill("عائشة");
+  await page.locator(".person-index form button").click();
+  await expect(page.locator(".person-cards a")).toHaveCount(1);
+  await page.locator(".person-cards a").click();
+  await page.locator("#period-3 summary").click();
+  await expect(page.locator("#period-3")).toContainText("35:18");
+  await expect(page.locator("#period-3 details a").first()).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+ });
+}

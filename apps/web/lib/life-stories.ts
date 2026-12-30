@@ -1,3 +1,5 @@
+import early from "./early-lives.json";
+import {people} from "./history";
 import data from "./life-stories.json";
 import {household} from "./household";
 
@@ -16,6 +18,19 @@ for(const p of household){
    const moments=momentsByVerse.get(verse)??[];
    moments.push({label:p.name+" · "+part.title,href:p.href+"#"+periodId(i)});
    momentsByVerse.set(verse,moments);
+  }
+ });
+}
+
+for(const [id,bio] of Object.entries(early)){
+ const person=people.find(p=>p.id===id);
+ if(!person)continue;
+ bio.episodes.forEach((e,i)=>{
+  if(!("verses" in e))return;
+  for(const ref of e.verses){
+   const moments=momentsByVerse.get(ref)??[];
+   moments.push({label:person.short+" · "+e.title,href:"/people/"+id+"/#period-"+(i+1)});
+   momentsByVerse.set(ref,moments);
   }
  });
 }

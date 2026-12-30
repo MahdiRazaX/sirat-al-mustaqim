@@ -39,7 +39,7 @@ export function locationFor(path:string,subjects:Subject[]){
   const study=group?.items.find(t=>t.id===id);
   const crumbs:Entry[]=[["Home","/"]];
   if(root && active && root!==active)crumbs.push([title(active),"/"+active+"/"]);
-  if(root)crumbs.push([root==="book"&&part?"Book":title(root),root==="people"?"/timeline/":"/"+root+"/"]);
+  if(root)crumbs.push([root==="book"&&part?"Book":title(root),"/"+root+"/"]);
   if(group&&root==="mizan")crumbs.push([group.area,"/mizan/?subject="+encodeURIComponent(group.area)]);
   if(root==="turath"&&part==="reading")crumbs.push(["Readings","/turath/readings/"]);
   else if(root==="book"&&part)crumbs.push([part==="stories"?"Quran story index":part==="imams"?"The Twelve Imams":part==="prophets"?"The Prophets and Imam Ḥusayn":"Chapter","/book/"+part+"/"]);
@@ -87,7 +87,7 @@ const collections:Record<Section,readonly [string,readonly Entry[]]>={
   turath:["Collections",[
     ["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],["The Prophet & household","/timeline/household/"],
     ["Hadith search","/turath/hadith/"],["Reports & chains","/turath/reports/"],["Evidence dossiers","/turath/dossiers/"],
-    ["Books","/turath/books/"],["History & people","/timeline/"],["Illustrated stories","/turath/stories/"],
+    ["Books","/turath/books/"],["Timeline","/timeline/"],["Biographies","/people/"],["Illustrated stories","/turath/stories/"],
     ["Duas","/turath/duas/"],["Ziyarat","/turath/ziyarat/"]
   ]],
   research:["Research tools",[

@@ -34,6 +34,7 @@ export default async function ProphetLife(props: Props) {
   return <article className="prophet-page prophet-life">
     <nav className="prophet-links" aria-label="Timelines">
       <Link href={"/prophets/#life-" + record.id}>← All prophets</Link>
+      <Link href="/people/">All biographies</Link>
       <Link href="/calendar/">Islamic calendar</Link>
     </nav>
     <header className="prophet-mast">

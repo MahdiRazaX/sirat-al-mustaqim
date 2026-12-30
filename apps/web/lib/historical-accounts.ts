@@ -159,6 +159,21 @@ export const accounts: Record<string,Account> = {
 };
 
 const dated:Record<string,Citation[]> = {
+  "event-0": [
+    {url:"https://islamansiklopedisi.org.tr/hicret",label:"TDV · Hicret · September 622, departure and journey to Medina (Turkish)"}
+  ],
+  "event-1": [
+    {url:"https://islamansiklopedisi.org.tr/gadir-i-hum",label:"TDV · Gadîr-i Hum · return from the Farewell Pilgrimage, 10 AH (Turkish)"}
+  ],
+  "event-3": [
+    {url:"https://islamansiklopedisi.org.tr/omer",label:"TDV · Ömer · the pledge after Abū Bakr’s death, 13 AH (Turkish)"}
+  ],
+  "event-7": [
+    {url:"https://islamansiklopedisi.org.tr/nehrevan-savasi",label:"TDV · Nehrevan Savaşı · 38/658 (Turkish)"}
+  ],
+  "event-8": [
+    {url:"https://islamansiklopedisi.org.tr/hasan",label:"TDV · Hasan · the succession, agreement and public confirmation, 40–41 AH (Turkish)"}
+  ],
   "event-2": [
     {
       "url": "https://www.iranicaonline.org/articles/ali-b-abi-taleb/ali-b-abi-taleb-i-life/",
@@ -212,8 +227,9 @@ const dated:Record<string,Citation[]> = {
   "event-6": [
     {
       "url": "https://www.iranicaonline.org/articles/ali-b-abi-taleb/ali-b-abi-taleb-i-life/",
-      "label": "Iranica · ʿAlī i · Ṣiffīn, 36/657"
-    }
+      "label": "Iranica · ʿAlī i · armies meet toward the end of 36 AH"
+    },
+    {url:"https://islamansiklopedisi.org.tr/siffin-savasi",label:"TDV · Sıffîn Savaşı · arrival in 36 AH and fighting in Ṣafar 37 AH (Turkish)"}
   ],
   "event-9": [
     {
@@ -224,6 +240,10 @@ const dated:Record<string,Citation[]> = {
 };
 
 const biographies:Record<string,Citation[]> = {
+  muhammad:[...dated["event-0"],...dated["event-1"]],
+  "abu-bakr":[...dated["event-0"],...dated["event-2"],...dated["event-3"]],
+  hasan:dated["event-8"],
+  muawiyah:[...dated["event-6"],...dated["event-8"],...dated["event-9"]],
   ali:dated["event-5"].map(source=>({...source,label:"Iranica · ʿAlī i · life and caliphate"})),
   fatima:[dated["event-fadak"][0]],
   aisha:[{url:"https://islamansiklopedisi.org.tr/aise",label:"TDV · Âişe · life and transmission, Turkish"},dated["event-jamal"][0]],
