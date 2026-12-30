@@ -1,5 +1,5 @@
 import Link from "next/link";
-import {people,events} from "../../lib/history";
+import {people,events,timelineSubjects} from "../../lib/history";
 import {discover,moments,compare,url,type Query,type Entry} from "../../lib/research";
 import {getReadings} from "../../lib/reading-index";
 import {BookmarkButton} from "../../components/bookmarks";
@@ -10,6 +10,7 @@ export function Timeline({p,rows}:{p:Query;rows:Entry[]}){
   const options=events.filter(e=>!person||e[3].some(k=>k===person.id));
   const current=options.find(e=>e[5]===p.event)??options[0];
   const [year,title,body,ids,,anchor,account]=current;
+  const subjects=timelineSubjects[anchor]??ids.map(id=>({id,label:people.find(t=>t.id===id)?.short??id,personId:id}));
   const related=rows.filter(r=>moments(r).some(e=>e[5]===anchor));
   const link=(event:string,who=person?.id??"")=>url({view:"explore",event,person:who})+"#chronology";
   return <section id="chronology">
@@ -35,9 +36,10 @@ export function Timeline({p,rows}:{p:Query;rows:Entry[]}){
         </nav>
         <h3>Named subjects in this event</h3>
         <p className="rp-muted">These people are named by the event record. Their biographies and the timeline filter are separate links so a search result is not mistaken for a Quran occurrence.</p>
-        {people.filter(t=>ids.some(k=>k===t.id)).map(t=><div className="rp-line" key={t.id}>
-          <Link href={"/people/"+t.id+"/"}>{t.short} · Biography</Link>
-          <Link href={link(anchor,t.id)} aria-label={"Follow "+t.short+" on the timeline"}>Follow on timeline →</Link>
+        {subjects.map(subject=><div className="rp-line" key={subject.id}>
+          {subject.personId
+            ? <><Link href={"/people/"+subject.personId+"/"}>{subject.label} · Biography</Link><Link href={link(anchor,subject.personId)} aria-label={"Follow "+subject.label+" on the timeline"}>Follow on timeline →</Link></>
+            : <span>{subject.label} · named in event</span>}
         </div>)}
         {!!related.length&&<><h3>Related questions</h3>{related.map(r=>
           <Link key={r.id} prefetch={false} className="rp-row" href={compare(r.id)}>{r.question} →</Link>)}</>}
