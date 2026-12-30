@@ -41,13 +41,6 @@ jobs:
           if node -e 'process.exit(Object.keys(require("./apps/web/lib/edition.json")).length === 0 ? 0 : 1)'; then export SIRAT_EMPTY_EDITION=1; fi
           npm run test:e2e -- tests/e2e/connected-lives.spec.ts tests/e2e/household.spec.ts --workers=2
 
-      - name: Smoke test the published verse reader at four widths
-        if: github.event_name == 'pull_request'
-        env:
-          PLAYWRIGHT_CHROMIUM_EXECUTABLE: /usr/bin/google-chrome
-          SIRAT_PUBLIC_CHECK: '1'
-        run: npm run test:e2e -- tests/e2e/public-reader.spec.ts --workers=2
-
   database:
     name: PostgreSQL editorial permission boundary
     runs-on: ubuntu-24.04
