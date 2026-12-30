@@ -33,6 +33,11 @@ jobs:
         run: npm ci
       - name: Check the application
         run: npm run check
+      - name: Check responsive biography and verse routes
+        if: github.event_name == 'pull_request'
+        env:
+          PLAYWRIGHT_CHROMIUM_EXECUTABLE: /usr/bin/google-chrome
+        run: npm run test:e2e -- tests/e2e/connected-lives.spec.ts tests/e2e/household.spec.ts --workers=2
 
   database:
     name: PostgreSQL editorial permission boundary

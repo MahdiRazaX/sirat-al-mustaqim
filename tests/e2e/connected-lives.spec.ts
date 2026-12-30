@@ -20,3 +20,21 @@ test("timeline names the event and the person commemorated",async({page})=>{
   await expect(page.locator("#"+id+' a[href="/calendar/'+occasion+'/"]')).toContainText(text);
  }
 });
+
+for(const width of [320,390,768,1440]){
+ test("Follow the verse, report and reading at "+width,async({page})=>{
+  await page.setViewportSize({width,height:850});
+  for(const path of ["/","/timeline/household/muhammad/","/book/imams/","/explore/awaited-sign/","/turath/reading/ziyarat-al-yasin/","/quran/67/30/","/turath/stories/karbala/","/turath/reading/report-24-2-71-1/"]){
+   await page.goto(path);
+   await page.evaluate(()=>document.fonts.ready);
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth),path).toBeLessThanOrEqual(width);
+  }
+  await page.goto("/quran/6/158/");
+  await page.locator('main .vr-study a[href="/explore/awaited-sign/"]').first().click();
+  const back=page.locator('main a[href="/timeline/household/mahdi/#life-quran"]');
+  await back.click();
+  await expect(page.locator("#life-quran h2")).toContainText("Al-Qāʾim");
+  await page.locator("#life-period-7 summary").click();
+  await expect(page.locator('#life-period-7 a[href="https://thaqalayn.com/hadith/39/2/43/45"]')).toBeVisible();
+ });
+}
