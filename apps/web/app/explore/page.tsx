@@ -157,7 +157,7 @@ export default async function Index({searchParams}:Props){
   <header className="fw-heading">
    <p className="fw-label">Quran · Mizan · Turath</p>
    <h1>{active?"Explore the text":"Quran research index"}</h1>
-   {!active&&<p>Start with a verse, follow a recurring phrase or compare how different readers understand the same image.</p>}
+   {!active&&<p>Start with a verse, follow a recurring phrase or compare how different readers understand the same image. <Link href="/quran/tafsir/">Browse tafsir by verse →</Link></p>}
   </header>
   <form className="fw-input" role="search" action={route} key={params.toString()}>
    <label htmlFor="verse-query">Verse, Arabic word or English term</label>

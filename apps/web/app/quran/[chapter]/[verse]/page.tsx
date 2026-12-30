@@ -1,7 +1,9 @@
 import {VerseJourneys} from "../../../../components/prophet-connections";
 import {notFound} from "next/navigation";
 import {chapters} from "../../../../lib/chapters";
-import {publicChapter,released} from "../../../../lib/public-reader";
+import {notesByVerse,verseEvidence} from "../../../../lib/verse-evidence";
+import {ReadTogether,ReportNotes,TafsirNotes} from "../../../../components/verse-evidence";
+import {publicChapter,publicResearch,released} from "../../../../lib/public-reader";
 import {SingleVerse} from "../../../../components/quran-reader";
 import {versePath} from "../../../../lib/quran-reference";
 
@@ -23,5 +25,12 @@ export async function generateMetadata(props:Props){
 }
 export default async function Page(props:Props){
  const {book,ayah}=await read(props);
- return <SingleVerse journeys={<VerseJourneys verse={book.number+":"+ayah}/>} chapter={book.number} ayah={ayah} initial={released?publicChapter(book.number,ayah):null}/>;
+ const ref=book.number+":"+ayah;
+ const initial=released?publicChapter(book.number,ayah):null;
+ const note=notesByVerse[ref];
+ const rows=initial?.studies.length?verseEvidence(await publicResearch(),ref):[];
+ const evidence={ref,title:note?.title,count:rows.length,
+  tafsir:note||rows.length?<>{note&&<ReadTogether note={note}/>}<TafsirNotes rows={rows}/></>:null,
+  reports:rows.some(r=>r.reports.length||r.pairs.length)?<ReportNotes rows={rows}/>:null};
+ return <SingleVerse evidence={evidence} journeys={<VerseJourneys verse={ref}/>} chapter={book.number} ayah={ayah} initial={initial}/>;
 }

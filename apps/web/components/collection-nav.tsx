@@ -79,7 +79,7 @@ const collections:Record<Section,readonly [string,readonly Entry[]]>={
   ]],
   quran:["Read and study",[
     ["Illustrated book","/book/"],["Islamic calendar","/calendar/"],["Lives of the Prophets","/prophets/"],["The Prophet & household","/timeline/household/"],
-    ["All surahs","/quran/"],["Quran stories","/quran/stories/"],["Word studies","/dalalah/"],["Verse & phrase index","/explore/"],["Advanced search","/search/"]
+    ["All surahs","/quran/"],["Tafsir index","/quran/tafsir/"],["Quran stories","/quran/stories/"],["Word studies","/dalalah/"],["Verse & phrase index","/explore/"],["Advanced search","/search/"]
   ]],
   mizan:["Study by subject",[
     ["All studies","/mizan/"],["Cumulative review","/mizan/review/"]

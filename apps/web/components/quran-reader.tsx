@@ -148,12 +148,13 @@ export function ChapterReader({chapter, initial, bookRefs}:{chapter:number; init
   return <Reader key={chapter} requested={{surah:chapter, ayah:null, error:null}} initial={initial} bookRefs={bookRefs}/>;
 }
 
-export function SingleVerse({chapter,ayah,initial,journeys}:{chapter:number;ayah:number;initial:unknown;journeys?:React.ReactNode}){
- return <Reader key={chapter+":"+ayah} requested={{surah:chapter,ayah,error:null}} initial={initial} journeys={journeys} canonical/>;
+export type ReaderEvidence={ref:string;tafsir?:React.ReactNode;reports?:React.ReactNode;title?:string;count:number};
+export function SingleVerse({chapter,ayah,initial,journeys,evidence}:{evidence?:ReaderEvidence;chapter:number;ayah:number;initial:unknown;journeys?:React.ReactNode}){
+ return <Reader key={chapter+":"+ayah} requested={{surah:chapter,ayah,error:null}} initial={initial} journeys={journeys} evidence={evidence} canonical/>;
 }
 
 type ChapterLinks=Record<string,{href:string;title:string}[]>;
-function Reader({ requested, legacyWordLink = false, initial, canonical=false, journeys,bookRefs }: { bookRefs?:ChapterLinks; journeys?:React.ReactNode; canonical?:boolean; requested: RequestedReference; legacyWordLink?: boolean; initial?: unknown }) {
+function Reader({ requested, legacyWordLink = false, initial, canonical=false, journeys,bookRefs,evidence }: { evidence?:ReaderEvidence; bookRefs?:ChapterLinks; journeys?:React.ReactNode; canonical?:boolean; requested: RequestedReference; legacyWordLink?: boolean; initial?: unknown }) {
   const router = useRouter();
   const [showEnglish, setShowEnglish] = useState(true);
   const [size,changeSize]=useState(0);
@@ -321,7 +322,7 @@ function Reader({ requested, legacyWordLink = false, initial, canonical=false, j
        <VerseJump key={ref} id="quran-reference" label="Go to a verse" catalogue={catalogue} onOpen={navigate}/>
        <Link prefetch={false} href={"/quran/"+surah+"/#verse-"+surah+"-"+ayah}>Read the full surah →</Link>
       </div>
-      <VerseConnections journeys={journeys} key={ref} verse={verse} studies={data.studies} witnesses={data.witnesses} contexts={data.contexts}/>
+      <VerseConnections evidence={evidence?.ref===ref?evidence:undefined} journeys={journeys} key={ref} verse={verse} studies={data.studies} witnesses={data.witnesses} contexts={data.contexts}/>
       <nav className="chapter-ends" aria-label="Continue reading">
        {prev&&<Link prefetch={false} href={versePath(prev.s,prev.v)}>← {prev.s}:{prev.v}</Link>}
        <a href={"#verse-"+surah+"-"+ayah}>Back to {ref}</a>

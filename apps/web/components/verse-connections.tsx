@@ -1,5 +1,6 @@
 "use client";
 
+import type {ReaderEvidence} from "./quran-reader";
 import {storiesForVerse,storyPath} from "../lib/quran-stories";
 import Link from "next/link";
 import {useEffect,useState} from "react";
@@ -68,7 +69,7 @@ function Studies({connections:c}:{connections:Connections}){
    </details>
   </article>)}</>;
 }
-export function VerseConnections({verse,studies,witnesses,contexts,journeys}:{journeys?:React.ReactNode;verse:Verse;studies:VerseStudy[];witnesses:unknown;contexts:unknown}){
+export function VerseConnections({verse,studies,witnesses,contexts,journeys,evidence}:{evidence?:ReaderEvidence;journeys?:React.ReactNode;verse:Verse;studies:VerseStudy[];witnesses:unknown;contexts:unknown}){
  const ref=verse.surah+":"+verse.ayah;
  const c=connectedVerse(ref,studies);
  const narratives=storiesForVerse(ref);
@@ -77,7 +78,7 @@ export function VerseConnections({verse,studies,witnesses,contexts,journeys}:{jo
  const [selected,setSelected]=useState(-1);
  const tabs=[
   ["study","Study",true],["words","Words",true],["tafsir","Tafsir",true],
-  ["hadith","Hadith",c.reports.length],["history","History",c.episodes.length+c.timeline.length+people.length],
+  ["hadith","Hadith",c.reports.length||!!evidence?.reports],["history","History",c.episodes.length+c.timeline.length+people.length],
   ["books","Books",c.books.length],["prayers","Duas & ziyarat",c.prayers.length]
  ] as const;
  useEffect(()=>{
@@ -124,6 +125,7 @@ export function VerseConnections({verse,studies,witnesses,contexts,journeys}:{jo
      <section>
       <div className="vr-caption">Quran · {ref}</div>
       <h2>{count?"Read alongside this verse":"Explore this verse"}</h2>
+      {evidence?.title&&<button type="button" className="vr-row ve-jump" onClick={()=>select("tafsir")}>Compare the commentaries · {evidence.title} →</button>}
       <Studies connections={c}/>
       {["9:33","48:28","61:9"].includes(ref)&&<div className="vr-links"><Link href="/dalalah/religion-promise/">Compare the purpose clause in three surahs →</Link></div>}
       {journeys}
@@ -141,24 +143,28 @@ export function VerseConnections({verse,studies,witnesses,contexts,journeys}:{jo
       {c.books.length>0&&<><h3>Shia library</h3>{c.books.slice(0,3).map(b=><Link key={b.id} className="vr-row" prefetch={false} href={guidePath(b)}>{b.title} →</Link>)}</>}
       {c.prayers.length>0&&<><h3>Devotional readings</h3>{c.prayers.slice(0,2).map(b=><Link className="vr-row" key={b.id} prefetch={false} href={guidePath(b)}>{b.title} →</Link>)}</>}
       {c.reports.length>0&&<button className="vr-row" type="button" onClick={()=>select("hadith")}>Compare {c.reports.length} report {c.reports.length===1?"link":"links"} →</button>}
-      <button className="vr-row" onClick={()=>select("tafsir")}>View six tafsir lookups →</button>
+      <button className="vr-row" onClick={()=>select("tafsir")}>{evidence?.tafsir?"Read the commentary and objections":"View six tafsir lookups"} →</button>
       <Link className="vr-row" prefetch={false} href={"/explore/?ref="+ref}>Words and parallel verses →</Link>
      </aside>
     </div>
    </>}
    {shown==="words"&&<>{words}<div className="vr-links"><WordLinks verse={ref}/></div>{c.direct.map(d=><WordNotes key={d.id} study={d} verse={verse}/>)}</>}
-   {shown==="tafsir"&&<section><h2>Commentaries on {ref}</h2>
+   <section hidden={shown!=="tafsir"} className="ve-tab"><h2>Commentaries on {ref}</h2>
+    <Link className="vr-row" href="/quran/tafsir/" prefetch={false}>Browse the tafsir index →</Link>
+    {evidence?.tafsir}
+    {!!evidence?.count&&<small>Each question opens a study. The findings are AI analysis. Follow the edition links to check the commentaries.</small>}
     {c.readings.map(s=><Link key={s.id} href={"/explore/"+s.id+"/"} className="vr-row">Comparative reading · {s.title} →</Link>)}
     {c.debates.map(d=><Link key={d.id} href={"/turath/dossiers/"+d.id+"/"} className="vr-row">Evidence dossier · {d.name} →</Link>)}
-    <p>These six links open external commentaries. A lookup alone does not mean the passage has been reviewed here.</p>
+    <h3>Look up the passage</h3>
     <Commentaries verse={ref}/>
-    <Guides guides={c.books.filter(b=>b.category==="Tafsir")} verse={ref}/></section>}
-   {shown==="hadith"&&<section><h2>Reports in the related studies</h2>
+    <Guides guides={c.books.filter(b=>b.category==="Tafsir")} verse={ref}/></section>
+   <section hidden={shown!=="hadith"} className="ve-tab"><h2>Reports in the related studies</h2>
+    {evidence?.reports}
     <p>These citations come from connected readings and historical accounts. Some concern the same theme without mentioning this verse.</p>
     <div className="vr-catalogue">{c.reports.map(r=><article key={r.url}>
      <small>{r.from}</small><h3><a href={r.url}>{r.title} ↗</a></h3>
      {r.url.startsWith("https://thaqalayn.com/hadith/")&&<Link prefetch={false} href={"/turath/library/?q="+r.url.split("/hadith/")[1]}>Arabic and English →</Link>}
-    </article>)}</div></section>}
+    </article>)}</div></section>
    {shown==="history"&&<section><h2>People and events</h2>
     <nav className="vr-links">{people.map(p=><Link prefetch={false} key={p.id} href={p.href}>{p.name}</Link>)}<Link href="/timeline/household/">The household →</Link></nav>
     {c.timeline.map(([date,title,,,,anchor])=><Link key={anchor} className="vr-row" href={"/timeline/#"+anchor}>{date} · {title}</Link>)}
