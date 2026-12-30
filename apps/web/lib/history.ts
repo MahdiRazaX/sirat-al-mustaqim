@@ -29,3 +29,25 @@ export const events=[
 ] as const;
 
 export const historicalLinks = (topic:string) => events.filter(e=>e[6] && e[4]===topic);
+
+
+export type TimelineSubject={id:string;label:string;personId?:string};
+const personSubject=(id:string,label=people.find(p=>p.id===id)?.short??id):TimelineSubject=>({id,label,personId:id});
+const namedSubject=(id:string,label:string):TimelineSubject=>({id,label});
+
+// Subjects are kept separate from biography records: a named historical actor may
+// be linked in an event without implying that this collection has a full life story.
+export const timelineSubjects:Record<string,TimelineSubject[]>={
+  "event-0":[personSubject("muhammad"),personSubject("abu-bakr")],
+  "event-1":[personSubject("muhammad"),personSubject("ali")],
+  "event-2":[personSubject("muhammad"),personSubject("abu-bakr"),personSubject("umar"),personSubject("ali")],
+  "event-fadak":[personSubject("muhammad"),personSubject("fatima"),personSubject("abu-bakr"),personSubject("ali"),personSubject("aisha")],
+  "event-3":[personSubject("abu-bakr"),personSubject("umar")],
+  "event-4":[namedSubject("abu-lulu-a","Abū Luʾluʾa"),personSubject("umar"),namedSubject("hormozan","Hormozān"),personSubject("uthman")],
+  "event-5":[personSubject("uthman"),personSubject("ali")],
+  "event-jamal":[personSubject("aisha"),namedSubject("talha","Ṭalḥah"),namedSubject("zubayr","al-Zubayr"),personSubject("ali")],
+  "event-6":[personSubject("ali"),personSubject("muawiyah")],
+  "event-7":[personSubject("ali"),namedSubject("kharijites","the Khārijites")],
+  "event-8":[personSubject("ali"),personSubject("hasan"),personSubject("muawiyah")],
+  "event-9":[personSubject("muawiyah"),namedSubject("yazid","Yazīd"),personSubject("husayn")]
+};
