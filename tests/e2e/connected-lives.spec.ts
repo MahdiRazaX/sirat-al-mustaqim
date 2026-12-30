@@ -29,8 +29,13 @@ for(const width of [320,390,768,1440]){
    await page.evaluate(()=>document.fonts.ready);
    expect(await page.evaluate(()=>document.documentElement.scrollWidth),path).toBeLessThanOrEqual(width);
   }
-  await page.goto("/quran/6/158/");
-  await page.locator('main .vr-study a[href="/explore/awaited-sign/"]').first().click();
+  // Public GitHub checkouts ship an empty edition. On a populated reader exercise the whole route.
+  if(process.env.SIRAT_EMPTY_EDITION==="1"){
+   await page.goto("/explore/awaited-sign/");
+  }else{
+   await page.goto("/quran/6/158/");
+   await page.locator('main .vr-study a[href="/explore/awaited-sign/"]').first().click();
+  }
   const back=page.locator('main a[href="/timeline/household/mahdi/#life-quran"]');
   await back.click();
   await expect(page.locator("#life-quran h2")).toContainText("Al-Qāʾim");

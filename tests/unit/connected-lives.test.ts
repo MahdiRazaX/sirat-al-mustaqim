@@ -2,6 +2,7 @@ import {test} from "node:test";
 import assert from "node:assert/strict";
 import {household} from "../../apps/web/lib/household";
 import {lives,momentsByVerse,periodId} from "../../apps/web/lib/life-stories";
+import {connectedVerse} from "../../apps/web/lib/verse-connections";
 import {studies} from "../../apps/web/lib/theme-studies";
 import {chapters} from "../../apps/web/lib/chapters";
 import {researchGuides} from "../../apps/web/lib/turath-paths";
@@ -9,6 +10,13 @@ import {readingsByPerson,guidesByPerson} from "../../apps/web/lib/reading-people
 import {alternate,closeReadings,kamilEdition} from "../../apps/web/lib/edition-matches";
 import {stories} from "../../apps/web/lib/stories";
 import {parsePointer,listVolume} from "../../apps/web/lib/library";
+
+test("the Quran study tab connects the correct verses to the new readings",()=>{
+ for(const [ref,id] of [["6:158","awaited-sign"],["67:30","receding-water"],["9:33","promise-of-guidance"],["61:9","promise-of-guidance"]]){
+  assert.ok(connectedVerse(ref,[]).readings.some(r=>r.id===id),ref);
+ }
+ assert.ok(connectedVerse("6:158",[]).prayers.some(g=>g.id==="ziyarat-al-yasin"));
+});
 
 function checkSource(s:{name:string;url:string;locator:string}){
  const u=new URL(s.url);

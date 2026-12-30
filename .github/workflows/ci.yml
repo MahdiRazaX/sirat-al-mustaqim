@@ -37,7 +37,9 @@ jobs:
         if: github.event_name == 'pull_request'
         env:
           PLAYWRIGHT_CHROMIUM_EXECUTABLE: /usr/bin/google-chrome
-        run: npm run test:e2e -- tests/e2e/connected-lives.spec.ts tests/e2e/household.spec.ts --workers=2
+        run: |
+          if node -e 'process.exit(Object.keys(require("./apps/web/lib/edition.json")).length === 0 ? 0 : 1)'; then export SIRAT_EMPTY_EDITION=1; fi
+          npm run test:e2e -- tests/e2e/connected-lives.spec.ts tests/e2e/household.spec.ts --workers=2
 
   database:
     name: PostgreSQL editorial permission boundary
