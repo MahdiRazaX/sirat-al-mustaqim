@@ -69,3 +69,12 @@ test("people are searchable in Arabic and Latin and through thematic study links
  assert.deepEqual(householdFor({verse:"3:61",query:"al Rida"}).map(p=>p.id),["rida"]);
  assert.deepEqual(householdFor({study:"absence-birth"}).map(p=>p.id),["askari","mahdi"]);
 });
+
+test("household names, Arabic titles, numbers and transliterations resolve consistently",()=>{
+ for(const q of ["Qaim","al-Qa'im","al-Qāʾim","القائم","الإمام المهدي","Imam Mahdi","Mahdi","Imam 12","12th Imam"]){
+  assert.deepEqual(householdFor({query:q}).map(p=>p.id),["mahdi"],q);
+ }
+ for(const q of ["Husayn","Hussain","Imam Hussein"]) assert.equal(householdFor({query:q})[0]?.id,"husayn",q);
+ for(const q of ["Jaʿfar al-Ṣādiq","Jafar Sadiq","جعفر الصادق"])assert.equal(householdFor({query:q})[0]?.id,"sadiq",q);
+ assert.equal(householdFor({query:"Muhammad"})[0]?.id,"muhammad");
+});

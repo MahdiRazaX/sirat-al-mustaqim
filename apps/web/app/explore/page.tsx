@@ -1,3 +1,4 @@
+import {PeopleResults,peopleResults} from "../../components/people-results";
 import {searchQuranStories,storyPath} from "../../lib/quran-stories";
 import {observances} from "../../lib/observances";
 import {occasionMatches,occasionLink} from "../../lib/calendar";
@@ -129,7 +130,7 @@ function Results({index,params}:{index:TextIndex;params:URLSearchParams}){
    {near.length>0&&<Themes items={near}/>}
    {linked.length>0&&<details className="fw-fold"><summary>{linked.length} linked Mizan studies</summary><RelatedMizan ids={linked.map(t=>t.id)}/></details>}
    {q&&<nav className="fw-back"><Link prefetch={false} href={"/turath/hadith/?q="+encodeURIComponent(q)}>Search hadith for “<bdi>{q}</bdi>” →</Link><Link href={"/search/?q="+encodeURIComponent(q)}>Search the whole collection →</Link></nav>}
-   {!rows.length&&!near.length&&<p>No match. Try an Arabic fragment, an English word or a reference such as 24:35.</p>}
+   {!rows.length&&!near.length&&<p>{peopleResults(q).length?"No literal verse match. Open a biography above to find related verses, reports and interpretations.":"No match. Try an Arabic fragment, an English word or a reference such as 24:35."}</p>}
    {rows.length>0&&<><details className="fw-fold"><summary>All matching references</summary><div className="fw-numbers">{rows.map(r=><Link prefetch={false} key={r.ref} href={qlink(r.ref)}>{r.ref}</Link>)}</div></details>
     {rows.slice(start,start+6).map(r=><div key={r.ref}>
       {item&&<p className="fw-muted">Matching word positions · {r.phrases.flatMap((p,j)=>p===item.key?[(j+1)+"–"+(j+2)]:[]).join(", ")}</p>}
@@ -163,6 +164,7 @@ export default async function Index({searchParams}:Props){
    <input id="verse-query" type="search" required dir="auto" name="q" placeholder="24:35, نور, the unseen…" defaultValue={params.get("ref")||params.get("q")||params.get("word")||params.get("pair")||""} maxLength={120}/>
    <button>Explore</button>
   </form>
+  <PeopleResults query={query}/>
   {!!(guides.length||dates.length)&&<nav className="fw-back" aria-label="Stories and dates">
    {guides.slice(0,3).map(s=><Link key={s.id} prefetch={false} href={storyPath(s.id)}>Quran story · {s.title}</Link>)}
    {guides.length>3&&<Link href={"/quran/stories/?q="+encodeURIComponent(query)}>All {guides.length} stories →</Link>}

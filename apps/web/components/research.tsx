@@ -1,5 +1,6 @@
 "use client";
 
+import {PeopleResults} from "./people-results";
 import {CollectionMatches} from "./turath-matches";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -36,6 +37,7 @@ export function SearchPage() {
         <Link key={term} href={"/search/?q=" + encodeURIComponent(term)}>{term}</Link>)}
     </nav>
     {query && <h2 className="search-heading">Results for “<bdi>{query}</bdi>”</h2>}
+    {!exact&&<PeopleResults query={query}/>}
     {exact && reference && chapter && <section className="exact-verse" aria-label="Exact Quran match">
       <h2>Quran {exact} · {chapter.name}</h2>
       <nav className="study-links" aria-label="Read this verse">

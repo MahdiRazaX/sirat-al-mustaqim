@@ -107,7 +107,7 @@ export function occasionReading(id:string){
  }
  const people=household.filter(p=>occasions(p.id).includes(id));
  if(!links.length&&people.length){
-  for(const person of people)add("Timeline · "+person.name,"/timeline/imams/#"+person.id);
+  for(const person of people)add("Biography · "+person.name,person.href);
  }
  return {question:context.question,links,people};
 }

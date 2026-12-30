@@ -18,11 +18,9 @@ export function CollectionMatches({query}:{query:string}){
  const found=query?findTexts(query):null;
  const links=found?[...found.texts.map(p=>({section:p.section==="Ziyarat"?"ziyarat":"duas",url:indexURL(p),label:p.title})),
   ...found.entries.map(e=>({section:sectionOf(e.category),url:cardURL(e),label:e.title}))]:[];
- const people=query.length>1?householdFor({query}):[];
- if(found&&!links.length&&!people.length)return null;
+ if(found&&!links.length)return null;
  return <section><h2 className="search-heading">Books, duas and ziyarat</h2>
   <nav className="study-links" aria-label="Turath reading results">
-    {people.map(p=><Link prefetch={false} key={p.id} href={p.href}>{p.name}</Link>)}
     {links.slice(0,4).map(l=><Link key={l.url} href={l.url} prefetch={false}>{l.label}</Link>)}
     {Object.entries(sections).map(([s,title])=>{
       const count=links.filter(l=>l.section===s).length;
