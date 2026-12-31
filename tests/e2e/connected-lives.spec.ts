@@ -52,7 +52,7 @@ for(const width of [320,390,768,1440]){
  test("Find a commentary by verse at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".ve-groups a")).toHaveCount(28);
+  await expect(page.locator(".ve-groups a")).toHaveCount(34);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#taf-query").fill("٣:٦١");
   await page.locator(".ve-index form button").click();
@@ -483,8 +483,8 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Moses, Aaron and the Tradition of Rank"})});
   await expect(group.locator("a")).toHaveCount(4);
-  await expect(page.locator(".taf-coverage")).toContainText("28 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("60 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("34 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("56 still lack one");
   for(const [ref,phrase] of [
    ["7:142","Aaron’s deputyship"],["20:29","What does Moses request"],["20:30","A named brother"],["20:32","Sharing Moses’ affair"]
   ]){
@@ -551,7 +551,7 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Inheritance and Fāṭimah’s Fadak claim"})});
   await expect(group.locator("a")).toHaveCount(3);
-  await expect(page.locator(".taf-coverage")).toContainText("28 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("34 in-context close readings");
   for(const [ref,id,phrase] of [["19:6","majma-19-6","Zechariah’s two inheritances"],["27:16","majma-27-16","What did Solomon inherit?"],["4:7","majma-4-7","Women’s shares"]]){
    await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
    const result=page.locator(".ve-index ol li a");
@@ -621,5 +621,44 @@ for(const width of [320,390,1280,1440]){
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#alyasa .fb-fit").filter({hasText:"Directly relevant"}).locator("a").click();
   await expect(page).toHaveURL(/\/book\/alyasa-and-the-sign\/$/);
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Follow new promise, justice and future close readings at "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/quran/tafsir/");
+  await expect(page.locator(".taf-coverage")).toContainText("34 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("21 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("56 still lack one");
+  for(const [ref,phrase,link,id] of [
+   ["49:6","Before accepting a report","https://sunnah.com/muslim:2771","almizan-49-6"],
+   ["49:9","Reconciliation without erasing responsibility","https://sunnah.com/bukhari:2704","almizan-49-9"],
+   ["19:54","Which Ismāʿīl","https://thaqalayn.com/ar/hadith/24/2/19/3",""],
+   ["33:23","Covenant and conduct","https://najafdesertlibrary.com/tafsir/qummi/33/23","almizan-33-23"],
+   ["27:83","A selective gathering","https://najafdesertlibrary.com/tafsir/qummi/27/83","almizan-27-83"],
+   ["9:33","The mission’s promise","https://thaqalayn.com/hadith/39/2/55/16","almizan-9-33"],
+  ]){
+   await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
+   const result=page.locator(".ve-index ol li a");
+   await expect(result).toHaveCount(1);
+   await expect(result).toContainText(phrase);
+   await expect(result).toHaveAttribute("href","/quran/"+ref.replace(":","/")+"/#tafsir");
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+    await result.click();
+    const note=page.locator(".ve-note");
+    await expect(note.getByRole("heading",{name:"Ibn Kathīr",exact:true})).toBeVisible();
+    await expect(note.getByRole("heading",{name:"Nūr al-Qurʾān",exact:true})).toBeVisible();
+    await expect(note.locator('a[href="'+link+'"]')).toBeVisible();
+    if(id){
+     await note.locator("details summary").click();
+     await expect(note.locator("details")).toContainText(id);
+    }
+    await expect(note).toContainText("Independent review pending");
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   }
+  }
  });
 }

@@ -2,7 +2,7 @@ import Link from "next/link";
 import {type StudyEvidence,type CloseReading} from "../lib/verse-evidence";
 
 export function ReadTogether({note}:{note:CloseReading}){
- const checked=note.supplementalContext?.map(s=>s.checked).sort().at(-1)??"2026-12-30";
+ const checked=note.supplementalContext?.map(s=>s.checked).sort().at(-1)??note.checked??"2026-12-30";
  return <section className="ve-note">
   <small>Close reading · AI analysis · {checked}</small>
   <h3>{note.title}</h3>
