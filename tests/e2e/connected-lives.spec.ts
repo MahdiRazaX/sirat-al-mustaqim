@@ -169,7 +169,7 @@ for(const width of [320,1440]){
   await page.setViewportSize({width,height:855});
   await page.goto("/book/stories/");
   await page.locator(".fb-filters select").selectOption("audited");
-  await expect(page.locator(".fb-survey ol>li")).toHaveCount(7);
+  await expect(page.locator(".fb-survey ol>li")).toHaveCount(11);
   const row=page.locator("#garden");
   await expect(row).toContainText("Open proposal");
   await row.locator("summary").click();
@@ -398,5 +398,31 @@ for(const width of [320,390,1280,1440]){
   await other.getByRole("link",{name:"Read this record"}).click();
   await expect(page.locator(".rr")).toContainText("ḥasan gharīb; Darussalam · ḍaʿīf");
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Read four distinct narrative source comparisons at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/book/stories/");
+  await page.locator(".fb-filters select").selectOption("audited");
+  await expect(page.locator(".fb-survey ol>li")).toHaveCount(11);
+  for(const [id,guide,phrase,source] of [
+    ["two-gardens","two-gardens","dividing or sharing","https://thaqalayn.com/hadith/29/1/39/9"],
+    ["qarun","qarun","family is adequately provided for","https://thaqalayn.com/hadith/4/1/7/2"],
+    ["pharaoh-believer","pharaoh-believer","No direct quotation of 40:28 by Zaynab","https://sunnah.com/bukhari:3678"],
+    ["pharaoh-wife","asiya","39:42, not 28:9 or 66:11","https://sunnah.com/bukhari:3433"],
+  ]){
+   const row=page.locator("#"+id);
+   await row.locator("summary").click();
+   await expect(row).toContainText(phrase);
+   await expect(row.locator('a[href="'+source+'"]')).toBeVisible();
+   await row.locator('a[href="/quran/stories/'+guide+'/"]').click();
+   await expect(page.locator(".qs a[href='/book/stories/#"+id+"']")).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+   await page.locator(".qs a[href='/book/stories/#"+id+"']").click();
+   await expect(page).toHaveURL(new RegExp("/book/stories/#"+id+"$"));
+  }
  });
 }
