@@ -144,7 +144,8 @@
     "gloss": "A supporting minister",
     "grammar": "The noun describes a role Moses asks God to create for him. The next verse names Aaron.",
     "parallel": "20:32",
-    "reading": "Assistance and participation clarify the analogy. The duration of a commission and succession after death are separate questions."
+    "reading": "Assistance and participation clarify the analogy. The duration of a commission and succession after death are separate questions.",
+    "deep": "manzilah"
   },
   "succession": {
     "verse": "26:214",
@@ -162,7 +163,8 @@
     "gloss": "A representative",
     "grammar": "The singular noun follows the number twelve. The covenant concerns the Children of Israel.",
     "parallel": "7:160",
-    "reading": "A shared number makes comparison possible. It cannot identify later leaders without evidence connecting the two groups."
+    "reading": "A shared number makes comparison possible. It cannot identify later leaders without evidence connecting the two groups.",
+    "deep": "twelve-successors"
   },
   "fadak": {
     "verse": "27:16",
@@ -171,7 +173,8 @@
     "gloss": "And inherited",
     "grammar": "The completed verb names Solomon as heir and David as predecessor. What passed between them is left unstated.",
     "parallel": "19:6",
-    "reading": "The same root can raise a question about family property or an inherited role. The legal status of a particular estate needs its own evidence."
+    "reading": "The same root can raise a question about family property or an inherited role. The legal status of a particular estate needs its own evidence.",
+    "deep": "fadak"
   },
   "divine-justice": {
     "verse": "4:40",
@@ -234,7 +237,8 @@
     "gloss": "He will inherit from me",
     "grammar": "The suffix refers to the speaker. A second verb brings the family of Jacob into view.",
     "parallel": "27:16",
-    "reading": "Two lines of inheritance appear together. Ask what could pass through each before assuming that both concern only property."
+    "reading": "Two lines of inheritance appear together. Ask what could pass through each before assuming that both concern only property.",
+    "deep": "context-19-6"
   },
   "context-2-177": {
     "verse": "2:177",
@@ -270,7 +274,8 @@
     "gloss": "My brother",
     "grammar": "The suffix marks the speaker’s relationship to Aaron, who is named immediately before it.",
     "parallel": "20:29",
-    "reading": "Kinship identifies the man in Moses’ request. An analogy elsewhere can transfer a duty without transferring a biological relationship."
+    "reading": "Kinship identifies the man in Moses’ request. An analogy elsewhere can transfer a duty without transferring a biological relationship.",
+    "deep": "manzilah"
   },
   "context-20-32": {
     "verse": "20:32",
@@ -279,7 +284,8 @@
     "gloss": "Let him share",
     "grammar": "A request with a singular object asks for another person to take part in the speaker’s task.",
     "parallel": "7:142",
-    "reading": "Sharing a task alongside Moses and acting in his absence are distinct arrangements. Neither expression tells us what happens after death."
+    "reading": "Sharing a task alongside Moses and acting in his absence are distinct arrangements. Neither expression tells us what happens after death.",
+    "deep": "manzilah"
   },
   "context-21-73": {
     "verse": "21:73",
@@ -413,7 +419,8 @@
     "gloss": "A share",
     "grammar": "The repeated noun assigns a share to both men and women in what relatives leave.",
     "parallel": "4:11",
-    "reading": "The legal principle is broad. Whether a disputed asset belonged to an estate must be established before division."
+    "reading": "The legal principle is broad. Whether a disputed asset belonged to an estate must be established before division.",
+    "deep": "fadak"
   },
   "context-4-83": {
     "verse": "4:83",
