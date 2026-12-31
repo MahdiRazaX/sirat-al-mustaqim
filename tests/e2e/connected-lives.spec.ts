@@ -426,3 +426,29 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Distinguish base, filtered and cumulative assessments at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/mizan/ghadir-khumm/");
+  const matrix=page.locator("#ghadir-khumm-matrix");
+  await expect(matrix).toContainText("Independent scholarly review pending");
+  await expect(matrix.locator("[data-scale-scope]")).toContainText("Base scale · All evidence");
+  await matrix.getByRole("button",{name:"Quran only",exact:true}).click();
+  await expect(matrix.locator("[data-scale-scope=quran]")).toContainText("Filtered scale · Quran only");
+  await expect(matrix.locator("[data-scale-scope=quran]")).toContainText("not the combined finding");
+  await expect(matrix.locator(".subset-result")).toBeVisible();
+  await matrix.getByRole("button",{name:"Return to all evidence"}).click();
+  await expect(matrix.locator("[data-scale-scope=all]")).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  await expect(matrix.getByRole("link",{name:"Cumulative review of this question",exact:false})).toHaveAttribute("href","/turath/dossiers/ghadir-khumm/#review");
+  await matrix.getByRole("link",{name:"Cumulative review of this question",exact:false}).click();
+  await expect(page).toHaveURL(/\/turath\/dossiers\/ghadir-khumm\/#review$/);
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await expect(page.locator("#review")).toContainText("Independent scholarly review pending");
+   await expect(page.locator("#review")).toContainText("Cumulative AI review");
+   await page.locator("#review").getByRole("link",{name:"Open the original scale and evidence filters",exact:false}).click();
+   await expect(page).toHaveURL(/\/mizan\/ghadir-khumm\/#ghadir-khumm-matrix$/);
+  }
+ });
+}

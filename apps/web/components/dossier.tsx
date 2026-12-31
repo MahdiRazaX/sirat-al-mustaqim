@@ -6,7 +6,7 @@ import { comparisonRules, coverageRules, scaleState } from "../lib/mizan";
 import type { VerseStudy } from "../lib/verse-study";
 
 import crossReadings from "../lib/cross-readings.json";
-import { evidenceFor, type EvidenceMode } from "../lib/evidence-views";
+import { evidenceFor, evidenceOptions, type EvidenceMode } from "../lib/evidence-views";
 import { EvidenceSwitch, FilteredSources, ExpandedComparison } from "./compare-evidence";
 import { debateFor } from "../lib/debates";
 import { EvidenceBalance } from "./evidence-balance";
@@ -40,13 +40,23 @@ export function Verdict({study,mode,select}: {study:VerseStudy;mode:EvidenceMode
     {study.edition && <><p className="eyebrow">Updated AI assessment · {study.edition.issued}</p>
       <p>{study.edition.answer}</p><h3>Objection</h3><p>{study.edition.challenge}</p>
       <h3>How to test it</h3><p>{study.edition.test}</p></>}
-    <p>Verdict pending for this edition. You can still check the sources below.</p>
+    <p>Scale withheld: verdict pending for this edition. You can still check the sources below.</p>
+    <p className="credit">Original AI assessment · Independent scholarly review pending.</p>
+    <Link href={"/turath/dossiers/"+study.id+"/#review"}>Check the cumulative review →</Link>
   </section>;
   const {question,winner,loser,review,why,objection,test,records,finding,assessment,open,reassessment,further} = decision;
   return <section id={study.id+"-matrix"} className="verdict" tabIndex={-1}>
     <h2>{question}</h2>
     <p className="study-category">{reassessment.area} · {reassessment.section}</p>
+    <p className="credit">Original AI assessment · Independent scholarly review pending.</p>
+    <nav className="study-links" aria-label="Assessment layers">
+      <Link href={"/turath/dossiers/"+study.id+"/#review"}>Cumulative review of this question →</Link>
+      <Link href="/mizan/review/">All cumulative reviews</Link>
+    </nav>
     <EvidenceSwitch mode={mode} select={select}/>
+    <p className="credit" data-scale-scope={mode}>{mode==="all"
+      ?"Base scale · All evidence in this edition. The separate cumulative review tests this finding against additional research."
+      :"Filtered scale · "+evidenceOptions.find(([id])=>id===mode)?.[1]+". This is a selected subset, not the combined finding or a new cumulative verdict."}</p>
     {mode!=="all" ? <>
       <div className="subset-result" aria-live="polite" data-outcome={view.outcome}>
         <h3>{view.outcome==="open"?"Open on this evidence":view.outcome==="same"?(open?"Argument A leads":"Verdict holds"):(open?"Argument B leads":"Verdict reverses")}</h3>
