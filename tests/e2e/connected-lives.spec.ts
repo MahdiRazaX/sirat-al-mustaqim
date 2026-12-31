@@ -52,7 +52,7 @@ for(const width of [320,390,768,1440]){
  test("Find a commentary by verse at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".ve-groups a")).toHaveCount(25);
+  await expect(page.locator(".ve-groups a")).toHaveCount(28);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#taf-query").fill("٣:٦١");
   await page.locator(".ve-index form button").click();
@@ -483,8 +483,8 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Moses, Aaron and the Tradition of Rank"})});
   await expect(group.locator("a")).toHaveCount(4);
-  await expect(page.locator(".taf-coverage")).toContainText("25 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("63 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("28 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("60 still lack one");
   for(const [ref,phrase] of [
    ["7:142","Aaron’s deputyship"],["20:29","What does Moses request"],["20:30","A named brother"],["20:32","Sharing Moses’ affair"]
   ]){
@@ -540,6 +540,35 @@ for(const width of [320,390,1280,1440]){
   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
    await page.locator("#transmission-audit a[href='/quran/7/142/#tafsir']").click();
    await expect(page.locator(".ve-note")).toContainText("Jābir’s attributed interpretation");
+  }
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Read inheritance evidence and separate title claims at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/quran/tafsir/");
+  const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Inheritance and Fāṭimah’s Fadak claim"})});
+  await expect(group.locator("a")).toHaveCount(3);
+  await expect(page.locator(".taf-coverage")).toContainText("28 in-context close readings");
+  for(const [ref,id,phrase] of [["19:6","majma-19-6","Zechariah’s two inheritances"],["27:16","majma-27-16","What did Solomon inherit?"],["4:7","majma-4-7","Women’s shares"]]){
+   await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
+   const result=page.locator(".ve-index ol li a");
+   await expect(result).toHaveCount(1);
+   await expect(result).toContainText(phrase);
+   await expect(result).toHaveAttribute("href","/quran/"+ref.replace(":","/")+"/#tafsir");
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+    await result.click();
+    const note=page.locator(".ve-note");
+    await expect(note.getByRole("heading",{name:"Ibn Kathīr",exact:true})).toBeVisible();
+    await expect(note.getByRole("heading",{name:"Nūr al-Qurʾān",exact:true})).toBeVisible();
+    await note.locator("details summary").click();
+    await expect(note.locator("details")).toContainText(id);
+    await expect(note.locator('a[href="/timeline/household/fatima/"]')).toBeVisible();
+    await expect(note.locator('a[href="/mizan/fadak/"]')).toBeVisible();
+   }
   }
  });
 }
