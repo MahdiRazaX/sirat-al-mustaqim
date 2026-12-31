@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {topics} from "../../apps/web/lib/topics";
 import {chapters} from "../../apps/web/lib/chapters";
-import {notesById,mainWords,concordance,rootPath,relatedTo} from "../../apps/web/lib/words";
+import {notesById,mainWords,concordance,rootPath,relatedTo,extendedFor} from "../../apps/web/lib/words";
 import {guides} from "../../apps/web/lib/word-guides";
 import {buildTextIndex} from "../../apps/web/lib/text-study";
 import {debates} from "../../apps/web/lib/debates";
@@ -85,12 +85,14 @@ test("four new readings distinguish lexical forms, shared reports and actual cla
   for(const [id,refs] of expected){
     assert.deepEqual(guides[id].context.map(([ref,,pos])=>[ref,pos]),refs);
     assert.equal(relatedTo(id)[0],id);
-    assert.equal(notesById.get(id)?.deep,id);
+    assert.equal(extendedFor(id),id);
+    assert.equal(notesById.get(id)?.deep,undefined);
     assert.equal(guides[id].sunni.sources.some(([title])=>title.startsWith("Ibn Kathīr")),true);
     assert.equal(guides[id].shia.sources.some(([title])=>title.startsWith("Nūr")),true);
   }
   for(const [id,deep] of [["context-4-7","fadak"],["context-20-30","manzilah"],["context-20-32","manzilah"]]){
-    assert.equal(notesById.get(id)?.deep,deep);
+    assert.equal(extendedFor(id),deep);
+    assert.equal(notesById.get(id)?.deep,undefined);
     assert.ok(relatedTo(deep).includes(id));
   }
   assert.match(guides.fadak.shia.text,/ḥasan \(Mirʾāt 3\/132\)/);

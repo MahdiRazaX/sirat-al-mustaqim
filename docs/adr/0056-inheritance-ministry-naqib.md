@@ -11,7 +11,7 @@ Link 4:7, 20:30 and 20:32 to their extended guides; preserve the existing
 7:142 link to the khalīfah reading as well as the new rank guide's link back
 to 7:142. Each guide's primary Mizan link must lead to its own question
 rather than the first related topic. No new debate, source edition, vote,
-assessment, Quran text, licensed content, rights or feed changes.
+assessment, Quran text, licensed content, rights or feed changes. The navigation association lives in a separate map, not in the pinned word-note JSON. An initial PR test detected stale cumulative dossier pins after changing the note metadata; the note bytes were restored rather than refreshing or weakening any pins. The cumulative and chain tests must pass unchanged.
 
 ## In-context sources and findings
 

@@ -28,9 +28,17 @@ export const mainWords=[
 ] as const;
 export const termPath=(id:string)=>"/dalalah/"+id+"/";
 export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(id)?.verse===verse);
+// Navigation metadata is separate from the pinned evidence note. Altering the
+// note itself would invalidate its cumulative dossier, even for a link-only edit.
+const extendedLinks:Record<string,string>={
+  fadak:"fadak","context-19-6":"context-19-6","context-4-7":"fadak",
+  manzilah:"manzilah","context-20-30":"manzilah","context-20-32":"manzilah",
+  "twelve-successors":"twelve-successors"
+};
+export const extendedFor=(id:string)=>extendedLinks[id]??notesById.get(id)?.deep;
 const also:Record<string,string[]>={rijs:["purification"],jaail:["context-2-30","imamate"],manzilah:["context-7-142"],fadak:["context-19-6"],"context-19-6":["fadak"]};
 export const relatedTo=(key:string)=>[...new Set([
-  ...(notesById.has(key)?[key]:[]),...(also[key]??[]),...Array.from(notesById).filter(([id,note])=>id===key||note.deep===key).map(([id])=>id)
+  ...(notesById.has(key)?[key]:[]),...(also[key]??[]),...Array.from(notesById).filter(([id])=>id===key||extendedFor(id)===key).map(([id])=>id)
 ])];
 export const versePath=(ref:string)=>"/explore/?ref="+ref;
 export const grammarPath=(ref:string)=>{
