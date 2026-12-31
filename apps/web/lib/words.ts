@@ -18,6 +18,9 @@ export const mainWords=[
   ["imamate","Imām","Leader","Abraham"],
   ["religion-promise","Li-yuẓhirahu","To make it prevail","The promised outcome"],
   ["saqifah","Shūrā","Consultation","Saqīfah"],
+  ["context-16-44","Li-tubayyina","So that you explain","Revelation and guidance"],
+  ["context-21-73","Yahdūna","They guide","Leadership by command"],
+  ["context-32-24","Ṣabarū","They persevered","Leadership and patience"],
 ] as const;
 export const termPath=(id:string)=>"/dalalah/"+id+"/";
 export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(id)?.verse===verse);

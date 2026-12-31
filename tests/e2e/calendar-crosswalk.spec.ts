@@ -10,7 +10,7 @@ test("calendar comparisons link both ways without merging dates",async({page})=>
   await expect(compare.getByRole("link",{name:/17 Rabīʿ I/})).toHaveCount(1);
   await compare.getByRole("link",{name:/12 Rabīʿ I/}).click();
   await expect(page).toHaveURL(/event=mawlid-12/);
-  const annual=page.getByRole("region",{name:"Annual calendar comparison"});
+  const annual=page.getByRole("region",{name:"Annual calendar comparison"}).filter({hasText:"The reading records 12 Rabīʿ I"});
   await expect(annual).toContainText("The reading records 12 Rabīʿ I");
   await expect(annual.getByRole("link",{name:/17 Rabi al-Awwal/})).toBeVisible();
   await annual.getByText("Sources and limits").click();

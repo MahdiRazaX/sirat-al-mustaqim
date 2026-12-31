@@ -184,3 +184,30 @@ for(const width of [320,1440]){
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Compare calendar dates and source-specific language guides at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/calendar/prophet-birth/");
+  const compare=page.getByRole("region",{name:"Connected calendar comparison"});
+  await expect(compare.getByRole("link",{name:/12 Rabīʿ I/})).toHaveCount(1);
+  await compare.getByRole("link",{name:/12 Rabīʿ I/}).click();
+  await expect(page).toHaveURL(/event=mawlid-12/);
+  const annual=page.getByRole("region",{name:"Annual calendar comparison"}).filter({hasText:"The reading records 12 Rabīʿ I"});
+  await expect(annual).toContainText("The reading records 12 Rabīʿ I");
+  await annual.getByText("Sources and limits").click();
+  await expect(annual.getByRole("link",{name:/Ṣaḥīḥ Muslim 1162e/})).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  await annual.getByRole("link",{name:/17 Rabi al-Awwal/}).click();
+  await expect(page).toHaveURL(/\/calendar\/prophet-birth\/$/);
+  await page.goto("/dalalah/");
+  await expect(page.locator(".dl-index a")).toHaveCount(14);
+  await page.locator("#dl-q").fill("32:24");
+  await page.locator('.dl-index a[href="/dalalah/context-32-24/"]').click();
+  await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
+  await expect(page.locator("main")).toContainText("recitation distinction, not a digital alteration");
+  await expect(page.locator("main a[href='https://quran.ksu.edu.sa/tafseer/qortobi/sura32-aya24.html']")).toBeVisible();
+  await expect(page.locator("#weigh")).toContainText("sufficient condition");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+ });
+}
