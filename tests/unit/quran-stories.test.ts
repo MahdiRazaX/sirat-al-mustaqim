@@ -36,6 +36,7 @@ test("each study link points to a registered reading, dossier, biography or repo
  const permitted=new Set([
   ...topics.flatMap(s=>["/mizan/"+s.id+"/","/turath/dossiers/"+s.id+"/"]),
   ...stories.map(s=>"/turath/stories/"+s.id+"/"),
+  "/turath/stories/karbala/#zaynab",
   ...household.map(s=>s.href),...studies.map(s=>"/explore/"+s.id+"/"),
   ...researchGuides.map(s=>"/turath/reading/"+s.id+"/"),
   ...Object.keys(surveyAudits).map(id=>"/book/stories/#"+id),
@@ -62,19 +63,29 @@ test("story lookup supports Arabic, transliteration, groups and verse ranges wit
 
 
 test("source-specific survey audits point to a matching narrative guide and back",()=>{
- assert.equal(quranStories.length,45);
- assert.equal(Object.keys(surveyAudits).length,7);
+ assert.equal(quranStories.length,48);
+ assert.equal(Object.keys(surveyAudits).length,11);
  for(const [id,audit] of Object.entries(surveyAudits)){
   const proposal=narrativeSurvey.find(x=>x.id===id);
   assert.ok(proposal);
   const guide=storyForId(audit.guide)!;
   assert.ok(guide.links.some(([,href])=>href==="/book/stories/#"+id));
-  assert.ok(audit.people.every(p=>household.some(h=>h.href===p.href)));
+  assert.ok(audit.people.every(p=>household.some(h=>h.href===p.href)||p.href==="/turath/stories/karbala/#zaynab"));
   assert.match(audit.checked,/^(30|31) December 2026$/);
   assert.ok(audit.context&&audit.comparison&&audit.challenge&&audit.sources.length>=4);
   for(const source of audit.sources)assert.ok(source.name&&source.locator&&new URL(source.url).protocol==="https:");
   assert.ok(verseKeys(proposal.verses).some(ref=>storiesForVerse(ref).includes(guide)));
  }
+ assert.match(surveyAudits["two-gardens"].challenge,/twenty|pilgrimage counts/);
+ assert.match(surveyAudits["two-gardens"].challenge,/dividing or sharing/);
+ assert.match(surveyAudits.qarun.comparison,/family is adequately provided for/);
+ assert.match(surveyAudits.qarun.challenge,/do not fix any universal ratio/);
+ assert.match(surveyAudits["pharaoh-believer"].challenge,/No direct quotation of 40:28 by Zaynab/);
+ assert.match(surveyAudits["pharaoh-wife"].comparison,/39:42, not 28:9 or 66:11/);
+ assert.ok(storiesForVerse("18:35").some(x=>x.id==="two-gardens"));
+ assert.ok(storiesForVerse("28:77").some(x=>x.id==="qarun"));
+ assert.ok(storiesForVerse("40:28").some(x=>x.id==="pharaoh-believer"));
+ assert.ok(storiesForVerse("66:11").some(x=>x.id==="asiya"));
  assert.match(surveyAudits.cave.comparison,/ḥasan.*weak/);
  assert.match(surveyAudits.barrier.challenge,/not independent attestations/);
  assert.match(surveyAudits.petition.challenge,/majhūl/);

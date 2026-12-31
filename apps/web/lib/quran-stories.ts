@@ -179,7 +179,7 @@ export const quranStories:QuranStory[]=[
     "What does she ask to be near, and what does she ask to leave behind?","66:11",[
       p("28:8–9","A child in the palace","When Pharaoh’s household finds the child, Pharaoh’s wife argues for his life. She imagines the possibility of taking him in as a son."),
       p("66:11","A prayer for rescue","In her prayer she asks God to rescue her from Pharaoh and his actions. The verse presents her as an example for believers. It identifies her by relationship. The name Āsiyah appears in the report linked below.")
-    ],["mother-of-musa","musa","maryam"],[["Ṣaḥīḥ al-Bukhārī 3433 · The name Āsiyah","https://sunnah.com/bukhari:3433"]]),
+    ],["mother-of-musa","musa","maryam","pharaoh-believer"],[["Ṣaḥīḥ al-Bukhārī 3433 · The name Āsiyah","https://sunnah.com/bukhari:3433"],["Source comparison · Āsiyah and Zaynab","/book/stories/#pharaoh-wife"],["Zaynab and the captives","/turath/stories/karbala/#zaynab"]]),
   entry("mother-of-musa","The mother of Mūsā","أم موسى","A promise by the river","Moses Musa sister river Pharaoh mother of Musa",["women","lessons"],
     "Which decisions by the women of this household bring mother and child together again?","28:7",[
       p("28:7–9","A frightening instruction","The mother of Prophet Mūsā (peace be upon him) receives a promise that her son will return. The next scene places him in Pharaoh’s household, where a woman pleads for his life."),
@@ -244,6 +244,24 @@ export const quranStories:QuranStory[]=[
       p("76:8–10","Giving without repayment","They feed the vulnerable despite the value of the food and seek God's pleasure rather than recognition or payment. The words do not identify the donors by name."),
       p("76:11–12","The answer to sincerity","The final verses describe divine protection, joy and reward for their patience. Later accounts linking the meal to the Prophet's family require separate evaluation.")
     ],["giving","purification","garden-harvest"],[["Source comparison · Variants of the household meal","/book/stories/#meal"],["Biography · Fāṭimah al-Zahrāʾ","/timeline/household/fatima/"],["Biography · Imam ʿAlī","/timeline/household/ali/"]]),
+  entry("two-gardens","Two men and two gardens","صاحب الجنتين","When wealth seems permanent","two gardens vineyards orchard owner rich wealth Hasan",["parables","lessons"],
+    "What is the difference between possessing wealth and treating it as a guarantee?","18:35",[
+      p("18:32–36","The owner’s confidence","One of two men has fruitful gardens and other resources. He assumes his possessions will not perish and doubts the Hour."),
+      p("18:37–41","The companion’s answer","The companion recalls human creation and reminds the owner that prosperity depends on God. He challenges the assumption that the gardens will remain."),
+      p("18:42–44","Security lost","The destruction of the property removes the owner's imagined protection; the passage ends by returning authority and lasting reward to God.")
+    ],["garden-harvest","giving","qarun"],[["Source comparison · Al-Ḥasan’s generosity","/book/stories/#two-gardens"],["Biography · Imam al-Ḥasan","/timeline/household/hasan/"]]),
+  entry("qarun","Qārūn and his wealth","قارون","What wealth is for","Qarun Karun Korah treasure wealthy charity Baqir",["nations","lessons"],
+    "What does the counsel in 28:77 say about both this life and the next?","28:77",[
+      p("28:76–77","Wealth and responsibility","Qārūn possesses immense wealth and is counselled not to exult in it. He is urged to use it for the next life, remember his worldly share, do good and avoid corruption."),
+      p("28:78–80","Two standards of value","He ascribes his fortune to his own knowledge. Some people admire his prosperity; those given knowledge direct attention to the greater reward."),
+      p("28:81–82","A reversal","Qārūn loses what he trusted. Those who had admired his position reconsider their assumptions about prosperity.")
+    ],["musa","two-gardens","giving"],[["Source comparison · Al-Bāqir on charity and dependants","/book/stories/#qarun"],["Biography · Imam al-Bāqir","/timeline/household/baqir/"]]),
+  entry("pharaoh-believer","A believer in Pharaoh’s court","مؤمن آل فرعون","Reasoning in the face of power","believer pharaoh court Musa concealed faith defend Zaynab Abu Bakr",["nations","lessons"],
+    "How does the believer challenge the treatment of Mūsā without assuming his listeners already accept his message?","40:28",[
+      p("40:28–29","An objection","A believer associated with Pharaoh’s people, whose faith has been concealed, asks why Mūsā should be harmed for proclaiming his Lord and bringing signs."),
+      p("40:30–35","Lessons of earlier generations","He warns his community by recalling earlier peoples and their rejection of messengers, including the uncertainty after Yūsuf."),
+      p("40:36–45","A competing claim to guidance","Pharaoh challenges the message, while the believer calls his people to follow a different path and entrusts his concern to God.")
+    ],["musa","asiya","justice"],[["Source comparison · Defence and later analogies","/book/stories/#pharaoh-believer"],["Zaynab and the captives","/turath/stories/karbala/#zaynab"],["Biography · Imam Zayn al-ʿĀbidīn","/timeline/household/sajjad/"]]),
   entry("good-word","A good word","الكلمة الطيبة","The roots of a tree","roots tree fruit speech good word",["parables","lessons"],
     "What might fruit that returns season after season suggest about a kind word?","14:24",[
       p("14:24–25","A living comparison","The passage invites the reader to picture a rooted tree whose branches reach upwards. Its repeated fruitfulness adds a sense of time to the comparison."),
