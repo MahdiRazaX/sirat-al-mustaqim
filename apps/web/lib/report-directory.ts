@@ -1,11 +1,13 @@
 import {passages} from "./passage-readings";
-import locations from "./report-register.json";
+import baseLocations from "./report-register.json";
+import {trustReportLocations} from "./trust-report-audits";
 import { readings } from "./report-notes";
 import {transmissionAudits} from "./report-transmission-audits";
 import { evidenceKey } from "./evidence-search";
 import { topics } from "./topics";
 import { verseReference, westernDigits } from "./quran-reference";
 
+const locations=[...baseLocations,...trustReportLocations.filter(r=>!baseLocations.some(b=>b.id===r.id))];
 const byStudy=new Map(topics.map(topic=>[topic.id,topic]));
 export const reports=locations.map(record=>{
   const passage=passages.get(record.id);

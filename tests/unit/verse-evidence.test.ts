@@ -108,13 +108,15 @@ test("unity, trust and Ghadīr readings audit four exact supplemental locators w
   const audit=n.supplementalContext?.find(x=>x.id===id);
   assert.equal(audit?.checked,"2026-12-31");
   assert.match(audit?.note??"",/^In-context Arabic reading/);
-  assert.ok(n.related?.every(x=>/^\/(quran|mizan)\//.test(x.href)));
+  assert.ok(n.related?.every(x=>/^\/(quran|mizan|turath\/reports)\//.test(x.href)));
   assert.ok(n.related?.length);
  }
  assert.match(notesByVerse["3:103"].test,/both converge at al-Aʿmash/);
  assert.match(notesByVerse["4:58"].test,/does not expressly quote 4:58/);
+ assert.ok(notesByVerse["4:58"].related?.some(x=>x.href==="/turath/reports/?study=context-4-58&level=notes"));
  assert.match(notesByVerse["5:3"].test,/explicitly excludes Abū al-Jārūd/);
  assert.match(notesByVerse["5:3"].test,/direct contrary evidence/);
  assert.match(notesByVerse["33:6"].test,/Darussalam grades this route ḍaʿīf/);
  assert.match(notesByVerse["33:6"].test,/without the awlā question/);
 });
+

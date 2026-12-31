@@ -52,10 +52,10 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
       <h2>How the index is weighted</h2>
       <p>These counts describe documentation in this index. A route, passage check or named grade is evidence about the record’s documentation, not a conclusion about authenticity.</p>
       <ul>
-       <li><strong>{readings.size}</strong> close readings with a finding and limitation</li>
+       <li><strong>{readingCount}</strong> close readings with a finding and limitation</li>
        <li><strong>{routeCount}</strong> of {reports.length} records show at least one selected transmission route</li>
        <li><strong>{passageCount}</strong> records include an Arabic passage check</li>
-       <li><strong>{gradeCount}</strong> records carry a named grade in the linked edition</li>
+       <li><strong>{gradeCount}</strong> records carry a grading or collection attribution (not necessarily an individual grade)</li>
       </ul>
     </section>
     <form action={path} role="search" key={JSON.stringify([query,tradition,level,study?.id])}>
@@ -68,7 +68,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
       <button type="submit">Search</button>
     </form>
     <nav aria-label="Browse reports"><Link href={path}>Clear filters</Link>
-      {[["2:124","Divine appointment"],["3:61","Mubāhalah"],["Ghadir","Ghadir"],["33:33","Purification"],["Succession","Succession"]].map(([v,label])=>
+      {[["2:124","Divine appointment"],["3:61","Mubāhalah"],["Ghadir","Ghadir"],["33:33","Purification"],["Succession","Succession"],["4:58","Trust and succession"]].map(([v,label])=>
         <Link key={v} href={path+"?q="+encodeURIComponent(v)}>{label}</Link>)}</nav>
     <h2 id="reports-found" tabIndex={-1}>{total>1?(offset+1)+"–"+Math.min(offset+size,results.length)+" of ":""}{results.length} {results.length===1?"record":"records"}</h2>
     {pager}
@@ -82,6 +82,6 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
       </Link>)}</div>
     {pager}
     {total>1&&<a className="back-search" href="#report-search">↑ Change filters</a>}
-    <p className="rr-fine">Bibliography as of 27 December 2026. Links include themed reading suggestions. A shared topic does not establish a shared wording or an independent witness.</p>
+    <p className="rr-fine">Baseline bibliography 27 December 2026; supplementary audits are dated individually. Links include themed reading suggestions. A shared topic does not establish a shared wording or an independent witness.</p>
   </article>;
 }
