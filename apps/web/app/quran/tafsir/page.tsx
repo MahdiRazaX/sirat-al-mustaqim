@@ -22,6 +22,8 @@ const subjects=[
  ["Moses, Aaron and the Tradition of Rank",["7:142","20:29","20:30","20:32"]],
  ["Inheritance and Fāṭimah’s Fadak claim",["19:6","27:16","4:7"]],
  ["Trust, promises and reconciliation",["49:6","49:9","19:54","33:23"]],
+ ["Justice and impartial testimony",["4:135","5:8"]],
+ ["Consultation and authority",["3:159","42:38"]],
  ["The promised future and return",["9:33","27:83"]]
 ] as const;
 // Every extended reading must remain visible, including a future reading not yet assigned a subject.

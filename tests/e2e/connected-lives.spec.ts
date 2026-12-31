@@ -483,8 +483,8 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Moses, Aaron and the Tradition of Rank"})});
   await expect(group.locator("a")).toHaveCount(4);
-  await expect(page.locator(".taf-coverage")).toContainText("34 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("56 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("38 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("50 still lack one");
   for(const [ref,phrase] of [
    ["7:142","Aaron’s deputyship"],["20:29","What does Moses request"],["20:30","A named brother"],["20:32","Sharing Moses’ affair"]
   ]){
@@ -551,7 +551,7 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Inheritance and Fāṭimah’s Fadak claim"})});
   await expect(group.locator("a")).toHaveCount(3);
-  await expect(page.locator(".taf-coverage")).toContainText("34 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("38 in-context close readings");
   for(const [ref,id,phrase] of [["19:6","majma-19-6","Zechariah’s two inheritances"],["27:16","majma-27-16","What did Solomon inherit?"],["4:7","majma-4-7","Women’s shares"]]){
    await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
    const result=page.locator(".ve-index ol li a");
@@ -629,9 +629,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("34 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("21 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("56 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("38 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("27 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("50 still lack one");
   for(const [ref,phrase,link,id] of [
    ["49:6","Before accepting a report","https://sunnah.com/muslim:2771","almizan-49-6"],
    ["49:9","Reconciliation without erasing responsibility","https://sunnah.com/bukhari:2704","almizan-49-9"],
@@ -656,6 +656,47 @@ for(const width of [320,390,1280,1440]){
      await note.locator("details summary").click();
      await expect(note.locator("details")).toContainText(id);
     }
+    await expect(note).toContainText("Independent review pending");
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   }
+  }
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Justice and consultation: compare exact evidence and reciprocal verses at "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/quran/tafsir/");
+  await expect(page.locator(".taf-coverage")).toContainText("38 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("27 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("50 still lack one");
+  for(const group of ["Justice and impartial testimony","Consultation and authority"]){
+   await expect(page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:group,exact:true})}).locator("a")).toHaveCount(2);
+  }
+  for(const [ref,phrase,link,related] of [
+   ["4:135","Justice even against oneself","https://thaqalayn.com/hadith/2/1/66/9","/quran/5/8/#tafsir"],
+   ["5:8","Justice despite hostility","https://sunnah.com/muslim:1623h","/quran/4/135/#tafsir"],
+   ["3:159","Prophetic mercy and the scope of consultation","https://sunnah.com/tirmidhi:2822","/quran/42/38/#tafsir"],
+   ["42:38","Mutual consultation and the question of succession","https://sunnah.com/bukhari:7207","/mizan/saqifah/"],
+   ["2:30","Whom is God placing on earth?","https://thaqalayn.com/hadith/1/4/60/2","/quran/42/38/#tafsir"],
+   ["24:55","When is the promise of security fulfilled?","https://thaqalayn.com/hadith/1/4/12/3","/quran/9/33/#tafsir"],
+  ]){
+   await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
+   const result=page.locator(".ve-index ol li a");
+   await expect(result).toHaveCount(1);
+   await expect(result).toContainText(phrase);
+   await expect(result).toHaveAttribute("href","/quran/"+ref.replace(":","/")+"/#tafsir");
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+    await result.click();
+    const note=page.locator(".ve-note");
+    await expect(note.getByRole("heading",{name:"Ibn Kathīr",exact:true})).toBeVisible();
+    await expect(note.getByRole("heading",{name:"Nūr al-Qurʾān",exact:true})).toBeVisible();
+    await expect(note.locator('a[href="'+link+'"]')).toBeVisible();
+    await note.locator("details summary").click();
+    await expect(note.locator("details")).toContainText("almizan-"+ref.replace(":","-"));
+    await expect(note.locator('a[href="'+related+'"]')).toBeVisible();
     await expect(note).toContainText("Independent review pending");
     expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
    }
