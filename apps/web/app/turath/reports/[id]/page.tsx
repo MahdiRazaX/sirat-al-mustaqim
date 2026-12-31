@@ -6,6 +6,7 @@ import Link from "next/link";
 import {notFound} from "next/navigation";
 import {byId,reports,type ReportPage} from "../../../../lib/report-directory";
 import {reportPath} from "../../../../lib/report-path";
+import {biographyPath} from "../../../../lib/people-directory";
 import {readerURL} from "../../../../lib/quran-reference";
 import "../reports.css";
 
@@ -63,7 +64,7 @@ export default async function Report({params}:Props){
     {r.audit&&<section aria-label="Transmission audit" id="transmission-audit">
       <h2>Quran context and further source checks</h2>
       <p><Link href={"/quran/"+r.audit.context.verse.replace(":","/")+"/#tafsir"}>Quran {r.audit.context.verse} · read commentary →</Link></p><p>{r.audit.context.explanation}</p>
-      {!!r.audit.people?.length&&<nav aria-label="People in this report">{r.audit.people.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.name}</Link>)}</nav>}
+      {!!r.audit.people?.length&&<nav aria-label="People in this report">{r.audit.people.map(p=><Link key={p.id} href={biographyPath(p.id)}>{p.name}</Link>)}</nav>}
       <ul>{r.audit.sources.map(source=><li key={source.url}><a href={source.url}>{source.label} ↗</a></li>)}</ul>
       <h3>What could change the reading?</h3><p>{r.audit.test}</p>
       <p className="rr-fine">Original AI analysis · {r.audit.checked} · Digital editions only; print, manuscript and biographical chain collation remain open. Independent review pending. Mizan assessment unchanged.</p>

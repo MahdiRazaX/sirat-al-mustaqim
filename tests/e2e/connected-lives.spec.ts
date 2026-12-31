@@ -339,7 +339,12 @@ for(const width of [320,390,1280,1440]){
   await expect(page.locator(".rr-pair")).toContainText("not imām");
   await expect(page.locator(".rr")).toContainText("al-Behbūdī · ṣaḥīḥ");
   await expect(page.locator("#transmission-audit a[href='/quran/4/58/#tafsir']")).toBeVisible();
-  await expect(page.locator("#transmission-audit a[href='/people/sadiq/']")).toBeVisible();
+  const profile=page.locator("#transmission-audit a[href='/timeline/household/sadiq/']");
+  await expect(profile).toBeVisible();
+  await profile.click();
+  await expect(page.locator(".hh-person h1")).toContainText("al-Ṣādiq");
+  await page.goBack();
+  await expect(page.locator(".rr h1")).toContainText("Who gives the knowledge");
   await expect(page.locator("#transmission-audit")).not.toContainText("Israelite covenant");
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
   const other=page.locator(".rr details").filter({hasText:"Ṣaḥīḥ al-Bukhārī · 4400"});
