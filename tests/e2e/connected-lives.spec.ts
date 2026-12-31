@@ -246,7 +246,7 @@ for(const width of [320,390,1280,1440]){
   await expect(page.locator("main")).toContainText("Unspecified link(s): marfūʿ");
   await expect(page.locator("main")).toContainText("Mirʾāt al-ʿuqūl 6/233");
   await expect(page.locator('a[href="https://thaqalayn.com/hadith/1/4/126/17"]')).toBeVisible();
-  await expect(page.locator('#transmission-audit a[href="/quran/5/12/"]')).toBeVisible();
+  await expect(page.locator('#transmission-audit a[href="/quran/5/12/#tafsir"]')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
  });
 }
