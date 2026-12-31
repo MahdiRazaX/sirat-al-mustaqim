@@ -1,4 +1,8 @@
 import {expect,test} from "@playwright/test";
+import {createHash} from "node:crypto";
+import catalogue from "../../research/editions/catalogue.json";
+import updates from "../../research/editions/updates.json";
+import {validUpdates} from "../../apps/web/lib/research-updates";
 
 for(const width of [320,390,768,1440]){
  test("Find a person and follow the evidence at "+width,async({page})=>{
@@ -430,6 +434,25 @@ for(const width of [320,390,1280,1440]){
 for(const width of [320,390,1280,1440]){
  test("Distinguish base, filtered and cumulative assessments at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
+  // Public Git checkout has an empty licensed edition. Use its public research
+  // catalogue and feed, not the licensed Quran snapshot, for the CI-only reader fixture.
+  if(process.env.SIRAT_EMPTY_EDITION==="1"){
+   const changes=validUpdates(updates,catalogue);
+   const editions=catalogue.map(row=>{
+    const u=changes.find(item=>item.id===row.id);
+    return u?{...row,issued:u.issued,analysis:{...row.analysis,...u.analysis},
+     digest:createHash("sha256").update(JSON.stringify(u)).digest("hex")}:row;
+   });
+   const studies=editions.map(e=>{
+    const [surah,ayah]=e.verse.split(":").map(Number);
+    return {id:e.id,surah,ayah,title:e.question,scope:e.claim,review:"pending",method:e.method,
+     references:e.citations.map(r=>({...r,question:r.work}))};
+   });
+   await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
+  }
+  await page.goto("/mizan/");
+  await expect(page.locator(".study-directory")).toContainText("edition-specific AI scale findings");
+  await expect(page.locator(".study-directory").getByRole("link",{name:"Cumulative reviews",exact:true})).toHaveAttribute("href","/mizan/review/");
   await page.goto("/mizan/ghadir-khumm/");
   const matrix=page.locator("#ghadir-khumm-matrix");
   await expect(matrix).toContainText("Independent scholarly review pending");
