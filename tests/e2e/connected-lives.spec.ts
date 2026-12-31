@@ -48,7 +48,7 @@ for(const width of [320,390,768,1440]){
  test("Find a commentary by verse at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".ve-groups a")).toHaveCount(16);
+  await expect(page.locator(".ve-groups a")).toHaveCount(20);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#taf-query").fill("٣:٦١");
   await page.locator(".ve-index form button").click();
@@ -291,5 +291,36 @@ for(const width of [320,390,1280,1440]){
   await page.locator(".qs a[href='/book/stories/#petition']").click();
   await expect(page).toHaveURL(/\/book\/stories\/#petition$/);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Trace the trust, unity and Ghadīr comparison at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  for(const [ref,title,phrase,source] of [
+   ["3:103","What is the rope of God","both converge at al-Aʿmash","https://sunnah.com/tirmidhi/49/187"],
+   ["4:58","Returning trusts","does not expressly quote 4:58","https://thaqalayn.com/hadith/1/4/59/5"],
+   ["5:3","The completion of religion","direct contrary evidence","https://sunnah.com/bukhari:45"],
+   ["33:6","The Prophet’s precedence","Darussalam grades this route ḍaʿīf","https://sunnah.com/ibnmajah:116"]
+  ]){
+   await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
+   const result=page.locator(".ve-index ol li a");
+   await expect(result).toHaveCount(1);
+   await expect(result).toContainText(title);
+   await expect(result).toHaveAttribute("href","/quran/"+ref.replace(":","/")+"/#tafsir");
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+    await result.click();
+    await expect(page.locator(".ve-note")).toContainText(phrase);
+    await expect(page.locator('.ve-note a[href="'+source+'"]')).toBeVisible();
+    await expect(page.locator(".ve-note")).toContainText("Independent review pending");
+    await expect(page.locator('.ve-note nav[aria-label="Continue this comparison"]')).toBeVisible();
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+   }
+  }
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await page.locator('.ve-note a[href="/quran/5/3/#tafsir"]').click();
+   await expect(page.locator(".ve-note h3")).toContainText("The completion of religion");
+  }
  });
 }

@@ -593,5 +593,283 @@
         "note": "In-context Arabic reading of the 5:67 entry, including recitation and meaning. Al-Ṭabrisī presents non-Ghadīr readings as well as Ghadīr reports and explicitly notes that the same account reaches him through al-Ḥaskānī as in al-ʿAyyāshī. Other cited reports share transmitters; count these as related, not automatically independent. Exact early chains and print variants require further comparison. Digital edition only; print collation pending."
       }
     ]
+  },
+  "3:103": {
+    "title": "What is the rope of God, and does it identify the household?",
+    "context": "3:101 connects adherence to God with the presence of revelation and the Messenger. 3:102 addresses individual piety; 3:103 applies a collective command and recalls reconciliation of former enemies; 3:104–105 concern calling to good and resisting division. The image of a rope names no individual in the verse itself.",
+    "sunni": "Ibn Kathīr’s English abridgement treats the rope as God’s covenant, comparing the use of ḥabl in 3:112, and sees the prohibition of division as binding the community. He connects reconciliation to Aws and Khazraj. The Arabic commentary also records the interpretation of the rope as the Quran; the abridgement does not present every report in the Arabic text. This identifies an object of collective fidelity rather than the method of choosing a ruler.",
+    "shia": "Nūr allows the Quran, the Messenger and his household as complementary means of approaching God; it does not reduce the verse to one exclusive referent. In al-Mīzān the main exposition takes 3:101 and 3:103 together and identifies the rope as the revealed Book, or Book and Prophet, with collective adherence to Book and Sunnah. Its separate report discussion cites al-ʿAyyāshī’s attribution to al-Bāqir identifying the household, then a version of the two-weighty-things tradition. The author connects these as compatible applications, not different Quran wordings.",
+    "test": "Tirmidhī 3788 presents two strands via al-Aʿmash (from ʿAṭiyya through Abū Saʿīd and from Ḥabīb ibn Abī Thābit through Zayd ibn Arqam); both converge at al-Aʿmash, so the combined wording cannot be counted as two independent complete texts. Al-Tirmidhī calls it ḥasan gharīb; Darussalam grades it ṣaḥīḥ. It describes the Book as a rope and specifies the household alongside it. Muslim 2408a, through Yazīd ibn Ḥayyān from Zayd, urges adherence to the Book and reminds the audience of obligations to the household. Its wording is not identical. Al-Nuʿmānī 22/2/2/1, through Mīnā from Jābir ibn ʿAbd Allāh, attributes to the Prophet a reading linking 3:103 and 3:112 to the Book and his designated successor; its digital entry supplies no named grade. This is a different proposition from general unity. Conditional support for the Twelver interpretation comes from the convergence of Book and household in the Sunni and Twelver reports, but naming all twelve or proving their authority requires additional evidence. An independently authenticated explicit identification of the referent in 3:103 would strengthen the claim; a source explaining the application as purely non-exclusive would narrow it.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "locator": "3:102–103 · covenant and communal unity",
+        "url": "https://quran.com/3:103/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 3, §11 · 3:103, invitation to union",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-11-surah-aal-imran-verses-102-109-hold-fast-cord-allah"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn digital verse view",
+        "locator": "Commentary at 3:103",
+        "url": "https://thaqalayn.com/quran/3/103"
+      },
+      {
+        "name": "Ibn Kathīr · Quran.com Arabic commentary",
+        "locator": "3:103 · covenant and Quran",
+        "url": "https://quran.com/en/3%3A103/tafsirs/ar-tafsir-ibn-kathir"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "3:102–110 · بيان and بحث روائي, rope and Thaqalayn",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=3&vr=103"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Sunnah.com Arabic and English",
+        "locator": "3788 · two strands through al-Aʿmash",
+        "url": "https://sunnah.com/tirmidhi/49/187"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+        "locator": "2408a · Zayd ibn Arqam",
+        "url": "https://sunnah.com/muslim:2408a"
+      },
+      {
+        "name": "Al-Nuʿmānī · Kitāb al-Ghayba · Thaqalayn Arabic and English",
+        "locator": "22/2/2/1 · Jābir account, 3:103 and 3:112",
+        "url": "https://thaqalayn.com/hadith/22/2/2/1"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-3-103",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading of 3:102–110, distinguishing the main explanation (بيان) of 3:103 from the report section (بحث روائي). Al-Mīzān also cites a report ascribed to al-Sajjād identifying the Book and another attributed to al-Bāqir identifying the household. The same Abu Saʿīd rope report appears through earlier compilations; citing it in multiple later works does not multiply witnesses. Print collation and individual transmitter evaluations remain open."
+      }
+    ],
+    "related": [
+      {
+        "label": "4:59 · authority and the two weighty things",
+        "href": "/quran/4/59/#tafsir"
+      },
+      {
+        "label": "Hadith al-Thaqalayn · Mizan",
+        "href": "/mizan/thaqalayn/"
+      }
+    ]
+  },
+  "4:58": {
+    "title": "Returning trusts: property, knowledge and the succession of Imams",
+    "context": "4:58 joins the return of trusts (al-amānāt) to their entitled recipients with fair judgment. Read it between the preceding statements about judgment and revelation (4:44–57) and the following obedience/dispute clause (4:59). The verse describes duties; its grammar does not itself give a list of successors.",
+    "sunni": "Ibn Kathīr discusses obligations towards God and towards other people, including undocumented deposits. He cites Ibn Jurayj’s account of the key of the Kaʿbah being restored to ʿUthmān ibn Ṭalḥa, but treats the rule as universal, including in the administration of justice. He records interpretations by earlier commentators connecting the judgment clause to people in authority; neither the key episode nor that interpretation identifies a later ruler.",
+    "shia": "Nūr recounts the same key-restoration narrative and includes spiritual and intellectual trusts as well as property. It explicitly treats leadership entrusted to the household as an application of this general rule. Al-Mīzān’s Arabic exposition ties the prior discussion of concealment of revelation and unfair judgment to an inclusive meaning: truthful knowledge is a trust alongside material deposits. This supplies an interpretive rationale for treating religious knowledge as a trust; the identity of its authorized custodians still needs a report-based argument.",
+    "test": "Bukhārī 4400, attributed to Ibn ʿUmar, records ʿUthmān obtaining the key and entering the sanctuary with the Prophet; it does not itself narrate the revelation of 4:58. Al-Kāfī 1/4/59/1–2 directly apply 4:58 to the Imams passing knowledge and authority to successors. Both share the upper chain al-Ḥusayn ibn Muḥammad → Muʿallā ibn Muḥammad → al-Ḥasan al-Washshāʾ, then diverge. Al-Majlisī grades both weak according to the commonly held view (Mirʾāt 3/179, 3/181); al-Behbūdī did not select them. No. 3 uses a different upper route, reaches al-Riḍā through Muḥammad ibn al-Fuḍayl and is majhūl in Mirʾāt 3/183. No. 5, attributed through ʿAbd Allāh ibn Abī Yaʿfūr to al-Ṣādiq, is graded ṣaḥīḥ by both al-Majlisī (3/182) and al-Behbūdī (vol. 1, pp. 31–32). It describes an Imam knowing and entrusting his successor but does not expressly quote 4:58. Thus evidence for succession practice is stronger in these selected grades than evidence for exclusive exegesis of 4:58. A well-graded direct interpretation with a distinct route or independently documented transfer by a named Imam would strengthen the latter claim. Neither an alternate example of a trust nor an ungraded repeated tradition refutes the broad application.",
+    "editionNote": "No. 1 presents an additional wording in its discussion of 4:59. It is reported wording within this hadith, not the canonical verse used by this reader, and its weak grade is relevant. No change to Quran text or explanation of the origin of the wording is inferred.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "locator": "4:58 · the trust and the order to judge justly",
+        "url": "https://quran.com/4:58/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, §8 · 4:58, deposit and justice",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-nisa-verses-51-59-leaning-injustice-evil-be-avoided"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn digital verse view",
+        "locator": "Commentary at 4:58",
+        "url": "https://thaqalayn.com/quran/4/58"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "4:44–58 · concluding explanation of 4:58",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=4&vr=58"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "locator": "4400 · Ibn ʿUmar, key and entry",
+        "url": "https://sunnah.com/bukhari/64/423"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "1/4/59/1 · al-Bāqir; Mirʾāt 3/179",
+        "url": "https://thaqalayn.com/hadith/1/4/59/1"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "1/4/59/2 · al-Riḍā; Mirʾāt 3/181",
+        "url": "https://thaqalayn.com/hadith/1/4/59/2"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "1/4/59/3 · al-Riḍā; Mirʾāt 3/183",
+        "url": "https://thaqalayn.com/hadith/1/4/59/3"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "1/4/59/5 · al-Ṣādiq; Mirʾāt 3/182; Ṣaḥīḥ al-Kāfī 1/31–32",
+        "url": "https://thaqalayn.com/hadith/1/4/59/5"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-4-58",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading of the 4:44–58 section. The explanation distinguishes 4:58’s unrestricted language from the narrower legal instances of money deposits and courtroom disputes. It grounds inclusion of the knowledge of revelation in the immediate context, not merely in a later leadership narrative. Print collation and individual transmitter evaluations remain open."
+      }
+    ],
+    "related": [
+      {
+        "label": "4:59 · who must be obeyed?",
+        "href": "/quran/4/59/#tafsir"
+      },
+      {
+        "label": "2:124 · Abraham's appointment",
+        "href": "/quran/2/124/#tafsir"
+      }
+    ]
+  },
+  "5:3": {
+    "title": "The completion of religion: ʿArafah or Ghadīr?",
+    "context": "The prohibited food list and exception for necessity surround the two clauses concerning the day of despair and completion of religion. 5:1–5 also discuss covenants, pilgrimage and diet. The middle clauses give no calendar day or name. It is legitimate to ask whether those clauses commemorate a separate occasion, but their position is not evidence of textual tampering.",
+    "sunni": "Ibn Kathīr interprets completion as the sufficiency of Islam and cites ʿUmar’s report placing the verse at ʿArafah. He includes variants in which Friday is uncertain in one route, while accepting the date from other witnesses. Completion and the food rulings are not treated as a designation of ʿAlī.",
+    "shia": "Nūr argues for Ghadīr on the ground that a named successor would secure continuity of the religion beyond the Prophet’s life; it relates the repeated reference to the day and connects 5:3 with the promise in 24:55. Al-Ṭabrisī’s Majmaʿ gives competing readings, including completion of obligations and security from enemies, then reports the attribution to al-Bāqir and al-Ṣādiq linking completion to the appointment. His text also preserves an Abū Saʿīd al-Khudrī account through Abū Hārūn al-ʿAbdī and a Qummī account through Ṣafwān, al-ʿAlāʾ and Muḥammad ibn Muslim. Their wording and date are not uniform.",
+    "test": "Bukhārī 45 gives ʿUmar’s statement via Ṭāriq ibn Shihāb (through Qays ibn Muslim). That is direct contrary evidence for the claimed single Ghadīr revelation occasion. Al-Kāfī 1/4/64/4 is attributed to al-Bāqir through ʿUmar ibn Udhayna and a group, but the report explicitly excludes Abū al-Jārūd from the agreement introducing the completion clause. Al-Majlisī calls the report ḥasan (Mirʾāt 3/250); al-Behbūdī did not select it. Al-Ṣadūq’s Amālī 29/1/1/2 attributes a Ghadīr and 5:3 conjunction to Abū Hurayra through Shahr ibn Ḥawshab, Maṭar and Ḍamra ibn Shawdhab; the digital entry has no named grade and also makes a distinct claim about fasting. The Sunni mawlā formula in Tirmidhī 3713 does not itself quote 5:3. Do not count it as independent confirmation of the revelation date. These reports make the Ghadīr reading historically testable, but the ʿArafah account is not resolved by thematic coherence. An authenticated early witness expressly explaining repeated revelation or recitation of the same clause at both events could reconcile the dates; without that evidence, keep both accounts and the separate implications of appointment open.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "locator": "5:3 · religious completion, ʿArafah report and variants",
+        "url": "https://quran.com/5:3/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, §1 · 5:3, the day of completion",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-1-surah-al-maidah-verses-1-5-general-discipline"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn digital verse view",
+        "locator": "Commentary at 5:3",
+        "url": "https://thaqalayn.com/quran/5/3"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · HolyQuran.net Arabic digital edition",
+        "locator": "5:3 · المعنى, alternatives and Ghadīr routes",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=5&vr=3"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "locator": "45 · Ṭāriq ibn Shihāb from ʿUmar",
+        "url": "https://sunnah.com/bukhari:45"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "1/4/64/4 · completion clause and stated exception; Mirʾāt 3/250",
+        "url": "https://thaqalayn.com/hadith/1/4/64/4"
+      },
+      {
+        "name": "Al-Ṣadūq · al-Amālī · Thaqalayn Arabic and English",
+        "locator": "29/1/1/2 · first assembly, Abū Hurayra",
+        "url": "https://thaqalayn.com/hadith/29/1/1/2"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Sunnah.com Arabic and English",
+        "locator": "3713 · mawlā formula without the verse",
+        "url": "https://sunnah.com/tirmidhi:3713"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "majma-5-3",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading of the separate 5:3 entry, especially المعنى. The commentary reports alternative interpretations, a competing report associating revelation with the journey during the Farewell Pilgrimage and the claimed Ghadīr event. The Abū Saʿīd route and Qummī attribution must be evaluated separately from later quotations of them. Print collation and individual transmitter evaluations remain open."
+      }
+    ],
+    "related": [
+      {
+        "label": "5:67 · the announcement",
+        "href": "/quran/5/67/#tafsir"
+      },
+      {
+        "label": "24:55 · the promise of security",
+        "href": "/quran/24/55/#tafsir"
+      },
+      {
+        "label": "Ghadīr Khumm · Mizan",
+        "href": "/mizan/ghadir-khumm/"
+      }
+    ]
+  },
+  "33:6": {
+    "title": "The Prophet’s precedence and the meaning of mawlā",
+    "context": "33:4–5 distinguish legal kinship from adoption. In 33:6, the comparative awlā is used for the Prophet’s precedence over believers’ own selves, and then for blood relatives’ priority over one another in the matter of inheritance. The wives’ maternal status stands between these clauses. These are related but not interchangeable legal relationships.",
+    "sunni": "Ibn Kathīr explicitly treats the Prophet’s ruling as taking precedence over personal decisions, invokes 4:65, and illustrates this with both the duty of love and the Prophet’s assumption of debts or responsibility for dependants. He limits the wives’ maternal status in the verse to honor and marriage prohibition rather than treating it as literal kinship and describes the change from inheritance through brotherhood to kinship.",
+    "shia": "Nūr takes the Prophet’s precedence as comprehensive, not confined to public administration, and explains it through divine commission and prophetic infallibility, including the associated obligations towards believers. Al-Ṭabrisī’s Majmaʿ lists several interpretations of awlā, including precedence in rule and obedience. In the final discussion of the verse’s connection to adoption, he expressly connects the Prophet’s precedence to the Ghadīr question followed by the mawlā formula and argues for the priority sense. That is his interpretive argument, not an explicit mention of ʿAlī in 33:6.",
+    "test": "Bukhārī 4781, through ʿAbd al-Raḥmān ibn Abī ʿAmra from Abū Hurayra, quotes 33:6 and ends with mawlā in a discussion of debt and responsibility. This links awlā and mawlā in a practical guardianship setting, without identifying a successor. Ibn Mājah 116, through ʿAlī ibn Zayd ibn Judʿān → ʿAdī ibn Thābit → al-Barāʾ ibn ʿĀzib, has the Prophet affirm his awlā status directly before declaring ʿAlī the walī of those for whom he is mawlā (فهذا ولي من أنا مولاه). Darussalam grades this route ḍaʿīf. Al-Ṣadūq’s Amālī 29/1/1/2 gives a related Ghadīr formula via Abū Hurayra, but the displayed Arabic question is shorter and the digital source includes no named grade. Tirmidhī 3713 contains the mawlā formula with ḥasan gharīb (Darussalam ṣaḥīḥ), without the awlā question. The proximity of the two terms in the first two Ghadīr reports is an argument for more than friendship, but neither a dictionary equivalence nor the more strongly graded short formula proves transfer of every prophetic prerogative. An independently well-attested route including both the fuller question and an explicit account of the authority intended for ʿAlī would strengthen the transfer claim. Conversely, a reliable context specifically restricting that declaration to loyalty or protection would narrow it.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "locator": "33:6 · the Prophet’s precedence and family clauses",
+        "url": "https://quran.com/33:6/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 14, §1 · 33:6, the Prophet’s claim upon believers",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-14/section-1-prophet-muhammads-claim-upon-souls"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn digital verse view",
+        "locator": "Commentary at 33:6",
+        "url": "https://thaqalayn.com/quran/33/6"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · HolyQuran.net Arabic digital edition",
+        "locator": "33:6–10 · المعنى and النظم, precedence and Ghadīr",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=33&vr=6"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "locator": "4781 · Abū Hurayra, 33:6 and mawlā",
+        "url": "https://sunnah.com/bukhari/65/303"
+      },
+      {
+        "name": "Sunan Ibn Mājah · Sunnah.com Arabic and English",
+        "locator": "116 · al-Barāʾ, awlā then walī/mawlā; Darussalam ḍaʿīf",
+        "url": "https://sunnah.com/ibnmajah:116"
+      },
+      {
+        "name": "Al-Ṣadūq · al-Amālī · Thaqalayn Arabic and English",
+        "locator": "29/1/1/2 · Abū Hurayra, Ghadīr",
+        "url": "https://thaqalayn.com/hadith/29/1/1/2"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Sunnah.com Arabic and English",
+        "locator": "3713 · shorter formula, no awlā question",
+        "url": "https://sunnah.com/tirmidhi:3713"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "majma-33-6",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading of 33:6–10. The explanation recounts a reported recitation variant relating to the Prophet’s paternal status; the separate discussion of the verse’s arrangement connects 33:4–6 to the Ghadīr formula. The variant is a report in the commentary, not a correction to the licensed Quran; the Ghadīr link is an exegetical argument. Print collation and individual transmitter evaluations remain open."
+      }
+    ],
+    "related": [
+      {
+        "label": "5:3 · completion of religion",
+        "href": "/quran/5/3/#tafsir"
+      },
+      {
+        "label": "5:67 · conveying the announcement",
+        "href": "/quran/5/67/#tafsir"
+      },
+      {
+        "label": "Ghadīr Khumm · Mizan",
+        "href": "/mizan/ghadir-khumm/"
+      }
+    ]
   }
 }
