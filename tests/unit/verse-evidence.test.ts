@@ -35,8 +35,10 @@ test("new guidance readings retain exact direct and supplemental locators and di
   const note=notesByVerse[ref];
   assert.ok(note.sources.some(x=>x.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")));
   const extra=supplemental.find(x=>x.id==="almizan-"+ref.replace(":","-"))!;
-  assert.ok(extra.note.startsWith("In-context Arabic reading"));
-  assert.equal(extra.checked,"2026-12-30");
+  assert.match(extra.note,/Verse locator/);
+  const annotation=note.supplementalContext?.find(x=>x.id===extra.id);
+  assert.ok(annotation?.note.startsWith("In-context Arabic reading"));
+  assert.equal(annotation?.checked,"2026-12-30");
   assert.ok(note.sources.some(x=>x.url===extra.url));
  }
  assert.match(notesByVerse["32:24"].test,/not 32:24/);

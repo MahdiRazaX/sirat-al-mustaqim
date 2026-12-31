@@ -11,6 +11,7 @@ const close=index.filter(r=>r.note);
 const directComparisons=close.filter(r=>r.note?.sunni&&r.note?.shia).length;
 const supplementalTafsir=supplemental.filter(r=>r.kind==="Tafsir");
 const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.test(r.note||"")).length;
+const reviewedSupplemental=new Set(close.flatMap(r=>r.note?.supplementalContext??[]).filter(r=>supplementalTafsir.some(s=>s.id===r.id&&/Verse locator|locator-only/i.test(s.note||""))).map(s=>s.id));
 const subjects=[
  ["Divine appointment",["2:30","2:124","38:26"]],
  ["The Prophet’s household",["3:61","5:55","33:33"]],
@@ -39,7 +40,7 @@ export default async function TafsirIndex({searchParams}:{searchParams:Promise<{
    <label htmlFor="taf-query">Verse, surah or topic</label>
    <div><input id="taf-query" name="q" dir="auto" defaultValue={q} placeholder="3:61, al-Qāʾim, authority…" maxLength={100}/><button>Search</button></div>
   </form>
-  <aside className="taf-coverage" aria-label="Tafsir coverage"><strong>{close.length} in-context close readings</strong><p>{directComparisons} include separate Sunni and Twelver Shia commentary fields. The library also records {supplementalTafsir.length} supplemental tafsir leads, including {locatorOnly} locator-only entries. A locator is a reading lead, not an in-context quotation or an independent witness.</p></aside>
+  <aside className="taf-coverage" aria-label="Tafsir coverage"><strong>{close.length} in-context close readings</strong><p>{directComparisons} include separate Sunni and Twelver Shia commentary fields. The library also records {supplementalTafsir.length} supplemental tafsir leads, including {locatorOnly} locator-only source records. {reviewedSupplemental.size} of those now have an in-context supplemental audit in the close readings; {locatorOnly-reviewedSupplemental.size} still lack one. Source records tied to Mizan dossiers remain unchanged. A locator is a reading lead, not an in-context quotation or an independent witness.</p></aside>
   {!q&&<section>
    <h2>{close.length} close readings</h2>
    <p>Read Ibn Kathīr and Nūr al-Qurʾān side by side. Each page separates the surrounding verses, the two commentaries and the inference drawn from reports.</p>
