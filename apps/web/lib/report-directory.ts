@@ -1,5 +1,7 @@
 import {passages} from "./passage-readings";
-import locations from "./report-register.json";
+import baseLocations from "./report-register.json";
+import {trustReportLocations} from "./trust-report-audits";
+const locations=[...baseLocations,...trustReportLocations.filter(r=>!baseLocations.some(b=>b.id===r.id))];
 import { readings } from "./report-notes";
 import {transmissionAudits} from "./report-transmission-audits";
 import { evidenceKey } from "./evidence-search";

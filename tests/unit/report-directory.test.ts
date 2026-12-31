@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,4);
+  assert.equal(transmissionAudits.size,12);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -95,4 +95,37 @@ test("twelve-leader audits distinguish common witnesses, different predicates an
   assert.match(shia.audit!.limit,/counting and wording problem/);
   assert.ok(shia.audit!.sources.some(s=>s.url.endsWith("/126/17")));
   assert.ok(findReports("١/٤/١٢٦/١٨","Twelver Shia","","chains").some(x=>x.id===shia.id));
+});
+
+
+test("full al-Kāfī trust chapter distinguishes verse exegesis from appointment, and preserves the Sunni counterpoint",()=>{
+  const ids=Array.from({length:7},(_,i)=>"thaqalayn-1-4-59-"+(i+1));
+  const all=[...ids,"bukhari-4400"];
+  const results=findReports("٤:٥٨","","context-4-58","notes");
+  for(const id of all){
+    const r=byId.get(id)!;
+    assert.ok(r.audit&&!r.reading,id);
+    assert.equal(r.audit.context.verse,"4:58");
+    assert.ok(r.routes[0].length>=5);
+    assert.ok(results.some(x=>x.id===id));
+    assert.ok(r.audit.parallels.every(x=>x!==id&&byId.has(x)));
+    assert.ok(r.audit.sources.some(x=>x.url.endsWith("/4/58")));
+    assert.ok(r.audit.test&&r.audit.grade);
+    for(const name of r.audit.shared??[]){
+      assert.ok(r.routes.flat().includes(name));
+      assert.ok(r.audit.parallels.some(k=>byId.get(k)?.audit?.shared?.includes(name)),name);
+    }
+  }
+  assert.deepEqual(byId.get(ids[0])!.routes[0].slice(0,3),byId.get(ids[1])!.routes[0].slice(0,3));
+  for(const n of [1,2,4,6])assert.match(byId.get(ids[n-1])!.audit!.grade!,/weak/);
+  assert.match(byId.get(ids[2])!.audit!.grade!,/majhūl/);
+  for(const n of [5,7])assert.match(byId.get(ids[n-1])!.audit!.grade!,/al-Behbūdī · ṣaḥīḥ/);
+  assert.match(byId.get(ids[6])!.audit!.limit,/not explicitly quote 4:58/);
+  assert.match(byId.get(ids[6])!.audit!.finding,/ʿālim.*not imām/);
+  assert.match(byId.get(ids[0])!.audit!.limit,/not a replacement of the Quran/);
+  assert.match(byId.get("bukhari-4400")!.audit!.limit,/neither narrates handing the key back nor quotes 4:58/);
+  assert.equal(reportKey("https://sunnah.com/bukhari/64/423"),"bukhari-4400");
+  assert.deepEqual(findReports("١/٤/٥٩/٧","Twelver Shia","","chains").map(r=>r.id),[ids[6]]);
+  assert.equal(findReports("٤٤٠٠","Sunni","context-4-58","notes")[0]?.id,"bukhari-4400");
+  assert.equal(transmissionAudits.get("muslim-1821a")!.context.verse,"5:12");
 });

@@ -62,14 +62,15 @@ export default async function Report({params}:Props){
       })}</section>}
     {r.audit&&<section aria-label="Transmission audit" id="transmission-audit">
       <h2>Quran context and further source checks</h2>
-      <p><Link href="/quran/5/12/">Quran 5:12</Link> concerns the Israelite covenant. The numerical analogy is a later interpretation, not a list of the Imams in the verse.</p>
+      <p><Link href={"/quran/"+r.audit.context.verse.replace(":","/")+"/#tafsir"}>Quran {r.audit.context.verse} · read commentary →</Link></p><p>{r.audit.context.explanation}</p>
+      {!!r.audit.people?.length&&<nav aria-label="People in this report">{r.audit.people.map(p=><Link key={p.id} href={"/people/"+p.id+"/"}>{p.name}</Link>)}</nav>
       <ul>{r.audit.sources.map(source=><li key={source.url}><a href={source.url}>{source.label} ↗</a></li>)}</ul>
       <h3>What could change the reading?</h3><p>{r.audit.test}</p>
       <p className="rr-fine">Original AI analysis · {r.audit.checked} · Digital editions only; print, manuscript and biographical chain collation remain open. Independent review pending. Mizan assessment unchanged.</p>
     </section>}
     <ReadingLinks label="Readings that cite this report" items={citedBy.get(r.id)}/>
     <section><h2>Related studies</h2>
-      <p>Links reflect the 27 December 2026 review. A thematic link is a reading suggestion. Dossier comparisons are supplementary. Check each current scale for its evidence.</p>
+      <p>Links include dated supplementary comparisons. A thematic link is a reading suggestion. Dossier comparisons are supplementary. Check each current scale for its evidence.</p>
       {r.links.map(({topic,role})=>{
         const [s,a]=topic.verse.split(":").map(Number);
         return <div key={topic.id} className="rr-study">
@@ -77,6 +78,6 @@ export default async function Report({params}:Props){
           <small>{role}</small><Link prefetch={false} href={"/turath/dossiers/"+topic.id+"/"}>Evidence dossier</Link><Link href={readerURL(s,a)}>Quran {topic.verse}</Link></div>;
       })}
     </section>
-    <p className="rr-fine">AI research · OpenAI Codex · 27 December 2026 · No human endorsement. This record links to its digital edition. Grades apply to the cited version. Some entries are attributed addresses or Companion judgments. The chain display is selective and does not establish authenticity.</p>
+    <p className="rr-fine">AI research · OpenAI Codex · {r.audit?.checked??"27 December 2026"} · No human endorsement. This record links to its digital edition. Grades apply to the cited version. Some entries are attributed addresses or Companion judgments. The chain display is selective and does not establish authenticity.</p>
   </article>;
 }
