@@ -4,6 +4,8 @@ import {Suspense} from "react";
 import {dateNote,occasionReading,citations,rizvi} from "../../../lib/calendar-context";
 import {categories,observances,occurrences} from "../../../lib/observances";
 import {occasionLink} from "../../../lib/calendar";
+import {annualConnections} from "../../../lib/calendar-crosswalk";
+import {calendarLink} from "../../../lib/calendar-index";
 import {OccurrencePicker} from "./occurrence-picker";
 import "../calendar.css";
 
@@ -24,6 +26,7 @@ export default async function Occasion(props:Props){
  const variants=e.variants.map(id=>observances.find(x=>x.id===id)!);
  const note=dateNote(e.id);
  const sources=citations(e);
+ const crosswalk=annualConnections(e.id);
  return <div className="page-container cal">
   <header className="cal-hero cal-occasion">
    <div>
@@ -55,6 +58,14 @@ export default async function Occasion(props:Props){
     {!!variants.length&&<><h3>{e.id.startsWith("qadr-")?"Other nights":e.id==="prophet-hasan"?"Another date for al-Ḥasan":"Other reported dates"}</h3>
      <nav className="cal-links" aria-label="Other dates">{variants.map(v=>
       <Link key={v.id} href={occasionLink(v.id)}>{v.rule} · {v.title}</Link>)}</nav></>}
+    <section aria-label="Connected calendar comparison">
+     <h3>Compare the reading calendar</h3>
+     {crosswalk.length?crosswalk.map(c=><div className="cal-source" key={c.readingId}>
+      <Link href={calendarLink(c.readingId)}>{c.readingDate} · {c.readingTitle} →</Link>
+      <p>{c.note}</p>
+      {!!c.sources.length&&<details><summary>Sources and limits</summary>{c.sources.map(s=><p key={s.href}><a href={s.href}>{s.locator} ↗</a><br/>{s.text}</p>)}</details>}
+     </div>):<p>This occasion has no corresponding dedicated reading in the 56-entry reading calendar. Its annual record and references remain available.</p>}
+    </section>
     <details><summary>Calendar record</summary><p>Shia Jafari Calendar · 29 December 2026 export · Recurring observances, line {e.line}. Civil Hijri calculation · {occurrences.filter(r=>r.event.id===e.id).length} occurrences in 2025–2032. AI-assisted reference check. Local practice can differ.</p></details>
    </aside>
   </div>

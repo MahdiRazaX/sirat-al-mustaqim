@@ -3,6 +3,7 @@ import Link from "next/link";
 import Calendar from "./reader";
 import {months,observances} from "../../lib/observances";
 import {citations,occasionReading} from "../../lib/calendar-context";
+import {calendarCoverage} from "../../lib/calendar-crosswalk";
 import {occasionLink} from "../../lib/calendar";
 import "./calendar.css";
 
@@ -26,7 +27,8 @@ export default function CalendarPage(){
    <p>Each occasion keeps its own date rule and source. Connected readings are navigation aids and do not create an additional historical witness.</p>
    <ul><li><strong>{sourced}</strong> of {observances.length} occasions have a linked citation</li>
     <li><strong>{variants}</strong> occasions preserve one or more reported date variants</li>
-    <li><strong>{connected}</strong> occasions connect to a Quran, biography, story or Turath reading</li></ul>
+    <li><strong>{connected}</strong> occasions connect to a Quran, biography, story or Turath reading</li>
+    <li><strong>{calendarCoverage.reading}</strong> dedicated reading records correspond to {calendarCoverage.matchedAnnual} annual occasions; {calendarCoverage.annual-calendarCoverage.matchedAnnual} have no dedicated counterpart. {calendarCoverage.differentDates} reading records retain a different date.</li></ul>
   </section>
   <Suspense fallback={<p className="cal-intro">Calculated Hijri dates · Local sightings may differ.</p>}><Calendar/></Suspense>
   <noscript><h2>All occasions by Hijri month</h2>

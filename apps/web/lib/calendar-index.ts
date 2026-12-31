@@ -4,11 +4,12 @@ import {household} from "./household";
 import {events} from "./history";
 import {prophetRecords} from "./prophet-records";
 import {hijriMonths,normalizeReading} from "./hijri";
+import {readingConnection,type CalendarConnection} from "./calendar-crosswalk";
 
 export const dates=[...observances].sort((a,b)=>a.month-b.month||a.day-b.day);
 export const calendarLink=(id:string)=>"/calendar/readings/?event="+encodeURIComponent(id);
 export const hijriLabel=(item:Observance)=>item.day+" "+hijriMonths[item.month-1][0];
-export type DateEntry=Observance&{links:{text:string;href:string}[];terms:string};
+export type DateEntry=Observance&{links:{text:string;href:string}[];terms:string;connection?:CalendarConnection};
 
 export function linkedDate(item:Observance):DateEntry{
  const links:{text:string;href:string}[]=[];
@@ -32,5 +33,5 @@ export function linkedDate(item:Observance):DateEntry{
   if(study)add("Mizan · "+study.name,"/mizan/"+id+"/");
  }
  if(item.reading)add("Read in Turath",item.reading);
- return {...item,links,terms:normalizeReading(terms.join(" "))};
+ return {...item,links,connection:readingConnection(item.id),terms:normalizeReading(terms.join(" "))};
 }
