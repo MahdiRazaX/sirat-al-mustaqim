@@ -93,7 +93,7 @@ for(const width of [320,390,768,1440]){
  test("Coverage panels stay readable on mobile and desktop at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   for(const [path,selector,terms] of [
-   ["/book/stories/"," .fb-survey-summary",["share a Quran verse","remain open questions"]],
+   ["/book/stories/"," .fb-survey-summary",["share a Quran verse","proposals do not yet have an illustrated chapter","chapter overlaps still need a source-specific review"]],
    ["/turath/reports/"," .rr-audit",["close readings","selected transmission route"]],
    ["/calendar/"," .cal-audit",["linked citation","reported date variants"]]
   ] as const){
