@@ -57,7 +57,7 @@ test("all word studies, both directions of text and the paired reading work on p
  await expect(page.locator("#weigh")).toBeInViewport();
  await audit();
  await page.goto("/dalalah/");
- await expect(page.locator(".dl-index a")).toHaveCount(10);
+ await expect(page.locator(".dl-index a")).toHaveCount(mainWords.length);
  await page.getByRole("searchbox").fill("نَفْس");
  await expect(page.locator(".dl-index a")).toHaveCount(1);
  await page.getByRole("searchbox").fill("٣:٦١");
@@ -81,3 +81,4 @@ test("all word studies, both directions of text and the paired reading work on p
  await expect(page.getByRole("link",{name:/^Next debate/}).first()).toHaveAttribute("href","/mizan/prophetic-choice/");
  expect(errors).toEqual([]);
 });
+

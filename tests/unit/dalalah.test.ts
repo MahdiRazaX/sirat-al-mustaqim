@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,11);
+  assert.equal(mainWords.length,14);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
@@ -64,4 +64,13 @@ test("the label can use ordinary spelling while counts use only the approved spe
     assert.equal(hit?.form,token);
     assert.equal(hit?.total,1);
   }
+});
+
+
+test("new grammar guides address exact token positions and do not confuse recitations with edition edits",()=>{
+ assert.deepEqual(guides["context-16-44"].context.map(([ref,,pos])=>[ref,pos]),[["16:44",6],["16:64",6]]);
+ assert.deepEqual(guides["context-21-73"].context.map(([ref,,pos])=>[ref,pos]),[["21:73",3],["32:24",4],["28:41",2]]);
+ assert.match(guides["context-21-73"].shia.text,/weak, resembling trustworthy/);
+ assert.match(guides["context-32-24"].count,/recitation distinction, not a digital alteration/);
+ assert.match(guides["context-32-24"].challenge,/sufficient condition/);
 });
