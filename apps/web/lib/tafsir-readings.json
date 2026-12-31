@@ -1481,10 +1481,360 @@
       {
         "label": "Fāṭimah · chronological biography",
         "href": "/timeline/household/fatima/"
+      }
+    ]
+  },
+  "49:6": {
+    "title": "Before accepting a report: verification and responsibility",
+    "context": "The address in 49:1–5 concerns deference to the Messenger. Verse 6 changes to the problem of consequential news, imposing verification (fatabayyanū) lest uninformed action injure a community. Verse 7 cautions against assuming the Messenger should follow the believers’ proposals. The verse names neither a messenger of the news nor the people implicated.",
+    "sunni": "Ibn Kathīr’s discussion of 49:4–6 connects the instruction to whether a report is reliable. He notes that some hadith specialists reject a transmitter of unknown standing because unreliability is possible. That qualification concerns proof, not a declaration that every unknown narrator is morally corrupt.",
+    "shia": "Nūr describes the account concerning al-Walīd ibn ʿUqbah and the alms of Banū al-Muṣṭaliq, then treats fisq as departure from upright conduct and warns against spreading rumours. Al-Mīzān (49:1–10) explains tabayyun as investigating the news; he relates ordinary social reliance on testimony to sufficient grounds for trust, distinguishing corroborated knowledge from a solitary report. He also transmits the al-Ḥārith account of the contested collection of alms.",
+    "test": "The al-Kāfī report 2/1/72/3 attributes trustworthy, non-deceptive conduct to a believer’s obligations through ʿAlī ibn ʿUqbah from al-Ṣādiq. Al-Majlisī calls it muwaththaq ka-l-ṣaḥīḥ and al-Behbūdī ṣaḥīḥ. Al-Mīzān cites this very report under 49:10: it is a shared witness, not an independent commentary report on 49:6. The Tafsīr attributed to al-Qummī gives a different occasion at 49:6, involving an allegation against Māriyah. Muslim 2771 preserves a related exoneration episode through Anas but does not identify the originator of the allegation or cite 49:6. Neither source alone proves that accusation or the occasion of revelation. Apply the same verification rule to reports about any Companion, Imam or historian; trace their witnesses and distinguish uncertainty about a chain from proof of falsehood. No grade for the Qummī occasion has been established in this review.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "49:4–6 · investigation of news",
+        "url": "https://quran.com/49:6/tafsirs/en-tafisr-ibn-kathir"
       },
       {
-        "label": "Fāṭimah · chronological biography",
-        "href": "/timeline/household/fatima/"
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 17 · 49:6; reported occasion, meaning of fisq and investigation",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-17/surah-al-hujurat-chapter-49"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "49:1–10 · bayān at 49:6 and subsequent riwāʾī discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=49&vr=6"
+      },
+      {
+        "name": "Tafsīr attributed to al-Qummī · Najaf Desert Library",
+        "locator": "49:6 · different reported occasion; Arabic verse locator",
+        "url": "https://najafdesertlibrary.com/tafsir/qummi/49/6"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English",
+        "locator": "2771 · book of repentance; Anas’s report of exoneration",
+        "url": "https://sunnah.com/muslim:2771"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "2/1/72/3 · ʿAlī ibn ʿUqbah from al-Ṣādiq; al-Majlisī, Mirʾāt 9/11: muwaththaq ka-l-ṣaḥīḥ; al-Behbūdī, Ṣaḥīḥ al-Kāfī 1/90: ṣaḥīḥ",
+        "url": "https://thaqalayn.com/hadith/2/1/72/3"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-49-6",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The bayān defines nabaʾ as consequential news, distinguishes reliable ordinary testimony from unsupported testimony, and the riwāʾī section reports the contested alms account. The original URL redirects to the beginning of 49:1–10. This is reasoning about evidence, not a universal transmitter grade; printed-edition collation remains open."
+      }
+    ],
+    "related": [
+      {
+        "label": "49:9 · justice in reconciliation",
+        "href": "/quran/49/9/#tafsir"
+      },
+      {
+        "label": "Mizan · letters from Kufa",
+        "href": "/mizan/kufa-letters/"
+      },
+      {
+        "label": "Mizan · reported negotiation terms",
+        "href": "/mizan/negotiation-terms/"
+      }
+    ]
+  },
+  "49:9": {
+    "title": "Reconciliation without erasing responsibility",
+    "context": "49:6 requires checking consequential news. In 49:9–10 two groups described as believers can be in conflict; the obligation of reconciliation does not erase the distinction between an aggressor and the other group. The second reconciliation is explicitly conditioned by justice. The text names no party to a later historical conflict.",
+    "sunni": "Ibn Kathīr reads the description of the groups as evidence that grave sin does not by itself cancel belief. He cites Abū Bakrah’s report about reconciliation through al-Ḥasan and also explains that restoring justice requires more than ending a dispute. The attribution of belief to both parties is not an assertion of equal conduct.",
+    "shia": "Nūr treats intervention to prevent conflict and just settlement of rights as connected obligations. Al-Mīzān defines baghy as wrongful transgression and fayʾ as return to God’s command; he expressly insists on redress of affected rights. His separate discussion at 49:10 cites the report from al-Ṣādiq prohibiting injustice, betrayal and broken promises. The reading gives an ethical framework for appraising al-Ḥasan’s settlement without equating a negotiated peace with assent to every act of the other party.",
+    "test": "Bukhārī 2704 preserves al-Ḥasan al-Baṣrī’s account of a settlement and his transmission from Abū Bakrah of the prophetic commendation. The English display names Abu Bakr at one point, while the Arabic actually has Abū Bakrah (أبو بكرة); this is a translation discrepancy, not evidence of an Arabic deletion. Ibn Kathīr cites the same witness. Al-Mufīd’s al-Irshād 2:14–15 gives terms protecting ʿAlī’s supporters and ending vilification, then attributes repudiation to Muʿāwiyah. Al-Ṭabarī (Dār al-Turāth, 5:165) transmits a dispute over the revenue terms through Ziyād al-Bakkāʾī from ʿAwānah. These are different historical claims. Al-Kāfī 2/1/72/3 (al-Majlisī muwaththaq ka-l-ṣaḥīḥ; al-Behbūdī ṣaḥīḥ) supplies the ethical principle, not the treaty text. The named witnesses support examining justice and fidelity to terms; they do not establish the complete original deed, an independent grading of each clause, or an exclusive assignment of every party’s responsibility.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "49:9–10 · reconciliation and the report about al-Ḥasan",
+        "url": "https://quran.com/49:9/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 17 · 49:9–10 · just settlement",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-17/surah-al-hujurat-chapter-49"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "49:1–10 · bayān at 49:9–10",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=49&vr=9"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "2704 · book 53, chapter 9; al-Ḥasan al-Baṣrī and Abū Bakrah",
+        "url": "https://sunnah.com/bukhari:2704"
+      },
+      {
+        "name": "Al-Mufīd · al-Irshād · Babel Madina Arabic digital edition",
+        "locator": "Vol. 2, pp. 14–15 · al-Ḥasan’s settlement and reported terms",
+        "url": "https://babelmadina.com/livre/irshad/124"
+      },
+      {
+        "name": "Al-Ṭabarī · Tārīkh al-rusul wa-l-mulūk · Dār al-Turāth, 2nd ed., 1387 AH",
+        "locator": "Vol. 5, p. 165 · report of disputed revenue conditions",
+        "url": "https://turath.io/book/9783?page=2626"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "2/1/72/3 · ʿAlī ibn ʿUqbah from al-Ṣādiq; al-Majlisī, Mirʾāt 9/11: muwaththaq ka-l-ṣaḥīḥ; al-Behbūdī, Ṣaḥīḥ al-Kāfī 1/90: ṣaḥīḥ",
+        "url": "https://thaqalayn.com/hadith/2/1/72/3"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-49-9",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: Read the grammatical distinction between the collective and dual pronouns and the explanation of baghy, fayʾ and restoration of rights after reconciliation. The same page as 49:6 is a different focal passage, not another edition or independent witness. Printed-edition comparison remains pending."
+      }
+    ],
+    "related": [
+      {
+        "label": "49:6 · verifying the account",
+        "href": "/quran/49/6/#tafsir"
+      },
+      {
+        "label": "Al-Ḥasan · chronological biography",
+        "href": "/timeline/household/hasan/"
+      },
+      {
+        "label": "Mizan · faith during civil conflict",
+        "href": "/mizan/civil-conflict/"
+      },
+      {
+        "label": "Mizan · responsibility at Ṣiffīn",
+        "href": "/mizan/siffin-responsibility/"
+      },
+      {
+        "label": "19:54 · fidelity to promises",
+        "href": "/quran/19/54/#tafsir"
+      }
+    ]
+  },
+  "19:54": {
+    "title": "Which Ismāʿīl was faithful to his promise?",
+    "context": "19:51–53 remembers Moses and Aaron. Verses 54–55 praise Ismāʿīl for keeping his promise and caring for the religious life of his household. The verse names neither his father nor the specific promise. 19:56 moves to Idrīs. Elsewhere 37:102 recounts a son’s declaration of patience without giving his name in that verse.",
+    "sunni": "Ibn Kathīr identifies Ismāʿīl as Abraham’s son, cites Ibn Jurayj about fulfillment of commitments to God and records a reading linking his promise to 37:102. He contrasts faithfulness to promises with hypocrisy and treats worship and concern for family as ethical qualities.",
+    "shia": "Nūr (19:54–55) presents both Abraham’s son and Ismāʿīl ibn Ḥizqīl as possible identities and includes a tradition attributed to al-Ṣādiq about leaving the judgment of his persecutors to God. Kāmil al-Ziyārāt 2/19/3 explicitly names Ibn Ḥizqīl through Burayd ibn Muʿāwiyah; it attributes to him a hope of returning in connection with al-Ḥusayn. Report 2/19/2 instead leaves the prophet unnamed and gives al-Ḥusayn as his exemplar.",
+    "test": "Al-Mufīd’s Amālī, session 5 report 7, quotes this verse, excludes Abraham’s son, and connects that prophet to al-Ḥusayn. Its immediate transmitter from al-Ṣādiq is Samāʿah ibn Mihrān, also the transmitter in Kāmil 2/19/2, so these are not independent witnesses merely because they appear in separate collections. The Burayd route in 2/19/3 names Ibn Ḥizqīl and develops a distinct return proposition. Named grading for these routes and print-variant collation remain unresolved. The ethical parallel with al-Ḥasan’s settlement concerns promise-keeping; none of these reports identifies al-Ḥasan’s treaty as the verse’s referent. Compare 49:9 and the actual settlement reports for that separate historical question. The Quran’s praise of fidelity survives either identification.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "19:54–55 · Ismāʿīl, his promise and household",
+        "url": "https://quran.com/19:54/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 9, section 4 · 19:54–55 · both proposed identities",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-9/section-4-references-other-prominent-apostles-allah"
+      },
+      {
+        "name": "Ibn Qūlawayh · Kāmil al-Ziyārāt · Thaqalayn Arabic",
+        "locator": "Book 2, chapter 19, report 3 · Burayd ibn Muʿāwiyah from al-Ṣādiq",
+        "url": "https://thaqalayn.com/ar/hadith/24/2/19/3"
+      },
+      {
+        "name": "Ibn Qūlawayh · Kāmil al-Ziyārāt · Thaqalayn Arabic",
+        "locator": "Book 2, chapter 19, report 2 · Samāʿah ibn Mihrān from al-Ṣādiq",
+        "url": "https://thaqalayn.com/ar/hadith/24/2/19/2"
+      },
+      {
+        "name": "Al-Mufīd · al-Amālī · Thaqalayn Arabic",
+        "locator": "Session 5, report 7 · Samāʿah ibn Mihrān; explicit citation of 19:54",
+        "url": "https://thaqalayn.com/ar/hadith/13/5/7/1"
+      }
+    ],
+    "related": [
+      {
+        "label": "Ismāʿīl · prophetic life",
+        "href": "/prophets/ismail/"
+      },
+      {
+        "label": "Al-Ḥusayn · chronological biography",
+        "href": "/timeline/household/husayn/"
+      },
+      {
+        "label": "49:9 · the distinct question of reconciliation",
+        "href": "/quran/49/9/#tafsir"
+      },
+      {
+        "label": "27:83 · the separate question of return",
+        "href": "/quran/27/83/#tafsir"
+      }
+    ],
+    "checked": "2026-12-31"
+  },
+  "33:23": {
+    "title": "Covenant and conduct: the faithful and those still waiting",
+    "context": "33:15 recalls a pledge not to abandon the community in danger. Verses 21–22 commend the prophetic example and the believers’ response to trial. Verse 23 contrasts those who fulfilled their vow with those awaiting its fulfillment; both are commended for constancy. Verse 24 identifies truthfulness as the basis of reward. No individuals are named in 33:23 itself.",
+    "sunni": "Ibn Kathīr’s abridgement at 33:23–24 gives Anas ibn al-Naḍr as an example on the authority of Anas ibn Mālik, and records another report concerning Ṭalḥah. He also explains naḥb as a vow, with death as one possible fulfillment. The separate account about recording the verse concerns transmission of the written Quran; it does not identify the people praised.",
+    "shia": "Nūr gives the reported application to Ḥamzah and ʿAlī alongside the account of Anas ibn al-Naḍr and does not regard those applications as incompatible. It also attributes later use of the verse by al-Ḥusayn to maqtal and tafsir traditions. Al-Mīzān’s Arabic bayān reads 33:23 in direct contrast with 33:15 and explains fulfillment as fidelity to the prior covenant; the wider moral application does not change the original setting.",
+    "test": "The Tafsīr attributed to al-Qummī at 33:23 explicitly transmits from Abū al-Jārūd from al-Bāqir an application identifying Ḥamzah and Jaʿfar among those whose term was completed and ʿAlī among those awaiting. The displayed passage does not establish a complete independent chain to Abū al-Jārūd, and no named individual grade has been verified here. Bukhārī 2805–2806 attributes the application to Anas ibn al-Naḍr and other men like him to Anas ibn Mālik. The Sunni and Twelver explanations therefore agree on steadfastness but differ in specified exemplars; the named report in Bukhārī is contrary evidence to an exclusive three-person reading. Nūr’s retelling of Anas is the same witness, not another attestation. Its later Karbala application is an interpretive/historical claim, not a claim that 33:23 was first revealed about Karbala or that the Quran names the participants. Further maqtal provenance and report grades are needed before using a particular later recitation as historical proof.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "33:23–24 · vow and report of Anas",
+        "url": "https://quran.com/33:23/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 14, section 3 · 33:23 · named applications and later recitation",
+        "url": "https://al-islam.org/fr/node/29667"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "33:9–27 · bayān on 33:15, 23–24",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=33&vr=23"
+      },
+      {
+        "name": "Tafsīr attributed to al-Qummī · Najaf Desert Library",
+        "locator": "33:23 · Abū al-Jārūd from al-Bāqir",
+        "url": "https://najafdesertlibrary.com/tafsir/qummi/33/23"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "2805–2806 · report transmitted by Anas ibn Mālik",
+        "url": "https://sunnah.com/bukhari:2805"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-33-23",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: Al-Ṭabāṭabāʾī explicitly aligns the commitment with 33:15. His lexical treatment of naḥb draws on al-Rāghib and distinguishes fidelity to the vow from completion of a person’s allotted term. The URL points to 33:9–27; the surrounding contrast and 33:24 are included. Printed-edition collation remains open."
+      }
+    ],
+    "related": [
+      {
+        "label": "Al-Ḥusayn · chronological biography",
+        "href": "/timeline/household/husayn/"
+      },
+      {
+        "label": "Mizan · companions’ choice",
+        "href": "/mizan/companions-choice/"
+      },
+      {
+        "label": "19:54 · promise-keeping",
+        "href": "/quran/19/54/#tafsir"
+      }
+    ]
+  },
+  "27:83": {
+    "title": "A selective gathering or the universal Resurrection?",
+    "context": "27:82 announces a sign connected with the fulfillment of God’s word; 27:83–85 speak of groups of deniers gathered and questioned. 27:86 directs attention to ordinary signs, and 27:87 introduces the trumpet. 18:47, in a separate description of resurrection, says none will be left out. The difference between a selected group and all people is explicit; the precise sequence and identity of the groups require interpretation.",
+    "sunni": "Ibn Kathīr treats 27:83–86 as the gathering of those who rejected God’s signs on the Day of Resurrection. On this reading the selection describes the groups being held to account, not a separate return of some dead persons beforehand. A description of one subset does not necessarily negate a larger gathering.",
+    "shia": "Nūr takes the selective expression together with 18:47 and the surrounding signs to favor rajʿah, a return before the universal resurrection. Al-Mīzān argues from both the partitive expression and the order of 27:82–87; he considers and rejects the alternative of a later selective gathering after a universal one, because the expected destination of that gathering is not specified. He also cites a report attributed to al-Ṣādiq through Ibn Abī ʿUmayr and Ḥammād.",
+    "test": "The Arabic Tafsīr attributed to al-Qummī at 27:83–84 gives a dialogue contrasting this verse with 18:47 and a separate report through Ibn Abī ʿUmayr from al-Mufaḍḍal on selective return. The dialogue is close to that quoted in al-Mīzān, which names Ḥammād; the displayed verse excerpt does not supply the same chain before the dialogue. Do not count the retelling as independent or treat the separate al-Mufaḍḍal report as the identical chain. Printed-page comparison and named grading remain open. The Quran permits the lexical distinction; the Twelver chronology depends on the sequence argument and transmitted interpretation, whereas Ibn Kathīr reads the sequence thematically within resurrection. Even if a distinct return is established, 27:83 alone neither names al-Ḥusayn nor identifies each person who returns. Test the chronology against the complete passages and separately authenticate the reports of specific persons.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "27:83–86 · gathering the deniers at Resurrection",
+        "url": "https://quran.com/27:83/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 13, section 7 · 27:83–84 · selective gathering and rajʿah",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-13/section-7-coming-day-judgment"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "27:82–93 · bayān at 27:83 and riwāʾī section",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=27&vr=83"
+      },
+      {
+        "name": "Tafsīr attributed to al-Qummī · Najaf Desert Library Arabic digital edition",
+        "locator": "27:83–84 · dialogue and separate al-Mufaḍḍal route",
+        "url": "https://najafdesertlibrary.com/tafsir/qummi/27/83"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-27-83",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The entry already contained a specific contrast rather than only a bare locator. Read the Arabic argument including the proposed second gathering after the universal gathering, the author’s objection, and the reported dialogue. The Qummī verse excerpt has a separate al-Mufaḍḍal route; the dialogue’s displayed chain requires print collation. Do not increase the count of resolved locator-only records for this entry."
+      }
+    ],
+    "related": [
+      {
+        "label": "18:47 · the universal gathering",
+        "href": "/quran/18/47/#tafsir"
+      },
+      {
+        "label": "19:54 · the distinct report about Ismāʿīl",
+        "href": "/quran/19/54/#tafsir"
+      },
+      {
+        "label": "Mizan · selective return",
+        "href": "/mizan/selective-return/"
+      },
+      {
+        "label": "The Twelfth Imam · chronological biography",
+        "href": "/timeline/household/mahdi/"
+      }
+    ]
+  },
+  "9:33": {
+    "title": "The mission’s promise and its future fulfillment",
+    "context": "9:32 speaks of attempts to extinguish God’s light; 9:33 states the purpose of sending the Messenger with guidance and true religion. The same clause appears in 61:9. A comparable assertion occurs in 48:28. These verses state a purpose but do not name a later individual or assign a date to its completion.",
+    "sunni": "Ibn Kathīr explains the guidance as the true teaching and describes the religion’s spread; reports cited include Tamīm al-Dārī’s application to his own community. This is an interpretation of the mission’s reach. The parallel Mahdī tradition in Abū Dāwūd 4284 concerns descent from Fāṭimah, rather than a direct exegesis of this verse.",
+    "shia": "Nūr at 9:33 expects worldwide realization and gives a Mahdī application attributed to al-Bāqir. Al-Mīzān’s bayān takes the pronoun in li-yuẓhirahu to refer to the religion, rejecting the alternative of the Messenger being taught the whole religion as less natural in context. In its report section it explicitly calls the al-Qāʾim interpretation taʾwīl, cites al-Ṣadūq through al-Burhān, and records differing reports about conditions after the appearance; it does not resolve them merely by quoting this verse.",
+    "test": "Al-Ṣadūq, Kamāl al-Dīn 2/55/16, attributes to al-Ṣādiq via Abū Baṣīr (through ʿAlī ibn Abī Ḥamzah and Ibn Abī ʿUmayr) the statement that the full taʾwīl awaits al-Qāʾim. The al-Burhān citation relayed by al-Mīzān is the same al-Ṣadūq witness, not additional independent support. A named grade for the full route has not been verified. Abū Dāwūd 4284 through Umm Salamah asserts a descendant of Fāṭimah (al-Albānī: ṣaḥīḥ); it is independent support for a Mahdī lineage proposition but does not cite 9:33 or identify the Twelfth Imam personally. The two identical Quran clauses do not establish two independent applications. Future fulfillment, prophetic family lineage and the identity of a specific Imam are three separate propositions. Establish the relevant chain’s reliability and a specific identifying report before moving from the first two to the third.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "9:32–33 · the spread of the religion",
+        "url": "https://quran.com/9:33/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 6 · Sūrat al-Tawbah, verse 33 · spread and Mahdī application",
+        "url": "https://al-islam.org/book/export/html/29255"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "9:29–35 · bayān at 9:32–33 and riwāʾī discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=9&vr=33"
+      },
+      {
+        "name": "Al-Ṣadūq · Kamāl al-Dīn wa-tamām al-niʿmah · Thaqalayn Arabic and English",
+        "locator": "Book 2, chapter 55, report 16 · Abū Baṣīr from al-Ṣādiq",
+        "url": "https://thaqalayn.com/hadith/39/2/55/16"
+      },
+      {
+        "name": "Sunan Abī Dāwūd · Arabic and English",
+        "locator": "4284 · book 38, report 6; Umm Salamah; al-Albānī ṣaḥīḥ",
+        "url": "https://sunnah.com/abudawud/38/6"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-9-33",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: Read the argument for the pronoun’s referent in the bayān, then the riwāʾī discussion including the al-Ṣadūq report explicitly classified as taʾwīl and the author’s note on differing future-condition reports. The original URL redirects to 9:29–35. No new independent transmission is claimed; print comparison remains open."
+      }
+    ],
+    "related": [
+      {
+        "label": "61:9 · repeated purpose clause",
+        "href": "/quran/61/9/#tafsir"
+      },
+      {
+        "label": "Mizan · the promised ascendancy of religion",
+        "href": "/mizan/religion-promise/"
+      },
+      {
+        "label": "The Twelfth Imam · chronological biography",
+        "href": "/timeline/household/mahdi/"
+      },
+      {
+        "label": "Mizan · Mahdī lineage",
+        "href": "/mizan/mahdi-lineage/"
       }
     ]
   }

@@ -9,7 +9,7 @@ import {chapters} from "./chapters";
 import notes from "./tafsir-readings.json";
 
 export interface CloseReading {
- editionNote?:string;title:string;context:string;sunni:string;shia:string;test:string;
+ checked?:string;editionNote?:string;title:string;context:string;sunni:string;shia:string;test:string;
  sources:{name:string;url:string;locator:string}[];
  related?:{label:string;href:string}[];
  supplementalContext?:{id:string;checked:string;note:string}[];

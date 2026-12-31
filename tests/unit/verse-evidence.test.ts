@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,28);
+ assert.equal(rows.filter(r=>r.note).length,34);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -181,5 +181,35 @@ test("inheritance comparisons separate the Quran, the two estate rules and a lif
  for(const ref of ["27:16","4:7"]){
   assert.ok(notesByVerse[ref].sources.some(x=>x.url===supplemental.find(x=>x.id==="majma-"+ref.replace(":","-"))!.url));
  }
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("new contextual readings preserve distinctions between moral conduct, historical reports and eschatological interpretation",()=>{
+ const refs=["49:6","49:9","33:23","27:83","9:33","19:54"];
+ const locatorOnly=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
+ const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
+ assert.equal(locatorOnly.length,77);
+ assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,21);
+ for(const ref of refs){
+  const n=notesByVerse[ref];
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  const lead=supplemental.find(x=>x.id==="almizan-"+ref.replace(":","-"));
+  if(ref==="19:54"){
+   assert.equal(n.checked,"2026-12-31");
+   assert.equal(n.supplementalContext,undefined);
+  }else{
+   assert.ok(lead);
+   assert.ok(n.sources.some(x=>x.url===lead.url));
+   assert.equal(n.supplementalContext?.[0].id,lead.id);
+   assert.equal(n.supplementalContext?.[0].checked,"2026-12-31");
+  }
+  assert.equal(new Set(n.related?.map(x=>x.href)).size,n.related?.length);
+ }
+ assert.match(notesByVerse["49:6"].test,/shared witness.*does not identify the originator/);
+ assert.match(notesByVerse["49:9"].test,/translation discrepancy.*not evidence of an Arabic deletion/);
+ assert.match(notesByVerse["19:54"].test,/Samāʿah.*not independent witnesses/);
+ assert.match(notesByVerse["33:23"].test,/contrary evidence to an exclusive three-person reading/);
+ assert.match(notesByVerse["27:83"].test,/not count the retelling as independent/);
+ assert.match(notesByVerse["9:33"].test,/three separate propositions/);
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });
