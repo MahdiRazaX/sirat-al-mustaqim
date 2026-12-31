@@ -4,7 +4,7 @@
 
 ## Scope and source decisions
 
-Extend Turāth's individually checked report records by seven locations and move five older close readings into the dated transmission-audit presentation. Add a comparative reading at Quran 42:23 and a cross-reference at 3:103. These are not additional Mizan assessments; all 100 published assessments and their evidence pins remain unchanged. Links to purification and the Kufa study are thematic, not proof of a specific proposition. Existing source attributions are retained. No third-party prose/translation corpus is republished.
+Extend Turāth's individually checked report records by seven locations and supplement five older close readings with a dated transmission-audit presentation. Add a comparative reading at Quran 42:23 and a cross-reference at 3:103. These are not additional Mizan assessments; all 100 published assessments and their evidence pins remain unchanged. Links to purification and the Kufa study are thematic, not proof of a specific proposition. Existing source attributions are retained. The five original reading records remain as the exact evidence snapshots pinned in the published cumulative dossier; the Turāth report reader gives the new dated audit precedence. Witness comparison cards remain pinned to the previous reviewed evidence. These supplemental readings have not been substituted into the Mizan evidence digest, and any later reassessment requires the normal review and repinning process. No third-party prose/translation corpus is republished.
 
 | Individual digital edition and locator | Finding, contrast or limitation |
 |---|---|

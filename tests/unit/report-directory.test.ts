@@ -135,7 +135,8 @@ test("Mawaddah audits preserve competing interpretations, abbreviated routes and
   const ids=["ibnmajah-144","tirmidhi-3775","thaqalayn-24-2-14-10","thaqalayn-24-2-14-11","thaqalayn-24-2-14-12","thaqalayn-24-2-14-13","abudawud-4284","tirmidhi-3733","bukhari-4818","thaqalayn-8-1-66-1","thaqalayn-1-4-108-7","thaqalayn-2-2-34-1"];
   for(const id of ids){
     const r=byId.get(id)!;
-    assert.ok(r.audit&&!r.reading,id);
+    assert.ok(r.audit,id);
+    assert.equal(Boolean(r.reading),[0,1,2,3,6].includes(ids.indexOf(id)),id+" · original pinned reading preserved");
     assert.ok(r.routes.length&&r.audit.test&&r.audit.sources.length,id);
     assert.ok(r.audit.parallels.every(other=>other!==id&&byId.has(other)),id);
     for(const name of r.audit.shared??[]){

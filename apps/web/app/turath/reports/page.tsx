@@ -76,7 +76,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
     <div className="rr-list">{results.slice(offset,offset+size).map(r=>
       <Link key={r.id} prefetch={false} href={reportPath(r.id)}>
         <span className="rr-tag">{r.tradition} · {r.reading||r.audit?"Close reading":r.passage?.kind??"Source record"}</span>
-        <strong>{r.reading?.title??r.audit?.title??r.work}</strong>
+        <strong>{r.audit?.title??r.reading?.title??r.work}</strong>
         <span>{r.reading||r.audit?r.label:r.locator}</span>
         <small>{r.routes.length?"Transmission route available · ":""}{study?r.links.find(l=>l.topic.id===study.id)?.role:r.links.length+" study "+(r.links.length===1?"link":"links")}</small>
       </Link>)}</div>

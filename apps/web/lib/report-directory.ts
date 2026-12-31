@@ -15,7 +15,7 @@ export const reports=locations.map(record=>{
   const reading=readings.get(record.id);
   const audit=transmissionAudits.get(record.id);
   const links=record.links.map(({study,role})=>({topic:byStudy.get(study)!,role}));
-  const routes=reading?.routes??audit?.routes??record.routes;
+  const routes=audit?.routes??reading?.routes??record.routes;
   const label=record.work+" · "+record.locator;
   const key=evidenceKey([record.id,record.url,label,passage?.term,passage?.kind,passage?.summary,passage?.route.join(" "),reading?.terms,reading?.title,reading?.focus,audit?.terms,audit?.title,audit?.focus,
     routes.flat().join(" "),...links.map(l=>l.topic.name+" "+l.topic.id)].join(" "));
