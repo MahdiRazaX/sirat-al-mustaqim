@@ -163,3 +163,24 @@ for(const width of [320,1440]){
   }
  });
 }
+
+for(const width of [320,1440]){
+ test("Follow an audited open story proposal at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/book/stories/");
+  await page.locator(".fb-filters select").selectOption("audited");
+  await expect(page.locator(".fb-survey ol>li")).toHaveCount(3);
+  const row=page.locator("#garden");
+  await expect(row).toContainText("Open proposal");
+  await row.locator("summary").click();
+  await expect(row).toContainText("Al-Majlisī calls it weak");
+  await expect(row.locator("a[href='https://thaqalayn.com/hadith/3/5/45/3']")).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  await row.locator("a[href='/quran/stories/garden-harvest/']").click();
+  await expect(page.locator(".qs h1")).toContainText("The owners of the garden");
+  await expect(page.locator(".qs a[href='/quran/68/24/#tafsir']")).toBeVisible();
+  await page.locator(".qs a[href='/book/stories/#garden']").click();
+  await expect(page).toHaveURL(/\/book\/stories\/#garden$/);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+ });
+}

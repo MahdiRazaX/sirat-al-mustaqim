@@ -111,6 +111,9 @@
 .fb-survey h2 { font-size:clamp(24px,2.6cqi,32px); margin:7px 0 }
 .fb-survey li a { font-size:17px; margin-right:13px }
 .fb-survey li>div:last-child a { display:flex }
+.fb-audit { margin-top:16px; border:1px solid var(--fb-hair); padding:12px; min-width:0; overflow-wrap:anywhere }
+.fb-audit summary { min-height:44px; display:list-item; cursor:pointer; padding-block:10px; color:var(--deep) }
+.fb-audit h3 { margin:20px 0 6px; font-size:19px }
 @container folio (max-width:870px) {
   .fb-spread,.fb-notes,.fb-toc ol { display:block }
   .fb-page { padding:clamp(16px,6cqi,45px); background:none; border:none }
