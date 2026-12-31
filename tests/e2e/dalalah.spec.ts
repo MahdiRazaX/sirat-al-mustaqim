@@ -18,7 +18,7 @@ const studies=editions.map(e=>{
 });
 test.use({viewport:{width:390,height:844},hasTouch:true,isMobile:true,reducedMotion:"reduce"});
 test("all word studies, both directions of text and the paired reading work on phone and desktop",async({page})=>{
- test.setTimeout(120000);
+ test.setTimeout(180000);
  const errors:string[]=[];
  page.on("pageerror",e=>errors.push(e.message));
  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
@@ -86,6 +86,20 @@ test("all word studies, both directions of text and the paired reading work on p
    await expect(page.locator(`.dl-witnesses a[href="${source}"]`)).toBeVisible();
    await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
  }
+ for(const [id,heading,source,verse,word] of [
+   ["kufa-letters","What must be verified before a consequential report is accepted?","https://quran.ksu.edu.sa/tafseer/tabary/sura49-aya6.html","49:6",8],
+   ["siffin-responsibility","Does the word for transgression assign responsibility to every individual?","https://thaqalayn.com/hadith/12/1/1/270","49:9",9],
+   ["selective-return","Does a gathered group imply a separate return before Resurrection?","https://quran.ksu.edu.sa/tafseer/katheer/sura27-aya83.html","27:83",6],
+   ["companions-choice","Is covenant fidelity an identity, an action, or an unconditional guarantee?","https://sunnah.com/bukhari/56/22","33:23",4],
+ ] as const){
+   await page.goto("/dalalah/"+id+"/");
+   await expect(page.getByRole("heading",{name:heading,exact:true})).toBeVisible();
+   await expect(page.locator(`.dl-witnesses a[href="${source}"]`)).toBeVisible();
+   await expect(page.locator(`.dl-context a[href*="location=(${verse}:${word})"]`)).toBeVisible();
+   await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
+   await page.getByText("Further sources and challenges",{exact:true}).click();
+   await expect(page.getByRole("link",{name:/Close reading/})).toHaveAttribute("href","/quran/"+verse.replace(":","/")+"/#tafsir");
+ }
  await page.goto("/dalalah/fadak/");
  await page.getByText("Further sources and challenges",{exact:true}).click();
  await page.getByRole("link",{name:/Compare Zechariah/}).click();
@@ -96,4 +110,5 @@ test("all word studies, both directions of text and the paired reading work on p
  await expect(page.getByRole("link",{name:/^Next debate/}).first()).toHaveAttribute("href","/mizan/prophetic-choice/");
  expect(errors).toEqual([]);
 });
+
 

@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,18);
+  assert.equal(mainWords.length,22);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
@@ -102,4 +102,27 @@ test("four new readings distinguish lexical forms, shared reports and actual cla
   assert.match(guides.manzilah.challenge,/counterfactual extension/);
   assert.match(guides["twelve-successors"].shia.text,/marfūʿ/);
   assert.match(guides["twelve-successors"].challenge,/ʿAqabah/);
+});
+
+
+test("four further guides distinguish recitation, collective predicates, chronology and conduct",()=>{
+  const expected = [
+    ["kufa-letters", [["49:6",8],["4:94",9]]],
+    ["siffin-responsibility", [["49:9",9],["42:42",7],["6:164",undefined]]],
+    ["selective-return", [["27:83",6],["18:47",11],["67:8",8]]],
+    ["companions-choice", [["33:23",4],["33:15",undefined],["48:10",12]]],
+  ] as const;
+  for(const [id,refs] of expected){
+    const guide=guides[id];
+    assert.deepEqual(guide.context.map(([ref,,pos])=>[ref,pos]),refs);
+    assert.equal(extendedFor(id),id);
+    assert.equal(notesById.get(id)?.deep,undefined);
+    assert.ok(guide.further?.some(([,url])=>url==="/quran/"+notesById.get(id)?.verse.replace(":","/")+"/#tafsir"));
+    assert.ok(guide.shia.sources.some(([name])=>name.startsWith("Nūr")));
+  }
+  assert.match(guides["kufa-letters"].count,/words 9 and 33/);
+  assert.match(guides["kufa-letters"].count,/not evidence of a digital alteration/);
+  assert.match(guides["siffin-responsibility"].shia.text,/full route and individual grade remain unverified/);
+  assert.match(guides["selective-return"].challenge,/67:8 is a lexical counterexample/);
+  assert.match(guides["companions-choice"].sunni.text,/not two independent Companion witnesses/);
 });
