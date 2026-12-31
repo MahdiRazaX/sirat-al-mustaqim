@@ -509,3 +509,37 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Manzilah transmissions distinguish a common witness, the Jābir explanation and another claimed occasion at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/reports/?study=manzilah&level=notes");
+  await expect(page.locator('.rr-list a[href="/turath/reports/thaqalayn-28-1-30-1/"]')).toBeVisible();
+  await page.locator('.rr-list a[href="/turath/reports/thaqalayn-28-1-30-1/"]').click();
+  await expect(page.locator(".rr h1")).toContainText("after death");
+  await expect(page.locator(".rr")).toContainText("matrūk is a narrator assessment only");
+  await expect(page.locator("#transmission-audit a[href='/quran/20/32/#tafsir']")).toBeVisible();
+  const compare=page.locator(".rr details").filter({hasText:"Ṣaḥīḥ al-Bukhārī · Hadith 4416"});
+  await compare.locator("summary").click();
+  await compare.getByRole("link",{name:"Read this record"}).click();
+  await expect(page.locator(".rr")).toContainText("Hearing confirmation; rest not repeated");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  await page.goto("/turath/reports/");
+  await page.getByRole("searchbox",{name:"Search reports"}).fill("٢٩/١/٣٢/٨");
+  await page.getByRole("button",{name:"Search",exact:true}).click();
+  await expect(page.locator("#reports-found")).toHaveText("1 record");
+  await page.locator(".rr-list a").click();
+  await expect(page.locator(".rr")).toContainText("Earlier event; witness not named");
+  await expect(page.locator(".rr")).toContainText("No named individual hadith grade");
+  const dissent=page.locator(".rr details").filter({hasText:"Ṣaḥīḥ al-Bukhārī · Hadith 4339"});
+  await dissent.locator("summary").click();
+  await dissent.getByRole("link",{name:"Read this record"}).click();
+  await expect(page.locator(".rr-pair")).toContainText("does not mention ʿAlī’s restitution");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await page.locator("#transmission-audit a[href='/quran/7/142/#tafsir']").click();
+   await expect(page.locator(".ve-note")).toContainText("Jābir’s attributed interpretation");
+  }
+ });
+}
