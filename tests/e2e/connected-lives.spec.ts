@@ -48,7 +48,7 @@ for(const width of [320,390,768,1440]){
  test("Find a commentary by verse at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".ve-groups a")).toHaveCount(12);
+  await expect(page.locator(".ve-groups a")).toHaveCount(16);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#taf-query").fill("٣:٦١");
   await page.locator(".ve-index form button").click();
@@ -229,6 +229,27 @@ for(const width of [320,390,1280,1440]){
   await expect(page.locator("main")).toContainText("Mirʾāt al-ʿuqūl 6/233");
   await expect(page.locator('a[href="https://thaqalayn.com/hadith/1/4/126/17"]')).toBeVisible();
   await expect(page.locator('#transmission-audit a[href="/quran/5/12/"]')).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Trace the Ghadīr and covenant source comparisons at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/quran/tafsir/?q=5%3A67");
+  const item=page.locator(".ve-index ol li a");
+  await expect(item).toHaveCount(1);
+  await expect(item).toHaveAttribute("href","/quran/5/67/#tafsir");
+  await expect(item).toContainText("general obligation or the Ghadīr announcement?");
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await item.click();
+   await expect(page.locator(".ve-note")).toContainText("does not cite 5:67");
+   await expect(page.locator(".ve-note a[href='https://thaqalayn.com/hadith/1/4/64/4']")).toBeVisible();
+   await expect(page.locator(".ve-note a[href='https://sunnah.com/bukhari:4612']")).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  }
+  await page.goto("/quran/tafsir/?q=5%3A12");
+  await expect(page.locator(".ve-index ol li a")).toHaveAttribute("href","/quran/5/12/#tafsir");
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
  });
 }
