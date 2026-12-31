@@ -4,7 +4,7 @@ import {AxeBuilder} from "@axe-core/playwright";
 test("filter the story index in Arabic and separate the invitation from its reports",async({page})=>{
  await page.setViewportSize({width:360,height:820});
  await page.goto("/quran/stories/");
- await expect(page.locator(".qs-list li")).toHaveCount(39);
+ await expect(page.locator(".qs-list li")).toHaveCount(42);
  await page.getByLabel("Search the stories").fill("٣:٦١");
  await page.getByRole("button",{name:/^Ahlul Bayt /}).click();
  await expect(page.locator(".qs-list li")).toHaveCount(1);
@@ -23,7 +23,7 @@ test("filter the story index in Arabic and separate the invitation from its repo
  await page.goBack();
  await expect(page.locator(".qs-list li")).toHaveCount(1);
  await page.locator(".qs-find button").click();
- await expect(page.locator(".qs-list li")).toHaveCount(39);
+ await expect(page.locator(".qs-list li")).toHaveCount(42);
  await page.getByLabel("Search the stories").fill("يوسف");
  await page.locator(".qs-title").click();
  await expect(page.locator(".qs-sequence li")).toHaveCount(7);

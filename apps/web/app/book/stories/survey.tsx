@@ -4,23 +4,24 @@ import Link from "next/link";
 import {normalizeReading} from "../../../lib/hijri";
 import {verseReference,westernDigits} from "../../../lib/quran-reference";
 import {passageBounds} from "../../prophets/references";
-type Row={id:string;title:string;verses:string[];aliases:string;keys:string[];question:string;matches:{title:string;href:string;shared:string}[];verseCount:number;chapterCount:number};
+import type {SurveyAudit} from "../../../lib/book-survey-audits";
+type Row={audit?:SurveyAudit;id:string;title:string;verses:string[];aliases:string;keys:string[];question:string;matches:{title:string;href:string;shared:string}[];verseCount:number;chapterCount:number};
 export default function Survey({rows}:{rows:Row[]}){
  const [filter,select]=useState("all");
  const [q,query]=useState("");
  const where=verseReference(q);
  const words=normalizeReading(westernDigits(q)).split(" ").filter(Boolean);
  const results=rows.filter(r=>{
-  if(filter==="linked"&&!r.matches.length||filter==="open"&&r.matches.length)return false;
+  if(filter==="linked"&&!r.matches.length||filter==="open"&&r.matches.length||filter==="audited"&&!r.audit)return false;
   if(where)return r.keys.includes(where.surah+":"+where.ayah);
-  const haystack=normalizeReading([r.title,r.question,r.id,r.aliases,...r.verses].join(" "));
-  return words.every(word=>haystack.includes(word));
+  const haystack=normalizeReading([r.title,r.question,r.id,r.aliases,r.audit?.people.map(p=>p.name).join(" "),...r.verses].join(" "));
+  return words.every(word=>/\p{Script=Arabic}/u.test(word)?haystack.includes(word):haystack.split(" ").includes(word));
  });
  return <>
   <div className="fb-filters">
    <label>Search stories, people or verses<input value={q} type="search" dir="auto" onChange={e=>query(e.target.value)} placeholder="Mūsā, the cave, 12:93…"/></label>
    <label>Chapter links<select value={filter} onChange={e=>select(e.target.value)}>
-    <option value="all">All stories</option><option value="linked">Shares a verse</option><option value="open">No chapter yet</option>
+    <option value="all">All stories</option><option value="linked">Shares a verse</option><option value="open">No chapter yet</option><option value="audited">Source comparison available</option>
    </select></label>
    <button type="button" onClick={()=>{select("all");query("")}}>Reset</button>
   </div>
@@ -28,6 +29,7 @@ export default function Survey({rows}:{rows:Row[]}){
   <div className="fb-survey-summary" aria-label="Index coverage">
    <p><strong>{rows.filter(r=>r.matches.length).length}</strong> proposals already share a Quran verse with a chapter</p>
    <p><strong>{rows.filter(r=>!r.matches.length).length}</strong> remain open questions without a chapter</p>
+   <p><strong>{rows.filter(r=>r.audit).length}</strong> source-specific comparisons · independent review pending</p>
    <p><strong>{rows.reduce((n,r)=>n+r.verseCount,0)}</strong> verse references are listed across the proposals</p>
   </div>
   <ol>{results.map(r=><li key={r.id} id={r.id}>
@@ -39,6 +41,18 @@ export default function Survey({rows}:{rows:Row[]}){
    })}</nav></div>
    <div><p>{r.question}</p>
     {r.matches.map(m=><Link key={m.href} prefetch={false} href={m.href}>{m.title} · {m.shared} →</Link>)}
+    {r.audit&&<details className="fb-audit">
+     <summary>Source comparison · AI research</summary>
+     <h3>Quran and tafsir</h3><p>{r.audit.context}</p>
+     <h3>Reports and parallels</h3><p>{r.audit.comparison}</p>
+     <h3>Limitations and contrary evidence</h3><p>{r.audit.challenge}</p>
+     <h3>Read the source editions</h3>
+     {r.audit.sources.map(s=><a key={s.url} href={s.url}>{s.name} · {s.locator} ↗</a>)}
+     <h3>Continue reading</h3>
+     <Link href={"/quran/stories/"+r.audit.guide+"/"}>Quran narrative guide →</Link>
+     {r.audit.people.map(p=><Link key={p.href} href={p.href}>{p.name} →</Link>)}
+     <small>30 December 2026 · Original AI analysis · Independent review pending</small>
+    </details>}
    </div>
   </li>)}</ol>
   {!results.length&&<p>Try another name or verse, or reset the filters.</p>}

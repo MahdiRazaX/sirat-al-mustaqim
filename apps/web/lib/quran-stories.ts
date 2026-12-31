@@ -208,6 +208,24 @@ export const quranStories:QuranStory[]=[
       p("18:19–21","A trip for food","Unsure how much time has passed, they plan to send one of their party to buy food discreetly. Their discovery gives the story a wider audience."),
       p("18:22","The temptation to count","Several guesses about the number of sleepers and their dog appear in succession. The verse directs the debate towards the limits of available knowledge.")
     ],["evidence","yunus"]),
+  entry("garden-harvest","The owners of the garden","أصحاب الجنة","Who may share the harvest?","garden harvest orchard fruit poor charity garden owners Sadiq",["parables","lessons"],
+    "What is the owners’ intention before the loss, and what do they acknowledge afterwards?","68:24",[
+      p("68:17–20","A harvest planned","The orchard owners intend to pick the produce the next morning without setting aside an exception. During the night, disaster reaches the garden."),
+      p("68:21–25","A plan to shut others out","They call each other at dawn, setting off with instructions to keep the poor away from their harvest."),
+      p("68:26–33","Recognising the loss","At the garden they first doubt where they are, then recognise their loss. One reminds them of what they should have acknowledged. They admit wrongdoing; the story ends as a warning.")
+    ],["giving","shuayb","good-word"],[["Illustrated book · source comparison (not a chapter)","/book/stories/#garden"],["Jaʿfar al-Ṣādiq · biography","/timeline/household/sadiq/"]]),
+  entry("luqman-advice","Luqmān’s counsel","لقمان","Faith, responsibility and the way one speaks","Luqman Luqmaan wisdom father son patience counsel",["lessons"],
+    "How does the movement from gratitude to modest conduct connect belief and daily life?","31:17",[
+      p("31:12–13","Wisdom and gratitude","Luqmān is given wisdom. He warns his son against giving God partners, treating it as a grave injustice."),
+      p("31:14–16","Duty and accountability","The passage includes commands about gratitude to parents and the limits of obedience to them. Even deeds as small as a seed are known to God."),
+      p("31:17–19","Conduct in the world","Luqmān’s advice links prayer, encouraging right conduct, opposing wrong and perseverance. It ends with warnings against pride and harsh speech.")
+    ],["good-word","justice","evidence"],[["Illustrated book · source comparison (not a chapter)","/book/stories/#luqman"],["Al-Ḥasan ibn ʿAlī · biography","/timeline/household/hasan/"]]),
+  entry("ruined-town","The traveller at a ruined town","القرية الخاوية","A century and a sign","ruins ruined town hundred years Uzayr Ezra revival resurrection Mahdi Qaim",["parables","lessons"],
+    "What does the traveller learn through death and revival, and how does that differ from a claim of prolonged life?","2:259",[
+      p("2:258","The preceding dispute","A ruler contests Ibrāhīm’s argument about God’s power. The exchange concerns life, death and the sun."),
+      p("2:259","A century passes","An unnamed traveller asks about the revival of a ruined settlement. God causes his death and raises him a hundred years later; he is shown the preservation of food and the restoration of bones."),
+      p("2:260","Another request for understanding","Ibrāhīm asks to see how God brings the dead to life. This is another scene bearing on resurrection, rather than a continuation of the traveller’s biography.")
+    ],["ibrahim","cave","evidence"],[["Illustrated book · source comparison (not a chapter)","/book/stories/#ruins"],["Al-Mahdī · biography","/timeline/household/mahdi/"],["The awaited sign · comparative reading","/explore/awaited-sign/"]]),
   entry("good-word","A good word","الكلمة الطيبة","The roots of a tree","roots tree fruit speech good word",["parables","lessons"],
     "What might fruit that returns season after season suggest about a kind word?","14:24",[
       p("14:24–25","A living comparison","The passage invites the reader to picture a rooted tree whose branches reach upwards. Its repeated fruitfulness adds a sense of time to the comparison."),

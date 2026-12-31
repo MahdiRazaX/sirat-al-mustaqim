@@ -6,6 +6,9 @@ import {household} from "../../apps/web/lib/household";
 import {studies} from "../../apps/web/lib/theme-studies";
 import {stories} from "../../apps/web/lib/stories";
 import {researchGuides} from "../../apps/web/lib/turath-paths";
+import {surveyAudits} from "../../apps/web/lib/book-survey-audits";
+import {narrativeSurvey} from "../../apps/web/lib/book-survey";
+import {verseKeys} from "../../apps/web/lib/book";
 import {passagePath,quranStories,searchQuranStories,storiesForVerse,storyCategory,storyForId,storyGroups,storyPath} from "../../apps/web/lib/quran-stories";
 
 test("the 25 prophet IDs survive the calendar crosswalk and every story has a sourced focus",()=>{
@@ -35,6 +38,7 @@ test("each study link points to a registered reading, dossier, biography or repo
   ...stories.map(s=>"/turath/stories/"+s.id+"/"),
   ...household.map(s=>s.href),...studies.map(s=>"/explore/"+s.id+"/"),
   ...researchGuides.map(s=>"/turath/reading/"+s.id+"/"),
+  ...Object.keys(surveyAudits).map(id=>"/book/stories/#"+id),
   "https://sunnah.com/bukhari:3433","https://sunnah.com/muslim:2404d",
   "https://sunnah.com/muslim:2424","https://thaqalayn.com/hadith/1/4/64/1"
  ]);
@@ -54,4 +58,25 @@ test("story lookup supports Arabic, transliteration, groups and verse ranges wit
  assert.deepEqual(ids("114:7"),[]);
  assert.equal(storyCategory(["women","nations"]),"");
  assert.equal(storyForId("__proto__"),undefined);
+});
+
+
+test("source-specific survey audits point to a matching narrative guide and back",()=>{
+ assert.equal(quranStories.length,42);
+ for(const [id,audit] of Object.entries(surveyAudits)){
+  const proposal=narrativeSurvey.find(x=>x.id===id);
+  assert.ok(proposal);
+  const guide=storyForId(audit.guide)!;
+  assert.ok(guide.links.some(([,href])=>href==="/book/stories/#"+id));
+  assert.ok(audit.people.every(p=>household.some(h=>h.href===p.href)));
+  assert.ok(audit.context&&audit.comparison&&audit.challenge&&audit.sources.length>=4);
+  for(const source of audit.sources)assert.ok(source.name&&source.locator&&new URL(source.url).protocol==="https:");
+  assert.ok(verseKeys(proposal.verses).some(ref=>storiesForVerse(ref).includes(guide)));
+ }
+ assert.match(surveyAudits.garden.comparison,/weak.*ṣaḥīḥ/);
+ assert.match(surveyAudits.ruins.challenge,/death followed by revival, not continuous survival/);
+ assert.match(surveyAudits.luqman.challenge,/not a demonstration/);
+ assert.ok(storiesForVerse("68:24").some(x=>x.id==="garden-harvest"));
+ assert.ok(storiesForVerse("31:17").some(x=>x.id==="luqman-advice"));
+ assert.ok(storiesForVerse("2:259").some(x=>x.id==="ruined-town"));
 });
