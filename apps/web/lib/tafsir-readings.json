@@ -95,8 +95,8 @@
     "title": "Whom is God placing on earth?",
     "context": "After describing the earth’s provision for humanity, God announces to the angels that He will place a khalīfah on earth. Their question concerns bloodshed. The next scene turns to the names God teaches Adam. Does the singular refer to Adam alone or to a role his descendants share?",
     "sunni": "Ibn Kathīr reads the angels’ concern in light of successive human generations, comparing the plural in 6:165. In a separate legal discussion he cites al-Qurṭubī on the need for a ruler, then allows several ways of choosing one, including nomination and consultation.",
-    "shia": "Nūr reads khalīfah as someone entrusted to act for God. Adam’s knowledge shows a capacity the angels had overlooked. Its account extends this responsibility to his descendants, giving knowledge a central place in guidance.",
-    "test": "If God knows what even the angels miss, who can judge fitness for divine guidance? In al-Kāfī, al-Ṣādiq is reported to trace the choice of each successor to a covenant from God and His Messenger. Both routes meet at ʿAmr ibn al-Ashʿath. Muslim’s report gives priority to the first pledge. That addresses competing allegiances. Whether the office described in each report is the same requires a further argument.",
+    "shia": "Nūr reads khalīfah as someone entrusted to act for God. Adam’s knowledge shows a capacity the angels had overlooked. Its account extends this responsibility to his descendants, giving knowledge a central place in guidance. Al-Mīzān distinguishes representing God from replacing an extinct earthly population; he does not limit the vicegerency to Adam alone. He explains the teaching of the names as a capacity entrusted to humanity and separately quotes traditions with different accounts of what the names denote, including the divine proofs in Maʿānī al-Akhbār.",
+    "test": "If God knows what even the angels miss, who can judge fitness for divine guidance? In al-Kāfī, al-Ṣādiq is reported to trace the choice of each successor to a covenant from God and His Messenger. Both routes meet at ʿAmr ibn al-Ashʿath. Muslim’s report gives priority to the first pledge. That addresses competing allegiances. Whether the office described in each report is the same requires a further argument. Al-Mīzān’s general application to Adam’s descendants prevents treating the singular noun alone as a proof of a single later political office. The Maʿānī report is a cited witness within the commentary, not a newly independently verified report; al-Behbūdī did not select al-Kāfī 1/4/60/2. The application of the creation narrative to named Imams needs evidence beyond the verse’s noun.",
     "sources": [
       {
         "name": "Ibn Kathīr · abridged English, Quran.com",
@@ -117,6 +117,33 @@
         "name": "Ṣaḥīḥ Muslim · Sunnah.com",
         "locator": "1842a · Abū Hurayrah on Israel’s prophets, later caliphs and the first pledge",
         "url": "https://sunnah.com/muslim:1842a"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "2:30–33 · bayān on vicegerency and names; riwāʾī discussion distinguishing accounts",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=2&vr=30"
+      }
+    ],
+    "checked": "2026-12-31",
+    "supplementalContext": [
+      {
+        "id": "almizan-2-30",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The author reads divine representation as the subject and extends it to Adam’s descendants; he then distinguishes the narrative reports about the names (those of created things versus the proofs of God). The referenced reports are read within al-Mīzān, not independently collated or graded."
+      }
+    ],
+    "related": [
+      {
+        "label": "2:124 · covenant and the unjust",
+        "href": "/quran/2/124/#tafsir"
+      },
+      {
+        "label": "42:38 · consultation and authority",
+        "href": "/quran/42/38/#tafsir"
+      },
+      {
+        "label": "24:55 · collective promise",
+        "href": "/quran/24/55/#tafsir"
       }
     ]
   },
@@ -183,8 +210,8 @@
     "title": "When is the promise of security fulfilled?",
     "context": "Between the call to obey the Messenger in 24:54 and the duties of prayer and charity in 24:56, God promises three things to believers who act rightly. The emphatic verbs describe succession in the land, an established faith and security after fear. The beneficiaries are plural.",
     "sunni": "Ibn Kathīr sees the promise taking effect within the Prophet’s lifetime and under the early caliphs. He recalls believers in Medina who once carried weapons morning and evening and were eventually able to lay them down.",
-    "shia": "Nūr al-Qurʾān includes those first Muslims. It asks when security and undivided worship will extend across the whole earth. It sees the most complete fulfilment in the rule of al-Mahdī.",
-    "test": "The case for a future fulfilment turns on how far the promised security extends. The Arabic ending of al-Ṭūsī’s report 133 explicitly applies the verse to al-Mahdī. Its named speaker is Isḥāq ibn ʿAbd Allāh ibn ʿAlī ibn al-Ḥusayn. A separate report from al-Ṣādiq identifies the Imams collectively. Al-Majlisī grades that report weak. Neither the plural grammar nor early victories alone settle who will bring universal security.",
+    "shia": "Nūr al-Qurʾān includes those first Muslims. It asks when security and undivided worship will extend across the whole earth. It sees the most complete fulfilment in the rule of al-Mahdī. Al-Mīzān reads the promise as applying to a righteous community rather than exclusively to particular Companions, the Imams as persons, or the entire Muslim population. He considers the account relating the community of the Ahlul Bayt to al-Mahdī compatible with this general meaning, but separates the textual scope from the reported realization.",
+    "test": "The case for a future fulfilment turns on how far the promised security extends. The Arabic ending of al-Ṭūsī’s report 133 explicitly applies the verse to al-Mahdī. Its named speaker is Isḥāq ibn ʿAbd Allāh ibn ʿAlī ibn al-Ḥusayn. A separate report from al-Ṣādiq identifies the Imams collectively. Al-Majlisī grades that report weak. Neither the plural grammar nor early victories alone settle who will bring universal security. Al-Mīzān quotes Majmaʿ al-Bayān’s citation of al-ʿAyyāshī from ʿAlī ibn al-Ḥusayn, where followers are beneficiaries and a man of the household the agent; these repeated citations do not provide independent routes. He also reports early fear as an occasion of revelation without equating it with exclusive fulfillment. Reassess the exact beneficiaries, the nature of security and the independent chains separately. The report identified in al-Kāfī is graded ḍaʿīf in Mirʾāt 2/351 and not selected by al-Behbūdī.",
     "sources": [
       {
         "name": "Ibn Kathīr · Tafsir",
@@ -205,6 +232,37 @@
         "name": "Al-Kulaynī · Al-Kāfī",
         "locator": "Thaqalayn 1/4/12/3 · Ibn Sinān’s question and al-Majlisī’s grade in Mirʾāt al-ʿuqūl 2/351",
         "url": "https://thaqalayn.com/hadith/1/4/12/3"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "24:47–57 · bayān on the three promises and riwāʾī discussion of Majmaʿ and al-ʿAyyāshī",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=24&vr=55"
+      }
+    ],
+    "checked": "2026-12-31",
+    "supplementalContext": [
+      {
+        "id": "almizan-24-55",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The locator redirects to 24:47–57. The author reads min as partitive, distinguishes a righteous society from individual divine vicegerency, and discusses early caliphal and Mahdist interpretations. His discussion of the Majmaʿ/ʿAyyāshī account treats the beneficiaries as a community. The cited early reports were not independently collated or graded here."
+      }
+    ],
+    "related": [
+      {
+        "label": "2:30 · divine vicegerency and human succession",
+        "href": "/quran/2/30/#tafsir"
+      },
+      {
+        "label": "21:105 · inheritance of the righteous",
+        "href": "/quran/21/105/#tafsir"
+      },
+      {
+        "label": "9:33 · religion’s promised fulfillment",
+        "href": "/quran/9/33/#tafsir"
+      },
+      {
+        "label": "Mizan · occultation and Imam Mahdi",
+        "href": "/mizan/occultation/"
       }
     ]
   },
@@ -1835,6 +1893,274 @@
       {
         "label": "Mizan · Mahdī lineage",
         "href": "/mizan/mahdi-lineage/"
+      }
+    ]
+  },
+  "4:135": {
+    "title": "Justice even against oneself",
+    "checked": "2026-12-31",
+    "context": "Following the discussion of family obligations and the limits of worldly rewards in 4:127–134, 4:135 places impartial testimony above personal or familial advantage. Neither wealth nor poverty excuses altering or withholding evidence. The addressees are believers, not one sect or one office.",
+    "sunni": "Ibn Kathīr describes the duty to testify truthfully without yielding to blame, personal loss or loyalty to relatives. His connection to 65:2 concerns the purpose of testimony. Compassion for someone poor is no more a license to misstate evidence than deference to someone wealthy.",
+    "shia": "Nūr draws a general rule of social justice from the preceding family and orphan discussions. Al-Mīzān reads qawwāmīn as sustained commitment to justice, with truthful testimony a particular expression of that responsibility. He explains why the dual pronoun can refer to rich and poor despite the alternatives in the preceding clause. Neither party’s socioeconomic position determines the truth.",
+    "test": "Al-Kāfī 2/1/66/9 attributes fairness against one's own advantage to al-Ṣādiq through Ibn Maḥbūb from Abū Usāmah. Al-Majlisī calls it ḥasan ka-l-ṣaḥīḥ; al-Behbūdī did not select it (not a stated rejection grade). In 2/4/1/2 two routes converge at Ṣafwān ibn Yaḥyā from Muʿāwiyah ibn Wahb, who asks al-Ṣādiq about conduct towards associates and others. The answer requires testimony both for and against them; both named commentators grade it ṣaḥīḥ. Muslim 1827 through ʿAbd Allāh ibn ʿAmr commends equity in decisions, family and responsibility. These are distinct ethical witnesses, not reported occasions for 4:135. The Quran establishes the obligation, not that a particular party in later litigation gave false evidence. A specific testimony must be checked for provenance and what it actually establishes, even when it favors one’s own tradition.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "4:135 · testimony against oneself and relatives",
+        "url": "https://quran.com/4:135/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4 §20 · 4:135, Social Justice",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-20-surah-nisa-verses-135-141-equity-everyone-jewish-hypocrisy-condemned"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "4:135 · bayān: qawwāmīn, testimony and the dual pronoun",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=4&vr=135"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "2/1/66/9 · Ibn Maḥbūb from Abū Usāmah; al-Majlisī, Mirʾāt 8/346: ḥasan ka-l-ṣaḥīḥ; al-Behbūdī did not select it",
+        "url": "https://thaqalayn.com/hadith/2/1/66/9"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "2/4/1/2 · Muʿāwiyah ibn Wahb from al-Ṣādiq; al-Majlisī, Mirʾāt 12/527: ṣaḥīḥ; al-Behbūdī, Ṣaḥīḥ al-Kāfī 1/159: ṣaḥīḥ",
+        "url": "https://thaqalayn.com/hadith/2/4/1/2"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+        "locator": "1827 · Book of Government, report of ʿAbd Allāh ibn ʿAmr on just decisions and responsibilities",
+        "url": "https://sunnah.com/muslim:1827"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-4-135",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The author places the specific duty of testimony under the broader obligation of justice and distinguishes distortion and silence from legitimate concerns about harm to relatives. His example of indirect financial harm explains the scope of testimony; it is not a report of an occasion. Print collation and independent hadith review are outstanding."
+      }
+    ],
+    "related": [
+      {
+        "label": "5:8 · justice despite enmity",
+        "href": "/quran/5/8/#tafsir"
+      },
+      {
+        "label": "49:6 · verify consequential reports",
+        "href": "/quran/49/6/#tafsir"
+      },
+      {
+        "label": "4:58 · trust and judgment",
+        "href": "/quran/4/58/#tafsir"
+      },
+      {
+        "label": "Imam Jaʿfar al-Ṣādiq · life and teaching",
+        "href": "/timeline/household/sadiq/"
+      },
+      {
+        "label": "Mizan · Fadak, a particular property dispute",
+        "href": "/mizan/fadak/"
+      }
+    ]
+  },
+  "5:8": {
+    "title": "Justice despite hostility",
+    "checked": "2026-12-31",
+    "context": "The covenant at 5:7 is followed by a duty to maintain fairness even when hostility creates a reason to do otherwise. Verse 8 connects justice to taqwā; 5:9–10 distinguish deeds and rejection. The wording does not identify an opponent whose claim may be prejudged. Compare the parallel instruction at 4:135.",
+    "sunni": "Ibn Kathīr places the refusal to witness a preferential family gift within the commentary on fair testimony and interprets the prohibition as applying to enemies as well as friends. He argues that the comparative expression about piety does not license the opposite course of action.",
+    "shia": "Nūr explicitly separates equitable treatment from tribal grievances and personal enmity. Al-Mīzān compares the two verses: 4:135 counters favorable bias from attachment, while 5:8 counters adverse testimony motivated by hostility. He connects this change in emphasis to the different order of the expressions for steadfastness and testimony. At 5:7 Nūr additionally relates the covenant to ʿAlī at Ghadīr; Ibn Kathīr relates it to the pledge on accepting Islam. That dispute is distinct from the common duty at 5:8.",
+    "test": "Bukhārī 2587 and Muslim 1623e both transmit the account of Nuʿmān ibn Bashīr through al-Shaʿbī and Ḥuṣayn. Muslim 1623h has a shorter refusal to witness injustice, through ʿĀṣim al-Aḥwal and the same al-Shaʿbī. These routes converge before the Companion; Ibn Kathīr's use of them is not a new eyewitness. The al-Kāfī 2/4/1/2 answer attributed to al-Ṣādiq expressly includes testimony for and against associates: its transmitters converge at Ṣafwān, and both displayed named grades are ṣaḥīḥ. This is independent of the Nuʿmān account in the limited sense of different attributed speakers and routes, not proof of two direct occasions of revelation. Neither a sectarian disagreement nor the existence of a family dispute establishes which particular historical claim is true. Require the same evidentiary standard for favorable and adverse cases.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "5:7–11 · covenant, fair testimony and refusal to witness an unjust gift",
+        "url": "https://quran.com/5:8/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4 §2 · 5:7–8, covenant and justice",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-2-surah-al-maidah-verses-6-11-special-cleanliness-prayer-equity-enjoined"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "5:8–14 · bayān at 5:8, contrast with 4:135",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=5&vr=8"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "locator": "2587 · book 51, report 21 · Nuʿmān through ʿĀmir al-Shaʿbī and Ḥuṣayn",
+        "url": "https://sunnah.com/bukhari:2587"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+        "locator": "1623e · book 24, report 19 · two branches converge at Ḥuṣayn",
+        "url": "https://sunnah.com/muslim:1623e"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+        "locator": "1623h · book 24, report 22 · shorter wording through ʿĀṣim al-Aḥwal",
+        "url": "https://sunnah.com/muslim:1623h"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "2/4/1/2 · Muʿāwiyah ibn Wahb from al-Ṣādiq; al-Majlisī, Mirʾāt 12/527: ṣaḥīḥ; al-Behbūdī, Ṣaḥīḥ al-Kāfī 1/159: ṣaḥīḥ",
+        "url": "https://thaqalayn.com/hadith/2/4/1/2"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-5-8",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The comparison with al-Nisāʾ quotes the text of 4:135 but the digital reference number in this edition reads 153. The quoted wording and verse concordance identify 135, a reference discrepancy, not an alteration of the Quran. The commentary distinguishes attachment and enmity, and identifies justice as the antecedent of the pronoun in 5:8. Print collation remains open."
+      }
+    ],
+    "related": [
+      {
+        "label": "4:135 · justice against oneself",
+        "href": "/quran/4/135/#tafsir"
+      },
+      {
+        "label": "49:9 · justice in reconciliation",
+        "href": "/quran/49/9/#tafsir"
+      },
+      {
+        "label": "5:67 · the Ghadīr question",
+        "href": "/quran/5/67/#tafsir"
+      },
+      {
+        "label": "Mizan · responsibility at Ṣiffīn",
+        "href": "/mizan/siffin-responsibility/"
+      }
+    ]
+  },
+  "3:159": {
+    "title": "Prophetic mercy and the scope of consultation",
+    "checked": "2026-12-31",
+    "context": "The passage after Uḥud addresses loss, grief and trust in God. In 3:159 the Prophet is instructed to pardon, seek forgiveness and consult, then to rely on God when resolved. The commands to consult and decide occur together; the wording names no succession procedure.",
+    "sunni": "Ibn Kathīr explains the Prophet’s gentle manner and describes consultations with his companions in public affairs, including Uḥud and the negotiations at Ḥudaybiyyah. He includes a report about the trust placed in an adviser and reads the final singular address as the Prophet’s decision after consultation.",
+    "shia": "Nūr connects the instruction to restoring participation after Uḥud and to the value of counsel in public administration. Al-Mīzān reads the change of addressee in the passage as an affirmation of the Prophet’s existing practice; he limits the pardon in this context to matters of public governance rather than nullifying established divine laws. Consultation in such affairs is compatible with a divinely commissioned Messenger.",
+    "test": "Tirmidhī 2822 transmits the obligation of a trusted adviser via Abū Salamah from Abū Hurayrah. The Arabic compiler calls it ḥasan; the Darussalam display says ḍaʿīf. Ibn Kathīr cites the same report family, not a distinct Companion witness, and its grading disagreement must remain visible. Al-Kāfī 1/1/0/36 attributes the practical advantage of counsel to al-Ṣādiq through Ḥumrān and Ṣafwān, who share the upper route via al-Naḍr ibn Suwayd and Ibn Abī ʿUmayr. An intermediary above Ibn Abī ʿUmayr is unnamed; al-Behbūdī did not select the report and no further grade is verified here. The texts support counsel as worthwhile, but neither hadith quotes 3:159 or identifies a successor. The Twelver distinction between divine appointment and deliberation about administration needs independent evidence of the appointment; the Sunni appeal to consultation needs evidence that the leadership question falls within it.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "3:159–164 · mercy, examples of consultation and the decision",
+        "url": "https://quran.com/3:159/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 3 §17 · 3:159; explanations 1–9",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-17-surah-aal-imran-verses-156-171-faithful-hypocrites-battle-uhud"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "3:156–164 · bayān at 3:159, shift of address and public affairs",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=3&vr=159"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Sunnah.com Arabic and English",
+        "locator": "2822 · book 43, report 96 · Abū Hurayrah; compiler ḥasan, Darussalam ḍaʿīf",
+        "url": "https://sunnah.com/tirmidhi:2822"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "1/1/0/36 · Ḥumrān and Ṣafwān from al-Ṣādiq; unlisted intermediary; al-Behbūdī did not select it",
+        "url": "https://thaqalayn.com/hadith/1/1/0/36"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-3-159",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The verse locator redirects to 3:156–164. The focal paragraph explains the shift from the believers to the Messenger, confirms the practice of consultation and qualifies the scope of pardon and governance. A rule for appointing successors is not stated. Further printed-edition and chain checks remain open."
+      }
+    ],
+    "related": [
+      {
+        "label": "42:38 · mutual counsel and leadership",
+        "href": "/quran/42/38/#tafsir"
+      },
+      {
+        "label": "2:124 · divine covenant",
+        "href": "/quran/2/124/#tafsir"
+      },
+      {
+        "label": "Mizan · Saqifah",
+        "href": "/mizan/saqifah/"
+      },
+      {
+        "label": "The Prophet · chronological biography",
+        "href": "/timeline/household/muhammad/"
+      }
+    ]
+  },
+  "42:38": {
+    "title": "Mutual consultation and the question of succession",
+    "checked": "2026-12-31",
+    "context": "42:36–39 lists characteristics of believers, including answering God, prayer, deliberation, giving and seeking support when wronged. The expression amruhum shūrā baynahum concerns their affairs; the verse does not name an elector, specify a quorum or designate a successor. See the singular address to the Prophet in 3:159.",
+    "sunni": "Ibn Kathīr takes the verse as encouraging people to deliberate before deciding, compares 3:159 and illustrates the principle with the selection of ʿUthmān through the council established by ʿUmar. That is an historical example in the commentary, not a procedure spelled out by the verse itself.",
+    "shia": "Nūr draws a distinction between collective administration and matters already determined by God, explicitly including the Imamate by appeal to 2:124. It attributes to ʿAlī an answer to Ṭalḥah and al-Zubayr distinguishing known scripture and Sunnah from issues needing advice. Al-Mīzān interprets deliberation as drawing sound judgment from multiple minds and compares 39:18. His focal explanation praises consultation; Nūr makes the further application to divine appointment.",
+    "test": "Bukhārī 7207 preserves al-Miswar ibn Makhramah’s account through Ḥumayd ibn ʿAbd al-Raḥmān, al-Zuhrī and Mālik of the council entrusting ʿAbd al-Raḥmān ibn ʿAwf with selection and of the resulting pledge to ʿUthmān. This is direct historical evidence for a procedure that occurred, not a prophetic command or a citation of 42:38. Nahj al-Balāghah, Letter 6, attributes to ʿAlī an argument to Muʿāwiyah invoking the same electors as the preceding pledges and recognizing the assembly’s agreement. That is substantive contrary evidence to denying any role to communal recognition. The accompanying Al-Islam editorial note construes it as arguing from the addressee’s premises; the letter itself does not explicitly state that limitation. Its full earlier transmission and independent grading are not established here. Compare al-Kāfī 1/4/60/2, where the two routes converge at ʿAmr ibn al-Ashʿath and the Imam attributes succession to divine covenant; al-Behbūdī did not select it. Neither consultation itself nor a later historical practice establishes the source of spiritual authority. The appointment premise and the historical recognition premise require separate tests.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "42:36–39 · counsel and the council for succession",
+        "url": "https://quran.com/42:38/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 16 · 42:38–39, administration and Imamate",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-16/surah-al-shura-verses-27-53"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "42:27–50 · bayān at 42:38, Rāghib’s lexical discussion and 39:18",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=42&vr=38"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "locator": "7207 · book 93, judgments, chapter 43 · al-Miswar’s council account",
+        "url": "https://sunnah.com/bukhari:7207"
+      },
+      {
+        "name": "Al-Sharīf al-Raḍī · Nahj al-Balāghah · Al-Islam.org Arabic and English",
+        "locator": "Letter 6 to Muʿāwiyah · text and separate editorial note 1",
+        "url": "https://al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-6-muawiyah-ibn-abi-sufyan"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "locator": "1/4/60/2 · two routes at ʿAmr ibn al-Ashʿath; al-Behbūdī did not select",
+        "url": "https://thaqalayn.com/hadith/1/4/60/2"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-42-38",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The locator redirects to 42:27–50. The commentary extracts the lexical force of mutual counsel and compares listening to opinions at 39:18. The discussion of resistance and forgiveness later in the same passage is distinct. The specific Imamate distinction is Nūr’s stated theological inference. No independent printed edition or complete letter chain is claimed."
+      }
+    ],
+    "related": [
+      {
+        "label": "3:159 · Prophetic consultation",
+        "href": "/quran/3/159/#tafsir"
+      },
+      {
+        "label": "2:30 · appointment and human succession",
+        "href": "/quran/2/30/#tafsir"
+      },
+      {
+        "label": "2:124 · divine covenant",
+        "href": "/quran/2/124/#tafsir"
+      },
+      {
+        "label": "Mizan · Saqifah",
+        "href": "/mizan/saqifah/"
+      },
+      {
+        "label": "Imam ʿAlī · chronological biography",
+        "href": "/timeline/household/ali/"
       }
     ]
   }
