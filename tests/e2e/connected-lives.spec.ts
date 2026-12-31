@@ -205,7 +205,7 @@ for(const width of [320,390,1280,1440]){
   await annual.getByRole("link",{name:/17 Rabi al-Awwal/}).click();
   await expect(page).toHaveURL(/\/calendar\/prophet-birth\/$/);
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(18);
+  await expect(page.locator(".dl-index a")).toHaveCount(22);
   await page.locator("#dl-q").fill("32:24");
   await page.locator('.dl-index a[href="/dalalah/context-32-24/"]').click();
   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);

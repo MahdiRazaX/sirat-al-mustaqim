@@ -25,6 +25,10 @@ export const mainWords=[
   ["context-19-6","Yarithunī","He will inherit from me","Zechariah’s prayer"],
   ["manzilah","Wazīr","Minister or assistant","The rank report"],
   ["twelve-successors","Naqīb","Representative","Twelve successors"],
+  ["kufa-letters","Fatabayyanū","Verify","News and testimony"],
+  ["siffin-responsibility","Baghat","It transgressed","Responsibility and reconciliation"],
+  ["selective-return","Fawj","A group","The selective gathering"],
+  ["companions-choice","Ṣadaqū","They were true","Covenant and conduct"],
 ] as const;
 export const termPath=(id:string)=>"/dalalah/"+id+"/";
 export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(id)?.verse===verse);
@@ -33,7 +37,9 @@ export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(i
 const extendedLinks:Record<string,string>={
   fadak:"fadak","context-19-6":"context-19-6","context-4-7":"fadak",
   manzilah:"manzilah","context-20-30":"manzilah","context-20-32":"manzilah",
-  "twelve-successors":"twelve-successors"
+  "twelve-successors":"twelve-successors",
+  "kufa-letters":"kufa-letters","siffin-responsibility":"siffin-responsibility",
+  "selective-return":"selective-return","companions-choice":"companions-choice"
 };
 export const extendedFor=(id:string)=>extendedLinks[id]??notesById.get(id)?.deep;
 const also:Record<string,string[]>={rijs:["purification"],jaail:["context-2-30","imamate"],manzilah:["context-7-142"],fadak:["context-19-6"],"context-19-6":["fadak"]};
