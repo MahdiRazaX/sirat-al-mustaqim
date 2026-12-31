@@ -971,7 +971,7 @@
     "context": "The forty-night appointment establishes a period in which Moses is not with his people. His instruction to Aaron, ukhlufnī (take my place), is paired with a commission to reform and a prohibition against corruption. The return in 7:150 and Aaron’s explanation in 20:90–94 establish a genuine responsibility under pressure, not an express appointment beyond Moses’ lifetime.",
     "sunni": "Ibn Kathīr describes the appointed period and Aaron’s supervision of the Israelites in Moses’ absence. He treats the warning as a reminder to a noble prophet, not evidence of Aaron’s misconduct. This passage does not itself apply the command to ʿAlī.",
     "shia": "Nūr links the appointment to the Manzilah report and argues that the Prophet’s comparison conveys Aaron’s positions to ʿAlī except prophethood. It gives reports of additional occasions beyond Tabuk and interprets the analogy as supporting immediate succession. Al-Mīzān’s Arabic explanation of 7:142, however, focuses on reform and guarding the community from corrupt advice during Moses’ absence.",
-    "test": "Bukhārī 4416 expressly identifies Tabuk; Muslim 2404a records the comparison without the event setting in its wording. Their routes differ through Muṣʿab and ʿĀmir but share Saʿd ibn Abī Waqqāṣ, so the two are not independent Companion witnesses. Al-Ṣadūq’s Amālī 32/8 attributes to al-Bāqir a further occasion connected to ʿAlī’s restitution after the harm to Banū Jadhīmah; Bukhārī 4339, through Ibn ʿUmar, supports the Prophet’s repudiation of the wrong but does not contain the restitution or rank pronouncement. The Amālī digital entry displays no named individual grade. A reliable separately attested occasion would challenge a Tabuk-only reading. It would not on its own demonstrate an appointment after death. Establish that additional proposition with explicit evidence rather than converting temporary delegation into permanent succession by definition.",
+    "test": "Bukhārī 4416 expressly identifies Tabuk; Muslim 2404a records the comparison without the event setting in its wording. Their routes differ through Muṣʿab and ʿĀmir but share Saʿd ibn Abī Waqqāṣ, so the two are not independent Companion witnesses. Al-Ṣadūq’s Amālī 32/8 attributes to al-Bāqir a further occasion connected to ʿAlī’s restitution after the harm to Banū Jadhīmah; Bukhārī 4339, through Ibn ʿUmar, supports the Prophet’s repudiation of the wrong but does not contain the restitution or rank pronouncement. The Amālī digital entry displays no named individual grade. A reliable separately attested occasion would challenge a Tabuk-only reading. It would not on its own demonstrate an appointment after death. Maʿānī al-akhbār 1/30/1 supplies Jābir’s attributed interpretation specifying succession after death; that clause is his reported explanation rather than the quoted Prophetic formula. Ibn Ḥajar’s Taqrīb entry 4840 identifies its transmitter Abū Hārūn al-ʿAbdī as matrūk, a Sunni narrator-level criticism, not a fresh grade of this entire report. Al-Khūʾī’s Muʿjam entry 14921 identifies the kunyah and lists reports without an explicit reliability judgment there. Establish the interpretation’s own transmission before converting temporary delegation into permanent succession by definition.",
     "sources": [
       {
         "name": "Ibn Kathīr · English abridgement",
@@ -1012,6 +1012,11 @@
         "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
         "locator": "4339 · book 64, report 368; Ibn ʿUmar through Sālim",
         "url": "https://sunnah.com/bukhari:4339"
+      },
+      {
+        "name": "Al-Ṣadūq · Maʿānī al-akhbār",
+        "locator": "1/30/1 · Jābir’s attributed explanation",
+        "url": "https://thaqalayn.com/hadith/28/1/30/1"
       }
     ],
     "supplementalContext": [
@@ -1037,6 +1042,14 @@
       {
         "label": "7:142 · Mizan context study",
         "href": "/mizan/context-7-142/"
+      },
+      {
+        "label": "Turath · Jābir’s attributed interpretation",
+        "href": "/turath/reports/thaqalayn-28-1-30-1/"
+      },
+      {
+        "label": "Turath · the further occasion in Amālī",
+        "href": "/turath/reports/thaqalayn-29-1-32-8/"
       }
     ]
   },
@@ -1097,6 +1110,10 @@
       {
         "label": "Hadith al-Manzilah · Mizan",
         "href": "/mizan/manzilah/"
+      },
+      {
+        "label": "Turath · Saʿd’s direct confirmation",
+        "href": "/turath/reports/muslim-2404a/"
       }
     ]
   },
@@ -1157,6 +1174,10 @@
       {
         "label": "Hadith al-Manzilah · Mizan",
         "href": "/mizan/manzilah/"
+      },
+      {
+        "label": "Turath · al-Sajjād’s attributed rank argument",
+        "href": "/turath/reports/thaqalayn-28-1-30-2/"
       }
     ]
   },
@@ -1217,6 +1238,10 @@
       {
         "label": "Hadith al-Manzilah · Mizan",
         "href": "/mizan/manzilah/"
+      },
+      {
+        "label": "Turath · Jābir’s attributed interpretation",
+        "href": "/turath/reports/thaqalayn-28-1-30-1/"
       }
     ]
   }

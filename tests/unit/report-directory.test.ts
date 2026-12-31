@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,24);
+  assert.equal(transmissionAudits.size,31);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -161,4 +161,31 @@ test("Mawaddah audits preserve competing interpretations, abbreviated routes and
   const contextual=findReports("٤٢:٢٣","","","notes");
   for(const i of [0,1,3,4,5,7,8,9,10,11])assert.ok(contextual.some(r=>r.id===ids[i]),ids[i]);
   assert.ok(!contextual.some(r=>r.id===ids[2]));
+});
+
+test("Manzilah supplements expose exact source routes, the attributed Jābir explanation and distinct event witnesses",()=>{
+ const ids=["bukhari-4416","muslim-2404a","muslim-2404b","thaqalayn-28-1-30-1","thaqalayn-28-1-30-2","thaqalayn-29-1-32-8","bukhari-4339"];
+ for(const id of ids){
+  const r=byId.get(id)!;
+  assert.ok(r.audit&&r.routes.length&&r.audit.test&&r.audit.sources.length,id);
+  assert.ok(r.audit.parallels.every(other=>other!==id&&byId.has(other)),id);
+  assert.ok(findReports("","","manzilah","notes").some(x=>x.id===id),id);
+  for(const name of r.audit.shared??[]){
+   assert.ok(r.routes.flat().includes(name),name);
+   assert.ok(r.routes.filter(t=>t.includes(name)).length>1||r.audit.parallels.some(k=>byId.get(k)?.audit?.shared?.includes(name)||byId.get(k)?.reading?.shared?.includes(name)),name);
+  }
+ }
+ assert.equal(byId.get(ids[0])!.routes[1].at(-1),"Hearing confirmation; rest not repeated");
+ assert.equal(byId.get(ids[1])!.routes.length,4);
+ assert.deepEqual(byId.get(ids[0])!.routes[0].slice(-4),byId.get(ids[2])!.routes[0].slice(-4));
+ assert.match(byId.get(ids[3])!.audit!.finding,/after his death/);
+ assert.match(byId.get(ids[3])!.audit!.limit,/not part of the quoted Prophetic wording/);
+ assert.match(byId.get(ids[3])!.audit!.grade!,/matrūk is a narrator assessment only/);
+ assert.match(byId.get(ids[4])!.audit!.limit,/not a newly independent Prophetic eyewitness/);
+ assert.equal(byId.get(ids[4])!.routes[1][0],"Embedded citation (not the outer chain)");
+ assert.match(byId.get(ids[5])!.audit!.limit,/intermediate historical witness is not stated/);
+ assert.match(byId.get(ids[6])!.audit!.limit,/does not mention ʿAlī’s restitution/);
+ assert.deepEqual(findReports("٢٩/١/٣٢/٨","Twelver Shia","","notes").map(x=>x.id),[ids[5]]);
+ assert.deepEqual(findReports("4339","Sunni","","notes").map(x=>x.id),[ids[6]]);
+ assert.equal(byId.get(ids[4])!.reading?.title,"A quotation inside an argument");
 });

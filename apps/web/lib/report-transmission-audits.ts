@@ -1,5 +1,6 @@
 import {mawaddahAudits} from "./mawaddah-report-audits";
 import {trustAudits} from "./trust-report-audits";
+import {manzilahAudits} from "./manzilah-report-audits";
 import type {Reading} from "./report-notes";
 
 // Dated supplemental report readings. These are not evidence pins or Mizan revisions.
@@ -51,5 +52,6 @@ export const transmissionAudits=new Map<string,Audit>([
   test:"Report 1 gives the standard succession through an attributed testimony of al-Khiḍr; report 2 refers to the same Abū Hāshim/al-Barqī line and reports a claim of earlier transmission. Compare dated witnesses, resolve the counting issue and establish a connected route for 18 before treating the numerical parallel as identification of every Imam."
  }],
  ...trustAudits,
- ...mawaddahAudits
+ ...mawaddahAudits,
+ ...manzilahAudits
 ]);
