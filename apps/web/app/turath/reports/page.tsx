@@ -2,6 +2,7 @@ import Link from "next/link";
 import {findReports,reports} from "../../../lib/report-directory";
 import {reportPath} from "../../../lib/report-path";
 import {readings} from "../../../lib/report-notes";
+import {transmissionAudits} from "../../../lib/report-transmission-audits";
 import {topics} from "../../../lib/topics";
 import "./reports.css";
 
@@ -21,9 +22,10 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
   const total=Math.ceil(results.length/size);
   const number=/^[1-9]\d{0,4}$/.test(value("page"))?Math.min(Number(value("page")),total||1):1;
   const offset=(number-1)*size;
+  const readingCount=new Set([...readings.keys(),...transmissionAudits.keys()]).size;
   const routeCount=reports.filter(r=>r.routes.length>0).length;
   const passageCount=reports.filter(r=>Boolean(r.passage)).length;
-  const gradeCount=reports.filter(r=>Boolean(r.reading?.grade||r.assessment||r.passage?.grade)).length;
+  const gradeCount=reports.filter(r=>Boolean(r.reading?.grade||r.audit?.grade||r.assessment||r.passage?.grade)).length;
   function address(n:number){
     const q=new URLSearchParams();
     if(query)q.set("q",query);
@@ -43,7 +45,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
     <header><p className="rr-tag">Turāth · <span lang="ar" dir="rtl">الحديث والإسناد</span></p>
       <h1>{study?study.name:"Hadith and transmission"}</h1>
       <p>{study?"Report links for Quran "+study.verse+". The role of each source depends on the question being asked.":
-        reports.length+" source locations from Sunni and Twelver works. Start with the "+readings.size+" close readings or find a report by narrator, study or reference."}</p>
+        reports.length+" source locations from Sunni and Twelver works. Start with the "+readingCount+" close readings or find a report by narrator, study or reference."}</p>
       {study&&<Link href={"/mizan/"+study.id+"/"}>Return to the study →</Link>}
     </header>
     <section className="rr-audit" aria-label="Evidence coverage">
@@ -73,9 +75,9 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
     {!results.length&&<p>Try a shorter name or clear the filters to search all works.</p>}
     <div className="rr-list">{results.slice(offset,offset+size).map(r=>
       <Link key={r.id} prefetch={false} href={reportPath(r.id)}>
-        <span className="rr-tag">{r.tradition} · {r.reading?"Close reading":r.passage?.kind??"Source record"}</span>
-        <strong>{r.reading?.title??r.work}</strong>
-        <span>{r.reading?r.label:r.locator}</span>
+        <span className="rr-tag">{r.tradition} · {r.reading||r.audit?"Close reading":r.passage?.kind??"Source record"}</span>
+        <strong>{r.reading?.title??r.audit?.title??r.work}</strong>
+        <span>{r.reading||r.audit?r.label:r.locator}</span>
         <small>{r.routes.length?"Transmission route available · ":""}{study?r.links.find(l=>l.topic.id===study.id)?.role:r.links.length+" study "+(r.links.length===1?"link":"links")}</small>
       </Link>)}</div>
     {pager}

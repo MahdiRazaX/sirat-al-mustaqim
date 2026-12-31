@@ -211,3 +211,24 @@ for(const width of [320,390,1280,1440]){
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Follow the twelve-leader transmission comparison at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/reports/?study=twelve-successors&level=notes");
+  const item=page.locator('a[href="/turath/reports/muslim-1821a/"]');
+  await expect(item).toBeVisible();
+  await item.click();
+  await expect(page.locator(".rr-routes ol").first()).toContainText("Jābir ibn Samura");
+  await expect(page.getByRole("region",{name:"Transmission audit"})).toContainText("later interpretation");
+  // The comparison labels are rendered by the report's exact locator.
+  const next=page.locator('details').filter({has:page.locator('a[href="/turath/reports/thaqalayn-1-4-126-18/"]')});
+  await next.locator("summary").click();
+  await next.locator('a[href="/turath/reports/thaqalayn-1-4-126-18/"]').click();
+  await expect(page.locator("main")).toContainText("Unspecified link(s): marfūʿ");
+  await expect(page.locator("main")).toContainText("Mirʾāt al-ʿuqūl 6/233");
+  await expect(page.locator('a[href="https://thaqalayn.com/hadith/1/4/126/17"]')).toBeVisible();
+  await expect(page.locator('#transmission-audit a[href="/quran/5/12/"]')).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+ });
+}
