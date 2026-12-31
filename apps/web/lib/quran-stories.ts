@@ -262,6 +262,28 @@ export const quranStories:QuranStory[]=[
       p("40:30–35","Lessons of earlier generations","He warns his community by recalling earlier peoples and their rejection of messengers, including the uncertainty after Yūsuf."),
       p("40:36–45","A competing claim to guidance","Pharaoh challenges the message, while the believer calls his people to follow a different path and entrusts his concern to God.")
     ],["musa","asiya","justice"],[["Source comparison · Defence and later analogies","/book/stories/#pharaoh-believer"],["Zaynab and the captives","/turath/stories/karbala/#zaynab"],["Biography · Imam Zayn al-ʿĀbidīn","/timeline/household/sajjad/"]]),
+  entry("elephant","The people of the elephant","أصحاب الفيل","Divine protection and the sanctuary","elephant fil Abraha sanctuary Kaaba Mecca Husayn",["nations","lessons"],
+    "Which details about the sanctuary come from the Quran, and which come from historical commentary?","105:1",[
+      p("105:1–2","An event recalled","The surah recalls the people of the elephant and God's frustration of their plan. It does not give their leader's name, the location or the year."),
+      p("105:3–5","The outcome","The final verses describe divine judgment. Later commentaries tell the story in connection with the sanctuary in Mecca. That identification is not part of the verse wording.")
+    ],["ibrahim","muhammad","coastal-town"],[["Source comparison · The sanctuary and Imam al-Ḥusayn","/book/stories/#elephant"],["The Prophet’s life","/timeline/household/muhammad/"],["Imam al-Ḥusayn’s life","/timeline/household/husayn/"]]),
+  entry("trench","The people of the trench","أصحاب الأخدود","Responsibility in the face of persecution","trench ditch ukhdud buruj persecution witnesses believers Karbala",["nations","lessons"],
+    "How does this passage distinguish faith, persecution and accountability?","85:7",[
+      p("85:4–7","Those who witnessed the wrong","The verses condemn those responsible for the ordeal of the believers and speak of their witnessing what was done. The passage does not name the people involved."),
+      p("85:8–10","The reason and the judgment","It presents belief in God as the reason for the persecution and warns those responsible who do not repent. Later historical accounts require separate evaluation.")
+    ],["pharaoh-believer","coastal-town","justice"],[["Source comparison · Moral testimony after Karbala","/book/stories/#trench"],["Karbala · historical reading","/turath/stories/karbala/"],["Imam al-Ḥusayn’s life","/timeline/household/husayn/"]]),
+  entry("runner","A believer from the edge of town","رجل من أقصى المدينة","Speaking when others reject the message","Yasin Ya Sin runner Habib Najjar messengers Hani Muslim ibn Aqil guest",["nations","lessons"],
+    "What reasons does the unnamed believer give for supporting the messengers?","36:20",[
+      p("36:13–19","The disputed message","The people of an unnamed town reject the messengers' claim. The messengers answer that their task is to convey the message clearly."),
+      p("36:20–25","The believer's appeal","A man calls his people to follow the messengers, pointing to their lack of demand for payment and to worship of the One who created him."),
+      p("36:26–29","The contrast","The account presents the believer’s reward and his wish that his people understood it. The Quran neither supplies his name nor equates him with a later historical figure.")
+    ],["pharaoh-believer","justice","coastal-town"],[["Source comparison · Hāniʾ and responsibility to a guest","/book/stories/#runner"],["Karbala · historical reading","/turath/stories/karbala/"],["Imam al-Ḥusayn’s life","/timeline/household/husayn/"]]),
+  entry("coastal-town","The coastal town and the Sabbath","أصحاب السبت","The purpose of warning","Sabbath coastal town sea fish admonish wrongdoing sabt Husayn",["nations","lessons"],
+    "Why keep warning others when they may not listen?","7:164",[
+      p("7:163","A test","The inhabitants of a coastal town face a test concerning their Sabbath observance. The verse does not supply a location by name."),
+      p("7:164","Two reasons to speak","Some ask why the admonishers continue. The latter answer with their responsibility before God and the possibility that the people will change."),
+      p("7:165–166","The result","The verses distinguish the people who opposed wrongdoing from those who transgressed. They do not explicitly settle the fate of everyone else.")
+    ],["runner","trench","justice"],[["Source comparison · The reported Sabbath allusion","/book/stories/#coastal-town"],["Karbala · historical reading","/turath/stories/karbala/"],["Imam al-Ḥusayn’s life","/timeline/household/husayn/"]]),
   entry("good-word","A good word","الكلمة الطيبة","The roots of a tree","roots tree fruit speech good word",["parables","lessons"],
     "What might fruit that returns season after season suggest about a kind word?","14:24",[
       p("14:24–25","A living comparison","The passage invites the reader to picture a rooted tree whose branches reach upwards. Its repeated fruitfulness adds a sense of time to the comparison."),

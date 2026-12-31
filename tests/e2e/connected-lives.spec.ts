@@ -93,7 +93,7 @@ for(const width of [320,390,768,1440]){
  test("Coverage panels stay readable on mobile and desktop at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   for(const [path,selector,terms] of [
-   ["/book/stories/"," .fb-survey-summary",["share a Quran verse","remain open questions"]],
+   ["/book/stories/"," .fb-survey-summary",["share a Quran verse","proposals do not yet have an illustrated chapter","chapter overlaps still need a source-specific review"]],
    ["/turath/reports/"," .rr-audit",["close readings","selected transmission route"]],
    ["/calendar/"," .cal-audit",["linked citation","reported date variants"]]
   ] as const){
@@ -173,7 +173,7 @@ for(const width of [320,1440]){
   await page.setViewportSize({width,height:855});
   await page.goto("/book/stories/");
   await page.locator(".fb-filters select").selectOption("audited");
-  await expect(page.locator(".fb-survey ol>li")).toHaveCount(11);
+  await expect(page.locator(".fb-survey ol>li")).toHaveCount(15);
   const row=page.locator("#garden");
   await expect(row).toContainText("Open proposal");
   await row.locator("summary").click();
@@ -411,7 +411,7 @@ for(const width of [320,390,1280,1440]){
   await page.setViewportSize({width,height:855});
   await page.goto("/book/stories/");
   await page.locator(".fb-filters select").selectOption("audited");
-  await expect(page.locator(".fb-survey ol>li")).toHaveCount(11);
+  await expect(page.locator(".fb-survey ol>li")).toHaveCount(15);
   for(const [id,guide,phrase,source] of [
     ["two-gardens","two-gardens","dividing or sharing","https://thaqalayn.com/hadith/29/1/39/9"],
     ["qarun","qarun","family is adequately provided for","https://thaqalayn.com/hadith/4/1/7/2"],
@@ -568,6 +568,37 @@ for(const width of [320,390,1280,1440]){
     await expect(note.locator("details")).toContainText(id);
     await expect(note.locator('a[href="/timeline/household/fatima/"]')).toBeVisible();
     await expect(note.locator('a[href="/mizan/fadak/"]')).toBeVisible();
+   }
+  }
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Follow the remaining four open-proposal comparisons and exact verse anchors at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  for(const [id,ref,phrase,source] of [
+   ["elephant","105:1","not automatically independent eyewitnesses","https://sunnah.com/bukhari:1832"],
+   ["trench","85:7","not a complete allocation of responsibility","https://sunnah.com/muslim:49a"],
+   ["runner","36:20","near-identical dialogue may reflect shared earlier material","https://sunnah.com/bukhari:6018"],
+   ["coastal-town","7:164","report variant, not proof of deletion","https://sunnah.com/muslim:49a"],
+  ]){
+   await page.goto("/book/stories/");
+   await page.locator(".fb-filters select").selectOption("open");
+   await expect(page.locator(".fb-survey ol>li")).toHaveCount(15);
+   const row=page.locator("#"+id);
+   await row.locator("summary").click();
+   await expect(row).toContainText(phrase);
+   await expect(row.locator('a[href="'+source+'"]')).toBeVisible();
+   await expect(row).toContainText("Independent review pending");
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+   await row.locator('a[href="/quran/stories/'+id+'/"]').click();
+   await expect(page.locator('.qs a[href="/quran/'+ref.replace(":","/")+'/#tafsir"]').first()).toBeVisible();
+   await expect(page.locator(".qs a[href='/book/stories/#"+id+"']")).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+    await page.locator('.qs a[href="/quran/'+ref.replace(":","/")+'/"]').first().click();
+    await expect(page.locator('a[href="/quran/stories/'+id+'/"]').first()).toBeVisible();
    }
   }
  });

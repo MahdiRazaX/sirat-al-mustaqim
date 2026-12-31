@@ -28,9 +28,9 @@ export default function Survey({rows}:{rows:Row[]}){
   <p role="status">{results.length} of {rows.length} readings</p>
   <div className="fb-survey-summary" aria-label="Index coverage">
    <p><strong>{rows.filter(r=>r.matches.length).length}</strong> proposals already share a Quran verse with a chapter</p>
-   <p><strong>{rows.filter(r=>!r.matches.length).length}</strong> remain open questions without a chapter</p>
+   <p><strong>{rows.filter(r=>!r.matches.length).length}</strong> proposals do not yet have an illustrated chapter</p>
    <p><strong>{rows.filter(r=>r.audit).length}</strong> source-specific comparisons · independent review pending</p>
-   <p><strong>{rows.reduce((n,r)=>n+r.verseCount,0)}</strong> verse references are listed across the proposals</p>
+   <p><strong>{rows.filter(r=>r.matches.length&&!r.audit).length}</strong> chapter overlaps still need a source-specific review</p>
   </div>
   <ol>{results.map(r=><li key={r.id} id={r.id}>
    <div><p className="fb-label">{r.matches.length?"Shared verse · chapter available":"Open proposal · no chapter yet"}</p><h2>{r.title}</h2>
