@@ -4,7 +4,7 @@ import {Suspense} from "react";
 import {dateNote,occasionReading,citations,rizvi} from "../../../lib/calendar-context";
 import {categories,observances,occurrences} from "../../../lib/observances";
 import {occasionLink} from "../../../lib/calendar";
-import {annualConnections} from "../../../lib/calendar-crosswalk";
+import {annualConnections,calendarCoverage} from "../../../lib/calendar-crosswalk";
 import {calendarLink} from "../../../lib/calendar-index";
 import {OccurrencePicker} from "./occurrence-picker";
 import "../calendar.css";
@@ -64,7 +64,7 @@ export default async function Occasion(props:Props){
       <Link href={calendarLink(c.readingId)}>{c.readingDate} · {c.readingTitle} →</Link>
       <p>{c.note}</p>
       {!!c.sources.length&&<details><summary>Sources and limits</summary>{c.sources.map(s=><p key={s.href}><a href={s.href}>{s.locator} ↗</a><br/>{s.text}</p>)}</details>}
-     </div>):<p>This occasion has no corresponding dedicated reading in the 56-entry reading calendar. Its annual record and references remain available.</p>}
+     </div>):<p>This occasion has no corresponding dedicated reading in the {calendarCoverage.reading}-entry reading calendar. Its annual record and references remain available.</p>}
     </section>
     <details><summary>Calendar record</summary><p>Shia Jafari Calendar · 29 December 2026 export · Recurring observances, line {e.line}. Civil Hijri calculation · {occurrences.filter(r=>r.event.id===e.id).length} occurrences in 2025–2032. AI-assisted reference check. Local practice can differ.</p></details>
    </aside>
