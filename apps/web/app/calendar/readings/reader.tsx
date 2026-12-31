@@ -157,6 +157,12 @@ export default function Calendar(props:Props){
        {other.map(alt=><button key={alt.id} type="button" onClick={()=>open(alt)}>{shortDate(alt)} →</button>)}</div>}
       <p className="hc-source"><a href={source.url}>{source.title} ↗</a><br/>{r.locator}</p>
       {r.additionalSource&&<p className="hc-source"><a href={calendarSources[r.additionalSource.source].url}>{calendarSources[r.additionalSource.source].title} ↗</a><br/>{r.additionalSource.locator}</p>}
+      {r.connection&&<section aria-label="Annual calendar comparison">
+       <h3>Compare the annual record</h3>
+       <p><Link href={"/calendar/"+r.connection.annualId+"/"}>{r.connection.annualRule} · {r.connection.annualTitle} →</Link></p>
+       <p>{r.connection.note}</p>
+       {!!r.connection.sources.length&&<details><summary>Sources and limits</summary>{r.connection.sources.map(s=><p key={s.href}><a href={s.href}>{s.locator} ↗</a><br/>{s.text}</p>)}</details>}
+      </section>}
       {r.links.length>0&&<nav aria-label={r.title+" · linked reading"}>
        {r.id==="ashura"&&<Link href="/book/night/">One more night · Illustrated chapter →</Link>}
        {r.id==="karbala-water"&&<Link href="/book/water/">A handful of water · Illustrated chapter →</Link>}

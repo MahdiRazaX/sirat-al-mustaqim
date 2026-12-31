@@ -1,5 +1,6 @@
 import Link from "next/link";
 import {dates,linkedDate} from "../../../lib/calendar-index";
+import {calendarCoverage} from "../../../lib/calendar-crosswalk";
 import Calendar from "./reader";
 import "./calendar.css";
 
@@ -24,6 +25,7 @@ export default async function CalendarPage({searchParams}:Props){
    <nav aria-label="Read across time"><Link href="/calendar/">← Full Shia calendar</Link><Link href="/prophets/">Lives of the Prophets →</Link>
     <Link href="/timeline/">Early Islamic history →</Link></nav>
   </header>
+  <p>{calendarCoverage.reading} reading records linked to {calendarCoverage.matchedAnnual} of {calendarCoverage.annual} annual occasions. Date variants, named nights and combined commemorations remain distinct.</p>
   <Calendar key={JSON.stringify(picked)} params={picked} records={entries} now={new Date().getTime()}/>
   <details id="date-method" className="hc-method">
    <summary>How dates and sources work</summary>
