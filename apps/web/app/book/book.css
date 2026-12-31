@@ -111,6 +111,8 @@
 .fb-survey h2 { font-size:clamp(24px,2.6cqi,32px); margin:7px 0 }
 .fb-survey li a { font-size:17px; margin-right:13px }
 .fb-survey li>div:last-child a { display:flex }
+.fb-fit { border-top:1px solid var(--fb-hair); padding-block:8px; overflow-wrap:anywhere }
+.fb-fit p { margin:0 0 8px; font-size:17px; line-height:1.5 }
 .fb-audit { margin-top:16px; border:1px solid var(--fb-hair); padding:12px; min-width:0; overflow-wrap:anywhere }
 .fb-audit summary { min-height:44px; display:list-item; cursor:pointer; padding-block:10px; color:var(--deep) }
 .fb-audit h3 { margin:20px 0 6px; font-size:19px }

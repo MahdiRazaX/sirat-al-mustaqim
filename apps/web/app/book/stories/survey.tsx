@@ -5,14 +5,15 @@ import {normalizeReading} from "../../../lib/hijri";
 import {verseReference,westernDigits} from "../../../lib/quran-reference";
 import {passageBounds} from "../../prophets/references";
 import type {SurveyAudit} from "../../../lib/book-survey-audits";
-type Row={audit?:SurveyAudit;id:string;title:string;verses:string[];aliases:string;keys:string[];question:string;matches:{title:string;href:string;shared:string}[];verseCount:number;chapterCount:number};
+import type {ChapterFit} from "../../../lib/book-chapter-fit";
+type Row={audit?:SurveyAudit;id:string;title:string;verses:string[];aliases:string;keys:string[];question:string;matches:{title:string;href:string;shared:string;fit?:ChapterFit}[];verseCount:number;chapterCount:number};
 export default function Survey({rows}:{rows:Row[]}){
  const [filter,select]=useState("all");
  const [q,query]=useState("");
  const where=verseReference(q);
  const words=normalizeReading(westernDigits(q)).split(" ").filter(Boolean);
  const results=rows.filter(r=>{
-  if(filter==="linked"&&!r.matches.length||filter==="open"&&r.matches.length||filter==="audited"&&!r.audit)return false;
+  if(filter==="linked"&&!r.matches.length||filter==="open"&&r.matches.length||filter==="audited"&&!r.audit||filter==="limited"&&!r.matches.some(m=>m.fit&&m.fit.kind!=="Directly relevant"))return false;
   if(where)return r.keys.includes(where.surah+":"+where.ayah);
   const haystack=normalizeReading([r.title,r.question,r.id,r.aliases,r.audit?.people.map(p=>p.name).join(" "),...r.verses].join(" "));
   return words.every(word=>/\p{Script=Arabic}/u.test(word)?haystack.includes(word):haystack.split(" ").includes(word));
@@ -21,7 +22,7 @@ export default function Survey({rows}:{rows:Row[]}){
   <div className="fb-filters">
    <label>Search stories, people or verses<input value={q} type="search" dir="auto" onChange={e=>query(e.target.value)} placeholder="Mūsā, the cave, 12:93…"/></label>
    <label>Chapter links<select value={filter} onChange={e=>select(e.target.value)}>
-    <option value="all">All stories</option><option value="linked">Shares a verse</option><option value="open">No chapter yet</option><option value="audited">Source comparison available</option>
+    <option value="all">All stories</option><option value="linked">Shares a verse</option><option value="open">No chapter yet</option><option value="audited">Source comparison available</option><option value="limited">Partial or context-only links</option>
    </select></label>
    <button type="button" onClick={()=>{select("all");query("")}}>Reset</button>
   </div>
@@ -31,6 +32,7 @@ export default function Survey({rows}:{rows:Row[]}){
    <p><strong>{rows.filter(r=>!r.matches.length).length}</strong> proposals do not yet have an illustrated chapter</p>
    <p><strong>{rows.filter(r=>r.audit).length}</strong> source-specific comparisons · independent review pending</p>
    <p><strong>{rows.filter(r=>r.matches.length&&!r.audit).length}</strong> chapter overlaps still need a source-specific review</p>
+   <p><strong>{rows.flatMap(r=>r.matches).filter(m=>m.fit).length}</strong> chapter links reviewed for topical fit · not source authentication</p>
   </div>
   <ol>{results.map(r=><li key={r.id} id={r.id}>
    <div><p className="fb-label">{r.matches.length?"Shared verse · chapter available":"Open proposal · no chapter yet"}</p><h2>{r.title}</h2>
@@ -40,7 +42,7 @@ export default function Survey({rows}:{rows:Row[]}){
     return <Link prefetch={false} href={last===first?"/quran/"+surah+"/"+first+"/":"/quran/"+surah+"/#verse-"+surah+"-"+first} key={v}>Quran {label} →</Link>;
    })}</nav></div>
    <div><p>{r.question}</p>
-    {r.matches.map(m=><Link key={m.href} prefetch={false} href={m.href}>{m.title} · {m.shared} →</Link>)}
+    {r.matches.map(m=><div className="fb-fit" key={m.href}><Link prefetch={false} href={m.href}>{m.title} · {m.shared} →</Link>{m.fit&&<p><strong>{m.fit.kind}:</strong> {m.fit.note}</p>}</div>)}
     {r.audit&&<details className="fb-audit">
      <summary>Source comparison · AI research</summary>
      <h3>Quran and tafsir</h3><p>{r.audit.context}</p>
