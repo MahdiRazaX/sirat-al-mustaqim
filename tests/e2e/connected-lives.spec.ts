@@ -193,7 +193,7 @@ for(const width of [320,390,1280,1440]){
   await expect(compare.getByRole("link",{name:/12 Rabīʿ I/})).toHaveCount(1);
   await compare.getByRole("link",{name:/12 Rabīʿ I/}).click();
   await expect(page).toHaveURL(/event=mawlid-12/);
-  const annual=page.getByRole("region",{name:"Annual calendar comparison"});
+  const annual=page.getByRole("region",{name:"Annual calendar comparison"}).filter({hasText:"The reading records 12 Rabīʿ I"});
   await expect(annual).toContainText("The reading records 12 Rabīʿ I");
   await annual.getByText("Sources and limits").click();
   await expect(annual.getByRole("link",{name:/Ṣaḥīḥ Muslim 1162e/})).toBeVisible();
