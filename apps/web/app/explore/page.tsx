@@ -1,4 +1,5 @@
-import {PeopleResults,peopleResults} from "../../components/people-results";
+import {PeopleResults} from "../../components/people-results";
+import {directCollectionSearch,invalidVerseInput,type SearchGroup} from "../../lib/collection-search";
 import {searchQuranStories,storyPath} from "../../lib/quran-stories";
 import {observances} from "../../lib/observances";
 import {occasionMatches,occasionLink} from "../../lib/calendar";
@@ -94,6 +95,18 @@ function Letters({index}:{index:TextIndex}){
      <nav className="fw-back">{group.map(row=><Link prefetch={false} key={row.ref} href={qlink(row.ref)}>{chapters[row.surah-1].name} · {row.ref}</Link>)}{group[0].surah===42&&<Link href={qlink("42:2")}>42:2</Link>}</nav>
    </div>)}</div></section>;
 }
+function DirectResults({groups}:{groups:SearchGroup[]}){
+ if(!groups.length)return null;
+ return <section aria-label="Matching collection records" className="fw-direct">
+  <h2>Matching research and sources</h2>
+  <p className="fw-muted">Matches by title, alias or source locator. These are research links, not literal Quran matches or a judgment about the evidence.</p>
+  {groups.map(g=><section key={g.name} aria-label={g.name}>
+   <h3>{g.name} · {g.hits.length}</h3>
+   <ul>{g.hits.slice(0,5).map(h=><li key={h.href}><Link prefetch={false} href={h.href}>{h.title}</Link><small>{h.detail}</small></li>)}</ul>
+   {g.hits.length>5&&<details className="fw-fold"><summary>Show {g.hits.length-5} more</summary><ul>{g.hits.slice(5).map(h=><li key={h.href}><Link prefetch={false} href={h.href}>{h.title}</Link><small>{h.detail}</small></li>)}</ul></details>}
+  </section>)}
+ </section>;
+}
 function Results({index,params}:{index:TextIndex;params:URLSearchParams}){
  const get=(k:string)=>params.get(k)||"";
  const q=get("q"),view=get("view"),ref=get("ref"),term=get("word"),phrase=get("pair");
@@ -106,13 +119,13 @@ function Results({index,params}:{index:TextIndex;params:URLSearchParams}){
  if(view==="letters")return <Letters index={index}/>;
  if(view==="pairs"){
    const list=index.pairs.filter(item=>!q||item.key.includes(q.split(/\s+/).map(keyOf).join(" ")));
-   const limit=30,start=(step-1)*limit;
+   const limit=30,start=(Math.min(step,Math.max(1,Math.ceil(list.length/limit)))-1)*limit;
    return <section><h2>{format(list.length)} shared phrases</h2><p>Select a pair to compare its surroundings in the Quran. Pairs are ordered by their first occurrence.</p>
     <PhraseIndex pairs={list.slice(start,start+limit)}/><Pages offset={start} total={list.length} limit={limit} params={params}/></section>;
  }
  const item=phrase?index.pairMap.get(phrase):undefined;
  const rows=phrase?(item?.list??[]).map(n=>index.rows[n]):term?[...(index.byWord.get(keyOf(term))??[])].map(n=>index.rows[n]):index.lookup(q);
- const start=(step-1)*6;
+ const start=(Math.min(step,Math.max(1,Math.ceil(rows.length/6)))-1)*6;
  const near=matchingReadings(phrase||term||q);
  const label=item?.form??(term?rows[0]?.tokens.find(t=>t.key===keyOf(term))?.form:undefined);
  const context=item?boundaries(item.key,rows):null;
@@ -121,16 +134,17 @@ function Results({index,params}:{index:TextIndex;params:URLSearchParams}){
  const linked=topics.filter(t=>refs.has(t.verse));
  return <section>
    {label&&<h2><bdi lang="ar" dir="rtl">{label}</bdi></h2>}
+   <h2>Quran text matches</h2>
    <p>{format(rows.length)} matching verses across {titles.size} {titles.size===1?"surah":"surahs"}{q&&/\p{Script=Arabic}/u.test(q)?" · Arabic fragment search":""}</p>
    {context&&item&&<div className="fw-inference">
     <p className="fw-label">Text comparison · computed from the Arabic</p>
     <p>This pair occurs {context.occurrences} times. It starts a verse {context.left.get("")??0} times and ends one {context.right.get("")??0} times. Compare the words immediately before and after it.</p>
     <div className="fw-context">{[context.left,context.right].map((side,i)=><div key={i}><h3>{i?"Following":"Preceding"} forms</h3><nav>{[...side].sort((a,b)=>b[1]-a[1]).slice(0,5).map(([k,n])=>k?<Link prefetch={false} key={k} href={wlink(k)}><bdi lang="ar" dir="rtl">{rows.flatMap(r=>r.tokens).find(t=>t.key===k)?.form}</bdi> × {n}</Link>:<span key={k}>Verse boundary × {n}</span>)}</nav></div>)}</div>
    </div>}
-   {near.length>0&&<Themes items={near}/>}
+   {near.length>0&&<section aria-label="Related thematic readings"><h3>Related thematic readings</h3><Themes items={near}/></section>}
    {linked.length>0&&<details className="fw-fold"><summary>{linked.length} linked Mizan studies</summary><RelatedMizan ids={linked.map(t=>t.id)}/></details>}
    {q&&<nav className="fw-back"><Link prefetch={false} href={"/turath/hadith/?q="+encodeURIComponent(q)}>Search hadith for “<bdi>{q}</bdi>” →</Link><Link href={"/search/?q="+encodeURIComponent(q)}>Search the whole collection →</Link></nav>}
-   {!rows.length&&!near.length&&<p>{peopleResults(q).length?"No literal verse match. Open a biography above to find related verses, reports and interpretations.":"No match. Try an Arabic fragment, an English word or a reference such as 24:35."}</p>}
+   {!rows.length&&<p>No literal verse match in the selected edition. Related research, if found, appears separately; try an Arabic fragment or a reference such as 24:35 to search the text.</p>}
    {rows.length>0&&<><details className="fw-fold"><summary>All matching references</summary><div className="fw-numbers">{rows.map(r=><Link prefetch={false} key={r.ref} href={qlink(r.ref)}>{r.ref}</Link>)}</div></details>
     {rows.slice(start,start+6).map(r=><div key={r.ref}>
       {item&&<p className="fw-muted">Matching word positions · {r.phrases.flatMap((p,j)=>p===item.key?[(j+1)+"–"+(j+2)]:[]).join(", ")}</p>}
@@ -149,8 +163,10 @@ export default async function Index({searchParams}:Props){
  const exact=input.from==="home"?verseReference(params.get("q")??""):null;
  if(exact&&exact.ayah<=chapters[exact.surah-1].ayahCount)redirect(versePath(exact.surah,exact.ayah));
  const query=params.get("q")||"";
- const guides=query?searchQuranStories(query):[];
- const dates=query?observances.filter(e=>occasionMatches(e,query)):[];
+ const invalid=invalidVerseInput(params.get("ref")||query);
+ const direct=query&&!invalid?directCollectionSearch(query):[];
+ const guides=query&&!invalid?searchQuranStories(query):[];
+ const dates=query&&!invalid?observances.filter(e=>occasionMatches(e,query)):[];
  const data=getReadings(),active=["view","q","ref","word","pair"].some(k=>params.has(k));
  return <div className="fieldwork">
   <nav className="fw-back">{active?<Link href={route}>← Research index</Link>:<Link href="/quran/">← Quran</Link>}<Link href="/mizan/">Mizan</Link><Link href="/turath/library/">Report index</Link><Link href="/turath/stories/">Living history</Link></nav>
@@ -160,11 +176,12 @@ export default async function Index({searchParams}:Props){
    {!active&&<p>Start with a verse, follow a recurring phrase or compare how different readers understand the same image. <Link href="/quran/tafsir/">Browse tafsir by verse →</Link></p>}
   </header>
   <form className="fw-input" role="search" action={route} key={params.toString()}>
-   <label htmlFor="verse-query">Verse, Arabic word or English term</label>
-   <input id="verse-query" type="search" required dir="auto" name="q" placeholder="24:35, نور, the unseen…" defaultValue={params.get("ref")||params.get("q")||params.get("word")||params.get("pair")||""} maxLength={120}/>
+   <label htmlFor="verse-query">Verse, Quranic word, topic, person or source locator</label>
+   <input type="hidden" name="from" value="home"/>
+   <input id="verse-query" type="search" required dir="auto" name="q" placeholder="24:35, نور, Ghadir, 2404d…" defaultValue={params.get("ref")||params.get("q")||params.get("word")||params.get("pair")||""} maxLength={120}/>
    <button>Explore</button>
   </form>
-  <PeopleResults query={query}/>
+  {!invalid&&<><DirectResults groups={direct}/><PeopleResults query={query}/>
   {!!(guides.length||dates.length)&&<nav className="fw-back" aria-label="Stories and dates">
    {guides.slice(0,3).map(s=><Link key={s.id} prefetch={false} href={storyPath(s.id)}>Quran story · {s.title}</Link>)}
    {guides.length>3&&<Link href={"/quran/stories/?q="+encodeURIComponent(query)}>All {guides.length} stories →</Link>}
@@ -172,9 +189,9 @@ export default async function Index({searchParams}:Props){
    {dates.length>2&&<Link href={"/calendar/?q="+encodeURIComponent(query)}>All {dates.length} occasions →</Link>}
   </nav>}
   <TimeSearch peopleListed query={params.get("q")||""}/>
-  <WordHits query={params.get("word")||params.get("q")||params.get("pair")||""}/>
+  <WordHits query={params.get("word")||params.get("q")||params.get("pair")||""}/></>}
   <nav className="fw-back fw-quick"><Link href="/dalalah/">Dalālah · Word studies</Link><Link href={qlink("24:35")}>24:35</Link><Link href={route+"?q=نور"} lang="ar" dir="rtl">نور</Link><Link href={route+"?view=letters"}>Opening letters</Link><Link href={route+"?view=pairs"}>Shared phrases</Link><Link href={plink("على نور")}>Compare “upon light”</Link></nav>
-  <div id="results">{active?(data?<Results index={data.index} params={params}/>:<p role="status">The verified Quran snapshot is unavailable. <Link href={route}>Read the source studies</Link></p>):<>
+  <div id="results">{active?(invalid?<p role="status">Invalid Quran verse reference. Enter a chapter and verse within the Quran, for example <Link href={qlink("24:35")}>24:35</Link>. For reports, use the report number or full four-part locator.</p>:data?<Results index={data.index} params={params}/>:<p role="status">The verified Quran snapshot is unavailable. Collection links above remain available. <Link href={route}>Read the source studies</Link></p>):<>
    <p>These {studies.length} thematic readings are separate from the {topics.length} Mizan studies. They follow Quranic language through Twelver and Sunni sources. Each identifies what the reports add and where the evidence runs out.</p>
    <nav className="fw-back" aria-label="Reading sections">{sections.map(s=>
     <a href={"#"+s.key} key={s.key}>{s.title} · {s.items.length} ↓</a>)}</nav>

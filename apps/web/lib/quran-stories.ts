@@ -283,6 +283,6 @@ export function searchQuranStories(q:string,category=""){
     if(chapterOnly)return row.passages.some(p=>p.ref.startsWith(chapterOnly[1]+":"));
     const haystack=normalize([row.title,row.arabic,row.aliases,row.subtitle,row.question,
       ...row.passages.map(p=>p.heading)].join(" "));
-    return words.every(word=>haystack.includes(word));
+    return words.every(word=>/\p{Script=Arabic}/u.test(word)?haystack.includes(word):haystack.split(" ").includes(word));
   });
 }

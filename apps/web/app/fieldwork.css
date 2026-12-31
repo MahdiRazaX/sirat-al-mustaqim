@@ -113,3 +113,11 @@
 .dl-coverage-links{display:flex;flex-wrap:wrap;gap:7px 22px;font-size:16px}
 @media(max-width:830px){.dl-coverage-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:580px){.dl-coverage-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 12px}.dl-coverage-links{display:grid;gap:7px}.dl-coverage{margin-inline:-6px}}
+
+/* Direct collection records stay distinct from literal Quran text results. */
+.fw-direct{margin:24px 0 28px;border-block:1px solid var(--line);padding:0 0 18px}
+.fw-direct ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;list-style:none;margin:0;padding:0}
+.fw-direct li{border-top:1px solid var(--line);padding:8px 0;min-width:0}
+.fw-direct li a{display:block;padding:5px 0;line-height:1.28}
+.fw-direct small{display:block;color:var(--muted-ink);font-size:15px;line-height:1.35}
+@media(max-width:640px){.fw-direct ul{grid-template-columns:1fr}}
