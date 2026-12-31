@@ -14,6 +14,10 @@ export function ReadTogether({note}:{note:CloseReading}){
   </div>)}</div>
   <h4>What follows from the comparison?</h4>
   <p>{note.test}</p>
+  {note.supplementalContext?.map(s=><details key={s.id} className="ve-review">
+   <summary>Supplemental passage audit · {s.checked}</summary>
+   <p>{s.note}</p><small>Source record {s.id} · Supplemental annotation, not a revised Mizan dossier</small>
+  </details>)}
   {note.editionNote&&<aside className="ve-related"><h4>Check the translation</h4><p>{note.editionNote}</p></aside>}
   {note.sources.length>2&&<ul>{note.sources.slice(2).map(s=>
    <li key={s.url+s.locator}><a href={s.url}>{s.name} · {s.locator} ↗</a></li>)}</ul>}
