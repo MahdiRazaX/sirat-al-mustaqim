@@ -48,7 +48,7 @@ for(const width of [320,390,768,1440]){
  test("Find a commentary by verse at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".ve-groups a")).toHaveCount(9);
+  await expect(page.locator(".ve-groups a")).toHaveCount(12);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#taf-query").fill("٣:٦١");
   await page.locator(".ve-index form button").click();
@@ -143,6 +143,23 @@ for(const width of [320,390,1280,1440]){
    await input.fill("٣:٦١");
    await input.press("Enter");
    await expect(page).toHaveURL(/\/quran\/3\/61\/$/);
+  }
+ });
+}
+
+for(const width of [320,1440]){
+ test("Find the in-context guidance reading at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/quran/tafsir/?q=21%3A73");
+  const result=page.locator(".ve-index ol li a");
+  await expect(result).toHaveCount(1);
+  await expect(result).toHaveAttribute("href","/quran/21/73/#tafsir");
+  await expect(result).toContainText("What does guidance by God’s command entail?");
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await result.click();
+   await expect(page.locator(".ve-note")).toContainText("marfūʿ");
+   await expect(page.locator(".ve-note a[href='https://thaqalayn.com/hadith/1/4/15/1']")).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   }
  });
 }

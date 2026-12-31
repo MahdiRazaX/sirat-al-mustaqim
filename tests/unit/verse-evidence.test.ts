@@ -8,13 +8,14 @@ import {studySources} from "../../apps/web/lib/reassessment";
 import {atVerse,notesByVerse,verseIndex} from "../../apps/web/lib/verse-evidence";
 import {chapters} from "../../apps/web/lib/chapters";
 import {studies} from "../../apps/web/lib/theme-studies";
+import supplemental from "../../apps/web/lib/supplemental-sources.json";
 
 test("the tafsir index counts each focal verse once and distinguishes related passages",()=>{
  const rows=verseIndex();
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,9);
+ assert.equal(rows.filter(r=>r.note).length,12);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -27,6 +28,20 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
   assert.equal(new URL(item.sources[1].url).hostname,"al-islam.org");
   for(const link of item.sources)assert.ok(link.name&&link.locator&&new URL(link.url).protocol==="https:");
  }
+});
+
+test("new guidance readings retain exact direct and supplemental locators and distinguish analogy",()=>{
+ for(const ref of ["16:44","21:73","32:24"]){
+  const note=notesByVerse[ref];
+  assert.ok(note.sources.some(x=>x.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")));
+  const extra=supplemental.find(x=>x.id==="almizan-"+ref.replace(":","-"))!;
+  assert.ok(extra.note.startsWith("In-context Arabic reading"));
+  assert.equal(extra.checked,"2026-12-30");
+  assert.ok(note.sources.some(x=>x.url===extra.url));
+ }
+ assert.match(notesByVerse["32:24"].test,/not 32:24/);
+ assert.match(notesByVerse["21:73"].test,/not two demonstrably independent witnesses/);
+ assert.match(notesByVerse["16:44"].test,/does not state equal explanatory authority/);
 });
 
 type Edition={id:string;verse:string;question:string;claim:string;method:string;digest:string;citations:{id:string;tradition:string;work:string;locator:string}[];analysis:{answer:string}};

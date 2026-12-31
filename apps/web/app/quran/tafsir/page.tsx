@@ -14,7 +14,8 @@ const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.tes
 const subjects=[
  ["Divine appointment",["2:30","2:124","38:26"]],
  ["The Prophet’s household",["3:61","5:55","33:33"]],
- ["The promised inheritance",["24:55","28:5","21:105"]]
+ ["The promised inheritance",["24:55","28:5","21:105"]],
+ ["Guidance and explanation",["16:44","21:73","32:24"]]
 ] as const;
 export default async function TafsirIndex({searchParams}:{searchParams:Promise<{q?:string}>}){
  const params=await searchParams;
