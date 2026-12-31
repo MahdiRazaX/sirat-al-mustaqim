@@ -1,0 +1,11 @@
+# 0066 — Distinguish actual topical fit from shared-verse chapter links
+
+Date: 2026-12-31. Editorial AI review, not independent source authentication.
+
+The 45 proposals consist of 15 without a chapter overlap (all with individual source comparisons, ADR 0065) and 30 with structural overlap. The latter link to 38 existing chapter/proposal pairs. Each pair now has an individual topical-fit note, drawn from its proposal question, verse reference(s), and the existing chapter's narrative, source notes and limitations. The registry is `apps/web/lib/book-chapter-fit.ts`; the original source data are `book-survey.ts`, `book-stories.ts`, `book-encounters.ts` and `book-imams.ts`. Counts: 27 directly relevant, 6 partial comparisons, and 5 context-only links. A directly relevant chapter addresses the proposed question; this is not an authentication of the cited report or a conclusion in its favour.
+
+For instance, the link between Ismāʿīl (19:54) and the settlement of al-Ḥasan addresses fidelity but not the historical terms of the settlement. The shared verse 38:48 connects al-Yasaʿ and Dhū al-Kifl without making their respective later reports interchangeable. The wall in the narrative of 18:60–82 shares context with the boat comparison; this does not establish a separate report on a minor's property. Maryam's childbirth and the speech of the infant are distinct propositions, even where the narrative passages overlap. Individual topical judgments are visible at each chapter link, including the precise unresolved question.
+
+The "Partial or context-only links" filter surfaces all ten affected proposals, without hiding their other directly relevant links. All 30 overlapping proposals still need individual source-specific assessment with exact locators, named grades where available, distinctions between original text and inference, and contrary evidence. No counts of chapters, scholarly reviews, primary-source audits, assessments, or Quran verses increase in this change. No source text or rights have changed.
+
+Unit tests compare the full exact set of chapter pairs with the registry and assert partition counts. Browser tests use the limited-fit filter, a shared verse reference, distinct substantive notes and actual chapter navigation, at 320, 390, 1280 and 1440 pixels. Release follows ADR 0044.

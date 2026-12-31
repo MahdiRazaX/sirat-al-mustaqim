@@ -7,6 +7,7 @@ import {studies} from "../../apps/web/lib/theme-studies";
 import {stories} from "../../apps/web/lib/stories";
 import {researchGuides} from "../../apps/web/lib/turath-paths";
 import {surveyAudits} from "../../apps/web/lib/book-survey-audits";
+import {chapterFit} from "../../apps/web/lib/book-chapter-fit";
 import {narrativeSurvey} from "../../apps/web/lib/book-survey";
 import {chaptersByVerse,verseKeys} from "../../apps/web/lib/book";
 import {passagePath,quranStories,searchQuranStories,storiesForVerse,storyCategory,storyForId,storyGroups,storyPath} from "../../apps/web/lib/quran-stories";
@@ -118,4 +119,21 @@ test("all fifteen proposals without illustrated chapter overlap now have a disti
  assert.match(surveyAudits["coastal-town"].challenge,/report variant, not proof of deletion/);
  assert.deepEqual(searchQuranStories("أصحاب السبت").map(s=>s.id),["coastal-town"]);
  assert.deepEqual(searchQuranStories("٣٦:٢٠").map(s=>s.id),["runner"]);
+});
+
+test("every structural chapter overlap has a distinct topical-fit note, separate from source audits",()=>{
+ const actual=narrativeSurvey.flatMap(s=>Array.from(new Set(verseKeys(s.verses).flatMap(v=>chaptersByVerse.get(v)??[]))).map(c=>s.id+"/"+c.id));
+ const recorded=Object.entries(chapterFit).flatMap(([id,matches])=>Object.keys(matches).map(c=>id+"/"+c));
+ assert.equal(Object.keys(chapterFit).length,30);
+ assert.equal(actual.length,38);
+ assert.deepEqual(recorded.sort(),actual.sort());
+ assert.ok(Object.keys(chapterFit).every(id=>!surveyAudits[id]));
+ const fits=Object.values(chapterFit).flatMap(Object.values);
+ assert.equal(fits.filter(x=>x.kind==="Directly relevant").length,27);
+ assert.equal(fits.filter(x=>x.kind==="Partial comparison").length,6);
+ assert.equal(fits.filter(x=>x.kind==="Context only").length,5);
+ assert.equal(new Set(fits.map(x=>x.note)).size,38);
+ assert.match(chapterFit.ismail["ismail-promise"].note,/separate historical question/);
+ assert.match(chapterFit.alyasa["three-patient"].note,/not al-Yasaʿ’s deeds/);
+ assert.match(chapterFit.wall["hasan-and-the-boat"].note,/minor’s property/);
 });

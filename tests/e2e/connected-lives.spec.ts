@@ -603,3 +603,23 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Distinguish shared verses from chapter topical fit at "+width,async({page})=>{
+  await page.setViewportSize({width,height:850});
+  await page.goto("/book/stories/");
+  await expect(page.locator(".fb-fit")).toHaveCount(38);
+  await expect(page.locator(".fb-survey-summary")).toContainText("38 chapter links reviewed for topical fit");
+  await page.getByLabel("Chapter links").selectOption("limited");
+  await expect(page.locator(".fb-survey ol>li")).toHaveCount(10);
+  await expect(page.locator("#ismail .fb-fit")).toContainText("Partial comparison");
+  await expect(page.locator("#ismail .fb-fit")).toContainText("al-Ḥasan’s settlement");
+  await expect(page.locator("#alyasa .fb-fit").filter({hasText:"Context only"})).toContainText("not al-Yasaʿ’s deeds");
+  await expect(page.locator("#wall .fb-fit")).toContainText("minor’s property");
+  await page.getByLabel("Search stories, people or verses").fill("38:48");
+  await expect(page.locator(".fb-survey ol>li")).toHaveCount(2);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  await page.locator("#alyasa .fb-fit").filter({hasText:"Directly relevant"}).locator("a").click();
+  await expect(page).toHaveURL(/\/book\/alyasa-and-the-sign\/$/);
+ });
+}
