@@ -8,7 +8,7 @@ import {stories} from "../../apps/web/lib/stories";
 import {researchGuides} from "../../apps/web/lib/turath-paths";
 import {surveyAudits} from "../../apps/web/lib/book-survey-audits";
 import {narrativeSurvey} from "../../apps/web/lib/book-survey";
-import {verseKeys} from "../../apps/web/lib/book";
+import {chaptersByVerse,verseKeys} from "../../apps/web/lib/book";
 import {passagePath,quranStories,searchQuranStories,storiesForVerse,storyCategory,storyForId,storyGroups,storyPath} from "../../apps/web/lib/quran-stories";
 
 test("the 25 prophet IDs survive the calendar crosswalk and every story has a sourced focus",()=>{
@@ -63,8 +63,8 @@ test("story lookup supports Arabic, transliteration, groups and verse ranges wit
 
 
 test("source-specific survey audits point to a matching narrative guide and back",()=>{
- assert.equal(quranStories.length,48);
- assert.equal(Object.keys(surveyAudits).length,11);
+ assert.equal(quranStories.length,52);
+ assert.equal(Object.keys(surveyAudits).length,15);
  for(const [id,audit] of Object.entries(surveyAudits)){
   const proposal=narrativeSurvey.find(x=>x.id===id);
   assert.ok(proposal);
@@ -99,4 +99,23 @@ test("source-specific survey audits point to a matching narrative guide and back
  assert.ok(storiesForVerse("68:24").some(x=>x.id==="garden-harvest"));
  assert.ok(storiesForVerse("31:17").some(x=>x.id==="luqman-advice"));
  assert.ok(storiesForVerse("2:259").some(x=>x.id==="ruined-town"));
+});
+
+test("all fifteen proposals without illustrated chapter overlap now have a distinct source audit",()=>{
+ const open=narrativeSurvey.filter(s=>!verseKeys(s.verses).some(v=>chaptersByVerse.has(v)));
+ assert.equal(open.length,15);
+ assert.deepEqual(open.map(s=>s.id).sort(),Object.keys(surveyAudits).sort());
+ for(const [id,ref] of [["elephant","105:1"],["trench","85:7"],["runner","36:20"],["coastal-town","7:164"]]){
+  const audit=surveyAudits[id];
+  assert.ok(audit.sources.some(s=>s.name.startsWith("Ibn Kathīr")));
+  assert.ok(audit.sources.some(s=>s.name.startsWith("Nūr al-Qurʾān")));
+  assert.ok(audit.sources.some(s=>s.name.startsWith("Al-Ṭabarī")));
+  assert.ok(storiesForVerse(ref).some(s=>s.id===audit.guide));
+ }
+ assert.match(surveyAudits.elephant.challenge,/not automatically independent eyewitnesses/);
+ assert.match(surveyAudits.trench.challenge,/not a complete allocation of responsibility/);
+ assert.match(surveyAudits.runner.challenge,/near-identical dialogue may reflect shared earlier material/);
+ assert.match(surveyAudits["coastal-town"].challenge,/report variant, not proof of deletion/);
+ assert.deepEqual(searchQuranStories("أصحاب السبت").map(s=>s.id),["coastal-town"]);
+ assert.deepEqual(searchQuranStories("٣٦:٢٠").map(s=>s.id),["runner"]);
 });
