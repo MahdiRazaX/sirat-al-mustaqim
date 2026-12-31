@@ -201,7 +201,7 @@ for(const width of [320,390,1280,1440]){
   await annual.getByRole("link",{name:/17 Rabi al-Awwal/}).click();
   await expect(page).toHaveURL(/\/calendar\/prophet-birth\/$/);
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(14);
+  await expect(page.locator(".dl-index a")).toHaveCount(18);
   await page.locator("#dl-q").fill("32:24");
   await page.locator('.dl-index a[href="/dalalah/context-32-24/"]').click();
   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
@@ -209,6 +209,24 @@ for(const width of [320,390,1280,1440]){
   await expect(page.locator("main a[href='https://quran.ksu.edu.sa/tafseer/qortobi/sura32-aya24.html']")).toBeVisible();
   await expect(page.locator("#weigh")).toContainText("sufficient condition");
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  for(const [id,heading,source] of [
+   ["fadak","What did Solomon inherit from David?","https://thaqalayn.com/hadith/7/2/12/1"],
+   ["context-19-6","Could the two clauses of Zechariah's prayer mean different kinds of inheritance?","https://quran.ksu.edu.sa/tafseer/tabary/sura19-aya6.html"],
+   ["manzilah","Does a supporting minister also become a successor?","https://thaqalayn.com/hadith/28/1/30/1"],
+   ["twelve-successors","What does the Quran's rare title naqīb add to the comparison?","https://thaqalayn.com/hadith/1/4/126/18"]
+  ]){
+   await page.goto("/dalalah/"+id+"/");
+   await expect(page.getByRole("heading",{name:heading,exact:true})).toBeVisible();
+   await expect(page.locator(`.dl-witnesses a[href="${source}"]`)).toBeVisible();
+   await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  }
+  await page.goto("/dalalah/fadak/");
+  await page.getByText("Further sources and challenges",{exact:true}).click();
+  await page.getByRole("link",{name:/Compare Zechariah/}).click();
+  await expect(page.getByRole("heading",{level:1})).toContainText("Zechariah");
+  await page.goto("/dalalah/context-20-30/");
+  await expect(page.locator('aside a[href="/dalalah/manzilah/"]')).toBeVisible();
  });
 }
 

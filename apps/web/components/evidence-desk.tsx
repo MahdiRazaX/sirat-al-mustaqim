@@ -6,7 +6,7 @@ import { ReadingPlace } from "./my-path";
 import { StudyVerse } from "./quran-reader";
 import { EvidenceBalance } from "./evidence-balance";
 import { chapters } from "../lib/chapters";
-import {notesById, termPath,primaryFor} from "../lib/words";
+import {notesById, termPath,primaryFor,extendedFor} from "../lib/words";
 import type { topics } from "../lib/topics";
 import { sourcesById } from "../lib/reassessment";
 import { people } from "../lib/history";
@@ -117,6 +117,7 @@ function EvidencePanel({study,decision,pane,data}:{study:VerseStudy;decision:Dec
   if(pane==="Words"){
     const note=notesById.get(study.id);
     if(!note)return null;
+    const extended=extendedFor(study.id);
     return <div className="dl-pane">
       <span className="desk-kicker">Dalālah · Quran {note.verse}</span>
       <h2><bdi lang="ar" dir="rtl">{note.form}</bdi> {note.gloss}</h2>
@@ -124,8 +125,8 @@ function EvidencePanel({study,decision,pane,data}:{study:VerseStudy;decision:Dec
       <p>{note.reading}</p>
       <nav className="dl-links" aria-label="Study this word">
         <Link prefetch={false} href={termPath(study.id)}>Open word study →</Link>
-        {note.deep&&note.deep!==study.id&&<Link prefetch={false} href={termPath(note.deep)}>Compare {notesById.get(note.deep)?.gloss} →</Link>}
-        {primaryFor(note.verse).filter(([k])=>k!==study.id&&k!==note.deep).map(([k,name])=><Link key={k} href={termPath(k)}>{name} →</Link>)}
+        {extended&&extended!==study.id&&<Link prefetch={false} href={termPath(extended)}>Compare {notesById.get(extended)?.gloss} →</Link>}
+        {primaryFor(note.verse).filter(([k])=>k!==study.id&&k!==extended).map(([k,name])=><Link key={k} href={termPath(k)}>{name} →</Link>)}
       </nav>
       <details className="dl-fold"><summary>How the two readings affect this question</summary>
         {(["shia","sunni"] as const).map(key=>{

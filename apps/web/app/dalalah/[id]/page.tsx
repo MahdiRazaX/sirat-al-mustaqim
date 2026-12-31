@@ -4,7 +4,7 @@ import {familyOf,familyPath} from "../../../lib/word-families";
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import {getReadings} from "../../../lib/reading-index";
-import {notesById,mainWords,concordance,rootPath,grammarPath,termPath,relatedTo,versePath,primaryFor} from "../../../lib/words";
+import {notesById,mainWords,concordance,rootPath,grammarPath,termPath,relatedTo,versePath,primaryFor,extendedFor} from "../../../lib/words";
 import {guides,type Guide} from "../../../lib/word-guides";
 import {topics} from "../../../lib/topics";
 import {BookmarkButton} from "../../../components/bookmarks";
@@ -32,6 +32,7 @@ export default async function WordPage({params}:Props){
   const note=notesById.get(id);
   if(!note)notFound();
   const {verse,gloss,root,form}=note;
+  const extended=extendedFor(id);
   const guide=guides[id],entry=mainWords.find(w=>w[0]===id);
   const links=relatedTo(id);
   const related=topics.filter(t=>links.includes(t.id)).sort((a,b)=>links.indexOf(a.id)-links.indexOf(b.id));
@@ -109,14 +110,14 @@ export default async function WordPage({params}:Props){
         {related.map(t=><Link key={t.id} prefetch={false} href={"/mizan/"+t.id+"/"}>{t.name} · {t.verse}</Link>)}
         {narrative&&<Link href="/turath/stories/mubahilah/">The encounter at Mubāhalah</Link>}
         {reading&&<Link href={"/turath/#"+reading.id+"-sources"}>Sources in Turath</Link>}
-        {note.deep&&note.deep!==id&&<Link href={termPath(note.deep)}>Extended study · {notesById.get(note.deep)?.gloss}</Link>}
-        {siblings.filter(([key])=>key!==note.deep).map(([key,name])=><Link key={key} href={termPath(key)}>{name} · {verse}</Link>)}
+        {extended&&extended!==id&&<Link href={termPath(extended)}>Extended study · {notesById.get(extended)?.gloss}</Link>}
+        {siblings.filter(([key])=>key!==extended).map(([key,name])=><Link key={key} href={termPath(key)}>{name} · {verse}</Link>)}
         {chaptersByVerse.get(verse)?.map(c=><Link key={c.id} href={chapterPath(c)} prefetch={false}>Book · {c.title}</Link>)}
         {verseLinks.get(verse)?.filter(l=>l.href.startsWith("/book/imams/")).map(l=><Link key={l.href} href={l.href} prefetch={false}>{l.label}</Link>)}
         <Link href="/dalalah/">All word studies →</Link>
       </aside>
     </div>
-    <p className="fw-muted">OpenAI Codex · Original AI analysis and self-review · {["religion-promise","context-16-44","context-21-73","context-32-24"].includes(id)?"30 December 2026 · Language notes v2":"27 December 2026 · Language notes v1"}. Independent review pending. Glosses are study aids. The Arabic witness and the Mizan edition remain separate.</p>
+    <p className="fw-muted">OpenAI Codex · Original AI analysis and self-review · {["fadak","context-19-6","manzilah","twelve-successors"].includes(id)?"31 December 2026 · Language notes v3":["religion-promise","context-16-44","context-21-73","context-32-24"].includes(id)?"30 December 2026 · Language notes v2":"27 December 2026 · Language notes v1"}. Independent review pending. Glosses are study aids. The Arabic witness and the Mizan edition remain separate.</p>
     <SourceCredit/>
   </article>;
 }

@@ -18,7 +18,7 @@ const studies=editions.map(e=>{
 });
 test.use({viewport:{width:390,height:844},hasTouch:true,isMobile:true,reducedMotion:"reduce"});
 test("all word studies, both directions of text and the paired reading work on phone and desktop",async({page})=>{
- test.setTimeout(90000);
+ test.setTimeout(120000);
  const errors:string[]=[];
  page.on("pageerror",e=>errors.push(e.message));
  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
@@ -75,6 +75,21 @@ test("all word studies, both directions of text and the paired reading work on p
      await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth),{message:id+" "+width}).toBeLessThanOrEqual(width);
    }
  }
+ for(const [id,heading,source] of [
+   ["fadak","What did Solomon inherit from David?","https://thaqalayn.com/hadith/7/2/12/1"],
+   ["context-19-6","Could the two clauses of Zechariah's prayer mean different kinds of inheritance?","https://quran.ksu.edu.sa/tafseer/tabary/sura19-aya6.html"],
+   ["manzilah","Does a supporting minister also become a successor?","https://thaqalayn.com/hadith/28/1/30/1"],
+   ["twelve-successors","What does the Quran's rare title naqīb add to the comparison?","https://thaqalayn.com/hadith/1/4/126/18"]
+ ]){
+   await page.goto("/dalalah/"+id+"/");
+   await expect(page.getByRole("heading",{name:heading,exact:true})).toBeVisible();
+   await expect(page.locator(`.dl-witnesses a[href="${source}"]`)).toBeVisible();
+   await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
+ }
+ await page.goto("/dalalah/fadak/");
+ await page.getByText("Further sources and challenges",{exact:true}).click();
+ await page.getByRole("link",{name:/Compare Zechariah/}).click();
+ await expect(page.getByRole("heading",{level:1})).toContainText("Zechariah");
  await page.goto("/explore/?word=وانفسنا");
  await expect(page.locator('nav[aria-label="Matching word studies"] a[href="/dalalah/mubahilah/"]')).toBeVisible();
  await page.goto("/mizan/occultation/");

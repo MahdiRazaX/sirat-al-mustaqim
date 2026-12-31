@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {topics} from "../../apps/web/lib/topics";
 import {chapters} from "../../apps/web/lib/chapters";
-import {notesById,mainWords,concordance,rootPath,relatedTo} from "../../apps/web/lib/words";
+import {notesById,mainWords,concordance,rootPath,relatedTo,extendedFor} from "../../apps/web/lib/words";
 import {guides} from "../../apps/web/lib/word-guides";
 import {buildTextIndex} from "../../apps/web/lib/text-study";
 import {debates} from "../../apps/web/lib/debates";
@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,14);
+  assert.equal(mainWords.length,18);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
@@ -73,4 +73,33 @@ test("new grammar guides address exact token positions and do not confuse recita
  assert.match(guides["context-21-73"].shia.text,/weak, resembling trustworthy/);
  assert.match(guides["context-32-24"].count,/recitation distinction, not a digital alteration/);
  assert.match(guides["context-32-24"].challenge,/sufficient condition/);
+});
+
+test("four new readings distinguish lexical forms, shared reports and actual claims",()=>{
+  const expected=[
+    ["fadak", [["27:16",1],["19:6",1],["4:7",2],["35:32",2]]],
+    ["context-19-6", [["19:6",1],["27:16",1],["35:32",2]]],
+    ["manzilah", [["20:29",3],["25:35",9],["7:142",16]]],
+    ["twelve-successors", [["5:12",11],["7:160",4],["18:97",8],["50:36",10]]]
+  ] as const;
+  for(const [id,refs] of expected){
+    assert.deepEqual(guides[id].context.map(([ref,,pos])=>[ref,pos]),refs);
+    assert.equal(relatedTo(id)[0],id);
+    assert.equal(extendedFor(id),id);
+    assert.equal(notesById.get(id)?.deep,undefined);
+    assert.equal(guides[id].sunni.sources.some(([title])=>title.startsWith("Ibn Kathīr")),true);
+    assert.equal(guides[id].shia.sources.some(([title])=>title.startsWith("Nūr")),true);
+  }
+  for(const [id,deep] of [["context-4-7","fadak"],["context-20-30","manzilah"],["context-20-32","manzilah"]]){
+    assert.equal(extendedFor(id),deep);
+    assert.equal(notesById.get(id)?.deep,undefined);
+    assert.ok(relatedTo(deep).includes(id));
+  }
+  assert.match(guides.fadak.shia.text,/ḥasan \(Mirʾāt 3\/132\)/);
+  assert.match(guides.fadak.test,/prior gift and an estate share/);
+  assert.match(guides["context-19-6"].sunni.text,/not independent evidence/);
+  assert.match(guides.manzilah.sunni.text,/converge on Saʿd/);
+  assert.match(guides.manzilah.challenge,/counterfactual extension/);
+  assert.match(guides["twelve-successors"].shia.text,/marfūʿ/);
+  assert.match(guides["twelve-successors"].challenge,/ʿAqabah/);
 });
