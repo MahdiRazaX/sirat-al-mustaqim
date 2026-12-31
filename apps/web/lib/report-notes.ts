@@ -6,8 +6,7 @@ export type Reading={
 };
 const sad=["Ḥātim ibn Ismāʿīl","Bukayr ibn Mismār","ʿĀmir ibn Saʿd","Saʿd ibn Abī Waqqāṣ"];
 const umar=["Hishām ibn ʿUrwah","ʿUrwah","Ibn ʿUmar"];
-const sharedLove=["Yaʿlā ibn Murrah"];
-const love="thaqalayn-24-2-14-11", family="thaqalayn-1-4-64-1", office="thaqalayn-1-4-64-4";
+const family="thaqalayn-1-4-64-1", office="thaqalayn-1-4-64-4";
 const uyun="thaqalayn-11-2-23-1", amali="thaqalayn-29-1-26-2";
 export const readings=new Map<string,Reading>([
   ["thaqalayn-1-4-2-2",{
@@ -109,40 +108,6 @@ export const readings=new Map<string,Reading>([
     title:"A pledge at the pulpit",focus:"Succession",terms:"بيعة السقيفة أنس",
     finding:"Anas describes the public pledge following the earlier meeting at Saqifah. The account distinguishes two stages in the consolidation of authority.",
     limit:"A later public pledge cannot tell us who was consulted at the earlier gathering or whether a prior designation bound them.",parallels:["bukhari-7218","muslim-1823"]
-  }],
-  ["ibnmajah-144",{
-    title:"The Prophet and al-Ḥusayn in the street",focus:"Al-Ḥusayn",terms:"حسين مني الحسين karbala hussein",
-    finding:"Yaʿlā describes play, an embrace and a declaration of affection. The narrative setting gives the saying a concrete example of conduct.",
-    limit:"Yaʿlā also appears in Tirmidhī 3775 and Kāmil 2/14/11. Neither that shared witness nor the added scene supplies evidence about who spoke in Kufa.",
-    routes:[["Yaḥyā ibn Sulaym","ʿAbd Allāh ibn ʿUthmān ibn Khuthaym","Saʿīd ibn Abī Rāshid",...sharedLove]],
-    grade:"The displayed English entry marks the narration ḥasan.",shared:sharedLove,parallels:["tirmidhi-3775",love]
-  }],
-  ["tirmidhi-3775",{
-    title:"How many witnesses describe this bond?",focus:"Al-Ḥusayn",terms:"حسين سبط الحسين hussein",
-    finding:"Yaʿlā transmits the saying linking love of al-Ḥusayn with divine love. The explanation of descendants in the English brackets belongs to the commentary.",
-    limit:"This edition reads Saʿīd ibn Rāshid where Ibn Mājah 144 has ibn Abī Rāshid. The name difference needs checking against other witnesses before merging the intermediaries.",
-    routes:[["Ismāʿīl ibn ʿAyyāsh","ʿAbd Allāh ibn ʿUthmān ibn Khuthaym","Saʿīd ibn Rāshid",...sharedLove]],
-    grade:"Al-Tirmidhī and Darussalam · ḥasan.",shared:sharedLove,parallels:["ibnmajah-144",love]
-  }],
-  [love,{
-    title:"Affection in Kāmil al-Ziyārāt",focus:"Al-Ḥusayn",terms:"حسين مني الحسين كربلاء",
-    finding:"The saying about love of al-Ḥusayn also appears in a Twelver collection through Yaʿlā. The final word sibṭ receives a different English rendering here.",
-    limit:"The displayed Arabic names differ at points from the Sunni entries. Shared testimony about love cannot authenticate report 10 on leadership.",
-    routes:[["Yaḥyā ibn Sulaymān","ʿAbd Allāh ibn ʿUthmān ibn Khaytham","Saʿīd ibn Abī Rāshid",...sharedLove]],
-    shared:sharedLove,parallels:["ibnmajah-144","tirmidhi-3775","thaqalayn-24-2-14-10"]
-  }],
-  ["abudawud-4284",{
-    title:"How specific is the descent claim?",focus:"The Mahdi",terms:"المهدي فاطمة أم سلمة",
-    finding:"Umm Salamah attributes to the Prophet a statement placing the Mahdi among Fāṭimah’s descendants. The closing praise of ʿAlī ibn Nufayl is attributed separately to a transmitter.",
-    limit:"A broad family designation fits several branches. Kāmil 2/14/10 adds a narrower Husaynid claim through another route. Neither description supplies a dated birth witness.",
-    routes:[["Ziyād ibn Bayān","ʿAlī ibn Nufayl","Saʿīd ibn al-Musayyib","Umm Salamah"]],
-    grade:"Al-Albānī · ṣaḥīḥ, as displayed by Sunnah.com.",parallels:["thaqalayn-24-2-14-10"]
-  }],
-  ["thaqalayn-24-2-14-10",{
-    title:"Guidance and the line of al-Ḥusayn",focus:"Al-Ḥusayn",terms:"القائم المهدي الأئمة الحسين",
-    finding:"A report through al-Bāqir connects adherence to ʿAlī with the image of the rope and locates the Mahdi among al-Ḥusayn’s descendants. This is more specific than a statement of Fāṭimid descent.",
-    limit:"The next report follows another route and only speaks of affection. The Arabic and English displays here also differ on Abī Muskān versus Ibn Muskān. Verify the name and grade independently.",
-    routes:[["Zakariyyā al-Muʾmin","Abī Muskān (Arabic display)","Zayd, client of Ibn Hubayrah","Imam al-Bāqir"]],parallels:[love,"abudawud-4284"]
   }],
   ["muslim-2725a",{
     title:"A prayer taught to ʿAlī",focus:"Guidance",terms:"اهدني سددني علي straight path arrow",

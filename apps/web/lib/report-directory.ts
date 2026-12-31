@@ -1,5 +1,6 @@
 import {passages} from "./passage-readings";
 import baseLocations from "./report-register.json";
+import {mawaddahReportLocations} from "./mawaddah-report-audits";
 import {trustReportLocations} from "./trust-report-audits";
 import { readings } from "./report-notes";
 import {transmissionAudits} from "./report-transmission-audits";
@@ -7,7 +8,7 @@ import { evidenceKey } from "./evidence-search";
 import { topics } from "./topics";
 import { verseReference, westernDigits } from "./quran-reference";
 
-const locations=[...baseLocations,...trustReportLocations.filter(r=>!baseLocations.some(b=>b.id===r.id))];
+const locations=[...baseLocations,...[...trustReportLocations,...mawaddahReportLocations].filter(r=>!baseLocations.some(b=>b.id===r.id))];
 const byStudy=new Map(topics.map(topic=>[topic.id,topic]));
 export const reports=locations.map(record=>{
   const passage=passages.get(record.id);
@@ -32,5 +33,5 @@ export function findReports(text:string,tradition:string,study:string,level:stri
     (level!=="passages"||r.passage) && (level!=="notes"||r.reading||r.audit) && (level!=="chains"||r.routes.length) &&
     (pointer?r.id==="thaqalayn-"+pointer[1].replaceAll("/","-"):
       number?r.id.endsWith("-"+terms[0]):
-      ref?r.links.some(l=>l.topic.verse===ref.surah+":"+ref.ayah):terms.every(t=>r.key.includes(t))));
+      ref?r.audit?.context.verse===ref.surah+":"+ref.ayah||r.links.some(l=>l.topic.verse===ref.surah+":"+ref.ayah):terms.every(t=>r.key.includes(t))));
 }

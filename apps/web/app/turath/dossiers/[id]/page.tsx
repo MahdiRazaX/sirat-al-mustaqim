@@ -183,8 +183,8 @@ export default async function EvidenceFile({params}:Props){
           {list.map(source=>{const {ref:r,report,selected:used}=source;return <div className="fd-record" key={r.id}>
             <span className="fd-source">{r.tradition} · {used?"Used in Mīzān":"inherited" in source&&source.inherited?"Shared with parent · cumulative view only":"Additional comparison"}</span>
             <strong>{r.work}</strong><small>{r.edition} · {r.locator}</small>
-            {(report?.reading?.finding||r.note)&&<p>{report?.reading?.finding??r.note}</p>}
-            {report&&<p><small>{report.reading?.grade||report.assessment||"No grade recorded here."}</small></p>}
+            {(report?.reading?.finding||report?.audit?.finding||r.note)&&<p>{report?.reading?.finding??report?.audit?.finding??r.note}</p>}
+            {report&&<p><small>{report.reading?.grade||report.audit?.grade||report.assessment||"No grade recorded here."}</small></p>}
             <nav><a href={r.url}>Open edition ↗</a>{report&&<Link prefetch={false} href={reportPath(report.id)}>Report details →</Link>}</nav>
           </div>})}
         </details>;

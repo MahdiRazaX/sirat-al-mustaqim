@@ -1,3 +1,4 @@
+import {mawaddahAudits} from "./mawaddah-report-audits";
 import {trustAudits} from "./trust-report-audits";
 import type {Reading} from "./report-notes";
 
@@ -49,5 +50,6 @@ export const transmissionAudits=new Map<string,Audit>([
   sources:[{label:"Al-Kāfī 1/4/126/17 · immediately preceding chain · al-Majlisī ḍaʿīf, 6/232",url:"https://thaqalayn.com/hadith/1/4/126/17"},{label:"Al-Kāfī 1/4/126/2 · parallel to report 1 · al-Majlisī ṣaḥīḥ, 6/207",url:"https://thaqalayn.com/hadith/1/4/126/2"},...context],
   test:"Report 1 gives the standard succession through an attributed testimony of al-Khiḍr; report 2 refers to the same Abū Hāshim/al-Barqī line and reports a claim of earlier transmission. Compare dated witnesses, resolve the counting issue and establish a connected route for 18 before treating the numerical parallel as identification of every Imam."
  }],
- ...trustAudits
+ ...trustAudits,
+ ...mawaddahAudits
 ]);

@@ -599,7 +599,7 @@
     "context": "3:101 connects adherence to God with the presence of revelation and the Messenger. 3:102 addresses individual piety; 3:103 applies a collective command and recalls reconciliation of former enemies; 3:104–105 concern calling to good and resisting division. The image of a rope names no individual in the verse itself.",
     "sunni": "Ibn Kathīr’s English abridgement treats the rope as God’s covenant, comparing the use of ḥabl in 3:112, and sees the prohibition of division as binding the community. He connects reconciliation to Aws and Khazraj. The Arabic commentary also records the interpretation of the rope as the Quran; the abridgement does not present every report in the Arabic text. This identifies an object of collective fidelity rather than the method of choosing a ruler.",
     "shia": "Nūr allows the Quran, the Messenger and his household as complementary means of approaching God; it does not reduce the verse to one exclusive referent. In al-Mīzān the main exposition takes 3:101 and 3:103 together and identifies the rope as the revealed Book, or Book and Prophet, with collective adherence to Book and Sunnah. Its separate report discussion cites al-ʿAyyāshī’s attribution to al-Bāqir identifying the household, then a version of the two-weighty-things tradition. The author connects these as compatible applications, not different Quran wordings.",
-    "test": "Tirmidhī 3788 presents two strands via al-Aʿmash (from ʿAṭiyya through Abū Saʿīd and from Ḥabīb ibn Abī Thābit through Zayd ibn Arqam); both converge at al-Aʿmash, so the combined wording cannot be counted as two independent complete texts. Al-Tirmidhī calls it ḥasan gharīb; Darussalam grades it ṣaḥīḥ. It describes the Book as a rope and specifies the household alongside it. Muslim 2408a, through Yazīd ibn Ḥayyān from Zayd, urges adherence to the Book and reminds the audience of obligations to the household. Its wording is not identical. Al-Nuʿmānī 22/2/2/1, through Mīnā from Jābir ibn ʿAbd Allāh, attributes to the Prophet a reading linking 3:103 and 3:112 to the Book and his designated successor; its digital entry supplies no named grade. This is a different proposition from general unity. Conditional support for the Twelver interpretation comes from the convergence of Book and household in the Sunni and Twelver reports, but naming all twelve or proving their authority requires additional evidence. An independently authenticated explicit identification of the referent in 3:103 would strengthen the claim; a source explaining the application as purely non-exclusive would narrow it.",
+    "test": "Tirmidhī 3788 presents two strands via al-Aʿmash (from ʿAṭiyya through Abū Saʿīd and from Ḥabīb ibn Abī Thābit through Zayd ibn Arqam); both converge at al-Aʿmash, so the combined wording cannot be counted as two independent complete texts. Al-Tirmidhī calls it ḥasan gharīb; Darussalam grades it ṣaḥīḥ. It describes the Book as a rope and specifies the household alongside it. Muslim 2408a, through Yazīd ibn Ḥayyān from Zayd, urges adherence to the Book and reminds the audience of obligations to the household. Its wording is not identical. Al-Nuʿmānī 22/2/2/1, through Mīnā from Jābir ibn ʿAbd Allāh, attributes to the Prophet a reading linking 3:103 and 3:112 to the Book and his designated successor; its digital entry supplies no named grade. This is a different proposition from general unity. Conditional support for the Twelver interpretation comes from the convergence of Book and household in the Sunni and Twelver reports, but naming all twelve or proving their authority requires additional evidence. An independently authenticated explicit identification of the referent in 3:103 would strengthen the claim; a source explaining the application as purely non-exclusive would narrow it. Kāmil 24/2/14/10 supplies a more specific guidance and Husaynid descent claim through al-Bāqir; the explicit rope phrase is bracketed in the digital Arabic and absent in the conclusion on al-Qayyūmī p. 116. Its route is not the Yaʿlā love tradition in the next report. See the individual transmission audit.",
     "sources": [
       {
         "name": "Ibn Kathīr · Quran.com English abridgement",
@@ -640,6 +640,11 @@
         "name": "Al-Nuʿmānī · Kitāb al-Ghayba · Thaqalayn Arabic and English",
         "locator": "22/2/2/1 · Jābir account, 3:103 and 3:112",
         "url": "https://thaqalayn.com/hadith/22/2/2/1"
+      },
+      {
+        "name": "Ibn Qūlawayh · Kāmil al-Ziyārāt · Thaqalayn Arabic",
+        "locator": "24/2/14/10 · al-Bāqir attribution, bracketed rope variant",
+        "url": "https://thaqalayn.com/hadith/24/2/14/10"
       }
     ],
     "supplementalContext": [
@@ -657,6 +662,10 @@
       {
         "label": "Hadith al-Thaqalayn · Mizan",
         "href": "/mizan/thaqalayn/"
+      },
+      {
+        "label": "Kāmil 14/10 · leadership and the Qāʾim, full route comparison",
+        "href": "/turath/reports/thaqalayn-24-2-14-10/"
       }
     ]
   },
@@ -873,6 +882,87 @@
       {
         "label": "Ghadīr Khumm · Mizan",
         "href": "/mizan/ghadir-khumm/"
+      }
+    ]
+  },
+  "42:23": {
+    "title": "Mawaddah: whose kinship, and does love entail authority?",
+    "context": "42:22 describes the reward of believers; 42:23 speaks of affection in kinship amid the denial of a reward for the prophetic message. 42:24 answers the charge of invention, and 42:25 concerns repentance. The expression al-mawaddah fī al-qurbā does not explicitly list relatives. Distinguish the object of affection from what might follow from it.",
+    "sunni": "Ibn Kathīr’s abridgement favours the interpretation attributed to Ibn ʿAbbās: Quraysh should honour their ties to Muḥammad rather than obstruct his message. The longer Arabic commentary also records a view about nearness to God and the Prophet’s relatives, including al-Sajjād’s reported invocation of the verse in Damascus. Ibn Kathīr contests a report naming Fāṭimah and her children because of its chain and the apparent Meccan setting, but expressly upholds respect for the household. His preferred exegesis is not a denial of its merit.",
+    "shia": "Nūr al-Qurʾān interprets the requested affection as love of the household and connects it to continuing religious guidance. It recounts a Medinan occasion from Majmaʿ al-bayān and compares 34:47 and 25:57: the requested reward benefits the recipients by drawing them toward God. It also cites the Damascus account attributed to al-Sajjād; that is the same earlier report also cited by Ibn Kathīr, not two independent witnesses. Al-Ṣādiq’s attributed interpretation in al-Kāfī 8/1/66/1 identifies the four of the cloak explicitly.",
+    "test": "Al-Kāfī 8/1/66/1 is graded ṣaḥīḥ by al-Majlisī (Mirʾāt 15/221) and al-Behbūdī (Ṣaḥīḥ al-Kāfī 3/384). This is strong support on their criteria for the four-person interpretation. Al-Kāfī 1/4/108/7 extends the identification to the Imams in a route graded weak according to the prevalent view by al-Majlisī (12/5). Al-Kāfī 2/2/34/1, graded ḥasan by al-Majlisī (12/185), records a debate about three verses rather than a direct identification by al-Ṣādiq. Bukhārī 4818 directly preserves disagreement between Saʿīd ibn Jubayr and Ibn ʿAbbās; it is substantive contrary evidence against treating the exclusive household interpretation as uncontested. Ibn Mājah 144, Tirmidhī 3775 and Kāmil 14/11–12 support affection for al-Ḥusayn but share or plausibly overlap downstream transmitters. Tirmidhī 3733 (ḥasan gharīb by the compiler, weak by Darussalam) and Kāmil 14/13 give a related family-reward saying through overlapping family links. None of these love reports quotes 42:23. The case for love and the explicit Twelver interpretation is distinguishable from a proof that love necessarily confers governing authority. A dated revelation account, independent transmitter analysis and a well-graded explicit extension beyond the four would materially improve the adjudication.",
+    "editionNote": "Digital Arabic and English editions were compared, not manuscript facsimiles. The Nūr verse mirror and full Al-Islam.org chapter are the same commentary. The date of revelation remains contested. No change to Quran text, the 100 Mizan assessments or source permissions is implied.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "locator": "42:23–24 · Ibn ʿAbbās’s reply",
+        "url": "https://quran.com/ash-shuraa/23/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 16, 42:23, interpretations and cited al-Sajjād account",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-16/surah-al-shura-chapter-42-verses-1-26"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition, KSU",
+        "locator": "42:23 · alternate explanations and Meccan chronology objection",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya23.html"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+        "locator": "4818, Book 65 report 340 · Ibn ʿAbbās and Saʿīd ibn Jubayr",
+        "url": "https://sunnah.com/bukhari:4818"
+      },
+      {
+        "name": "Al-Kāfī · Thaqalayn",
+        "locator": "8/1/66/1 · al-Ṣādiq, four of the cloak",
+        "url": "https://thaqalayn.com/hadith/8/1/66/1"
+      },
+      {
+        "name": "Al-Kāfī · Thaqalayn",
+        "locator": "1/4/108/7 · al-Bāqir, the Imams",
+        "url": "https://thaqalayn.com/hadith/1/4/108/7"
+      },
+      {
+        "name": "Al-Kāfī · Thaqalayn",
+        "locator": "2/2/34/1 · Abū Masrūq’s account of debate",
+        "url": "https://thaqalayn.com/hadith/2/2/34/1"
+      },
+      {
+        "name": "Kāmil al-Ziyārāt · Thaqalayn",
+        "locator": "24/2/14/12 · playing and affection",
+        "url": "https://thaqalayn.com/hadith/24/2/14/12"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Sunnah.com",
+        "locator": "3733, Book 49 report 130 · love of the family",
+        "url": "https://sunnah.com/tirmidhi:3733"
+      }
+    ],
+    "related": [
+      {
+        "label": "Browse the related report audits",
+        "href": "/turath/reports/?q=42%3A23&level=notes"
+      },
+      {
+        "label": "The four of the cloak · al-Ṣādiq’s account",
+        "href": "/turath/reports/thaqalayn-8-1-66-1/"
+      },
+      {
+        "label": "Ibn ʿAbbās’s contrary reading",
+        "href": "/turath/reports/bukhari-4818/"
+      },
+      {
+        "label": "Imam al-Ḥusayn · biography",
+        "href": "/timeline/household/husayn/"
+      },
+      {
+        "label": "33:33 · purification",
+        "href": "/quran/33/33/#tafsir"
+      },
+      {
+        "label": "3:103 · the rope",
+        "href": "/quran/3/103/#tafsir"
       }
     ]
   }
