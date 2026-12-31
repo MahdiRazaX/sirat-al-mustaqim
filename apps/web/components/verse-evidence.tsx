@@ -2,8 +2,9 @@ import Link from "next/link";
 import {type StudyEvidence,type CloseReading} from "../lib/verse-evidence";
 
 export function ReadTogether({note}:{note:CloseReading}){
+ const checked=note.supplementalContext?.map(s=>s.checked).sort().at(-1)??"2026-12-30";
  return <section className="ve-note">
-  <small>Close reading · AI analysis · 30 December 2026</small>
+  <small>Close reading · AI analysis · {checked}</small>
   <h3>{note.title}</h3>
   <p>{note.context}</p>
   <div className="ve-pair">{[note.sunni,note.shia].map((text,i)=><div key={i}>
@@ -21,6 +22,7 @@ export function ReadTogether({note}:{note:CloseReading}){
   {note.editionNote&&<aside className="ve-related"><h4>Check the translation</h4><p>{note.editionNote}</p></aside>}
   {note.sources.length>2&&<ul>{note.sources.slice(2).map(s=>
    <li key={s.url+s.locator}><a href={s.url}>{s.name} · {s.locator} ↗</a></li>)}</ul>}
+  {note.related?.length? <nav aria-label="Continue this comparison" className="vr-links">{note.related.map(link=><Link key={link.href} prefetch={false} href={link.href}>{link.label} →</Link>)}</nav>:null}
   <small>Editorial paraphrases · Independent review pending</small>
  </section>;
 }

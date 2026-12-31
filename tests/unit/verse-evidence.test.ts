@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,16);
+ assert.equal(rows.filter(r=>r.note).length,20);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -95,4 +95,26 @@ test("authority and covenant comparisons preserve distinct claims and named grad
  assert.match(notesByVerse["5:12"].test,/not two independent Companion witnesses/);
  assert.match(notesByVerse["5:67"].test,/does not cite 5:67/);
  assert.match(notesByVerse["5:67"].shia,/not automatically independent witnesses/);
+});
+
+test("unity, trust and Ghadīr readings audit four exact supplemental locators without changing their records",()=>{
+ for(const [ref,id] of [["3:103","almizan-3-103"],["4:58","almizan-4-58"],["5:3","majma-5-3"],["33:6","majma-33-6"]]){
+  const n=notesByVerse[ref];
+  const extra=supplemental.find(x=>x.id===id)!;
+  assert.match(extra.note,/Verse locator/);
+  assert.ok(n.sources.some(x=>x.url===extra.url));
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  assert.ok(n.sources.some(x=>x.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")));
+  const audit=n.supplementalContext?.find(x=>x.id===id);
+  assert.equal(audit?.checked,"2026-12-31");
+  assert.match(audit?.note??"",/^In-context Arabic reading/);
+  assert.ok(n.related?.every(x=>/^\/(quran|mizan)\//.test(x.href)));
+  assert.ok(n.related?.length);
+ }
+ assert.match(notesByVerse["3:103"].test,/both converge at al-Aʿmash/);
+ assert.match(notesByVerse["4:58"].test,/does not expressly quote 4:58/);
+ assert.match(notesByVerse["5:3"].test,/explicitly excludes Abū al-Jārūd/);
+ assert.match(notesByVerse["5:3"].test,/direct contrary evidence/);
+ assert.match(notesByVerse["33:6"].test,/Darussalam grades this route ḍaʿīf/);
+ assert.match(notesByVerse["33:6"].test,/without the awlā question/);
 });
