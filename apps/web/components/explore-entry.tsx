@@ -10,7 +10,7 @@ export function matchingReadings(query:string){
   const q=evidenceKey(query);
   return studies.filter(s=>{
     const hay=evidenceKey([s.title,s.category,s.word,s.search,...s.verses,s.shia,s.sunni,s.argument,...s.sources.map(v=>v[0])].join(" "));
-    return q&&q.split(" ").every(t=>hay.includes(t));
+    return q&&q.split(" ").every(t=>/\p{Script=Arabic}/u.test(t)?hay.includes(t):hay.split(" ").includes(t));
   });
 }
 export function verseLinks(ref:string){

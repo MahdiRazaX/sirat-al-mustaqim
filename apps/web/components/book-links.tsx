@@ -10,7 +10,7 @@ export function BookLinks({verse,study,person,prophet,query}:Reading){
  const rows=verse?chaptersByVerse.get(verse)??[]:book.filter(c=>
   (study&&c.studies.includes(study))||(person&&c.people.includes(person))||
   (prophet&&c.lives.includes(prophet))||(term&&term.length>=3&&
-   (normalizeReading(c.title+" "+c.subtitle).includes(term)||c.lives.includes(term)||c.people.includes(term))));
+   ((" "+normalizeReading(c.title+" "+c.subtitle)+" ").includes(" "+term+" ")||c.lives.includes(term)||c.people.includes(term))));
  if(!rows.length&&!collection)return null;
  const max=query?3:4;
  return <section aria-label="Chapters in the illustrated book" className="cross-dates fb-related">

@@ -101,3 +101,48 @@ for(const width of [320,390,768,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Search the collection by topic, locator and Arabic at "+width,async({page})=>{
+  await page.setViewportSize({width,height:850});
+  await page.goto("/");
+  const home=page.getByRole("search",{name:"Search the Quran research index"});
+  await home.getByRole("searchbox").fill("Ghadir Khumm");
+  await home.getByRole("searchbox").press("Enter");
+  const records=page.getByRole("region",{name:"Matching collection records"});
+  const study=records.getByRole("region",{name:"Mizan studies"});
+  await expect(study.getByRole("link").first()).toHaveAttribute("href","/mizan/ghadir-khumm/");
+  const input=page.locator("#verse-query");
+  for(const [query,group,href] of [
+   ["غدير خم","Mizan studies","/mizan/ghadir-khumm/"],
+   ["2404d","Reports","/turath/reports/muslim-2404d/"],
+   ["٢٤/٢/١٤/١٠","Reports","/turath/reports/thaqalayn-24-2-14-10/"]]){
+   await input.fill(query);
+   await input.press("Enter");
+   await expect(records.getByRole("region",{name:group}).locator('a[href="'+href+'"]').first()).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  }
+  await input.fill("Kamil al-Ziyarat");
+  await page.locator(".fw-input button").click();
+  await expect(records.getByRole("region",{name:"Books and works"}).getByRole("link")).toHaveCount(1);
+  await expect(records.getByRole("region",{name:"Books and works"}).getByRole("link")).toContainText("Kāmil");
+  await input.fill("999:999");
+  await input.press("Enter");
+  await expect(page.getByRole("status").filter({hasText:"Invalid Quran verse reference"})).toBeVisible();
+  await expect(records).toHaveCount(0);
+  await input.fill("zzzzzxqjqr");
+  await input.press("Enter");
+  await expect(records).toHaveCount(0);
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await expect(page.getByText("0 matching verses across 0 surahs",{exact:false})).toBeVisible();
+   await input.fill("نور");
+   await input.press("Enter");
+   await expect(page.getByText("36 matching verses across 23 surahs",{exact:false})).toBeVisible();
+   await page.getByRole("navigation",{name:"Result pages"}).getByRole("link",{name:"Next →"}).click();
+   await expect(page.getByRole("navigation",{name:"Result pages"})).toContainText("Page 2 of 6");
+   await input.fill("٣:٦١");
+   await input.press("Enter");
+   await expect(page).toHaveURL(/\/quran\/3\/61\/$/);
+  }
+ });
+}
