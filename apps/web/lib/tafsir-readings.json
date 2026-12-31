@@ -1244,5 +1244,244 @@
         "href": "/turath/reports/thaqalayn-28-1-30-1/"
       }
     ]
+  },
+  "19:6": {
+    "title": "Zechariah’s two inheritances: property, knowledge or both?",
+    "context": "In 19:3–6 the aging Zakariyyā fears relatives who will remain after him and asks for an heir. Yarithunī (يَرِثُنِي) takes the person as its object; yarithu min āli Yaʿqūb introduces the family from which something is inherited. Neither clause names the thing transferred. Verse 7 answers the request with Yaḥyā, and 19:12 gives him judgment while young. That establishes a future mission, not an inventory of the estate.",
+    "sunni": "Ibn Kathīr reads the two clauses as succession in prophethood, arguing that fear of relatives over wealth is inappropriate for a prophet and applying the no-inheritance report. He connects 27:16 to this reading. The earlier al-Ṭabarī records more than one explanation: Abū Ṣāliḥ is cited for inheriting property from Zakariyyā and prophecy from Jacob’s family, while Mujāhid is cited for knowledge. Several routes to Abū Ṣāliḥ converge at Ismāʿīl ibn Abī Khālid; they are not separate early authorities.",
+    "shia": "Nūr distinguishes material, spiritual and combined interpretations, favors the ordinary property sense here, and explains the fear as misuse of wealth by unworthy relatives rather than personal attachment to possessions. Al-Ṭabrisī’s Majmaʿ also preserves both property and prophetic readings, then argues for material inheritance using the prayer for a worthy heir and the concern about relatives. Its citation of Abū Ṣāliḥ repeats a witness also found in al-Ṭabarī, not independent corroboration.",
+    "test": "The property reading is plausible even within early Sunni exegesis. But the lexical possibility does not settle a later estate dispute. Al-Kāfī 1/2/2/2 speaks of scholars inheriting prophetic teachings rather than coin; al-Majlisī grades it ḍaʿīf and al-Behbūdī did not select it. Abū Dāwūd 3641 gives a Sunni parallel through Abū al-Dardāʾ (al-Albānī ṣaḥīḥ). The subject of these reports is the legacy of knowledge, not the title to a particular property. In Ibn Ṭayfūr’s second version of Fāṭimah’s speech (pp. 14–17), this prayer is used against an absolute estate exception. Its reported chain ends with Zaynab bint al-Ḥusayn, from a later generation, so it is not a direct eyewitness record. The report in Bukhārī 4240–4241 records Fāṭimah’s request and Abū Bakr’s contrary justification but not this full speech. Check both the authority and specific scope of the reported exception before concluding who owned Fadak.",
+    "editionNote": "The catalogue’s HolyQuran Majmaʿ link for 19:6 did not open. The same verse was read in the Najaf Desert Library’s Arabic 19:3–6 passage. Its print lineage is unverified. Nūr’s English web text misnumbers Fāṭir as surah 95 while citing the Book inheritance passage; the correct locator is 35:32. This is a digital reference issue, not evidence of a changed Quran text.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "19:1–6 · the request for an heir",
+        "url": "https://quran.com/19:6/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 9, §1 · Zakariyyā and Yaḥyā; verses 5–8",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-9/section-1-zachariah-and-john"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · Arabic digital edition",
+        "locator": "19:3–6 · explanation of yarithunī; alternative reader",
+        "url": "https://najafdesertlibrary.com/tafsir/majma/19/3"
+      },
+      {
+        "name": "Al-Ṭabarī · Jāmiʿ al-bayān · Arabic digital edition",
+        "locator": "19:6 · Abū Ṣāliḥ, Mujāhid, al-Ḥasan and reading variants",
+        "url": "https://quran-tafsir.net/tabary/sura19-aya6.html"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn",
+        "locator": "1/2/2/2 · Abū al-Bakhtarī from al-Ṣādiq; al-Majlisī ḍaʿīf (Mirʾāt 1/103); al-Behbūdī did not select it",
+        "url": "https://thaqalayn.com/hadith/1/2/2/2"
+      },
+      {
+        "name": "Sunan Abī Dāwūd · Arabic and English",
+        "locator": "3641 · book 26, report 1; Abū al-Dardāʾ; al-Albānī ṣaḥīḥ",
+        "url": "https://sunnah.com/abudawud:3641"
+      },
+      {
+        "name": "Ibn Ṭayfūr · Balāghāt al-nisāʾ · Maktabat Baṣīratī digital edition",
+        "locator": "p. 14 · beginning of second transmission, Zayd ibn ʿAlī from Zaynab bint al-Ḥusayn",
+        "url": "https://books.rafed.net/view/1748/page/14"
+      },
+      {
+        "name": "Ibn Ṭayfūr · Balāghāt al-nisāʾ · Maktabat Baṣīratī digital edition",
+        "locator": "pp. 14–17 · second account of Fāṭimah’s speech, p. 17 cites 27:16 and 19:6",
+        "url": "https://books.rafed.net/view/1748/page/17"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "4240–4241 · book 64, report 278; ʿĀʾishah through ʿUrwah; Fadak and charity exception",
+        "url": "https://sunnah.com/bukhari:4240"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "majma-19-6",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading in the alternative Najaf Desert Library edition at 19:3–6; original HolyQuran locator unavailable. Al-Ṭabrisī relates variant explanations and argues for material inheritance using the prayer for a worthy heir and fear of relatives’ conduct. He answers the objection that this would imply miserliness by distinguishing safeguarding resources from hoarding. The alternative reading is verified; the original URL and printed text still need collation."
+      }
+    ],
+    "related": [
+      {
+        "label": "27:16 · Solomon’s inheritance",
+        "href": "/quran/27/16/#tafsir"
+      },
+      {
+        "label": "4:7 · women’s shares",
+        "href": "/quran/4/7/#tafsir"
+      },
+      {
+        "label": "19:6 · Mizan context study",
+        "href": "/mizan/context-19-6/"
+      },
+      {
+        "label": "Fadak · full Mizan study",
+        "href": "/mizan/fadak/"
+      },
+      {
+        "label": "Fāṭimah · chronological biography",
+        "href": "/timeline/household/fatima/"
+      }
+    ]
+  },
+  "27:16": {
+    "title": "What did Solomon inherit? A royal succession and an estate dispute",
+    "context": "27:15 says God gave knowledge to both Dāwūd and Sulaymān; 27:16 describes the son’s inheritance and immediately names another divine gift, understanding the birds. Verse 17 introduces his ordered hosts, and 27:19 presents his prayer of gratitude. The perfect verb waritha establishes an inherited relationship, but the verse does not list what belonged to the royal estate.",
+    "sunni": "Ibn Kathīr identifies the inheritance as kingship and prophecy rather than wealth. He reasons that the special mention of Sulaymān would be unnecessary for an ordinary financial inheritance among sons, and invokes the prophetic charity exception. The argument depends on the force of that hadith and the explanatory significance of the named heir; the number of wives asserted in the commentary is not given by this Quran passage.",
+    "shia": "Nūr’s English commentary first identifies wealth and government and excludes mechanically inherited prophecy and knowledge. Later in the same 27:16 discussion it gives a broad reading embracing the father's merits, and appeals to the argument attributed to Fāṭimah. Preserve that internal distinction rather than flattening it into one formula. Al-Ṭabrisī’s Majmaʿ at 27:15–19 explicitly supports the material-inheritance reading preferred in his Twelver tradition while recording al-Jubbāʾī’s alternative of succession in knowledge, prophecy and kingship.",
+    "test": "Al-Kāfī 7/2/12/1 distinguishes the Prophet’s knowledge inherited by ʿAlī from his estate (tarikatahu) inherited by Fāṭimah, through Zurārah from al-Bāqir. Al-Majlisī grades the report ḥasan; al-Behbūdī did not select it. This is relevant contrary evidence to an unrestricted material exception, but does not name Fadak. Bukhārī 4240–4241 attributes the opposite operative rule to Abū Bakr’s citation of the Prophet and preserves Fāṭimah’s disagreement. The two traditions therefore disagree over an estate rule, not over whether knowledge can pass on. Ibn Ṭayfūr’s second attributed speech at p. 17 applies this very verse and 19:6 to the claim. Its later-generation transmitter and variant versions require separate historical assessment. A prior completed grant, alleged in al-Kāfī 1/4/130/5 (majhūl per al-Majlisī), would be a different title claim. Neither the word waritha nor these sources alone determines the property’s status.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "27:15–19 · knowledge, royal succession and the ant",
+        "url": "https://quran.com/27:16/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 13, §2 · Solomon inherits from David; verse 16",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-13/section-2-solomon-inherits-david"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · Arabic digital edition",
+        "locator": "27:15–19 · 27:16 explanation; URL resolves to start of verse group",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=27&vr=16"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn",
+        "locator": "7/2/12/1 · Zurārah from al-Bāqir; al-Majlisī ḥasan (Mirʾāt 3/132); al-Behbūdī did not select it",
+        "url": "https://thaqalayn.com/hadith/7/2/12/1"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "4240–4241 · book 64, report 278; ʿĀʾishah through ʿUrwah; Fadak and charity exception",
+        "url": "https://sunnah.com/bukhari:4240"
+      },
+      {
+        "name": "Ibn Ṭayfūr · Balāghāt al-nisāʾ · Maktabat Baṣīratī digital edition",
+        "locator": "p. 14 · beginning of second transmission, Zayd ibn ʿAlī from Zaynab bint al-Ḥusayn",
+        "url": "https://books.rafed.net/view/1748/page/14"
+      },
+      {
+        "name": "Ibn Ṭayfūr · Balāghāt al-nisāʾ · Maktabat Baṣīratī digital edition",
+        "locator": "pp. 14–17 · second account of Fāṭimah’s speech, p. 17 cites 27:16 and 19:6",
+        "url": "https://books.rafed.net/view/1748/page/17"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn",
+        "locator": "1/4/130/5 · ʿAlī ibn Asbāṭ recounts al-Kāẓim and al-Mahdī; al-Majlisī majhūl (Mirʾāt 6/267)",
+        "url": "https://thaqalayn.com/hadith/1/4/130/5"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "majma-27-16",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading of 27:15–19, at waritha Sulaymānu Dāwūd. Al-Ṭabrisī argues for the inheritable property reading, attributes it to al-Ḥasan and records the competing figurative succession explanation associated with al-Jubbāʾī. The following lines concern the language of birds. The original locator redirects to 27:15 and includes the precise explanation; printed-volume collation remains open."
+      }
+    ],
+    "related": [
+      {
+        "label": "19:6 · Zechariah’s requested heir",
+        "href": "/quran/19/6/#tafsir"
+      },
+      {
+        "label": "4:7 · general inheritance provision",
+        "href": "/quran/4/7/#tafsir"
+      },
+      {
+        "label": "Turath · the lifetime grant report",
+        "href": "/turath/reports/thaqalayn-1-4-130-5/"
+      },
+      {
+        "label": "Fadak · full Mizan study",
+        "href": "/mizan/fadak/"
+      },
+      {
+        "label": "Fāṭimah · chronological biography",
+        "href": "/timeline/household/fatima/"
+      }
+    ]
+  },
+  "4:7": {
+    "title": "Women’s shares: the general provision and the alleged exception",
+    "context": "4:6 concerns protecting the property of orphans until they can manage it. Verse 7 repeats the entitlement formula for men and women, both for a small estate and a large one, and describes the share as obligatory (naṣīban mafrūḍan). Verses 8–10 address other people present at division and the protection of orphan property. The rule establishes entitlement from what parents and relatives leave, not identical numerical shares for every relationship.",
+    "sunni": "Ibn Kathīr cites explanations attributed to Saʿīd ibn Jubayr and Qatādah about the exclusion of women and minors. He also cites a report from Jābir about Umm Kujjah and her daughters. The entitlement is general while detailed shares differ according to kinship and other relationships. His separate commentary at 19:6 and 27:16 relies on the reported exception for prophetic estates.",
+    "shia": "Nūr relates a grievance about a widow and children being excluded by relatives who claimed that only fighting-capable men inherit. It stresses the right of women and the prohibition of that exclusion. Majmaʿ al-Bayān explicitly goes further at 4:7: its Arabic commentary argues from the general wording that prophets are included and develops separate rules concerning residual inheritance. That inference must be tested against hadith purporting to establish a specific exception.",
+    "test": "Bukhārī 4240–4241 describes Fāṭimah requesting her inheritance and Abū Bakr refusing to distribute the property on the basis of his attributed prophetic rule. Al-Kāfī 7/2/12/1 attributes an estate-versus-knowledge distinction to al-Bāqir (al-Majlisī ḥasan; al-Behbūdī did not select it). The Majmaʿ argument is therefore supported by a specifically relevant Twelver report, not merely the verse’s general words. The reported sermon in Ibn Ṭayfūr’s second version cites 4:11’s detailed inheritance language; do not present it as an exact citation of 4:7. A separate Twelver report, al-Kāfī 1/4/130/5, claims earlier delivery of Fadak to Fāṭimah, through a partly uncertain chain (al-Majlisī majhūl). Establish whether the exception is reliable and applies, and independently establish whether Fadak was already her property. A general rule, an exception, and a prior gift are three different propositions.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:7–10 · divinely assigned inheritance shares",
+        "url": "https://quran.com/4:7/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 3, §1 · 4:1–10; verse 7 and reported occasion",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-1-surah-nisa-verses-1-10-responsibilities-guardians-orphans"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · Arabic digital edition",
+        "locator": "4:7 · grammar, occasion and legal implications of the general provision",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=4&vr=7"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "4240–4241 · book 64, report 278; ʿĀʾishah through ʿUrwah; Fadak and charity exception",
+        "url": "https://sunnah.com/bukhari:4240"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn",
+        "locator": "7/2/12/1 · Zurārah from al-Bāqir; al-Majlisī ḥasan (Mirʾāt 3/132); al-Behbūdī did not select it",
+        "url": "https://thaqalayn.com/hadith/7/2/12/1"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn",
+        "locator": "1/4/130/5 · ʿAlī ibn Asbāṭ recounts al-Kāẓim and al-Mahdī; al-Majlisī majhūl (Mirʾāt 6/267)",
+        "url": "https://thaqalayn.com/hadith/1/4/130/5"
+      },
+      {
+        "name": "Ibn Ṭayfūr · Balāghāt al-nisāʾ · Maktabat Baṣīratī digital edition",
+        "locator": "pp. 14–17 · second account of Fāṭimah’s speech, p. 17 cites 27:16 and 19:6",
+        "url": "https://books.rafed.net/view/1748/page/17"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "majma-4-7",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading at 4:7, including the occasion section and the maʿnā paragraph. Al-Ṭabrisī discusses exclusion of women, argues against a particular residual-inheritance rule, and expressly includes prophets within the general language. This is his legal inference, not an extra clause of the Quran. It invites a separate test of a claimed hadith exception. Printed-volume collation remains open."
+      }
+    ],
+    "related": [
+      {
+        "label": "4:7 · Mizan context study",
+        "href": "/mizan/context-4-7/"
+      },
+      {
+        "label": "19:6 · what does inheritance mean?",
+        "href": "/quran/19/6/#tafsir"
+      },
+      {
+        "label": "27:16 · Solomon's inheritance",
+        "href": "/quran/27/16/#tafsir"
+      },
+      {
+        "label": "Turath · the claimed earlier grant",
+        "href": "/turath/reports/thaqalayn-1-4-130-5/"
+      },
+      {
+        "label": "Fadak · full Mizan study",
+        "href": "/mizan/fadak/"
+      },
+      {
+        "label": "Fāṭimah · chronological biography",
+        "href": "/timeline/household/fatima/"
+      }
+    ]
   }
 }

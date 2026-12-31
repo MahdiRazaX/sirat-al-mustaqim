@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,25);
+ assert.equal(rows.filter(r=>r.note).length,28);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -157,5 +157,29 @@ test("Manzilah readings distinguish focal clauses from shared sources and separa
  assert.match(entries[2].test,/not a declaration of literal siblinghood/);
  assert.match(entries[3].test,/substantive contrary evidence/);
  assert.match(entries[3].supplementalContext?.[0].note??"",/explicitly brackets immediate succession/);
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("inheritance comparisons separate the Quran, the two estate rules and a lifetime transfer",()=>{
+ for(const [ref,id] of [["19:6","majma-19-6"],["27:16","majma-27-16"],["4:7","majma-4-7"]]){
+  const n=notesByVerse[ref];
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  const lead=supplemental.find(x=>x.id===id)!;
+  assert.match(lead.note,/Verse locator/);
+  const audit=n.supplementalContext?.find(x=>x.id===id);
+  assert.equal(audit?.checked,"2026-12-31");
+  assert.match(audit?.note??"",/^In-context Arabic reading/);
+  assert.ok(n.related?.some(x=>x.href==="/mizan/fadak/"));
+  assert.ok(n.related?.some(x=>x.href==="/timeline/household/fatima/"));
+ }
+ assert.match(notesByVerse["19:6"].editionNote??"",/did not open.*35:32/s);
+ assert.ok(notesByVerse["19:6"].sources.some(x=>x.url==="https://najafdesertlibrary.com/tafsir/majma/19/3"));
+ assert.match(notesByVerse["19:6"].test,/ḍaʿīf.*ṣaḥīḥ/);
+ assert.match(notesByVerse["27:16"].test,/ḥasan.*did not select/);
+ assert.match(notesByVerse["27:16"].test,/different title claim/);
+ assert.match(notesByVerse["4:7"].test,/general rule, an exception, and a prior gift/);
+ for(const ref of ["27:16","4:7"]){
+  assert.ok(notesByVerse[ref].sources.some(x=>x.url===supplemental.find(x=>x.id==="majma-"+ref.replace(":","-"))!.url));
+ }
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });
