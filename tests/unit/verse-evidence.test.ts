@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,12);
+ assert.equal(rows.filter(r=>r.note).length,16);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -79,4 +79,20 @@ test("only matched study records reach a verse, and missing or stale evidence st
  }
  assert.equal(contexts,34);
  assert.equal(paired,19);
+});
+
+test("authority and covenant comparisons preserve distinct claims and named grades",()=>{
+ for(const [ref,id] of [["4:59","almizan-4-59"],["4:83","almizan-4-83"],["5:12","almizan-5-12"],["5:67","majma-5-67"]]){
+  const n=notesByVerse[ref];
+  const extra=supplemental.find(x=>x.id===id)!;
+  assert.ok(n.sources.some(x=>x.url===extra.url));
+  assert.ok(n.sources.some(x=>x.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")));
+  assert.equal(n.supplementalContext?.find(x=>x.id===id)?.checked,"2026-12-31");
+  assert.match(n.supplementalContext?.find(x=>x.id===id)?.note??"",/^In-context Arabic reading/);
+ }
+ assert.match(notesByVerse["4:59"].test,/both chains ṣaḥīḥ/);
+ assert.match(notesByVerse["4:83"].test,/majhūl.*ṣaḥīḥ/);
+ assert.match(notesByVerse["5:12"].test,/not two independent Companion witnesses/);
+ assert.match(notesByVerse["5:67"].test,/does not cite 5:67/);
+ assert.match(notesByVerse["5:67"].shia,/not automatically independent witnesses/);
 });

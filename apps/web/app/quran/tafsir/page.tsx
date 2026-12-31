@@ -16,8 +16,13 @@ const subjects=[
  ["Divine appointment",["2:30","2:124","38:26"]],
  ["The Prophet’s household",["3:61","5:55","33:33"]],
  ["The promised inheritance",["24:55","28:5","21:105"]],
- ["Guidance and explanation",["16:44","21:73","32:24"]]
+ ["Guidance and explanation",["16:44","21:73","32:24"]],
+ ["Authority and covenant",["4:59","4:83","5:12","5:67"]]
 ] as const;
+// Every extended reading must remain visible, including a future reading not yet assigned a subject.
+const groupedRefs=new Set<string>(subjects.flatMap(([,refs])=>[...refs]));
+const otherRefs=close.filter(r=>!groupedRefs.has(r.ref)).map(r=>r.ref);
+const visibleSubjects:readonly (readonly [string,readonly string[]])[]=otherRefs.length?[...subjects,["Other close readings",otherRefs]]:subjects;
 export default async function TafsirIndex({searchParams}:{searchParams:Promise<{q?:string}>}){
  const params=await searchParams;
  const q=typeof params.q==="string"?params.q.trim().slice(0,100):"";
@@ -44,7 +49,7 @@ export default async function TafsirIndex({searchParams}:{searchParams:Promise<{
   {!q&&<section>
    <h2>{close.length} close readings</h2>
    <p>Read Ibn Kathīr and Nūr al-Qurʾān side by side. Each page separates the surrounding verses, the two commentaries and the inference drawn from reports.</p>
-   <div className="ve-groups">{subjects.map(([label,refs])=><section key={label}>
+   <div className="ve-groups">{visibleSubjects.map(([label,refs])=><section key={label}>
     <h3>{label}</h3>
     {refs.map(ref=>{
      const row=close.find(x=>x.ref===ref);

@@ -399,5 +399,199 @@
         "note": "In-context Arabic reading of 16:41–64, at 16:43–44 and the report discussion. The original question concerns earlier human messengers; the Prophet explains what is revealed to the people. The commentator extends this authority to the household using separate reports, not a named succession in the verse. Compare Muslim 2408a and Bukhārī 631; neither account by itself proves infallible teaching by a later list of people. Digital edition only; no print collation."
       }
     ]
+  },
+  "4:59": {
+    "title": "Does the command to obey establish infallible leadership?",
+    "context": "4:58 requires trustworthy discharge of responsibilities and just judgment. 4:59 commands obedience to God, the Messenger and those in authority (ulū al-amr), and refers disputes back to God and the Messenger. The verse names no individual and does not itself specify a succession mechanism.",
+    "sunni": "Ibn Kathīr records the Ibn ʿAbbās explanation associating the verse with a military appointment, and cites ʿAlī’s report of the commander whose wrongful demand was rejected. His distinction is obedience in God’s service, not obedience to a ruler in wrongdoing. A delegated office can therefore carry real but conditional authority.",
+    "shia": "Nūr argues that attaching the holders of authority to the Prophet’s unqualified command to obey presupposes divine protection from error, and identifies them through reports about the Imams. Al-Mīzān also challenges whether an assembly of fallible individuals could acquire such protection merely through collective decision. This is an argument about the scope of the command, distinct from the transmitted identification of its recipients.",
+    "test": "Bukhārī 7145 attributes the limit on obedience to the Prophet through ʿAlī; it does not by itself identify the class meant in 4:59. Al-Kāfī 1/4/64/1 attributes to al-Ṣādiq an identification of ʿAlī, al-Ḥasan and al-Ḥusayn and answers the absence of names by analogy with the Prophet explaining prayer, alms and pilgrimage. Al-Majlisī calls both chains ṣaḥīḥ (Mirʾāt 3/213); al-Behbūdī also includes it as ṣaḥīḥ (vol. 1, 33–35). These are Twelver judgments, not Sunni authentication. One must establish whether the Qurʾanic obligation is unconditional for the intended office or bounded by obedience to God; the analogy explains why names need not be stated, but it does not independently prove that this report supplies the intended names.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:58–59 · delegated command and obedient conduct",
+        "url": "https://quran.com/4:59/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, §8 · 4:59, identity of those in authority",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-nisa-verses-51-59-leaning-injustice-evil-avoided"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn digital verse view",
+        "locator": "Commentary at 4:59",
+        "url": "https://thaqalayn.com/quran/4/59"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "4:59–70 · argument on protected authority and councils",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=4&vr=59"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "7145 · ʿAlī, limits on obedience",
+        "url": "https://sunnah.com/bukhari:7145"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī",
+        "locator": "1/4/64/1 · al-Ṣādiq via Abū Baṣīr; Mirʾāt 3/213",
+        "url": "https://thaqalayn.com/hadith/1/4/64/1"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-4-59",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading of 4:59–70, at the debate over the protection of individuals, councils and collective decisions. Al-Ṭabāṭabāʾī questions the inference from reports of communal agreement to the error-free decisions of representatives. His critique does not demonstrate the names of the intended individuals independently of transmitted identification. Digital edition only; print collation pending."
+      }
+    ]
+  },
+  "4:83": {
+    "title": "Verification of news and the people entrusted with authority",
+    "context": "4:81–84 addresses concealed opposition, reflection on revelation, the spreading of alarming or reassuring news and the Prophet’s responsibility. At 4:83 the task is to refer reports for discernment rather than disseminate them without investigation. The phrase ulū al-amr also occurs at 4:59, but the two referrals concern different problems.",
+    "sunni": "Ibn Kathīr reads the passage as a prohibition on repeating unverified information. He invokes the report of ʿUmar verifying a rumour about the Prophet’s wives and the warnings against repeating everything heard; a report’s truth cannot be guaranteed by repetition.",
+    "shia": "Nūr relates the passage to the conduct of hypocrites and the responsibility of leaders to assess sensitive information. Al-Mīzān distinguishes 4:59’s referral of disputes about divine law from 4:83’s referral of reports to the Messenger and those who possess authority. It treats istinbāṭ as bringing an uncertain matter into clarity, then connects the identity of ulū al-amr to its interpretation of 4:59 and separate traditions.",
+    "test": "Muslim 1479a reports ʿUmar checking the rumour directly with the Prophet and associates the incident with 4:83; this supplies a concrete example but not a universal definition of later authority. Al-Kāfī 2/1/160/1, through ʿUthmān ibn ʿĪsā and Muḥammad ibn ʿAjlān from al-Ṣādiq, applies 4:83 to the danger of disclosure. Al-Majlisī grades the report majhūl (Mirʾāt 11/60), while al-Behbūdī grades it ṣaḥīḥ (vol. 1, 117–118). Neither report names the twelve in this verse. Al-Mīzān quotes another al-Kāfī report through ʿAbd al-Ḥamīd ibn Abī al-Daylam joining 4:59 and 4:83; its primary locator and named grading remain to be independently established. A full argument for inherited infallible authority requires that further identification evidence, not only agreement on the duty of verification.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:83 · unreliable news and ʿUmar’s verification",
+        "url": "https://quran.com/4:83/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, §11 · 4:83, disclosure and independent judgment",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-11-surah-nisa-verses-77-87-hypocrites-attitude-towards-believers"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn digital verse view",
+        "locator": "Commentary at 4:83",
+        "url": "https://thaqalayn.com/quran/4/83"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "4:81–84 · distinction between referral of law and of news; report discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=4&vr=83"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "1479a · ʿUmar’s account; direct reference to 4:83",
+        "url": "https://sunnah.com/muslim:1479a"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī",
+        "locator": "2/1/160/1 · Publicity of Confidentialities; divergent grades, Mirʾāt 11/60",
+        "url": "https://thaqalayn.com/hadith/2/1/160/1"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-4-83",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading of 4:81–84. The commentator distinguishes verification of reports from resolving legal disputes, discusses who performs istinbāṭ, and connects the expression ulū al-amr to 4:59. He cites two al-Kāfī accounts; the Muḥammad ibn ʿAjlān report independently located at 2/1/160/1 receives different judgments from al-Majlisī and al-Behbūdī. The second account’s primary locator and grade remain open. Digital edition only; print collation pending."
+      }
+    ]
+  },
+  "5:12": {
+    "title": "Twelve Israelite chiefs and twelve successors: number or identity?",
+    "context": "5:12 describes God's covenant with the Children of Israel and the raising of twelve tribal chiefs, together with religious duties and conditional promises. Verse 5:13 describes breach of that covenant. The explicit referent of the twelve at 5:12 is Israel; the Muslim succession comparison is a separate proposition.",
+    "sunni": "Ibn Kathīr identifies the chiefs as tribal representatives, compares their number to the twelve Anṣār representatives at ʿAqaba, and discusses reports of twelve rulers after the Prophet. He expects righteous rulers without requiring their consecutive reign and rejects the Twelver list as the intended referent. The number alone permits competing analogies.",
+    "shia": "Nūr draws a direct analogy between the twelve chiefs and the reported twelve successors, arguing that the Twelver sequence from ʿAlī to the Mahdī fits better than rival dynastic counts. Al-Mīzān compares the Israelite tribal representatives’ responsibilities with ulū al-amr in the Muslim community, distinguishing their responsibilities from the reception of revelation and making new divine law.",
+    "test": "Muslim 1821a and 1821d transmit the number twelve and Quraysh qualification through Jābir ibn Samura; the routes through Ḥuṣayn and Simāk are not two independent Companion witnesses. Neither lists names or says all twelve must be from a particular branch of Quraysh. Al-Kāfī 1/4/126/1, through al-Barqī and Abū Hāshim from al-Jawād, gives a named succession in the account of al-Khiḍr; al-Majlisī grades it ṣaḥīḥ (6/203). Its identification is more specific but has a different narrative and standard of authentication. The agreement on number is significant; the identity argument depends on the provenance of naming reports and on whether the Sunni wording requires de facto rule. The twelve-chief analogy is not itself a covenant naming the twelve Imams.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "5:12–13 · Israelite chiefs, ʿAqaba and succession reports",
+        "url": "https://quran.com/5:12/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, §3 · 5:12, twelve chiefs and successors",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-3-surah-al-maidah-verses-12-19-covenants-jews-christians"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn digital verse view",
+        "locator": "Commentary at 5:12",
+        "url": "https://thaqalayn.com/quran/5/12"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "5:8–14 · role of the nuqabāʾ in the covenant",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=5&vr=12"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "1821a · Jābir ibn Samura via Ḥuṣayn",
+        "url": "https://sunnah.com/muslim:1821a"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "1821d · Jābir ibn Samura via Simāk",
+        "url": "https://sunnah.com/muslim:1821d"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī",
+        "locator": "1/4/126/1 · al-Jawād’s account; Mirʾāt 6/203",
+        "url": "https://thaqalayn.com/hadith/1/4/126/1"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-5-12",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading of 5:8–14 at 5:12. Al-Ṭabāṭabāʾī treats the chiefs as representatives of twelve tribes, compares their religious and worldly responsibility to ulū al-amr, and distinguishes that role from receiving revelation. The explicit number belongs to Israel; Muslim succession is an analogy requiring its own evidence. Digital edition only; print collation pending."
+      }
+    ]
+  },
+  "5:67": {
+    "title": "Conveying revelation: general obligation or the Ghadīr announcement?",
+    "context": "5:67 orders the Messenger to convey what has been revealed and assures divine protection. Its surrounding verses address relations with people of earlier scripture. The text itself does not specify the content of the announcement by name or explicitly identify the occasion as Ghadīr.",
+    "sunni": "Ibn Kathīr reads the command as the duty to communicate all revelation. He cites ʿĀʾisha’s rejection of suggestions that the Prophet concealed a revelation and the testimony that the mission had been fulfilled at the Farewell Pilgrimage. The universal command does not rule out a particular occasion, but his account does not identify this verse as a succession announcement.",
+    "shia": "Nūr argues that the command’s extraordinary emphasis in the Prophet’s final period concerns ʿAlī’s appointment at Ghadīr. Al-Ṭabrisī’s Majmaʿ discusses several explanations, including the general command and ʿĀʾisha’s statement, then cites accounts of the Ghadīr occasion attributed to Ibn ʿAbbās and Jābir and reports from the Imams. It explicitly identifies an account reused through al-ʿAyyāshī and al-Ḥaskānī, not automatically independent witnesses.",
+    "test": "Bukhārī 4612 attributes to ʿĀʾisha the denial of concealment, a different proposition from the occasion of revelation. Al-Tirmidhī 3713 reports the Prophet’s designation of ʿAlī as mawlā through Abū al-Ṭufayl, with Shuʿba uncertain whether the Companion was Abū Sarīḥa or Zayd ibn Arqam; al-Tirmidhī calls it ḥasan gharīb, Darussalam ṣaḥīḥ. That wording does not cite 5:67 or expressly say caliph. Al-Kāfī 1/4/64/4, via ʿUmar ibn Udhayna from a group reporting al-Bāqir, explicitly links 5:55, 4:59’s authority, 5:67 and Ghadīr, as well as 5:3; al-Majlisī grades it ḥasan (3/250), al-Behbūdī does not include it in his selection. These propositions require separate tests: actual announcement, meaning of mawlā, revelation occasion and office of succession. A well-attested earlier independent route that explicitly links the verse and appointment would strengthen the specific reading; an early alternative occasion with equally strong evidence would require reassessment.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "5:67 · conveyance of revelation and ʿĀʾisha’s account",
+        "url": "https://quran.com/5:67/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, §10 · 5:67, appointment and Ghadīr",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-10-surah-al-maidah-verses-67-77-christian-deviation-truth"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn digital verse view",
+        "locator": "Commentary at 5:67",
+        "url": "https://thaqalayn.com/quran/5/67"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · Arabic digital edition",
+        "locator": "5:67 · variant readings and al-maʿnā, competing occasions",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=5&vr=67"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "4612 · ʿĀʾisha, no concealment",
+        "url": "https://sunnah.com/bukhari:4612"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī",
+        "locator": "3713 · Abū al-Ṭufayl; mawlā formula and uncertainty",
+        "url": "https://sunnah.com/tirmidhi:3713"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī",
+        "locator": "1/4/64/4 · al-Bāqir; Ghadīr and verses; Mirʾāt 3/250",
+        "url": "https://thaqalayn.com/hadith/1/4/64/4"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "majma-5-67",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading of the 5:67 entry, including recitation and meaning. Al-Ṭabrisī presents non-Ghadīr readings as well as Ghadīr reports and explicitly notes that the same account reaches him through al-Ḥaskānī as in al-ʿAyyāshī. Other cited reports share transmitters; count these as related, not automatically independent. Exact early chains and print variants require further comparison. Digital edition only; print collation pending."
+      }
+    ]
   }
 }
