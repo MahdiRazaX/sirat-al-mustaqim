@@ -189,7 +189,7 @@ export function discover(q:string,rows:Entry[],index:TextIndex|null):Section[]{
       scholars.push({title:f.work,detail:f.edition+" · "+f.locator,href:f.url});
     }
   }
-  const book={name:"Reports",hits:[...reports.map(r=>({title:r.label,detail:r.tradition+" · "+(r.reading?.title??r.edition),href:reportPath(r.id)})),...additional.values()]};
+  const book={name:"Reports",hits:[...reports.map(r=>({title:r.label,detail:r.tradition+" · "+(r.audit?.title??r.reading?.title??r.edition),href:reportPath(r.id)})),...additional.values()]};
   const scripture={name:"Quran",hits:quran};
   const studies={name:"Studies",hits:selected.map(r=>{
     const indirect=exact&&r.topic.verse!==hit?.ref;

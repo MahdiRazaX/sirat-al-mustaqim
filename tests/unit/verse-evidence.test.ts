@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,20);
+ assert.equal(rows.filter(r=>r.note).length,21);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -120,3 +120,14 @@ test("unity, trust and Ghadīr readings audit four exact supplemental locators w
  assert.match(notesByVerse["33:6"].test,/without the awlā question/);
 });
 
+
+
+test("42:23 distinguishes explicit four-person exegesis from love and office",()=>{
+ const n=notesByVerse["42:23"];
+ assert.match(n.test,/15\/221.*3\/384/);
+ assert.match(n.test,/substantive contrary evidence/);
+ assert.match(n.test,/None of these love reports quotes 42:23/);
+ assert.ok(n.sources.some(x=>x.url==="https://thaqalayn.com/hadith/8/1/66/1"));
+ assert.ok(n.sources.some(x=>x.url==="https://sunnah.com/bukhari:4818"));
+ assert.ok(n.related?.some(x=>x.href==="/turath/reports/?q=42%3A23&level=notes"));
+});

@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,12);
+  assert.equal(transmissionAudits.size,24);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -128,4 +128,37 @@ test("full al-Kāfī trust chapter distinguishes verse exegesis from appointment
   assert.deepEqual(findReports("١/٤/٥٩/٧","Twelver Shia","","chains").map(r=>r.id),[ids[6]]);
   assert.equal(findReports("٤٤٠٠","Sunni","context-4-58","notes")[0]?.id,"bukhari-4400");
   assert.equal(transmissionAudits.get("muslim-1821a")!.context.verse,"5:12");
+});
+
+
+test("Mawaddah audits preserve competing interpretations, abbreviated routes and exact name variants",()=>{
+  const ids=["ibnmajah-144","tirmidhi-3775","thaqalayn-24-2-14-10","thaqalayn-24-2-14-11","thaqalayn-24-2-14-12","thaqalayn-24-2-14-13","abudawud-4284","tirmidhi-3733","bukhari-4818","thaqalayn-8-1-66-1","thaqalayn-1-4-108-7","thaqalayn-2-2-34-1"];
+  for(const id of ids){
+    const r=byId.get(id)!;
+    assert.ok(r.audit,id);
+    assert.equal(Boolean(r.reading),[0,1,2,3,6].includes(ids.indexOf(id)),id+" · original pinned reading preserved");
+    assert.ok(r.routes.length&&r.audit.test&&r.audit.sources.length,id);
+    assert.ok(r.audit.parallels.every(other=>other!==id&&byId.has(other)),id);
+    for(const name of r.audit.shared??[]){
+      assert.ok(r.routes.flat().includes(name),name);
+      assert.ok(r.routes.filter(t=>t.includes(name)).length>1||r.audit.parallels.some(k=>byId.get(k)?.audit?.shared?.includes(name)),name);
+    }
+  }
+  const ibn=byId.get(ids[0])!,kamil=byId.get(ids[3])!;
+  assert.equal(ibn.routes[0][1],"Yaḥyā ibn Sulaym");
+  assert.equal(kamil.routes[0][1],"Yaḥyā ibn Sulaymān");
+  assert.equal(ibn.routes[1].at(-1),"Similarity marker; remaining route not spelled out");
+  assert.deepEqual(ibn.audit!.shared!.filter(n=>kamil.audit!.shared!.includes(n)),["Saʿīd ibn Abī Rāshid","Yaʿlā ibn Murrah"]);
+  assert.equal(byId.get(ids[2])!.routes.length,3);
+  assert.equal(byId.get(ids[2])!.audit!.context.verse,"3:103");
+  assert.match(byId.get(ids[2])!.audit!.limit,/could not be reopened/);
+  assert.equal(byId.get(ids[3])!.audit!.grade,undefined);
+  assert.match(byId.get(ids[7])!.audit!.grade!,/ḥasan gharīb.*ḍaʿīf/);
+  assert.match(byId.get(ids[9])!.audit!.grade!,/15\/221.*3\/384/);
+  assert.match(byId.get(ids[10])!.audit!.grade!,/weak/);
+  assert.match(byId.get(ids[8])!.audit!.limit,/contrary evidence/);
+  assert.deepEqual(findReports("٢٤/٢/١٤/١٢","Twelver Shia","","notes").map(r=>r.id),[ids[4]]);
+  const contextual=findReports("٤٢:٢٣","","","notes");
+  for(const i of [0,1,3,4,5,7,8,9,10,11])assert.ok(contextual.some(r=>r.id===ids[i]),ids[i]);
+  assert.ok(!contextual.some(r=>r.id===ids[2]));
 });

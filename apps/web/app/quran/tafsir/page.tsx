@@ -14,7 +14,7 @@ const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.tes
 const reviewedSupplemental=new Set(close.flatMap(r=>r.note?.supplementalContext??[]).filter(r=>supplementalTafsir.some(s=>s.id===r.id&&/Verse locator|locator-only/i.test(s.note||""))).map(s=>s.id));
 const subjects=[
  ["Divine appointment",["2:30","2:124","38:26"]],
- ["The Prophet’s household",["3:61","5:55","33:33"]],
+ ["The Prophet’s household",["3:61","5:55","33:33","42:23"]],
  ["The promised inheritance",["24:55","28:5","21:105"]],
  ["Guidance and explanation",["16:44","21:73","32:24"]],
  ["Authority and covenant",["4:58","4:59","4:83","5:12","5:67"]],

@@ -48,7 +48,7 @@ for(const width of [320,390,768,1440]){
  test("Find a commentary by verse at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".ve-groups a")).toHaveCount(20);
+  await expect(page.locator(".ve-groups a")).toHaveCount(21);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#taf-query").fill("٣:٦١");
   await page.locator(".ve-index form button").click();
@@ -358,5 +358,45 @@ for(const width of [320,390,1280,1440]){
     await page.locator('.ve-note a[href="/turath/reports/?study=context-4-58&level=notes"]').click();
     await expect(page.locator('.rr-list a[href="/turath/reports/bukhari-4400/"]')).toBeVisible();
   }
+ });
+}
+
+
+for(const width of [320,390,1280,1440]){
+ test("Trace affection, conflicting exegesis and alternate Kamil witnesses at "+width,async({page})=>{
+  await page.setViewportSize({width,height:870});
+  await page.goto("/turath/reports/?q=42%3A23&level=notes");
+  const record=page.locator('.rr-list a[href="/turath/reports/thaqalayn-8-1-66-1/"]');
+  await expect(record).toBeVisible();
+  await record.click();
+  await expect(page.locator(".rr h1")).toContainText("four of the cloak");
+  await expect(page.locator(".rr")).toContainText("15/221");
+  await expect(page.locator("#transmission-audit a[href='/quran/42/23/#tafsir']")).toBeVisible();
+  const rival=page.locator(".rr details").filter({hasText:"Ṣaḥīḥ al-Bukhārī · 4818"});
+  await rival.locator("summary").click();
+  await rival.getByRole("link",{name:"Read this record"}).click();
+  await expect(page.locator(".rr-pair")).toContainText("contrary evidence");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await page.locator("#transmission-audit a[href='/quran/42/23/#tafsir']").click();
+   await expect(page.locator(".ve-note")).toContainText("substantive contrary evidence");
+   await expect(page.locator('.ve-note a[href="https://thaqalayn.com/hadith/8/1/66/1"]')).toBeVisible();
+  }
+  await page.goto("/turath/reports/");
+  await page.getByRole("searchbox",{name:"Search reports"}).fill("٢٤/٢/١٤/١٢");
+  await page.getByRole("button",{name:"Search",exact:true}).click();
+  await expect(page.locator("#reports-found")).toHaveText("1 record");
+  await page.locator(".rr-list a").click();
+  await expect(page.locator(".rr-pair")).toContainText("No individual grade");
+  await expect(page.locator("#transmission-audit a[href$='/p/117']")).toBeVisible();
+  const family=page.locator(".rr details").filter({hasText:"Kāmil al-Ziyārāt · 24/2/14/13"});
+  await family.locator("summary").click();
+  await family.getByRole("link",{name:"Read this record"}).click();
+  await expect(page.locator(".rr-pair")).toContainText("Naḍr ibn ʿAlī");
+  const other=page.locator(".rr details").filter({hasText:"Tirmidhī · 3733"});
+  await other.locator("summary").click();
+  await other.getByRole("link",{name:"Read this record"}).click();
+  await expect(page.locator(".rr")).toContainText("ḥasan gharīb; Darussalam · ḍaʿīf");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }

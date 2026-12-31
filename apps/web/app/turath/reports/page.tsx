@@ -68,7 +68,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
       <button type="submit">Search</button>
     </form>
     <nav aria-label="Browse reports"><Link href={path}>Clear filters</Link>
-      {[["2:124","Divine appointment"],["3:61","Mubāhalah"],["Ghadir","Ghadir"],["33:33","Purification"],["Succession","Succession"],["4:58","Trust and succession"]].map(([v,label])=>
+      {[["2:124","Divine appointment"],["3:61","Mubāhalah"],["Ghadir","Ghadir"],["33:33","Purification"],["Succession","Succession"],["4:58","Trust and succession"],["42:23","Mawaddah and the household"]].map(([v,label])=>
         <Link key={v} href={path+"?q="+encodeURIComponent(v)}>{label}</Link>)}</nav>
     <h2 id="reports-found" tabIndex={-1}>{total>1?(offset+1)+"–"+Math.min(offset+size,results.length)+" of ":""}{results.length} {results.length===1?"record":"records"}</h2>
     {pager}
@@ -76,7 +76,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
     <div className="rr-list">{results.slice(offset,offset+size).map(r=>
       <Link key={r.id} prefetch={false} href={reportPath(r.id)}>
         <span className="rr-tag">{r.tradition} · {r.reading||r.audit?"Close reading":r.passage?.kind??"Source record"}</span>
-        <strong>{r.reading?.title??r.audit?.title??r.work}</strong>
+        <strong>{r.audit?.title??r.reading?.title??r.work}</strong>
         <span>{r.reading||r.audit?r.label:r.locator}</span>
         <small>{r.routes.length?"Transmission route available · ":""}{study?r.links.find(l=>l.topic.id===study.id)?.role:r.links.length+" study "+(r.links.length===1?"link":"links")}</small>
       </Link>)}</div>
