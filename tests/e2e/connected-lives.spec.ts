@@ -475,3 +475,37 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Read the Manzilah commentary in context at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/quran/tafsir/");
+  const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Moses, Aaron and the Tradition of Rank"})});
+  await expect(group.locator("a")).toHaveCount(4);
+  await expect(page.locator(".taf-coverage")).toContainText("25 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("63 still lack one");
+  for(const [ref,phrase] of [
+   ["7:142","Aaron’s deputyship"],["20:29","What does Moses request"],["20:30","A named brother"],["20:32","Sharing Moses’ affair"]
+  ]){
+   await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
+   const result=page.locator(".ve-index ol li a");
+   await expect(result).toHaveCount(1);
+   await expect(result).toHaveAttribute("href","/quran/"+ref.replace(":","/")+"/#tafsir");
+   await expect(result).toContainText(phrase);
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+    await result.click();
+    const note=page.locator(".ve-note");
+    await expect(note).toBeVisible();
+    await expect(note.getByRole("heading",{name:"Ibn Kathīr",exact:true})).toBeVisible();
+    await expect(note.getByRole("heading",{name:"Nūr al-Qurʾān",exact:true})).toBeVisible();
+    await note.locator("details summary").click();
+    await expect(note.locator("details")).toContainText("almizan-"+ref.replace(":","-"));
+    await expect(note.locator('a[href="/mizan/manzilah/"]')).toBeVisible();
+    await expect(note).toContainText("Independent review pending");
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   }
+  }
+ });
+}

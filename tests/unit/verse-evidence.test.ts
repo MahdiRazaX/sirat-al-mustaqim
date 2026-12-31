@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,21);
+ assert.equal(rows.filter(r=>r.note).length,25);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -130,4 +130,32 @@ test("42:23 distinguishes explicit four-person exegesis from love and office",()
  assert.ok(n.sources.some(x=>x.url==="https://thaqalayn.com/hadith/8/1/66/1"));
  assert.ok(n.sources.some(x=>x.url==="https://sunnah.com/bukhari:4818"));
  assert.ok(n.related?.some(x=>x.href==="/turath/reports/?q=42%3A23&level=notes"));
+});
+
+test("Manzilah readings distinguish focal clauses from shared sources and separate temporary authority from succession",()=>{
+ const refs=["7:142","20:29","20:30","20:32"];
+ const entries=refs.map(ref=>notesByVerse[ref]);
+ assert.equal(new Set(entries.map(x=>x.title)).size,4);
+ for(const ref of refs){
+  const n=notesByVerse[ref];
+  const id="almizan-"+ref.replace(":","-");
+  const extra=supplemental.find(s=>s.id===id)!;
+  assert.match(extra.note,/Verse locator/);
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  assert.ok(n.sources.some(s=>s.url===extra.url));
+  assert.equal(n.supplementalContext?.find(s=>s.id===id)?.checked,"2026-12-31");
+  assert.match(n.supplementalContext?.find(s=>s.id===id)?.note??"",/^In-context Arabic reading/);
+  assert.ok(n.related?.some(s=>s.href==="/mizan/manzilah/"));
+ }
+ assert.equal(new Set(entries.slice(1).map(n=>n.sources[1].url)).size,1);
+ assert.equal(new Set(entries.slice(1).map(n=>n.supplementalContext?.[0].id)).size,3);
+ assert.ok(entries.slice(1).every(n=>/same|shared/.test(n.editionNote??"")));
+ assert.match(entries[0].test,/not independent Companion witnesses/);
+ assert.match(entries[0].test,/no named individual grade/);
+ assert.match(entries[0].test,/does not contain the restitution or rank pronouncement/);
+ assert.match(entries[1].test,/Neither report quotes this prayer/);
+ assert.match(entries[2].test,/not a declaration of literal siblinghood/);
+ assert.match(entries[3].test,/substantive contrary evidence/);
+ assert.match(entries[3].supplementalContext?.[0].note??"",/explicitly brackets immediate succession/);
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });
