@@ -15,7 +15,7 @@ export const dynamicParams=false;
 export async function generateMetadata({params}:Props){
   const r=byId.get((await params).id);
   if(!r)notFound();
-  return {title:(r.reading?.title??r.label)+" · Turāth",alternates:{canonical:reportPath(r.id)}};
+  return {title:(r.reading?.title??r.audit?.title??r.label)+" · Turāth",alternates:{canonical:reportPath(r.id)}};
 }
 function Chain({row,marks}:{row:ReportPage;marks:string[]}){
   return <div className="rr-routes">{row.routes.map((route,i)=>
@@ -25,7 +25,7 @@ function Chain({row,marks}:{row:ReportPage;marks:string[]}){
 export default async function Report({params}:Props){
   const r=byId.get((await params).id);
   if(!r)notFound();
-  const note=r.reading;
+  const note=r.reading??r.audit;
   const comparisons=comparisonsIndex.cards.filter(c=>comparisonsIndex.sources.some(p=>p.record===r.id&&c.refs.includes(p.id)));
   const marks=note?.shared??[];
   const parallel=(note?.parallels??[]).map(k=>byId.get(k)!);
@@ -54,12 +54,19 @@ export default async function Report({params}:Props){
     {!!parallel.length&&<section><h2>Compare the accounts</h2>
       <p>Compare the wording, speaker and occasion. Unmarked routes may still depend on each other.</p>
       {parallel.map(p=>{
-        const overlap=marks.filter(n=>p.reading?.shared?.includes(n));
+        const overlap=marks.filter(n=>(p.reading??p.audit)?.shared?.includes(n));
         return <details key={p.id}><summary>{p.label}</summary>
-          {(p.reading?.finding||p.note)&&<p>{p.reading?.finding??p.note}</p>}
+          {(p.reading?.finding||p.audit?.finding||p.note)&&<p>{p.reading?.finding??p.audit?.finding??p.note}</p>}
           {!!p.routes.length&&<Chain row={p} marks={overlap}/>}
           <Link href={reportPath(p.id)}>Read this record →</Link></details>;
       })}</section>}
+    {r.audit&&<section aria-label="Transmission audit" id="transmission-audit">
+      <h2>Quran context and further source checks</h2>
+      <p><Link href="/quran/5/12/">Quran 5:12</Link> concerns the Israelite covenant. The numerical analogy is a later interpretation, not a list of the Imams in the verse.</p>
+      <ul>{r.audit.sources.map(source=><li key={source.url}><a href={source.url}>{source.label} ↗</a></li>)}</ul>
+      <h3>What could change the reading?</h3><p>{r.audit.test}</p>
+      <p className="rr-fine">Original AI analysis · {r.audit.checked} · Digital editions only; print, manuscript and biographical chain collation remain open. Independent review pending. Mizan assessment unchanged.</p>
+    </section>}
     <ReadingLinks label="Readings that cite this report" items={citedBy.get(r.id)}/>
     <section><h2>Related studies</h2>
       <p>Links reflect the 27 December 2026 review. A thematic link is a reading suggestion. Dossier comparisons are supplementary. Check each current scale for its evidence.</p>

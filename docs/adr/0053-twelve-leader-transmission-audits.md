@@ -1,0 +1,17 @@
+# ADR 0053 — Twelve leaders: distinguish three transmission lines from one witness
+
+31 December 2026 · Original AI analysis; independent scholarly review pending.
+
+Four original close readings extend the report directory at existing exact records. They are displayed as dated supplements, not new Mizan evidence, assessments or a refresh of a cumulative pin. Do not count controllers, report numbers or repeated transmitters as independent eyewitnesses. No Quran text, canonical catalogue, permissions or feed changes.
+
+## Digital readings checked
+
+- [Muslim 1821a](https://sunnah.com/muslim:1821a), Book 33 hadith 5; two collector-side lines share Ḥuṣayn and Jābir. Muslim assigns the wording to Rifāʿa’s line. The father supplies the Quraysh clarification. [1821d](https://sunnah.com/muslim:1821d), Book 33 hadith 8, uses Simāk to reach Jābir and stresses Islam’s strength. Both included in Muslim's Ṣaḥīḥ.
+- [Bukhārī 7222–7223](https://sunnah.com/bukhari/93/82), Book 93 hadith 82, reaches Jābir via ʿAbd al-Malik. The Arabic uses amīr; the English parenthetical expansion about worldwide governance is commentary. The page displays one chain. Included in Bukhārī's Ṣaḥīḥ.
+- [Al-Kāfī 1/4/126/18](https://thaqalayn.com/hadith/1/4/126/18), Arabic at the digital locus: a descendant formulation and final Qāʾim. Al-Majlisī (Mirʾāt 6/233) labels it marfūʿ as displayed; al-Behbūdī did not select it. The chain references [17](https://thaqalayn.com/hadith/1/4/126/17), which is graded weak by al-Majlisī (6/232). Display only the inherited prefix, and explicitly mark the unspecified connection after Abū Saʿīd. Report 17 separately mentions ʿAlī and twelve descendants; neither report by itself resolves the counting tension with the conventional twelve.
+- [Report 1](https://thaqalayn.com/hadith/1/4/126/1), al-Majlisī ṣaḥīḥ 6/203, supplies a succession list in al-Jawād's reported account of al-Khiḍr. [Report 2](https://thaqalayn.com/hadith/1/4/126/2), al-Majlisī ṣaḥīḥ 6/207, refers back to similar wording through al-Barqī and Abū Hāshim and reports an earlier transmission date relative to confusion; the latter is an attributed recollection, not independently dated manuscript evidence.
+- Quran 5:12 describes Israel's covenant and twelve chiefs. [Ibn Kathīr, KSU Arabic tafsir 5:12](https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya12.html) invokes Ibn Masʿūd's numerical comparison but calls that route gharīb; he interprets the caliphs as righteous rulers not necessarily consecutive, explicitly rejecting the Twelver identification. [Nūr al-Qurʾān 5:12](https://thaqalayn.com/quran/5/12), notes 1–2, links the number to the Imams and cites Musnad Aḥmad and Yanābīʿ al-Mawadda. These are opposing interpretive arguments, not additional independent witnesses to the wording of Muslim 1821. The cited print editions and narrator biographies are not collated here.
+
+## Test and limits
+
+Direct report links, source references, common-observer routes and missing-link statements covered by unit and browser flow assertions at 320, 390, 1280 and 1440px. Original per-report reading and evidence pins remain unchanged. The index counts distinct close readings, not independent witnesses; four entries acquire a selected route or richer path without changing the underlying bibliography. No source transcription reproduced. Resolve Arabic/print provenance, the counting question, and independent names and scope before drawing a stronger conclusion.

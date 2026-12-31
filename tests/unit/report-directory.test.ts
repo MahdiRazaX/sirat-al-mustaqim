@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
 import {reports,findReports,byId} from "../../apps/web/lib/report-directory";
 import {readings} from "../../apps/web/lib/report-notes";
+import {transmissionAudits} from "../../apps/web/lib/report-transmission-audits";
 import {reportKey} from "../../apps/web/lib/report-path";
 import {register} from "../../apps/web/lib/build-register";
 import {publishedStudies} from "../../apps/web/lib/archive-records";
@@ -71,4 +72,27 @@ test("All current Mizan report links are in the bibliography and a stale compari
     assert.equal(debateFor(s)?.open,true);
     assert.equal(debateFor({...s,edition:{...s.edition,digest:"f".repeat(64)}}),null);
   }
+});
+
+test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
+  assert.equal(transmissionAudits.size,4);
+  const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
+  for(const id of ids){
+    const r=byId.get(id)!;
+    assert.ok(r.audit && !r.reading,id+" · supplement outside the evidence pin");
+    assert.ok(r.routes.length && r.audit.grade && r.audit.test,id);
+    assert.ok(r.audit.parallels.every(other=>byId.has(other)&&other!==id),id);
+    assert.ok(r.audit.sources.every(s=>s.url.startsWith("https://")&&s.label.trim()),id);
+    assert.ok(findReports("","", "twelve-successors","notes").some(x=>x.id===id));
+  }
+  const a=byId.get("muslim-1821a")!;
+  assert.equal(a.routes.length,2);
+  assert.deepEqual(a.routes.map(path=>path.slice(-2)),[["Ḥuṣayn","Jābir ibn Samura"],["Ḥuṣayn","Jābir ibn Samura"]]);
+  for(const id of ids.slice(0,3))assert.ok(byId.get(id)!.routes.every(path=>path.at(-1)==="Jābir ibn Samura"));
+  const shia=byId.get(ids[3])!;
+  assert.ok(shia.routes[0].includes("Unspecified link(s): marfūʿ"));
+  assert.match(shia.audit!.grade!,/6\/233/);
+  assert.match(shia.audit!.limit,/counting and wording problem/);
+  assert.ok(shia.audit!.sources.some(s=>s.url.endsWith("/126/17")));
+  assert.ok(findReports("١/٤/١٢٦/١٨","Twelver Shia","","chains").some(x=>x.id===shia.id));
 });
