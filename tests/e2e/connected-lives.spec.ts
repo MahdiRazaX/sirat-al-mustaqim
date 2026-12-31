@@ -169,7 +169,7 @@ for(const width of [320,1440]){
   await page.setViewportSize({width,height:855});
   await page.goto("/book/stories/");
   await page.locator(".fb-filters select").selectOption("audited");
-  await expect(page.locator(".fb-survey ol>li")).toHaveCount(3);
+  await expect(page.locator(".fb-survey ol>li")).toHaveCount(7);
   const row=page.locator("#garden");
   await expect(row).toContainText("Open proposal");
   await row.locator("summary").click();
@@ -250,6 +250,28 @@ for(const width of [320,390,1280,1440]){
   }
   await page.goto("/quran/tafsir/?q=5%3A12");
   await expect(page.locator(".ve-index ol li a")).toHaveAttribute("href","/quran/5/12/#tafsir");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Follow the complaint and the separate Fadak evidence at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/book/stories/");
+  await page.locator(".fb-filters select").selectOption("audited");
+  const row=page.locator("#petition");
+  await row.locator("summary").click();
+  await expect(row).toContainText("majhūl (unknown)");
+  await expect(row).toContainText("31 December 2026");
+  await expect(row.locator("a[href='https://thaqalayn.com/hadith/1/4/130/5']")).toBeVisible();
+  await expect(row.locator("a[href='https://sunnah.com/bukhari:3092']")).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  await row.locator("a[href='/quran/stories/petition/']").click();
+  await expect(page.locator(".qs h1")).toContainText("A woman brings her complaint");
+  await expect(page.locator(".qs a[href='/quran/58/1/#tafsir']").first()).toBeVisible();
+  await expect(page.locator(".qs a[href='/mizan/fadak/']")).toBeVisible();
+  await page.locator(".qs a[href='/book/stories/#petition']").click();
+  await expect(page).toHaveURL(/\/book\/stories\/#petition$/);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
  });
 }

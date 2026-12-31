@@ -51,7 +51,7 @@ export default function Survey({rows}:{rows:Row[]}){
      <h3>Continue reading</h3>
      <Link href={"/quran/stories/"+r.audit.guide+"/"}>Quran narrative guide →</Link>
      {r.audit.people.map(p=><Link key={p.href} href={p.href}>{p.name} →</Link>)}
-     <small>30 December 2026 · Original AI analysis · Independent review pending</small>
+     <small>{r.audit.checked} · Original AI analysis · Independent review pending</small>
     </details>}
    </div>
   </li>)}</ol>
