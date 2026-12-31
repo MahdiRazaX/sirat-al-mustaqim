@@ -207,7 +207,7 @@ export const quranStories:QuranStory[]=[
       p("18:9–13","Seeking shelter","The young believers take refuge in a cave. They ask for mercy and direction, fall into a long sleep and are eventually awakened."),
       p("18:19–21","A trip for food","Unsure how much time has passed, they plan to send one of their party to buy food discreetly. Their discovery gives the story a wider audience."),
       p("18:22","The temptation to count","Several guesses about the number of sleepers and their dog appear in succession. The verse directs the debate towards the limits of available knowledge.")
-    ],["evidence","yunus"]),
+    ],["evidence","yunus","barrier"],[["Source comparison · The companions and later reports","/book/stories/#cave"],["Biography · Imam al-ʿAskarī","/timeline/household/askari/"]]),
   entry("garden-harvest","The owners of the garden","أصحاب الجنة","Who may share the harvest?","garden harvest orchard fruit poor charity garden owners Sadiq",["parables","lessons"],
     "What is the owners’ intention before the loss, and what do they acknowledge afterwards?","68:24",[
       p("68:17–20","A harvest planned","The orchard owners intend to pick the produce the next morning without setting aside an exception. During the night, disaster reaches the garden."),
@@ -226,6 +226,24 @@ export const quranStories:QuranStory[]=[
       p("2:259","A century passes","An unnamed traveller asks about the revival of a ruined settlement. God causes his death and raises him a hundred years later; he is shown the preservation of food and the restoration of bones."),
       p("2:260","Another request for understanding","Ibrāhīm asks to see how God brings the dead to life. This is another scene bearing on resurrection, rather than a continuation of the traveller’s biography.")
     ],["ibrahim","cave","evidence"],[["Illustrated book · source comparison (not a chapter)","/book/stories/#ruins"],["Al-Mahdī · biography","/timeline/household/mahdi/"],["The awaited sign · comparative reading","/explore/awaited-sign/"]]),
+  entry("barrier","Dhū al-Qarnayn and the barrier","ذو القرنين والسد","Power exercised as a responsibility","Dhul Qarnayn Zulqarnain Gog Magog barrier justice governance",["nations","lessons"],
+    "Why does he refuse the payment, and to whom does he attribute the achievement?","18:95",[
+      p("18:93–94","A community seeks help","A people who have difficulty making themselves understood ask Dhū al-Qarnayn to protect them from the corruption of Gog and Magog, offering a payment."),
+      p("18:95–97","Authority and cooperation","He regards the means granted him by his Lord as better than the offered payment, asks the people to work with him and makes a barrier."),
+      p("18:98","The limit of human achievement","He attributes the outcome to God's mercy and declares that the barrier will not last beyond the divine promise.")
+    ],["cave","sulayman","justice"],[["Source comparison · The barrier and entrusted authority","/book/stories/#barrier"],["Biography · Imam ʿAlī","/timeline/household/ali/"],["Biography · Imam al-Ṣādiq","/timeline/household/sadiq/"]]),
+  entry("petition","A woman brings her complaint","المجادلة","A grievance heard and a legal remedy","Khawlah Khawla Zihar petition woman complaint husband Fatima Fadak",["women","lessons"],
+    "What changes when a woman’s appeal is answered by a specific set of legal instructions?","58:1",[
+      p("58:1","The appeal","The opening verse affirms that God hears the woman's argument about her husband and her appeal to Him. It does not give her name."),
+      p("58:2–3","The disputed practice","The next verses condemn the formula called ẓihār, which likens a wife to the speaker's mother; they distinguish this formula from actual motherhood and prescribe an expiation."),
+      p("58:4","Alternatives and obligation","The verse gives alternatives where someone cannot carry out the preceding remedy. The context is a particular marital wrong, not a ruling about Fadak.")
+    ],["asiya","justice","mubahilah"],[["Source comparison · The complaint and Fāṭimah’s petition","/book/stories/#petition"],["Biography · Fāṭimah al-Zahrāʾ","/timeline/household/fatima/"],["Mizan · Fadak","/mizan/fadak/"]]),
+  entry("meal","Feeding the needy, orphan and captive","ويطعمون الطعام","Generosity without seeking thanks","Insan Dahr meal food charity fasting vow captive orphan Ali Fatima",["household","lessons"],
+    "How does the Quran describe the giver’s intention, and what do occasion reports add?","76:8",[
+      p("76:5–7","The righteous","The passage begins with the reward of the righteous and turns to their keeping of commitments and awareness of the Last Day."),
+      p("76:8–10","Giving without repayment","They feed the vulnerable despite the value of the food and seek God's pleasure rather than recognition or payment. The words do not identify the donors by name."),
+      p("76:11–12","The answer to sincerity","The final verses describe divine protection, joy and reward for their patience. Later accounts linking the meal to the Prophet's family require separate evaluation.")
+    ],["giving","purification","garden-harvest"],[["Source comparison · Variants of the household meal","/book/stories/#meal"],["Biography · Fāṭimah al-Zahrāʾ","/timeline/household/fatima/"],["Biography · Imam ʿAlī","/timeline/household/ali/"]]),
   entry("good-word","A good word","الكلمة الطيبة","The roots of a tree","roots tree fruit speech good word",["parables","lessons"],
     "What might fruit that returns season after season suggest about a kind word?","14:24",[
       p("14:24–25","A living comparison","The passage invites the reader to picture a rooted tree whose branches reach upwards. Its repeated fruitfulness adds a sense of time to the comparison."),

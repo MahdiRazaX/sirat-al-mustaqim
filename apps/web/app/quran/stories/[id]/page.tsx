@@ -1,6 +1,7 @@
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import {passagePath,quranStories,storyForId,storyGroups,storyPath} from "../../../../lib/quran-stories";
+import {surveyAudits} from "../../../../lib/book-survey-audits";
 import {chapters} from "../../../../lib/chapters";
 import {observances} from "../../../../lib/observances";
 import {occasionLink} from "../../../../lib/calendar";
@@ -21,6 +22,7 @@ export async function generateMetadata(props:Props){
 export default async function Story(props:Props){
   const s=await read(props);
   const focus=passagePath(s.focus);
+  const audit=Object.values(surveyAudits).find(a=>a.guide===s.id);
   const commemorations=observances.filter(o=>occasionReading(o.id).links.some(l=>l.href===storyPath(s.id)));
   const group=storyGroups.find(([key])=>key===s.categories[0])!;
   return <article className="qs">
@@ -89,7 +91,7 @@ export default async function Story(props:Props){
       <footer className="qs-foot">
         <h2>About this reading</h2>
         <p>The verse links open the Tanzil Uthmani text v1.1 with Talal Itani’s ClearQuran, Allah Edition. Reports and interpretations require separate assessment. A date of commemoration does not establish when an event occurred.</p>
-        <p>Twelver Shia perspective · AI reading guide v1 · 28 December 2026 · <Link href="/methodology/">Methodology</Link> · <Link href="/licenses/">Edition credits</Link></p>
+        <p>Twelver Shia perspective · AI reading guide v1 · {audit?.checked??"28 December 2026"} · <Link href="/methodology/">Methodology</Link> · <Link href="/licenses/">Edition credits</Link></p>
       </footer>
     </div>
   </article>;

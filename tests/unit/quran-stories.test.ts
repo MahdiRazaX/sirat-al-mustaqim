@@ -62,17 +62,26 @@ test("story lookup supports Arabic, transliteration, groups and verse ranges wit
 
 
 test("source-specific survey audits point to a matching narrative guide and back",()=>{
- assert.equal(quranStories.length,42);
+ assert.equal(quranStories.length,45);
+ assert.equal(Object.keys(surveyAudits).length,7);
  for(const [id,audit] of Object.entries(surveyAudits)){
   const proposal=narrativeSurvey.find(x=>x.id===id);
   assert.ok(proposal);
   const guide=storyForId(audit.guide)!;
   assert.ok(guide.links.some(([,href])=>href==="/book/stories/#"+id));
   assert.ok(audit.people.every(p=>household.some(h=>h.href===p.href)));
+  assert.match(audit.checked,/^(30|31) December 2026$/);
   assert.ok(audit.context&&audit.comparison&&audit.challenge&&audit.sources.length>=4);
   for(const source of audit.sources)assert.ok(source.name&&source.locator&&new URL(source.url).protocol==="https:");
   assert.ok(verseKeys(proposal.verses).some(ref=>storiesForVerse(ref).includes(guide)));
  }
+ assert.match(surveyAudits.cave.comparison,/ḥasan.*weak/);
+ assert.match(surveyAudits.barrier.challenge,/not independent attestations/);
+ assert.match(surveyAudits.petition.challenge,/majhūl/);
+ assert.match(surveyAudits.meal.challenge,/Ibn ʿAbbās is shared/);
+ assert.deepEqual(searchQuranStories("٥٨:١").map(x=>x.id),["petition"]);
+ assert.ok(storiesForVerse("18:98").some(x=>x.id==="barrier"));
+ assert.ok(storiesForVerse("76:8").some(x=>x.id==="meal"));
  assert.match(surveyAudits.garden.comparison,/weak.*ṣaḥīḥ/);
  assert.match(surveyAudits.ruins.challenge,/death followed by revival, not continuous survival/);
  assert.match(surveyAudits.luqman.challenge,/not a demonstration/);
