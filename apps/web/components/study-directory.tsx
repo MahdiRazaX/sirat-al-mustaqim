@@ -69,8 +69,9 @@ function Directory({studies,mizan,heritage,originalsOnly=false}:DirectoryProps) 
     <div className="directory-heading">
       {mizan?<><nav className="study-links" aria-label="Study tools">
         {originalsOnly&&<Link href="/mizan/">← All {topics.length} studies</Link>}
-        <Link href="/dalalah/">Word studies</Link><Link href="/mizan/review/">Findings</Link><Link href="/methodology/">Method</Link>
+        <Link href="/dalalah/">Word studies</Link><Link href="/mizan/review/">Cumulative reviews</Link><Link href="/methodology/">Method</Link>
       </nav>
+      <p className="credit">These are edition-specific AI scale findings, not cumulative review results. Independent scholarly review pending.</p>
       {originalsOnly&&<p>The first {studies.length} questions are one collection within Mizan. Counts reflect the current edition.</p>}
       <div className="dl-counts" role="group" aria-label="Filter by finding">
         {tally.map(([key,label,count])=>key==="pending"&&!count?null:

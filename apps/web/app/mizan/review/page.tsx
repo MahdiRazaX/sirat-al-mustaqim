@@ -35,6 +35,7 @@ export default async function ReviewIndex({searchParams}:{searchParams:Promise<P
     <header><p className="rr-tag">Mīzān · Cumulative AI review · {total} of {series.length} available</p>
       <h1>What holds up?</h1>
       <p>Compare each finding with the wider Sunni and Twelver evidence. Follow a question to its reasoning, strongest objection and source passages.</p>
+      <p className="rr-tag">Independent scholarly review pending · Cumulative statuses are not filtered scale results.</p>
     </header>
     <details><summary>How to read the results</summary>
       <p><b>Upheld</b> keeps the original conclusion. <b>Narrowed</b> keeps the stronger argument within a smaller claim. <b>Open</b> means neither alternative settles the question. A mismatched edition or source record withholds the review.</p>

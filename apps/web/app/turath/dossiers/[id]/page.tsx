@@ -39,7 +39,7 @@ export default async function EvidenceFile({params}:Props){
   const study=data&&publishedStudies({studies:data.studies.filter(s=>s.id===id),editions:data.editions.filter(e=>e.id===id)})[0];
   const dossier=study&&collectionDossier(study);
   if(!dossier)return <article className="rr fd"><Link href="/turath/dossiers/">← All dossiers</Link>
-    <h1>{topic.name}</h1><p>This dossier is waiting for a matching edition and review. Its conclusions are withheld.</p>
+    <h1>{topic.name}</h1><p>This dossier is waiting for a matching edition and review. Its conclusions are withheld.</p><p>Independent scholarly review pending.</p>
     <Link href={mizan}>Check the current study →</Link></article>;
   const {decision:d,review,word,test,focus,reading,sources,verses,paired,related,parent}=dossier;
   const comparison=passageReading(id,d.reassessment.revision);
@@ -75,6 +75,8 @@ export default async function EvidenceFile({params}:Props){
     </nav>
     <section className="fd-focus" id="review">
       <p className="rr-tag">Mīzān · Cumulative AI review · {note?.status??"Withheld"}</p>
+      <p className="rr-fine">Independent scholarly review pending. This review may narrow or leave open the earlier finding; it does not change the edition-specific scale or its filtered views.</p>
+      <Link href={mizan+"#"+id+"-matrix"}>Open the original scale and evidence filters →</Link>
       {note?<><h2>{d.question}</h2>
         <p>{note.reason}</p>
         <Link style={{minHeight:44,display:"inline-flex",alignItems:"center"}} prefetch={false} href={"/scholarship/"+id+"/"}>Review this study or suggest a correction →</Link>
