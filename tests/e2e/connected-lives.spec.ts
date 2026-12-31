@@ -217,7 +217,7 @@ for(const width of [320,390,1280,1440]){
   ]){
    await page.goto("/dalalah/"+id+"/");
    await expect(page.getByRole("heading",{name:heading,exact:true})).toBeVisible();
-   await expect(page.locator(`#readings a[href="${source}"]`)).toBeVisible();
+   await expect(page.locator(`.dl-witnesses a[href="${source}"]`)).toBeVisible();
    await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   }

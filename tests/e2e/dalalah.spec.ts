@@ -83,7 +83,7 @@ test("all word studies, both directions of text and the paired reading work on p
  ]){
    await page.goto("/dalalah/"+id+"/");
    await expect(page.getByRole("heading",{name:heading,exact:true})).toBeVisible();
-   await expect(page.locator(`#readings a[href="${source}"]`)).toBeVisible();
+   await expect(page.locator(`.dl-witnesses a[href="${source}"]`)).toBeVisible();
    await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
  }
  await page.goto("/dalalah/fadak/");
