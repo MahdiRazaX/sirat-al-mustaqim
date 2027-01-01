@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,67);
+  assert.equal(mainWords.length,79);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
@@ -220,4 +220,27 @@ test("twelve further guides give distinct exact grammar and comparative evidence
  assert.match(guides["context-3-64"].shia.text,/share the lower witness/);
  assert.match(guides["context-33-32"].count,/exclusive membership list/);
  assert.match(guides["context-4-7"].challenge,/prior ownership/);
+});
+
+
+test("twelve new focal word guides distinguish morphology, transfer and historical evidence",()=>{
+ const expected:Record<string,[string,number?][]>= {"context-5-13": [["5:13", 2], ["5:12", undefined]], "context-5-3": [["5:3", 41], ["5:3", 44], ["5:67", 3]], "context-5-56": [["5:56", 2], ["5:55", undefined]], "context-69-44": [["69:44", 2], ["69:45", 1]], "context-7-142": [["7:142", 16], ["7:142", 19], ["20:32", undefined]], "prophetic-choice": [["4:59", 9], ["42:38", 6]], "prayer-leadership": [["4:102", 6], ["4:101", 9], ["42:38", 5]], "mawla-meaning": [["5:67", 3], ["5:56", 2], ["33:6", undefined]], "two-trusts-words": [["3:103", 1], ["3:101", 11]], "household-heirs": [["33:6", 9], ["8:75", 11]], "delegation-rank": [["3:61", 17], ["3:61", 18]], "pledge-kinship": [["42:38", 6], ["4:59", 9], ["33:6", undefined]]};
+ for(const [id,refs] of Object.entries(expected)){
+  const g=guides[id];
+  assert.deepEqual(g.context.map(([ref,,pos])=>[ref,pos]),refs,id);
+  assert.equal(extendedFor(id),id);
+  assert.ok(g.sunni.sources.some(([title])=>title.startsWith("Ibn Kathīr")));
+  assert.ok(g.shia.sources.some(([title])=>title.startsWith("Nūr")));
+  assert.ok(g.further?.some(([,url])=>url==="/quran/"+notesById.get(id)?.verse.replace(":","/")+"/#tafsir"));
+  const old=notesById.get(id)?.deep;
+  if(old){assert.ok(relatedTo(old).includes(id));assert.ok(relatedTo(id).includes(old));}
+ }
+ assert.match(guides["context-5-13"].challenge,/cannot, by itself/);
+ assert.match(guides["context-5-3"].shia.text,/Abū al-Jārūd expressly excepted/);
+ assert.match(guides["context-69-44"].inference,/does not report a historical act/);
+ assert.match(guides["context-7-142"].sunni.text,/shared Companion/);
+ assert.match(guides["prophetic-choice"].shia.text,/converge on that witness/);
+ assert.match(guides["mawla-meaning"].sunni.text,/does not quote 5:67/);
+ assert.match(guides["two-trusts-words"].shia.text,/bracketed rope phrase/);
+ assert.match(guides["pledge-kinship"].shia.text,/not stated in the letter/);
 });

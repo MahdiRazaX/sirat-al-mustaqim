@@ -59,9 +59,9 @@ test("all word studies, both directions of text and the paired reading work on p
  await page.goto("/dalalah/");
  await expect(page.locator(".dl-index a")).toHaveCount(mainWords.length);
  await page.getByRole("searchbox").fill("نَفْس");
- await expect(page.locator(".dl-index a")).toHaveCount(1);
+ await expect(page.locator(".dl-index a")).toHaveCount(2);
  await page.getByRole("searchbox").fill("٣:٦١");
- await expect(page.locator(".dl-index a")).toHaveCount(1);
+ await expect(page.locator(".dl-index a")).toHaveCount(2);
  await page.getByRole("button",{name:"Clear",exact:true}).tap();
  await expect(page.locator(".dl-groups a")).toHaveCount(100);
  await audit();
@@ -148,3 +148,4 @@ test("opening prayer and authority word guides lead to exact grammar and researc
   await expect(page.getByRole("link",{name:"Close reading · "+verse+" ↗"})).toHaveAttribute("href","/quran/"+verse.replace(":","/")+"/#tafsir");
  }
 });
+

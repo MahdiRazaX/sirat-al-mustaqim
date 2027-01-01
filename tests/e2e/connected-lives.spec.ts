@@ -242,7 +242,7 @@ for(const width of [320,390,1280,1440]){
   await annual.getByRole("link",{name:/17 Rabi al-Awwal/}).click();
   await expect(page).toHaveURL(/\/calendar\/prophet-birth\/$/);
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(67);
+  await expect(page.locator(".dl-index a")).toHaveCount(79);
   await page.locator("#dl-q").fill("32:24");
   await page.locator('.dl-index a[href="/dalalah/context-32-24/"]').click();
   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
@@ -900,7 +900,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(67);
+  await expect(page.locator(".dl-index a")).toHaveCount(79);
   for(const [id,verse,pos,source,claim] of [
    ["context-4-135","4:135",6,"https://sunnah.com/muslim:1827","Root identity is not semantic identity"],
    ["context-5-8","5:8",15,"https://thaqalayn.com/hadith/2/1/136/5","Mirʾāt 10/298"],
@@ -962,7 +962,7 @@ for(const width of [320,390,1280,1440]){
   await expect(page.locator(".dl-groups a")).toHaveCount(1);
   await expect(page.locator(".dl-groups a")).toHaveAttribute("href","/dalalah/oath-expiation/");
   await page.getByRole("button",{name:"Clear",exact:true}).click();
-  await expect(page.locator(".dl-index a")).toHaveCount(67);
+  await expect(page.locator(".dl-index a")).toHaveCount(79);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }
@@ -1156,7 +1156,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(67);
+  await expect(page.locator(".dl-index a")).toHaveCount(79);
   await page.locator("#dl-q").fill("٧:١٨٧");
   await expect(page.locator(".dl-index a")).toHaveCount(2);
   for(const id of ["hour-knowledge","reappearance-date"])
@@ -1398,9 +1398,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(67);
+  await expect(page.locator(".dl-index a")).toHaveCount(79);
   await page.locator("#dl-q").fill("٤:٥٩");
-  await expect(page.locator(".dl-index a")).toHaveCount(2);
+  await expect(page.locator(".dl-index a")).toHaveCount(3);
   await page.locator('.dl-index a[href="/dalalah/thaqalayn/"]').click();
   await expect(page.locator("main")).toContainText("converge on Abū Baṣīr");
   for(const [id,verse,pos,source,claim] of [
@@ -1540,6 +1540,34 @@ for(const width of [320,390,1280,1440]){
     else await expect(note.locator("a[href='https://thaqalayn.com/quran/"+ref.replace(":","/")+"']")).toBeVisible();
     expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
    }
+  }
+ });
+}
+
+
+for(const width of [320,390,1280,1440]){
+ test("Twelve distinct covenant and representation readings at "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/dalalah/");
+  await expect(page.locator(".dl-index a")).toHaveCount(79);
+  await page.locator("#dl-q").fill("٣:٦١");
+  await expect(page.locator(".dl-index a")).toHaveCount(2);
+  for(const id of ["mubahilah","delegation-rank"])
+    await expect(page.locator('.dl-index a[href="/dalalah/'+id+'/"]')).toBeVisible();
+  await page.locator('.dl-index a[href="/dalalah/delegation-rank/"]').click();
+  await expect(page.locator("main")).toContainText("not independent eyewitness");
+  for(const [id,verse,pos,source,claim] of [["context-5-13", "5:13", 2, "https://thaqalayn.com/hadith/10/4/91/1", "inherent property"], ["context-5-3", "5:3", 41, "https://thaqalayn.com/hadith/1/4/64/4", "Abū al-Jārūd expressly excepted"], ["context-5-56", "5:56", 2, "https://thaqalayn.com/hadith/1/4/64/4", "not a list of people authorized to govern"], ["context-69-44", "69:44", 2, "https://thaqalayn.com/hadith/22/2/4/10", "does not report a historical act"], ["context-7-142", "7:142", 16, "https://thaqalayn.com/hadith/29/1/32/8", "shared Companion"], ["prophetic-choice", "4:59", 9, "https://thaqalayn.com/hadith/1/4/64/1", "converge on that witness"], ["prayer-leadership", "4:102", 6, "https://thaqalayn.com/hadith/43/2/7/10", "not a succession designation"], ["mawla-meaning", "5:67", 3, "https://thaqalayn.com/hadith/1/4/64/4", "different root"], ["two-trusts-words", "3:103", 1, "https://thaqalayn.com/hadith/24/2/14/10", "bracketed rope phrase"], ["household-heirs", "33:6", 9, "https://holyquran.net/tafseer/view.php?book=majma&ch=33&vr=6", "matching phrase"], ["delegation-rank", "3:61", 17, "https://thaqalayn.com/hadith/11/2/23/1", "not independent eyewitness"], ["pledge-kinship", "42:38", 6, "https://thaqalayn.com/hadith/1/4/60/2", "not stated in the letter"]] as const){
+   await page.goto("/dalalah/"+id+"/");
+   await expect(page.getByText("Extended word study · "+verse,{exact:true})).toBeVisible();
+   await expect(page.locator("main")).toContainText(claim);
+   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
+   await expect(page.locator('.dl-witnesses a[href="'+source+'"]')).toBeVisible();
+   await expect(page.locator('.dl-context a[href*="location=('+verse+':'+pos+')"]')).toBeVisible();
+   await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
+   await page.getByText("Further sources and challenges",{exact:true}).click();
+   await expect(page.locator('details a[href="/quran/'+verse.replace(":","/")+'/#tafsir"]')).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
   }
  });
 }
