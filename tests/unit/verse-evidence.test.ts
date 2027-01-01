@@ -189,7 +189,7 @@ test("new contextual readings preserve distinctions between moral conduct, histo
  const locatorOnly=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
  const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
  assert.equal(locatorOnly.length,77);
- assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,53);
+ assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,60);
  for(const ref of refs){
   const n=notesByVerse[ref];
   assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
