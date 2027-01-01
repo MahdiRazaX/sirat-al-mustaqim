@@ -40,9 +40,12 @@ export default async function WordPage({params}:Props){
   const siblings=primaryFor(verse).filter(([key])=>key!==id);
   // When a pinned note receives its own guide, keep the former extended
   // guide reachable in both directions instead of dropping that route.
+  const formerTargets:Record<string,string>={"context-20-30":"manzilah","context-20-32":"manzilah","context-4-7":"fadak"};
+  const formerGuide=(key:string)=>formerTargets[key]??notesById.get(key)?.deep;
+  const former=formerGuide(id);
   const previousGuides=extended===id?[...new Set([
-    ...(note.deep&&note.deep!==id&&guides[note.deep]?[note.deep]:[]),
-    ...Array.from(notesById).filter(([key,record])=>key!==id&&record.deep===id&&extendedFor(key)===key&&guides[key]).map(([key])=>key)
+    ...(former&&former!==id&&guides[former]?[former]:[]),
+    ...Array.from(notesById.keys()).filter(key=>key!==id&&formerGuide(key)===id&&extendedFor(key)===key&&guides[key])
   ])].filter(key=>!siblings.some(([sibling])=>sibling===key)):[];
   const data=getReadings(),row=data?.index.byRef.get(verse);
   const hits=data&&concordance(data.index,note);
