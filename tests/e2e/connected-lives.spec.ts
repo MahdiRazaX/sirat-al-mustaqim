@@ -52,7 +52,7 @@ for(const width of [320,390,768,1440]){
  test("Find a commentary by verse at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".ve-groups a")).toHaveCount(65);
+  await expect(page.locator(".ve-groups a")).toHaveCount(72);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#taf-query").fill("٣:٦١");
   await page.locator(".ve-index form button").click();
@@ -483,8 +483,8 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Moses, Aaron and the Tradition of Rank"})});
   await expect(group.locator("a")).toHaveCount(4);
-  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("24 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("72 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("17 still lack one");
   for(const [ref,phrase] of [
    ["7:142","Aaron’s deputyship"],["20:29","What does Moses request"],["20:30","A named brother"],["20:32","Sharing Moses’ affair"]
   ]){
@@ -551,7 +551,7 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Inheritance and Fāṭimah’s Fadak claim"})});
   await expect(group.locator("a")).toHaveCount(3);
-  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("72 in-context close readings");
   for(const [ref,id,phrase] of [["19:6","majma-19-6","Zechariah’s two inheritances"],["27:16","majma-27-16","What did Solomon inherit?"],["4:7","majma-4-7","Women’s shares"]]){
    await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
    const result=page.locator(".ve-index ol li a");
@@ -629,9 +629,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("53 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("24 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("72 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("60 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("17 still lack one");
   for(const [ref,phrase,link,id] of [
    ["49:6","Before accepting a report","https://sunnah.com/muslim:2771","almizan-49-6"],
    ["49:9","Reconciliation without erasing responsibility","https://sunnah.com/bukhari:2704","almizan-49-9"],
@@ -668,9 +668,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("53 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("24 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("72 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("60 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("17 still lack one");
   for(const group of ["Justice and impartial testimony","Consultation and authority"]){
    await expect(page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:group,exact:true})}).locator("a")).toHaveCount(2);
   }
@@ -772,9 +772,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("53 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("24 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("72 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("60 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("17 still lack one");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Najrān, shared terms and the limits of obedience"})});
   await expect(group.locator("a")).toHaveCount(3);
   await page.locator("#taf-query").fill("٩:٣١");
@@ -814,9 +814,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("53 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("24 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("72 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("60 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("17 still lack one");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Intercession, divine incomparability and proclamation"})});
   await expect(group.locator("a")).toHaveCount(4);
   await page.locator("#taf-query").fill("٤٢:١١");
@@ -997,5 +997,40 @@ for(const width of [320,390,1280,1440]){
    await expect(page.locator("#transmission-audit")).toContainText("Independent review pending");
    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
   }
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Follow prophetic speech and household context with route scopes at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/quran/tafsir/");
+  await expect(page.locator(".taf-coverage")).toContainText("72 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("60 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("17 still lack one");
+  const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Prophetic speech, kin and household responsibilities"})});
+  await expect(group.locator("a")).toHaveCount(7);
+  await page.locator("#taf-query").fill("٥٣:٤");
+  await page.locator(".ve-index form button").click();
+  const result=page.locator(".ve-index ol li a");
+  await expect(result).toHaveCount(1);
+  await expect(result).toHaveAttribute("href","/quran/53/4/#tafsir");
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await result.click();
+   await expect(page.locator(".ve-note")).toContainText("mistaken verse reference");
+   await page.locator('.ve-note a[href="/turath/reports/thaqalayn-1-4-52-1/"]').click();
+  }else{
+   await page.goto("/turath/reports/thaqalayn-1-4-52-1/");
+  }
+  await expect(page.locator("#transmission-audit")).toContainText("68:4");
+  await expect(page.locator("#transmission-audit a[href='/quran/53/4/#tafsir']")).toBeVisible();
+  await expect(page.locator("#transmission-audit a[href='/timeline/household/ali/']")).toBeVisible();
+  await page.goto("/turath/reports/muslim-2363/");
+  await expect(page.locator(".rr-routes").first().locator("ol")).toHaveCount(4);
+  await expect(page.locator("main")).toContainText("do not produce four independent witnesses");
+  await page.goto("/turath/reports/tirmidhi-3787/");
+  await expect(page.locator("main")).toContainText("Darussalam");
+  await expect(page.locator("#transmission-audit")).toContainText("No direct exposition of 33:34");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }

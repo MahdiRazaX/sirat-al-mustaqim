@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,82);
+  assert.equal(transmissionAudits.size,91);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -367,4 +367,25 @@ test("eight accountability reports distinguish the eyewitness, relay, composite 
  assert.match(byId.get("thaqalayn-2-1-148-2")!.audit!.grade!,/ḥasan ka-l-ṣaḥīḥ.*0\/429.*invalid volume/);
  assert.match(byId.get("thaqalayn-10-4-91-1")!.audit!.grade!,/no individual named grade/);
  assert.ok(findReports("١٠/٤/٩١/١","Twelver Shia","","chains").some(x=>x.id==="thaqalayn-10-4-91-1"));
+});
+
+test("revelation comparisons preserve route overlap, translation differences and scope",()=>{
+ const ids=["bukhari-4770","thaqalayn-29-1-73-10","abudawud-3646","muslim-2363","thaqalayn-1-4-52-1","bukhari-107","thaqalayn-22-2-4-10","muslim-2424","tirmidhi-3787"];
+ for(const id of ids){
+  const r=byId.get(id)!;
+  assert.ok(r.audit?.grade && r.audit.test && r.routes.length,id);
+  assert.ok(r.audit.parallels.every(k=>k!==id&&byId.has(k)),id);
+  assert.ok(r.audit.sources.length>=3,id);
+ }
+ const agriculture=byId.get("muslim-2363")!;
+ assert.equal(agriculture.routes.length,4);
+ assert.deepEqual(new Set(agriculture.routes.map(r=>r.at(-1))),new Set(["ʿĀʾisha","Anas"]));
+ assert.ok(agriculture.routes.every(r=>r.includes("Ḥammād ibn Salama")));
+ assert.match(byId.get("thaqalayn-1-4-52-1")!.audit!.limit,/64:4 instead of 68:4/);
+ assert.match(byId.get("bukhari-107")!.audit!.limit,/not evidence|without establishing/);
+ assert.equal(byId.get("muslim-2424")!.routes.length,2);
+ assert.ok(byId.get("muslim-2424")!.routes.every(r=>r.at(-1)==="ʿĀʾisha"));
+ assert.match(byId.get("tirmidhi-3787")!.audit!.grade!,/gharīb.*Darussalam/);
+ assert.ok(byId.get("thaqalayn-22-2-4-10")!.audit!.sources.some(s=>s.url.endsWith("/4/8")));
+ assert.ok(findReports("يوسف بن ماهك","","","notes").some(r=>r.id==="abudawud-3646"));
 });

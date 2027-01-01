@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,65);
+ assert.equal(rows.filter(r=>r.note).length,72);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -366,4 +366,19 @@ test("accountability readings retain six checked passages and distinguish source
  assert.match(notesByVerse["24:11"].test,/0\/429.*not a usable print volume/);
  assert.match(notesByVerse["5:13"].test,/exact Arabic wording from identified editions/);
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("speech and household close readings cite the exact supplemental passage and distinguish scope",()=>{
+ for(const [ref,book] of [["26:214","almizan"],["26:215","almizan"],["53:3","almizan"],["53:4","almizan"],["69:44","almizan"],["33:32","majma"],["33:34","majma"]]){
+  const note=notesByVerse[ref];
+  const s=supplemental.find(x=>x.id===book+"-"+ref.replace(":","-"))!;
+  assert.ok(s && note.sources.some(x=>x.url===s.url),ref);
+  assert.equal(note.supplementalContext?.[0].id,s.id);
+  assert.equal(note.supplementalContext?.[0].checked,"2027-01-01");
+  assert.ok(note.related?.some(x=>x.href.startsWith("/turath/reports/")),ref);
+ }
+ assert.match(notesByVerse["26:214"].test,/Absence in this report neither proves nor disproves/);
+ assert.match(notesByVerse["53:3"].shia,/context|surrounding subject/);
+ assert.match(notesByVerse["69:44"].test,/not the Prophet hypothetically/);
+ assert.match(notesByVerse["33:32"].test,/33:33, not a reported occasion of 33:32/);
 });

@@ -4119,5 +4119,489 @@
         "href": "/timeline/household/sadiq/"
       }
     ]
+  },
+  "26:214": {
+    "title": "Warning the nearest kin: two different reports",
+    "context": "The instruction to warn close kin follows the prohibition of invoking another god (26:213) and precedes the command to show tenderness to believing followers (26:215). The verse orders warning; it does not describe the venue, enumerate attendees or name a successor.",
+    "sunni": "Ibn Kathīr relates reports of a public appeal and the warning to individual relatives, including Fāṭimah. The warning begins with kin but the wider prophetic mission remains intact; relationship does not itself save a person.",
+    "shia": "Nūr presents the account of a family invitation in which ʿAlī alone volunteers, as well as the wider warning. Al-Mīzān distinguishes the kin summons from broad public addresses, considers chronology objections to accounts involving later wives, and discusses family-meal reports cited by al-Ṭabrisī and al-Thaʿlabī. These are historical and interpretive claims, not additional words of the Quran.",
+    "test": "Bukhārī 4770, through Ibn ʿAbbās, describes the Ṣafā appeal and Abū Lahab’s objection; it contains no succession appointment. Absence in this report neither proves nor disproves a separate family gathering. For the Twelver inference of designation, obtain the exact Arabic wording and independent connected paths for each family-meal variant, including whether its earliest wording confers a continuing office. Chronology alone cannot establish a chain.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "26:214 · grouped commentary",
+        "url": "https://quran.com/26:214/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 12, §11, 26:214–217",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-12/section-11-spirit-faithful-descended-quran"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "26:192–227 · commentary at 26:214",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=26&vr=214"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "4770",
+        "url": "https://sunnah.com/bukhari:4770"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-26-214",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: The commentary differentiates the particular addressees from the universal mission, evaluates the chronology of public-warning narrations, and considers cited family-meal wording. It does not supply an independently verified complete chain for every variant."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/succession/"
+      },
+      {
+        "label": "Compare Quran 26:215",
+        "href": "/quran/26/215/#tafsir"
+      },
+      {
+        "label": "Ṣaḥīḥ al-Bukhārī · 4770",
+        "href": "/turath/reports/bukhari-4770/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      },
+      {
+        "label": "Imam ʿAlī",
+        "href": "/timeline/household/ali/"
+      }
+    ]
+  },
+  "26:215": {
+    "title": "Lowering the wing: mercy rather than inherited privilege",
+    "context": "After warning his relatives, the Prophet is commanded to be gentle toward believers who follow him. 26:216 distinguishes disobedient acts from the ministry itself; 26:217 directs trust toward God. Kinship and believing obedience are not identical categories.",
+    "sunni": "Ibn Kathīr reads the neighboring commands as warning close relatives and other people while treating the believing followers with gentleness. The clause is not a second list of eligible successors.",
+    "shia": "Nūr interprets the bird-wing image as protective love, balancing warning with compassion. Al-Mīzān explains the image through a bird gathering its young and reads following as obedience; the following verse disavows wrongdoing rather than indiscriminately rejecting persons.",
+    "test": "The statement attributed to al-Ṣādiq in al-Amālī 29/1/73/10 addresses relatives at his death, with Umm Ḥamīda as the named informant: intercession does not excuse neglect of prayer. Its opening refers back to a prior chain. It is a later ethical comparison, not a report explaining the occasion or exact referent of 26:215. Bukhārī 4770 concerns the distinct warning. Establish the missing chain links and named grade before extending the later attribution further.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "26:215 · grouped commentary",
+        "url": "https://quran.com/26:215/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 12, §11, 26:214–217",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-12/section-11-spirit-faithful-descended-quran"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "26:192–227 · commentary at 26:215",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=26&vr=215"
+      },
+      {
+        "name": "Al-Amālī · al-Ṣadūq",
+        "locator": "29/1/73/10",
+        "url": "https://thaqalayn.com/hadith/29/1/73/10"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "4770",
+        "url": "https://sunnah.com/bukhari:4770"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-26-215",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: The wing is a metaphor for compassionate treatment of followers. The obedience criterion and the disavowal of acts in the next verse are discussed separately from family identity."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/context-26-215/"
+      },
+      {
+        "label": "Compare Quran 26:214",
+        "href": "/quran/26/214/#tafsir"
+      },
+      {
+        "label": "Al-Amālī · al-Ṣadūq · 29/1/73/10",
+        "href": "/turath/reports/thaqalayn-29-1-73-10/"
+      },
+      {
+        "label": "Ṣaḥīḥ al-Bukhārī · 4770",
+        "href": "/turath/reports/bukhari-4770/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      }
+    ]
+  },
+  "53:3": {
+    "title": "Speech and desire: scope of the negation",
+    "context": "The opening of Sūrat al-Najm denies that the companion has strayed and denies speech motivated by desire, then refers to revelation and its teaching in 53:4–5. The scope of the speech is the central interpretive question, not whether the Quran itself is revelation.",
+    "sunni": "Ibn Kathīr describes the Prophet as communicating the message fully rather than from personal desire, citing a report attributed to ʿAbd Allāh ibn ʿAmr about writing down his sayings. The report is an additional argument, not part of the verse.",
+    "shia": "Nūr argues against imputing personal motive to prophetic pronouncements and cites later reports concerning ʿAlī’s designation. Al-Mīzān explicitly narrows the apparently general wording by the surrounding subject of divine invitation and Quran recitation. Thus even within the Twelver commentary tradition the boundaries of the predicate deserve examination.",
+    "test": "Abū Dāwūd 3646 permits ʿAbd Allāh ibn ʿAmr to record what he hears; al-Albānī grades the report ṣaḥīḥ. It is related to the account Ibn Kathīr cites via Aḥmad, not automatically a second Companion witness. Muslim 2363 concerns practical agricultural judgment and has two named end witnesses converging at Ḥammād ibn Salama. Compare the domains of religious transmission and practical estimation. Neither verse names ʿAlī; a claimed designation needs its own route and wording.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "53:3 · grouped commentary",
+        "url": "https://quran.com/53:3/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 17, 53:3–4",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-17/surah-al-najm-chapter-53-verses-1-32"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "53:1–18 · commentary at 53:3",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=53&vr=3"
+      },
+      {
+        "name": "Sunan Abī Dāwūd",
+        "locator": "3646",
+        "url": "https://sunnah.com/abudawud:3646"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "2363",
+        "url": "https://sunnah.com/muslim:2363"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-53-3",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: The author explicitly qualifies the broad negative wording by the context of calling to God and reciting the Quran. This limits what can be concluded about ordinary conversation from the verse alone."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/infallibility/"
+      },
+      {
+        "label": "Compare Quran 53:4",
+        "href": "/quran/53/4/#tafsir"
+      },
+      {
+        "label": "Sunan Abī Dāwūd · 3646",
+        "href": "/turath/reports/abudawud-3646/"
+      },
+      {
+        "label": "Ṣaḥīḥ Muslim · 2363",
+        "href": "/turath/reports/muslim-2363/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      },
+      {
+        "label": "Imam ʿAlī",
+        "href": "/timeline/household/ali/"
+      }
+    ]
+  },
+  "53:4": {
+    "title": "Revelation and entrusted judgment: distinguish claims",
+    "context": "This verse answers the preceding denial of desire with the positive description of revelation. The surrounding description of teaching in 53:5–10 raises questions about the relation between the messenger and the message. The verse does not itself enumerate subsequent authorities.",
+    "sunni": "Ibn Kathīr reads the passage as confirmation of the trustworthy delivery of divine instruction. The report about writing the Prophet’s words supports preservation; it should not be expanded into a claim that every mundane judgment is a recited Quranic revelation.",
+    "shia": "Nūr cites a report from al-Ṣadūq’s Amālī applying the verse to alleged preference for ʿAlī, and further applications to his designation. Al-Mīzān focuses on the revelation context and separately discusses the antecedents of the following pronouns. Later application and original occasion require different proof.",
+    "test": "Al-Kāfī 1/4/52/1 attributes entrusted religious authority to the Prophet and ʿAlī, with a first route to al-Ṣādiq and a similar second to al-Bāqir; it connects other verses (68:4, 59:7, 4:80), not an explicit citation of 53:4. The English display has a mistaken verse reference and an expansion concerning the Imams; consult the Arabic before drawing conclusions. Muslim 2363 addresses practical advice. Establish the limits of delegated authority and the original chains for the reported applications before treating them as revelation occasion.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "53:4 · grouped commentary",
+        "url": "https://quran.com/53:4/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 17, 53:3–4",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-17/surah-al-najm-chapter-53-verses-1-32"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "53:1–18 · commentary at 53:4",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=53&vr=4"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "1/4/52/1",
+        "url": "https://thaqalayn.com/hadith/1/4/52/1"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "2363",
+        "url": "https://sunnah.com/muslim:2363"
+      },
+      {
+        "name": "Sunan Abī Dāwūd",
+        "locator": "3646",
+        "url": "https://sunnah.com/abudawud:3646"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-53-4",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: The discussion ties the revelation assertion to prophetic communication and examines the subject and pronouns in the next verses. It does not derive a list of successor names from the wording."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/context-53-4/"
+      },
+      {
+        "label": "Compare Quran 53:3",
+        "href": "/quran/53/3/#tafsir"
+      },
+      {
+        "label": "Al-Kāfī · 1/4/52/1",
+        "href": "/turath/reports/thaqalayn-1-4-52-1/"
+      },
+      {
+        "label": "Ṣaḥīḥ Muslim · 2363",
+        "href": "/turath/reports/muslim-2363/"
+      },
+      {
+        "label": "Sunan Abī Dāwūd · 3646",
+        "href": "/turath/reports/abudawud-3646/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      },
+      {
+        "label": "Imam ʿAlī",
+        "href": "/timeline/household/ali/"
+      }
+    ]
+  },
+  "69:44": {
+    "title": "False attribution to God: a hypothetical warning",
+    "context": "The preceding verses identify the conveyed message and reject attribution to poet or diviner. 69:44–47 state a hypothetical consequence if the commissioned messenger were to invent statements attributed to God. The conditional is not a report that this occurred.",
+    "sunni": "Ibn Kathīr interprets the condition as hypothetical alteration or addition to divine speech and attribution to God. The following consequence underscores that the messenger did not fabricate revelation.",
+    "shia": "Nūr connects the false-ascription expression to divine power and the seriousness of the hypothetical. Al-Mīzān identifies the messenger in context as Muḥammad and distinguishes attribution to a messenger as conveyer from authorship; the conditional concerns a true commissioned messenger, not a universal historical diagnostic for every claimant.",
+    "test": "Bukhārī 107 reports al-Zubayr’s caution about attributing sayings to the Prophet; its Arabic does not explicitly include the adverb rendered intentionally in parentheses in English. Al-Nuʿmānī 22/2/4/10 attributes a classification of unreliable and reliable reports to ʿAlī, with explicit deliberate fabrication wording and an abbreviated chain. These concern transmission about the Prophet, not the Prophet hypothetically attributing false words to God. Compare exact wordings and obtain the preceding chain and named grade; neither proves a specific textual alteration or that a person’s death diagnoses false prophecy.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "69:44 · grouped commentary",
+        "url": "https://quran.com/69:44/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 18, Sūrat al-Ḥāqqa, 69:44–47",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-18/surah-al-haqqa-chapter-69"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "69:38–52 · commentary at 69:44",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=69&vr=44"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "107",
+        "url": "https://sunnah.com/bukhari:107"
+      },
+      {
+        "name": "Kitāb al-Ghayba · al-Nuʿmānī",
+        "locator": "22/2/4/10",
+        "url": "https://thaqalayn.com/hadith/22/2/4/10"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-69-44",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: The author differentiates messenger as conveyer from author of the discourse and reads the threat as a conditional involving the commissioned messenger. It is not generalized to an empirical test of all false claimants."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/context-69-44/"
+      },
+      {
+        "label": "Compare Quran 53:4",
+        "href": "/quran/53/4/#tafsir"
+      },
+      {
+        "label": "Ṣaḥīḥ al-Bukhārī · 107",
+        "href": "/turath/reports/bukhari-107/"
+      },
+      {
+        "label": "Kitāb al-Ghayba · al-Nuʿmānī · 22/2/4/10",
+        "href": "/turath/reports/thaqalayn-22-2-4-10/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      },
+      {
+        "label": "Imam ʿAlī",
+        "href": "/timeline/household/ali/"
+      }
+    ]
+  },
+  "33:32": {
+    "title": "Conditional distinction: the wives and moral responsibility",
+    "context": "The wives of the Prophet are directly addressed in the feminine plural. Verse 33:32 conditions their distinction on reverence for God and describes appropriate speech; 33:33 continues obligations before its purification clause. The grammatical and historical scope of that latter clause is a separate question.",
+    "sunni": "Ibn Kathīr discusses the special standards expected of the wives, then argues that they are included in the household because of the context, while also admitting the Prophet’s relatives identified in the cloak reports. This is an inclusive reading, not a denial of the four relatives’ inclusion.",
+    "shia": "Nūr highlights the conditional character of distinction and proper conduct. Al-Ṭabrisī likewise treats merit as conditional and argues, regarding the adjacent purification clause, for a restricted referent on the basis of the reported cloak gathering and change in address. Neither author derives exemption from responsibility for the wives from proximity.",
+    "test": "Muslim 2424, through ʿĀʾisha, describes the Prophet gathering ʿAlī, Fāṭimah, Ḥasan and Ḥusayn and reciting the purification clause. Tirmidhī 3787 names ʿUmar ibn Abī Salama as witness to the gathering at his mother’s house. The two reports concern 33:33, not a reported occasion of 33:32; the selection is significant but the distinction between inclusion and exclusive referent must be argued. Test conditional rank independently of the doctrine of purification.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "33:32 · grouped commentary",
+        "url": "https://quran.com/33:32/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 14, §4, 33:32–34",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-14/section-4-ahlul-bayt-divinely-made-pure"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-bayān · Arabic digital edition",
+        "locator": "33:32–35 · commentary at 33:32",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=33&vr=32"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "2424",
+        "url": "https://sunnah.com/muslim:2424"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī",
+        "locator": "3787",
+        "url": "https://sunnah.com/tirmidhi:3787"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "majma-33-32",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: The commentary discusses the qualification of distinction by righteousness, appropriate speech and the contrasting interpretive positions on the purification clause that follows. The condition in 32 does not itself identify that clause’s full referent."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/context-33-32/"
+      },
+      {
+        "label": "Compare Quran 33:33",
+        "href": "/quran/33/33/#tafsir"
+      },
+      {
+        "label": "Ṣaḥīḥ Muslim · 2424",
+        "href": "/turath/reports/muslim-2424/"
+      },
+      {
+        "label": "Jāmiʿ al-Tirmidhī · 3787",
+        "href": "/turath/reports/tirmidhi-3787/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      },
+      {
+        "label": "Fāṭimah",
+        "href": "/timeline/household/fatima/"
+      },
+      {
+        "label": "Imam ʿAlī",
+        "href": "/timeline/household/ali/"
+      }
+    ]
+  },
+  "33:34": {
+    "title": "Remembering revealed signs and wisdom in the homes",
+    "context": "Verse 33:34 returns to feminine plural address and commands remembering what is recited in the homes, after the purification clause. The location of revelation gives a responsibility to remember, not in itself an exclusive teaching office or a guarantee of every later attribution.",
+    "sunni": "Ibn Kathīr interprets the instruction as practice of the Quran and Sunna and gratitude for revelation in the households. He uses the surrounding address as evidence for including the wives in the household, and also recognizes the Prophet’s kin. His argument should be distinguished from the actual clause in 33:34.",
+    "shia": "Nūr considers remembrance and transmission, and alternative meanings of wisdom, preferring a Quran-focused reading on the basis of the recitation wording. Al-Ṭabrisī treats the return to the wives as significant and discusses remembering the revelation, including the interpretation of Quran and prophetic teaching. The commentaries differ on the scope of wisdom and the implication of the preceding clause.",
+    "test": "Tirmidhī 3787 gives an exchange with Umm Salama and distinguishes those gathered under the cloak from her place; the displayed Arabic answer affirms goodness, not a literal comparative ranking against them. Al-Tirmidhī calls the route gharīb and Darussalam grades it ṣaḥīḥ. Muslim 2424 has a different named witness and lacks this exchange. Neither directly explains 33:34. Assess independently the change in pronouns, the precise wording of the cloak reports and any separate evidence about authority to teach.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "33:34 · grouped commentary",
+        "url": "https://quran.com/33:34/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 14, §4, 33:32–34",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-14/section-4-ahlul-bayt-divinely-made-pure"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-bayān · Arabic digital edition",
+        "locator": "33:32–35 · commentary at 33:34",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=33&vr=34"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī",
+        "locator": "3787",
+        "url": "https://sunnah.com/tirmidhi:3787"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "2424",
+        "url": "https://sunnah.com/muslim:2424"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "majma-33-34",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: The author returns to the wives as addressees, discusses remembrance, revelation and wisdom, and distinguishes their obligations from the disputed scope of the preceding purification address."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/context-33-34/"
+      },
+      {
+        "label": "Compare Quran 33:33",
+        "href": "/quran/33/33/#tafsir"
+      },
+      {
+        "label": "Jāmiʿ al-Tirmidhī · 3787",
+        "href": "/turath/reports/tirmidhi-3787/"
+      },
+      {
+        "label": "Ṣaḥīḥ Muslim · 2424",
+        "href": "/turath/reports/muslim-2424/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      },
+      {
+        "label": "Fāṭimah",
+        "href": "/timeline/household/fatima/"
+      },
+      {
+        "label": "Imam ʿAlī",
+        "href": "/timeline/household/ali/"
+      }
+    ]
   }
 }
