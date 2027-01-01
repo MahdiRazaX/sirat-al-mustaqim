@@ -717,4 +717,125 @@ export const scopeWordGuides:Record<string,Guide>={
   test:"Compare the exact transmitted accounts and their chronological claims, without treating this religious-historical study as health or dietary guidance.",
   further:[close("2:187")]
  },
+ "travel-prayer":{
+  heading:"Does the fear clause restrict every shortened prayer?",
+  count:"Taqṣurū at 4:101:9 is a plural subjunctive after the subordinating particle at word 8. The explicit fear clause begins at word 12; the permission and its condition must be interpreted together.",
+  context:[["4:101","Travel and fear are both present in the sentence. The verb describes shortening rather than the independent question of whether prayers share a performance time.",9],["4:102","The adjacent verse prescribes congregational prayer in danger; the specific setting cannot by itself settle the rule for ordinary travel."]],
+  sunni:{text:"Ibn Kathīr distinguishes changing circumstances of travel and cites Muslim 686a: Yaʿlā asks ʿUmar about fear no longer being present, and ʿUmar relates the Prophet's answer. This is one nested testimony, not independent reports from both men.",sources:select("4:101",0,4)},
+  shia:{text:"Nūr likewise treats shortening as applicable beyond the dangerous occasion. Al-Ṭūsī discusses safe travel in the verified alternate Arabic volume 3, p. 307. Tahdhīb 43/2/7/12 and al-Faqīh 34/1/59/1 address safe travel and the permissive wording; the latter compares the phrasing of 2:158. The legal force of an exemption is interpreted, not determined by tense alone.",sources:select("4:101",1,3,5,6)},
+  inference:"The proposition about safe travel is supported by transmitted explanations. The word itself does not prescribe a distance or turn a permission into an obligation.",
+  challenge:"A reading restricted to the literal fear condition must account for Yaʿlā's explicit question. A reading extending the permission must still explain that condition rather than omit it.",
+  test:"Separate the evidence for permission in safe travel from the legal question of obligation and the criteria for a journey; no personal ruling is offered.",
+  further:[close("4:101"),compare("prayer-leadership","Compare congregational leadership"),compare("combined-prayers","Compare prayer times")]
+ },
+ "hurr-prayer":{
+  heading:"Is a congregation a political oath?",
+  count:"Faltaqum at 4:102:7 contains the result particle and imperative lām with a third-person feminine singular jussive. The grammatical subject is the group, not the individual addressed as prayer leader.",
+  context:[["4:102","The instruction concerns worship with the Messenger in danger. A political oath would be a different act.",7],["48:10","Pledge vocabulary identifies a distinct action and addressee."]],
+  sunni:{text:"Ibn Kathīr and Bukhārī 942 discuss prayer in danger, not political accession. Al-Ṭabarī's Al-Aʿlamī Arabic history 4/303 records communal worship involving al-Ḥurr and al-Ḥusayn; the previously checked continuation at 4/304 distinguishes their orders from that shared worship.",sources:[...select("4:102",0,3),["Al-Ṭabarī · Tārīkh, Al-Aʿlamī · 4/303–304","https://ablibrary.net/book_content/b/6254/303"]]},
+  shia:{text:"Nūr explains prayer in the immediate setting; Tahdhīb 43/2/7/10 is a separate ritual report. The existing Karbala dossier locates al-Mufīd, Dār al-Mufīd, al-Irshād 2/79–80, as a parallel historical witness; p. 79 was unavailable on this fresh retrieval. Near-identical accounts need a dependence check, rather than being counted as two independent eyewitnesses.",sources:[...select("4:102",1,4),["Al-Mufīd · al-Irshād · 2/79–80 (registered historical locator)","https://ablibrary.net/book_content/b/4068/79?lang=ar"]]},
+  inference:"Shared worship can manifest recognition of religious standing without converting that respect into a transfer of command.",
+  challenge:"A sympathetic act can precede a change of allegiance. Neither the grammatical command nor the ritual narration proves when such a change occurred.",
+  test:"An explicit pledge or other independently traced evidence of changed allegiance would distinguish the competing historical claims.",
+  further:[close("4:102"),compare("hurr-return","Compare the reported change of allegiance"),compare("prayer-leadership","Compare the succession inference")]
+ },
+ "hurr-return":{
+  heading:"What does the prohibition of despair establish about a person?",
+  count:"Taqnaṭū at 39:53:8 is a second-person plural jussive after a prohibitive particle. The addressees have wronged themselves; the construction does not name a historical person.",
+  context:[["39:53","The command opens hope for wrongdoers, not an archival statement of a person's conduct.",8],["39:54","The invitation to turn back and submit follows the assurance; hope and return are connected but not identical claims."]],
+  sunni:{text:"Ibn Kathīr reads the passage as an invitation to repentance, including those guilty of great wrongdoing. Bukhārī 4810 relates Ibn ʿAbbās's occasion account. Al-Ṭabarī 4/325 is the registered historical locator for al-Ḥurr's reported repentance; it could not be reopened here.",sources:[...select("39:53",0,4),["Al-Ṭabarī · Tārīkh · 4/325 (registered locator)","https://ablibrary.net/book_content/b/6254/325"]]},
+  shia:{text:"Nūr expressly discusses the prohibitive form and links forgiveness with turning back. Al-Kāfī 2/1/191/12 concerns repentance, not al-Ḥurr. Al-Mufīd's Arabic al-Irshād 2/99–100 gives a historical account of the changed allegiance; it is not an exegetical report on this verse or an independently graded statement of divine judgment.",sources:[...select("39:53",1,5),["Al-Mufīd · al-Irshād · 2/99–100","https://ablibrary.net/book_content/b/4068/99?lang=ar"]]},
+  inference:"The ethical analogy explains why a reversal is meaningful; the historical evidence for changed conduct is a separate claim, not a deduction from the Quran.",
+  challenge:"An ethical principle cannot establish an individual's inward state or final judgment. Earlier sympathy and later change are not contradictory propositions.",
+  test:"Look for an independent account of the change of allegiance; repeated literary details may descend from one account.",
+  further:[close("39:53"),compare("hurr-prayer","Compare public worship and allegiance")]
+ },
+ "ashura-eve":{
+  heading:"Does the night noun explain the purpose of a request?",
+  count:"Al-layli at 73:20:9 is genitive, dependent on the preceding measure of two-thirds. The alternative measures and later concessions belong to the devotional context.",
+  context:[["73:20","Time spent in worship is the setting; the verse also acknowledges the difficulty of measuring it and varying circumstances.",9],["73:2","The opening command concerns standing in worship during the night; it contains no historical negotiation terms."]],
+  sunni:{text:"Ibn Kathīr reads the closing verse in relation to the earlier night vigil. Muslim 746a records ʿĀʾishah's recollection of that practice. Al-Ṭabarī, Al-Aʿlamī 4/316, represents the later Karbala request as one for worship; it is a historical narrative rather than an interpretation of the Quran's night noun.",sources:[...select("73:20",0,3),["Al-Ṭabarī · Tārīkh · 4/316","https://ablibrary.net/book_content/b/6254/316"]]},
+  shia:{text:"Nūr reads the final verse as a relaxation of the vigil, while Tahdhīb 43/2/1/87 is a devotional accommodation report. Al-Mufīd 2/91 is the registered parallel historical locator for worship; the page did not reopen here. Neither source supplies an independently authenticated assent to surrender.",sources:[...select("73:20",1,4),["Al-Mufīd · al-Irshād · 2/91 (registered locator)","https://ablibrary.net/book_content/b/4068/91?lang=ar"]]},
+  inference:"A request for time to worship is intelligible in the Quranic devotional framework. It is not the same proposition as agreeing to a demand.",
+  challenge:"Worship need not have been the only use of the interval. A stated reason does not establish every private intention or a political agreement.",
+  test:"Seek a distinct, explicitly attributed statement accepting the proposed terms rather than infer one from a devotional request.",
+  further:[close("73:20"),compare("negotiation-terms","Compare the disputed offer")]
+ },
+ "water-order":{
+  heading:"Does hostility change the requirement to act justly?",
+  count:"Shanaʾānu at 5:8:11 is a nominative noun functioning as the subject of the emphatic negative construction at word 10, not a permission granted to a hostile group.",
+  context:[["5:8","The underlying reason for prejudice is distinguished from the command to act justly.",11],["5:2","The parallel warning relates hostility to transgression in a different immediate setting."]],
+  sunni:{text:"Ibn Kathīr applies the prohibition to unjust conduct even toward opponents; Bukhārī 2587 illustrates the different issue of fair testimony. Al-Ṭabarī's Arabic history 4/311 records a deliberate restriction of water access at Karbala; the ethical verse does not itself attest that order.",sources:[...select("5:8",0,3),["Al-Ṭabarī · Tārīkh · 4/311","https://ablibrary.net/book_content/b/6254/311?lang=ar"]]},
+  shia:{text:"Nūr treats justice as an obligation despite animosity; Kāfī 2/4/1/2 supplies an independent ethical comparison, not a Karbala witness. Al-Mufīd, al-Irshād 2/86, preserves a similar historical account. Its close correspondence to al-Ṭabarī prevents treating the two books as two certified independent witnesses.",sources:[...select("5:8",1,6),["Al-Mufīd · al-Irshād · 2/86","https://ablibrary.net/book_content/b/4068/86?lang=ar"]]},
+  inference:"The justice instruction supplies a standard for appraisal. A deliberate restriction and natural scarcity are distinct historical explanations; neither is encoded in this noun.",
+  challenge:"A reported denial of access does not establish the personal experience of every individual. The historical evidence and the general ethical rule must remain separate.",
+  test:"An early independently traced account explaining the restriction differently would bear on the historical claim; the ethical requirement would remain.",
+  further:[close("5:8"),compare("context-5-8","Compare the justice command"),compare("context-4-135","Compare testimony despite interests")]
+ },
+ "absence-birth":{
+  heading:"Can a plural promise establish the birth of one person?",
+  count:"Wa-najʿalahum at 28:5:9 is first-person plural subjunctive with a plural object suffix. The preceding promise identifies a group described as oppressed.",
+  context:[["28:5","The verse names a collective reversal; it contains neither an individual birth date nor a personal name.",9],["28:4","The historical narrative identifies Pharaoh and oppression before the promise."]],
+  sunni:{text:"Ibn Kathīr treats the surrounding verses as the reversal of Pharaoh's oppression of the Israelites. Abū Dāwūd 4284, Umm Salamah through Saʿīd ibn al-Musayyab, is graded ṣaḥīḥ by al-Albānī; it identifies descent through Fāṭimah, not an observed birth.",sources:[...select("28:5",0),["Sunan Abī Dāwūd · 4284 · Book 38 report 6","https://sunnah.com/abudawud/38/6"]]},
+  shia:{text:"Nūr presents both the historical reversal and a recurring application. Kāfī 1/4/80/5 predicts doubt about birth (Majlisī, Mirʾāt 4/39: majhūl; not selected by Behbūdī). In contrast Kamāl al-Dīn 39/2/40/1 attributes a birth account to Ḥakīmah, with an analogy to the mother of Moses; no individual grade is verified here. Prediction and claimed observation are distinct.",sources:[...select("28:5",1,2,3),["Al-Kāfī · 1/4/80/5","https://thaqalayn.com/hadith/1/4/80/5"]]},
+  inference:"The promise can support a theological typology of deliverance. Establishing a particular birth requires independently evaluated dated testimony.",
+  challenge:"A later prediction and later doubt cannot supply independent confirmation unless dating and dependence are established; the claimed witness deserves separate evaluation.",
+  test:"Trace the Ḥakīmah report's upper route and compare dated independent household records; distinguish what they attest from a typological application.",
+  further:[close("28:5"),compare("occultation","Compare the interpretive application"),compare("earth-inheritance","Compare the collective promise"),compare("jaail","Compare divine appointment")]
+ },
+ "kufa-court":{
+  heading:"Can shared family identity merge different witnesses' words?",
+  count:"Al-bayti at 33:33:23 is the genitive second term following the accusative ahla at word 22. The phrase identifies a household, not a speaker at a later court.",
+  context:[["33:33","The change to masculine plural in the purification clause and the construct phrase matter to identification, not to the reconstruction of a historical quotation.",23],["11:73","The household expression is also used in a distinct family narrative."]],
+  sunni:{text:"Ibn Kathīr includes the wives in the surrounding address and transmits the cloak account. Muslim 2424 attributes that account to ʿĀʾishah. The previously verified Bukhārī 3748 names Anas in the later court account, but the page did not reopen here; its attribution must not be transferred to a different speaker.",sources:[...select("33:33",0,2),["Ṣaḥīḥ al-Bukhārī · 3748 (registered locator)","https://sunnah.com/bukhari:3748"]]},
+  shia:{text:"Nūr distinguishes the purification clause and the household in its discussion; Kāfī 1/4/64/1 relates Abū Baṣīr's attributed interpretation (Majlisī grades both chains ṣaḥīḥ, Mirʾāt 3/213). Al-Mufīd, al-Irshād 2/114–115, names Zayd ibn Arqam in the court narrative. Shared family significance does not make the reports a single quotation.",sources:[...select("33:33",1,3),["Al-Mufīd · al-Irshād · 2/114–115","https://ablibrary.net/book_content/b/4068/114?lang=ar"]]},
+  inference:"The household phrase explains why recognition of the Prophet's family matters. It supplies no license to combine speeches attributed to different people.",
+  challenge:"The witnesses might have taken part in the same occasion. That possibility alone does not prove that either spoke the other's words or that both versions are independent.",
+  test:"An independently preserved account identifying both speakers and distinguishing their words would permit a more precise comparison.",
+  further:[close("33:33"),compare("purification","Compare household identification"),compare("mahdi-lineage","Compare family and individual identification")]
+ },
+ "mahdi-lineage":{
+  heading:"Does household membership uniquely identify a descendant?",
+  count:"Ahla at 33:33:22 is an accusative noun in a construct with genitive al-bayti at word 23. The collective phrase does not express a genealogy.",
+  context:[["33:33","The purification clause identifies the household in context; no future descendant is individually named.",22],["11:73","The same household terminology in Abraham's narrative confirms that the expression is relational, not a personal name."]],
+  sunni:{text:"Ibn Kathīr discusses the surrounding wives and cloak reports. Abū Dāwūd 4284, through ʿAlī ibn Nufayl, Saʿīd ibn al-Musayyab and Umm Salamah, specifies descent from Fāṭimah; the displayed al-Albānī grade is ṣaḥīḥ. That narrows the family but is not a twelve-person list.",sources:[...select("33:33",0,2),["Sunan Abī Dāwūd · 4284 · Book 38 report 6","https://sunnah.com/abudawud/38/6"]]},
+  shia:{text:"Nūr argues for the distinguished household. Kāfī 1/4/126/1 attributes a more specific succession list to al-Khiḍr via Abū Jaʿfar al-Thānī (al-Jawād), through Abū Hāshim Dāwūd ibn al-Qāsim al-Jaʿfarī; Majlisī grades it ṣaḥīḥ (Mirʾāt 6/203), while Behbūdī did not select it. The additional names are separate transmitted evidence rather than the linguistic consequence of ahl.",sources:[...select("33:33",1,3),["Al-Kāfī · 1/4/126/1","https://thaqalayn.com/hadith/1/4/126/1"]]},
+  inference:"The Sunni report and the Twelver succession report describe different levels of specificity. A recipient's lineage and separately established identity should not be conflated.",
+  challenge:"Even a securely transmitted family restriction is compatible with more than one descendant. A detailed list needs its own dating and transmission checks.",
+  test:"An independently traced report naming the parent and identifying the person with the same promised deliverer would bear directly on the inference.",
+  further:[close("33:33"),compare("purification","Compare household identity"),compare("mahdi-name","Compare the patronymic question"),compare("absence-birth","Compare historical birth testimony")]
+ },
+ "earth-inheritance":{
+  heading:"Does the object pronoun restrict the promise to one event?",
+  count:"Yarithuhā at 21:105:10 is a third-person masculine singular imperfect verb with a feminine singular object suffix. Its subject follows: God's righteous servants.",
+  context:[["21:105","The suffix returns to the earth mentioned immediately before it. The Quran specifies righteousness rather than a personal genealogy.",10],["28:5","The promise to the oppressed is another collective construction in a specific narrative."]],
+  sunni:{text:"Ibn Kathīr connects the inheritance with righteous servants and discusses its earthly and final dimensions, including the Ibn ʿAbbās explanation. Muslim 2889a from Thawbān concerns the reach of the community, not a named heir of 21:105.",sources:select("21:105",0,5)},
+  shia:{text:"Nūr treats the promise as fulfilled in the righteous and relates the Mahdi application. Al-Ṭabrisī reports an application attributed to al-Bāqir; the commentary attributed to al-Qummī has a related gloss. These are exegetical witnesses, not an independently established individual grade or an exclusive temporal specification.",sources:select("21:105",1,2,3,4)},
+  inference:"A particular future fulfilment can be proposed as an application of the promise without erasing its broader subject or Qurʾanic historical parallels.",
+  challenge:"The pronoun identifies its object; it cannot identify the time of fulfilment, the precise agent or every application. The alternative final inheritance remains an interpretive possibility.",
+  test:"Compare early reports explicitly delimiting earthly and final fulfilment, including attribution and whether the reported application is exclusive.",
+  further:[close("21:105"),compare("absence-birth","Compare the collective promise"),compare("occultation","Compare future application")]
+ },
+ "wudu-feet":{
+  heading:"Which verb governs the feet in the two recitations?",
+  count:"Wa-arjulakum at 5:6:15 is accusative in the displayed Corpus analysis. Word 14 is genitive after bi; word 13 is the imperative to wipe. A recitation with genitive ending is not a digital alteration.",
+  context:[["5:6","The instruction to wash at word 8 precedes the instruction to wipe. The accusative or genitive relation of the feet has competing syntactic explanations.",15],["5:6","The bāʾ construction marks the heads; the syntactic relation and the surface ending are distinguishable.",14],["4:43","Dry ablution is a different provision, so its wiping command does not settle washing versus wiping the feet."]],
+  sunni:{text:"Ibn Kathīr argues for washing bare feet, distinguishing wiping footwear. Bukhārī 159 transmits Ḥumrān's demonstration report from ʿUthmān; the parallel in Ibn Kathīr is not an independent Ḥumrān witness. The reported practice is evidence separate from the grammar.",sources:select("5:6",0,3)},
+  shia:{text:"Nūr reads wiping of head and feet. Al-Ṭūsī explains the genitive by conjunction to the surface form and accusative by conjunction to the syntactic object of wiping. Kāfī 3/1/19/4 and 3/1/22/5 share Zurārah from al-Bāqir through Ḥarīz and Ḥammād; Majlisī grades the former ka-l-ṣaḥīḥ (13/96), the latter ḥasan ka-l-ṣaḥīḥ (13/112). Behbūdī selects both as ṣaḥīḥ. They address different propositions and are not independent lower routes.",sources:select("5:6",1,2,4,5)},
+  inference:"Both recited endings can be interpreted in more than one syntactic way. Resolving the legal question requires comparing the recitations, grammatical arguments, and distinct transmitted practices.",
+  challenge:"An unvocalized concordance cannot distinguish the case endings. Nor does a report specifically about footwear establish the practice for bare feet.",
+  test:"Compare precisely identified recitation traditions and independently transmitted demonstrations of bare-foot ablution; no practical ruling is offered.",
+  further:[close("5:6"),compare("dry-ablution","Compare the substitute purification")]
+ },
+ "negotiation-terms":{
+  heading:"Is a report of terms the same as a speaker's offer?",
+  count:"Bi-nabaʾin at 49:6:7 consists of a preposition and an indefinite genitive noun. Word 8 gives the verification instruction. The noun does not identify the originator or a direct witness.",
+  context:[["49:6","The requirement to investigate information before acting depends on the provenance of a report.",7],["24:15","The earlier warning about perpetuating assertions without knowledge is another evidentiary principle."]],
+  sunni:{text:"Ibn Kathīr interprets investigation before acting; Muslim 2771 concerns a different exoneration report. The registered Al-Aʿlamī Tārīkh 4/312–313 contrasts the reported offer with ʿUqbah ibn Simʿān's denial; a fresh retrieval of p. 313 failed. The depositions must not be collapsed into one accepted transcript.",sources:[...select("49:6",0,4),["Al-Ṭabarī · Tārīkh · 4/312–313 (registered locator)","https://ablibrary.net/book_content/b/6254/313"]]},
+  shia:{text:"Nūr discusses investigation and the reported occasion. Kāfī 2/1/72/3 concerns truthfulness and is not a witness to Karbala. Al-Mufīd, al-Irshād 2/87, preserves a letter attributing a set of proposals to the parties. The distinction between an officer reporting terms and the actual other party's words is critical.",sources:[...select("49:6",1,5),["Al-Mufīd · al-Irshād · 2/87","https://ablibrary.net/book_content/b/4068/87?lang=ar"]]},
+  inference:"Verification requires distinguishing heard speech, an attributed proposal and a conflicting witness. The verse cannot recover a private conversation.",
+  challenge:"An explicit denial is material contrary evidence, but the witness may not have heard every exchange. A report of negotiations is not proof of the exact terms.",
+  test:"An independently authenticated authorized statement or witness to the actual offer would test the disputed claim; no merged transcript is justified.",
+  further:[close("49:6"),compare("kufa-letters","Compare verification of news"),compare("ashura-eve","Compare the devotional request")]
+ },
 };

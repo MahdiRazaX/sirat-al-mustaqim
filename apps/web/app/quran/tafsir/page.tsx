@@ -28,7 +28,7 @@ const subjects=[
  ["The Hour, Jesus and the Qāʾim",["7:187","4:159","43:61"]],
  ["Oppression, justice, allegiance and lineage",["28:4","5:56","4:40","4:97","48:10","33:5"]],
  ["Prophetic speech, kin and household responsibilities",["26:214","26:215","53:3","53:4","69:44","33:32","33:34"]],
- ["Purification, prayer and fasting",["4:43","17:78","4:101","4:102","73:20","2:187"]],
+ ["Purification, prayer and fasting",["5:6","4:43","17:78","4:101","4:102","73:20","2:187"]],
  ["The opening prayer, righteousness and repentance",["1:5","1:6","1:7","2:177","2:186","39:53"]],
  ["Divine appointment",["2:30","2:124","38:26"]],
  ["The Prophet’s household",["3:61","5:55","33:33","42:23"]],

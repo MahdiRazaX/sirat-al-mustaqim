@@ -18,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,138);
+ assert.equal(rows.filter(r=>r.note).length,139);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -443,7 +443,7 @@ test("all remaining supplemental source leads have verse-specific readings witho
 test("eight Imam focal readings are new, bilateral, exact and preserve previous supplemental audits",()=>{
  const refs=["58:12","3:134","39:18","2:164","19:12","41:17","18:19","11:46"] as const;
  assert.equal(Object.keys(imamNotes).length,8);
- assert.equal(Object.keys(previousNotes).length,87);
+ assert.equal(Object.keys(previousNotes).length,88);
  for(const ref of refs){
   assert.ok(!Object.hasOwn(previousNotes,ref),ref);
   const n=notesByVerse[ref];
@@ -618,4 +618,15 @@ test("all existing thematic guides have unique close readings for every linked p
  assert.match(notesByVerse["3:104"].test,/Abū Saʿīd.*rather than Abū Hurayrah/);
  assert.match(notesByVerse["3:104"].sunni,/ḥasan/);
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("5:6 separately locates the two grammar arguments and the shared Zurārah routes",()=>{
+ const n=notesByVerse["5:6"];
+ assert.ok(n.sources.some(x=>x.url==="https://sunnah.com/bukhari:159"));
+ assert.ok(n.sources.some(x=>x.url==="https://thaqalayn.com/hadith/3/1/19/4"));
+ assert.ok(n.sources.some(x=>x.url==="https://thaqalayn.com/hadith/3/1/22/5"));
+ assert.match(n.test,/not two independent lower routes/);
+ assert.match(n.test,/13\/96.*13\/112/);
+ assert.match(n.editionNote??"",/not an allegation of a changed Quran text/);
+ assert.ok(n.related?.some(x=>x.href==="/dalalah/wudu-feet/"));
 });

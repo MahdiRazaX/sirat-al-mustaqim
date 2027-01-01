@@ -5689,5 +5689,73 @@
         "note": "In-context Arabic reading: Al-Mīzān prefers reading Jesus’s miraculous origin and revival of the dead as a demonstration of resurrection; it considers the descent interpretation and mentions another proposed antecedent. Its report discussion linking 43:57 to ʿAlī cannot establish that the entire disputed context or every later verse has that same referent."
       }
     ]
+  },
+  "5:6": {
+    "title": "Washing or wiping the feet: what does the syntax of 5:6 establish?",
+    "context": "The verse distinguishes an imperative to wash from an imperative to wipe, followed by provisions for full purification and dry ablution. At 5:6:15 the Corpus marks arjulakum accusative in the displayed reading; at word 14 the preposition bi gives the heads a genitive ending. A genitive recitation of the feet is also discussed in classical exegesis. The question of which verb governs the noun cannot be solved by removing the vocalization.",
+    "sunni": "Ibn Kathīr's English abridgment argues for washing bare feet, considering the recitations and attributed practices; wiping footwear is treated separately. Bukhārī 159 (book 4, report 25) relates Ḥumrān observing ʿUthmān's ablution and ʿUthmān's attribution of a corresponding practice to the Prophet. Ibn Kathīr's use of the Ḥumrān explanation is not an independent second witness to the same demonstration.",
+    "shia": "Nūr interprets the verse as wiping part of the head and feet, and relates the direction of washing the arms to the practice of the Ahlul Bayt. Al-Ṭūsī, al-Tibyān volume 3 pp. 454–456, takes the genitive as conjunction to the surface form of the heads and the accusative as conjunction to the syntactic object of the wiping verb; he argues against reverting to the more remote washing verb. Kāfī 3/1/19/4 attributes to al-Bāqir an explicit explanation of the bāʾ and the feet; 3/1/22/5 addresses the sequence as a distinct proposition.",
+    "test": "Bukhārī 159 has ʿAbd al-ʿAzīz ibn ʿAbd Allāh al-Uwaysī → Ibrāhīm ibn Saʿd → Ibn Shihāb → ʿAṭāʾ ibn Yazīd → Ḥumrān → ʿUthmān. The two Kāfī reports have parallel upper paths from ʿAlī ibn Ibrāhīm through his father and Muḥammad ibn Ismāʿīl through al-Faḍl ibn Shādhān, converging at Ḥammād (named ibn ʿĪsā in 19/4), then Ḥarīz → Zurārah → al-Bāqir. Majlisī grades 19/4 ka-l-ṣaḥīḥ (Mirʾāt 13/96) and 22/5 ḥasan ka-l-ṣaḥīḥ (13/112); Behbūdī selects each as ṣaḥīḥ (1/186–187 and 1/189–190). These are not two independent lower routes. The ʿUthmān demonstration is substantive contrary evidence to an exclusive bare-foot wiping claim; the attributed al-Bāqir explanation is contrary evidence to treating the syntax as unambiguously washing. Compare independent early demonstrations and the actual recitation traditions before extending either legal conclusion.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "5:6 · ablution, bare feet and footwear",
+        "url": "https://quran.com/5:6/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4 §2 · 5:6 · wiping and purification",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-2-surah-al-maidah-verses-6-11-special-cleanliness-prayer-equity-enjoined"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Najaf Desert Library Arabic digital edition",
+        "locator": "Vol. 3 pp. 454–456 · syntactic argument, especially p. 455",
+        "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D8%A7%D9%86-%D9%81%D9%8A-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86/v/3/p/455"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "159 · Book 4 report 25 · Ḥumrān and ʿUthmān",
+        "url": "https://sunnah.com/bukhari:159"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English",
+        "locator": "3/1/19/4 · Zurārah, explanation of wording; Majlisī Mirʾāt 13/96, Behbūdī 1/186–187",
+        "url": "https://thaqalayn.com/hadith/3/1/19/4"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English",
+        "locator": "3/1/22/5 · Zurārah, order; Majlisī Mirʾāt 13/112, Behbūdī 1/189–190",
+        "url": "https://thaqalayn.com/hadith/3/1/22/5"
+      },
+      {
+        "name": "Quranic Arabic Corpus · morphology",
+        "locator": "5:6:13–16 · imperative and case analysis of the displayed reading",
+        "url": "https://corpus.quran.com/wordbyword.jsp?chapter=5&verse=6"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The digital English Ibn Kathīr abridgment and the displayed Arabic al-Tibyān passage were used; the Arabic Ibn Kathīr mirror was not available when opened. The Corpus annotates one displayed reading; recitational variation is not an allegation of a changed Quran text. Grades are attributed to their named compilers as displayed; no independent print-grade certification or practical religious ruling is claimed.",
+    "related": [
+      {
+        "label": "Word study · case and governing verb",
+        "href": "/dalalah/wudu-feet/"
+      },
+      {
+        "label": "Compare the ablution evidence",
+        "href": "/mizan/wudu-feet/"
+      },
+      {
+        "label": "Ḥumrān's transmitted demonstration",
+        "href": "/turath/reports/bukhari-159/"
+      },
+      {
+        "label": "Imam al-Bāqir",
+        "href": "/timeline/household/baqir/"
+      },
+      {
+        "label": "Substitute purification · 4:43",
+        "href": "/quran/4/43/#tafsir"
+      }
+    ]
   }
 }
