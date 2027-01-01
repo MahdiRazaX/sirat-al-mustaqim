@@ -268,6 +268,8 @@ for(const width of [320,390,1280,1440]){
   await expect(page.getByRole("heading",{level:1})).toContainText("Zechariah");
   await page.goto("/dalalah/context-20-30/");
   await expect(page.locator('aside a[href="/dalalah/manzilah/"]')).toBeVisible();
+  await page.locator('aside a[href="/dalalah/manzilah/"]').click();
+  await expect(page.locator('aside a[href="/dalalah/context-20-30/"]')).toBeVisible();
  });
 }
 
