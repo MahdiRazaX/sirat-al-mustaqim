@@ -74,12 +74,25 @@ export const mainWords=[
   ["context-33-34", "Wa-udhkur'na", "And remember", "Household and transmission"],
   ["context-33-6", "Ummahātuhum", "Their mothers", "Household and legal analogy"],
   ["context-4-7", "Naṣīb", "A share", "Fadak and inheritance"],
+  ["context-5-13", "Naqḍihim", "Their breaking", "Covenant accountability"],
+  ["context-5-3", "Akmaltu", "I completed", "Completion and chronology"],
+  ["context-5-56", "Yatawalla", "Takes as ally", "Allegiance and consequence"],
+  ["context-69-44", "Taqawwala", "False attribution", "Conditional revelation warning"],
+  ["context-7-142", "Ukhlufnī", "Take my place", "Aaron’s deputyship"],
+  ["prophetic-choice", "Al-amr", "Command or affair", "Delegated authority"],
+  ["prayer-leadership", "Al-ṣalāta", "The prayer", "Prayer and responsibility"],
+  ["mawla-meaning", "Balligh", "Convey", "Ghadīr wording and occasion"],
+  ["two-trusts-words", "Wa-iʿtaṣimū", "Hold firmly", "Book and household"],
+  ["household-heirs", "Al-arḥām", "Blood relationships", "Kinship and office"],
+  ["delegation-rank", "Wa-anfusanā", "And ourselves", "Mubāhalah and representation"],
+  ["pledge-kinship", "Wa-amruhum", "Their affair", "Consultation and recognition"],
 ] as const;
 export const termPath=(id:string)=>"/dalalah/"+id+"/";
 export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(id)?.verse===verse);
 // Navigation metadata is separate from the pinned evidence note. Altering the
 // note itself would invalidate its cumulative dossier, even for a link-only edit.
 const extendedLinks:Record<string,string>={
+  "context-5-13":"context-5-13","context-5-3":"context-5-3","context-5-56":"context-5-56","context-69-44":"context-69-44","context-7-142":"context-7-142","prophetic-choice":"prophetic-choice","prayer-leadership":"prayer-leadership","mawla-meaning":"mawla-meaning","two-trusts-words":"two-trusts-words","household-heirs":"household-heirs","delegation-rank":"delegation-rank","pledge-kinship":"pledge-kinship",
   "thaqalayn":"thaqalayn","ghadir-khumm":"ghadir-khumm","infallibility":"infallibility","occultation":"occultation","context-20-30":"context-20-30","context-20-32":"context-20-32","context-3-59":"context-3-59","context-3-64":"context-3-64","context-33-32":"context-33-32","context-33-34":"context-33-34","context-33-6":"context-33-6","context-4-7":"context-4-7",
 "straight-path":"straight-path","context-1-5":"context-1-5","context-1-7":"context-1-7","context-2-177":"context-2-177","context-2-186":"context-2-186","context-3-159":"context-3-159","context-4-58":"context-4-58","context-4-83":"context-4-83","context-24-55":"context-24-55","succession":"succession","context-26-215":"context-26-215","context-53-4":"context-53-4",
   "last-document":"last-document","temporary-marriage":"temporary-marriage","khums-gains":"khums-gains","food-scripture":"food-scripture","divorce-home":"divorce-home","oath-expiation":"oath-expiation","hour-knowledge":"hour-knowledge","reappearance-date":"reappearance-date","jesus-death":"jesus-death","jesus-sign":"jesus-sign","yazid-pledge":"yazid-pledge","mahdi-name":"mahdi-name","context-28-4":"context-28-4","route-blocked":"route-blocked","divine-justice":"divine-justice",
@@ -94,6 +107,21 @@ const extendedLinks:Record<string,string>={
 };
 export const extendedFor=(id:string)=>extendedLinks[id]??notesById.get(id)?.deep;
 const also:Record<string,string[]>={mubahilah:["context-3-59"],rijs:["purification"],purification:["context-33-32","context-33-34"],"obedience-scope":["thaqalayn"],mawla:["ghadir-khumm"],jaail:["context-2-30","imamate"],manzilah:["context-7-142","context-20-30","context-20-32"],fadak:["context-19-6","context-4-7"],"context-19-6":["fadak"]};
+also["context-5-56"]=[...new Set([...(also["context-5-56"]??[]),"wilayah"])];
+also["wilayah"]=[...new Set([...(also["wilayah"]??[]),"context-5-56"])];
+also["context-7-142"]=[...new Set([...(also["context-7-142"]??[]),"context-2-30"])];
+also["context-2-30"]=[...new Set([...(also["context-2-30"]??[]),"context-7-142"])];
+also["prophetic-choice"]=[...new Set([...(also["prophetic-choice"]??[]),"obedience-scope"])];
+also["obedience-scope"]=[...new Set([...(also["obedience-scope"]??[]),"prophetic-choice"])];
+also["mawla-meaning"]=[...new Set([...(also["mawla-meaning"]??[]),"mawla"])];
+also["mawla"]=[...new Set([...(also["mawla"]??[]),"mawla-meaning"])];
+also["household-heirs"]=[...new Set([...(also["household-heirs"]??[]),"purification"])];
+also["purification"]=[...new Set([...(also["purification"]??[]),"household-heirs"])];
+also["delegation-rank"]=[...new Set([...(also["delegation-rank"]??[]),"mubahilah"])];
+also["mubahilah"]=[...new Set([...(also["mubahilah"]??[]),"delegation-rank"])];
+also["pledge-kinship"]=[...new Set([...(also["pledge-kinship"]??[]),"saqifah"])];
+also["saqifah"]=[...new Set([...(also["saqifah"]??[]),"pledge-kinship"])];
+
 export const relatedTo=(key:string)=>[...new Set([
   ...(notesById.has(key)?[key]:[]),...(also[key]??[]),...Array.from(notesById).filter(([id])=>id===key||extendedFor(id)===key).map(([id])=>id)
 ])];

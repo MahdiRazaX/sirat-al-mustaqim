@@ -442,4 +442,136 @@ export const scopeWordGuides:Record<string,Guide>={
     test:"Test the exception's wording, transmission and compatibility with the Quranic rule, and independently document whether the claimed land was a prior gift or an estate asset.",
     further:[close("4:7"),compare("fadak","Compare Solomon and Fadak"),compare("context-19-6","Compare Zechariah's inheritance")]
   },
+ "context-5-13":{
+  heading:"Does covenant breach identify every member of a later community?",
+  count:"At 5:13:2 naqḍihim is a genitive verbal noun with a third-person plural possessive suffix; the covenant is its accusative complement at word 3.",
+  context:[["5:13", "The causal preposition introduces the breach, followed by consequences and an explicit exception. The act of breach is not the same as the community's name.", 2], ["5:12", "The preceding passage states the covenant's conditions and the appointment of twelve representatives. The number alone does not identify anyone in a later community."]],
+  sunni:{text:"Ibn Kathīr reads breach as the cause of deprivation from guidance, and discusses distortion of meaning. Bukhārī 3456, from Abū Saʿīd, warns of imitation of earlier communities without identifying a later party or citing 5:13.",sources:select("5:13",0,3)},
+  shia:{text:"Nūr develops the warning against broken obligations; al-Mīzān distinguishes changes of interpretation from changes to wording. Al-Khiṣāl 10/4/91/1 attributes an obligation to fulfil commitments to al-Ṣādiq via al-Ḥusayn ibn Muṣʿab, not a narrative of the same breach. No individual named grade is established.",sources:select("5:13",1,2,4)},
+  inference:"The genitive verbal noun assigns responsibility for an act; the exception prevents turning that act into an inherent property of every member of a group.",
+  challenge:"An analogy about keeping covenants cannot, by itself, identify a successor or prove particular textual changes.",
+  test:"Identify a particular commitment, the persons bound by it, and a dated, sourced account of its alleged violation; assess any edition difference separately.",
+  further:[close("5:13")]
+ },
+ "context-5-3":{
+  heading:"What is completed, and how is its day identified?",
+  count:"At 5:3:41 akmaltu is a first-person singular Form IV perfect, with religion as its object at word 43. The next first-person perfect at word 44 concerns the favor, not a second date.",
+  context:[["5:3", "The time adverb at word 40 accompanies the completion statement. It establishes a day without naming it.", 41], ["5:3", "At word 44 atmamtu introduces a parallel but distinct object: the divine favor.", 44], ["5:67", "The command to convey at word 3 is imperative, not a past-tense statement of completion.", 3]],
+  sunni:{text:"Ibn Kathīr explains sufficiency of religion and relates the ʿArafah account. Bukhārī 45 reports ʿUmar via Ṭāriq ibn Shihāb; it identifies the day and place. That locator must remain visible as contrary evidence to a sole Ghadīr occasion.",sources:select("5:3",0,4)},
+  shia:{text:"Nūr and Majmaʿ discuss completion in relation to leadership. Kāfī 1/4/64/4 reports the Ghadīr connection via al-Bāqir, with Abū al-Jārūd expressly excepted from agreement about this clause. Majlisī ḥasan (Mirʾāt 3/250), Behbūdī not selected.",sources:select("5:3",1,3,5)},
+  inference:"The perfected object is religion, while the historical date and nature of the culminating act must come from contextual evidence, not the verbal stem.",
+  challenge:"Tirmidhī 3713 gives the mawlā formula but not the completion clause; the wording cannot be treated as confirmation of that date.",
+  test:"Find independent early evidence specifying whether the clause was first revealed, repeated or recited at each claimed occasion.",
+  further:[close("5:3")]
+ },
+ "context-5-56":{
+  heading:"What follows from the conditional verb of allegiance?",
+  count:"At 5:56:2 yatawalla is a singular third-person Form V imperfect in the jussive, governed by conditional man. Its objects follow in words 3–5.",
+  context:[["5:56", "The consequence names God's party as prevailing. This is a conditional assurance, not a list of people authorized to govern.", 2], ["5:55", "The previous verse gives a related but different noun, walī, and a description of believers. Verb and noun should not be assigned identical legal functions merely because they share a root."]],
+  sunni:{text:"Ibn Kathīr connects the promise with the faithful and 58:22. Tirmidhī 3713 (compiler ḥasan gharīb, Darussalam ṣaḥīḥ) relates the Ghadīr formula without reciting this conditional or identifying a ring-giving occasion.",sources:select("5:56",0,2)},
+  shia:{text:"Nūr reads the collective expression institutionally; Majmaʿ explains the conditional in terms of obedience and mutual assistance. Kāfī 1/4/64/4 connects 5:55 to Ghadīr, not an explicit citation of 5:56; Majlisī ḥasan (3/250).",sources:select("5:56",1,4,3)},
+  inference:"The verb establishes a relationship and the clause specifies its consequence. The identification and scope of leadership are additional premises.",
+  challenge:"The collective reading is compatible with a particular instance but the verb alone cannot make that example exclusive.",
+  test:"Evaluate evidence specifying which person the preceding verse designates, and the actual obligations stated for those who take that person as walī.",
+  further:[close("5:56")]
+ },
+ "context-69-44":{
+  heading:"Is the perfect verb evidence that fabrication occurred?",
+  count:"At 69:44:2 taqawwala is a third-person singular Form V perfect after hypothetical law. The emphatic prefix in the following response identifies the consequence.",
+  context:[["69:44", "The object is some sayings falsely attributed to God. The syntax makes the act conditional, not an assertion.", 2], ["69:45", "The first word introduces the consequence emphatically; it does not convert the condition into a past event.", 1]],
+  sunni:{text:"Ibn Kathīr explains the hypothetical as adding to divine speech. Bukhārī 107 relates al-Zubayr's caution against attributing a false saying to the Prophet; the Arabic does not expressly contain the adverb supplied parenthetically in the English rendering.",sources:select("69:44",0,3)},
+  shia:{text:"Nūr and al-Mīzān discuss the conditional concerning the commissioned messenger. Al-Nuʿmānī 22/2/4/10 ascribes categories of transmitters to ʿAlī, including wilful fabrication, but the displayed entry has an abbreviated route and no established separate grade.",sources:select("69:44",1,2,4)},
+  inference:"The perfect inside this hypothetical does not report a historical act. False ascription to God and false ascription to the Prophet are related ethical concerns but different claims.",
+  challenge:"A later report differing in wording is not automatically a fabrication, and death is not established here as a universal test of every claimant.",
+  test:"Compare identified original editions and transmission routes before asserting any specific alteration or intentional fabrication.",
+  further:[close("69:44")]
+ },
+ "context-7-142":{
+  heading:"What does a command to take another's place establish?",
+  count:"At 7:142:16 ukhlufnī is a singular second-person imperative with a first-person singular object. The following prepositional phrase delimits its immediate community.",
+  context:[["7:142", "Moses names Aaron as recipient and pairs the command with reform at word 19. The preceding forty-night term supplies the immediate setting.", 16], ["7:142", "The separate Form IV imperative aṣliḥ at word 19 shows that representation entails a concrete task, rather than only an honorific.", 19], ["20:32", "The prayer for sharing in Moses' affair belongs to the earlier commission."]],
+  sunni:{text:"Ibn Kathīr explains Moses' appointment of Aaron for the absence. Bukhārī 4416 and Muslim 2404a transmit the Manzilah comparison through Saʿd (different lower routes but shared Companion); the first states the Tabuk setting and the report excludes later prophethood.",sources:select("7:142",0,4,5)},
+  shia:{text:"Nūr extends the comparison to other occasions and argues for the wider position of ʿAlī; al-Mīzān's focal verse explanation concerns reform during Moses' absence. Ṣadūq Amālī 32/8 attributes a rank report to al-Bāqir through Muḥammad ibn Muslim without an individual named grade established here.",sources:select("7:142",1,2,6)},
+  inference:"The imperative proves genuine deputation, not merely brotherhood. Its duration and transfer to a new historical setting are distinct questions.",
+  challenge:"The explicit temporary period does not by itself establish succession after death; the report-based analogy needs a supported account of scope.",
+  test:"Compare independently transmitted settings and any wording expressly extending deputation beyond the original absence.",
+  further:[close("7:142")]
+ },
+ "prophetic-choice":{
+  heading:"Does a noun of authority define which affairs are open to consultation?",
+  count:"At 4:59:9 al-amri is genitive following the possessors of authority. The same lexical family occurs at 42:38:6 as a nominative noun with a plural possessive suffix.",
+  context:[["4:59", "The genitive noun specifies the domain of authority. The following dispute clause directs referral to God and the Messenger.", 9], ["42:38", "The nominative subject amruhum has a different grammatical relation: consultation is predicated of the believers' affair.", 6]],
+  sunni:{text:"Ibn Kathīr discusses those holding delegated command and limits obedience by the revelation. Bukhārī 7145 from ʿAlī reports a limit on obedience in a commander episode: delegated power is not absolute permission.",sources:select("4:59",0,4)},
+  shia:{text:"Nūr treats the absence of a new verb before those in authority as significant and identifies them with the household. Kāfī 1/4/64/1 through Abū Baṣīr from al-Ṣādiq supplies a specific identification, with Majlisī ṣaḥīḥ (3/213) and Behbūdī ṣaḥīḥ; the two routes converge on that witness.",sources:select("4:59",2,3,5)},
+  inference:"The noun describes authority without naming its possessors. The Twelver restriction on consultation about divine appointments requires the premise of an actual appointment.",
+  challenge:"The referral clause and the commander report challenge obedience that would contradict revelation; those premises do not themselves settle which persons have protected authority.",
+  test:"Establish a reliable explicit designation and its scope separately from the command to consult about shared decisions.",
+  further:[close("4:59")]
+ },
+ "prayer-leadership":{
+  heading:"Does leadership of this prayer convey another office?",
+  count:"At 4:102:6 al-ṣalāta is an accusative noun, object of the preceding Form IV verb; the result clause prescribes how a group is to participate.",
+  context:[["4:102", "The prayer is the identified object of the arrangement. The following result clause allocates conduct to the group.", 6], ["4:101", "The adjacent passage uses the subjunctive verb taqṣurū at word 9 in a concession about shortening prayer while traveling.", 9], ["42:38", "The same prayer noun follows the plural verb establishing prayer, before the separate consultation clause.", 5]],
+  sunni:{text:"Ibn Kathīr treats the verse as ritual guidance in danger, citing differing procedures. Bukhārī 942 from Ibn ʿUmar is a particular account of such prayer, not a succession designation.",sources:select("4:102",0,3)},
+  shia:{text:"Nūr and al-Mīzān likewise discuss the practical prayer arrangement. Tahdhīb 43/2/7/10 (vol. 3 p. 333) treats a distinct ritual case; it is not the same eyewitness report and the individual grade has not been established.",sources:select("4:102",1,2,4)},
+  inference:"The specified responsibility is leadership of prayer. Its historical use can evidence trust, but no transfer of governmental or spiritual authority is stated by the noun.",
+  challenge:"A later prayer-leadership episode during an illness requires separate evaluation. The general ritual rule does not supply the intended meaning of that event.",
+  test:"Locate a contemporaneous report explicitly linking the prayer assignment to a further office and assess contrary accounts.",
+  further:[close("4:102")]
+ },
+ "mawla-meaning":{
+  heading:"What does the command to convey tell us about the reported title?",
+  count:"At 5:67:3 balligh is a second-person singular Form II imperative, followed by a relative pronoun. Mawlā is from a different root and is not a word in this verse.",
+  context:[["5:67", "The command concerns what was sent down to the Messenger; the next clause specifies the gravity of non-delivery without naming the message's disputed occasion.", 3], ["5:56", "The conditional Form V verb at word 2 belongs to the root of walī, not the root of conveying.", 2], ["33:6", "The Prophet's precedence and kinship clause are different relations; one cannot transfer all their legal effects to a noun in a report."]],
+  sunni:{text:"Ibn Kathīr takes the command as the duty to convey all revelation; Bukhārī 4612 attributes rejection of concealment to ʿĀʾishah. Tirmidhī 3713 transmits the mawlā declaration, with compiler ḥasan gharīb and Darussalam ṣaḥīḥ, but does not quote 5:67.",sources:select("5:67",0,4,5)},
+  shia:{text:"Nūr and Majmaʿ consider the Ghadīr interpretation. Kāfī 1/4/64/4 through al-Bāqir reports a connection between the command and Ghadīr (Majlisī ḥasan, 3/250); that is the reported bridge, not a grammatical meaning of balligh.",sources:select("5:67",1,3,6)},
+  inference:"A serious instruction to convey supports the importance of whatever was conveyed. Establishing the exact content and its political consequences requires the report and its own contexts.",
+  challenge:"General conveyance and a particular proclamation can coexist. A report not quoting the verse is not independent evidence of the verse's revelation setting.",
+  test:"Seek a securely transmitted connection with the exact clause and a fuller Ghadīr wording identifying the authority meant by mawlā.",
+  further:[close("5:67")]
+ },
+ "two-trusts-words":{
+  heading:"Does holding fast name the objects in every version of the two trusts?",
+  count:"At 3:103:1 wa-iʿtaṣimū is a plural second-person Form VIII imperative. At 3:101:11 yaʿtaṣim is the same form in a singular jussive condition.",
+  context:[["3:103", "The prepositional complement names God's rope and the plural is followed by a prohibition of division. No named family is explicit in the command itself.", 1], ["3:101", "The same stem refers to holding to God and being guided. This establishes broader usage without requiring all applications of rope to be interchangeable.", 11]],
+  sunni:{text:"Ibn Kathīr relates the rope to covenant and Quran. Tirmidhī 3788 contains the Book-as-rope description and household; Muslim 2408a through Yazīd ibn Ḥayyān from Zayd urges adherence to the Book and reminds about the household in distinct wording.",sources:select("3:103",0,5,6)},
+  shia:{text:"Nūr and al-Mīzān connect communal unity to Book and household readings. Al-Nuʿmānī 22/2/2/1 attributes an explicit application of 3:103 and 3:112 to a successor through Jābir, without an individual named grade established. Kāmil 24/2/14/10 has a bracketed rope phrase absent in the conclusion of al-Qayyūmī p. 116.",sources:select("3:103",1,4,7,8)},
+  inference:"The imperative defines the act of adherence; the report must supply the precise objects and relation. Distinct instructions should not be silently merged.",
+  challenge:"A shared Book-and-household theme is not identical wording and does not establish the identity or office of every later person.",
+  test:"Collate the exact verbs, objects, shared lower transmitters and edition variants, preserving the difference between a direct verse gloss and a later application.",
+  further:[close("3:103")]
+ },
+ "household-heirs":{
+  heading:"What does priority of kin establish about inheritance and office?",
+  count:"At 33:6:9 al-arḥāmi is a genitive plural governed by the possessors of relationship. The matching phrase has the same grammatical case at 8:75:11.",
+  context:[["33:6", "The kinship clause follows the precedence and maternal-title statements. The repeated comparative does not make those relations identical.", 9], ["8:75", "The same noun with the same genitive case is used in a statement about relatives' precedence in the divine decree, after discussing the community.", 11]],
+  sunni:{text:"Ibn Kathīr explains replacement of inheritance by brotherhood with inheritance through relatives. Bukhārī 4781 via Abū Hurayra cites the earlier prophetic precedence in a debt and dependant setting, not the transfer of spiritual authority at the end of the verse.",sources:select("33:6",0,4)},
+  shia:{text:"Nūr and Majmaʿ distinguish prophetic precedence from other relationships. Kāfī 1/4/64/1 later invokes the kinship clause in its account of Imamate (Majlisī ṣaḥīḥ, 3/213), a transmitted application. The words of 33:6 alone do not identify a later Imam.",sources:[...select("33:6",1,3),["Al-Kulaynī · al-Kāfī · 1/4/64/1 · kinship clause", "https://thaqalayn.com/hadith/1/4/64/1"]]},
+  inference:"The Quran gives kinship real legal significance. Applying this priority to a divinely appointed office requires the report-based bridge and its own transmission evidence.",
+  challenge:"Distinguish succession to property, obligations toward the family, and an office requiring appointment; they cannot be inferred from a shared noun.",
+  test:"Check the report's explicit transition from kinship to Imamate and compare independent evidence identifying the office and recipient.",
+  further:[close("33:6")]
+ },
+ "delegation-rank":{
+  heading:"Does the reciprocal summons establish identical offices?",
+  count:"At 3:61:17 wa-anfusanā is an accusative plural with first-person plural possessive suffix. At word 18 the corresponding object changes to the second-person plural possessive suffix.",
+  context:[["3:61", "The parallel objects belong to the plural summons. The coordinated categories identify distinct forms of representation, not a statement that each person holds the same office.", 17], ["3:61", "Wa-anfusakum mirrors the construction for the opposing side. Its grammar permits more than one participant.", 18]],
+  sunni:{text:"The fuller Arabic Ibn Kathīr transmits the Jābir gloss including both the Prophet and ʿAlī but prefers the mursal route via al-Shaʿbī. Muslim 2404d and Tirmidhī 2999 supply Saʿd's participant list through the same lower chain; they do not give a grammatical categorization.",sources:select("3:61",4,2,7)},
+  shia:{text:"Nūr and Majmaʿ assign ʿAlī to the selves category and argue for unique rank. Ṣadūq's Amālī 79/1 and ʿUyūn 11/2/23/1 preserve an argument attributed to al-Riḍā via al-Rayyān ibn al-Ṣalt, not independent eyewitness narratives of the encounter.",sources:select("3:61",1,6,3,8)},
+  inference:"The selection is weighty evidence of representation because the sons and women categories are separately occupied. This is not linguistic proof of equality in every office.",
+  challenge:"The counterpart on the opposite side demonstrates the flexibility of collective grammar; the specific participant list matters more than a bare plural.",
+  test:"Establish the Jābir gloss's transmission and a separately reliable statement explicitly defining the governing implication of the Prophet's selection.",
+  further:[close("3:61")]
+ },
+ "pledge-kinship":{
+  heading:"Whose affairs are described as consultation?",
+  count:"At 42:38:6 wa-amruhum is nominative with a plural possessive suffix. The predicate at word 7 is another nominative noun; the following location adverb at word 8 concerns those taking part.",
+  context:[["42:38", "The clause describes consultation amid a list of communal virtues. Its grammar specifies a relationship to a group but does not enumerate participants in a particular pledge.", 6], ["4:59", "The same lexical family is genitive at word 9 in a phrase about holders of authority, not a statement about how they are selected.", 9], ["33:6", "The kinship clause is a distinct priority, not a voting procedure."]],
+  sunni:{text:"Ibn Kathīr illustrates consultation with the historical council choosing ʿUthmān. Bukhārī 7207 records al-Miswar's account of that selection via Ḥumayd and al-Zuhrī; it describes historical practice and does not itself cite the verse as an electoral rule.",sources:select("42:38",0,3)},
+  shia:{text:"Nūr separates consultation in shared administration from divinely determined matters. Nahj letter 6 invokes communal agreement in an argument to Muʿāwiyah; the contextual limitation in the modern editorial note is not stated in the letter. Kāfī 1/4/60/2 relates divine covenant and converges at ʿAmr ibn al-Ashʿath, not selected by Behbūdī.",sources:select("42:38",1,4,5)},
+  inference:"The plural suffix gives a communal scope; it does not resolve who could take part in a given historical process, or whether that process confers spiritual authority.",
+  challenge:"The letter is evidence against excluding every role for public recognition, but it is not a complete constitution. Its early transmission still needs collation.",
+  test:"Evaluate arguments about eligibility, selection and prior appointment separately, with dated evidence for each claimed event.",
+  further:[close("42:38")]
+ },
 };
