@@ -2912,5 +2912,388 @@
       }
     ],
     "editionNote": "The KSU verse-only view does not expose the discussion of 99. The Arabic grouped Tafsir.app page and Quran.com English abridgment do; the Arabic Majmaʿ URL redirects to 5:98–99, not a different verse claim."
+  },
+  "1:5": {
+    "title": "Worship, divine help and dependent means",
+    "context": "Al-Fātiḥah moves from praise in the third person to direct address. The two clauses place God before the actions of worship and seeking help. Compare 2:45, where patience and prayer are prescribed means, and 2:186, where the supplicant addresses God.",
+    "sunni": "Ibn Kathīr takes the order of the words to express restriction: reliance and worship belong to God; his explanation of worship joins love, humility and fear. The argument concerns ultimate dependence, not an inventory of ordinary human assistance.",
+    "shia": "Nūr distinguishes unity in worship from unity in divine action. It treats created causes as dependent on God rather than rival powers. Its discussion of the plural pronouns emphasizes worship in a community. Al-Mīzān likewise treats the direct address and exclusivity of the two clauses within the opening prayer.",
+    "test": "Muslim 395a, Book 4 report 41, follows Ibn ʿUyaynah through al-ʿAlāʾ and his father to Abū Hurayrah. It treats 1:5 as the point shared between God and the servant. This prayer-division report and al-Ṣadūq’s al-Amālī 33/1 are related devotional presentations, not identical wording. The latter reaches the Prophet through a family attribution via al-ʿAskarī and the two transmitters’ fathers. It expands the divine response to the recitation; no named grade is displayed at this locator. A theological claim about ultimate aid does not by itself decide which requests to a creature are admissible; compare the Quran’s conditions on intercession at 20:109.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "1:5 · surrounding verse commentary",
+        "url": "https://quran.com/1:5/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 1 · 1:5 · commentary and explanations",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/surah-al-fatiha-chapter-1"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "1:1–5 · explanation of the change of address and exclusive worship",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=1&vr=5"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "395a · Book 4, report 41 · prayer divided between God and servant",
+        "url": "https://sunnah.com/muslim/4/41"
+      },
+      {
+        "name": "Al-Ṣadūq · al-Amālī",
+        "locator": "Assembly 33, report 1 · divine responses to the opening prayer",
+        "url": "https://thaqalayn.com/hadith/29/1/33/1"
+      }
+    ],
+    "checked": "2026-12-31",
+    "editionNote": "The Ibn Kathīr link is the English abridgement. The attempted KSU Arabic locus for 1:5 did not open; no claim is made about omitted material in that Arabic edition. Al-Mīzān is read as a grouped passage.",
+    "supplementalContext": [
+      {
+        "id": "almizan-1-5",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: al-Mīzān considers the movement from praise to addressing God, and the ordering of the object in the worship and assistance clauses. The commentator analyzes exclusive divine dependence; the grammatical argument is distinct from questions about created means."
+      }
+    ],
+    "related": [
+      {
+        "label": "Guidance",
+        "href": "/quran/1/6/#tafsir"
+      },
+      {
+        "label": "Supplication",
+        "href": "/quran/2/186/#tafsir"
+      },
+      {
+        "label": "Permission and intercession",
+        "href": "/quran/20/109/#tafsir"
+      },
+      {
+        "label": "Imam al-ʿAskarī",
+        "href": "/timeline/household/askari/"
+      },
+      {
+        "label": "Prayer-division report",
+        "href": "/turath/reports/muslim-395a/"
+      }
+    ]
+  },
+  "1:6": {
+    "title": "The straight path: guidance and the Imam",
+    "context": "The prayer for guidance follows the commitment of 1:5 and anticipates the description of the people in 1:7. The verse itself contains no proper name. Compare the ways of peace in 5:16 with the singular path requested here.",
+    "sunni": "Ibn Kathīr understands the request as including continued guidance, and records descriptions of the path through Islam, revelation and the way of obedience. His cited parable through al-Nawwās ibn Samʿān depicts a path bordered by divine limits; the imagery is a moral account, not a list of successors.",
+    "shia": "Nūr treats Islam, Quran, Prophet and divinely guided leaders as connected descriptions rather than contradictory definitions, and reports an identification attributed to al-Ṣādiq. Al-Mīzān distinguishes the single comprehensive path from the several ways leading to God. Its narrative discussion cites al-Ṣadūq’s Maʿānī al-akhbār and treats the Imam and other such identifications as jary, an application of the verse, not a replacement of its general meaning.",
+    "test": "Tirmidhī 2859, Book 44 report 1, follows Baḥīr ibn Saʿd, Khālid ibn Maʿdān and Jubayr ibn Nufayr to al-Nawwās; the display attributes ṣaḥīḥ to Darussalam. It shares the Companion witness of the parable cited by Ibn Kathīr, not a second Companion. Maʿānī 22/1 reaches al-Ṣādiq through al-Mufaḍḍal ibn ʿUmar; it identifies the obligatory-to-obey Imam as the worldly path and distinguishes the bridge in the hereafter. No named grade is displayed. The first report does not establish or explicitly deny the second identification. To infer a particular succession, establish the report’s transmission and the Imam’s identity from separate evidence.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "1:6 · surrounding verse commentary",
+        "url": "https://quran.com/1:6/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 1 · 1:6 · explanations of the path",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/surah-al-fatiha-chapter-1"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "1:6–7 · meaning; narrative discussion of Maʿānī and jary",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=1&vr=6"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition (KSU)",
+        "locator": "1:6 · commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya6.html"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī",
+        "locator": "2859 · Book 44, report 1 · Arabic route and displayed grade",
+        "url": "https://sunnah.com/tirmidhi:2859"
+      },
+      {
+        "name": "Al-Ṣadūq · Maʿānī al-akhbār",
+        "locator": "28/1/22/1 · path in this world and hereafter",
+        "url": "https://thaqalayn.com/hadith/28/1/22/1"
+      }
+    ],
+    "checked": "2026-12-31",
+    "supplementalContext": [
+      {
+        "id": "almizan-1-6",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: the grouped commentary distinguishes the straight path from the ways of guidance and explicitly classifies narrative identifications as applications. The Maʿānī 22/1 report has been read individually, not counted again as an independent witness when al-Mīzān cites it."
+      }
+    ],
+    "related": [
+      {
+        "label": "Mizan · The straight path",
+        "href": "/mizan/straight-path/"
+      },
+      {
+        "label": "Who receives favor?",
+        "href": "/quran/1/7/#tafsir"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      },
+      {
+        "label": "The basis of appointment",
+        "href": "/quran/2/124/#tafsir"
+      }
+    ]
+  },
+  "1:7": {
+    "title": "The favored, the mistaken and the limits of labels",
+    "context": "The prayer describes people by their relation to guidance, favor and deviation. Quran 4:69 supplies named categories of those favored by God: prophets, truthful people, witnesses and righteous people. These categories are not an exhaustive list of named historical individuals.",
+    "sunni": "Ibn Kathīr connects the favored path to 4:69 and explains the distinction between knowing yet rejecting guidance and going astray. His discussion relates the two negative descriptions to earlier religious communities through reports including the ʿAdī ibn Ḥātim tradition.",
+    "shia": "Nūr reads the two negative descriptions as warnings against different forms of deviation and connects the favored with those receiving divine blessings. Al-Mīzān reads 1:6–7 together, explaining the difference between the path and the state of the traveler; the Quranic comparison is with 4:69.",
+    "test": "Tirmidhī 2954 gives a Prophetic attribution via Shuʿbah, Simāk, ʿAbbād ibn Ḥubaysh and ʿAdī (Darussalam: ḥasan). Maʿānī 22/8 gives a separate Prophetic attribution identifying the followers of ʿAlī with the favored path. Its route passes through Furāt ibn Ibrāhīm, ʿUbayd ibn Kathīr and Muḥammad ibn Marwān, with unnamed relational links at the end; no named grade is displayed. These reports address different clauses and are neither independent confirmation of the same claim nor direct logical contradictions. Neither report justifies a judgment of every contemporary person on the basis of community affiliation. The general Quranic description and the disputed specific identification must remain distinguishable.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "1:7 · surrounding verse commentary",
+        "url": "https://quran.com/1:7/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 1 · 1:7 · commentary and explanations",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/surah-al-fatiha-chapter-1"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "1:6–7 · descriptions of the travelers; comparison with 4:69",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=1&vr=7"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition (KSU)",
+        "locator": "1:7 · commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya7.html"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī",
+        "locator": "2954 · Book 47, report 6 · ʿAdī route and displayed grade",
+        "url": "https://sunnah.com/tirmidhi:2954"
+      },
+      {
+        "name": "Al-Ṣadūq · Maʿānī al-akhbār",
+        "locator": "28/1/22/8 · identification attributed to the Prophet",
+        "url": "https://thaqalayn.com/hadith/28/1/22/8"
+      }
+    ],
+    "checked": "2026-12-31",
+    "editionNote": "The digital al-Mīzān passage labels the quotation corresponding to 4:69 as verse 68. This is a locator discrepancy in the displayed commentary, not a change in Quran wording. The 1:6 and 1:7 source records point to the same grouped passage.",
+    "supplementalContext": [
+      {
+        "id": "almizan-1-7",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: the 1:7 locator opens the grouped 1:6–7 passage; it is one reading of a shared commentary, not independent evidence from another work. The passage’s cross-reference to the favored explicitly corresponds to 4:69."
+      }
+    ],
+    "related": [
+      {
+        "label": "Mizan · The straight path",
+        "href": "/mizan/straight-path/"
+      },
+      {
+        "label": "Tirmidhī 2954",
+        "href": "/turath/reports/tirmidhi-2954/"
+      },
+      {
+        "label": "Maʿānī 22/8",
+        "href": "/turath/reports/thaqalayn-28-1-22-8/"
+      },
+      {
+        "label": "Imam ʿAlī",
+        "href": "/timeline/household/ali/"
+      }
+    ]
+  },
+  "2:177": {
+    "title": "Righteousness beyond ritual direction",
+    "context": "After the discussion of prayer direction, this verse describes belief, giving, worship, fidelity and endurance. It mentions giving cherished wealth and separately mentions zakat. The test of righteousness is wider than a single ritual orientation.",
+    "sunni": "Ibn Kathīr explains that facing a direction is not sufficient in itself; obedience to God and the conjunction of belief and conduct are central. His comparison with 76:8–9 and 3:92 explains giving something valued, not merely disposal of surplus. His discussion distinguishes the attribution to Ibn Masʿūd from an attributed Prophetic version.",
+    "shia": "Nūr groups genuine righteousness into convictions, actions and moral character. Al-Mīzān treats giving wealth before the separate zakat clause, fulfillment of promises and endurance as distinct elements. Its explanation of truthfulness brings belief, speech and conduct into relation.",
+    "test": "Bukhārī 1426 transmits via al-Zuhrī, Saʿīd ibn al-Musayyib and Abū Hurayrah the priority of dependents in charity. Al-Kāfī 4/1/7/2 reaches al-Bāqir through al-Ḥasan ibn Maḥbūb, al-ʿAlāʾ ibn Razīn and Muḥammad ibn Muslim; the opening reference to two transmitters requires the preceding report. Al-Bāqir approves the donor’s allocation conditionally on sufficient family provision. Al-Majlisī (Mirʾāt 6/136) and al-Behbūdī (2/44) mark it ṣaḥīḥ. These independent reported ethical examples illustrate balancing generosity and obligations; neither sets a universal one-third rule or identifies the verse’s occasion. Read 2:177 as a composite Quranic criterion, not a sectarian identity test.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "2:177 · surrounding verse commentary",
+        "url": "https://quran.com/2:177/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 2, §22 · 2:177 · genuine righteousness",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-2/section-22-genuine-righteousness-retaliation-bequest"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "2:177 · explanation of giving, zakat, promises and truthfulness",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=2&vr=177"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition (KSU)",
+        "locator": "2:177 · commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya177.html"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "1426 · zakat, priority of dependents",
+        "url": "https://sunnah.com/bukhari:1426"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "4/1/7/2 · family provision · named grades",
+        "url": "https://thaqalayn.com/hadith/4/1/7/2"
+      }
+    ],
+    "checked": "2026-12-31",
+    "supplementalContext": [
+      {
+        "id": "almizan-2-177",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: the text distinguishes voluntary giving from the separately listed zakat and treats the closing assessment of truthfulness and taqwā as a judgment of the constellation of acts. The commentary is not an independent witness to the separate al-Kāfī family-provision episode."
+      }
+    ],
+    "related": [
+      {
+        "label": "Justice and testimony",
+        "href": "/quran/4/135/#tafsir"
+      },
+      {
+        "label": "Imam al-Bāqir",
+        "href": "/timeline/household/baqir/"
+      },
+      {
+        "label": "The straight path",
+        "href": "/quran/1/6/#tafsir"
+      }
+    ]
+  },
+  "2:186": {
+    "title": "Prayer, nearness and the meaning of a response",
+    "context": "The verse comes between instructions concerning fasting. In response to a question about God, the speech turns directly to the supplicant and then calls for the servants’ response and faith. It does not specify a time limit or a particular worldly outcome.",
+    "sunni": "Ibn Kathīr links divine nearness and hearing prayers with traditions concerning the manner and object of prayer. He distinguishes an answer from the demand that the answer be immediately visible in the requested form. The report about impatience is relevant, as are distinctions between harmful requests and legitimate invocation.",
+    "shia": "Nūr observes the concentration of first-person divine references, connects the verse with the fasting passage and discusses the reported question about whether God is near or far. Al-Mīzān notes that the expected command to say is omitted, interprets the declaration of nearness and the continuing act of responding, and distinguishes the actuality of the request from mere words.",
+    "test": "Muslim 2735c follows Ibn Wahb, Muʿāwiyah ibn Ṣāliḥ, Rabīʿah ibn Yazīd and Abū Idrīs to Abū Hurayrah. It excludes appeals for sin or ruptured kinship and warns against giving up in impatience. Al-Kāfī 2/2/59/2 presents a prayer for retaining and living by the Quran, through Ḥammād ibn ʿĪsā with an omitted link to ʿAlī, and another route with an unnamed collection-side transmitter via Walīd ibn Ṣabīḥ and Ḥafṣ al-Aʿwar to al-Ṣādiq. Al-Majlisī describes the first as marfūʿ and the latter as mursal (Mirʾāt 12/448). It asks God for ability to act, not for a guaranteed worldly result. The reports are distinct devotional witnesses, not independent versions of the verse’s occasion. No unanswered request proves the absence of divine nearness.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "2:186 · surrounding verse commentary",
+        "url": "https://quran.com/2:186/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 2, §23 · 2:186 · nearness in the fasting passage",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-2/section-23-fasting-during-ramadan-rights-property"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "2:186 · address, nearness and response",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=2&vr=186"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition (KSU)",
+        "locator": "2:186 · commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya186.html"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "2735c · Book 48, report 127 · conditions on supplication",
+        "url": "https://sunnah.com/muslim:2735c"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "2/2/59/2 · Quran memorization prayer · two incomplete routes",
+        "url": "https://thaqalayn.com/hadith/2/2/59/2"
+      }
+    ],
+    "checked": "2026-12-31",
+    "supplementalContext": [
+      {
+        "id": "almizan-2-186",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: al-Mīzān distinguishes the direct divine answer without an intervening command to say, the enduring description of nearness and the actual response to supplication. This is an explanation of the structure, not a promise that all requested outcomes occur immediately."
+      }
+    ],
+    "related": [
+      {
+        "label": "Divine help",
+        "href": "/quran/1/5/#tafsir"
+      },
+      {
+        "label": "Quran memorization supplication",
+        "href": "/turath/reports/thaqalayn-2-2-59-2/"
+      },
+      {
+        "label": "Hope and repentance",
+        "href": "/quran/39/53/#tafsir"
+      },
+      {
+        "label": "Intercession",
+        "href": "/quran/20/109/#tafsir"
+      }
+    ]
+  },
+  "39:53": {
+    "title": "Hope, repentance and accountability",
+    "context": "God addresses those who have wronged themselves without closing the possibility of forgiveness. The next verse commands return and submission before punishment; 39:55 continues with following revelation. Compare the distinction in 4:48 and the repentance passage in 25:68–71.",
+    "sunni": "Ibn Kathīr understands the invitation as encompassing even grave sins and association of partners with God, on repentance. He distinguishes this invitation from a general assurance of absolution without return to God, using the following verses and the distinction in 4:48.",
+    "shia": "Nūr emphasizes that hope invites transformation rather than licenses continued misconduct, and reads the call to return in the following verse as its practical consequence. Al-Mīzān reads 39:53–61 as an argument for turning back: the inclusive expression for sins includes association, but the context calls for repentance.",
+    "test": "Bukhārī 4810, Book 65 report 332, transmits via Ibn Jurayj, Yaʿlā and Saʿīd ibn Jubayr from Ibn ʿAbbās the question of former polytheists about past grave offenses; it connects 25:68 and 39:53. Al-Kāfī 2/1/191/12 transmits from Muʿāwiyah ibn Wahb a teaching attributed to al-Ṣādiq about sincere repentance and sins no longer testifying against the repentant. Al-Majlisī marks it ḍaʿīf (Mirʾāt 11/305); al-Behbūdī did not select it. The latter is an ethical parallel, not a second report on revelation of 39:53 or proof of exemption for followers of an Imam. The Quranic invitation stands without authenticating the imagery in the weaker report. Distinguish hope, repentance and claims about final judgment.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "39:53 · surrounding verse commentary",
+        "url": "https://quran.com/39:53/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "39:53–54 · commentary on hope and turning back",
+        "url": "https://al-islam.org/ur/node/29716"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "39:53–61 · scope of forgiveness and repentance",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=39&vr=53"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition (KSU)",
+        "locator": "39:53 · commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura39-aya53.html"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "4810 · Book 65, report 332 · Ibn ʿAbbās",
+        "url": "https://sunnah.com/bukhari:4810"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "2/1/191/12 · repentance · named grading",
+        "url": "https://thaqalayn.com/hadith/2/1/191/12"
+      }
+    ],
+    "checked": "2026-12-31",
+    "supplementalContext": [
+      {
+        "id": "almizan-39-53",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: al-Mīzān considers the inclusive scope of sins and the imperative to return in the verse sequence. The source supports reading the promise within repentance; it does not warrant an unconditional assurance for every individual."
+      }
+    ],
+    "related": [
+      {
+        "label": "Supplication",
+        "href": "/quran/2/186/#tafsir"
+      },
+      {
+        "label": "Genuine righteousness",
+        "href": "/quran/2/177/#tafsir"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      }
+    ]
   }
 }

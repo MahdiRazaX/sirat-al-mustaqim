@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,47);
+ assert.equal(rows.filter(r=>r.note).length,53);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -189,7 +189,7 @@ test("new contextual readings preserve distinctions between moral conduct, histo
  const locatorOnly=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
  const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
  assert.equal(locatorOnly.length,77);
- assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,35);
+ assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,41);
  for(const ref of refs){
   const n=notesByVerse[ref];
   assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
@@ -305,4 +305,22 @@ test("four in-context divine sovereignty and proclamation audits separate propos
  assert.ok(notesByVerse["42:11"].related?.some(r=>r.href==="/turath/reports/thaqalayn-1-3-10-10/"));
  assert.ok(notesByVerse["5:99"].related?.some(r=>r.href==="/quran/5/67/#tafsir"));
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("the opening prayer and related ethical readings separate six focal verses from shared passages",()=>{
+ const refs=["1:5","1:6","1:7","2:177","2:186","39:53"];
+ for(const ref of refs){
+  const n=notesByVerse[ref];
+  const s=supplemental.find(x=>x.id==="almizan-"+ref.replace(":","-"))!;
+  assert.ok(s&&n.sources.some(x=>x.url===s.url));
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  assert.equal(n.supplementalContext?.[0].id,s.id);
+  assert.equal(n.checked,"2026-12-31");
+ }
+ assert.match(notesByVerse["1:5"].test,/not identical wording/);
+ assert.match(notesByVerse["1:6"].shia,/jary/);
+ assert.match(notesByVerse["1:7"].editionNote??"",/not a change in Quran wording/);
+ assert.match(notesByVerse["2:177"].test,/neither sets a universal one-third rule/);
+ assert.match(notesByVerse["2:186"].test,/marfūʿ.*mursal/);
+ assert.match(notesByVerse["39:53"].test,/ḍaʿīf.*did not select/);
 });
