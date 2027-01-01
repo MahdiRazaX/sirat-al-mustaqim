@@ -5045,5 +5045,649 @@
         "note": "In-context Arabic reading: Al-Mīzān distinguishes naming from kinship, explains the grammar of the comparative aqsaṭ and limits the pardon clause to mistakes rather than deliberate false attribution. Religious friendship and brotherhood remain when parentage is unknown. That does not establish the identity of a later descendant."
       }
     ]
+  },
+  "2:282": {
+    "title": "Debt records and the limits of an analogy to the intended document",
+    "context": "The longest verse regulates a debt payable at a fixed term: fair recording, accurate dictation, testimony, and the protection of writer and witness. The cash-transaction exception and the next verse’s provisions on travel and trust narrow the setting. Written evidence promotes justice; this is not a verse about appointing a successor.",
+    "sunni": "Ibn Kathīr emphasizes documenting deferred transactions to protect the parties and discusses the argument from 2:283 that the writing is not compulsory in every circumstance. He distinguishes immediate trade from a deferred obligation and comments on preserving testimony.",
+    "shia": "Nūr enumerates the duties of the debtor, guardian, scribe and witnesses and treats recording and witnessing as protection from dispute. Al-Mīzān explains the vocabulary of dictation and diminution of the obligation, carefully distinguishing the debtor’s responsibility and the guardian’s substitute role.",
+    "test": "Bukhārī 4431 attributes to Ibn ʿAbbās a request for writing in the final illness and a dispute; Muslim 2387 attributes to ʿĀʾisha a separate statement about writing for Abū Bakr. Neither quotes 2:282 or supplies the text of the unwritten document. The latter is substantive contrary evidence to identifying an intended successor solely from the former. Al-Kāfī 1/4/126/1 bears an attributed list via al-Khiḍr, graded ṣaḥīḥ by al-Majlisī (Mirʾāt 6/203), not a witness to that request. Evidence for documentary justice can support an analogy, not identify the intended recipient.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "2:282 · Quran.com digital commentary",
+        "url": "https://quran.com/2:282/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 3, section 37 · 2:279–286",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-37-surah-al-baqarah-verses-279-286"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "2:282–283 · dictation, witnesses and protection",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=2&vr=282"
+      },
+      {
+        "name": "Nūr al-Qurʾān · parallel digital display",
+        "locator": "2:282 · same commentary, not a second witness",
+        "url": "https://thaqalayn.com/quran/2/282"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "4431 · Ibn ʿAbbās, final illness",
+        "url": "https://sunnah.com/bukhari:4431"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "2387 · ʿĀʾisha, separate intended document",
+        "url": "https://sunnah.com/muslim:2387"
+      },
+      {
+        "name": "Twelver hadith · Arabic and English digital edition",
+        "locator": "Al-Kāfī 1/4/126/1 · al-Khiḍr account",
+        "url": "https://thaqalayn.com/hadith/1/4/126/1"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The two digital Nūr displays reproduce the same work. Neither the commentary nor modern legal analogy establishes the contents of an unwritten historical document. No individualized financial or legal advice is offered.",
+    "related": [
+      {
+        "label": "Compare the final illness reports",
+        "href": "/mizan/last-document/"
+      },
+      {
+        "label": "Ibn ʿAbbās on the request",
+        "href": "/turath/reports/bukhari-4431/"
+      },
+      {
+        "label": "ʿĀʾisha’s separate report",
+        "href": "/turath/reports/muslim-2387/"
+      },
+      {
+        "label": "Trust and fair judgment",
+        "href": "/quran/4/58/#tafsir"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-2-282",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Mīzān distinguishes the two references to a woman witness, explaining the conditional reminder rather than interpreting the verse as a universal statement about ability. Its reading of the final teaching clause as a distinct statement prevents making a causal formula out of its conjunction. Its legal details are not a proof of a particular historical succession."
+      }
+    ]
+  },
+  "4:24": {
+    "title": "Temporary marriage: a lexical claim and a report of repeal",
+    "context": "Following 4:22–23, 4:24 addresses marriage restrictions, dower and the contested verb istamtaʿtum. The historical discussions of captivity are distinct from the disputed dower clause; these descriptions are not authorization of coercion. The verse does not name a date or state an explicit repeal.",
+    "sunni": "Ibn Kathīr accepts an earlier allowance of temporary marriage and argues for subsequent prohibition, adducing reports associated with Khaybar and with Sabra. Accordingly the legal conclusion is not obtained from the verb alone.",
+    "shia": "Nūr takes the payment clause as referring to temporary marriage. Al-Ṭūsī distinguishes several senses of iḥṣān before arguing for the technical sense of istimtāʿ, while preserving the ordinary-marriage reading attributed to other early commentators. Ibn Idrīs’s excerpt of al-Tibyān preserves this contrast.",
+    "test": "Muslim 1406d records Sabra’s report of permission followed by prohibition, direct contrary evidence to continuity. Al-Kāfī 5/3/94/3 attributes an explanatory wording about a specified term to al-Ṣādiq, through Ibn Abī ʿUmayr and an unnamed intermediary. Thaqalayn attributes ḥasan to al-Majlisī but displays the anomalous Mirʾāt locator 0/227; print placement remains unresolved. The explanatory wording is not adopted as Quran text. Initial allowance, the sense of the clause and an alleged later repeal are three questions. A chronology supported by independently connected routes is needed.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:24 · Quran.com digital commentary",
+        "url": "https://quran.com/4:24/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, section 4 · 4:24–25",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-4-surah-nisa-verses-24-25"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Arabic digital edition",
+        "locator": "4:24 · senses of iḥṣān; digital display ends before full disputed clause",
+        "url": "https://holyquran.net/tafseer/view.php?book=tebyan&ch=4&vr=24"
+      },
+      {
+        "name": "Nūr al-Qurʾān · parallel digital display",
+        "locator": "4:24 · same commentary, not a second witness",
+        "url": "https://thaqalayn.com/quran/4/24"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · alternate Arabic page",
+        "locator": "Vol. 3 p. 166 · legal argument concluding the discussion",
+        "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D8%A7%D9%86-%D9%81%D9%8A-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86/v/3/p/166"
+      },
+      {
+        "name": "Ibn Idrīs · al-Muntakhab from al-Tibyān",
+        "locator": "Vol. 1 p. 291 · excerpt referring to al-Tibyān 3:165–166",
+        "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%85%D9%86-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D9%88%D8%A7%D9%84%D9%86%D9%83%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%B1%D8%AC%D8%A9-%D9%85%D9%86-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9-%D8%A5%D8%A8%D9%86-%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%AD%D9%84%D9%8A/v/1/p/291"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "1406d · Sabra through his son",
+        "url": "https://sunnah.com/muslim:1406d"
+      },
+      {
+        "name": "Twelver hadith · Arabic and English digital edition",
+        "locator": "Al-Kāfī 5/3/94/3 · explanatory wording",
+        "url": "https://thaqalayn.com/hadith/5/3/94/3"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "Partial digital reading supplemented with an attributed excerpt, not a complete print collation. The displayed grade locator is anomalous and the intermediary unnamed. Historical text and competing interpretations only; no personal religious or marital advice.",
+    "related": [
+      {
+        "label": "Mutʿah and repeal",
+        "href": "/mizan/temporary-marriage/"
+      },
+      {
+        "label": "Report of prohibition",
+        "href": "/turath/reports/muslim-1406d/"
+      },
+      {
+        "label": "Al-Ṣādiq’s attributed reading",
+        "href": "/turath/reports/thaqalayn-5-3-94-3/"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "tebyan-4-24",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: The linked holyquran.net text exposes the lexical opening but ends before the full discussion of istimtāʿ. Najaf Desert Library 3:166 preserves the conclusion and Ibn Idrīs’s excerpt 1:291 expressly contrasts the two interpretations and points to 3:165–166. The excerpt is dependent on al-Tibyān, not independent evidence; the complete page 3:165 could not be opened. The legal argument that different marriage categories need not carry identical incidents is distinct from transmission of a repealing report."
+      }
+    ]
+  },
+  "8:41": {
+    "title": "Khums: the scope of gains and the shares of the recipients",
+    "context": "The verse specifies a fifth and its recipients in the setting of the encounter at Badr; 8:1 raises prior questions about anfal. The generality of the word for gains, the immediate military context, and the identity of the recipients are separate problems.",
+    "sunni": "Ibn Kathīr distinguishes acquired spoils from fayʾ and discusses five shares, treating the mention of Allah and the Messenger together in the reckoning. The military setting is central to his explanation.",
+    "shia": "Nūr argues that the immediate setting does not exhaust the possible sense of gain; it connects the relatives’ share with the Imams. Al-Ṭūsī discusses six portions in his school and includes economic gains as a legal interpretation, not as an omission in the verse.",
+    "test": "Bukhārī 53 reports Ibn ʿAbbās’s account of the delegation of ʿAbd al-Qays, including a fifth of spoils; it does not expressly describe annual commercial profit. Al-Kāfī 1/4/130/12 attributes a letter defining benefit to include business profit, agricultural gain after costs and a gift; al-Majlisī’s grade is majhūl (Mirʾāt 6/273). The Imam is not named in the actual letter. The broader economic claim needs further independently graded evidence, and the recipient question cannot be settled merely by the scope of the noun.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "8:41 · Quran.com digital commentary",
+        "url": "https://quran.com/8:41/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 6, section 5 · 8:41",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-6/section-5-battle-badr-proof-messengers-truthfulness"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Arabic digital edition",
+        "locator": "8:41 · gains, distribution and dispute",
+        "url": "https://holyquran.net/tafseer/view.php?book=tebyan&ch=8&vr=41"
+      },
+      {
+        "name": "Nūr al-Qurʾān · parallel digital display",
+        "locator": "8:41 · same commentary, not a second witness",
+        "url": "https://thaqalayn.com/quran/8/41"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "53 · Ibn ʿAbbās on the delegation",
+        "url": "https://sunnah.com/bukhari:53"
+      },
+      {
+        "name": "Twelver hadith · Arabic and English digital edition",
+        "locator": "Al-Kāfī 1/4/130/12 · definition of benefit",
+        "url": "https://thaqalayn.com/hadith/1/4/130/12"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "Digital references only; the letter’s unnamed Imam and named grade remain visible. No contemporary tax or individual religious ruling is made.",
+    "related": [
+      {
+        "label": "Khums and earnings",
+        "href": "/mizan/khums-gains/"
+      },
+      {
+        "label": "Delegation’s instructions",
+        "href": "/turath/reports/bukhari-53/"
+      },
+      {
+        "label": "Written reply about gains",
+        "href": "/turath/reports/thaqalayn-1-4-130-12/"
+      },
+      {
+        "label": "The distinct kinship verse",
+        "href": "/quran/42/23/#tafsir"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "tebyan-8-41",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Tibyān weighs different definitions of ghanīma and fayʾ and records divergent allocation schemes. It ascribes the special allocation to al-Sajjād and al-Bāqir in its comparison and presents the application to gains beyond war as its school’s legal reasoning. Its dates for the encounter differ; no unique date is implied by the verse."
+      }
+    ]
+  },
+  "5:5": {
+    "title": "Food of the People of the Book: what does ṭaʿām include?",
+    "context": "The provision follows 5:3–4 on prohibited foods and lawful foods. The reciprocal food clause and the marriage clause are separate; neither makes every possible food permissible irrespective of the surrounding restrictions.",
+    "sunni": "Ibn Kathīr interprets the food of the People of the Book as including their slaughtered animals, citing early views and practice. He also distinguishes the separate marriage provision, noting Ibn ʿUmar’s objection to marrying Christian women.",
+    "shia": "Nūr prefers cereals and fruits and cites al-Ṣādiq for excluding slaughtered animals. Al-Ṭūsī records divergent Twelver opinions and other commentators’ broader position; his discussion also separates the marriage issue from the food clause.",
+    "test": "Al-Kāfī 6/5/16/2 attributes to al-Ṣādiq an answer identifying grains; al-Majlisī grades it weak according to the prevalent view (Mirʾāt 22/60). The quoted answer does not itself include the extended reasoning in Nūr. Bukhārī 5507 concerns meat from recent converts, not a direct report about Jewish or Christian slaughter; using it as a direct refutation would misidentify its referent. Ibn Kathīr’s broader interpretive evidence remains substantively contrary. Further direct independently graded reports about the specific food clause are needed.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "5:5 · Quran.com digital commentary",
+        "url": "https://quran.com/5:5/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, section 1 · 5:1–5",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-1-surah-al-maidah-verses-1-5-general-discipline"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Arabic digital edition",
+        "locator": "5:5 · food, legal disagreement and marriage",
+        "url": "https://holyquran.net/tafseer/view.php?book=tebyan&ch=5&vr=5"
+      },
+      {
+        "name": "Nūr al-Qurʾān · parallel digital display",
+        "locator": "5:5 · same commentary, not a second witness",
+        "url": "https://thaqalayn.com/quran/5/5"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "5507 · ʿĀʾisha, recently converted suppliers",
+        "url": "https://sunnah.com/bukhari:5507"
+      },
+      {
+        "name": "Twelver hadith · Arabic and English digital edition",
+        "locator": "Al-Kāfī 6/5/16/2 · grains",
+        "url": "https://thaqalayn.com/hadith/6/5/16/2"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The source is historical exegesis, not practical food advice; digital passage incompleteness and the named weak grade remain visible.",
+    "related": [
+      {
+        "label": "Compare readings of ṭaʿām",
+        "href": "/mizan/food-scripture/"
+      },
+      {
+        "label": "Different setting: meat from recent converts",
+        "href": "/turath/reports/bukhari-5507/"
+      },
+      {
+        "label": "Al-Ṣādiq’s attributed answer",
+        "href": "/turath/reports/thaqalayn-6-5-16-2/"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "tebyan-5-5",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Tibyān explicitly reports most of his school restricting food to grain and the contrary opinion of some of its authorities, alongside the general exegetical position permitting slaughter. The linked digital excerpt ends in the marriage discussion; do not supply its omitted continuation from inference."
+      }
+    ]
+  },
+  "65:1": {
+    "title": "Waiting period, housing and the distinction between kinds of divorce",
+    "context": "The opening instructs the Prophet and the community about timing, reckoning the waiting period and not expelling women. The following verse addresses good-faith retention or separation and witnesses. A question about housing must be distinguished from validity of the divorce and its revocability.",
+    "sunni": "Ibn Kathīr discusses Ibn ʿUmar’s attributed incident of divorce during menstruation, the instruction to restore the relationship and observe the prescribed interval, and the prohibition against expelling women in the waiting period.",
+    "shia": "Nūr explains the interval and continued housing in terms of preventing hasty separation and enabling reconciliation, and describes just witnesses. Al-Ṭūsī discusses the grammatical shift to the plural and the different legal conclusions about a divorce that violates the prescribed timing.",
+    "test": "Muslim 1480a (Book 18 report 45) recounts Fāṭimah bint Qays’s irrevocable divorce, no maintenance, and housing elsewhere. Al-Kāfī 6/2/28/5 attributes to Mūsā al-Kāẓim a distinction between revocable and irrevocable divorce and cites the prohibition in 65:1; al-Majlisī grades it ṣaḥīḥ (Mirʾāt 21/154). The parallel converges on a distinction, not an eyewitness chain to the same incident. Bukhārī 5251 concerns timing, not housing. The wording does not alone resolve every subsequent juristic disagreement.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "65:1 · Quran.com digital commentary",
+        "url": "https://quran.com/65:1/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 18 · 65:1–3",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-18/surah-al-talaq-chapter-65"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Arabic digital edition",
+        "locator": "65:1–5 · timing, housing, witnesses",
+        "url": "https://holyquran.net/tafseer/view.php?book=tebyan&ch=65&vr=1"
+      },
+      {
+        "name": "Nūr al-Qurʾān · parallel digital display",
+        "locator": "65:1 · same commentary, not a second witness",
+        "url": "https://thaqalayn.com/quran/65/1"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "1480a · Book 18 report 45 · Fāṭimah bint Qays",
+        "url": "https://sunnah.com/muslim/18/45"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "5251 · Ibn ʿUmar and the prescribed timing",
+        "url": "https://sunnah.com/bukhari:5251"
+      },
+      {
+        "name": "Twelver hadith · Arabic and English digital edition",
+        "locator": "Al-Kāfī 6/2/28/5 · al-Kāẓim",
+        "url": "https://thaqalayn.com/hadith/6/2/28/5"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "Muslim’s short locator failed on this retrieval; the identical Book 18 report 45 page expressly identifies 1480a. This comparison is not a personal legal or religious ruling.",
+    "related": [
+      {
+        "label": "Housing during the waiting period",
+        "href": "/mizan/divorce-home/"
+      },
+      {
+        "label": "Fāṭimah bint Qays’s report",
+        "href": "/turath/reports/muslim-1480a/"
+      },
+      {
+        "label": "Al-Kāẓim’s distinction",
+        "href": "/turath/reports/thaqalayn-6-2-28-5/"
+      },
+      {
+        "label": "Imam al-Kāẓim",
+        "href": "/timeline/household/kazim/"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "tebyan-65-1",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Tibyān compares the prescribed timing and whether a nonconforming act counts. At 65:2 it explains disagreement over whether witnesses are a condition for divorce or concern the later act; shared language does not imply identical validity rules."
+      }
+    ]
+  },
+  "5:89": {
+    "title": "Oaths: alternatives before the conditional fallback",
+    "context": "Verses 5:87–89 distinguish arbitrary self-imposed prohibitions from valid commitments. The remedy clause lists alternatives, then a separate conditional fallback. The preceding distinction between inadvertent and deliberately bound oaths matters as much as the remedy.",
+    "sunni": "Ibn Kathīr discusses unintended speech and deliberate oaths, compares different meanings of ordinary food and acceptable clothing, and relates the fallback to inability to fulfill the prior alternatives.",
+    "shia": "Nūr likewise distinguishes intentional and unintentional oaths and reads the remedies as alternatives, not a single compulsory order among the first three. Al-Ṭūsī discusses variants of the verb for binding an oath, intention and differing juristic readings of the quantity and consecutive days.",
+    "test": "Al-Kāfī 7/7/16/8 attributes to al-Ṣādiq feeding the poor, emancipation in the historical setting or, where unable, three consecutive days; the report omits the clothing alternative written in the Quran. Al-Majlisī grades it ṣaḥīḥ (Mirʾāt 24/339); al-Behbūdī selected it. Mālik, Muwaṭṭaʾ Book 22 Arabic 1024 (English 12), records Ibn ʿUmar’s different allocation according to emphasis of the oath. This is a Companion’s opinion, not a Prophetic wording or a grade. Compare the omission and the emphasis rule against the explicit Quranic alternatives rather than treating either as a textual amendment.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "5:89 · Quran.com digital commentary",
+        "url": "https://quran.com/5:89/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 5, section 12 · 5:87–89",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-5/surah-al-maidah-chapter-5-section-12"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Arabic digital edition",
+        "locator": "5:89 · oath intention and competing remedy details",
+        "url": "https://holyquran.net/tafseer/view.php?book=tebyan&ch=5&vr=89"
+      },
+      {
+        "name": "Nūr al-Qurʾān · parallel digital display",
+        "locator": "5:89 · same commentary, not a second witness",
+        "url": "https://thaqalayn.com/quran/5/89"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "Muwaṭṭaʾ Book 22 · Arabic 1024 · English 12",
+        "url": "https://sunnah.com/malik/22#:~:text=Book%2022%2C%20Hadith%201024"
+      },
+      {
+        "name": "Twelver hadith · Arabic and English digital edition",
+        "locator": "Al-Kāfī 7/7/16/8 · al-Ṣādiq on an oath",
+        "url": "https://thaqalayn.com/hadith/7/7/16/8"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "A report’s shorter list does not establish an alteration to the Quran. Source discussion extends to historical legal rules; no individualized practice advice.",
+    "related": [
+      {
+        "label": "Oath remedies comparison",
+        "href": "/mizan/oath-expiation/"
+      },
+      {
+        "label": "Ibn ʿUmar’s opinion",
+        "href": "/turath/reports/malik-22-12/"
+      },
+      {
+        "label": "Al-Ṣādiq’s reported answer",
+        "href": "/turath/reports/thaqalayn-7-7-16-8/"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "tebyan-5-89",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Tibyān explains the sense of the binding verb without requiring repeated speech; it distinguishes deliberate intent from inadvertence, adduces attributed explanations from al-Bāqir and al-Ṣādiq and records disagreement about quantity and whether the final three days are consecutive. The Quranic text remains unchanged."
+      }
+    ]
+  },
+  "7:187": {
+    "title": "The Hour and why reports about the Qāʾim cannot set its date",
+    "context": "The verse twice reserves knowledge of the Hour to God, characterizes its sudden occurrence and rejects the premise that the Prophet possesses its timing. 7:188 continues with the distinction between divine will and human knowledge. Recognition of signs is not knowledge of a date.",
+    "sunni": "Ibn Kathīr discusses the questioners’ motives and the suddenness of the Hour. The Gabriel dialogue is evidence for the limits of knowledge, not a calendar for the resurrection.",
+    "shia": "Nūr distinguishes believing in resurrection from knowing when it occurs and cites the analogy of the Qāʾim’s reappearance through al-Riḍā. Al-Mīzān explains the relationship between knowing the timing and its manifestation and distinguishes intrinsic knowledge from what God may disclose.",
+    "test": "Bukhārī 50 relates Abū Hurayra’s Gabriel dialogue: the questioned person does not know more about the Hour than the questioner. Kamāl al-Dīn 39/2/33/6 attributes to al-Riḍā through Diʿbil a Prophetic analogy with 7:187; no individual named grade was established on the displayed page. Al-Kāfī 1/4/82/1 attributes changed timing and the absence of a further disclosed time to al-Bāqir, confirmed in the narrative by al-Ṣādiq; al-Majlisī grades it ṣaḥīḥ (Mirʾāt 4/170), and it invokes 13:39, not 7:187. These propositions do not constitute an independent calculation of either event.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "7:187 · Quran.com digital commentary",
+        "url": "https://quran.com/7:187/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 6 · al-Aʿrāf 7:187–188, verse headings",
+        "url": "https://al-islam.org/book/export/html/29255"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "7:187–188 · divine knowledge and the human limitation",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=7&vr=187"
+      },
+      {
+        "name": "Nūr al-Qurʾān · parallel digital display",
+        "locator": "7:187 · same commentary, not a second witness",
+        "url": "https://thaqalayn.com/quran/7/187"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "50 · Abū Hurayra, Gabriel dialogue",
+        "url": "https://sunnah.com/bukhari:50"
+      },
+      {
+        "name": "Twelver hadith · Arabic and English digital edition",
+        "locator": "Kamāl al-Dīn 39/2/33/6 · Diʿbil and al-Riḍā",
+        "url": "https://thaqalayn.com/hadith/39/2/33/6"
+      },
+      {
+        "name": "Twelver hadith · Arabic and English digital edition",
+        "locator": "Al-Kāfī 1/4/82/1 · changed timing",
+        "url": "https://thaqalayn.com/hadith/1/4/82/1"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The Nūr export verse heading and mirror were both checked; they are the same work. The historical analogy does not make the two events identical.",
+    "related": [
+      {
+        "label": "Knowledge of the Hour",
+        "href": "/mizan/hour-knowledge/"
+      },
+      {
+        "label": "The Qāʾim’s reappearance",
+        "href": "/mizan/reappearance-date/"
+      },
+      {
+        "label": "The reported analogy",
+        "href": "/turath/reports/thaqalayn-39-2-33-6/"
+      },
+      {
+        "label": "The report on timing",
+        "href": "/turath/reports/thaqalayn-1-4-82-1/"
+      },
+      {
+        "label": "Imam al-Riḍā",
+        "href": "/timeline/household/rida/"
+      },
+      {
+        "label": "Imam al-Qāʾim",
+        "href": "/timeline/household/mahdi/"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-7-187",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Mīzān ties the Hour’s knowledge to its manifestation, not to a secret calendrical method. The report discussion of 7:188 includes parallel texts on the Prophet’s worldly knowledge; a shared path through Khalaf ibn Ḥammād and an unnamed person is not independent support. Neither the opening exegetical argument nor these reports sets a date for the Qāʾim."
+      }
+    ]
+  },
+  "4:159": {
+    "title": "Before whose death? Jesus and the pronoun in 4:159",
+    "context": "Verses 4:157–158 answer a claim about the killing and crucifixion of Jesus; 4:159 speaks of belief before death and his final testimony. The pronoun can be read in relation to Jesus or to each individual among the People of the Book.",
+    "sunni": "Ibn Kathīr presents the individual-death interpretation but favors belief before Jesus’s own death, connecting it with reports about his descent. He gives the report from Abū Hurayra as contextual support.",
+    "shia": "Nūr retains both possibilities, favoring the descent reading in connection with the Mahdī tradition. Al-Mīzān weighs the difficulty that a future descent appears to restrict the universal wording; it prefers Jesus as referent based on the surrounding denial of his death and the testimony motif, comparing 5:117.",
+    "test": "Bukhārī 3448 reports descent and then explicitly attributes the optional recitation of 4:159 to Abū Hurayra, not to the Prophet’s preceding words. Muslim 155a also reports descent through al-Zuhrī, Ibn al-Musayyab and Abū Hurayra without that appended recitation: shared witness, not two independent Companions. Al-Ghayba 27/1/30/6 gives an attributed household report about Jesus praying behind their Mahdī, with no individual named grade established on the page. Descent, the pronoun’s antecedent and the prayer leader’s identity are distinct claims.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:159 · Quran.com digital commentary",
+        "url": "https://quran.com/4:159/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, section 22 · 4:153–162",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-22-surah-nisa-verses-153-162-violation-covenant-jews"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "4:153–169 · 4:159 pronoun, witness and alternatives",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=4&vr=159"
+      },
+      {
+        "name": "Nūr al-Qurʾān · parallel digital display",
+        "locator": "4:159 · same commentary, not a second witness",
+        "url": "https://thaqalayn.com/quran/4/159"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "3448 · Abū Hurayra’s added verse citation",
+        "url": "https://sunnah.com/bukhari:3448"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "155a · shared Abū Hurayra line",
+        "url": "https://sunnah.com/muslim:155a"
+      },
+      {
+        "name": "Twelver hadith · Arabic and English digital edition",
+        "locator": "Al-Ghayba 27/1/30/6 · report 154, abridged",
+        "url": "https://thaqalayn.com/hadith/27/1/30/6"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The Arabic commentary link redirects to the wider section beginning 4:153. The 4:159 discussion was located there; an abridged report does not establish its missing text.",
+    "related": [
+      {
+        "label": "Whose death?",
+        "href": "/mizan/jesus-death/"
+      },
+      {
+        "label": "Prophetic report and Companion’s citation",
+        "href": "/turath/reports/bukhari-3448/"
+      },
+      {
+        "label": "Shared witness",
+        "href": "/turath/reports/muslim-155a/"
+      },
+      {
+        "label": "A separate household report",
+        "href": "/turath/reports/thaqalayn-27-1-30-6/"
+      },
+      {
+        "label": "Jesus as a sign",
+        "href": "/quran/43/61/#tafsir"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-4-159",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Mīzān presents the argument against a future-death reading from universality and then answers via the testimony clause, 5:117 and the sequence after 4:157–158. It favors Jesus’s death but does not say belief necessarily means accepted, voluntary faith. The alternatives are exegetical, not evidence of a changed text."
+      }
+    ]
+  },
+  "43:61": {
+    "title": "Jesus as a sign: resurrection, descent and the unnamed leader",
+    "context": "Verses 43:57–60 concern the dispute about Jesus as an example and his status as God’s servant. 43:61 connects the sign or knowledge of the Hour with the demand to follow God; 43:62 warns against obstruction. These clauses contain neither a named Imam nor a date.",
+    "sunni": "Ibn Kathīr prefers Jesus’s descent as a sign of the Hour and mentions the alternative that the Quran is meant. The surrounding discussion about Jesus supports the former interpretation, which he connects with transmitted reports.",
+    "shia": "Nūr includes Jesus’s miraculous birth and reviving the dead as evidence of resurrection as well as future descent, then cites Aṭyab al-Bayān’s further alternatives, including an application to ʿAlī. Al-Mīzān gives contextual weight to the demonstration of resurrection through Jesus; it discusses descent and other explanations rather than making them the same proposition.",
+    "test": "Muslim 156, through Jābir ibn ʿAbd Allāh, recounts Jesus’s descent and refusal to lead the community in prayer; the commander is unnamed. ʿUyūn Akhbār al-Riḍā 12/1/16/1 attributes to al-Riḍā a specifically named Mahdī from his progeny and Jesus praying behind him. The latter narrative is also a rejection of exaggerating the Imams to divinity. No named individual grade was established for this digital record. A convergent prayer motif is not identical attribution of the leader’s identity, and neither of these reports explicitly quotes 43:61.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "43:61 · Quran.com digital commentary",
+        "url": "https://quran.com/43:61/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 16 · 43:40–63, especially 61–62",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-16/surah-al-zukhruf-verses-40-63"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "43:57–65 · Jesus, sign of the Hour and interpretation",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=43&vr=61"
+      },
+      {
+        "name": "Nūr al-Qurʾān · parallel digital display",
+        "locator": "43:61 · same commentary, not a second witness",
+        "url": "https://thaqalayn.com/quran/43/61"
+      },
+      {
+        "name": "Sunni hadith · Sunnah.com",
+        "locator": "156 · Jābir and the unnamed commander",
+        "url": "https://sunnah.com/muslim:156"
+      },
+      {
+        "name": "Twelver hadith · Arabic and English digital edition",
+        "locator": "ʿUyūn Akhbār al-Riḍā 12/1/16/1 · al-Riḍā’s dialogue",
+        "url": "https://thaqalayn.com/hadith/12/1/16/1"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The Arabic locator redirects to 43:57; the 43:61 commentary was consulted within that group. Nūr reports additional views through a later commentary; these remain attributed alternatives, not new witnesses.",
+    "related": [
+      {
+        "label": "Jesus as a sign of the Hour",
+        "href": "/mizan/jesus-sign/"
+      },
+      {
+        "label": "Unnamed commander",
+        "href": "/turath/reports/muslim-156/"
+      },
+      {
+        "label": "Al-Riḍā’s reported identification",
+        "href": "/turath/reports/thaqalayn-12-1-16-1/"
+      },
+      {
+        "label": "Imam al-Riḍā",
+        "href": "/timeline/household/rida/"
+      },
+      {
+        "label": "Imam al-Qāʾim",
+        "href": "/timeline/household/mahdi/"
+      },
+      {
+        "label": "Distinct pronoun question",
+        "href": "/quran/4/159/#tafsir"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-43-61",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Mīzān prefers reading Jesus’s miraculous origin and revival of the dead as a demonstration of resurrection; it considers the descent interpretation and mentions another proposed antecedent. Its report discussion linking 43:57 to ʿAlī cannot establish that the entire disputed context or every later verse has that same referent."
+      }
+    ]
   }
 }
