@@ -1,0 +1,78 @@
+import type {Audit} from "./report-transmission-audits";
+import notes from "./tafsir-readings.json";
+const checked="1 January 2027";
+const ref=(verse:keyof typeof notes)=>({verse,explanation:notes[verse].context});
+const sources=(verse:keyof typeof notes)=>notes[verse].sources.map(s=>({label:s.name+" · "+s.locator,url:s.url}));
+const prophet={id:"muhammad",name:"Prophet Muḥammad"},ali={id:"ali",name:"Imam ʿAlī"},sadiq={id:"sadiq",name:"Imam al-Ṣādiq"},baqir={id:"baqir",name:"Imam al-Bāqir"};
+const deliver="bukhari-2004",application="thaqalayn-1-4-70-1",mawla="tirmidhi-3713",inherit="muslim-2889a",reward="muslim-2808a",migration="bukhari-4596",exception="thaqalayn-2-1-164-1",pledge="bukhari-4154",representation="thaqalayn-1-3-23-6",name="bukhari-4782";
+export const allegianceAudits:[string,Audit][]=[
+ [deliver,{checked,context:ref("28:4"),people:[prophet],sources:sources("28:4"),title:"Remembering the Israelite deliverance",focus:"Deliverance",terms:"أبو معمر عبد الوارث أيوب عبد الله بن سعيد بن جبير ابن عباس موسى",
+ finding:"Ibn ʿAbbās reports the reason given for fasting on ʿĀshūrāʾ, namely the rescue of the Israelites. The Prophet asserts his community’s relation to Mūsā and observes the fast.",
+ limit:"This report does not quote 28:4, identify a later Imam or mention Karbala. Its occasion differs from the later interpretation of 28:5 through al-Bāqir. It does not settle the history or rules of the later commemorations.",
+ routes:[["Abū Maʿmar","ʿAbd al-Wārith","Ayyūb","ʿAbd Allāh ibn Saʿīd ibn Jubayr","Saʿīd ibn Jubayr (his father)","Ibn ʿAbbās"]],
+ grade:"Al-Bukhārī · inclusion in his Ṣaḥīḥ · 2004, Book 30 report 109 (collection attribution).",
+ parallels:[application],test:"Compare the other individually transmitted ʿĀshūrāʾ reports before discussing the practice; distinguish Qurʾanic narrative, attributed occasion and later commemoration."}],
+ [application,{checked,context:ref("28:4"),people:[baqir,sadiq],sources:sources("28:4"),title:"Al-Bāqir’s application of the promise to al-Ṣādiq",focus:"Oppression and inheritance",terms:"الحسين بن محمد معلى بن محمد الوشاء أبان بن عثمان أبو الصباح الكناني",
+ finding:"Abū al-Ṣabāḥ al-Kinānī attributes to al-Bāqir a gesture identifying al-Ṣādiq as one of those included in 28:5. The Arabic formula min alladhīna indicates inclusion.",
+ limit:"The quoted verse is 28:5, not 28:4. The report does not identify a sole original historical referent or the date of the Qāʾim’s birth. Its grading limits the evidentiary strength of this specific succession application.",
+ routes:[["al-Ḥusayn ibn Muḥammad","Muʿallā ibn Muḥammad","al-Washshāʾ","Abān ibn ʿUthmān","Abū al-Ṣabāḥ al-Kinānī","Imam al-Bāqir"]],
+ grade:"Al-Majlisī · ḍaʿīf · Mirʾāt 3/325; al-Behbūdī did not select it, as displayed on Thaqalayn.",
+ parallels:[deliver],test:"Seek a separately authenticated explicit application naming al-Ṣādiq and distinguish inclusion in the promise from exclusivity."}],
+ [mawla,{checked,context:ref("5:56"),people:[prophet,ali],sources:sources("5:56"),title:"The short mawla report and the compiler’s second branch",focus:"Allegiance and authority",terms:"محمد بن بشار محمد بن جعفر شعبة سلمة بن كهيل أبو الطفيل أبو سريحة زيد بن أرقم ميمون",
+ finding:"The principal chain reaches Abū al-Ṭufayl, then Abū Sarīḥa or Zayd ibn Arqam. Shuʿba expresses doubt over that final choice. Al-Tirmidhī adds that Shuʿba transmitted the formula through Maymūn Abū ʿAbd Allāh from Zayd.",
+ limit:"The compiler’s second branch is abbreviated at Shuʿba. The two alternatives in the main route are not two independent Companion witnesses. Neither branch quotes 5:56, records the ring gift or specifies the entire political scope of mawlā.",
+ routes:[["Muḥammad ibn Bashshār","Muḥammad ibn Jaʿfar","Shuʿba","Salama ibn Kuhayl","Abū al-Ṭufayl","Abū Sarīḥa OR Zayd ibn Arqam (narrator uncertainty)"],["Compiler’s abbreviated branch","Shuʿba","Maymūn Abū ʿAbd Allāh","Zayd ibn Arqam"]],
+ grade:"Al-Tirmidhī · ḥasan gharīb; Darussalam · ṣaḥīḥ, as displayed on Sunnah.com, Book 49 report 109.",
+ parallels:["thaqalayn-1-4-64-4","tirmidhi-3712"],test:"Compare independently transmitted contextual statements about timing and scope; do not infer the revelation occasion of 5:56 from this short formula."}],
+ [inherit,{checked,context:ref("21:105"),people:[prophet],sources:sources("21:105"),title:"Thawbān on the extent of the community’s rule",focus:"Righteous inheritance",terms:"أبو الربيع العتكي قتيبة حماد بن زيد أيوب أبو قلابة أبو أسماء ثوبان",
+ finding:"Two collection-side transmitters lead to Ḥammād ibn Zayd and the same route to Thawbān. The wording is assigned to Qutayba. The report describes the reach of the community’s dominion while retaining the possibility of internal conflict.",
+ limit:"The text does not quote 21:105, identify the righteous heirs or name the Mahdī. Two openings are not two independent Companion witnesses. The passage does not resolve whether al-arḍ has an earthly or final referent.",
+ routes:["Abū al-Rabīʿ al-ʿAtakī","Qutayba ibn Saʿīd"].map(n=>[n,"Ḥammād ibn Zayd","Ayyūb","Abū Qilāba","Abū Asmāʾ","Thawbān"]),
+ grade:"Muslim · inclusion in his Ṣaḥīḥ · 2889a, Book 54 report 24 (collection attribution).",
+ parallels:[application],test:"Compare the scope of this report with 21:105 and an independently attested explicit report applying the verse to the Qāʾim."}],
+ [reward,{checked,context:ref("4:40"),people:[prophet],sources:sources("4:40"),title:"Anas and recompense for good deeds",focus:"Divine justice",terms:"أبو بكر بن أبي شيبة زهير بن حرب يزيد بن هارون همام بن يحيى قتادة أنس",
+ finding:"The wording attributed to the Prophet through Anas distinguishes believers’ reward here and hereafter from worldly recompense of those who disbelieve. Muslim attributes the wording to Zuhayr among his two collection-side transmitters.",
+ limit:"The report does not name Abū Ṭālib or quote 4:40 verbatim. The branches converge at Yazīd and Anas; Ibn Kathīr cites a similar report also attributed to Anas. The report cannot determine the status of an individual without distinct evidence.",
+ routes:["Abū Bakr ibn Abī Shayba","Zuhayr ibn Ḥarb"].map(n=>[n,"Yazīd ibn Hārūn","Hammām ibn Yaḥyā","Qatāda","Anas ibn Mālik"]),
+ grade:"Muslim · inclusion in his Ṣaḥīḥ · 2808a, Book 52 report 43 (collection attribution).",
+ parallels:[exception],test:"Compare 2808b and other wording separately; distinguish the general account of recompense from the question of actual access to guidance."}],
+ [migration,{checked,context:ref("4:97"),sources:sources("4:97"),title:"Abū al-Aswad’s later encounter and Ibn ʿAbbās’s revelation report",focus:"Capacity and migration",terms:"عبد الله بن يزيد المقرئ حيوة محمد بن عبد الرحمن أبو الأسود عكرمة ابن عباس",
+ finding:"Abū al-Aswad relates a later discussion with ʿIkrimah, who cites Ibn ʿAbbās’s report on people who remained among the opponents of the Messenger. The Arabic names Ḥaywa and another unspecified transmitter.",
+ limit:"The report explicitly quotes the beginning of 4:97. Abū al-Aswad is the witness to the later discussion, not necessarily to the earlier event. The unspecified co-transmitter cannot be supplied by guesswork. The exception in 4:98–99 is a separate qualification.",
+ routes:[["ʿAbd Allāh ibn Yazīd al-Muqriʾ","Ḥaywa","Muḥammad ibn ʿAbd al-Raḥmān (Abū al-Aswad)","ʿIkrimah","Ibn ʿAbbās"],["ʿAbd Allāh ibn Yazīd al-Muqriʾ","Unnamed co-transmitter","Muḥammad ibn ʿAbd al-Raḥmān (Abū al-Aswad)","ʿIkrimah","Ibn ʿAbbās"]],
+ grade:"Al-Bukhārī · inclusion in his Ṣaḥīḥ · 4596 (collection attribution).",
+ parallels:[exception],test:"Compare the named route with other accounts of the occasion, then separate ability to leave from actual ability to recognize guidance."}],
+ [exception,{checked,context:ref("4:97"),people:[sadiq],sources:sources("4:97"),title:"Six categories and the exception for the genuinely unable",focus:"Capacity and judgment",terms:"عدة من أصحابنا سهل بن زياد علي بن أسباط سليم مولى طربال هشام حمزة بن الطيار",
+ finding:"The speaker attributed to al-Ṣādiq treats the exception of 4:98–99 as one category among several, adding a gloss about lack of a means towards unbelief and a path towards faith.",
+ limit:"The English rendering refers in part to inability to do something against unbelievers, whereas the Arabic says ilā al-kufr. This is a digital translation discrepancy, not evidence of deliberate alteration. The unnamed opening group and unexpanded Hishām are preserved. The report does not quote 4:97 or establish the historical occasion.",
+ routes:[["A group of the compiler’s associates (unnamed here)","Sahl ibn Ziyād","ʿAlī ibn Asbāṭ","Sulaym, mawlā of Ṭirbāl","Hishām","Ḥamza ibn al-Ṭayyār","Imam al-Ṣādiq"]],
+ grade:"Al-Majlisī · ḍaʿīf according to the prevalent view · Mirʾāt 11/100. Al-Behbūdī did not select it, as displayed.",
+ parallels:[migration,reward],test:"Collate the Arabic clause with printed text and comparable reports on the exception; do not assign a judgment to a whole community from this graded route."}],
+ [pledge,{checked,context:ref("48:10"),people:[prophet],sources:sources("48:10"),title:"Jābir remembers the pledge and its participants",focus:"Pledge",terms:"علي سفيان عمرو جابر بن عبد الله الأعمش سالم الحديبية",
+ finding:"Jābir reports praise of the people at al-Ḥudaybiyyah and remembers the tree. Al-Bukhārī adds a supporting route through al-Aʿmash and Sālim for the numerical detail.",
+ limit:"The supporting route is abbreviated and refers to the number; it does not independently establish every word of the praise. Both routes end with Jābir. Neither quotes 48:10 or states that every participant remained faithful in later events.",
+ routes:[["ʿAlī","Sufyān","ʿAmr","Jābir ibn ʿAbd Allāh"],["Abbreviated supporting chain","al-Aʿmash","Sālim","Jābir ibn ʿAbd Allāh"]],
+ grade:"Al-Bukhārī · inclusion in his Ṣaḥīḥ · 4154, Book 64 report 198 (collection attribution).",
+ parallels:[representation],test:"Compare reports of the pledge’s content and the conditional clauses of 48:10. The event itself does not identify the legitimacy of unrelated later pledges."}],
+ [representation,{checked,context:ref("48:10"),people:[sadiq,prophet],sources:sources("48:10"),title:"Al-Ṣādiq on created representatives, not divine embodiment",focus:"Pledge and divine transcendence",terms:"محمد بن يحيى محمد بن الحسين محمد بن إسماعيل بن بزيع حمزة بن بزيع",
+ finding:"In interpreting 43:55, the statement attributed to al-Ṣādiq cites 4:80 and 48:10 to argue that God assigns created guides a representative function. Their emotions are not literal changes in God.",
+ limit:"The report concerns a theological interpretation, not an independent account of the historical pledge. It does not specify every subsequent claimant to representative authority or prove a political succession by itself.",
+ routes:[["Muḥammad ibn Yaḥyā","Muḥammad ibn al-Ḥusayn","Muḥammad ibn Ismāʿīl ibn Bazīʿ","Ḥamza ibn Bazīʿ (his uncle)","Imam al-Ṣādiq"]],
+ grade:"Al-Majlisī · ḥasan · Mirʾāt 2/118; al-Behbūdī did not select it, as displayed on Thaqalayn.",
+ parallels:[pledge],test:"Compare the specific theological analogy with Ibn Kathīr’s contextual explanation and establish identity and authority separately when applying the verse to another person."}],
+ [name,{checked,context:ref("33:5"),people:[prophet],sources:sources("33:5"),title:"Ibn ʿUmar on Zayd’s prior form of address",focus:"Lineage",terms:"معلى بن أسد عبد العزيز بن المختار موسى بن عقبة سالم عبد الله بن عمر زيد بن حارثة",
+ finding:"Ibn ʿUmar remembers the earlier form of Zayd’s name and connects the change to 33:5. The report names Zayd as the Prophet’s mawlā.",
+ limit:"The expression of loyalty is not a second assertion of biological fatherhood. The account does not name a later descendant or settle the separate Mahdī father-name variation. The parallel account of Zayd in Nūr does not establish a second eyewitness merely by repetition.",
+ routes:[["Muʿallā ibn Asad","ʿAbd al-ʿAzīz ibn al-Mukhtār","Mūsā ibn ʿUqba","Sālim","ʿAbd Allāh ibn ʿUmar"]],
+ grade:"Al-Bukhārī · inclusion in his Ṣaḥīḥ · 4782, Book 65 report 304 (collection attribution).",
+ parallels:[],test:"Compare early lineage and Mahdī-name reports separately; distinguish biological attribution, emancipation, figurative address and the w-l-y terminology."}]
+];
+const loc=(id:string,url:string,work:string,locator:string,tradition:string,study:string)=>({id,url,work,locator,tradition,edition:(tradition==="Sunni"?"Sunnah.com":"Thaqalayn")+" · Arabic and English digital edition; checked "+checked,links:[{study,role:"Supplement · Context comparison"}],routes:[],note:"",assessment:""});
+export const allegianceReportLocations=[
+ loc(reward,"https://sunnah.com/muslim:2808a","Ṣaḥīḥ Muslim","Hadith 2808a · Book 52 report 43","Sunni","divine-justice"),
+ loc(migration,"https://sunnah.com/bukhari:4596","Ṣaḥīḥ al-Bukhārī","Hadith 4596","Sunni","route-blocked"),
+ loc(exception,"https://thaqalayn.com/hadith/2/1/164/1","Al-Kāfī","2/1/164/1","Twelver Shia","route-blocked"),
+ loc(pledge,"https://sunnah.com/bukhari:4154","Ṣaḥīḥ al-Bukhārī","Hadith 4154 · Book 64 report 198","Sunni","yazid-pledge"),
+ loc(representation,"https://thaqalayn.com/hadith/1/3/23/6","Al-Kāfī","1/3/23/6","Twelver Shia","yazid-pledge"),
+ loc(name,"https://sunnah.com/bukhari:4782","Ṣaḥīḥ al-Bukhārī","Hadith 4782 · Book 65 report 304","Sunni","mahdi-name")
+];

@@ -1,3 +1,4 @@
+import {allegianceAudits} from "./allegiance-report-audits";
 import {revelationAudits} from "./revelation-report-audits";
 import {accountabilityAudits} from "./accountability-report-audits";
 import {practiceAudits} from "./practice-report-audits";
@@ -67,5 +68,6 @@ export const transmissionAudits=new Map<string,Audit>([
  ...justiceAudits,
  ...practiceAudits,
  ...accountabilityAudits,
- ...revelationAudits
+ ...revelationAudits,
+ ...allegianceAudits
 ]);

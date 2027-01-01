@@ -156,6 +156,38 @@
         "name": "Al-Kulaynī · al-Kāfī",
         "locator": "1/4/64/3 · al-Ṣādiq on 5:55, the garment. Al-Majlisī, Mirʾāt 3:249",
         "url": "https://thaqalayn.com/hadith/1/4/64/3"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · Arabic digital edition",
+        "locator": "5:55–56 · language, iʿrāb, revelation reports and argument over the referent",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=5&vr=55"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "majma-5-55",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Ṭabrisī allows both support and administration in the lexical entry, then argues for a specific authority by reading the restriction and the circumstantial clause with the act of giving. He records alternative attributions including the report about ʿAbd Allāh ibn Salām’s group and explicitly says al-Thaʿlabī relates the Abū Dharr report with the same chain. Repetition in two commentaries is not independent testimony; the cited universal-believer interpretation remains contrary evidence."
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The existing Ibn Kathīr, Nūr, al-Ṭabarī and al-Kāfī comparisons are retained. The Arabic Majmaʿ al-bayān passage was independently read in its digital context on 1 January; no printed chain authentication implied.",
+    "related": [
+      {
+        "label": "The following conditional promise",
+        "href": "/quran/5/56/#tafsir"
+      },
+      {
+        "label": "The separate mawla report",
+        "href": "/turath/reports/tirmidhi-3713/"
+      },
+      {
+        "label": "Al-Bāqir’s authority report",
+        "href": "/turath/reports/thaqalayn-1-4-64-4/"
+      },
+      {
+        "label": "Wilāyah study",
+        "href": "/mizan/wilayah/"
       }
     ]
   },
@@ -414,7 +446,7 @@
     "context": "The heavens are rolled up and creation renewed in 21:104. The next verse recalls a promise recorded in the Zabūr. The heirs are described by their character, ʿibādiya al-ṣāliḥūn, God’s righteous servants. Verse 106 addresses a people devoted to worship.",
     "sunni": "Ibn Kathīr opens with inheritance in this life and the next, connecting the verse to 7:128 and 24:55. He also records a reading transmitted by Mujāhid from Ibn ʿAbbās in which the land is Paradise.",
     "shia": "Nūr al-Qurʾān stresses earthly government. It links righteousness to knowledge, practical ability and social judgment. It presents the followers of al-Mahdī as a particularly clear example within a wider promise.",
-    "test": "Al-Ṭabrisī attributes the identification of the Mahdī’s companions to al-Bāqir. The commentary attributed to al-Qummī names both al-Qāʾim and his companions. Nūr cites those readings, so its repetition adds no independent witness. The shared possibility of earthly inheritance gives the Twelver case a starting point. Neither Arabic passage displays a complete chain for this identification, and the verse gives no date or exclusive list of heirs.",
+    "test": "Al-Ṭabrisī attributes the identification of the Mahdī’s companions to al-Bāqir. The commentary attributed to al-Qummī names both al-Qāʾim and his companions. Nūr cites those readings, so its repetition adds no independent witness. The shared possibility of earthly inheritance gives the Twelver case a starting point. Neither Arabic passage displays a complete chain for this identification, and the verse gives no date or exclusive list of heirs. Muslim 2889a has two openings converging at Ḥammād ibn Zayd and Thawbān and refers to the reach of the community’s dominion. It does not quote 21:105 or identify the righteous heirs. Al-Mīzān’s explicit refusal to restrict inheritance to one temporal domain is a further internal qualification of an exclusive reading.",
     "sources": [
       {
         "name": "Ibn Kathīr · Tafsir",
@@ -435,6 +467,43 @@
         "name": "Tafsīr attributed to ʿAlī ibn Ibrāhīm al-Qummī",
         "locator": "Najaf Desert Library · Arabic, 21:105 · gloss on the identity of the righteous servants",
         "url": "https://najafdesertlibrary.com/tafsir/qummi/21/105"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "21:92–112 · verse 105; earthly and final inheritance",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=21&vr=105"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com",
+        "locator": "Book 54 report 24 · Thawbān, two transmission openings",
+        "url": "https://sunnah.com/muslim:2889a"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-21-105",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Mīzān takes Zabūr as David’s book and describes inheritance in both earthly and final terms. It explicitly rejects an exclusive limitation to either, including an exclusive earthly limitation to the Mahdī’s era, while recognizing that application as a possible instance. Its preferred connection to 21:94 highlights the earthly outcome. This is broader than a prediction naming one ruler."
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "Earlier direct and al-Ṭabrisī/al-Qummī links are retained. Al-Mīzān and the direct commentaries at 21:105 were consulted in context; the additional Muslim report is thematic, not another report of revelation.",
+    "related": [
+      {
+        "label": "Thawbān on the community’s reach",
+        "href": "/turath/reports/muslim-2889a/"
+      },
+      {
+        "label": "The inheritance study",
+        "href": "/mizan/earth-inheritance/"
+      },
+      {
+        "label": "Earthly succession promise",
+        "href": "/quran/24/55/#tafsir"
+      },
+      {
+        "label": "Israelite and later applications",
+        "href": "/quran/28/5/#tafsir"
       }
     ]
   },
@@ -4601,6 +4670,379 @@
       {
         "label": "Imam ʿAlī",
         "href": "/timeline/household/ali/"
+      }
+    ]
+  },
+  "28:4": {
+    "title": "Oppression before the promise of inheritance",
+    "context": "The opening of al-Qaṣaṣ introduces the history of Mūsā and Pharaoh. The word shiyaʿ describes groups into which the population was divided; the weakened group is the object of Pharaoh’s conduct. The immediate promise of reversal is in 28:5–6, not 28:4.",
+    "sunni": "Ibn Kathīr identifies the group as the Children of Israel. He connects their deliverance with 7:137 and 26:59. The narrative identifies oppression and the failure of Pharaoh’s attempt to maintain power.",
+    "shia": "Nūr explains the plural shiyaʿ lexically and examines imposed division as a means of maintaining an unjust hierarchy. Al-Mīzān likewise identifies the oppressed as the Israelites and reads this early Meccan account as reassurance to the persecuted believers of Muḥammad’s community.",
+    "test": "Al-Kāfī 1/4/70/1 attributes to al-Bāqir an application of 28:5 to al-Ṣādiq. Al-Majlisī grades it weak, Mirʾāt 3/325; al-Behbūdī did not select it. Bukhārī 2004 recalls the Israelite rescue as the reason given for a fast. Neither report quotes 28:4. The first concerns a later application of the promise, the second the earlier deliverance. The lexical plural shiyaʿ is not the name of a later school in this verse. To make a historical identification with the Imams, establish the relevant report rather than equating all instances of oppression.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "28:4 · comparative passage on Quran.com",
+        "url": "https://quran.com/28:4/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 13, section 1 · 28:4, word shiyaʿ and division",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-13/section-1-narrative-moses"
+      },
+      {
+        "name": "Al-Kāfī · Arabic and English digital edition",
+        "locator": "1/4/70/1 · al-Bāqir and 28:5",
+        "url": "https://thaqalayn.com/hadith/1/4/70/1"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+        "locator": "Book 30 report 109 · Ibn ʿAbbās",
+        "url": "https://sunnah.com/bukhari:2004"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "28:1–14 · opening historical context and 28:4 under bayān",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=28&vr=4"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The direct Quran.com group spans 28:1–6; the Arabic al-Mīzān page spans 28:1–14. Compare the separately cited verses without treating the same commentary as two independent witnesses. Printed edition and individual chains for other cited interpretations remain open.",
+    "related": [
+      {
+        "label": "The following promise",
+        "href": "/quran/28/5/#tafsir"
+      },
+      {
+        "label": "Application to al-Ṣādiq",
+        "href": "/turath/reports/thaqalayn-1-4-70-1/"
+      },
+      {
+        "label": "Sunni account of deliverance",
+        "href": "/turath/reports/bukhari-2004/"
+      },
+      {
+        "label": "Imam al-Ṣādiq · life",
+        "href": "/timeline/household/sadiq/"
+      },
+      {
+        "label": "Occultation and the promise",
+        "href": "/mizan/occultation/"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-28-4",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Ṭabāṭabāʾī explains division as a means of preventing a common resistance to the ruler and distinguishes this from the specific degradation of the Israelites. He connects their deliverance to the believers addressed by Muḥammad. His later family-related report discussion belongs to 28:5 and is not a literal replacement of the people named in the narrative context."
+      }
+    ]
+  },
+  "5:56": {
+    "title": "Allegiance and victory: what does the promise establish?",
+    "context": "The conditional man yatawalla follows 5:55. The parties to the allegiance are repeated, and the predicate concerns God’s party prevailing. The preceding 5:54 contrasts turning away with faithful conduct. This is a promise attached to allegiance, not a list of successors.",
+    "sunni": "Ibn Kathīr applies the allegiance to the faithful collectively and links the description of God’s party to 58:22. His reading allows reward in both worlds. The adjacent commentary treats 5:55’s prayer and charity as the believers’ characteristics.",
+    "shia": "Nūr draws an institutional conclusion from the collective description: it sees organized loyalty and government rather than ordinary personal affection alone. Majmaʿ al-bayān explicates obedience to God, following the Messenger and loyalty to the believers, after its argument identifying ʿAlī in 5:55.",
+    "test": "Majmaʿ records accounts associating the recitation of 5:56 with ʿAlī’s gift. Tirmidhī 3713 transmits the mawla formula (compiler ḥasan gharīb; Darussalam ṣaḥīḥ), but contains neither 5:55 nor 5:56 nor a ring. Al-Kāfī 1/4/64/4 relates 5:55 to the Ghadīr proclamation, not the ring or an explicit quotation of 5:56; al-Majlisī grades ḥasan, Mirʾāt 3/250. Both are pertinent to the preceding identity dispute. They do not turn 5:56 into a separately attested revelation occasion. Distinguish the scope of authority and the promised result from the identity of those who fulfill the condition.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "5:56 · comparative passage on Quran.com",
+        "url": "https://quran.com/5:56/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, section 8 · 5:56, explanation following the verse",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-al-maidah-verses-51-56-relation-muslims-their-opponents"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Sunnah.com",
+        "locator": "Book 49 report 109 · alternative Companion and Maimūn branch",
+        "url": "https://sunnah.com/tirmidhi:3713"
+      },
+      {
+        "name": "Al-Kāfī · Arabic and English digital edition",
+        "locator": "1/4/64/4 · al-Bāqir, 5:55 and Ghadīr",
+        "url": "https://thaqalayn.com/hadith/1/4/64/4"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · Arabic digital edition",
+        "locator": "5:55–56 · meaning of tawallī and ḥizb at the conclusion; recitation reports under nuzūl",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=5&vr=56"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The direct Sunni and Twelver pages contain the 5:55–56 context. The Arabic Majmaʿ locator redirects to the two-verse commentary; separate focal clauses, not separately transmitted reports.",
+    "related": [
+      {
+        "label": "The preceding identity question",
+        "href": "/quran/5/55/#tafsir"
+      },
+      {
+        "label": "The mawla formula",
+        "href": "/turath/reports/tirmidhi-3713/"
+      },
+      {
+        "label": "Al-Bāqir’s interpretation",
+        "href": "/turath/reports/thaqalayn-1-4-64-4/"
+      },
+      {
+        "label": "Wilāyah argument",
+        "href": "/mizan/wilayah/"
+      },
+      {
+        "label": "Imam ʿAlī · life",
+        "href": "/timeline/household/ali/"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "majma-5-56",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Ṭabrisī glosses the conditional through obedience, following and mutual support. He understands the final victory as prevailing over opponents. His transmitted ring accounts refer to the preceding verse and in some versions include recitation of 5:56. These are not independent chains simply because the two verses are separately indexed."
+      }
+    ]
+  },
+  "4:40": {
+    "title": "Divine justice and the measure of a deed",
+    "context": "The surrounding verses address worship, beneficence, pride, miserliness and showing off. Verse 39 asks what would have been lost through faith and giving. Verse 40 denies injustice even at the smallest measure and promises multiplication of good. Verse 41 moves to witnesses at judgment.",
+    "sunni": "Ibn Kathīr connects exact recompense to 21:47 and 99:7–8, and discusses intercession. He distinguishes the claim that good acts of unbelievers can affect worldly recompense from the separate debate about Abū Ṭālib’s fate.",
+    "shia": "Nūr explains mithqāl (weight) and dharrah (a very small thing, historically a small ant); it grounds justice in God’s knowledge and lack of need. Al-Mīzān explains the syntax and takes the promise as the reason that the conduct described in 4:39 is not futile.",
+    "test": "Muslim 2808a attributes to Anas a distinction between the worldly recompense of unbelievers and the worldly and final recompense of believers. Ibn Kathīr cites a version from al-Ṭayālisī with the same Companion, not another independent eyewitness. This is a separate report about how reward is distributed; the verse itself denies any injustice without naming Abū Ṭālib or giving a formula for classifying individuals. The Twelver principle of divine justice and the Sunni commentary agree on the denial of wrongdoing; neither the vocabulary nor the hadith establishes an exclusive sectarian verdict. Test individual claims against their actual faith and conduct evidence rather than importing a conclusion from the doctrine.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:40 · comparative passage on Quran.com",
+        "url": "https://quran.com/4:40/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, section 7 · 4:40 and Why Does Allah Not Do Injustice?",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-7-surah-nisa-verses-36-50"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com",
+        "locator": "Book 52 report 43 · Anas, two linked paths",
+        "url": "https://sunnah.com/muslim:2808a"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "4:36–42 · discussion of mithqāl, dharrah, and tak ḥasanah",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=4&vr=40"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The specific Arabic and both direct commentary passages were read. Muslim is a separate linked text, not an original source for the lexical analysis. Printed commentary collation remains open.",
+    "related": [
+      {
+        "label": "Divine justice",
+        "href": "/mizan/divine-justice/"
+      },
+      {
+        "label": "Anas on recompense",
+        "href": "/turath/reports/muslim-2808a/"
+      },
+      {
+        "label": "Human duty of justice",
+        "href": "/quran/4/135/#tafsir"
+      },
+      {
+        "label": "Mercy and repentance",
+        "href": "/quran/39/53/#tafsir"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-4-40",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Mīzān relates the precise weight to the denial of even minute injustice, notes the grammatical alternatives for ḥasanah, and reads the promise as explanation of 4:39. This is a linguistic and contextual argument about reward, not a scientific prediction about the modern atom or an independent report about one person’s ultimate fate."
+      }
+    ]
+  },
+  "4:97": {
+    "title": "When does incapacity excuse a failure to migrate?",
+    "context": "The angels’ question challenges people who describe themselves as weakened. The possibility of migration is raised in response. The next two verses expressly distinguish people lacking a means and a way; 4:100 describes the reward of migration. The claim is about responsibility within capacity.",
+    "sunni": "Ibn Kathīr recounts the report of Ibn ʿAbbās about people who remained on the opposing side and were harmed, transmitted through ʿIkrimah to Abū al-Aswad. He applies the warning to those unable to practice faith yet able to migrate, while retaining the exception of 4:98.",
+    "shia": "Nūr similarly separates the actual inability to act from an excuse made despite available options. Al-Mīzān develops the question of religious knowledge and possibility of observing the religion and discusses later reports relating the excuse to those unable to recognize the truth.",
+    "test": "Bukhārī 4596 expressly connects Ibn ʿAbbās’s report to 4:97. Al-Kāfī 2/1/164/1 quotes the exception in 4:98–99, applying it to people unable to reach faith or unbelief; al-Majlisī grades that report weak according to the prevalent view (Mirʾāt 11/100). The English rendering reverses part of the Arabic gloss by referring to inability to do something against unbelievers. Compare the Arabic before reasoning from that phrase. These are distinct arguments: a historical occasion and a later interpretive application. One cannot infer universal blame or exemption for a whole community without assessing knowledge, capacity and choices. No contemporary relocation ruling follows.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:97 · comparative passage on Quran.com",
+        "url": "https://quran.com/4:97/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, section 14 · 4:97–100, exception and explanation",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-14-surah-nisa-verses-97-100-believers-remaining-enemy"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+        "locator": "Quran commentary, hadith 4596 · Abū al-Aswad and ʿIkrimah",
+        "url": "https://sunnah.com/bukhari:4596"
+      },
+      {
+        "name": "Al-Kāfī · Arabic and English digital edition",
+        "locator": "2/1/164/1 · al-Ṣādiq, 4:98–99",
+        "url": "https://thaqalayn.com/hadith/2/1/164/1"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "4:95–100 · angels’ question, excuse, and report discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=4&vr=97"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The Arabic report explicitly says inability to find a means towards unbelief or a path towards faith. The English gloss is a digital translation discrepancy, not verified corruption of the text. Individual grade and print collation must remain separate.",
+    "related": [
+      {
+        "label": "The study of blocked access",
+        "href": "/mizan/route-blocked/"
+      },
+      {
+        "label": "Ibn ʿAbbās on 4:97",
+        "href": "/turath/reports/bukhari-4596/"
+      },
+      {
+        "label": "Al-Ṣādiq on the exception",
+        "href": "/turath/reports/thaqalayn-2-1-164-1/"
+      },
+      {
+        "label": "Distinct context of oppression",
+        "href": "/quran/28/4/#tafsir"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-4-97",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Mīzān explains the question as one concerning religious condition and treats the excuse as a claimed causal explanation. The response tests whether the person actually had another possibility. Its report discussion broadens the issue to access to guidance, including reports about people who are unable to recognize a path; that is not the same as proving the historical occasion in Ibn ʿAbbās’s report."
+      }
+    ]
+  },
+  "48:10": {
+    "title": "A pledge to the Messenger: authority and fulfillment",
+    "context": "Following the description of Muḥammad’s mission in 48:8–9, the address to him links pledge to God. The verse then distinguishes breaking and keeping the pledge. The context of the sūrah and 48:18 refer to al-Ḥudaybiyyah. The later questions of allegiance to other rulers are distinct.",
+    "sunni": "Ibn Kathīr situates the pledge in al-Riḍwān and explains the hand expression through divine knowledge and witness. He takes the Messenger’s reception of the pledge as an act through which God receives it.",
+    "shia": "Nūr stresses the relation between the pledge given to the Prophet and fidelity to God. Al-Mīzān understands the hand expression as reinforcement of the equation of the Prophet’s pledge with God’s pledge, by analogy to 8:17 and 4:80; its report discussion also records an attributed practice of al-Riḍā.",
+    "test": "Bukhārī 4154 records Jābir’s praise of the people at al-Ḥudaybiyyah and remembrance of the tree, without quoting 48:10 or promising every participant permanent immunity. Al-Kāfī 1/3/23/6 attributes to al-Ṣādiq the use of 48:10 to show that God’s agents are created, not part of God; al-Majlisī grades it ḥasan, Mirʾāt 2/118. These are distinct propositions. Al-Mīzān’s attribution of a later pledge practice to al-Riḍā comes from al-Irshād, not Jābir’s witness. Applying the verse to a later political allegiance or refusal needs independent evidence of the person’s authority and conduct. The promise and warning are conditional, not a blanket condemnation or ratification of every later pledge.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "48:10 · comparative passage on Quran.com",
+        "url": "https://quran.com/48:10/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 17 · Surah al-Fath, verse 10 heading and explanation (HTML edition)",
+        "url": "https://al-islam.org/book/export/html/29731"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+        "locator": "Book 64 report 198 · Jābir and the tree",
+        "url": "https://sunnah.com/bukhari:4154"
+      },
+      {
+        "name": "Al-Kāfī · Arabic and English digital edition",
+        "locator": "1/3/23/6 · al-Ṣādiq, 43:55, 4:80 and 48:10",
+        "url": "https://thaqalayn.com/hadith/1/3/23/6"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "48:8–10 · bayʿah, hand metaphor, and attributed practice of al-Riḍā in report discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=48&vr=10"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "Nūr volume 17 HTML edition contains the exact al-Fath verse 10 heading; no print pagination inferred. Al-Mīzān and al-Kāfī attest interpretations, not independent observers of the historical pledge.",
+    "related": [
+      {
+        "label": "Jābir’s al-Ḥudaybiyyah report",
+        "href": "/turath/reports/bukhari-4154/"
+      },
+      {
+        "label": "Al-Ṣādiq on representation",
+        "href": "/turath/reports/thaqalayn-1-3-23-6/"
+      },
+      {
+        "label": "Later allegiance dispute",
+        "href": "/mizan/yazid-pledge/"
+      },
+      {
+        "label": "Imam al-Riḍā · life",
+        "href": "/timeline/household/rida/"
+      },
+      {
+        "label": "Covenant and conduct",
+        "href": "/quran/33/23/#tafsir"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-48-10",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Mīzān relates the term to the hand gesture in a transaction, understands the sacred pledge through the Prophet’s representative authority, and challenges readings that reduce the expression to sheer power or aid without this context. The report from al-Irshād concerns a later practice, not a second witness to al-Ḥudaybiyyah."
+      }
+    ]
+  },
+  "33:5": {
+    "title": "Truthful lineage and continuing bonds of faith",
+    "context": "Verse 4 denies that the spoken claim of adoption creates biological sonship. Verse 5 directs correct attribution to a known father, preserves bonds of religion and loyalty where lineage is unknown, and distinguishes mistake from intentional conduct. Verse 6 treats the distinct precedence of the Prophet.",
+    "sunni": "Ibn Kathīr gives Zayd ibn Ḥārithah’s former name as an example, quotes Ibn ʿUmar and explains implications for kinship and marriage through 33:37. He explicitly distinguishes affectionate figurative language from actual lineage attribution.",
+    "shia": "Nūr also describes the change of Zayd’s and Sālim’s forms of address, explains the difference from biological descent and accepts figurative affection. Al-Mīzān reads aqsaṭ as more just, relating the pronoun to the act of naming, and interprets the fallback as brotherhood and religious association, not assigning another father.",
+    "test": "Bukhārī 4782 transmits Ibn ʿUmar’s statement that Zayd was called ibn Muḥammad until this verse was revealed. It does not say that loving non-biological family members or figurative titles are forbidden. Nūr’s account of Zayd is not an independently named eyewitness merely because it is repeated. Al-Mīzān’s adjacent 33:37 discussion quotes a different attributed explanation from al-Riḍā about the Prophet’s knowledge of a future marriage, not independent confirmation of the exact earlier naming report. A later argument about al-Mahdī’s name or father must establish the relevant reports themselves; 33:5 supplies a principle of truthful lineage, not his genealogy. Printed transmission and distinct uses of mawlā must be collated.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "33:5 · comparative passage on Quran.com",
+        "url": "https://quran.com/33:5/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 14, section 1 · 33:5, Zayd and Sālim",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-14/section-1-prophet-muhammads-claim-upon-souls"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+        "locator": "Book 65 report 304 · Ibn ʿUmar and Zayd",
+        "url": "https://sunnah.com/bukhari:4782"
+      },
+      {
+        "name": "Al-Mīzān · Arabic digital edition",
+        "locator": "33:36–40 · 33:37, discussion and report attributed to al-Riḍā",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=33&vr=37"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "33:1–8 · explanation of correct naming, unknown fathers and intention",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=33&vr=5"
+      }
+    ],
+    "checked": "2027-01-01",
+    "editionNote": "The two direct commentaries and Arabic al-Mīzān 33:1–8 were checked. The cross-reference to 33:37 is an attributed later explanation, not a chain authentication or a new legal advice.",
+    "related": [
+      {
+        "label": "Zayd’s name in Ibn ʿUmar’s report",
+        "href": "/turath/reports/bukhari-4782/"
+      },
+      {
+        "label": "The distinct Mahdī name question",
+        "href": "/mizan/mahdi-name/"
+      },
+      {
+        "label": "The Prophet’s precedence",
+        "href": "/quran/33/6/#tafsir"
+      },
+      {
+        "label": "Prophet Muḥammad · life",
+        "href": "/timeline/household/muhammad/"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "almizan-33-5",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Mīzān distinguishes naming from kinship, explains the grammar of the comparative aqsaṭ and limits the pardon clause to mistakes rather than deliberate false attribution. Religious friendship and brotherhood remain when parentage is unknown. That does not establish the identity of a later descendant."
       }
     ]
   }
