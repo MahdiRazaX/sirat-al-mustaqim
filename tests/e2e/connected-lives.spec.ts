@@ -242,7 +242,7 @@ for(const width of [320,390,1280,1440]){
   await annual.getByRole("link",{name:/17 Rabi al-Awwal/}).click();
   await expect(page).toHaveURL(/\/calendar\/prophet-birth\/$/);
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(79);
+  await expect(page.locator(".dl-index a")).toHaveCount(92);
   await page.locator("#dl-q").fill("32:24");
   await page.locator('.dl-index a[href="/dalalah/context-32-24/"]').click();
   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
@@ -900,7 +900,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(79);
+  await expect(page.locator(".dl-index a")).toHaveCount(92);
   for(const [id,verse,pos,source,claim] of [
    ["context-4-135","4:135",6,"https://sunnah.com/muslim:1827","Root identity is not semantic identity"],
    ["context-5-8","5:8",15,"https://thaqalayn.com/hadith/2/1/136/5","Mirʾāt 10/298"],
@@ -962,7 +962,7 @@ for(const width of [320,390,1280,1440]){
   await expect(page.locator(".dl-groups a")).toHaveCount(1);
   await expect(page.locator(".dl-groups a")).toHaveAttribute("href","/dalalah/oath-expiation/");
   await page.getByRole("button",{name:"Clear",exact:true}).click();
-  await expect(page.locator(".dl-index a")).toHaveCount(79);
+  await expect(page.locator(".dl-index a")).toHaveCount(92);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }
@@ -1156,7 +1156,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(79);
+  await expect(page.locator(".dl-index a")).toHaveCount(92);
   await page.locator("#dl-q").fill("٧:١٨٧");
   await expect(page.locator(".dl-index a")).toHaveCount(2);
   for(const id of ["hour-knowledge","reappearance-date"])
@@ -1398,7 +1398,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(79);
+  await expect(page.locator(".dl-index a")).toHaveCount(92);
   await page.locator("#dl-q").fill("٤:٥٩");
   await expect(page.locator(".dl-index a")).toHaveCount(3);
   await page.locator('.dl-index a[href="/dalalah/thaqalayn/"]').click();
@@ -1550,7 +1550,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(79);
+  await expect(page.locator(".dl-index a")).toHaveCount(92);
   await page.locator("#dl-q").fill("٣:٦١");
   await expect(page.locator(".dl-index a")).toHaveCount(2);
   for(const id of ["mubahilah","delegation-rank"])
@@ -1629,6 +1629,45 @@ for(const width of [320,390,1280,1440]){
    await expect(c.locator('a[href="https://thaqalayn.com/quran/'+ref.replace(":","/")+'"]')).toBeVisible();
    await expect(page.locator('a[href="#v-'+ref+'"]')).toBeVisible();
    await expect(page.locator('#links a[href^="/mizan/"]').first()).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  }
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Thirteen historical and practice word guides retain all semantic paths at "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/dalalah/");
+  await expect(page.locator(".dl-index a")).toHaveCount(92);
+  await page.locator("#dl-q").fill("٤٢:٣٨");
+  for(const id of ["pledge-kinship","delayed-pledge","successor-precedents"])
+    await expect(page.locator('.dl-index a[href="/dalalah/'+id+'/"]')).toBeVisible();
+  await page.locator('.dl-index a[href="/dalalah/delayed-pledge/"]').click();
+  await expect(page.locator("main")).toContainText("contrary evidence to both immediate unanimity");
+  for(const [id,verse,pos,claim] of [
+   ["aaron-exception","7:142",16,"not two independent Companion witnesses"],
+   ["uhud-pardon","3:155",15,"permanent individual immunity"],
+   ["hidden-hypocrisy","9:101",13,"no individual names"],
+   ["civil-conflict","49:9",4,"not the Arabic name Abū Bakrah"],
+   ["later-believers","59:10",11,"not direct prophetic speech"],
+   ["hatib-letter","60:1",11,"differing courier names"],
+   ["slander-burden","24:11",19,"0/429 locator needs print reconciliation"],
+   ["basra-authority","33:6",7,"same speaker"],
+   ["delayed-pledge","42:38",8,"contrary evidence to both immediate unanimity"],
+   ["successor-precedents","42:38",7,"not a direct prophetic rule"],
+   ["dry-ablution","4:43",38,"separate connected eyewitness route"],
+   ["combined-prayers","17:78",3,"not selected by Behbūdī"],
+   ["fasting-dawn","2:187",36,"share their route"]
+  ] as const){
+   await page.goto("/dalalah/"+id+"/");
+   await expect(page.getByText("Extended word study · "+verse,{exact:true})).toBeVisible();
+   await expect(page.locator("main")).toContainText(claim);
+   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
+   await expect(page.locator('.dl-context a[href*="location=('+verse+':'+pos+')"]')).toBeVisible();
+   await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
+   await page.getByText("Further sources and challenges",{exact:true}).click();
+   await expect(page.locator('details a[href="/quran/'+verse.replace(":","/")+'/#tafsir"]')).toBeVisible();
    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
   }
  });

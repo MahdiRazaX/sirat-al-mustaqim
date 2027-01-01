@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,79);
+  assert.equal(mainWords.length,92);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
@@ -243,4 +243,33 @@ test("twelve new focal word guides distinguish morphology, transfer and historic
  assert.match(guides["mawla-meaning"].sunni.text,/does not quote 5:67/);
  assert.match(guides["two-trusts-words"].shia.text,/bracketed rope phrase/);
  assert.match(guides["pledge-kinship"].shia.text,/not stated in the letter/);
+});
+
+test("thirteen new studies preserve distinct historical, grammatical and legal questions",()=>{
+ const expected:Record<string,[string,number?][]>={
+  "aaron-exception":[["7:142",16],["7:142",19],["20:30",undefined]],"uhud-pardon":[["3:155",15],["3:155",3],["3:152",undefined]],
+  "hidden-hypocrisy":[["9:101",13],["9:101",15],["9:100",undefined]],"civil-conflict":[["49:9",4],["49:9",9],["49:10",undefined]],
+  "later-believers":[["59:10",11],["59:10",17],["4:135",undefined]],"hatib-letter":[["60:1",11],["60:1",35],["60:8",undefined]],
+  "slander-burden":[["24:11",19],["24:11",16],["24:15",undefined]],"basra-authority":[["33:6",7],["33:6",2],["33:53",undefined]],
+  "delayed-pledge":[["42:38",8],["48:10",undefined]],"successor-precedents":[["42:38",7],["42:38",6],["3:159",undefined]],
+  "dry-ablution":[["4:43",38],["4:43",36],["5:6",undefined]],"combined-prayers":[["17:78",3],["17:78",6],["11:114",undefined]],
+  "fasting-dawn":[["2:187",36],["2:187",42],["97:5",undefined]]
+ };
+ for(const [id,refs] of Object.entries(expected)){
+  const g=guides[id];
+  assert.deepEqual(g.context.map(([ref,,pos])=>[ref,pos]),refs,id);
+  assert.equal(extendedFor(id),id);
+  assert.ok(g.sunni.sources.some(([title])=>title.startsWith("Ibn Kathīr")));
+  assert.ok(g.shia.sources.some(([title])=>title.startsWith("Nūr")));
+  assert.ok(g.further?.some(([,url])=>url==="/quran/"+notesById.get(id)?.verse.replace(":","/")+"/#tafsir"));
+  const old=notesById.get(id)?.deep;
+  if(old){assert.ok(relatedTo(old).includes(id));assert.ok(relatedTo(id).includes(old));}
+ }
+ assert.match(guides["hidden-hypocrisy"].sunni.text,/no individual names/);
+ assert.match(guides["civil-conflict"].sunni.text,/not the Arabic name Abū Bakrah/);
+ assert.match(guides["slander-burden"].shia.text,/0\/429 locator needs print reconciliation/);
+ assert.match(guides["basra-authority"].sunni.text,/same speaker/);
+ assert.match(guides["delayed-pledge"].inference,/contrary evidence to both immediate unanimity/);
+ assert.match(guides["dry-ablution"].challenge,/not make al-Ṣādiq's reported demonstration a separate connected eyewitness route/);
+ assert.match(guides["fasting-dawn"].challenge,/share their route/);
 });
