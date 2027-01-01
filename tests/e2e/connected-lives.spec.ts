@@ -1022,7 +1022,7 @@ for(const width of [320,390,1280,1440]){
   }else{
    await page.goto("/turath/reports/thaqalayn-1-4-52-1/");
   }
-  await expect(page.locator("#transmission-audit")).toContainText("68:4");
+  await expect(page.locator(".rr-pair")).toContainText("64:4 instead of 68:4");
   await expect(page.locator("#transmission-audit a[href='/quran/53/4/#tafsir']")).toBeVisible();
   await expect(page.locator("#transmission-audit a[href='/timeline/household/ali/']")).toBeVisible();
   await page.goto("/turath/reports/muslim-2363/");
@@ -1030,7 +1030,7 @@ for(const width of [320,390,1280,1440]){
   await expect(page.locator("main")).toContainText("do not produce four independent witnesses");
   await page.goto("/turath/reports/tirmidhi-3787/");
   await expect(page.locator("main")).toContainText("Darussalam");
-  await expect(page.locator("#transmission-audit")).toContainText("No direct exposition of 33:34");
+  await expect(page.locator(".rr-pair")).toContainText("No direct exposition of 33:34");
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }
