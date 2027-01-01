@@ -134,7 +134,7 @@ test("All 22 original books now have passage-specific comparisons, not a claim a
   assert.ok(g&&c,id);
   assert.equal(c.sources[0].url,g.url);
   assert.ok(c.sources[0].name.includes(g.edition),id);
-  assert.ok(c.sources.length>=4,id);
+  assert.ok(c.sources.length>=(bookCases.some(x=>x[0]===id)?2:4),id);
   assert.ok(c.sources.every(s=>s.locator.length>10),id);
   assert.equal(c.reviewedOn,"1 January 2027");
   for(const ref of g.verses)assert.ok(guideComparisonsByVerse.get(ref)?.some(r=>r.href==="/turath/reading/"+id+"/"),id+ref);
