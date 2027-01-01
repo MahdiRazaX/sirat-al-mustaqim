@@ -5,6 +5,14 @@ import {mainWords,notesById,termPath,wordForms} from "../lib/words";
 import {areas,reassessments} from "../lib/reassessment";
 import {evidenceKey} from "../lib/evidence-search";
 import {topics} from "../lib/topics";
+import {westernDigits,verseReference} from "../lib/quran-reference";
+
+// A numeric verse query is an exact address, not a substring of an alias.
+const numericVerse=(query:string)=>/^\s*\d+\s*[:：/]\s*\d+\s*$/u.test(westernDigits(query));
+const sameVerse=(id:string,query:string)=>{
+  const ref=verseReference(query);
+  return !!ref&&notesById.get(id)?.verse===ref.surah+":"+ref.ayah;
+};
 
 export const wordLabels=(id:string)=>{
   const n=notesById.get(id);
@@ -12,6 +20,7 @@ export const wordLabels=(id:string)=>{
   return n?[...wordForms(n),n.root,[...n.root].join(" "),n.gloss,n.verse,...(main?.slice(1)??[])].join(" "):"";
 };
 function matches(id:string,query:string,more=""){
+  if(numericVerse(query))return sameVerse(id,query);
   const text=evidenceKey(wordLabels(id)+" "+more);
   return evidenceKey(query).split(" ").every(k=>text.includes(k));
 }
@@ -21,7 +30,7 @@ export function WordHits({query}:{query:string}){
   const hits=mainWords.filter(([id])=>matches(id,query));
   const notes=topics.filter(t=>{
     const n=notesById.get(t.id);
-    return n&&!hits.some(([id])=>id===t.id)&&[...wordForms(n),n.root,n.gloss,n.verse].some(v=>evidenceKey(v)===key);
+    return n&&!hits.some(([id])=>id===t.id)&&(numericVerse(query)?sameVerse(t.id,query):[...wordForms(n),n.root,n.gloss,n.verse].some(v=>evidenceKey(v)===key));
   });
   if(!hits.length&&!notes.length)return null;
   return <nav className="study-links" aria-label="Matching word studies">

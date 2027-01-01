@@ -13,6 +13,7 @@ const supplementalTafsir=supplemental.filter(r=>r.kind==="Tafsir");
 const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.test(r.note||"")).length;
 const reviewedSupplemental=new Set(close.flatMap(r=>r.note?.supplementalContext??[]).filter(r=>supplementalTafsir.some(s=>s.id===r.id&&/Verse locator|locator-only/i.test(s.note||""))).map(s=>s.id));
 const subjects=[
+ ["The opening prayer, righteousness and repentance",["1:5","1:6","1:7","2:177","2:186","39:53"]],
  ["Divine appointment",["2:30","2:124","38:26"]],
  ["The Prophet’s household",["3:61","5:55","33:33","42:23"]],
  ["The promised inheritance",["24:55","28:5","21:105"]],
