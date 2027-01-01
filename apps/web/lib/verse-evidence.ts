@@ -10,6 +10,8 @@ import {studies as themes} from "./theme-studies";
 import {chapters} from "./chapters";
 import notes from "./tafsir-readings.json";
 import imamNotes from "./imam-tafsir-readings.json";
+import imamContextNotes from "./imam-context-tafsir.json";
+import {imamVerseProvenance} from "./imam-verse-provenance";
 import thematicNotes from "./thematic-tafsir-readings.json";
 import {devotionAudits} from "./devotion-report-audits";
 import {trustAudits} from "./trust-report-audits";
@@ -20,7 +22,15 @@ export interface CloseReading {
  related?:{label:string;href:string}[];
  supplementalContext?:{id:string;checked:string;note:string}[];
 }
-export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes};
+export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes};
+// Preserve a single reverse link per Imam, with the specific source relationship.
+for(const [id,rows] of Object.entries(imamVerseProvenance)){
+ for(const row of rows){
+  const note=notesByVerse[row.ref];
+  const href="/book/imams/#"+id;
+  if(note)notesByVerse[row.ref]={...note,related:[...(note.related??[]).filter(x=>x.href!==href),{label:"Quran and the Twelve Imams · "+row.relation,href}]};
+ }
+}
 // Link these dated report-specific readings from their associated verse without treating them as approved Mizan evidence.
 for(const [id,audit] of [...thematicAudits,...devotionAudits,...ablutionAudits,...trustAudits.filter(([id])=>id==="thaqalayn-1-4-59-1")]){
  for(const ref of [audit.context.verse,...(audit.relatedVerses??[])]){

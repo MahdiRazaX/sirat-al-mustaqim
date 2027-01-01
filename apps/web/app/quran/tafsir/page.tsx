@@ -23,7 +23,7 @@ const subjects=[
  ["Light, the unseen, inspiration and the promised future",["24:35","24:36","57:12","16:68","16:69","2:1","2:3","6:158","67:30","61:9"]],
  ["Revealed light, double reward and prophetic character",["64:8","68:4","7:157","7:158","57:28","28:52","28:53","28:54","57:13","66:8"]],
  ["Descent through a mother and prophetic families",["6:84","6:85","16:72"]],
- ["The Quran and the Twelve Imams · focal passages",["58:12","3:134","39:18","2:164","19:12","41:17","18:19","11:46"]],
+ ["The Quran and the Twelve Imams · focal passages",["58:12","3:134","39:18","2:164","19:12","41:17","18:19","11:46","58:13","33:22","33:24","3:133","39:17","2:163","3:60","19:13","19:14","19:15","46:15","17:15","20:134","18:20","11:42","11:43","11:44","11:45","12:8","12:9","12:10","12:89","12:91","12:92"]],
  ["Debt, obligations and legal distinctions",["2:282","4:24","8:41","5:5","65:1","5:89"]],
  ["The Hour, Jesus and the Qāʾim",["7:187","4:159","43:61"]],
  ["Oppression, justice, allegiance and lineage",["28:4","5:56","4:40","4:97","48:10","33:5"]],

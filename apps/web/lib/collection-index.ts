@@ -1,6 +1,7 @@
 // One reference per reading, even when its Arabic and English links point to
 // the same registered report. A link means a citation or a shared verse only.
 import {book,chapterPath,verseKeys,evidenceFor} from "./book";
+import {imamVerseProvenance} from "./imam-verse-provenance";
 import {imamReadings} from "./imam-readings";
 import {household} from "./household";
 import {stories} from "./stories";
@@ -58,7 +59,7 @@ for(const r of imams){
  const reader={href:r.href,label:r.person.name+" · "+r.title};
  sourceLinks.set(r.href,linksForReports(r.sources.map(([,url])=>url),reader));
  const keys=verseKeys(r.verses);
- for(const key of keys)add(verseLinks,key,reader);
+ for(const row of imamVerseProvenance[r.id])add(verseLinks,row.ref,{...reader,label:reader.label+" · "+row.relation});
  for(const id of r.chapters)add(linkedChapters,id,reader);
  for(const t of topics)if(keys.includes(t.verse))add(studyLinks,t.id,reader);
 }
