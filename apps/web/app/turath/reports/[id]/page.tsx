@@ -43,7 +43,7 @@ export default async function Report({params}:Props){
     {comparisons.length>0&&<details><summary>Compare accounts · {comparisons.length} {comparisons.length===1?"question":"questions"}</summary>
       <nav>{comparisons.map(card=><Link key={card.id} href={witnessPath(card.id)} prefetch={false}>{card.title}</Link>)}</nav>
     </details>}
-    {r.passage&&<p>Find in Arabic · <bdi lang="ar" dir="rtl">{r.passage.term}</bdi> · {r.passage.kind}</p>}
+    {(r.audit?.arabicLocator||r.passage)&&<p>Find in Arabic · <bdi lang="ar" dir="rtl">{r.audit?.arabicLocator??r.passage?.term}</bdi> · {r.audit?.arabicLocator?"Dated passage check":r.passage?.kind}</p>}
     {note?<div className="rr-pair"><section><h2>What it supports</h2><p>{note.finding}</p></section>
       <section><h2>Where the argument stops</h2><p>{note.limit}</p></section></div>:
       <p>{r.passage?.summary||r.note||"This record locates the source. A close reading of this passage has yet to be added here."}</p>}
@@ -64,6 +64,7 @@ export default async function Report({params}:Props){
     {r.audit&&<section aria-label="Transmission audit" id="transmission-audit">
       <h2>Quran context and further source checks</h2>
       <p><Link href={"/quran/"+r.audit.context.verse.replace(":","/")+"/#tafsir"}>Quran {r.audit.context.verse} · read commentary →</Link></p><p>{r.audit.context.explanation}</p>
+      {!!r.audit.relatedVerses?.length&&<nav aria-label="Other verses in this report">{r.audit.relatedVerses.map(ref=><Link key={ref} href={"/quran/"+ref.replace(":","/")+"/#tafsir"}>Quran {ref} →</Link>)}</nav>}
       {!!r.audit.people?.length&&<nav aria-label="People in this report">{r.audit.people.map(p=><Link key={p.id} href={biographyPath(p.id)}>{p.name}</Link>)}</nav>}
       <ul>{r.audit.sources.map(source=><li key={source.url}><a href={source.url}>{source.label} ↗</a></li>)}</ul>
       <h3>What could change the reading?</h3><p>{r.audit.test}</p>

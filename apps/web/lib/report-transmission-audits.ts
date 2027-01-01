@@ -1,3 +1,4 @@
+import {thematicAudits} from "./thematic-report-audits";
 import {devotionAudits} from "./devotion-report-audits";
 import {scopeAudits} from "./scope-report-audits";
 import {allegianceAudits} from "./allegiance-report-audits";
@@ -15,7 +16,7 @@ import type {Reading} from "./report-notes";
 
 // Dated supplemental report readings. These are not evidence pins or Mizan revisions.
 type Source={label:string;url:string};
-export type Audit=Reading & {checked:string;sources:Source[];test:string;context:{verse:string;explanation:string};people?:{id:string;name:string}[]};
+export type Audit=Reading & {checked:string;arabicLocator?:string;relatedVerses?:string[];sources:Source[];test:string;context:{verse:string;explanation:string};people?:{id:string;name:string}[]};
 const checked="31 December 2026";
 const covenant={verse:"5:12",explanation:"Quran 5:12 concerns the Israelite covenant. The numerical analogy is a later interpretation, not a list of the Imams in the verse."};
 const jabir="Jābir ibn Samura";
@@ -73,5 +74,6 @@ export const transmissionAudits=new Map<string,Audit>([
  ...revelationAudits,
  ...allegianceAudits,
  ...scopeAudits,
- ...devotionAudits
+ ...devotionAudits,
+ ...thematicAudits
 ]);

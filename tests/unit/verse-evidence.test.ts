@@ -491,3 +491,35 @@ test("ten thematic focal readings use direct editions and preserve distinct clai
  assert.match(notesByVerse["67:30"].test,/Neither names the twelfth Imam/);
  assert.match(notesByVerse["61:9"].test,/counts once/);
 });
+
+import {findReports,byId,reports} from "../../apps/web/lib/report-directory";
+import {thematicAudits,thematicReportLocations} from "../../apps/web/lib/thematic-report-audits";
+test("thematic report audits resolve exact Arabic locators, distinguish repeated routes and connect back to verses",()=>{
+ assert.equal(thematicAudits.length,9);
+ assert.equal(thematicReportLocations.length,8);
+ assert.equal(new Set(reports.map(r=>r.id)).size,reports.length);
+ for(const [id,a] of thematicAudits){
+  const report=byId.get(id)!;
+  assert.ok(report.audit?.arabicLocator);
+  const loc=id.replace("thaqalayn-","").replaceAll("-","/");
+  assert.equal(report.url,"https://thaqalayn.com/hadith/"+loc);
+  assert.ok(a.sources.some(s=>s.url==="https://thaqalayn.com/ar/hadith/"+loc));
+  assert.ok(a.sources.some(s=>s.url==="https://thaqalayn.com/quran/"+a.context.verse.replace(":","/")));
+  assert.ok(a.routes?.length);
+  assert.deepEqual(findReports(loc.replace(/[0-9]/g,d=>"٠١٢٣٤٥٦٧٨٩"[Number(d)]),"Twelver Shia","","passages").map(r=>r.id),[id]);
+  assert.ok(findReports(a.context.verse,"","","notes").some(r=>r.id===id));
+  assert.ok(notesByVerse[a.context.verse].related?.some(r=>r.href==="/turath/reports/"+id+"/"));
+  for(const p of a.parallels)assert.ok(byId.has(p),p);
+  if(id!=="thaqalayn-1-4-13-5"){assert.match(a.limit,/does not display a named individual grade/);assert.equal(a.grade,undefined);}
+ }
+ const a=byId.get("thaqalayn-39-1-5-2")!,b=byId.get("thaqalayn-39-2-31-19")!;
+ assert.deepEqual(a.routes,b.routes);
+ assert.match(a.audit!.limit,/not two independent chains/);
+ assert.match(b.audit!.finding,/last speaker/);
+ const k=byId.get("thaqalayn-1-4-13-5")!;
+ assert.match(k.audit!.grade!,/Non-selection is not a positive individual grade/);
+ assert.match(k.audit!.limit,/does not reproduce the individual clauses/);
+ assert.ok(findReports("57:12","","","notes").some(r=>r.id===k.id));
+ assert.match(byId.get("thaqalayn-39-1-5-4")!.audit!.limit,/different sign/);
+ assert.match(byId.get("thaqalayn-39-2-55-16")!.audit!.limit,/not a contemporary instruction/);
+});
