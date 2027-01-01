@@ -6,6 +6,7 @@ import {researchGuides,sections,sectionOf,cardURL,guidePath} from "../../../../l
 import {guidesByPerson,relatedPeople} from "../../../../lib/reading-people";
 import {household,householdFor} from "../../../../lib/household";
 import {communityStudies} from "../../../../lib/community";
+import {notesByVerse} from "../../../../lib/verse-evidence";
 import {PrimaryVerse,SourceCredit} from "../../../../components/verse-lens";
 import "../../../fieldwork.css";
 
@@ -43,7 +44,7 @@ export default async function Reading(props:Props){
     <a href="#links">Connected studies</a><Link href={"/contribute/?study="+e.related[0]+"&source="+e.id} prefetch={false}>Contribute evidence</Link>
   </nav>
   <p className="fw-muted">AI-assisted reading question. These thematic parallels leave the attribution and transmission of the source open for separate review.</p>
-  {e.verses.map(v=><section key={v} id={"v-"+v}><h2>Quran {v}</h2><PrimaryVerse verse={v}/></section>)}
+  {e.verses.map(v=><section key={v} id={"v-"+v}><h2>Quran {v}</h2><PrimaryVerse verse={v}/>{notesByVerse[v]&&<p><Link prefetch={false} href={"/quran/"+v.replace(":","/")+"/#tafsir"}>Compare the close reading of {v} →</Link></p>}</section>)}
   <section id="links"><h2>Connected studies</h2>
    {related.map(s=><div key={s.id} className="fw-back"><Link prefetch={false} href={s.href}>{s.name} · {s.verse} →</Link>
     <Link href={"/contribute/?study="+s.id+"&source="+e.id} prefetch={false}>Use this source</Link></div>)}

@@ -18,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,163);
+ assert.equal(rows.filter(r=>r.note).length,178);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -112,7 +112,7 @@ test("unity, trust and Ghadīr readings audit four exact supplemental locators w
   const audit=n.supplementalContext?.find(x=>x.id===id);
   assert.equal(audit?.checked,"2026-12-31");
   assert.match(audit?.note??"",/^In-context Arabic reading/);
-  assert.ok(n.related?.every(x=>/^\/(quran|mizan|turath\/reports|book\/imams)\//.test(x.href)));
+  assert.ok(n.related?.every(x=>/^\/(quran|mizan|turath\/(reports|reading)|book\/imams)\//.test(x.href)));
   assert.ok(n.related?.length);
  }
  assert.match(notesByVerse["3:103"].test,/both converge at al-Aʿmash/);
@@ -631,3 +631,27 @@ test("5:6 separately locates the two grammar arguments and the shared Zurārah r
  assert.ok(n.related?.some(x=>x.href==="/dalalah/wudu-feet/"));
 });
 
+
+test("all 22 original book guides have separately located close readings, including fifteen new contextual notes",()=>{
+ const books=JSON.parse(readFileSync("apps/web/lib/turath-books.json","utf8")) as {id:string;verses:string[]}[];
+ const added=JSON.parse(readFileSync("apps/web/lib/book-context-tafsir.json","utf8")) as Record<string,typeof notesByVerse[string]>;
+ assert.equal(books.length,22);
+ assert.equal(Object.keys(added).length,15);
+ for(const book of books)for(const verse of book.verses){
+  assert.ok(notesByVerse[verse],book.id+" "+verse);
+  assert.ok(notesByVerse[verse].related?.some(r=>r.href==="/turath/reading/"+book.id+"/"),book.id+" "+verse);
+ }
+ for(const [ref,note] of Object.entries(added)){
+  assert.equal(note.checked,"2027-01-01");
+  assert.equal(note.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  assert.equal(note.sources[1].url,"https://thaqalayn.com/quran/"+ref.replace(":","/"));
+  assert.ok(note.related?.some(r=>books.some(book=>r.href==="/turath/reading/"+book.id+"/")));
+  assert.equal(verseIndex().filter(r=>r.ref===ref&&r.note).length,1);
+ }
+ assert.match(added["2:256"].editionNote!,/cause.*not established/);
+ assert.match(added["31:12"].test,/mursal.*not select/);
+ assert.match(added["31:13"].test,/not two independent Companion witnesses/);
+ assert.match(added["34:18"].editionNote!,/not independent accounts/);
+ assert.match(added["35:32"].test,/no named individual grade/);
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
