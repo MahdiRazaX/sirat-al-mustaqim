@@ -1,3 +1,4 @@
+import {ablutionReportLocations} from "./ablution-report-audits";
 import {thematicReportLocations} from "./thematic-report-audits";
 import {allegianceReportLocations} from "./allegiance-report-audits";
 import {accountabilityReportLocations} from "./accountability-report-audits";
@@ -17,7 +18,7 @@ import { evidenceKey } from "./evidence-search";
 import { topics } from "./topics";
 import { verseReference, westernDigits } from "./quran-reference";
 
-const locations=[...baseLocations,...[...trustReportLocations,...mawaddahReportLocations,...manzilahReportLocations,...mahdiReportLocations,...mubahalahReportLocations,...intercessionReportLocations,...justiceReportLocations,...practiceReportLocations,...accountabilityReportLocations,...allegianceReportLocations,...thematicReportLocations].filter(r=>!baseLocations.some(b=>b.id===r.id))];
+const locations=[...baseLocations,...[...trustReportLocations,...mawaddahReportLocations,...manzilahReportLocations,...mahdiReportLocations,...mubahalahReportLocations,...intercessionReportLocations,...justiceReportLocations,...practiceReportLocations,...accountabilityReportLocations,...allegianceReportLocations,...thematicReportLocations,...ablutionReportLocations].filter(r=>!baseLocations.some(b=>b.id===r.id))];
 const byStudy=new Map(topics.map(topic=>[topic.id,topic]));
 export const reports=locations.map(record=>{
   const passage=passages.get(record.id);

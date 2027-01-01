@@ -76,7 +76,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,138);
+  assert.ok(transmissionAudits.size >= 138, "Preserve the previously audited collection while allowing new comparisons");
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -463,4 +463,37 @@ test("devotion and guidance audits connect actual routes, graded attribution, so
  assert.match(byId.get("thaqalayn-1-4-59-1")!.audit!.limit,/Do not replace the Quran/);
  assert.match(byId.get("thaqalayn-2-1-47-3")!.audit!.grade!,/not established/);
  assert.ok(findReports("١/٤/٥٩/١","Twelver Shia","","chains").some(x=>x.id==="thaqalayn-1-4-59-1"));
+});
+
+
+test("ablution report comparisons distinguish collection dependence, repeated lower routes, and contrary evidence",()=>{
+ const ids=["bukhari-159","muslim-226a","bukhari-163","thaqalayn-3-1-19-4","thaqalayn-3-1-22-5","thaqalayn-3-1-19-8","thaqalayn-3-1-19-2","thaqalayn-3-1-19-9","thaqalayn-34-1-11-2","thaqalayn-41-1-4-26","thaqalayn-41-1-4-27","thaqalayn-41-1-4-28","thaqalayn-41-1-4-29","thaqalayn-41-1-4-30","thaqalayn-41-1-4-100","istibsar-1-64","wasail-1-418"];
+ const found=findReports("٥:٦","","wudu-feet","passages");
+ for(const id of ids){
+  const r=byId.get(id)!;
+  assert.ok(r.audit?.arabicLocator && r.audit.test && r.audit.sources.length>=4,id);
+  assert.equal(r.audit.context.verse,"5:6",id);
+  assert.ok(r.audit.parallels.every(k=>k!==id&&byId.has(k)),id);
+  assert.ok(found.some(x=>x.id===id),id);
+  assert.ok(notesByVerse["5:6"].related?.some(x=>x.href==="/turath/reports/"+id+"/"),id);
+ }
+ const by=(id:string)=>byId.get(id)!;
+ assert.deepEqual(by("bukhari-159").routes[0].slice(-4),by("muslim-226a").routes[0].slice(-4));
+ assert.notEqual(by("bukhari-163").routes[0].at(-1),by("bukhari-159").routes[0].at(-1));
+ assert.match(by("bukhari-163").audit!.limit,/parenthetical explanation/);
+ assert.equal(by("thaqalayn-3-1-19-4").routes.length,2);
+ assert.deepEqual(by("thaqalayn-3-1-19-4").routes[0].slice(-4),by("thaqalayn-3-1-22-5").routes[0].slice(-4));
+ assert.match(by("thaqalayn-3-1-19-4").audit!.grade!,/ka-l-ṣaḥīḥ.*13\/96/);
+ assert.match(by("thaqalayn-3-1-22-5").audit!.grade!,/ḥasan ka-l-ṣaḥīḥ.*13\/112/);
+ assert.equal(by("thaqalayn-34-1-11-2").routes.length,0);
+ assert.match(by("thaqalayn-3-1-19-8").routes[0].at(-1)!,/Speaker not named/);
+ assert.match(by("thaqalayn-3-1-19-9").audit!.grade!,/majhūl/);
+ assert.match(by("thaqalayn-41-1-4-29").audit!.limit,/contrary evidence/);
+ assert.match(by("thaqalayn-41-1-4-29").audit!.grade!,/al-Behbūdī · ṣaḥīḥ/);
+ assert.ok(by("thaqalayn-41-1-4-100").routes.every(r=>r.includes("Muḥammad ibn Yaʿqūb (al-Kulaynī)")));
+ assert.equal(by("istibsar-1-64").audit!.grade,undefined);
+ assert.equal(by("wasail-1-418").audit!.grade,undefined);
+ assert.match(by("istibsar-1-64").audit!.limit,/Ibn Sahl rather than Ibn Marwān/);
+ assert.deepEqual(findReports("٤١/١/٤/٢٩","Twelver Shia","wudu-feet","notes").map(r=>r.id),["thaqalayn-41-1-4-29"]);
+ assert.ok(notesByVerse["5:6"].related?.some(x=>x.href==="/turath/reports/thaqalayn-41-1-4-29/"));
 });

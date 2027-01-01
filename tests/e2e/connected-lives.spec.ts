@@ -1718,3 +1718,23 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Find exact ablution route, read contrary evidence and return to Quran "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/reports/?q="+encodeURIComponent("٤١/١/٤/٢٩")+"&study=wudu-feet&level=notes");
+  await page.locator('main a[href="/turath/reports/thaqalayn-41-1-4-29/"]').first().click();
+  await expect(page.getByRole("heading",{name:"A qualified allowance in a written reply"})).toBeVisible();
+  await expect(page.locator(".rr-pair")).toContainText("contrary evidence");
+  await expect(page.locator("main")).toContainText("al-Behbūdī · ṣaḥīḥ · p. 52");
+  await expect(page.locator('main a[href="https://thaqalayn.com/ar/hadith/41/1/4/29"]').first()).toBeVisible();
+  await expect(page.locator('main a[href="/mizan/wudu-feet/"]').first()).toBeVisible();
+  const back=page.locator('#transmission-audit a[href="/quran/5/6/#tafsir"]');
+  await expect(back).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await back.click();
+   await expect(page.locator('.ve-note a[href="/turath/reports/thaqalayn-41-1-4-29/"]')).toBeVisible();
+  }
+ });
+}
