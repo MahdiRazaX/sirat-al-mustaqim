@@ -18,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,118);
+ assert.equal(rows.filter(r=>r.note).length,132);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -26,7 +26,8 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  }
  for(const [verse,item] of Object.entries(notesByVerse)){
   assert.ok(item.sunni&&item.shia&&item.test&&item.context&&item.title);
-  assert.ok(item.sources.length>=3);
+  const pairOnly=new Set(["2:2","3:1","31:1","42:2","2:4","28:7"]);
+  assert.ok(item.sources.length>=(pairOnly.has(verse)?2:3),verse); // Do not pad a direct comparison with an unrelated report.
   assert.equal(new URL(item.sources[0].url).hostname,"quran.com");
   assert.ok(new URL(item.sources[1].url).hostname==="al-islam.org" || item.sources[1].url==="https://thaqalayn.com/quran/"+verse.replace(":","/"),verse);
   for(const link of item.sources)assert.ok(link.name&&link.locator&&new URL(link.url).protocol==="https:");
@@ -468,7 +469,7 @@ test("eight Imam focal readings are new, bilateral, exact and preserve previous 
 
 test("ten thematic focal readings use direct editions and preserve distinct claims",()=>{
  const routes=[["24:35","light"],["24:36","light"],["57:12","light"],["16:68","bee"],["16:69","bee"],["2:1","openings"],["2:3","unseen"],["6:158","awaited-sign"],["67:30","receding-water"],["61:9","promise-of-guidance"]];
- assert.equal(Object.keys(thematicNotes).length,routes.length+13);
+ assert.equal(Object.keys(thematicNotes).length,routes.length+13+14);
  for(const [ref,slug] of routes){
   assert.ok(!Object.hasOwn(previousNotes,ref)&&!Object.hasOwn(imamNotes,ref),ref);
   const n=notesByVerse[ref];
@@ -550,5 +551,34 @@ test("thirteen existing thematic supporting verses have distinct bilateral readi
  assert.match(notesByVerse["16:72"].test,/not a dispute over different Quran text/);
  assert.match(notesByVerse["57:13"].test,/not a new testimony/);
  assert.match(notesByVerse["66:8"].test,/not another chain/);
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("fourteen supporting passages distinguish focal verses, shared units and report provenance",()=>{
+ const cases=[
+  ["openings","2:2","not identical taxonomies"],["openings","3:1","not independent confirmation"],
+  ["openings","29:1","not itself proof"],["openings","30:1","initial wager terms differ"],
+  ["openings","31:1","not a chronology"],["openings","32:1","not an explanation of the initials"],
+  ["openings","42:1","not an independent explanation"],["openings","42:2","not independent witnesses"],
+  ["unseen","2:4","not a second attestation"],["unseen","10:20","same composite report"],
+  ["unseen","72:26","not another witness"],["unseen","72:27","not wholly independent eyewitnesses"],
+  ["bee","16:66","not a definition of the verse"],["bee","28:7","not in every context"]
+ ] as const;
+ for(const [slug,ref,limit] of cases){
+  const note=notesByVerse[ref];
+  assert.equal(note.checked,"2027-01-01");
+  assert.equal(note.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  assert.equal(note.sources[1].url,"https://thaqalayn.com/quran/"+ref.replace(":","/"));
+  assert.ok(note.test.includes(limit),ref);
+  assert.ok(studies.find(t=>t.id===slug)?.verses.includes(ref),ref);
+  assert.ok(note.related?.some(r=>r.href==="/explore/"+slug+"/"),ref);
+  assert.equal(verseIndex().filter(r=>r.ref===ref&&r.note).length,1);
+ }
+ assert.equal(new Set(cases.map(([,ref])=>notesByVerse[ref].title)).size,cases.length);
+ assert.match(notesByVerse["30:1"].sunni,/ḥasan ṣaḥīḥ gharīb/);
+ assert.match(notesByVerse["72:26"].test,/unknown resembling sound.*not another witness/);
+ assert.match(notesByVerse["72:27"].test,/converge at Abū Baṣīr.*weak/);
+ assert.ok(notesByVerse["10:20"].sources.some(s=>s.url==="https://thaqalayn.com/ar/hadith/39/1/5/3"));
+ assert.ok(notesByVerse["16:66"].sources.some(s=>s.locator.startsWith("Letter 25")));
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });

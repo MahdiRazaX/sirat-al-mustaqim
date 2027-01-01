@@ -13,6 +13,9 @@ const supplementalTafsir=supplemental.filter(r=>r.kind==="Tafsir");
 const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.test(r.note||"")).length;
 const reviewedSupplemental=new Set(close.flatMap(r=>r.note?.supplementalContext??[]).filter(r=>supplementalTafsir.some(s=>s.id===r.id&&/Verse locator|locator-only/i.test(s.note||""))).map(s=>s.id));
 const subjects=[
+ ["Opening letters and the Book’s authority",["2:2","3:1","29:1","30:1","31:1","32:1","42:1","42:2"]],
+ ["The unseen, disclosure and the limits of knowledge",["2:4","10:20","72:26","72:27"]],
+ ["Provision and inspiration in creation",["16:66","28:7"]],
  ["Light, the unseen, inspiration and the promised future",["24:35","24:36","57:12","16:68","16:69","2:1","2:3","6:158","67:30","61:9"]],
  ["Revealed light, double reward and prophetic character",["64:8","68:4","7:157","7:158","57:28","28:52","28:53","28:54","57:13","66:8"]],
  ["Descent through a mother and prophetic families",["6:84","6:85","16:72"]],
