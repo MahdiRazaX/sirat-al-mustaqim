@@ -18,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,132);
+ assert.equal(rows.filter(r=>r.note).length,138);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -469,7 +469,7 @@ test("eight Imam focal readings are new, bilateral, exact and preserve previous 
 
 test("ten thematic focal readings use direct editions and preserve distinct claims",()=>{
  const routes=[["24:35","light"],["24:36","light"],["57:12","light"],["16:68","bee"],["16:69","bee"],["2:1","openings"],["2:3","unseen"],["6:158","awaited-sign"],["67:30","receding-water"],["61:9","promise-of-guidance"]];
- assert.equal(Object.keys(thematicNotes).length,routes.length+13+14);
+ assert.equal(Object.keys(thematicNotes).length,routes.length+13+14+6);
  for(const [ref,slug] of routes){
   assert.ok(!Object.hasOwn(previousNotes,ref)&&!Object.hasOwn(imamNotes,ref),ref);
   const n=notesByVerse[ref];
@@ -580,5 +580,42 @@ test("fourteen supporting passages distinguish focal verses, shared units and re
  assert.match(notesByVerse["72:27"].test,/converge at Abū Baṣīr.*weak/);
  assert.ok(notesByVerse["10:20"].sources.some(s=>s.url==="https://thaqalayn.com/ar/hadith/39/1/5/3"));
  assert.ok(notesByVerse["16:66"].sources.some(s=>s.locator.startsWith("Letter 25")));
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("all existing thematic guides have unique close readings for every linked passage",()=>{
+ const refs=new Set(studies.flatMap(s=>s.verses));
+ assert.equal(studies.length,19);
+ for(const ref of refs){
+  const row=verseIndex().find(r=>r.ref===ref);
+  assert.ok(row?.note,ref);
+  assert.equal(verseIndex().filter(r=>r.ref===ref).length,1);
+ }
+ const cases=[
+  ["33:46",["light"],"analogy is not an appointment report"],
+  ["33:21",["trusts","follow-light","love"],"not a succession formula"],
+  ["33:57",["fatima"],"not independent Companion witnesses"],
+  ["17:26",["fatima"],"not the same legal claim"],
+  ["3:102",["rope"],"not independent chain verification"],
+  ["3:104",["rope"],"not two independent witnesses"]
+ ] as const;
+ for(const [ref,slugs,limit] of cases){
+  const n=notesByVerse[ref];
+  assert.ok(n.test.includes(limit),ref);
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  if(ref==="33:46"){
+   assert.equal(new URL(n.sources[1].url).hostname,"al-islam.org");
+   assert.match(n.editionNote!,/inaccessible/);
+  }else assert.equal(n.sources[1].url,"https://thaqalayn.com/quran/"+ref.replace(":","/"));
+  for(const slug of slugs){
+   assert.ok(studies.find(s=>s.id===slug)?.verses.includes(ref),ref+slug);
+   assert.ok(n.related?.some(x=>x.href==="/explore/"+slug+"/"),ref+slug);
+  }
+ }
+ assert.match(notesByVerse["33:57"].sunni,/sectarian charge/);
+ assert.match(notesByVerse["17:26"].test,/majhūl.*did not select/);
+ assert.match(notesByVerse["3:102"].editionNote!,/secondary citation/);
+ assert.match(notesByVerse["3:104"].test,/Abū Saʿīd.*rather than Abū Hurayrah/);
+ assert.match(notesByVerse["3:104"].sunni,/ḥasan/);
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });
