@@ -1230,3 +1230,28 @@ for(const width of [320,390,1280,1440]){
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Devotion report audits distinguish sources and link back to the Quran at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/reports/thaqalayn-1-3-19-1/");
+  await expect(page.locator(".rr-pair")).toContainText("weak grade");
+  await expect(page.locator("#transmission-audit a[href='/quran/42/11/#tafsir']")).toBeVisible();
+  await expect(page.locator("#transmission-audit a[href='/timeline/household/kazim/']")).toBeVisible();
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await page.locator("#transmission-audit a[href='/quran/42/11/#tafsir']").click();
+   await expect(page.locator(".ve-note a[href='/turath/reports/bukhari-1145/']")).toBeVisible();
+   await page.locator(".ve-note a[href='/turath/reports/bukhari-1145/']").click();
+  }else await page.goto("/turath/reports/bukhari-1145/");
+  await expect(page.locator(".rr-pair")).toContainText("does not define a body");
+  await expect(page.locator(".rr-routes").first().locator("ol")).toHaveCount(2);
+  await page.goto("/turath/reports/thaqalayn-2-2-59-2/");
+  await expect(page.locator(".rr-routes").first()).toContainText("Unspecified link(s)");
+  await expect(page.locator("#transmission-audit")).toContainText("Independent review pending");
+  await page.goto("/turath/reports/thaqalayn-1-4-59-1/");
+  await expect(page.locator(".rr-pair")).toContainText("Do not replace the Quran");
+  await expect(page.locator("#transmission-audit a[href='/timeline/household/baqir/']")).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+ });
+}
