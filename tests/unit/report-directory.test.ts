@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,91);
+  assert.equal(transmissionAudits.size,101);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -388,4 +388,31 @@ test("revelation comparisons preserve route overlap, translation differences and
  assert.match(byId.get("tirmidhi-3787")!.audit!.grade!,/gharīb.*Darussalam/);
  assert.ok(byId.get("thaqalayn-22-2-4-10")!.audit!.sources.some(s=>s.url.endsWith("/4/8")));
  assert.ok(findReports("يوسف بن ماهك","","","notes").some(r=>r.id==="abudawud-3646"));
+});
+
+test("allegiance and justice report audits preserve named paths and separate claims",()=>{
+ const expected=[
+  ["bukhari-2004","28:4",1],["thaqalayn-1-4-70-1","28:4",1],
+  ["tirmidhi-3713","5:56",2],["muslim-2889a","21:105",2],
+  ["muslim-2808a","4:40",2],["bukhari-4596","4:97",2],
+  ["thaqalayn-2-1-164-1","4:97",1],["bukhari-4154","48:10",2],
+  ["thaqalayn-1-3-23-6","48:10",1],["bukhari-4782","33:5",1]
+ ] as const;
+ for(const [id,ref,count] of expected){
+  const r=byId.get(id)!;
+  assert.ok(r.audit?.test&&r.audit.grade&&r.audit.sources.length>=3,id);
+  assert.equal(r.audit.context.verse,ref);
+  assert.equal(r.routes.length,count);
+  assert.ok(r.audit.parallels.every(x=>byId.has(x)&&x!==id));
+  assert.ok(findReports(ref,"","","chains").some(x=>x.id===id));
+ }
+ assert.match(byId.get("thaqalayn-1-4-70-1")!.audit!.grade!,/ḍaʿīf.*3\/325/);
+ assert.match(byId.get("tirmidhi-3713")!.audit!.limit,/not two independent Companion witnesses/);
+ assert.equal(byId.get("muslim-2889a")!.routes.every(x=>x.at(-1)==="Thawbān"),true);
+ assert.ok(byId.get("bukhari-4596")!.routes[1].includes("Unnamed co-transmitter"));
+ assert.match(byId.get("thaqalayn-2-1-164-1")!.audit!.limit,/digital translation discrepancy/);
+ assert.match(byId.get("bukhari-4154")!.audit!.limit,/Both routes end with Jābir/);
+ assert.match(byId.get("thaqalayn-1-3-23-6")!.audit!.grade!,/ḥasan.*2\/118/);
+ assert.ok(findReports("٢/١/١٦٤/١","Twelver Shia","route-blocked","notes").some(r=>r.id==="thaqalayn-2-1-164-1"));
+ assert.ok(findReports("4782","Sunni","mahdi-name","chains").some(r=>r.id==="bukhari-4782"));
 });

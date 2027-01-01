@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,72);
+ assert.equal(rows.filter(r=>r.note).length,78);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -189,7 +189,7 @@ test("new contextual readings preserve distinctions between moral conduct, histo
  const locatorOnly=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
  const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
  assert.equal(locatorOnly.length,77);
- assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,60);
+ assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,68);
  for(const ref of refs){
   const n=notesByVerse[ref];
   assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
@@ -381,4 +381,29 @@ test("speech and household close readings cite the exact supplemental passage an
  assert.match(notesByVerse["53:3"].shia,/context|surrounding subject/);
  assert.match(notesByVerse["69:44"].test,/not the Prophet hypothetically/);
  assert.match(notesByVerse["33:32"].test,/33:33, not a reported occasion of 33:32/);
+});
+
+test("eight focal supplemental audits distinguish the historical setting from subsequent applications",()=>{
+ const refs=["28:4","5:56","4:40","5:55","4:97","48:10","21:105","33:5"];
+ for(const ref of refs){
+  const n=notesByVerse[ref];
+  const id=(ref.startsWith("5:")?"majma-":"almizan-")+ref.replace(":","-");
+  const s=supplemental.find(x=>x.id===id)!;
+  assert.ok(s && n.sources.some(x=>x.url===s.url),ref);
+  const a=n.supplementalContext?.find(x=>x.id===id);
+  assert.equal(a?.checked,"2027-01-01");
+  assert.match(a?.note??"",/^In-context Arabic reading/);
+  assert.ok(n.related?.some(x=>x.href.startsWith("/turath/reports/")),ref);
+  assert.ok(n.sources[0].url.includes("tafsirs/en-tafisr-ibn-kathir"));
+  assert.equal(new URL(n.sources[1].url).hostname,"al-islam.org");
+ }
+ assert.match(notesByVerse["28:4"].test,/Neither report quotes 28:4/);
+ assert.match(notesByVerse["5:56"].test,/nor a ring/);
+ assert.match(notesByVerse["4:40"].supplementalContext![0].note,/not a scientific prediction/);
+ assert.match(notesByVerse["5:55"].supplementalContext![0].note,/same chain/);
+ assert.match(notesByVerse["4:97"].editionNote!,/digital translation discrepancy/);
+ assert.match(notesByVerse["48:10"].test,/conditional, not a blanket/);
+ assert.match(notesByVerse["21:105"].supplementalContext![0].note,/rejects an exclusive limitation/);
+ assert.match(notesByVerse["33:5"].test,/not his genealogy/);
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });
