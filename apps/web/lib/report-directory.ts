@@ -3,6 +3,7 @@ import baseLocations from "./report-register.json";
 import {mawaddahReportLocations} from "./mawaddah-report-audits";
 import {trustReportLocations} from "./trust-report-audits";
 import {manzilahReportLocations} from "./manzilah-report-audits";
+import {mubahalahReportLocations} from "./mubahalah-report-audits";
 import {mahdiReportLocations} from "./mahdi-report-audits";
 import { readings } from "./report-notes";
 import {transmissionAudits} from "./report-transmission-audits";
@@ -10,7 +11,7 @@ import { evidenceKey } from "./evidence-search";
 import { topics } from "./topics";
 import { verseReference, westernDigits } from "./quran-reference";
 
-const locations=[...baseLocations,...[...trustReportLocations,...mawaddahReportLocations,...manzilahReportLocations,...mahdiReportLocations].filter(r=>!baseLocations.some(b=>b.id===r.id))];
+const locations=[...baseLocations,...[...trustReportLocations,...mawaddahReportLocations,...manzilahReportLocations,...mahdiReportLocations,...mubahalahReportLocations].filter(r=>!baseLocations.some(b=>b.id===r.id))];
 const byStudy=new Map(topics.map(topic=>[topic.id,topic]));
 export const reports=locations.map(record=>{
   const passage=passages.get(record.id);

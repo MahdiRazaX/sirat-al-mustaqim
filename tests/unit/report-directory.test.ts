@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,40);
+  assert.equal(transmissionAudits.size,50);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -226,4 +226,40 @@ test("Mahdi report audits keep the five name paths, two date propositions and nu
  assert.deepEqual(findReports("٢٢٣٠","Sunni","mahdi-name","notes").map(r=>r.id),[short.id]);
  assert.ok(findReports("١٣:٣٩","","","notes").some(r=>r.id===date.id));
  assert.ok(findReports("١٢:٩٠","","","notes").some(r=>r.id===joseph.id));
+});
+
+test("Najrān and religious authority audits preserve route overlap, precise grades and distinct propositions",()=>{
+ const ids=["thaqalayn-1-2-18-1","thaqalayn-1-2-18-2","thaqalayn-1-2-18-3","tirmidhi-3095","bukhari-7","muslim-2404d","tirmidhi-2999","thaqalayn-11-2-23-1","thaqalayn-29-1-79-1","thaqalayn-12-1-16-1"];
+ for(const id of ids){
+  const r=byId.get(id)!;
+  assert.ok(r.audit&&r.routes.length&&r.audit.test&&r.audit.sources.length,id);
+  assert.ok(r.audit.parallels.every(other=>other!==id&&byId.has(other)),id);
+  assert.ok(r.audit.sources.every(s=>s.url.startsWith("https://")),id);
+  for(const n of r.audit.shared??[]){
+   assert.ok(r.routes.flat().includes(n),id);
+   assert.ok(r.routes.filter(t=>t.includes(n)).length>1||r.audit.parallels.some(k=>byId.get(k)?.audit?.shared?.includes(n)),n);
+  }
+ }
+ const [a,b,c,adi,letter,muslim,tir,uyun,amali,limit]=ids.map(id=>byId.get(id)!);
+ assert.deepEqual(a.routes[0].slice(-2),c.routes[0].slice(-2));
+ assert.notDeepEqual(a.routes[0].slice(0,-2),c.routes[0].slice(0,-2));
+ assert.match(a.audit!.grade!,/ḥasan.*ṣaḥīḥ/);
+ assert.match(c.audit!.grade!,/majhūl ka-l-ṣaḥīḥ.*ṣaḥīḥ/);
+ assert.match(b.audit!.grade!,/weak.*non-selection/);
+ assert.match(b.audit!.limit,/does not quote 9:31/);
+ assert.match(adi.audit!.grade!,/gharīb.*ḍaʿīf/);
+ assert.match(adi.audit!.limit,/silver cross.*gold/);
+ assert.match(letter.audit!.limit,/not the date of Najrān/);
+ assert.deepEqual(muslim.routes[0],tir.routes[0]);
+ assert.equal(muslim.routes.length,2);
+ assert.ok(muslim.reading&&tir.reading&&uyun.reading,"pinned readings preserved");
+ assert.deepEqual(uyun.routes,amali.routes);
+ assert.equal(amali.audit!.grade,undefined);
+ assert.match(limit.audit!.limit,/not 3:59 or 3:64/);
+ assert.deepEqual(findReports("١/٢/١٨/٣","Twelver Shia","","notes").map(x=>x.id),[c.id]);
+ assert.deepEqual(findReports("٣٠٩٥","Sunni","","notes").map(x=>x.id),[adi.id]);
+ const contextual=findReports("٩:٣١","","","notes");
+ for(const r of [a,b,c,adi])assert.ok(contextual.some(x=>x.id===r.id),r.id);
+ assert.ok(!contextual.some(r=>r.id===letter.id));
+ assert.ok(findReports("٣:٦٤","","context-3-64","notes").some(r=>r.id===letter.id));
 });
