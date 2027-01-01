@@ -117,7 +117,7 @@ export default async function WordPage({params}:Props){
         <Link href="/dalalah/">All word studies →</Link>
       </aside>
     </div>
-    <p className="fw-muted">OpenAI Codex · Original AI analysis and self-review · {["kufa-letters","siffin-responsibility","selective-return","companions-choice"].includes(id)?"31 December 2026 · Language notes v4":["fadak","context-19-6","manzilah","twelve-successors"].includes(id)?"31 December 2026 · Language notes v3":["religion-promise","context-16-44","context-21-73","context-32-24"].includes(id)?"30 December 2026 · Language notes v2":"27 December 2026 · Language notes v1"}. Independent review pending. Glosses are study aids. The Arabic witness and the Mizan edition remain separate.</p>
+    <p className="fw-muted">OpenAI Codex · Original AI analysis and self-review · {["context-4-135","context-5-8","context-20-109","context-42-11","ayat-al-kursi","context-5-99"].includes(id)?"31 December 2026 · Language notes v5":["kufa-letters","siffin-responsibility","selective-return","companions-choice"].includes(id)?"31 December 2026 · Language notes v4":["fadak","context-19-6","manzilah","twelve-successors"].includes(id)?"31 December 2026 · Language notes v3":["religion-promise","context-16-44","context-21-73","context-32-24"].includes(id)?"30 December 2026 · Language notes v2":"27 December 2026 · Language notes v1"}. Independent review pending. Glosses are study aids. The Arabic witness and the Mizan edition remain separate.</p>
     <SourceCredit/>
   </article>;
 }

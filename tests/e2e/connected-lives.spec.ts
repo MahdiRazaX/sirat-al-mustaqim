@@ -205,7 +205,7 @@ for(const width of [320,390,1280,1440]){
   await annual.getByRole("link",{name:/17 Rabi al-Awwal/}).click();
   await expect(page).toHaveURL(/\/calendar\/prophet-birth\/$/);
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(22);
+  await expect(page.locator(".dl-index a")).toHaveCount(28);
   await page.locator("#dl-q").fill("32:24");
   await page.locator('.dl-index a[href="/dalalah/context-32-24/"]').click();
   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
@@ -852,6 +852,41 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/turath/reports/thaqalayn-3-4-2-15/");
   await expect(page.locator("main")).toContainText("ṣaḥīḥ ʿalā al-ẓāhir");
   await expect(page.locator("#transmission-audit a[href='/timeline/household/kazim/']")).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Read six word studies through source, grammar and Mizan links at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/dalalah/");
+  await expect(page.locator(".dl-index a")).toHaveCount(28);
+  for(const [id,verse,pos,source,claim] of [
+   ["context-4-135","4:135",6,"https://sunnah.com/muslim:1827","Root identity is not semantic identity"],
+   ["context-5-8","5:8",15,"https://thaqalayn.com/hadith/2/1/136/5","Mirʾāt 10/298"],
+   ["context-20-109","20:109",7,"https://thaqalayn.com/hadith/3/4/2/15","not a standing unconditional grant"],
+   ["context-42-11","42:11",15,"https://thaqalayn.com/hadith/9/4/2/7","not a second independent transmission"],
+   ["ayat-al-kursi","2:255",42,"https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya255.html","unclear trailing text"],
+   ["context-5-99","5:99",5,"https://sunnah.com/tirmidhi:3713","converge at Ibn Udhaynah"]
+  ] as const){
+   await page.locator('.dl-index a[href="/dalalah/'+id+'/"]').click();
+   await expect(page.locator("main")).toContainText(claim);
+   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
+   await expect(page.locator('.dl-witnesses a[href="'+source+'"]')).toBeVisible();
+   await expect(page.locator('.dl-context a[href*="location=('+verse+':'+pos+')"]')).toBeVisible();
+   await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
+   await page.getByText("Further sources and challenges",{exact:true}).click();
+   await expect(page.locator('details a[href="/quran/'+verse.replace(":","/")+'/#tafsir"]')).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   await page.locator('.fw-back a[href="/dalalah/"]').click();
+  }
+  await page.locator('.dl-index a[href="/dalalah/context-5-8/"]').click();
+  await page.getByText("Further sources and challenges",{exact:true}).click();
+  await page.locator('details a[href="/turath/reports/thaqalayn-2-1-136-5/"]').click();
+  await expect(page.locator("#transmission-audit")).toBeVisible();
+  await expect(page.locator("main")).toContainText("Mirʾāt 10/298");
+  await expect(page.locator("#transmission-audit a[href='/quran/5/8/#tafsir']")).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }

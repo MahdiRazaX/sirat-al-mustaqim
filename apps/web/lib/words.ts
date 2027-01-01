@@ -29,6 +29,12 @@ export const mainWords=[
   ["siffin-responsibility","Baghat","It transgressed","Responsibility and reconciliation"],
   ["selective-return","Fawj","A group","The selective gathering"],
   ["companions-choice","Ṣadaqū","They were true","Covenant and conduct"],
+  ["context-4-135","Bi-l-qisṭ","With justice","Impartial testimony"],
+  ["context-5-8","Taʿdilū","You act justly","Justice despite hostility"],
+  ["context-20-109","Adhina","Gave permission","Intercession"],
+  ["context-42-11","Kamithlihi","Like Him","Incomparability"],
+  ["ayat-al-kursi","Kursiyyuhu","His kursī","Divine knowledge and scope"],
+  ["context-5-99","Al-balāgh","Delivery of the message","Proclamation"],
 ] as const;
 export const termPath=(id:string)=>"/dalalah/"+id+"/";
 export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(id)?.verse===verse);
@@ -39,7 +45,10 @@ const extendedLinks:Record<string,string>={
   manzilah:"manzilah","context-20-30":"manzilah","context-20-32":"manzilah",
   "twelve-successors":"twelve-successors",
   "kufa-letters":"kufa-letters","siffin-responsibility":"siffin-responsibility",
-  "selective-return":"selective-return","companions-choice":"companions-choice"
+  "selective-return":"selective-return","companions-choice":"companions-choice",
+  "context-4-135":"context-4-135","context-5-8":"context-5-8",
+  "context-20-109":"context-20-109","context-42-11":"context-42-11",
+  "ayat-al-kursi":"ayat-al-kursi","context-5-99":"context-5-99"
 };
 export const extendedFor=(id:string)=>extendedLinks[id]??notesById.get(id)?.deep;
 const also:Record<string,string[]>={rijs:["purification"],jaail:["context-2-30","imamate"],manzilah:["context-7-142"],fadak:["context-19-6"],"context-19-6":["fadak"]};
