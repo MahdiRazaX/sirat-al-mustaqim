@@ -32,7 +32,7 @@ export default async function Collection({searchParams}:{searchParams:Promise<Re
   </nav>
   <Guide key={path} initial={path} names={names}/>
   <footer className="prophet-note">
-   <p>Original AI reading guide · 28 December 2026 · <Link href="/methodology/">Methodology</Link> · <Link href="/licenses/">Editions and rights</Link></p>
+   <p>Original AI reading guide · Updated 1 January 2027 · <Link href="/methodology/">Methodology</Link> · <Link href="/licenses/">Editions and rights</Link></p>
    <p>These are research questions. Critical edition and transmission checks remain open. Each named grade belongs to the cited scholar and report. Read the original wording at the linked source.</p>
   </footer>
  </article>;

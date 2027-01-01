@@ -4,7 +4,7 @@ export const readingPaths:{id:string;title:string;question:string;lives:string[]
   {
     id:"adam",title:"Ādam and the two offerings",
     question:"What can the choices of Ādam’s two sons teach a reader of Karbala about restraint when faced with violence?",
-    lives:["adam"],evidence:[]
+    lives:["adam"],evidence:["PH-ADM-01"]
   },
   {
     id:"shith",title:"Shīth and the question of succession",
@@ -14,7 +14,7 @@ export const readingPaths:{id:string;title:string;question:string;lives:string[]
   {
     id:"idris",title:"Idrīs and steadfastness",
     question:"How far can the Quran’s brief praise of Idrīs for truthfulness and patience support a comparison with Ḥusayn?",
-    lives:["idris"],evidence:[]
+    lives:["idris"],evidence:["PH-IDR-01"]
   },
   {
     id:"nuh",title:"Nūḥ and the ark",
@@ -24,12 +24,12 @@ export const readingPaths:{id:string;title:string;question:string;lives:string[]
   {
     id:"hud",title:"Hūd before the people of ʿĀd",
     question:"Which parts of Hūd’s answer to a powerful people invite comparison with resistance to injustice at Karbala?",
-    lives:["hud"],evidence:[]
+    lives:["hud"],evidence:["PH-HUD-01"]
   },
   {
     id:"salih",title:"Ṣāliḥ and the she-camel",
     question:"How does the account move from one person’s act to the responsibility of Thamūd, and where does a comparison with Karbala reach its limit?",
-    lives:["salih"],evidence:[]
+    lives:["salih"],evidence:["PH-SAL-01"]
   },
   {
     id:"ibrahim",title:"Ibrāhīm, Ismāʿīl and the unnamed son",
@@ -54,7 +54,7 @@ export const readingPaths:{id:string;title:string;question:string;lives:string[]
   {
     id:"sulayman",title:"Sulaymān and the responsibilities of rule",
     question:"What questions about the exercise of power at Karbala arise from Sulaymān’s response to the gifts he received?",
-    lives:["sulayman","dawud"],evidence:[]
+    lives:["sulayman","dawud"],evidence:["PH-SUL-01"]
   },
   {
     id:"yunus",title:"Yūnus in the darkness",
@@ -80,6 +80,41 @@ export const readingPaths:{id:string;title:string;question:string;lives:string[]
     id:"muhammad",title:"Muḥammad and the invitation to Mubāhalah",
     question:"What does the wording of 3:61 establish about those invited, and which reports identify Ḥusayn among them?",
     lives:["muhammad","isa"],evidence:["PH-MUB-01"]
+  },
+  {
+    id:"lut",title:"Lūṭ and the limits of kinship",
+    question:"How does the exception in the promise to Lūṭ’s family qualify a comparison with family loyalty at Karbala?",
+    lives:["lut"],evidence:["PH-LUT-01"]
+  },
+  {
+    id:"ishaq",title:"Isḥāq and moral responsibility in a blessed family",
+    question:"What does blessing a lineage establish, and what does the Quran reserve for individual conduct?",
+    lives:["ishaq"],evidence:["PH-ISH-01"]
+  },
+  {
+    id:"ayyub",title:"Ayyūb and prayer during suffering",
+    question:"What does Ayyūb’s prayer reveal about patience, and how does his restoration differ from the remembrance of Karbala?",
+    lives:["ayyub"],evidence:["PH-AYY-01"]
+  },
+  {
+    id:"shuayb",title:"Shuʿayb and justice toward others",
+    question:"What can a Quranic command about economic fairness teach about injustice without equating different historical circumstances?",
+    lives:["shuayb"],evidence:["PH-SHU-01"]
+  },
+  {
+    id:"dhul-kifl",title:"Dhū al-Kifl and the limits of a short account",
+    question:"Which details of Dhū al-Kifl’s identity are explicit, and which come from later reports?",
+    lives:["dhul-kifl"],evidence:["PH-KIF-01"]
+  },
+  {
+    id:"ilyas",title:"Ilyās and loyalty to God",
+    question:"What does Ilyās’s warning against worship of Baʿl establish, and what additional evidence would be needed to relate it to allegiance at Karbala?",
+    lives:["ilyas"],evidence:["PH-ILY-01"]
+  },
+  {
+    id:"alyasa",title:"Al-Yasaʿ and the named righteous servants",
+    question:"How does the list of chosen people bear on kinship without supplying a detailed biography of al-Yasaʿ?",
+    lives:["alyasa"],evidence:["PH-YAS-01"]
   },
   {
     id:"hurr",title:"Pharaoh’s magicians and al-Ḥurr",

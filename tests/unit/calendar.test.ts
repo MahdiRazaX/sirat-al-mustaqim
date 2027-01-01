@@ -81,8 +81,8 @@ function verseKeys(passages:string[]){
  });
 }
 
-test("the 24 readings index 306 distinct verses and preserve the separate 25-life timeline",()=>{
- const profiles=["adam","shith","idris","nuh","hud","salih","ibrahim","yusuf","musa","dawud","sulayman","yunus","zakariyya","yahya","isa","muhammad"];
+test("the 31 readings index 344 distinct verses and preserve the separate 25-life timeline",()=>{
+ const profiles=["adam","shith","idris","nuh","hud","salih","ibrahim","yusuf","musa","dawud","sulayman","yunus","zakariyya","yahya","isa","muhammad","lut","ishaq","ayyub","shuayb","dhul-kifl","ilyas","alyasa"];
  const ids=[...profiles,"hurr","pregnancy","water","migration","night","shirt","sacrifice","loyalty"];
  assert.deepEqual(Object.keys(furtherPassages),ids);
  assert.deepEqual(readingPaths.map(p=>p.id),ids);
@@ -105,20 +105,22 @@ test("the 24 readings index 306 distinct verses and preserve the separate 25-lif
    if(profiles.includes(path.id))assert.ok(path.lives.includes(path.id),path.id);
   }
  }
- assert.equal(distinct.size,306);
- assert.equal(new Set([...distinct].map(v=>v.split(":")[0])).size,26);
+ assert.equal(distinct.size,344);
+ assert.equal(new Set([...distinct].map(v=>v.split(":")[0])).size,27);
+ assert.deepEqual(new Set(readingPaths.flatMap(p=>p.lives)),lives);
+ assert.deepEqual(readingPaths.filter(p=>!p.evidence.length).map(p=>p.id),["shith"]);
  const timeline=verseKeys(prophetRecords.flatMap(p=>p.chapters.flatMap(c=>c.passages)));
- assert.equal(new Set([...distinct,...timeline]).size,595);
+ assert.equal(new Set([...distinct,...timeline]).size,600);
  // These are book volume and page numbers in the source register.
  for(const ref of ["2:187","2:188","4:85"])assert.ok(!distinct.has(ref),ref);
  assert.ok(!verseKeys(furtherPassages.zakariyya).includes("46:15"));
  assert.deepEqual(furtherPassages.pregnancy,["46:15"]);
 });
 
-test("each of the 14 evidence groups is reachable from a reading with a shared passage",()=>{
+test("each of the 26 evidence groups is reachable from a reading with a shared passage",()=>{
  const items=new Map(evidenceItems.map(item=>[item.id,item]));
- assert.equal(evidenceItems.length,14);
- assert.equal(items.size,14);
+ assert.equal(evidenceItems.length,26);
+ assert.equal(items.size,26);
  assert.deepEqual(new Set(readingPaths.flatMap(p=>p.evidence)),new Set(items.keys()));
  for(const path of readingPaths){
   const refs=new Set(verseKeys(furtherPassages[path.id]));
@@ -134,6 +136,17 @@ test("each of the 14 evidence groups is reachable from a reading with a shared p
  assert.equal(items.get("PH-HUR-01")?.kind,"Thematic comparison");
  assert.equal(items.get("PH-YUS-01")?.kind,"Thematic comparison");
  assert.equal(items.get("PH-MUB-01")?.kind,"Identification");
+ const additions=["PH-ADM-01","PH-IDR-01","PH-HUD-01","PH-SAL-01","PH-SUL-01","PH-LUT-01","PH-ISH-01","PH-AYY-01","PH-SHU-01","PH-KIF-01","PH-ILY-01","PH-YAS-01"];
+ for(const id of additions){
+  const item=items.get(id)!;
+  assert.equal(item.kind,"Thematic comparison",id);
+  assert.ok(item.sources.some(([label])=>label.startsWith("Ibn Kathīr")),id);
+  assert.ok(item.sources.some(([label])=>label.startsWith("Nūr al-Qurʾān")),id);
+ }
+ assert.match(items.get("PH-SAL-01")!.reading,/not al-Ḥusayn/);
+ assert.match(items.get("PH-ISH-01")!.reading,/not two independent Companion witnesses/);
+ assert.match(items.get("PH-KIF-01")!.limit,/full page could not be opened/);
+ assert.match(items.get("PH-YAS-01")!.limit,/distinct from designation/);
 });
 
 test("evidence links resolve to known reader destinations or individual HTTPS source locators",()=>{
@@ -143,7 +156,7 @@ test("evidence links resolve to known reader destinations or individual HTTPS so
   ...stories.map(s=>"/turath/stories/"+s.id+"/"), ...Array.from(notesById.keys(),termPath)
  ]);
  const hosts=new Set(["thaqalayn.com","sunnah.com","najafdesertlibrary.com","babelmadina.com",
-  "download.almohsinlibrary.com","lib.rafed.net","books.rafed.net","madarek.al-7awza.org"]);
+  "download.almohsinlibrary.com","lib.rafed.net","books.rafed.net","madarek.al-7awza.org","quran.com","quran.ksu.edu.sa","al-islam.org"]);
  for(const item of evidenceItems){
   assert.match(item.id,/^(?:PH|TH)-[A-Z]+-\d{2}$/);
   assert.ok(item.title.trim()&&item.reading.trim()&&item.limit.trim(),item.id);
