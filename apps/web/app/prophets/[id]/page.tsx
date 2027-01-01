@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProphetConnections } from "../../../components/prophet-connections";
 import { prophetRecords } from "../../../lib/prophet-records";
+import {storyForId,prophetStoryId,passagePath,storyPath} from "../../../lib/quran-stories";
+import {notesByVerse} from "../../../lib/verse-evidence";
 import {FeaturedVerse} from "../featured-verse";
 import "../prophets.css";
 
@@ -28,6 +30,7 @@ export async function generateMetadata(props: Props) {
 
 export default async function ProphetLife(props: Props) {
   const record = await getLife(props);
+  const narrative=storyForId(prophetStoryId(record.id));
   const position = prophetRecords.indexOf(record);
   const previous = prophetRecords[position - 1];
   const next = prophetRecords[position + 1];
@@ -47,6 +50,10 @@ export default async function ProphetLife(props: Props) {
       <p className="prophet-lead">{record.intro}</p>
     </header>
 
+    {narrative&&<nav className="prophet-links" aria-label="Focal Quran reading">
+      <Link href={storyPath(narrative.id)}>Quran narrative →</Link>
+      <Link href={passagePath(narrative.focus)+"#tafsir"}>{notesByVerse[narrative.focus]?"Compare focal tafsir · "+narrative.focus:"Open focal verse · "+narrative.focus} →</Link>
+    </nav>}
     <div className="prophet-reading">
       <nav className="prophet-contents" aria-label="Story chapters">
         <p className="prophet-label">In this life</p>

@@ -13,6 +13,9 @@ import notes from "./tafsir-readings.json";
 import imamNotes from "./imam-tafsir-readings.json";
 import imamContextNotes from "./imam-context-tafsir.json";
 import bookContextNotes from "./book-context-tafsir.json";
+import prophetContextNotes from "./prophet-context-tafsir.json";
+import {quranStories,storyPath,biographyIdForStory} from "./quran-stories";
+import {prophetRecords} from "./prophet-records";
 import originalBooks from "./turath-books.json";
 import {imamVerseProvenance} from "./imam-verse-provenance";
 import thematicNotes from "./thematic-tafsir-readings.json";
@@ -25,7 +28,22 @@ export interface CloseReading {
  related?:{label:string;href:string}[];
  supplementalContext?:{id:string;checked:string;note:string}[];
 }
-export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes};
+export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes,...prophetContextNotes};
+// Focal story links are editorial navigation, not reports on the occasion of revelation.
+// Explicitly map both pre-existing biography slugs rather than returning a broken link.
+for(const story of quranStories){
+ const note=notesByVerse[story.focus];
+ if(!note)continue;
+ const related=(note.related??[]).filter((link,i,all)=>all.findIndex(l=>l.href===link.href)===i);
+ const href=storyPath(story.id);
+ if(!related.some(l=>l.href===href))related.push({label:"Quran narrative · "+story.title,href});
+ const biography=prophetRecords.find(p=>p.id===biographyIdForStory(story.id));
+ if(biography){
+  const life="/prophets/"+biography.id+"/";
+  if(!related.some(l=>l.href===life))related.push({label:"Life of the prophet · "+biography.name,href:life});
+ }
+ notesByVerse[story.focus]={...note,related};
+}
 // The original book guide's selected passages are editorial reading links, not transmission claims.
 for(const guide of originalBooks)for(const ref of guide.verses){
  const note=notesByVerse[ref];

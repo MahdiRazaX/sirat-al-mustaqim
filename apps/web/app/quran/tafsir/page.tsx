@@ -2,6 +2,7 @@ import Link from "next/link";
 import {verseIndex} from "../../../lib/verse-evidence";
 import {studies} from "../../../lib/theme-studies";
 import {evidenceKey} from "../../../lib/evidence-search";
+import {quranStories} from "../../../lib/quran-stories";
 import {topics} from "../../../lib/topics";
 import books from "../../../lib/turath-books.json";
 import supplemental from "../../../lib/supplemental-sources.json";
@@ -13,11 +14,15 @@ const thematicRefs=new Set(studies.flatMap(s=>s.verses));
 const closeRefs=new Set(close.map(r=>r.ref));
 const completeThemes=studies.filter(s=>s.verses.every(ref=>closeRefs.has(ref))).length;
 const completeBooks=books.filter(b=>b.verses.every(ref=>closeRefs.has(ref))).length;
+const prophetStories=quranStories.filter(s=>s.categories.includes("prophets"));
+const coveredProphets=prophetStories.filter(s=>closeRefs.has(s.focus)).length;
+const coveredStories=quranStories.filter(s=>closeRefs.has(s.focus)).length;
 const directComparisons=close.filter(r=>r.note?.sunni&&r.note?.shia).length;
 const supplementalTafsir=supplemental.filter(r=>r.kind==="Tafsir");
 const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.test(r.note||"")).length;
 const reviewedSupplemental=new Set(close.flatMap(r=>r.note?.supplementalContext??[]).filter(r=>supplementalTafsir.some(s=>s.id===r.id&&/Verse locator|locator-only/i.test(s.note||""))).map(s=>s.id));
 const subjects=[
+ ["Lives of the prophets · focal passages",["2:31","19:56","7:69","7:73","7:82","11:71","12:86","12:4","21:83","7:85","21:85","38:23","27:19","37:125","6:86","21:87","19:30","33:40"]],
  ["Original book guides · belief, Luqmān, Sabaʾ and inheritance",["2:256","2:257","31:12","31:13","31:14","31:15","31:16","31:17","31:18","31:19","34:18","34:19","35:31","35:32","35:33"]],
  ["The Messenger’s example, kinship and communal duties",["33:46","33:21","33:57","17:26","3:102","3:104"]],
  ["Opening letters and the Book’s authority",["2:2","3:1","29:1","30:1","31:1","32:1","42:1","42:2"]],
@@ -75,7 +80,7 @@ export default async function TafsirIndex({searchParams}:{searchParams:Promise<{
    <label htmlFor="taf-query">Verse, surah or topic</label>
    <div><input id="taf-query" name="q" dir="auto" defaultValue={q} placeholder="3:61, al-Qāʾim, authority…" maxLength={100}/><button>Search</button></div>
   </form>
-  <aside className="taf-coverage" aria-label="Tafsir coverage"><strong>{close.length} in-context close readings</strong><p>{completeThemes} of {studies.length} thematic readings have a close reading for every linked passage ({[...thematicRefs].filter(ref=>closeRefs.has(ref)).length} of {thematicRefs.size} distinct verses). This is coverage of those guides, not of the whole Quran.</p><p>{completeBooks} of {books.length} original book guides have an in-context close reading at every linked verse. Additional book guides and the rest of the Quran are not implied by this count.</p><p>{directComparisons} include separate Sunni and Twelver Shia commentary fields. The library also records {supplementalTafsir.length} supplemental tafsir leads, including {locatorOnly} locator-only source records. {reviewedSupplemental.size} of those now have an in-context supplemental audit in the close readings; {locatorOnly-reviewedSupplemental.size} still lack one. Source records tied to Mizan dossiers remain unchanged. A locator is a reading lead, not an in-context quotation or an independent witness.</p></aside>
+  <aside className="taf-coverage" aria-label="Tafsir coverage"><strong>{close.length} in-context close readings</strong><p>{completeThemes} of {studies.length} thematic readings have a close reading for every linked passage ({[...thematicRefs].filter(ref=>closeRefs.has(ref)).length} of {thematicRefs.size} distinct verses). This is coverage of those guides, not of the whole Quran.</p><p>{completeBooks} of {books.length} original book guides have an in-context close reading at every linked verse. Additional book guides and the rest of the Quran are not implied by this count.</p><p>{coveredProphets} of {prophetStories.length} prophet narratives and {coveredStories} of {quranStories.length} Quran narrative guides have a close reading at their focal verse. This does not imply coverage of every linked passage.</p><p>{directComparisons} include separate Sunni and Twelver Shia commentary fields. The library also records {supplementalTafsir.length} supplemental tafsir leads, including {locatorOnly} locator-only source records. {reviewedSupplemental.size} of those now have an in-context supplemental audit in the close readings; {locatorOnly-reviewedSupplemental.size} still lack one. Source records tied to Mizan dossiers remain unchanged. A locator is a reading lead, not an in-context quotation or an independent witness.</p></aside>
   {!q&&<section>
    <h2>{close.length} close readings</h2>
    <p>Read Ibn Kathīr and Nūr al-Qurʾān side by side. Each page separates the surrounding verses, the two commentaries and the inference drawn from reports.</p>

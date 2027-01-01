@@ -325,6 +325,9 @@ export const quranStories:QuranStory[]=[
 
 export const storyPath=(id:string)=>"/quran/stories/"+id+"/";
 export const passagePath=(ref:string)=>"/quran/"+ref.replace(":","/")+"/";
+// Narrative and biography slugs predate one another; preserve both canonical paths.
+export const prophetStoryId=(biographyId:string)=>biographyId==="alyasa"?"al-yasa":biographyId==="zakariyya"?"zakariya":biographyId;
+export const biographyIdForStory=(id:string)=>id==="al-yasa"?"alyasa":id==="zakariya"?"zakariyya":id;
 export const storyForId=(id:string)=>quranStories.find(story=>story.id===id);
 export function passageIncludes(passage:Passage,ref:string){
   const [surah,verse]=ref.split(":");

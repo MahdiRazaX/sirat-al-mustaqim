@@ -1,6 +1,7 @@
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import {passagePath,quranStories,storyForId,storyGroups,storyPath} from "../../../../lib/quran-stories";
+import {notesByVerse} from "../../../../lib/verse-evidence";
 import {surveyAudits} from "../../../../lib/book-survey-audits";
 import {chapters} from "../../../../lib/chapters";
 import {observances} from "../../../../lib/observances";
@@ -39,7 +40,7 @@ export default async function Story(props:Props){
         <p className="qs-question">{s.question}</p>
         <nav aria-label="Study the central verse">
           <Link prefetch={false} className="qs-cta" href={focus}>Read Quran {s.focus} →</Link>
-          <Link prefetch={false} href={focus+"#tafsir"}>Compare tafsir</Link>
+          <Link prefetch={false} href={focus+"#tafsir"}>{notesByVerse[s.focus]?"Compare the focal verse":"Open verse evidence and source leads"}</Link>
           <Link prefetch={false} href={focus+"#words"}>Study the words</Link>
         </nav>
       </header>
