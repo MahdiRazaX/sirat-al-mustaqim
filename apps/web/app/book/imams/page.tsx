@@ -2,7 +2,8 @@ import Link from "next/link";
 import {imams,sourceLinks,wordLinks} from "../../../lib/collection-index";
 import {book,chapterPath,verseKeys} from "../../../lib/book";
 import {topics} from "../../../lib/topics";
-import imamNotes from "../../../lib/imam-tafsir-readings.json";
+import {notesByVerse} from "../../../lib/verse-evidence";
+import {ImamVerseProvenance} from "../../../components/imam-verse-provenance";
 import {Passage} from "../../prophets/passage";
 import {FeaturedVerse} from "../../prophets/featured-verse";
 import "../../prophets/prophets.css";
@@ -39,8 +40,9 @@ export default function Imams(){
      <details><summary>Check the sources ({r.sources.length})</summary>
       <ol>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label} ↗</a></li>)}</ol>
      </details>
+     <ImamVerseProvenance reading={r}/>
      <nav aria-label={"Related reading for "+r.person.name}>
-      {keys.filter(key=>Object.hasOwn(imamNotes,key)).map(key=><Link className="fb-study" key={"tafsir-"+key} href={"/quran/"+key.replace(":","/")+"/#tafsir"} prefetch={false}>Close reading · {key} →</Link>)}
+      {keys.filter(key=>Object.hasOwn(notesByVerse,key)).map(key=><Link className="fb-study" key={"tafsir-"+key} href={"/quran/"+key.replace(":","/")+"/#tafsir"} prefetch={false}>Close reading · {key} →</Link>)}
       {book.filter(c=>r.chapters.includes(c.id)).map(c=><Link className="fb-study" key={c.id} href={chapterPath(c)} prefetch={false}>Book · {c.title} →</Link>)}
       {links.map(l=><Link className="fb-study" key={l.href} href={l.href} prefetch={false}>{l.label} →</Link>)}
       {scales.map(t=><Link className="fb-study" key={t.id} href={"/mizan/"+t.id+"/"} prefetch={false}>Mizan · {t.name} · {t.verse} →</Link>)}

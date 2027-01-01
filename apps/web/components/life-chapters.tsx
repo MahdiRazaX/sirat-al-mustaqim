@@ -1,4 +1,5 @@
 import Link from "next/link";
+import {ImamVerseProvenance} from "./imam-verse-provenance";
 import {notesByVerse} from "../lib/verse-evidence";
 import {periodId,type LifeStory} from "../lib/life-stories";
 import {readingsByPerson,guidesByPerson} from "../lib/reading-people";
@@ -65,6 +66,7 @@ export function LifeQuran({p,bio}:{p:HouseholdPerson;bio:LifeStory}){
    <details className="life-cites"><summary>Check the reading</summary>
     <ul>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label} ↗</a></li>)}</ul>
    </details>
+   <ImamVerseProvenance reading={r}/>
   </div>}
   {readings.length>0&&<div className="life-studies">{readings.map(s=><div key={s.id}>
    <small>{s.verses[0]} · {s.category}</small>

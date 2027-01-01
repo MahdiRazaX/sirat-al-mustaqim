@@ -18,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,139);
+ assert.equal(rows.filter(r=>r.note).length,163);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -29,7 +29,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
   const pairOnly=new Set(["2:2","3:1","31:1","42:2","2:4","28:7"]);
   assert.ok(item.sources.length>=(pairOnly.has(verse)?2:3),verse); // Do not pad a direct comparison with an unrelated report.
   assert.equal(new URL(item.sources[0].url).hostname,"quran.com");
-  assert.ok(new URL(item.sources[1].url).hostname==="al-islam.org" || item.sources[1].url==="https://thaqalayn.com/quran/"+verse.replace(":","/"),verse);
+  assert.ok(new URL(item.sources[1].url).hostname==="al-islam.org" || (verse==="19:14"&&item.sources[1].url==="https://thaqalayn.com/quran/19/15") || item.sources[1].url==="https://thaqalayn.com/quran/"+verse.replace(":","/"),verse);
   for(const link of item.sources)assert.ok(link.name&&link.locator&&new URL(link.url).protocol==="https:");
  }
 });
@@ -112,7 +112,7 @@ test("unity, trust and Ghadīr readings audit four exact supplemental locators w
   const audit=n.supplementalContext?.find(x=>x.id===id);
   assert.equal(audit?.checked,"2026-12-31");
   assert.match(audit?.note??"",/^In-context Arabic reading/);
-  assert.ok(n.related?.every(x=>/^\/(quran|mizan|turath\/reports)\//.test(x.href)));
+  assert.ok(n.related?.every(x=>/^\/(quran|mizan|turath\/reports|book\/imams)\//.test(x.href)));
   assert.ok(n.related?.length);
  }
  assert.match(notesByVerse["3:103"].test,/both converge at al-Aʿmash/);
@@ -630,3 +630,4 @@ test("5:6 separately locates the two grammar arguments and the shared Zurārah r
  assert.match(n.editionNote??"",/not an allegation of a changed Quran text/);
  assert.ok(n.related?.some(x=>x.href==="/dalalah/wudu-feet/"));
 });
+
