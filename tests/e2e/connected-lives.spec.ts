@@ -1571,3 +1571,34 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Six existing Duas link their source-specific comparisons at "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/duas/?q=Kumayl");
+  const card=page.locator("#dua-kumayl");
+  await expect(card).toBeVisible();
+  await card.getByRole("link",{name:"Compare the passages →"}).click();
+  await expect(page).toHaveURL(/\/turath\/reading\/dua-kumayl\//);
+  for(const [id,ref,report,limit] of [
+    ["dua-kumayl","7:156","https://sunnah.com/bukhari:6469","not the attribution of this prayer"],
+    ["dua-tawassul","20:109","https://sunnah.com/tirmidhi:3578","posthumous invocation of the whole list"],
+    ["dua-arafah-husayn","16:78","https://sunnah.com/bukhari:6502","not modern embryology"],
+    ["dua-ahd-baqir","19:87","https://sunnah.com/bukhari/64/211","Edition pagination needs reconciliation"],
+    ["dua-iftitah","15:49","https://sunnah.com/bukhari:6469","not establish a fully independent chain"],
+    ["dua-abu-hamza","1:5","https://sunnah.com/tirmidhi/37/102","not settle every case"]
+  ] as const){
+   await page.goto("/turath/reading/"+id+"/");
+   const c=page.locator(".passage-comparison");
+   await c.locator("summary").click();
+   await expect(c).toContainText(limit);
+   await expect(c.locator('a[href="'+report+'"]')).toBeVisible();
+   await expect(c.locator('a[href="https://quran.com/'+ref+'/tafsirs/en-tafisr-ibn-kathir"]')).toBeVisible();
+   await expect(c.locator('a[href="https://thaqalayn.com/quran/'+ref.replace(":","/")+'"]')).toBeVisible();
+   await expect(page.locator('a[href="#v-'+ref+'"]')).toBeVisible();
+   await expect(page.locator('#links a[href^="/mizan/"]').first()).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  }
+ });
+}

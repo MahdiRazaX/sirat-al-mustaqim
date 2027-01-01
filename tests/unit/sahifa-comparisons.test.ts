@@ -27,6 +27,32 @@ test("Eight existing Ṣaḥīfah guides have source-specific comparisons and pr
   assert.ok(c.challenge.includes(limitation),id);
   assert.ok(guidesByPerson.sajjad.includes(id),id);
  }
- assert.equal(Object.keys(closeReadings.guides).length,14);
+ assert.equal(Object.keys(closeReadings.guides).length,20);
  assert.equal(Object.keys(closeReadings.karbala).length,6);
+});
+
+
+const prayerCases=[
+ ["dua-kumayl","7:156","https://sunnah.com/bukhari:6469","not the attribution of this prayer"],
+ ["dua-tawassul","20:109","https://sunnah.com/tirmidhi:3578","posthumous invocation of the whole list"],
+ ["dua-arafah-husayn","16:78","https://sunnah.com/bukhari:6502","not modern embryology"],
+ ["dua-ahd-baqir","19:87","https://sunnah.com/bukhari/64/211","Edition pagination needs reconciliation"],
+ ["dua-iftitah","15:49","https://sunnah.com/bukhari:6469","not establish a fully independent chain"],
+ ["dua-abu-hamza","1:5","https://sunnah.com/tirmidhi/37/102","not settle every case"]
+] as const;
+test("All sixteen original Dua guides now have substantive passage-level comparisons",()=>{
+ const original=researchGuides.filter(g=>g.category==="Dua"&&(g.id.startsWith("dua-")||/^sahifa-[a-z]/.test(g.id)));
+ assert.equal(original.length,16);
+ assert.ok(original.every(g=>closeReadings.guides[g.id]));
+ for(const [id,ref,report,limit] of prayerCases){
+  const guide=original.find(g=>g.id===id),c=closeReadings.guides[id];
+  assert.ok(guide?.verses.includes(ref),id);
+  assert.ok(c.sources.some(s=>s.url===guide?.url),id);
+  assert.ok(c.sources.some(s=>s.url==="https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir"),id);
+  assert.ok(c.sources.some(s=>s.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")),id);
+  assert.ok(c.sources.some(s=>s.url===report),id);
+  assert.ok(c.challenge.includes(limit),id);
+  assert.equal(c.reviewedOn,"1 January 2027");
+  assert.ok(c.sources.every(s=>s.locator.length>10));
+ }
 });
