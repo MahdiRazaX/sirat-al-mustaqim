@@ -13,6 +13,8 @@ const supplementalTafsir=supplemental.filter(r=>r.kind==="Tafsir");
 const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.test(r.note||"")).length;
 const reviewedSupplemental=new Set(close.flatMap(r=>r.note?.supplementalContext??[]).filter(r=>supplementalTafsir.some(s=>s.id===r.id&&/Verse locator|locator-only/i.test(s.note||""))).map(s=>s.id));
 const subjects=[
+ ["Debt, obligations and legal distinctions",["2:282","4:24","8:41","5:5","65:1","5:89"]],
+ ["The Hour, Jesus and the Qāʾim",["7:187","4:159","43:61"]],
  ["Oppression, justice, allegiance and lineage",["28:4","5:56","4:40","4:97","48:10","33:5"]],
  ["Prophetic speech, kin and household responsibilities",["26:214","26:215","53:3","53:4","69:44","33:32","33:34"]],
  ["Purification, prayer and fasting",["4:43","17:78","4:101","4:102","73:20","2:187"]],

@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,101);
+  assert.equal(transmissionAudits.size,115);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -415,4 +415,24 @@ test("allegiance and justice report audits preserve named paths and separate cla
  assert.match(byId.get("thaqalayn-1-3-23-6")!.audit!.grade!,/ḥasan.*2\/118/);
  assert.ok(findReports("٢/١/١٦٤/١","Twelver Shia","route-blocked","notes").some(r=>r.id==="thaqalayn-2-1-164-1"));
  assert.ok(findReports("4782","Sunni","mahdi-name","chains").some(r=>r.id==="bukhari-4782"));
+});
+
+test("scope report audits distinguish the propositions, named grades, and shared witnesses",()=>{
+ const pairs=[["muslim-1406d","4:24"],["thaqalayn-5-3-94-3","4:24"],["bukhari-53","8:41"],["thaqalayn-1-4-130-12","8:41"],["bukhari-5507","5:5"],["thaqalayn-6-5-16-2","5:5"],["muslim-1480a","65:1"],["thaqalayn-6-2-28-5","65:1"],["malik-22-12","5:89"],["thaqalayn-7-7-16-8","5:89"],["thaqalayn-39-2-33-6","7:187"],["bukhari-3448","4:159"],["muslim-155a","4:159"],["muslim-156","43:61"]];
+ for(const [id,ref] of pairs){
+  const r=byId.get(id)!;
+  assert.equal(r.audit?.context.verse,ref,id);
+  assert.ok(r.audit?.routes.length&&r.audit.grade&&r.audit.test,id);
+  assert.ok(r.audit?.parallels.every(k=>k!==id&&byId.has(k)),id);
+ }
+ assert.match(byId.get("thaqalayn-5-3-94-3")!.audit!.grade!,/ḥasan.*0\/227.*invalid volume/);
+ assert.match(byId.get("thaqalayn-1-4-130-12")!.audit!.grade!,/majhūl.*6\/273/);
+ assert.match(byId.get("thaqalayn-6-5-16-2")!.audit!.grade!,/ḍaʿīf.*22\/60/);
+ assert.match(byId.get("thaqalayn-6-2-28-5")!.audit!.grade!,/ṣaḥīḥ.*21\/154/);
+ assert.match(byId.get("malik-22-12")!.audit!.limit,/not a Prophetic statement/);
+ assert.match(byId.get("bukhari-3448")!.audit!.limit,/not part of the preceding Prophetic wording/);
+ assert.equal(byId.get("muslim-155a")!.audit!.routes.length,2);
+ assert.equal(byId.get("muslim-156")!.audit!.routes.length,3);
+ assert.equal(new Set(byId.get("muslim-156")!.audit!.routes.map(p=>p.at(-1))).size,1);
+ assert.match(byId.get("muslim-156")!.audit!.limit,/commander is unnamed/);
 });

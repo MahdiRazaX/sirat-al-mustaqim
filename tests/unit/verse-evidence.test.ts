@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,78);
+ assert.equal(rows.filter(r=>r.note).length,87);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -189,7 +189,7 @@ test("new contextual readings preserve distinctions between moral conduct, histo
  const locatorOnly=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
  const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
  assert.equal(locatorOnly.length,77);
- assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,68);
+ assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,77);
  for(const ref of refs){
   const n=notesByVerse[ref];
   assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
@@ -405,5 +405,33 @@ test("eight focal supplemental audits distinguish the historical setting from su
  assert.match(notesByVerse["48:10"].test,/conditional, not a blanket/);
  assert.match(notesByVerse["21:105"].supplementalContext![0].note,/rejects an exclusive limitation/);
  assert.match(notesByVerse["33:5"].test,/not his genealogy/);
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("all remaining supplemental source leads have verse-specific readings without pretending complete Quran coverage",()=>{
+ const refs=["2:282","4:24","8:41","5:5","65:1","5:89","7:187","4:159","43:61"];
+ for(const ref of refs){
+  const n=notesByVerse[ref];
+  const extra=supplemental.find(r=>r.id==="almizan-"+ref.replace(":","-")||r.id==="tebyan-"+ref.replace(":","-"))!;
+  assert.match(extra.note,/Verse locator/);
+  assert.ok(n.sources.some(s=>s.url===extra.url));
+  assert.ok(n.sources.some(s=>s.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")));
+  assert.equal(n.supplementalContext?.[0].id,extra.id);
+  assert.equal(n.supplementalContext?.[0].checked,"2027-01-01");
+  assert.ok(n.related?.some(s=>s.href.startsWith("/mizan/")));
+ }
+ assert.match(notesByVerse["2:282"].test,/Neither quotes 2:282.*substantive contrary evidence/);
+ assert.match(notesByVerse["4:24"].editionNote??"",/Partial digital reading/);
+ assert.match(notesByVerse["4:24"].test,/anomalous Mirʾāt locator 0\/227/);
+ assert.match(notesByVerse["8:41"].test,/majhūl.*not named/);
+ assert.match(notesByVerse["5:5"].test,/recent converts.*not a direct report/);
+ assert.match(notesByVerse["65:1"].test,/irrevocable.*not an eyewitness chain/);
+ assert.match(notesByVerse["5:89"].test,/Companion’s opinion, not a Prophetic wording/);
+ assert.match(notesByVerse["7:187"].test,/absence of a further disclosed time/);
+ assert.match(notesByVerse["4:159"].test,/shared witness, not two independent Companions/);
+ assert.match(notesByVerse["43:61"].test,/commander is unnamed/);
+ const generic=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
+ const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
+ assert.equal(generic.filter(r=>!audited.has(r.id)).length,0);
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });
