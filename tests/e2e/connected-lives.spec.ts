@@ -1834,3 +1834,49 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Complete original book comparison route and honest filter "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/books/");
+  const coverage=page.getByLabel("Book comparison coverage");
+  await expect(coverage).toContainText("22 of 22 original book guides");
+  await expect(coverage).toContainText("22 of 100 original and expanded book guides");
+  await coverage.getByRole("link",{name:"With passage comparisons"}).click();
+  await expect(page).toHaveURL(/review=compared/);
+  await expect(coverage).toContainText("22 of 200 entries in this section");
+  await expect(page.locator(".tc-card")).toHaveCount(22);
+  await page.locator("#tc-lookup").fill("Glimpses");
+  await page.getByRole("button",{name:"Search",exact:true}).click();
+  await expect(page).toHaveURL(/review=compared/);
+  await expect(page.locator("#glimpses-musnad")).toBeVisible();
+  await page.locator("#glimpses-musnad").getByRole("link",{name:"Compare the passages"}).click();
+  for(const [id,source,limit,ref] of [
+   ["glimpses-musnad","https://en.tohed.com/hadith/musnad-ahmad/11104/","specific chain weak","3:103"],
+   ["mizan-al-hikmah","https://al-islam.org/tuhaf-al-uqul-ibn-shuba-al-harrani/narrations-imam-ali","Neither re-publication constitutes an independent chain","5:8"],
+   ["message-najran","https://sunnah.com/muslim:2404d","detailed chronology","3:61"],
+   ["fatimah-fadak","https://sunnah.com/muslim:1757c","material contrary evidence","19:6"],
+   ["maqtal-muqarram","https://najafdesertlibrary.com/book/الإرشاد/v/2/p/39","not another witness to the letter","49:6"],
+   ["nafas-al-mahmum","https://najafdesertlibrary.com/book/الإرشاد/v/2/p/86","not automatically two independent witnesses","5:8"],
+   ["tuhaf-al-uqul","https://sunnah.com/bukhari:5997","not the historic delivery","31:17"],
+   ["nahj-letter-53","https://sunnah.com/muslim:1827","normative document","4:58"],
+   ["ghurar-justice","https://al-islam.org/mizan-al-hikmah-scale-wisdom/justice","different from the anthology","4:135"],
+   ["saduq-kursi","https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya255.html","reference problem","2:255"],
+   ["murajaat-48","https://dorar.net/h/MXifDelh?osoul=1","real grade disagreement","4:59"]
+  ] as const){
+   await page.goto("/turath/reading/"+id+"/");
+   const c=page.locator(".passage-comparison");
+   await c.locator("summary").click();
+   await expect(c).toContainText(limit);
+   await expect(c.locator('a[href="'+source+'"]').first()).toBeVisible();
+   const verse=page.getByRole("link",{name:"Compare the close reading of "+ref});
+   await expect(verse).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+    await verse.click();
+    await expect(page.locator('.ve-note a[href="/turath/reading/'+id+'/"]').first()).toBeVisible();
+   }
+  }
+ });
+}

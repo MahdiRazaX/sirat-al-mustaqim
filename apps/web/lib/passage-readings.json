@@ -1318,6 +1318,409 @@
           "url": "https://quran.com/24:35/tafsirs/en-tafisr-ibn-kathir"
         }
       ]
+    },
+    "glimpses-musnad": {
+      "title": "The rope, the household and the disputed ending",
+      "reading": "Ṭabāṭabāʾī’s first example cites Musnad vol. 3 p. 14. The Arabic report at digital 11104 matches its route: Aswad ibn ʿĀmir, Abū Isrāʾīl, ʿAṭiyyah al-ʿAwfī, Abū Saʿīd. It combines the rope image with the household and non-separation. Compare the Ṣadūq route at 28/1/33/1 through Fuḍayl ibn Marzūq and ʿAṭiyyah, and Tirmidhī 3788: despite different upper routes, they overlap at ʿAṭiyyah and Abū Saʿīd. Muslim 2408d independently attributes the rope image to Zayd’s account, without that ending.",
+      "challenge": "The Tohed digital reproduction attributes to Darussalam a favorable grade by corroboration except the non-separation clause, and explicitly calls this specific chain weak because of ʿAṭiyyah. That is a documented contrary grade, not a verdict on every version of the two trusts. Neither the 3:103 image nor the quoted report names twelve successors; their convergence supports a distinct argument for guidance, not two independent Abū Saʿīd testimonies. Print numbering and grading attribution still need collation.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Sayyid Kāẓim Ṭabāṭabāʾī · Al-Islam.org · Message of Thaqalayn · vol. 6, no. 2, Winter 2001 · Ali Shahbaz translation",
+          "locator": "Section 5 · first chain; note 1, Musnad vol. 3 p. 14",
+          "url": "https://al-islam.org/message-thaqalayn/vol-6-no-2-winter-2001/glimpses-shiism-musnad-hanbal-kazim-tabatabai/5-hadith-thaqalayn"
+        },
+        {
+          "name": "Musnad Aḥmad · Tohed Arabic and English reproduction",
+          "locator": "11104 · Arabic opening chain and displayed Darussalam grading",
+          "url": "https://en.tohed.com/hadith/musnad-ahmad/11104/"
+        },
+        {
+          "name": "Al-Ṣadūq · Maʿānī al-akhbār · Thaqalayn",
+          "locator": "28/1/33/1 · Arabic route and non-separation",
+          "url": "https://thaqalayn.com/hadith/28/1/33/1"
+        },
+        {
+          "name": "Jāmiʿ al-Tirmidhī · Sunnah.com",
+          "locator": "3788 · Abū Saʿīd and Zayd routes",
+          "url": "https://sunnah.com/tirmidhi:3788"
+        },
+        {
+          "name": "Sunnah.com · Ṣaḥīḥ Muslim",
+          "locator": "2408d · Zayd through Yazīd ibn Ḥayyān",
+          "url": "https://sunnah.com/muslim:2408d"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "3:103 · direct verse commentary",
+          "url": "https://quran.com/3:103/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "3:103 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/3/103"
+        }
+      ]
+    },
+    "mizan-al-hikmah": {
+      "title": "One source repeated, justice beyond allegiance",
+      "reading": "The fifteenth item explicitly attributes the instruction to ʿAlī addressing his son al-Ḥusayn and cites Tuḥaf al-ʿuqūl no. 88. The linked Shahin translation places the same counsel under the heading addressed to al-Ḥusayn, with fairness during anger, prosperity and privation. The anthology abbreviates this longer ethical instruction. The Ghurar maxim in its item 3 reappears in Rayshahrī’s item 3, with a different numbering scheme.",
+      "challenge": "Neither re-publication constitutes an independent chain. Bukhārī 2444 from Anas defines helping an oppressor as preventing the wrong, a distinct Sunni witness for a narrower ethical principle, not evidence for the address to al-Ḥusayn. Both Ibn Kathīr and Nūr read 5:8 as requiring justice despite hostility; 49:9 treats reconciliation and equity in conflict. These are thematic relations, not a reported occasion for either verse. The edition does not establish an individual grade for the counsel.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Muḥammad Muḥammadī Rayshahrī · Al-Islam.org · Dar al-Hadith, Qom · ISBN 978-1904063346",
+          "locator": "Justice · items 3 and 15 · no. 88 attribution",
+          "url": "https://al-islam.org/mizan-al-hikmah-scale-wisdom/justice"
+        },
+        {
+          "name": "Ibn Shuʿba al-Ḥarrānī · Shahin translation, Ansariyan",
+          "locator": "Narrations of Imam Ali · Commandment For His Son Husayn, opening",
+          "url": "https://al-islam.org/tuhaf-al-uqul-ibn-shuba-al-harrani/narrations-imam-ali"
+        },
+        {
+          "name": "Al-Āmidī · Jaffer translation, Ansariyan",
+          "locator": "Justice and the Just · item 3, compare Rayshahrī no. 3",
+          "url": "https://al-islam.org/ghurar-al-hikam-wa-durar-al-kalim-exalted-aphorisms-and-pearls-speech/justice-and-just"
+        },
+        {
+          "name": "Sunnah.com · Ṣaḥīḥ al-Bukhārī",
+          "locator": "2444 · Anas in the chapter on assisting a brother",
+          "url": "https://sunnah.com/bukhari:2444"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "5:8 · direct verse commentary",
+          "url": "https://quran.com/5:8/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "5:8 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/5/8"
+        }
+      ]
+    },
+    "message-najran": {
+      "title": "The encounter and the limits of a reconstructed chronology",
+      "reading": "Subḥānī distinguishes a reported invitation from the later discussion of Jesus, the challenge to mutual invocation, and the settlement. He explicitly attributes details to Ibn Ṭāwūs’s Iqbāl (note 5), al-Ḥalabī’s Sīra (note 6), and records a difference over who suggested the invocation in note 8. Saʿd’s testimony in Muslim 2404d independently establishes the calling of the four relatives, but not all details of the discussion or the terms of the agreement.",
+      "challenge": "The author notes a Twelver addition relating 3:64 to the invitation; that verse’s shared worship appeal is a Quranic proposition, not by itself a reproduction of the letter. Ibn Kathīr 3:61 discusses the refusal and envoy, while Nūr emphasizes the household’s participation. Compare the early witness separately from the later historical synthesis. The individual grades of the detailed chronology, the dating and the underlying wording of the letter are not established simply by notes 5–6.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Jaʿfar Subḥānī · Al-Islam.org · Islamic Seminary Publications · Karachi",
+          "locator": "Chapter 57 · invitation, discussions, mutual invocation · notes 5–8 and 12–16",
+          "url": "https://al-islam.org/message-jafar-subhani/chapter-57-representatives-najran-madina"
+        },
+        {
+          "name": "Sunnah.com · Ṣaḥīḥ Muslim",
+          "locator": "2404d · Saʿd on the four relatives",
+          "url": "https://sunnah.com/muslim:2404d"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "3:61 · direct verse commentary",
+          "url": "https://quran.com/3:61/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "3:61 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/3/61"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "3:64 · direct verse commentary",
+          "url": "https://quran.com/3:64/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "3:64 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/3/64"
+        }
+      ]
+    },
+    "fatimah-fadak": {
+      "title": "A claimed lifetime grant is not an estate judgment",
+      "reading": "The opening of al-Qazwīnī’s chapter actually cites 30:38 and relates a gift account through Abū Saʿīd in later Sunni compilations as well as al-Bāqir and al-Ṣādiq. The catalogue’s 17:26 is a parallel command concerning kin, not the verse number displayed there. The chapter separately argues about Fadak’s acquisition, title, inheritance and possession. Kāfī 1/4/130/5 presents a different attributed account in the chapter on fayʾ and khums. Bukhārī 4240–4241 and Muslim 1759a concern the estate dispute and share the lower route through al-Layth, ʿUqayl, al-Zuhrī, ʿUrwah and ʿĀʾishah.",
+      "challenge": "The chain links for the gift claim in the chapter’s cited anthologies still require collation. Muslim 1757c separately preserves ʿUmar’s later adjudication and the narrated acknowledgment of an estate rule; it is material contrary evidence, not a deed of prior ownership or a record of Fāṭimah abandoning a claim. Read 19:6 and 27:16 for the separate debate about inherited knowledge, authority or property. No motive, title or universal legal rule is established merely by juxtaposing the texts.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Sayyid Muḥammad Kāẓim al-Qazwīnī · Al-Islam.org · Tahir Ridha Jaffer translation · WOFIS",
+          "locator": "Chapter 18 · opening discussion of the gift, five separate questions, notes 1–2",
+          "url": "https://al-islam.org/fatimah-al-zahra-cradle-grave-sayyid-muhammad-kadhim-al-qazwini/chapter-18-sermon-fatimah-al-zahra"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn",
+          "locator": "1/4/130/5 · Fayʾ and al-anfāl chapter",
+          "url": "https://thaqalayn.com/hadith/1/4/130/5"
+        },
+        {
+          "name": "Sunnah.com · Ṣaḥīḥ al-Bukhārī",
+          "locator": "4240–4241 · grouped estate dispute",
+          "url": "https://sunnah.com/bukhari:4240"
+        },
+        {
+          "name": "Sunnah.com · Ṣaḥīḥ Muslim",
+          "locator": "1757c · later property adjudication",
+          "url": "https://sunnah.com/muslim:1757c"
+        },
+        {
+          "name": "Sunnah.com · Ṣaḥīḥ Muslim",
+          "locator": "1759a · shared estate report",
+          "url": "https://sunnah.com/muslim:1759a"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "19:6 · direct verse commentary",
+          "url": "https://quran.com/19:6/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "19:6 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/19/6"
+        }
+      ]
+    },
+    "maqtal-muqarram": {
+      "title": "An invitation and the evidence needed to establish consent",
+      "reading": "Al-Muqarram’s opening letter is conditional on credible confirmation of the correspondents’ claims; the attributed definition of leadership centers on scripture and justice. His note 1 cites al-Ṭabarī vol. 6 p. 198 and al-Dīnawarī p. 238. The comparable Ṭabarī Arabic digital edition at vol. 4 p. 262 gives closely aligned wording (including al-ʿāmil bi-l-kitāb); al-Mufīd’s vol. 2 p. 39 uses al-ḥākim bi-l-kitāb in the visible transcription. Both preserve the conditional nature of the reported response.",
+      "challenge": "The later maqtal is a compilation, not another witness to the letter. The parallel chronicle texts may derive from shared material, and the second named work in al-Muqarram’s note has not been collated here. 49:6 supplies a principle of verification, not a historical statement that every correspondent met its conditions. A separately transmitted letter and a print collation of the verb and attribution would improve the evidence; no individual grade established.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Sayyid ʿAbd al-Razzāq al-Muqarram · Al-Islam.org · Yasin T. Al-Jibouri translation · Al-Kharsan Foundation",
+          "locator": "Al-Husayn Responds · letter and first source note",
+          "url": "https://al-islam.org/maqtal-al-husayn-sayyid-abd-al-razzaq-al-muqarram/al-husayn-responds"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh · Najaf Desert Library Arabic",
+          "locator": "Vol. 4 p. 262 · letter and definition of leadership",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري/v/4/p/262"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād · Najaf Desert Library Arabic",
+          "locator": "Vol. 2 p. 39 · matching letter",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/39"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "49:6 · direct verse commentary",
+          "url": "https://quran.com/49:6/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "49:6 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/49/6"
+        }
+      ]
+    },
+    "nafas-al-mahmum": {
+      "title": "Separate a chronicler’s attribution from a devotional retelling",
+      "reading": "Al-Qummī changes his stated sources within this chapter. The account of deprivation draws on more than one earlier compilation; the water-related passage names both al-Ṭabarī and Abū al-Faraj al-Iṣfahānī. Compare the earlier al-Mufīd passage at 2:86 and the Ṭabarī material registered at 4:312. Later in the same chapter the attributed recollection of ʿUqbah ibn Samʿān challenges a different proposition about the proposed settlement with Yazīd.",
+      "challenge": "The two named historical works are not automatically two independent witnesses: al-Qummī’s citation does not supply a complete chain for each layer. The attribution to Abū al-Faraj still needs exact print collation, and the ʿUqbah account should not be substituted for evidence about water. Ibn Kathīr and Nūr at 5:8 discuss justice even toward opponents; 49:6 supplies the principle of verifying reports. Neither verse directly narrates Karbala, and no grade for the historical passage is asserted.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Shaykh ʿAbbās al-Qummī · Al-Islam.org · Aejaz Ali T. Bhujwala translation · Islamic Study Circle",
+          "locator": "Imam Husayn in Karbala · passage beginning with the attributions to Ṭabarī and Iṣfahānī, and separate ʿUqbah account",
+          "url": "https://al-islam.org/nafasul-mahmum-relating-heart-rending-tragedy-karbala-shaykh-abbas-qummi/imam-husayn-karbala"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād · Najaf Desert Library Arabic",
+          "locator": "Vol. 2 p. 86 · discussion of deprivation",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/86"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh · Najaf Desert Library Arabic",
+          "locator": "Vol. 4 p. 312 · previously examined historical locator; fresh digital reopening unresolved",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري/v/4/p/312"
+        },
+        {
+          "name": "Event of Taff · reconstructed account, Al-Islam.org",
+          "locator": "Section on water restriction; compare source attribution, not another witness",
+          "url": "https://al-islam.org/event-taff-earliest-historical-account-tragedy-karbala-abu-mikhnaf/events-3rd-8th-muharram"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "5:8 · direct verse commentary",
+          "url": "https://quran.com/5:8/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "5:8 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/5/8"
+        }
+      ]
+    },
+    "tuhaf-al-uqul": {
+      "title": "Counsel from a father aware of his own limits",
+      "reading": "The opening of the counsel addressed to al-Ḥasan presents the father and child as mortal and vulnerable, grounding advice in experience rather than self-sufficiency. The parallel opening in Nahj al-balāghah Letter 31 is closely worded. Luqmān’s instruction in 31:13–19 likewise connects devotion, prayer, moral responsibility, patience and humility. Bukhārī 5997 records Muḥammad’s kindness to al-Ḥasan and a moral lesson about mercy.",
+      "challenge": "The two literary witnesses to the attributed letter do not establish two independent chains. The Bukhārī report is about mercy toward a child, not the historic delivery or wording of the instruction. Neither direct commentary at 31:17 identifies this counsel as the occasion of revelation. The instructional similarity is editorial; the earlier attribution and individually named grade for the letter remain open.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Ibn Shuʿba al-Ḥarrānī · Al-Islam.org · Badr Shahin translation · Ansariyan",
+          "locator": "Commandment For His Son Hasan Ibn Ali · opening paragraphs and devotional instruction",
+          "url": "https://al-islam.org/tuhaf-al-uqul-ibn-shuba-al-harrani/narrations-imam-ali"
+        },
+        {
+          "name": "Al-Sharīf al-Raḍī · Nahj al-balāghah · Arabic and English",
+          "locator": "Letter 31 · parallel opening of the counsel",
+          "url": "https://al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-31-advice-one-his-sons-after-returning-battle"
+        },
+        {
+          "name": "Sunnah.com · Ṣaḥīḥ al-Bukhārī",
+          "locator": "5997 · Abū Hurayrah, mercy toward al-Ḥasan",
+          "url": "https://sunnah.com/bukhari:5997"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "31:17 · direct verse commentary",
+          "url": "https://quran.com/31:17/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "31:17 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/31/17"
+        }
+      ]
+    },
+    "nahj-letter-53": {
+      "title": "Authority as a duty toward people of different faiths",
+      "reading": "Letter 53 addresses the appointee’s responsibilities and gives a rationale for mercy toward those he governs: religious kinship or common creation. It places that authority under a higher accountability and instructs the appointee to avoid private favoritism. Tuḥaf al-ʿuqūl presents parallel instructions attributed to ʿAlī. Muslim 1827, through ʿAbd Allāh ibn ʿAmr, separately commends those who administer justice within their responsibilities.",
+      "challenge": "The appointment letter is a normative document, not proof that every later administrative act met its ideal. The parallel Tuḥaf text is not established as an independent chain; neither digital edition assigns a verified individual grade to the whole document. Ibn Kathīr and Nūr emphasize the obligation of returning trusts and just judgment in 4:58; the application to this reported letter is thematic. Joint ethical support does not settle the historical succession dispute.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Sharīf al-Raḍī, compiler · Al-Islam.org · Part 2 · Letters and Sayings · Arabic and English",
+          "locator": "Letter 53 · Arabic/English · qualifications of a governor and responsibilities",
+          "url": "https://al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-53-order-malik-al-ashtar"
+        },
+        {
+          "name": "Ibn Shuʿba al-Ḥarrānī · Tuḥaf al-ʿuqūl, Shahin translation",
+          "locator": "Narrations of Imam Ali · appointment instructions and selection of judges",
+          "url": "https://al-islam.org/tuhaf-al-uqul-ibn-shuba-al-harrani/narrations-imam-ali"
+        },
+        {
+          "name": "Sunnah.com · Ṣaḥīḥ Muslim",
+          "locator": "1827 · ʿAbd Allāh ibn ʿAmr, justice in authority",
+          "url": "https://sunnah.com/muslim:1827"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "4:58 · direct verse commentary",
+          "url": "https://quran.com/4:58/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "4:58 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/4/58"
+        }
+      ]
+    },
+    "ghurar-justice": {
+      "title": "Aphorism numbers and a test of impartial testimony",
+      "reading": "The digitized Arabic and English chapter presents justice as preferred policy in its first item, as a foundation of faith in its second, and as a social and governing responsibility in its third. The third Arabic maxim reappears as item 3 in Mīzān al-ḥikmah, whose citation is Ghurar no. 1954; the local thematic numbering is therefore different from the anthology’s citation numbering. Bukhārī 2444 independently portrays opposing wrongdoing even within one’s own group.",
+      "challenge": "The shared wording demonstrates source reuse, not another independent witness or a separately authenticated setting. The collection of sayings does not individually supply routes here. Quran 4:135 requires justice even against oneself and close kin, whereas 5:8 addresses hostility. The sayings resonate with both but are not presented here as direct explanations of those verses. The Arabic numbering and earlier source of each isolated aphorism require edition and chain collation.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "ʿAbd al-Wāḥid al-Āmidī, compiler · Al-Islam.org · Tahir Ridha Jaffer translation · Ansariyan",
+          "locator": "Justice and the Just · Arabic and English · items 1–3",
+          "url": "https://al-islam.org/ghurar-al-hikam-wa-durar-al-kalim-exalted-aphorisms-and-pearls-speech/justice-and-just"
+        },
+        {
+          "name": "Muḥammadī Rayshahrī · Mīzān al-ḥikmah, Dar al-Hadith",
+          "locator": "Justice · item 3 cites Ghurar no. 1954",
+          "url": "https://al-islam.org/mizan-al-hikmah-scale-wisdom/justice"
+        },
+        {
+          "name": "Sunnah.com · Ṣaḥīḥ al-Bukhārī",
+          "locator": "2444 · Anas on stopping oppression",
+          "url": "https://sunnah.com/bukhari:2444"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "4:135 · direct verse commentary",
+          "url": "https://quran.com/4:135/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "4:135 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/4/135"
+        }
+      ]
+    },
+    "saduq-kursi": {
+      "title": "Two interpretations and one incorrect verse reference",
+      "reading": "In the opening Ṣadūq distinguishes kursī as encompassing created things from an interpretation as divine knowledge, citing an answer attributed to al-Ṣādiq. The editor’s note 2 associates the latter explanation with al-Ṭabarī. The Quranic expression actually belongs to 2:255, not the 2:256 citation printed in the linked digital Fyzee edition. Nūr includes the knowledge interpretation; Ibn Kathīr’s Arabic commentary records multiple early accounts, including a reported distinction from ʿarsh.",
+      "challenge": "The doctrinal exposition is not itself a fully mapped chain for the attributed answer, and no individual grade for that answer is established in this edition. Do not turn the competing explanatory models into a claim that God occupies physical space; read 42:11 in its own context. The verse-number discrepancy is a reference problem in the inspected digital edition, not evidence of a Quranic textual change. Whether the discrepancy arose in print or transcription remains unresolved.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Shaykh al-Ṣadūq · Al-Islam.org · Asaf A. A. Fyzee translation · WOFIS, 1982",
+          "locator": "Regarding the Chair · paragraph 1 and Fyzee notes 1–2",
+          "url": "https://al-islam.org/shiite-creed-shaykh-saduq/regarding-chair-kursi"
+        },
+        {
+          "name": "Ibn Kathīr · Arabic digital edition, King Saud University",
+          "locator": "2:255 · kursī discussion and alternate accounts",
+          "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya255.html"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "2:255 · direct verse commentary",
+          "url": "https://quran.com/2:255/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "2:255 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/2/255"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "2:256 · direct verse commentary",
+          "url": "https://quran.com/2:256/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "2:256 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/2/256"
+        }
+      ]
+    },
+    "murajaat-48": {
+      "title": "Two favorable grades challenged by the very routes they name",
+      "reading": "Letter 48’s first two examples invoke al-Ḥākim’s favorable chain judgments. The Arabic Mustadrak passages reproduced at Dorar identify 4644 (3:140 in that edition), through Aḥmad ibn ʿAbd Allāh al-Harānī to Jābir, and 4668 (3:148), through ʿAmr ibn al-Ḥuṣayn, Yaḥyā ibn al-ʿAlāʾ and Hilāl to Asʿad ibn Zurārah via his son. The first Arabic title uses amīr rather than the English letter’s Imam wording; the second uses imām. The third example’s note points to Kanz al-ʿUmmāl 2630, a further citation rather than a verified independent route.",
+      "challenge": "For the related longer 4644 wording, al-Dhahabī in Mīzān 1/110 records Ibn ʿAdī’s accusation concerning Aḥmad; the al-Kāmil passage 1/192 rejects that longer report. For 4668, Mīzān 4/398 records criticism of Yaḥyā ibn al-ʿAlāʾ and al-Kāmil 7/199 explicitly criticizes his transmission. The Arabic passages document real grade disagreement, not intentional suppression. Al-Ḥākim’s grade is his judgment, not inclusion in the two Ṣaḥīḥs. Evidence of merit, word choice and the constitutional inference from 4:59 or 2:124 must be assessed separately; item 3 and older pagination remain unresolved.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Sayyid ʿAbd al-Ḥusayn Sharaf al-Dīn al-Mūsawī · Al-Islam.org · Yasin T. Al-Jibouri translation · Imam Husayn Islamic Foundation",
+          "locator": "Letter 48 · items 1–3 and notes 1–3",
+          "url": "https://al-islam.org/al-murajaat-abd-al-husayn-sharaf-al-din-al-musawi/letter-48"
+        },
+        {
+          "name": "Dorar · Arabic reproduction of al-Mustadrak and named critical sources",
+          "locator": "4644 · 3:140; Mīzān al-iʿtidāl 1:110; al-Kāmil 1:192",
+          "url": "https://dorar.net/h/UomaGQ9u?osoul=1"
+        },
+        {
+          "name": "Dorar · Arabic reproduction of al-Mustadrak and named critical sources",
+          "locator": "4668 · 3:148; Mīzān al-iʿtidāl 4:398; al-Kāmil 7:199",
+          "url": "https://dorar.net/h/MXifDelh?osoul=1"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "4:59 · direct verse commentary",
+          "url": "https://quran.com/4:59/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary on Thaqalayn",
+          "locator": "4:59 · direct verse commentary",
+          "url": "https://thaqalayn.com/quran/4/59"
+        }
+      ]
     }
   }
 }
