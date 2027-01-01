@@ -17,7 +17,7 @@ test("All 25 existing prophet narratives have a focal verse comparison and recip
   assert.ok(note?.sunni&&note.shia&&note.test,story.id);
   for(const href of [storyPath(story.id),"/prophets/"+life.id+"/"])assert.equal(note.related?.filter(l=>l.href===href).length,1,href);
  }
- assert.equal(quranStories.filter(s=>notesByVerse[s.focus]).length,35);
+ assert.equal(quranStories.filter(s=>notesByVerse[s.focus]).length,52);
  assert.equal(Object.keys(fresh).length,18);
 });
 
