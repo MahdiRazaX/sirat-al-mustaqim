@@ -278,6 +278,7 @@ test("every pinned word note has its own extended reading and final eleven retai
  assert.equal(notesById.size,103);
  assert.deepEqual([...notesById.keys()].sort(),Object.keys(guides).sort());
  for(const id of notesById.keys()) assert.equal(extendedFor(id)??id,id);
+ for(const id of ["context-21-73","context-32-24"]){ assert.ok(relatedTo("imamate").includes(id)); assert.ok(relatedTo(id).includes("imamate")); }
  for(const [id,v,pos] of [["travel-prayer","4:101",9],["hurr-prayer","4:102",7],["hurr-return","39:53",8],["ashura-eve","73:20",9],["water-order","5:8",11],["absence-birth","28:5",9],["kufa-court","33:33",23],["mahdi-lineage","33:33",22],["earth-inheritance","21:105",10],["wudu-feet","5:6",15],["negotiation-terms","49:6",7]] as const){
   const g=guides[id];
   assert.equal(notesById.get(id)?.verse,v);
