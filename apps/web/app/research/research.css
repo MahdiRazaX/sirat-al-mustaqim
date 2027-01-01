@@ -241,3 +241,11 @@ html:has(.rc dialog[open]){overflow:hidden}
 @media screen and (max-width:680px) and (min-height:521px){
   .rp .rp-head nav a{flex:1 0 auto}
 }
+
+.rp-checkpoint{min-width:0}
+.rp-check-witnesses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-block:16px}
+.rp-check-witnesses>div{min-width:0;border:1px solid var(--hair);padding:14px;overflow-wrap:anywhere}
+.rp-check-witnesses h4{margin:0 0 6px;font-size:1.05em}
+.rp-check-witnesses a{display:block;min-height:44px;padding-block:8px}
+.rp-check-credit{font-size:.87em}
+@media(max-width:767px){.rp-check-witnesses{grid-template-columns:minmax(0,1fr)}}

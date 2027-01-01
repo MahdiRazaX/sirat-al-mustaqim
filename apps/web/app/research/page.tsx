@@ -7,6 +7,7 @@ import {getReadings} from "../../lib/reading-index";
 import {collection,selection,paths,readAt,compare,url,type Entry,type Query} from "../../lib/research";
 import {readerURL} from "../../lib/quran-reference";
 import {termPath} from "../../lib/words";
+import {guidedEvidence,checkpointVersePath} from "../../lib/guided-evidence";
 import {witnessPath} from "../../lib/witness-path";
 import {Comparison} from "./compare";
 import {Results,Timeline} from "./explore";
@@ -14,6 +15,26 @@ import "../fieldwork.css";
 import "./research.css";
 
 export const metadata={title:"Research · Read, explore and compare",robots:{index:false}};
+function EvidenceCheckpoint({id}:{id:string}){
+  const note=guidedEvidence[id];
+  if(!note)return null;
+  return <section className="rp-reflect rp-checkpoint" aria-label="Evidence checkpoint">
+    <h3>Evidence checkpoint</h3>
+    <p><strong>Quran {note.verse} · Context</strong> — {note.quran}</p>
+    <div className="rp-check-witnesses">
+      {([["Sunni source",note.sunni],["Twelver Shia source",note.shia]] as const).map(([label,w])=><div key={label}>
+        <h4>{label}</h4><p>{w.observation}</p><a href={w.url}>{w.label} ↗</a>
+      </div>)}
+    </div>
+    <p><strong>What the evidence does not settle</strong> — {note.limit}</p>
+    <p><strong>Test the inference</strong> — {note.test}</p>
+    <nav className="rp-links" aria-label="Checkpoint sources and comparison">
+      <Link href={checkpointVersePath(note.verse)}>Read the verse commentary →</Link>
+      <Link href={"/turath/dossiers/"+id+"/"}>Inspect the source dossier →</Link>
+    </nav>
+    <p className="rp-check-credit">Original AI reading exercise · 1 January 2027 · Based on cited editions and documented earlier comparisons; independent scholarly review pending.</p>
+  </section>;
+}
 function Journey({path,step,rows,active}:{path:typeof paths[number];step:number;rows:Entry[];active:boolean}){
   const [id,title,prompt]=path.steps[step-1];
   const entry=rows.find(r=>r.id===id);
@@ -60,13 +81,14 @@ function Journey({path,step,rows,active}:{path:typeof paths[number];step:number;
             {entry.witness&&<Link href={witnessPath(id)}>Trace the reports →</Link>}
           </nav>
         </section>
+        <EvidenceCheckpoint id={id}/>
         <nav className="rp-next" aria-label="Next reading">
           {step>1&&<Link href={readAt(path.id,step-1)+"#passage"}>← Previous</Link>}
           {next?<Link className="rp-action" href={readAt(path.id,step+1)+"#passage"}>Next · {next[1]} →</Link>:
           <Link className="rp-action" href={readAt(paths[(paths.indexOf(path)+1)%paths.length].id,1)}>Next journey · {paths[(paths.indexOf(path)+1)%paths.length].label} →</Link>}
         </nav>
         <SourceCredit/>
-      </article>:<p role="status">This reading needs a matching study and source edition. Choose a different step.</p>}
+      </article>:<div><p role="status">This reading needs a matching study and source edition. The documented reading exercise remains available below.</p><EvidenceCheckpoint id={id}/></div>}
     </div>
   </>;
 }
