@@ -123,7 +123,7 @@ test("full al-Kāfī trust chapter distinguishes verse exegesis from appointment
   for(const n of [5,7])assert.match(byId.get(ids[n-1])!.audit!.grade!,/al-Behbūdī · ṣaḥīḥ/);
   assert.match(byId.get(ids[6])!.audit!.limit,/not explicitly quote 4:58/);
   assert.match(byId.get(ids[6])!.audit!.finding,/ʿālim.*not imām/);
-  assert.match(byId.get(ids[0])!.audit!.limit,/not a replacement of the Quran/);
+  assert.match(byId.get(ids[0])!.audit!.limit,/adds a reference to authorities.*Do not replace the Quran/);
   assert.match(byId.get("bukhari-4400")!.audit!.limit,/neither narrates handing the key back nor quotes 4:58/);
   assert.equal(reportKey("https://sunnah.com/bukhari/64/423"),"bukhari-4400");
   assert.deepEqual(findReports("١/٤/٥٩/٧","Twelver Shia","","chains").map(r=>r.id),[ids[6]]);
