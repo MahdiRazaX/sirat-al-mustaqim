@@ -25,7 +25,8 @@ const subjects=[
  ["Justice and impartial testimony",["4:135","5:8"]],
  ["Consultation and authority",["3:159","42:38"]],
  ["The promised future and return",["9:33","27:83"]],
- ["Najrān, shared terms and the limits of obedience",["3:59","3:64","9:31"]]
+ ["Najrān, shared terms and the limits of obedience",["3:59","3:64","9:31"]],
+ ["Intercession, divine incomparability and proclamation",["2:255","20:109","42:11","5:99"]]
 ] as const;
 // Every extended reading must remain visible, including a future reading not yet assigned a subject.
 const groupedRefs=new Set<string>(subjects.flatMap(([,refs])=>[...refs]));

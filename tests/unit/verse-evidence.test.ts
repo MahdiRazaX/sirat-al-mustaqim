@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,43);
+ assert.equal(rows.filter(r=>r.note).length,47);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -189,7 +189,7 @@ test("new contextual readings preserve distinctions between moral conduct, histo
  const locatorOnly=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
  const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
  assert.equal(locatorOnly.length,77);
- assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,31);
+ assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,35);
  for(const ref of refs){
   const n=notesByVerse[ref];
   assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
@@ -281,4 +281,28 @@ test("Najrān comparisons distinguish analogy, family identification, diplomatic
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.ref==="9:31").length,1);
  assert.equal(rows.find(r=>r.ref==="9:31")?.questions.length,0);
+});
+
+test("four in-context divine sovereignty and proclamation audits separate propositions and grades",()=>{
+ const refs=["2:255","20:109","42:11","5:99"];
+ for(const ref of refs){
+  const id=(ref==="5:99"?"majma-":"almizan-")+ref.replace(":","-");
+  const lead=supplemental.find(s=>s.id===id)!;
+  const n=notesByVerse[ref];
+  assert.match(lead.note,/Verse locator/);
+  assert.equal(n.checked,"2026-12-31");
+  assert.ok(n.sources.some(s=>s.url===lead.url));
+  assert.equal(n.supplementalContext?.[0].id,id);
+  assert.match(n.supplementalContext?.[0].note??"",/^In-context Arabic reading/);
+  assert.ok(n.sources.length>=6 && n.related?.length);
+  assert.equal(new Set(n.related?.map(r=>r.href)).size,n.related?.length);
+ }
+ assert.match(notesByVerse["2:255"].test,/original edition collation/);
+ assert.match(notesByVerse["20:109"].test,/apparent ṣaḥīḥ grade.*non-selection/);
+ assert.match(notesByVerse["42:11"].test,/same al-Kāfī route.*not an independent transmission/);
+ assert.match(notesByVerse["5:99"].test,/neither quotes 5:99/);
+ assert.match(notesByVerse["5:99"].editionNote??"",/grouped Tafsir.app/);
+ assert.ok(notesByVerse["42:11"].related?.some(r=>r.href==="/turath/reports/thaqalayn-1-3-10-10/"));
+ assert.ok(notesByVerse["5:99"].related?.some(r=>r.href==="/quran/5/67/#tafsir"));
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });

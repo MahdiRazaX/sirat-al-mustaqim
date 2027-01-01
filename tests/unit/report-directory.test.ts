@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,50);
+  assert.equal(transmissionAudits.size,61);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -262,4 +262,40 @@ test("Najrān and religious authority audits preserve route overlap, precise gra
  for(const r of [a,b,c,adi])assert.ok(contextual.some(x=>x.id===r.id),r.id);
  assert.ok(!contextual.some(r=>r.id===letter.id));
  assert.ok(findReports("٣:٦٤","","context-3-64","notes").some(r=>r.id===letter.id));
+});
+
+test("intercession and incomparability reports distinguish later selection, disputed letters, limitations and ethical scope",()=>{
+ const ids=["muslim-193a","thaqalayn-3-4-2-15","thaqalayn-1-3-2-4","thaqalayn-9-4-2-7","thaqalayn-1-3-10-9","thaqalayn-1-3-10-10","muslim-2704a","thaqalayn-8-1-143-1","bukhari-3461","thaqalayn-1-4-64-4","thaqalayn-2-1-139-9"];
+ for(const id of ids){
+  const r=byId.get(id)!;
+  assert.ok(r.audit&&r.routes.length&&r.audit.grade&&r.audit.test,id);
+  assert.ok(r.audit.sources.length>=3&&r.audit.sources.every(s=>s.url.startsWith("https://")),id);
+  assert.ok(r.audit.parallels.every(other=>other!==id&&byId.has(other)),id);
+  for(const n of r.audit.shared??[]){
+   assert.ok(r.routes.flat().includes(n),n);
+   assert.ok(r.routes.filter(t=>t.includes(n)).length>1||r.audit.parallels.some(k=>byId.get(k)?.audit?.shared?.includes(n)),n);
+  }
+ }
+ const [intercede,prayer,creator,selection,otherLetter,letter,hearing,zaynab,convey,office,forgery]=ids.map(id=>byId.get(id)!);
+ assert.equal(intercede.routes.length,2);
+ assert.deepEqual(intercede.routes[0].slice(1),intercede.routes[1].slice(1));
+ assert.match(intercede.audit!.limit,/not two independent Companion witnesses/);
+ assert.match(prayer.audit!.grade!,/ṣaḥīḥ ʿalā al-ẓāhir.*15\/18/);
+ assert.deepEqual(creator.routes,selection.routes);
+ assert.match(selection.audit!.grade!,/muʿtabar/);
+ assert.match(selection.audit!.limit,/not an independent transmission/);
+ assert.match(letter.audit!.grade!,/ḍaʿīf.*1\/352/);
+ assert.match(otherLetter.audit!.limit,/recipient’s identity is not specified/);
+ assert.match(letter.audit!.limit,/No autograph or independently dated letter/);
+ assert.equal(hearing.routes.length,2);
+ assert.ok(zaynab.reading&&office.reading,"older notes preserved");
+ assert.match(zaynab.audit!.grade!,/majhūl.*print check/);
+ assert.equal(office.routes.length,6);
+ assert.match(office.audit!.limit,/final part about 5:3 excludes one witness/);
+ assert.match(forgery.audit!.grade!,/muwaththaq.*10\/331/);
+ assert.match(convey.audit!.limit,/does not quote 5:99/);
+ assert.deepEqual(findReports("٩/٤/٢/٧","Twelver Shia","context-42-11","notes").map(x=>x.id),[selection.id]);
+ assert.deepEqual(findReports("٣٤٦١","Sunni","context-5-99","notes").map(x=>x.id),[convey.id]);
+ const contextual=findReports("٢٠:١٠٩","","context-20-109","notes");
+ assert.ok(contextual.some(x=>x.id===intercede.id)&&contextual.some(x=>x.id===prayer.id));
 });

@@ -2627,5 +2627,290 @@
         "href": "/timeline/household/sadiq/"
       }
     ]
+  },
+  "2:255": {
+    "title": "Permission, knowledge and the Kursī",
+    "context": "The Throne Verse follows 2:254’s warning about a coming day when neither exchange nor friendship nor intercession will help. It affirms divine life and self-subsistence, ownership and unrestricted knowledge; its question about intercession explicitly reserves permission to God. The extent of the Kursī is another clause, not an identification of intercessors.",
+    "sunni": "Ibn Kathīr approaches 2:255 as a statement of God’s unique sovereignty. The permission clause is read with 53:26 and 21:28. He invokes the Prophetic intercession account: the speaker waits for permission. Created beings do not possess divine knowledge independently. His Arabic discussion records different accounts of the Kursī, rather than making the permission clause an explanation of its physical nature.",
+    "shia": "Nūr likewise understands the question as excluding intercession without divine authorization; its account of limited knowledge leaves room for what God chooses to disclose. It discusses a knowledge interpretation of the Kursī and a report attributed to al-Ṣādiq distinguishing its scope from the Throne. Al-Mīzān reads the verse’s unrestricted intercession language as covering causation under divine governance as well as intercession in judgment. His report discussion attributes an identification of the Imams as intercessors to al-Ṣādiq; he expressly treats this as application of a general verse.",
+    "test": "Muslim 193a describes Muḥammad interceding after permission, with a limit set by God. The al-Kāfī account of the Prophet’s conversation with Zaynab 8/1/143/1 (attributed through al-Ṣādiq) distinguishes the Kursī from the Throne using scale analogies. Its displayed grade begins majhūl and the rest of the entry needs print verification. It is not a direct witness to the scope of intercession. Al-Mīzān cites ʿAyyāshī from Muʿāwiya ibn ʿAmmār and notes an al-Maḥāsin parallel; both require original edition collation. The Twelver claim of the Imams’ authorized intercession remains an attributed application, not a named list in verse 255. Compare 20:109’s qualification and 42:11 before inferring either unrestricted authority or a physical location for God.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgment",
+        "locator": "2:255 · focal commentary",
+        "url": "https://quran.com/2:255/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 3 §34 · 2:255, sixth through tenth attributes (English article)",
+        "url": "https://al-islam.org/fa/enlightening-commentary-light-holy-quran-vol-3/section-34-surah-al-baqarah-verses-253-261"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition",
+        "locator": "2:255 · permission, knowledge and Kursī discussions",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya255.html"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "2:255 · bayān on intercession; riwāʾī comment following Muʿāwiya ibn ʿAmmār",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=2&vr=255"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English digital edition",
+        "locator": "193a · book 1, report 381 · Anas, permission and limit",
+        "url": "https://sunnah.com/muslim:193a"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English digital edition",
+        "locator": "8/1/143/1 · Zaynab the perfume seller narrative, closing Kursī / Throne comparisons",
+        "url": "https://thaqalayn.com/hadith/8/1/143/1"
+      }
+    ],
+    "checked": "2026-12-31",
+    "supplementalContext": [
+      {
+        "id": "almizan-2-255",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: Al-Mīzān distinguishes general divine causality and intercession in judgment; his cited Imam identification is treated as jary, not the only subject of the verse. The two cited book references have not been independently collated; do not count them as two witnesses."
+      }
+    ],
+    "related": [
+      {
+        "label": "20:109 · conditions of intercession",
+        "href": "/quran/20/109/#tafsir"
+      },
+      {
+        "label": "42:11 · divine incomparability",
+        "href": "/quran/42/11/#tafsir"
+      },
+      {
+        "label": "Anas’s intercession account",
+        "href": "/turath/reports/muslim-193a/"
+      },
+      {
+        "label": "The ring and the desert",
+        "href": "/turath/reports/thaqalayn-8-1-143-1/"
+      }
+    ],
+    "editionNote": "The older digital report translates kursī and ʿarsh with throne language in places; the consecutive Arabic terms are distinct. Its alternate closing order of the veils is a stated narration variant, not a demonstrated change in Quran wording."
+  },
+  "20:109": {
+    "title": "Who may speak on the Day of Judgment?",
+    "context": "The account of resurrection in 20:105–112 moves from the leveling of the mountains to subdued voices, conditional intercession and accountability. Permission is linked to speech that God approves. The following verses affirm knowledge beyond human comprehension and the security of a righteous believer from injustice.",
+    "sunni": "Ibn Kathīr compares the permission clause with 2:255, 53:26, 21:28, 34:23 and 78:38. He uses the report of Muḥammad’s prostration and permitted speech to exemplify restricted intercession. The following commentary concerns divine knowledge and just recompense, not an exemption attained by status alone.",
+    "shia": "Nūr rejects both denying all intercession and granting it without conditions: the former would remove hope and the latter embolden wrongdoing. It distinguishes qualifications of the intercessor from those of the recipient. It specifically rejects interpreting al-Ḥusayn’s martyrdom as an unconditional ransom for followers, while describing him as an intercessor. This is a theological interpretation, not a historical report of his motive. Al-Mīzān’s grammatical treatment reads the exception primarily about the person allowed to intercede and whose speech is approved. The restrictions in nearby verses and 21:28 concern other aspects of the encounter.",
+    "test": "Anas’s report in Muslim 193a relates repeated grants of permission and defined limits. Al-Kāfī 3/4/2/15 attributes to Mūsā al-Kāẓim a deathbed warning from his father, al-Ṣādiq, excluding those who treat prayer lightly from their intercession. Al-Majlisī’s apparent ṣaḥīḥ grade and al-Behbūdī’s non-selection are not identical findings. The two traditions have different attributed speakers and propositions, not a duplicate eyewitness account. The Twelver report supports a specific moral qualification; it neither explicitly quotes 20:109 nor supplies a complete list of recipients. A standing divine promise could make permission reliable without granting independence from its giver. Look for an independently established explicit promise with its scope and conditions before expanding the claim.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgment",
+        "locator": "20:109 · focal commentary",
+        "url": "https://quran.com/20:109/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 9 §6 · 20:109–112, conditions and justice",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-9/section-6-intercession-0"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition",
+        "locator": "20:109 · parallels and Prophetic intercession",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya109.html"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "20:99–114 · bayān, the exception to intercession in 109",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=20&vr=109"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English digital edition",
+        "locator": "193a · book 1, report 381 · permission restricted",
+        "url": "https://sunnah.com/muslim:193a"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English digital edition",
+        "locator": "3/4/2/15 · Abū Baṣīr, al-Kāẓim quoting his father; al-Majlisī 15/18",
+        "url": "https://thaqalayn.com/hadith/3/4/2/15"
+      }
+    ],
+    "checked": "2026-12-31",
+    "supplementalContext": [
+      {
+        "id": "almizan-20-109",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The Arabic commentary interprets the excepted person as an intercessor permitted to speak; it relates approved speech and the limits of creaturely knowledge to the judgment context. It does not turn the verse into an unlimited exemption for a family or party."
+      }
+    ],
+    "related": [
+      {
+        "label": "2:255 · permission and sovereignty",
+        "href": "/quran/2/255/#tafsir"
+      },
+      {
+        "label": "42:11 · divine incomparability",
+        "href": "/quran/42/11/#tafsir"
+      },
+      {
+        "label": "Prayer and the limits of intercession",
+        "href": "/turath/reports/thaqalayn-3-4-2-15/"
+      },
+      {
+        "label": "Permission and assigned limits",
+        "href": "/turath/reports/muslim-193a/"
+      }
+    ]
+  },
+  "42:11": {
+    "title": "Divine hearing without created likeness",
+    "context": "The appeal to God’s judgment in 42:10 leads to the originator of the heavens and earth. Human and animal pairs reproduce; the passage denies a counterpart to their Creator while affirming divine hearing and seeing. One must distinguish the affirmed predicates from a proposed mechanism of perception.",
+    "sunni": "Ibn Kathīr contrasts the Creator of these pairs with the paired and dependent beings He creates. The denial of a counterpart is followed by affirmation that God hears and sees. His explanation does not infer a bodily organ from an attribute or identify the Kursī as a place occupied by God.",
+    "shia": "Nūr emphasizes the unprecedented creation of the world and the denial of likeness in essence and attributes, while recognizing that hearing and seeing describe a relation to creatures. Al-Mīzān describes the emphatic force of the kāf construction and reads the final attributes in relation to creatures’ requests and deeds. Both account for the juxtaposition rather than discarding either half of the verse.",
+    "test": "Al-Kāfī 1/3/2/4 attributes to al-Ṣādiq through Zurārah a distinction between God and all created things and cites this very verse. Both al-Majlisī and al-Behbūdī grade that version ṣaḥīḥ. Al-Muḥsinī lists the same al-Kāfī route as muʿtabar in Muʿjam 4/2/7; it is a later selection, not an independent transmission. Al-Kāfī 1/3/10/10 attributes an explicit rejection of body and form to a written reply of al-ʿAskarī in 255 AH, but al-Majlisī grades the record weak. Muslim 2704a transmits a Prophetic correction of excessive volume in invocation; the report affirms divine hearing and nearness, not organs, and does not settle every metaphysical interpretation. These witnesses challenge an inference from shared vocabulary to physical likeness. A real created Kursī is still logically distinguishable from a claim that its Creator is a body located in it.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgment",
+        "locator": "42:11 · focal commentary",
+        "url": "https://quran.com/42:11/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 16 · 42:11, fāṭir and denial of likeness",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-16/surah-al-shura-chapter-42-verses-1-26"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition",
+        "locator": "42:11 · Creator of the pairs and incomparability",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya11.html"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic digital edition",
+        "locator": "42:7–12 · bayān, the kāf and hearing/seeing in 11",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=42&vr=11"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English digital edition",
+        "locator": "1/3/2/4 · Zurārah from al-Ṣādiq; al-Majlisī 1/284 and al-Behbūdī p. 13",
+        "url": "https://thaqalayn.com/hadith/1/3/2/4"
+      },
+      {
+        "name": "Al-Muḥsinī · Muʿjam al-Aḥādīth al-Muʿtabara · Thaqalayn Arabic and English digital edition",
+        "locator": "9/4/2/7 · Selection 317/7 from the same al-Kāfī report; al-Muḥsinī muʿtabar",
+        "url": "https://thaqalayn.com/hadith/9/4/2/7"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English digital edition",
+        "locator": "1/3/10/10 · Sahl’s attributed letter, dated 255 AH; al-Majlisī 1/352",
+        "url": "https://thaqalayn.com/hadith/1/3/10/10"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English digital edition",
+        "locator": "2704a · book 48, report 56 · Abū Mūsā, invocation",
+        "url": "https://sunnah.com/muslim:2704a"
+      }
+    ],
+    "checked": "2026-12-31",
+    "supplementalContext": [
+      {
+        "id": "almizan-42-11",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The commentary explains the emphatic construction as reinforcing the denial of likeness and retains hearing and seeing in relation to the created world. This is lexical and theological reasoning, not a transmitted report that independently grades every claim about attributes."
+      }
+    ],
+    "related": [
+      {
+        "label": "2:255 · the Kursī and independent authority",
+        "href": "/quran/2/255/#tafsir"
+      },
+      {
+        "label": "Creator distinguished from creations",
+        "href": "/turath/reports/thaqalayn-1-3-2-4/"
+      },
+      {
+        "label": "The later Muʿjam selection",
+        "href": "/turath/reports/thaqalayn-9-4-2-7/"
+      },
+      {
+        "label": "The attributed reply of al-ʿAskarī",
+        "href": "/turath/reports/thaqalayn-1-3-10-10/"
+      },
+      {
+        "label": "Hearing and invocation",
+        "href": "/turath/reports/muslim-2704a/"
+      }
+    ]
+  },
+  "5:99": {
+    "title": "Proclaiming the message without controlling its reception",
+    "context": "After rulings concerning pilgrimage, the sanctuary and what may be hunted, 5:98 joins divine punishment with forgiveness and mercy. 5:99 places proclamation on the Messenger and knowledge of disclosed and concealed conduct with God. The next verse rejects equating good and bad merely because there is much of the latter.",
+    "sunni": "Ibn Kathīr’s grouped commentary on 5:96–99 first discusses the ritual rules and security of the sanctuary. His closing explanation of 5:99 is directed to the recipients: the Messenger delivers the message; judgment of acceptance or disobedience belongs to God. It is not a historical identification of the audience of 5:67.",
+    "shia": "Nūr reads 5:98–99 together as warning, hope and the responsibility of the hearer. The Prophet does not compel acceptance. Al-Ṭabrisī defines balāgh in his language section, then says it includes delivery of the message and explanation of the law; acceptance and compliance belong to the persons addressed. That distinction is more specific than a claim that explanation exceeds proclamation.",
+    "test": "Bukhārī 3461 calls for transmitting even a small portion of the Prophet’s teaching and warns against deliberate false attribution. Al-Kāfī 2/1/139/9 attributes a prohibition of lies about God, the Messenger and the Imams to al-Ṣādiq, in a discussion of fasting (al-Majlisī muwaththaq; al-Behbūdī did not select it). They concern overlapping duties of truthful communication, but neither quotes 5:99. A general duty to teach is compatible with a particular command to announce; al-Kāfī 1/4/64/4 separately attributes such a connection to al-Bāqir regarding ʿAlī. That report does not settle the historical identification independently of other evidence. To test the Twelver argument, compare 5:67’s specific command and 16:44’s duty of explanation, then establish the precise event and wording through their own sources. The distinction does not decide succession from 5:99 alone.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgment",
+        "locator": "5:99 · focal commentary",
+        "url": "https://quran.com/5:99/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 5 §13 · 5:98–99, English article",
+        "url": "https://al-islam.org/sw/node/29373"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition",
+        "locator": "5:96–99 · final explanation of 99 (grouped Arabic edition)",
+        "url": "https://tafsir.app/ibn-katheer/5/99"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · HolyQuran.net Arabic digital edition",
+        "locator": "5:98–99 · language and meaning of balāgh",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=5&vr=99"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English digital edition",
+        "locator": "3461 · book 60, report 128 · ʿAbd Allāh ibn ʿAmr",
+        "url": "https://sunnah.com/bukhari:3461"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English digital edition",
+        "locator": "2/1/139/9 · Abū Baṣīr, al-Ṣādiq on lies and fasting; al-Majlisī 10/331",
+        "url": "https://thaqalayn.com/hadith/2/1/139/9"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English digital edition",
+        "locator": "1/4/64/4 · Al-Bāqir’s separate appointment narrative; al-Majlisī 3/250",
+        "url": "https://thaqalayn.com/hadith/1/4/64/4"
+      }
+    ],
+    "checked": "2026-12-31",
+    "supplementalContext": [
+      {
+        "id": "majma-5-99",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: Al-Ṭabrisī moves from pilgrimage rulings to warning and promise. His explanation distinguishes delivering and explaining the law from the addressees’ acceptance and compliance. The verse gives no historical identification of the urgent command in 5:67."
+      }
+    ],
+    "related": [
+      {
+        "label": "5:67 · the command to proclaim",
+        "href": "/quran/5/67/#tafsir"
+      },
+      {
+        "label": "16:44 · the duty of explanation",
+        "href": "/quran/16/44/#tafsir"
+      },
+      {
+        "label": "Truthful transmission",
+        "href": "/turath/reports/bukhari-3461/"
+      },
+      {
+        "label": "False attribution and fasting",
+        "href": "/turath/reports/thaqalayn-2-1-139-9/"
+      },
+      {
+        "label": "A particular attributed announcement",
+        "href": "/turath/reports/thaqalayn-1-4-64-4/"
+      }
+    ],
+    "editionNote": "The KSU verse-only view does not expose the discussion of 99. The Arabic grouped Tafsir.app page and Quran.com English abridgment do; the Arabic Majmaʿ URL redirects to 5:98–99, not a different verse claim."
   }
 }
