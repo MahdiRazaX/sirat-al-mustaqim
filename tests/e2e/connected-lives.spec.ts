@@ -1097,15 +1097,15 @@ for(const width of [320,390,1280,1440]){
   }else{
    await page.goto("/turath/reports/muslim-156/");
   }
-  await expect(page.locator("#transmission-audit")).toContainText("commander is unnamed");
+  await expect(page.locator(".rr-pair")).toContainText("commander is unnamed");
   await expect(page.locator(".rr-routes").first().locator("ol")).toHaveCount(3);
   await expect(page.locator("#transmission-audit a[href='/quran/43/61/#tafsir']")).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
   await page.goto("/turath/reports/thaqalayn-5-3-94-3/");
-  await expect(page.locator("#transmission-audit")).toContainText("invalid volume");
-  await expect(page.locator("#transmission-audit")).toContainText("Unnamed intermediary");
+  await expect(page.locator(".rr")).toContainText("invalid volume");
+  await expect(page.locator(".rr-routes").first()).toContainText("Unnamed intermediary");
   await page.goto("/turath/reports/muslim-1480a/");
-  await expect(page.locator("#transmission-audit")).toContainText("Book 18 report 45");
+  await expect(page.locator(".rr-pair")).toContainText("Book 18 report 45");
   await expect(page.locator("#transmission-audit a[href='/quran/65/1/#tafsir']")).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
