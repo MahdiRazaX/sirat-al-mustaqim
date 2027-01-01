@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,28);
+  assert.equal(mainWords.length,43);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
@@ -152,4 +152,34 @@ test("six justice and authority related guides retain exact morphology, source l
  assert.match(guides["ayat-al-kursi"].shia.text,/unclear trailing text/);
  assert.match(guides["context-5-99"].sunni.text,/Shuʿbah expresses the uncertainty/);
  assert.match(guides["context-5-99"].shia.text,/converge at Ibn Udhaynah/);
+});
+
+test("fifteen scope guides preserve lexical contrasts, direct witnesses and counterarguments",()=>{
+ const expected:Record<string,[string,number?][]>={
+ "last-document":[["2:282",10],["2:283",7]], "temporary-marriage":[["4:24",23],["4:25",27],["6:128",15]],
+ "khums-gains":[["8:41",3],["8:1",3]], "food-scripture":[["5:5",5],["5:3",21]],
+ "divorce-home":[["65:1",14],["65:6",1]], "oath-expiation":[["5:89",28],["58:4",3]],
+ "hour-knowledge":[["7:187",8],["31:34",4],["7:188",14]], "reappearance-date":[["7:187",23],["7:188",14]],
+ "jesus-death":[["4:159",9],["4:158",undefined]], "jesus-sign":[["43:61",3],["43:57",3],["7:187",3]],
+ "yazid-pledge":[["48:10",3],["48:18",7]], "mahdi-name":[["33:5",2],["33:4",18]],
+ "context-28-4":[["28:4",9],["28:5",6],["4:97",12]],"route-blocked":[["4:97",12],["4:98",2],["28:4",9]],
+ "divine-justice":[["4:40",4],["6:160",16]]
+ };
+ for(const [id,refs] of Object.entries(expected)){
+  const g=guides[id];
+  assert.deepEqual(g.context.map(([ref,,pos])=>[ref,pos]),refs,id);
+  assert.equal(extendedFor(id),id);
+  assert.equal(notesById.get(id)?.deep,undefined);
+  assert.ok(g.further?.some(([,url])=>url==="/quran/"+notesById.get(id)?.verse.replace(":","/")+"/#tafsir"));
+  assert.ok(g.sunni.sources.some(([title])=>title.startsWith("Ibn Kathīr")));
+  assert.ok(g.shia.sources.some(([title])=>title.startsWith("Nūr al-Qurʾān")));
+ }
+ assert.match(guides["temporary-marriage"].shia.text,/anomalous 0\/227/);
+ assert.match(guides["khums-gains"].shia.text,/majhūl/);
+ assert.match(guides["divorce-home"].count,/feminine plural object/);
+ assert.match(guides["oath-expiation"].shia.text,/not proof/);
+ assert.match(guides["jesus-death"].sunni.text,/not the Prophet's reported speech/);
+ assert.match(guides["jesus-sign"].sunni.text,/unnamed commander/);
+ assert.match(guides["route-blocked"].shia.text,/reversed against the Arabic/);
+ assert.match(guides["divine-justice"].sunni.text,/not independent Companion support/);
 });

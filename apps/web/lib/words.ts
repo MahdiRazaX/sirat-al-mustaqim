@@ -35,12 +35,28 @@ export const mainWords=[
   ["context-42-11","Kamithlihi","Like Him","Incomparability"],
   ["ayat-al-kursi","Kursiyyuhu","His kursī","Divine knowledge and scope"],
   ["context-5-99","Al-balāgh","Delivery of the message","Proclamation"],
+  ["last-document", "Fa-uktubūhu", "Then write it down", "Documentation"],
+  ["temporary-marriage", "Istamtaʿtum", "You benefited", "Marriage"],
+  ["khums-gains", "Ghanimtum", "You acquired", "Gains"],
+  ["food-scripture", "Wa-ṭaʿāmu", "And the food", "Scriptural communities"],
+  ["divorce-home", "Tukhrijūhunna", "You expel them", "Divorce"],
+  ["oath-expiation", "Yajid", "Finds the means", "Oaths"],
+  ["hour-knowledge", "ʿIlmuhā", "Knowledge of it", "The Hour"],
+  ["reappearance-date", "Baghtatan", "Suddenly", "Reappearance"],
+  ["jesus-death", "Mawtihi", "His death", "Jesus"],
+  ["jesus-sign", "Lil-sāʿati", "For the Hour", "Jesus"],
+  ["yazid-pledge", "Yubāyiʿūnaka", "They pledge to you", "Allegiance"],
+  ["mahdi-name", "Li-ābāʾihim", "By their fathers", "Attribution"],
+  ["context-28-4", "Yastaḍʿifu", "He oppresses", "Oppression"],
+  ["route-blocked", "Mustaḍʿafīna", "Under constraint", "Migration"],
+  ["divine-justice", "Yaẓlimu", "Does injustice", "Justice"],
 ] as const;
 export const termPath=(id:string)=>"/dalalah/"+id+"/";
 export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(id)?.verse===verse);
 // Navigation metadata is separate from the pinned evidence note. Altering the
 // note itself would invalidate its cumulative dossier, even for a link-only edit.
 const extendedLinks:Record<string,string>={
+  "last-document":"last-document","temporary-marriage":"temporary-marriage","khums-gains":"khums-gains","food-scripture":"food-scripture","divorce-home":"divorce-home","oath-expiation":"oath-expiation","hour-knowledge":"hour-knowledge","reappearance-date":"reappearance-date","jesus-death":"jesus-death","jesus-sign":"jesus-sign","yazid-pledge":"yazid-pledge","mahdi-name":"mahdi-name","context-28-4":"context-28-4","route-blocked":"route-blocked","divine-justice":"divine-justice",
   fadak:"fadak","context-19-6":"context-19-6","context-4-7":"fadak",
   manzilah:"manzilah","context-20-30":"manzilah","context-20-32":"manzilah",
   "twelve-successors":"twelve-successors",

@@ -18,7 +18,7 @@ const studies=editions.map(e=>{
 });
 test.use({viewport:{width:390,height:844},hasTouch:true,isMobile:true,reducedMotion:"reduce"});
 test("all word studies, both directions of text and the paired reading work on phone and desktop",async({page})=>{
- test.setTimeout(180000);
+ test.setTimeout(300000);
  const errors:string[]=[];
  page.on("pageerror",e=>errors.push(e.message));
  await page.route("**/api/research/source-preview/**",r=>r.fulfill({json:{status:"staged",studies,editions,heritage:[]}}));
@@ -112,3 +112,26 @@ test("all word studies, both directions of text and the paired reading work on p
 });
 
 
+
+test("scope word guides connect exact grammar, contrary witnesses and their original research questions",async({page})=>{
+ for(const [id,verse,word,locator,claim] of [
+  ["last-document","2:282",10,"https://sunnah.com/bukhari:4431","not an eyewitness"],
+  ["temporary-marriage","4:24",23,"https://thaqalayn.com/hadith/5/3/94/3","anomalous 0/227"],
+  ["divorce-home","65:1",14,"https://thaqalayn.com/hadith/6/2/28/5","revocable and irrevocable"],
+  ["jesus-sign","43:61",3,"https://sunnah.com/muslim:156","unnamed commander"],
+  ["route-blocked","4:97",12,"https://thaqalayn.com/hadith/2/1/164/1","reversed against the Arabic"],
+ ] as const){
+  await page.goto("/dalalah/"+id+"/");
+  await expect(page.getByText("Extended word study · "+verse,{exact:true})).toBeVisible();
+  await expect(page.locator('.dl-context a[href*="location=('+verse+':'+word+')"]')).toBeVisible();
+  await expect(page.locator('.dl-witnesses a[href="'+locator+'"]')).toBeVisible();
+  await expect(page.locator(".dl-witnesses")).toContainText(claim);
+  await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
+  await page.getByText("Further sources and challenges",{exact:true}).click();
+  await expect(page.getByRole("link",{name:"Close reading · "+verse+" ↗"})).toHaveAttribute("href","/quran/"+verse.replace(":","/")+"/#tafsir");
+ }
+ await page.goto("/dalalah/hour-knowledge/");
+ await page.getByText("Further sources and challenges",{exact:true}).click();
+ await page.getByRole("link",{name:/Compare sudden arrival/}).click();
+ await expect(page.getByRole("heading",{level:1})).toContainText("sudden arrival");
+});
