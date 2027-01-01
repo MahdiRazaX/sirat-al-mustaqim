@@ -2,7 +2,7 @@
 Date: 2027-01-01. Status: accepted for implementation, release verification under ADR 0044.
 
 ## Evidence and boundaries
-Extend existing guides rather than creating new catalogue entries. Eleven previously locator-level book guides now compare the selected original edition passage with a distinct report, a parallel or contrary Sunni commentary, or both. The current scope is 37 selected guide comparisons: 11 original book guides, 24 original devotional guides and two additional devotional guides (corrected in ADR 0104; the original count of 13 books conflated the two additional devotional guides). Six separate Karbala comparisons are preserved. These are not 37 new studies or a whole-book review.
+Extend existing guides rather than creating new catalogue entries. Eleven previously locator-level book guides now compare the selected original edition passage with a distinct report, a parallel or contrary Sunni commentary, or both. The current scope is 37 selected guide comparisons: 11 original book guides, two expanded book guides (Toussi and Raisi), and 24 original devotional guides. Six separate Karbala comparisons are preserved. These are not 37 new studies or a whole-book review.
 
 - ʿUyūn, vol.1 ch.23 report 23-1, election and mutual invocation: opening routes converge at al-Ḥimyarī; compare Muslim 2404d and Ibn Kathīr at 35:32. Participant naming is distinct from grammatical allocation and designation.
 - Al-Amālī, assembly 31 no.2, al-Mufīd: Saʿd route compared to al-Miswar in Bukhārī 3714 and Muslim 2449a; the inheritance dispute in Bukhārī 4240–4241 is a separate context, not a new quotation of the anger report or 33:57.
