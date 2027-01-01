@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,92);
+  assert.equal(mainWords.length,103);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
@@ -272,4 +272,24 @@ test("thirteen new studies preserve distinct historical, grammatical and legal q
  assert.match(guides["delayed-pledge"].inference,/contrary evidence to both immediate unanimity/);
  assert.match(guides["dry-ablution"].challenge,/not make al-Ṣādiq's reported demonstration a separate connected eyewitness route/);
  assert.match(guides["fasting-dawn"].challenge,/share their route/);
+});
+
+test("every pinned word note has its own extended reading and final eleven retain precise positions",()=>{
+ assert.equal(notesById.size,103);
+ assert.deepEqual([...notesById.keys()].sort(),Object.keys(guides).sort());
+ for(const id of notesById.keys()) assert.equal(extendedFor(id)??id,id);
+ for(const id of ["context-21-73","context-32-24"]){ assert.ok(relatedTo("imamate").includes(id)); assert.ok(relatedTo(id).includes("imamate")); }
+ for(const [id,v,pos] of [["travel-prayer","4:101",9],["hurr-prayer","4:102",7],["hurr-return","39:53",8],["ashura-eve","73:20",9],["water-order","5:8",11],["absence-birth","28:5",9],["kufa-court","33:33",23],["mahdi-lineage","33:33",22],["earth-inheritance","21:105",10],["wudu-feet","5:6",15],["negotiation-terms","49:6",7]] as const){
+  const g=guides[id];
+  assert.equal(notesById.get(id)?.verse,v);
+  assert.deepEqual([g.context[0][0],g.context[0][2]],[v,pos]);
+  assert.ok(g.sunni.sources.some(([t])=>t.startsWith("Ibn Kathīr")));
+  assert.ok(g.shia.sources.some(([t])=>t.startsWith("Nūr")));
+  assert.ok(g.further?.some(([,url])=>url==="/quran/"+v.replace(":","/")+"/#tafsir"));
+ }
+ assert.match(guides["mahdi-lineage"].shia.text,/al-Jawād/);
+ assert.match(guides["wudu-feet"].shia.text,/not independent lower routes/);
+ assert.ok(relatedTo("jaail").includes("absence-birth"));
+ assert.ok(relatedTo("purification").includes("kufa-court"));
+ assert.ok(relatedTo("purification").includes("mahdi-lineage"));
 });
