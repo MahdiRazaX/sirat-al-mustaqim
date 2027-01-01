@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,40);
+ assert.equal(rows.filter(r=>r.note).length,43);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -189,7 +189,7 @@ test("new contextual readings preserve distinctions between moral conduct, histo
  const locatorOnly=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
  const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
  assert.equal(locatorOnly.length,77);
- assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,28);
+ assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,31);
  for(const ref of refs){
   const n=notesByVerse[ref];
   assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
@@ -254,4 +254,31 @@ test("Mahdi contexts distinguish direct report application, conditional decree a
  assert.match(c.supplementalContext?.[0].note??"",/past state.*jary and inṭibāq/);
  assert.ok(c.related?.some(x=>x.href==="/turath/reports/?study=occultation&level=notes"));
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("Najrān comparisons distinguish analogy, family identification, diplomatic chronology and unauthorized lawmaking",()=>{
+ for(const ref of ["3:59","3:61","3:64"]){
+  const n=notesByVerse[ref],id="majma-"+ref.replace(":","-");
+  const source=supplemental.find(x=>x.id===id)!;
+  assert.match(source.note,/Verse locator/);
+  assert.equal(n.checked,"2026-12-31");
+  assert.equal(n.supplementalContext?.[0].id,id);
+  assert.match(n.supplementalContext?.[0].note??"",/^In-context Arabic reading/);
+  assert.ok(n.sources.some(x=>x.url===source.url));
+  assert.ok(n.sources.some(x=>x.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")));
+  assert.ok(n.sources.some(x=>x.url==="https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya"+ref.split(":")[1]+".html"));
+ }
+ assert.match(notesByVerse["3:59"].test,/does not answer every Christian theological argument/);
+ assert.match(notesByVerse["3:61"].sunni,/both the Prophet and ʿAlī.*prefers the mursal form/);
+ assert.match(notesByVerse["3:61"].test,/not independent Companion witnesses/);
+ assert.match(notesByVerse["3:61"].editionNote??"",/9 AH.*10 AH/);
+ assert.match(notesByVerse["3:64"].test,/not testimony to the date of the Najrān meeting/);
+ assert.match(notesByVerse["9:31"].test,/ḥasan.*majhūl ka-l-ṣaḥīḥ.*ṣaḥīḥ.*gharīb.*ḍaʿīf/);
+ assert.match(notesByVerse["9:31"].test,/verse itself names none/);
+ assert.ok(notesByVerse["9:31"].related?.some(x=>x.href==="/turath/reports/thaqalayn-1-2-18-3/"));
+ assert.ok(notesByVerse["3:64"].related?.some(x=>x.href==="/quran/9/31/#tafsir"));
+ const rows=verseIndex();
+ assert.equal(rows.flatMap(r=>r.questions).length,100);
+ assert.equal(rows.filter(r=>r.ref==="9:31").length,1);
+ assert.equal(rows.find(r=>r.ref==="9:31")?.questions.length,0);
 });

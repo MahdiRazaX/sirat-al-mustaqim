@@ -2,9 +2,9 @@
   "3:61": {
     "title": "Whom does “ourselves” include at Mubāhalah?",
     "context": "After comparing Jesus with Adam in 3:59, the Quran invites the disputants to invoke God’s judgment. Each side calls its sons, women and selves. In أَنفُسَنَا (anfusanā), anfus is the plural of nafs (ن ف س) and nā means “our”. The verse names no participant.",
-    "sunni": "Ibn Kathīr’s abridged commentary follows the dispute with the Christians of Najrān. They decline the invocation and later request a trustworthy envoy. Abū ʿUbaydah’s selection answers that separate request. The passage leaves the three groups unnamed.",
-    "shia": "Nūr al-Qurʾān identifies al-Ḥasan and al-Ḥusayn as the sons and Fāṭimah as the woman summoned. It reads ʿAlī as the Prophet’s own self, stressing the family’s willingness to share the risk of his mission.",
-    "test": "Saʿd names all four in Muslim 2404d without assigning each a term. That leaves ʿAlī as the sole adult man summoned alongside the Prophet. Al-Riḍā explicitly makes this connection in al-Amālī, a later interpretation of the event. The choice supports a distinctive representative role. Equating every office would go further than Saʿd’s account, which rules out prophethood after Muḥammad in its comparison with Aaron.",
+    "sunni": "Ibn Kathīr’s English abridgment narrates the refusal of the Najrān delegation and the later choice of Abū ʿUbaydah as an envoy. His fuller Arabic commentary also quotes a report attributed to Jābir ibn ʿAbd Allāh in which all four relatives are named and both the Prophet and ʿAlī fall under the selves clause. He reports al-Ḥākim’s favorable assessment of its connected form but prefers the mursal form through al-Shaʿbī. The abridgment is not the full Arabic commentary.",
+    "shia": "Nūr assigns the sons to al-Ḥasan and al-Ḥusayn, the women to Fāṭimah and the selves to ʿAlī. Al-Ṭabrisī argues that the Prophet is the caller, so the person he calls under the selves clause is ʿAlī; he interprets that distinction as exceptionally high rank. This differs from the Jābir gloss that includes the Prophet as well.",
+    "test": "Muslim 2404d and Tirmidhī 2999 preserve Saʿd’s participant list through the same Ḥātim–Bukayr–ʿĀmir route, not independent Companion witnesses; neither assigns the grammatical categories. Al-Ṣadūq’s al-Amālī 79/1 and ʿUyūn 11/2/23/1 share the two collection-side transmitters and al-Rayyān ibn al-Ṣalt. Both attribute the argument for ʿAlī to al-Riḍā, not a fresh eyewitness to Najrān. The selection supports distinctive representation; transfer of every office is an inference, contrary to Muslim’s explicit exception of later prophethood in the Aaron comparison. Establish the route of the Jābir gloss and the scope of representation before inferring succession.",
     "sources": [
       {
         "name": "Ibn Kathīr · English abridgement",
@@ -25,6 +25,74 @@
         "name": "Al-Ṣadūq · al-Amālī",
         "locator": "Assembly 79, report 1 · al-Rayyān b. al-Ṣalt, al-Riḍā’s third proof",
         "url": "https://thaqalayn.com/hadith/29/1/79/1"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition (KSU)",
+        "locator": "3:61 · full commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya61.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "3:61 · verse commentary",
+        "url": "https://thaqalayn.com/quran/3/61"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · Arabic digital edition",
+        "locator": "3:61 · occasion and meaning",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=3&vr=61"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī",
+        "locator": "2999 · Book 47, report 51",
+        "url": "https://sunnah.com/tirmidhi:2999"
+      },
+      {
+        "name": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā",
+        "locator": "11/2/23/1 · third proof",
+        "url": "https://thaqalayn.com/hadith/11/2/23/1"
+      }
+    ],
+    "checked": "2026-12-31",
+    "editionNote": "The English abridgment omits the longer Jābir discussion contained in the KSU Arabic commentary. Ibn Kathīr explicitly prefers a form without a named Companion to the connected Jābir form. This is a difference of edition scope and critical assessment, not proof of deliberate textual alteration. The Arabic KSU commentary places the delegation in 9 AH, while Nūr’s narrative uses 10 AH. Neither specifies a securely established exact calendar day here.",
+    "supplementalContext": [
+      {
+        "id": "majma-3-61",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The registered 3:61 link redirects to the same 3:59–61 Arabic passage. Under meaning, al-Ṭabrisī identifies the three categories and argues that the caller does not summon himself. Compare the Jābir gloss in Ibn Kathīr, which includes the Prophet as well. The two verse locators are not independent sources."
+      }
+    ],
+    "related": [
+      {
+        "label": "The scope of analogy",
+        "href": "/quran/3/59/#tafsir"
+      },
+      {
+        "label": "A different invitation",
+        "href": "/quran/3/64/#tafsir"
+      },
+      {
+        "label": "Mizan · Mubāhalah",
+        "href": "/mizan/mubahilah/"
+      },
+      {
+        "label": "Saʿd’s three merits",
+        "href": "/turath/reports/muslim-2404d/"
+      },
+      {
+        "label": "Saʿd’s shorter account",
+        "href": "/turath/reports/tirmidhi-2999/"
+      },
+      {
+        "label": "Al-Riḍā’s argument in al-Amālī",
+        "href": "/turath/reports/thaqalayn-29-1-79-1/"
+      },
+      {
+        "label": "The same route in ʿUyūn",
+        "href": "/turath/reports/thaqalayn-11-2-23-1/"
+      },
+      {
+        "label": "Life of Imam al-Riḍā",
+        "href": "/timeline/household/rida/"
       }
     ]
   },
@@ -2314,6 +2382,249 @@
       {
         "label": "Imam al-Mahdī · biography",
         "href": "/timeline/household/mahdi/"
+      }
+    ]
+  },
+  "3:59": {
+    "title": "Does the likeness of Jesus and Adam make every attribute identical?",
+    "checked": "2026-12-31",
+    "context": "The comparison in 3:59 answers the question about Jesus’s creation in 3:47. Mathal marks an analogy; Adam and Jesus differ in parentage and historical mission. The following verses move from the argument about Jesus to a challenge concerning its truth.",
+    "sunni": "Ibn Kathīr takes the more unusual case of Adam, who had neither parent, as a counterexample to the inference from Jesus’s fatherless birth. He also distinguishes the modes of human creation and links Jesus’s origin to 19:21.",
+    "shia": "Nūr describes a dispute over whether unusual birth establishes divinity. The comparison works from a shared premise about Adam. Al-Ṭabrisī connects it to the Najrān dispute and explicitly treats reasoning from one instance to another as legitimate.",
+    "test": "Agreeing on the particular similarity does not erase differences between the two persons. By the same logic, 3:61 and the Aaron comparison require evidence identifying the respects in which ʿAlī represents the Prophet. The attributed rejection of exaggeration in ʿUyūn 12/1/16/1 quotes 3:79–80 and 5:116, not 3:59. It supports a distinction between God-given status and divinity, not the historical occasion of 3:59. The verse does not answer every Christian theological argument about Jesus; assess each premise separately.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "3:59 · focal commentary",
+        "url": "https://quran.com/3:59/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 3, §6 · 3:59",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-6-surah-aal-imran-verses-55-64-promise-rescue-jesus"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition (KSU)",
+        "locator": "3:59 · full commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya59.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "3:59 · verse commentary",
+        "url": "https://thaqalayn.com/quran/3/59"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · Arabic digital edition",
+        "locator": "3:59 · occasion and meaning",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=3&vr=59"
+      },
+      {
+        "name": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā · Thaqalayn",
+        "locator": "12/1/16/1 · al-Ḥasan ibn al-Jahm, rejection of exaggeration",
+        "url": "https://thaqalayn.com/hadith/12/1/16/1"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "majma-3-59",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: The passage groups 3:59–61. Under meaning, al-Ṭabrisī specifies creation without paternal origin, contrasts Adam’s creation, and argues for the validity of reasoning. This is a focal audit of 3:59, not a separate witness from the same commentary at 3:61."
+      }
+    ],
+    "related": [
+      {
+        "label": "The summons after the analogy",
+        "href": "/quran/3/61/#tafsir"
+      },
+      {
+        "label": "Common ground after disagreement",
+        "href": "/quran/3/64/#tafsir"
+      },
+      {
+        "label": "The limit of human authority",
+        "href": "/quran/9/31/#tafsir"
+      },
+      {
+        "label": "Mizan · Jesus and Adam",
+        "href": "/mizan/context-3-59/"
+      },
+      {
+        "label": "Al-Riḍā on the limits of rank",
+        "href": "/turath/reports/thaqalayn-12-1-16-1/"
+      }
+    ]
+  },
+  "3:64": {
+    "title": "Can shared terms preserve genuine disagreement?",
+    "checked": "2026-12-31",
+    "context": "After the dispute in 3:59–63, the Quran addresses the People of the Book. The shared terms concern worship of God alone and rejection of treating others as lords. Refusal remains possible. The literary sequence does not establish that the same people heard both invitations at one meeting.",
+    "sunni": "Ibn Kathīr reads the address broadly. He includes Ibn Jurayj’s explanation of obedience that violates God’s commands and ʿIkrima’s explanation of prostration to other people. His Arabic commentary examines several ways to reconcile the letter to Heraclius with reports about the later Najrān delegation.",
+    "shia": "Nūr understands the invitation as cooperation around shared monotheistic commitments without requiring agreement on every disputed belief. Al-Ṭabrisī prefers the broad address to both communities over restricting the occasion to either Najrān Christians or Medina Jews; he links the prohibition of taking people as lords to 9:31.",
+    "test": "Bukhārī 7 quotes 3:64 within the letter delivered to Heraclius, as narrated by Abū Sufyān during a truce. It is not testimony to the date of the Najrān meeting. Ibn Kathīr offers alternative chronology explanations, including earlier revelation or a repeated revelation; the report does not settle them. Tirmidhī 3095 and al-Kāfī 18/1 and 18/3 expressly concern 9:31, not 3:64. The argument against unauthorized lawmaking in that verse is a thematic comparison here, not independent evidence for this occasion. Belief in a divinely appointed guide does not mean worship of that guide, but the appointment itself still requires evidence.",
+    "editionNote": "Read Ibn Kathīr’s full Arabic discussion of chronology; the English abridgment does not present all its alternatives. Al-Ṭabrisī preserves several accounts of revelation rather than establishing a single date.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "3:64 · focal commentary",
+        "url": "https://quran.com/3:64/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 3, §6 · 3:64",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-6-surah-aal-imran-verses-55-64-promise-rescue-jesus"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition (KSU)",
+        "locator": "3:64 · full commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya64.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "3:64 · verse commentary",
+        "url": "https://thaqalayn.com/quran/3/64"
+      },
+      {
+        "name": "Al-Ṭabrisī · Majmaʿ al-Bayān · Arabic digital edition",
+        "locator": "3:64 · occasion and meaning",
+        "url": "https://holyquran.net/tafseer/view.php?book=majma&ch=3&vr=64"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+        "locator": "7 · Book 1, report 7 · letter to Heraclius",
+        "url": "https://sunnah.com/bukhari:7"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Sunnah.com",
+        "locator": "3095 · Book 47, report 147 · al-Tawbah",
+        "url": "https://sunnah.com/tirmidhi:3095"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic/English",
+        "locator": "1/2/18/1 · chapter on taqlīd",
+        "url": "https://thaqalayn.com/hadith/1/2/18/1"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic/English",
+        "locator": "1/2/18/3 · chapter on taqlīd",
+        "url": "https://thaqalayn.com/hadith/1/2/18/3"
+      }
+    ],
+    "supplementalContext": [
+      {
+        "id": "majma-3-64",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: Under occasion and meaning, al-Ṭabrisī prefers the general address, explains the equitable terms, links taking others as lords to 9:31, and gives attributed explanations from Abū ʿAbd Allāh and ʿAdī. Later tafsir citations of those traditions are not necessarily additional witnesses."
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare the challenge",
+        "href": "/quran/3/61/#tafsir"
+      },
+      {
+        "label": "Compare the lawmaking reports",
+        "href": "/quran/9/31/#tafsir"
+      },
+      {
+        "label": "Obedience and those in authority",
+        "href": "/quran/4/59/#tafsir"
+      },
+      {
+        "label": "Mizan · Common ground",
+        "href": "/mizan/context-3-64/"
+      },
+      {
+        "label": "The letter to Heraclius",
+        "href": "/turath/reports/bukhari-7/"
+      },
+      {
+        "label": "The ʿAdī report",
+        "href": "/turath/reports/tirmidhi-3095/"
+      }
+    ]
+  },
+  "9:31": {
+    "title": "When does following a religious authority become worship?",
+    "checked": "2026-12-31",
+    "context": "The immediate passage concerns wrongful elevation of religious figures and the Messiah; 9:31 reserves worship for God. The presence of an authority figure is not the same as making that figure an independent source of divine law. Compare the restriction of 3:64 and the command of obedience in 4:59.",
+    "sunni": "Ibn Kathīr explains the prohibition through the report of ʿAdī ibn Ḥātim and several early exegetical attributions: people followed religious leaders when they reversed divine dietary or legal categories. He assigns ultimate authority over what is permitted and forbidden to God.",
+    "shia": "Nūr cites an attributed saying of al-Ṣādiq through Nūr al-Thaqalayn, explaining that obedience in disobedience to God can itself be worship. Al-Kāfī 18/1 attributes the explanation of 9:31 to al-Ṣādiq through Abū Baṣīr; 18/3 gives a different illustration through the same pair. Neither condemns every act of seeking instruction.",
+    "test": "Al-Majlisī grades 18/1 ḥasan and 18/3 majhūl ka-l-ṣaḥīḥ; al-Behbūdī grades both ṣaḥīḥ. They have different upstream routes but converge at Abū Baṣīr and al-Ṣādiq. Tirmidhī 3095 gives a different Companion attribution to ʿAdī; the compiler calls it gharīb and notes Ghuṭayf is not well known, while Darussalam grades it ḍaʿīf. Do not count later tafsir retellings as independent routes. Adjacent 18/2 concerns a distinct proposition about acknowledged obligatory obedience; al-Majlisī calls it weak according to the prevalent judgment. The Twelver distinction is between following authorized guidance and granting a human independent lawmaking power. Identifying the authorized Imams requires further argument; the verse itself names none.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "9:31 · focal commentary",
+        "url": "https://quran.com/9:31/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 6, §5 · 9:31 and note 1",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-6/section-5-polytheism-jews-and-christians"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition (KSU)",
+        "locator": "9:31 · full commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura9-aya31.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "9:31 · verse commentary",
+        "url": "https://thaqalayn.com/quran/9/31"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Sunnah.com",
+        "locator": "3095 · Book 47, report 147 · al-Tawbah",
+        "url": "https://sunnah.com/tirmidhi:3095"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic/English",
+        "locator": "1/2/18/1 · chapter on taqlīd",
+        "url": "https://thaqalayn.com/hadith/1/2/18/1"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic/English",
+        "locator": "1/2/18/2 · chapter on taqlīd",
+        "url": "https://thaqalayn.com/hadith/1/2/18/2"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic/English",
+        "locator": "1/2/18/3 · chapter on taqlīd",
+        "url": "https://thaqalayn.com/hadith/1/2/18/3"
+      },
+      {
+        "name": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā · Thaqalayn",
+        "locator": "12/1/16/1 · al-Ḥasan ibn al-Jahm, rejection of exaggeration",
+        "url": "https://thaqalayn.com/hadith/12/1/16/1"
+      }
+    ],
+    "related": [
+      {
+        "label": "The common terms",
+        "href": "/quran/3/64/#tafsir"
+      },
+      {
+        "label": "The duty of obedience",
+        "href": "/quran/4/59/#tafsir"
+      },
+      {
+        "label": "ʿAdī’s explanation",
+        "href": "/turath/reports/tirmidhi-3095/"
+      },
+      {
+        "label": "Abū Baṣīr’s question",
+        "href": "/turath/reports/thaqalayn-1-2-18-1/"
+      },
+      {
+        "label": "A different proposition",
+        "href": "/turath/reports/thaqalayn-1-2-18-2/"
+      },
+      {
+        "label": "The shared witness",
+        "href": "/turath/reports/thaqalayn-1-2-18-3/"
+      },
+      {
+        "label": "Life of Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
       }
     ]
   }
