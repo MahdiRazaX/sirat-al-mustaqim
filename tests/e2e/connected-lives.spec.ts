@@ -205,7 +205,7 @@ for(const width of [320,390,1280,1440]){
   await annual.getByRole("link",{name:/17 Rabi al-Awwal/}).click();
   await expect(page).toHaveURL(/\/calendar\/prophet-birth\/$/);
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(28);
+  await expect(page.locator(".dl-index a")).toHaveCount(43);
   await page.locator("#dl-q").fill("32:24");
   await page.locator('.dl-index a[href="/dalalah/context-32-24/"]').click();
   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
@@ -861,7 +861,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(28);
+  await expect(page.locator(".dl-index a")).toHaveCount(43);
   for(const [id,verse,pos,source,claim] of [
    ["context-4-135","4:135",6,"https://sunnah.com/muslim:1827","Root identity is not semantic identity"],
    ["context-5-8","5:8",15,"https://thaqalayn.com/hadith/2/1/136/5","Mirʾāt 10/298"],
@@ -918,11 +918,12 @@ for(const width of [320,390,1280,1440]){
    await expect(page.locator('.dl-groups a[href="/dalalah/oath-expiation/"]')).toHaveCount(0);
   }
   await page.locator("#dl-q").fill("5:89");
-  await expect(page.locator(".dl-index a")).toHaveCount(0);
+  await expect(page.locator(".dl-index a")).toHaveCount(1);
+  await expect(page.locator(".dl-index a")).toHaveAttribute("href","/dalalah/oath-expiation/");
   await expect(page.locator(".dl-groups a")).toHaveCount(1);
   await expect(page.locator(".dl-groups a")).toHaveAttribute("href","/dalalah/oath-expiation/");
   await page.getByRole("button",{name:"Clear",exact:true}).click();
-  await expect(page.locator(".dl-index a")).toHaveCount(28);
+  await expect(page.locator(".dl-index a")).toHaveCount(43);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }
@@ -1108,5 +1109,49 @@ for(const width of [320,390,1280,1440]){
   await expect(page.locator(".rr-pair")).toContainText("Book 18 report 45");
   await expect(page.locator("#transmission-audit a[href='/quran/65/1/#tafsir']")).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Read the fifteen new lexical guides and follow precise research links at "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/dalalah/");
+  await expect(page.locator(".dl-index a")).toHaveCount(43);
+  await page.locator("#dl-q").fill("٧:١٨٧");
+  await expect(page.locator(".dl-index a")).toHaveCount(2);
+  for(const id of ["hour-knowledge","reappearance-date"])
+    await expect(page.locator('.dl-index a[href="/dalalah/'+id+'/"]')).toBeVisible();
+  for(const [id,verse,pos,source,claim] of [
+   ["last-document","2:282",10,"https://sunnah.com/bukhari:4431","not an eyewitness"],
+   ["temporary-marriage","4:24",23,"https://thaqalayn.com/hadith/5/3/94/3","anomalous 0/227"],
+   ["khums-gains","8:41",3,"https://thaqalayn.com/hadith/1/4/130/12","majhūl"],
+   ["food-scripture","5:5",5,"https://thaqalayn.com/hadith/6/5/16/2","weak according to the prevalent view"],
+   ["divorce-home","65:1",14,"https://thaqalayn.com/hadith/6/2/28/5","revocable and irrevocable"],
+   ["oath-expiation","5:89",28,"https://thaqalayn.com/hadith/7/7/16/8","not proof"],
+   ["hour-knowledge","7:187",8,"https://thaqalayn.com/hadith/39/2/33/6","without an independently verified individual grade"],
+   ["reappearance-date","7:187",23,"https://thaqalayn.com/hadith/1/4/82/1","different claims"],
+   ["jesus-death","4:159",9,"https://sunnah.com/bukhari:3448","not the Prophet's reported speech"],
+   ["jesus-sign","43:61",3,"https://sunnah.com/muslim:156","unnamed commander"],
+   ["yazid-pledge","48:10",3,"https://sunnah.com/bukhari:4154","created agents"],
+   ["mahdi-name","33:5",2,"https://sunnah.com/bukhari:4782","patronymic"],
+   ["context-28-4","28:4",9,"https://thaqalayn.com/hadith/1/4/70/1","Mirʾāt 3/325"],
+   ["route-blocked","4:97",12,"https://thaqalayn.com/hadith/2/1/164/1","reversed against the Arabic"],
+   ["divine-justice","4:40",4,"https://sunnah.com/muslim:2808a","not independent Companion support"],
+  ] as const){
+   await page.goto("/dalalah/"+id+"/");
+   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
+   await expect(page.locator("main")).toContainText(claim);
+   await expect(page.locator('.dl-witnesses a[href="'+source+'"]')).toBeVisible();
+   await expect(page.locator('.dl-context a[href*="location=('+verse+':'+pos+')"]')).toBeVisible();
+   await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
+   await page.getByText("Further sources and challenges",{exact:true}).click();
+   await expect(page.locator('details a[href="/quran/'+verse.replace(":","/")+'/#tafsir"]')).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  }
+  await page.goto("/dalalah/hour-knowledge/");
+  await page.getByText("Further sources and challenges",{exact:true}).click();
+  await page.getByRole("link",{name:/Compare sudden arrival/}).click();
+  await expect(page.getByRole("heading",{level:1})).toContainText("sudden arrival");
  });
 }
