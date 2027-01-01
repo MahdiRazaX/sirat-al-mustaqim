@@ -1602,3 +1602,34 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Six existing Ziyarat guides retain the edition and evidence limits at "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/ziyarat/?q=Warith");
+  const card=page.locator("#ziyarat-waritha");
+  await expect(card).toBeVisible();
+  await card.getByRole("link",{name:"Compare the passages →"}).click();
+  await expect(page).toHaveURL(/\/turath\/reading\/ziyarat-waritha\//);
+  for(const [id,ref,report,limit] of [
+    ["ziyarat-waritha","19:6","https://sunnah.com/bukhari:3092","not a single established invariant list"],
+    ["ziyarat-amin-allah","89:27","https://sunnah.com/muslim:2999","not independent testimony"],
+    ["ziyarat-jamia-kabira","17:111","https://sunnah.com/muslim:1218a","not evidence of the same later visitation instructions"],
+    ["ziyarat-arbaeen","16:44","https://sunnah.com/bukhari:3461","not a report about Karbala"],
+    ["ziyarat-fatima-masuma","2:255","https://sunnah.com/bukhari:7510","unnamed intermediary remains unnamed"],
+    ["ziyarat-husayn-shrine","3:8","https://sunnah.com/tirmidhi:2140","small wording difference in a common report"]
+  ] as const){
+   await page.goto("/turath/reading/"+id+"/");
+   const c=page.locator(".passage-comparison");
+   await c.locator("summary").click();
+   await expect(c).toContainText(limit);
+   await expect(c.locator('a[href="'+report+'"]')).toBeVisible();
+   await expect(c.locator('a[href="https://quran.com/'+ref+'/tafsirs/en-tafisr-ibn-kathir"]')).toBeVisible();
+   await expect(c.locator('a[href="https://thaqalayn.com/quran/'+ref.replace(":","/")+'"]')).toBeVisible();
+   await expect(page.locator('a[href="#v-'+ref+'"]')).toBeVisible();
+   await expect(page.locator('#links a[href^="/mizan/"]').first()).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  }
+ });
+}

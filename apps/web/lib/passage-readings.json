@@ -782,6 +782,249 @@
           "url": "https://thaqalayn.com/hadith/2/2/52/1"
         }
       ]
+    },
+    "ziyarat-waritha": {
+      "title": "Different senses of an inherited trust",
+      "reading": "Bostānī’s Arabic and French display greets Ḥusayn as heir to six prophets, ʿAlī and al-Ḥasan, then uses kinship titles. The seventh general ziyārah in al-Qummī’s Arabic Mafātīḥ p. 630 has the prophets and ʿAlī, then moves directly to kinship titles. The earlier Kāmil al-Ziyārāt 2/79/5, from the account involving al-Mufaḍḍal ibn ʿUmar and Jābir al-Juʿfī, has nine heir salutations, including Fāṭimah. These are different displayed sequences in related devotional readings, not a single established invariant list. Ibn Kathīr reads 19:6 as inheritance of prophethood, connecting it to 27:16; Nūr records material, prophetic and inclusive interpretations.",
+      "challenge": "The range of people named in these salutations makes transmission of a prophetic moral and religious legacy a plausible reading, rather than a claim to all of their property or a new prophetic mission. Bukhārī 3092 records ʿĀʾishah’s account of Abū Bakr’s refusal of Fāṭimah’s property claim and her disagreement; that distinct disputed legal question cannot be resolved by these salutations. No independent grade or complete stemma of the devotional forms is established; differing titles do not establish deliberate alteration.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "ʿAbbās Bostānī · Anthologie des clés des Paradis",
+          "locator": "Livre 3 · Ziyârat Wârith, first eight greetings",
+          "url": "https://al-islam.org/anthologie-des-cl%C3%A9s-des-paradis-mukht%C3%A2r%C3%A2t-min-maf%C3%A2t%C3%AEh-al-jin%C3%A2n/livre-3%C2%A0-les-ziy%C3%A2rah-les-visites"
+        },
+        {
+          "name": "Al-Qummī · Mafātīḥ al-jinān, Arabic",
+          "locator": "Najaf Desert Library, vol. 1, p. 630, seventh ziyārah",
+          "url": "https://najafdesertlibrary.com/book/مفاتيح-الجنان/v/1/p/630"
+        },
+        {
+          "name": "Ibn Qūlawayh · Kāmil al-Ziyārāt",
+          "locator": "Thaqalayn · 24/2/79/5, related heir salutations; not the full same text",
+          "url": "https://thaqalayn.com/hadith/24/2/79/5"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 19:6",
+          "url": "https://quran.com/19:6/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn digital display · 19:6",
+          "url": "https://thaqalayn.com/quran/19/6"
+        },
+        {
+          "name": "Al-Bukhārī · Ṣaḥīḥ",
+          "locator": "3092 · ʿĀʾishah, Fāṭimah’s claim",
+          "url": "https://sunnah.com/bukhari:3092"
+        }
+      ]
+    },
+    "ziyarat-amin-allah": {
+      "title": "A greeting becomes a petition for a tranquil soul",
+      "reading": "The Arabic Ameenullah text moves from addressing ʿAlī and attesting to his adherence to revelation to asking God that the visitor become content with divine decree, patient in trial and grateful in blessing. Kāmil 2/11/1 and the al-Qayyūmī Arabic edition p. 92 give the early attributed account of al-Sajjād at ʿAlī’s grave via Aḥmad ibn ʿAlī ibn Mahdī, his father, ʿAlī ibn Mūsā and Mūsā ibn Jaʿfar from his father. This digital and Arabic edition pairing is the same report, not independent testimony. Ibn Kathīr explains 89:27–30 as an invitation to the faithful soul to divine reward; Nūr describes a confidence sustained by faith and remembrance through affliction.",
+      "challenge": "Muslim 2999 from Ṣuhayb describes gratitude in ease and patience in hardship. That ethical parallel helps explain the visitor’s petition but does not authenticate the ziyārah or prove its particular claims about ʿAlī. The supplicant’s aspiration is not an assertion that every visitor is already the serene soul of 89:27. No individual grade for the cited Kāmil route is established here.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Supplications for the Month of Ramadhan",
+          "locator": "Ziyarat of Ameenullah · opening testimony and petition",
+          "url": "https://al-islam.org/supplications-month-ramadhan/ziyarat-ameenullah"
+        },
+        {
+          "name": "Ibn Qūlawayh · Kāmil al-Ziyārāt",
+          "locator": "Thaqalayn 24/2/11/1 · al-Sajjād’s attributed visit",
+          "url": "https://thaqalayn.com/hadith/24/2/11/1"
+        },
+        {
+          "name": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds.",
+          "locator": "Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH · p. 92, ch. 11 report 1, opening",
+          "url": "https://najafdesertlibrary.com/book/كامل-الزيارات/v/1/p/92"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 89:27",
+          "url": "https://quran.com/89:27/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn digital display · 89:27",
+          "url": "https://thaqalayn.com/quran/89/27"
+        },
+        {
+          "name": "Muslim · Ṣaḥīḥ",
+          "locator": "2999 · Ṣuhayb, gratitude and perseverance",
+          "url": "https://sunnah.com/muslim:2999"
+        }
+      ]
+    },
+    "ziyarat-jamia-kabira": {
+      "title": "One hundred declarations frame the salutations",
+      "reading": "In al-Ṣadūq’s ʿUyūn report 68-3, al-Hādī answers Mūsā ibn ʿImrān al-Nakhaʿī’s request for words suitable for visiting any of the Imams. The Arabic print display vol. 2 p. 305 numbers the passage as report 1 in its own section. The route converges through Muḥammad ibn Ismāʿīl al-Barmakī on Mūsā. The instructions place testimony of faith before three groups of declarations of God’s greatness, thirty, thirty and forty, before the greeting. Both commentaries at 17:111 deny that God has offspring, partners in sovereignty or need of a helper. The ordering of the devotional words accordingly matters for interpreting the honorifics that follow.",
+      "challenge": "Muslim 1218a reports Jābir’s account of the Prophet’s own pilgrimage through Muḥammad al-Bāqir and Jaʿfar al-Ṣādiq, including his proclamation of God’s oneness at Ṣafā. It is an independent genre witness to monotheistic worship, not evidence of the same later visitation instructions, the number one hundred, or an unrestricted meaning of every honorific. Nor do 17:111 and 33:33 themselves name every Imam. No individual grade is established for Mūsā’s route.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā, Arabic and English",
+          "locator": "Al-Islam · vol. 2, ch. 68 report 68-3, Major Comprehensive Pilgrimage",
+          "url": "https://al-islam.org/uyun-akhbar-ar-ridha-volume-2-shaykh-saduq/chapter-68-visiting-ar-ridhaas-toos"
+        },
+        {
+          "name": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā, Arabic",
+          "locator": "Najaf Desert Library · vol. 2, p. 305, report 1 of Major Comprehensive Pilgrimage section",
+          "url": "https://najafdesertlibrary.com/book/عيون-أخبار-الرضا-عليه-السلام/v/2/p/305"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 17:111",
+          "url": "https://quran.com/17:111/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn digital display · 17:111",
+          "url": "https://thaqalayn.com/quran/17/111"
+        },
+        {
+          "name": "Muslim · Ṣaḥīḥ",
+          "locator": "1218a · Jābir through al-Bāqir and al-Ṣādiq, pilgrimage description",
+          "url": "https://sunnah.com/muslim:1218a"
+        }
+      ]
+    },
+    "ziyarat-arbaeen": {
+      "title": "A statement of purpose and the limits of historical evidence",
+      "reading": "Al-Ṭūsī’s Arabic Tahdhīb vol. 6 p. 113, report 201/17, transmits the ʿArbaʿīn ziyārah through Saʿdān ibn Muslim and Ṣafwān ibn Mihrān from al-Ṣādiq. Bhimjī’s Part Three presents the same core statement: counsel and the offering of life to rescue people from ignorance and confusion in error. The commentary then supplies a historical interpretation. Ibn Kathīr at 16:44 connects the Reminder with the Prophet’s knowledge, explanation and adherence to revelation; Nūr reads it alongside the proofs and scriptures sent to earlier prophets. The thematic link is the obligation of communicating guidance, not a direct Quranic naming of the events.",
+      "challenge": "The transmitted liturgical description is later than the event. Al-Ṭabarī 5:402 and al-Mufīd 2:79 report al-Ḥusayn’s appeal to the household’s claim; they have substantially overlapping narrative material, not two independent eyewitnesses. Neither page reproduces this entire ziyārah statement or proves every motive assigned in the modern commentary. Bukhārī 3461 transmits the duty to convey the Prophet’s teaching and the limit against deliberate false attribution; it is not a report about Karbala. No individual chain grade is established for the ʿArbaʿīn text here.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṭūsī · Tahdhīb al-aḥkām, Arabic",
+          "locator": "Vol. 6, p. 113 · 201/17, Ṣafwān ibn Mihrān route",
+          "url": "https://almntqim.com/١١٦٦_تهذيب-الأحكام-الشيخ-الطوسي-ج-٦/١١٣_الصفحةباب-من-الزيادات"
+        },
+        {
+          "name": "Saleem Bhimji · Arbaeen of Imam Husayn",
+          "locator": "Ziyarat Arbaeen · Part Three, Arabic, translation and explanation",
+          "url": "https://al-islam.org/arbaeen-imam-husayn-saleem-bhimji/ziyarat-arbaeen"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 16:44",
+          "url": "https://quran.com/16:44/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn digital display · 16:44",
+          "url": "https://thaqalayn.com/quran/16/44"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh, Arabic",
+          "locator": "Dār al-Maʿārif vol. 5, p. 402, household’s claim",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري-تاريخ-الأمم-والملوك-دار-المعارف/v/5/p/402"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library vol. 2, p. 79, corresponding appeal",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/79"
+        },
+        {
+          "name": "Al-Bukhārī · Ṣaḥīḥ",
+          "locator": "3461 · ʿAbd Allāh ibn ʿAmr through Abū Kabshah",
+          "url": "https://sunnah.com/bukhari:3461"
+        }
+      ]
+    },
+    "ziyarat-fatima-masuma": {
+      "title": "Family titles and conditional intercession",
+      "reading": "Jaffer’s Arabic and English salutation first names prophets and Imams; it then addresses Fāṭimah as daughter of Mūsā ibn Jaʿfar and as sister and aunt of God’s friend. The more extensive daughter titles refer to lineage rather than a separate claim that every named ancestor is her immediate parent. Biḥār 99:268–269 preserves the family salutations and the concluding request for her intercession alongside prayer to God. Earlier Kāmil 2/106/1 attributes to al-Riḍā through Saʿd ibn Saʿd an encouragement to visit; 2/106/2 attributes to al-Jawād a related promise through ʿAmrakī but leaves the next person unnamed. These short reports do not contain the complete salutation. Ibn Kathīr and Nūr on 2:255 both retain divine permission as a condition of intercession.",
+      "challenge": "Bukhārī 7510, through Maʿbad ibn Hilāl and Thābit from Anas, describes prophetic intercession on Judgment Day, with permission given by God. The visitation request extends the principle in a specific Twelver devotional setting, not by proving that this Sunni account names Fāṭimah al-Maʿṣūmah. The titles and prior visitation merits are not identical to the claim about intercession. No individual grade or full print collation is established; the unnamed intermediary remains unnamed.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Masuma Jaffer · Lady Fatima Masuma of Qum",
+          "locator": "Ziyārat · family salutations and concluding appeal",
+          "url": "https://al-islam.org/lady-fatima-masuma-qum-masuma-jaffer/ziy%C4%81rat-salutation-lady-fatima-masuma"
+        },
+        {
+          "name": "Al-Majlisī · Biḥār al-anwār, Arabic",
+          "locator": "Najaf Desert Library · vol. 99 pp. 268–269, family titles and final petition",
+          "url": "https://najafdesertlibrary.com/book/بحار-الأنوار/v/99/p/268"
+        },
+        {
+          "name": "Al-Majlisī · Biḥār al-anwār, Arabic",
+          "locator": "Vol. 99 p. 269, explicit appeal for intercession",
+          "url": "https://najafdesertlibrary.com/book/بحار-الأنوار/v/99/p/269"
+        },
+        {
+          "name": "Ibn Qūlawayh · Kāmil al-Ziyārāt",
+          "locator": "24/2/106/1 · Saʿd ibn Saʿd asks al-Riḍā",
+          "url": "https://thaqalayn.com/hadith/24/2/106/1"
+        },
+        {
+          "name": "Ibn Qūlawayh · Kāmil al-Ziyārāt",
+          "locator": "24/2/106/2 · al-Jawād, unnamed intermediary",
+          "url": "https://thaqalayn.com/hadith/24/2/106/2"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 2:255",
+          "url": "https://quran.com/2:255/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn digital display · 2:255",
+          "url": "https://thaqalayn.com/quran/2/255"
+        },
+        {
+          "name": "Al-Bukhārī · Ṣaḥīḥ",
+          "locator": "7510 · Anas, intercession at resurrection",
+          "url": "https://sunnah.com/bukhari:7510"
+        }
+      ]
+    },
+    "ziyarat-husayn-shrine": {
+      "title": "Certainty of a promise is not certainty of one’s own fidelity",
+      "reading": "Kāmil chapter 79 report 1, in the Al-Islam presentation and Thaqalayn 24/2/79/1, attributes the entry prayer to al-Ṣādiq via al-Ḥasan ibn ʿAṭiyyah, Yazīd ibn Isḥāq Shaʿr and ʿAbd al-Raḥmān ibn Abī Najrān. The Arabic al-Qayyūmī edition pp. 358–359 labels the corresponding unit 617. Immediately before the three declarations of God’s greatness the visitor asserts belief in God and certainty of His promise, but still petitions for firmness of heart and deeds that match speech. In the Arabic print display the phrase ending the request for steadiness uses thābit rather than the abstract thabāt in the Thaqalayn Arabic. This is a small wording difference in a common report, not independent transmission.",
+      "challenge": "Ibn Kathīr and Nūr relate 3:8 to those asking not to lose guidance in the face of difficult verses. Tirmidhī 2140 reports Anas asking about the Prophet’s frequent prayer for firmness of heart; the compiler grades it ḥasan and prefers the Anas form over the Jābir form. It supplies an ethical parallel, not another witness to the shrine instructions. The visitor’s invocation of steadfastness with Ḥusayn does not prove that 3:8 was revealed about the ziyārah or establish the individual grade of this Kāmil report.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Kāmil az-Ziyārah · Al-Islam Arabic and English",
+          "locator": "Ch. 79 tradition 1, entry prayer and petition before three takbīrs",
+          "url": "https://al-islam.org/kamil-az-ziyarah-al-mirza-abu-al-qasim-al-qummi/chapter-79-method-ziyarah-imam-al-husayn"
+        },
+        {
+          "name": "Ibn Qūlawayh · Kāmil al-Ziyārāt",
+          "locator": "24/2/79/1 · chain and petition",
+          "url": "https://thaqalayn.com/hadith/24/2/79/1"
+        },
+        {
+          "name": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds.",
+          "locator": "Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH · p. 358, ch. 79 report 1 [617]",
+          "url": "https://najafdesertlibrary.com/book/كامل-الزيارات/v/1/p/358"
+        },
+        {
+          "name": "Kāmil al-Ziyārāt · same Arabic edition",
+          "locator": "p. 359 · petition for firmness of heart and action",
+          "url": "https://najafdesertlibrary.com/book/كامل-الزيارات/v/1/p/359"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 3:8",
+          "url": "https://quran.com/3:8/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn digital display · 3:8",
+          "url": "https://thaqalayn.com/quran/3/8"
+        },
+        {
+          "name": "Al-Tirmidhī · Jāmiʿ",
+          "locator": "2140 · Anas through Abū Sufyān and al-Aʿmash; compiler ḥasan",
+          "url": "https://sunnah.com/tirmidhi:2140"
+        }
+      ]
     }
   }
 }

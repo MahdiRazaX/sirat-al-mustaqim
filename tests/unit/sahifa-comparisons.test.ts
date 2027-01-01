@@ -27,7 +27,7 @@ test("Eight existing Ṣaḥīfah guides have source-specific comparisons and pr
   assert.ok(c.challenge.includes(limitation),id);
   assert.ok(guidesByPerson.sajjad.includes(id),id);
  }
- assert.equal(Object.keys(closeReadings.guides).length,20);
+ assert.equal(Object.keys(closeReadings.guides).length,26);
  assert.equal(Object.keys(closeReadings.karbala).length,6);
 });
 
@@ -52,6 +52,31 @@ test("All sixteen original Dua guides now have substantive passage-level compari
   assert.ok(c.sources.some(s=>s.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")),id);
   assert.ok(c.sources.some(s=>s.url===report),id);
   assert.ok(c.challenge.includes(limit),id);
+  assert.equal(c.reviewedOn,"1 January 2027");
+  assert.ok(c.sources.every(s=>s.locator.length>10));
+ }
+});
+
+const ziyaratCases=[
+ ["ziyarat-waritha","19:6","https://sunnah.com/bukhari:3092","not a single established invariant list"],
+ ["ziyarat-amin-allah","89:27","https://sunnah.com/muslim:2999","not independent testimony"],
+ ["ziyarat-jamia-kabira","17:111","https://sunnah.com/muslim:1218a","not evidence of the same later visitation instructions"],
+ ["ziyarat-arbaeen","16:44","https://sunnah.com/bukhari:3461","not a report about Karbala"],
+ ["ziyarat-fatima-masuma","2:255","https://sunnah.com/bukhari:7510","unnamed intermediary remains unnamed"],
+ ["ziyarat-husayn-shrine","3:8","https://sunnah.com/tirmidhi:2140","small wording difference in a common report"]
+] as const;
+test("All eight original Ziyarat guides have selected passage comparisons; newer shelf entries are not counted",()=>{
+ const original=researchGuides.filter(g=>g.category==="Ziyarat"&&["ziyarat-ashura","ziyarat-al-yasin",...ziyaratCases.map(c=>c[0])].includes(g.id));
+ assert.equal(original.length,8);
+ assert.ok(original.every(g=>closeReadings.guides[g.id]));
+ for(const [id,ref,report,limit] of ziyaratCases){
+  const g=original.find(g=>g.id===id),c=closeReadings.guides[id];
+  assert.ok(g?.verses.includes(ref),id);
+  assert.ok(c.sources.some(s=>s.url===g?.url),id);
+  assert.ok(c.sources.some(s=>s.url==="https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir"),id);
+  assert.ok(c.sources.some(s=>s.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")),id);
+  assert.ok(c.sources.some(s=>s.url===report),id);
+  assert.ok((c.challenge+" "+c.reading).includes(limit),id);
   assert.equal(c.reviewedOn,"1 January 2027");
   assert.ok(c.sources.every(s=>s.locator.length>10));
  }
