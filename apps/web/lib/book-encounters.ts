@@ -52,7 +52,7 @@ export const encounters:BookChapter[]=[
       ["Nūr al-Qurʾān · vol. 20, al-Shams 91:11–15, notes 7 and 10 · the comparison and the community’s consent","https://al-islam.org/enlightening-commentary-light-holy-quran-vol-20/surah-shams-chapter-91"],
       ["Nahj al-balāghah · sermon 201 · a single actor and the plural verb in 26:157","https://al-islam.org/nahjul-balagha-part-1-sermons/sermon-201-o-people-do-not-be-desolate-small-number"]
     ],
-    studies:[]
+    studies:[],related:["PH-SAL-01"]
   },
   {
     id:"adam-arrow",title:"The arrow left unfired",
@@ -70,7 +70,7 @@ export const encounters:BookChapter[]=[
       ["Jāmiʿ al-Tirmidhī · 2194, Saʿd on civil strife and the chain variant","https://sunnah.com/tirmidhi:2194"],
       ["Ibn Kathīr · al-Māʾidah 5:28, the versions of Saʿd’s report","https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya28.html"]
     ],
-    studies:[]
+    studies:[],related:["PH-ADM-01"]
   },
   {
     id:"hud-trust",title:"My Lord and yours",
@@ -88,7 +88,7 @@ export const encounters:BookChapter[]=[
       ["Ibn Kathīr · Yūnus 10:71, comparison with Hūd 11:54–56","https://quran.ksu.edu.sa/tafseer/katheer/sura10-aya71.html"],
       ["Ibn Kathīr · al-Shuʿarāʾ 26:130, power and harshness","https://quran.ksu.edu.sa/tafseer/katheer/sura26-aya130.html"]
     ],
-    studies:[]
+    studies:[],related:["PH-HUD-01"]
   },
   {
     id:"lut-refuge",title:"A refuge strong enough",
@@ -105,7 +105,7 @@ export const encounters:BookChapter[]=[
       ["Ibn Kathīr · Hūd 11:80, the clan and the strong refuge","https://quran.ksu.edu.sa/tafseer/katheer/sura11-aya80.html"],
       ["Ibn Kathīr · Hūd 11:81, the guests identify themselves","https://quran.ksu.edu.sa/tafseer/katheer/sura11-aya81.html"]
     ],
-    studies:["occultation"]
+    studies:["occultation"],related:["PH-LUT-01"]
   },
   {
     id:"three-patient",title:"Three names in the rain",subtitle:"How much of a life can one word hold?",
@@ -118,7 +118,7 @@ export const encounters:BookChapter[]=[
    ["Al-Ṣadūq · Kamāl al-dīn · vol. 1, book 2, ch. 1, no. 1, al-Bāqir on the absence of Idrīs, the field and the rain","https://thaqalayn.com/ar/hadith/39/2/1/1"],
    ["Al-Rāwandī · Qiṣaṣ al-anbiyāʾ · ch. 13, p. 215, no. 278, ʿAbd al-ʿAẓīm’s letter via Sahl ibn Ziyād","https://najafdesertlibrary.com/book/قصص-الأنبياء-2/v/1/p/215"],
    ["Ibn Kathīr · al-Anbiyāʾ 21:85, the two views on Dhū al-Kifl","https://quran.ksu.edu.sa/tafseer/katheer/sura21-aya85.html"]
-  ],studies:[]
+  ],studies:[],related:["PH-IDR-01","PH-KIF-01"]
   },
   {
     id:"ayyub-and-the-spring",title:"The coolness of relief",
@@ -136,7 +136,7 @@ export const encounters:BookChapter[]=[
       ["Al-Ṣadūq · al-Khiṣāl · 7-108, al-Ṣādiq from al-Bāqir, Arabic, second paragraph on illness and poverty","https://thaqalayn.com/ar/chapter/10/8/55"],
       ["Ibn Kathīr · abridged commentary on Ṣād 38:42, the wife’s service and the spring","https://quran.com/38:42/tafsirs/en-tafisr-ibn-kathir"]
     ],
-    studies:["context-2-186"]
+    studies:["context-2-186"],related:["PH-AYY-01"]
   },
   {
     id:"shuayb-in-the-market",title:"When the traders put things down",
@@ -154,7 +154,7 @@ export const encounters:BookChapter[]=[
       ["Ibn Kathīr · abridged commentary on Hūd 11:85, giving and receiving","https://quran.com/11:85/tafsirs/en-tafisr-ibn-kathir"],
       ["Ṣaḥīḥ al-Bukhārī · 2079, truthfulness and disclosure in a sale","https://sunnah.com/bukhari:2079"]
     ],
-    studies:[]
+    studies:[],related:["PH-SHU-01"]
   },
   {
     id:"dawud-and-the-dispute",title:"What would the other brother say?",
@@ -191,7 +191,7 @@ export const encounters:BookChapter[]=[
       ["W. Madelung · Encyclopaedia Iranica · Ḥosayn b. ʿAli i, Muslim’s mission and the departure from Mecca","https://www.iranicaonline.org/articles/hosayn-b-ali-i/"],
       ["Ibn Kathīr · abridged commentary on al-Naml 27:27–28, the letter to the queen","https://quran.com/27:27/tafsirs/en-tafisr-ibn-kathir"]
     ],
-    studies:["kufa-letters"]
+    studies:["kufa-letters"],related:["PH-SUL-01"]
   },
   {
     id:"ilyas-and-the-greeting",title:"Who receives the greeting?",subtitle:"One line in the story of Ilyās opens a question about the Prophet’s family.",
@@ -205,7 +205,7 @@ export const encounters:BookChapter[]=[
    ["Al-Majlisī · Biḥār al-anwār · 23:169, ch. 8, no. 1, an excerpt of the same argument","https://najafdesertlibrary.com/book/بحار-الأنوار/v/23/p/169"],
    ["Al-Ṭabarī · Jāmiʿ al-bayān on 37:130, readings and reason for his preference","https://quran.ksu.edu.sa/tafseer/tabary/sura37-aya130.html"],
    ["Ibn Kathīr · al-Ṣāffāt 37:130, alternative forms of the name","https://quran.ksu.edu.sa/tafseer/katheer/sura37-aya130.html"]
-  ],studies:[]
+  ],studies:[],related:["PH-ILY-01"]
   },
   {
     id:"alyasa-and-the-sign",title:"What can a miracle prove?",subtitle:"Why does Imam al-Riḍā bring al-Yasaʿ into a discussion about Jesus?",
@@ -219,6 +219,6 @@ export const encounters:BookChapter[]=[
    ["Al-Ṣadūq · al-Tawḥīd · p. 423, further comparison with al-Yasaʿ and Ḥizqīl in the same debate","https://najafdesertlibrary.com/book/التوحيد/v/2/p/423"],
    ["Ibn Kathīr · Āl ʿImrān 3:49, permission and the signs of a messenger","https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya49.html"],
    ["Al-Ṭabarī · al-Anʿām 6:86, the name within the list of those guided","https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya86.html"]
-  ],studies:[]
+  ],studies:[],related:["PH-YAS-01"]
   }
 ];

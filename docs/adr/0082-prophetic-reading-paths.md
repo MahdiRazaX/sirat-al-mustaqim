@@ -25,4 +25,6 @@ The new notes are thematic comparisons, not new transmitted interpretations, gra
 
 ## Validation and remaining gaps
 
+The illustrated book's existing evidence-reachability invariant exposed a missing connection during CI. Attach every new note only to an individually checked existing chapter: Ṣāliḥ and ʿAlī (91:14), Ādam's offering (5:28), Hūd's trust (11:56), Lūṭ's refuge (11:81), the three patient figures (19:56 and 21:85), Ayyūb's relief (21:83), Shuʿayb's market (11:85), Sulaymān's letter (27:19 as immediately preceding narrative context, not a shared-verse match), Ilyās's greeting (37:125), al-Yasaʿ's sign (6:86), and the sacrifice (37:113). These connections are additional reading questions, not new illustrated chapters, transmitted readings or new structural overlaps. Keep every chapter's own source type and scope.
+
 Unit tests pin the exact scope, all named lives, correct evidence type, explicit contrary interpretations and known links. Browser tests exercise the life-to-path flow, selection, exact source and Quran destinations, Shīth's open status, reset and layout at 320, 390, 1280 and 1440 px. Release requires ADR 0044 checks and protected preview with all 100 studies. These questions do not establish comprehensive tafsir, independent authentication of each historical report, scholarly endorsement or automatic improvement of the audit score.
