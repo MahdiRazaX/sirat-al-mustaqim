@@ -479,5 +479,620 @@
         "href": "/dalalah/religion-promise/"
       }
     ]
+  },
+  "64:8": {
+    "checked": "2027-01-01",
+    "title": "The revealed light and its bearers",
+    "context": "After 64:7 rejects denial of resurrection, 64:8 commands faith in God, the Messenger and the light sent down. The next verse joins faith with good action and accountability. The object of revelation is not named as a person in this clause.",
+    "sunni": "Ibn Kathīr identifies the light here with the Quran. He ties divine knowledge of deeds to the gathering and recompense in 64:9–10; his reading therefore joins revealed guidance to responsibility rather than to a genealogical title.",
+    "shia": "Nūr first identifies light with the Quran, comparing 14:1, and then brings in an attributed interpretation of the Imams as bearers of its guidance through Nūr al-Thaqalayn. In al-Kāfī 1/4/13/1 and 4, Abū Khālid al-Kābulī asks al-Bāqir about precisely this wording; the replies apply light to the Imams.",
+    "test": "The two Kāfī routes converge at al-Ḥasan ibn Maḥbūb, Abū Ayyūb and Abū Khālid, so they are not two independent witnesses. Al-Majlisī gives report 1 a weak grade according to the prevalent view (2/352) and report 4 a weak grade (2/357). A Quran-centred reading and an application to teachers need not conflict, but exclusive identification needs sound additional evidence. The English cross-reference to 68:4 documented in the theme is not the Arabic report’s verse.",
+    "editionNote": "Compare the Arabic incipit with 64:8 and 68:4; notes concern a digital cross-reference, not a claim of deliberate alteration. The named grades are displayed with the respective report.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "64:8 · focal commentary",
+        "url": "https://quran.com/64:8/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "64:8 · focal commentary",
+        "url": "https://thaqalayn.com/quran/64/8"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/1 · Mirʾāt 2/352",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/1"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/4 · Mirʾāt 2/357",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/4"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/sent-light/"
+      },
+      {
+        "label": "Compare 68:4",
+        "href": "/quran/68/4/#tafsir"
+      },
+      {
+        "label": "Compare 7:157",
+        "href": "/quran/7/157/#tafsir"
+      },
+      {
+        "label": "Following the light",
+        "href": "/explore/follow-light/"
+      },
+      {
+        "label": "Al-Bāqir · biography",
+        "href": "/timeline/household/baqir/"
+      }
+    ]
+  },
+  "68:4": {
+    "checked": "2027-01-01",
+    "title": "The Prophet’s character is a different verse",
+    "context": "The opening oath and response to accusations in 68:1–4 culminate in praise of the Prophet’s moral character. This is not the imperative about revealed light found at 64:8.",
+    "sunni": "Ibn Kathīr cites explanations of character as religion and relates ʿĀʾishah’s answer to Saʿd ibn Hishām that the Prophet lived the Quran. He uses reports about restraint and kindness to explain how the divine description becomes observable conduct.",
+    "shia": "Nūr’s grouped reading of 68:1–4 emphasizes the pen, revelation and exemplary conduct. It includes an account attributed to al-Ḥusayn from his father ʿAlī describing Muhammad’s manners. That is a biographical application; it does not transform the wording of 68:4 into light sent down.",
+    "test": "Muslim 746a preserves the ʿĀʾishah report about the Prophet’s conduct and prayer; it is a direct Sunni witness, not independent corroboration of the particular ʿAlī account cited by Nūr. Correcting the mistaken reference in a translation display does not establish alteration of the Quran or motive. The Kāfī Arabic 1/4/13/1 identifies 64:8, not this verse.",
+    "editionNote": "Nūr groups 68:1–4; Ibn Kathīr groups 68:1–7. The historical digital reference is documented in the existing sent-light reading; a dated edition history remains outstanding.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "68:4 · focal commentary",
+        "url": "https://quran.com/68:4/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "68:4 · focal commentary",
+        "url": "https://thaqalayn.com/quran/68/4"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/1 · Arabic incipit",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/1"
+      },
+      {
+        "name": "Muslim · Ṣaḥīḥ",
+        "locator": "Report 746a · Saʿd ibn Hishām and ʿĀʾishah",
+        "url": "https://sunnah.com/muslim:746a"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/sent-light/"
+      },
+      {
+        "label": "Compare 64:8",
+        "href": "/quran/64/8/#tafsir"
+      },
+      {
+        "label": "The Prophet as an example · 33:21",
+        "href": "/quran/33/21/"
+      }
+    ]
+  },
+  "7:157": {
+    "checked": "2027-01-01",
+    "title": "Following revelation, honouring its Messenger",
+    "context": "The description of the Messenger follows the prayer of Moses in 7:155–156. Four acts appear at the end: believing, honouring, helping and following the light accompanying the Messenger. Their grammatical objects differ.",
+    "sunni": "Ibn Kathīr discusses the Messenger described in earlier scriptures and the ethical and legal work of his mission; he treats the light as the Quran and revelation conveyed through the Prophet. This keeps following revelation within his summons to worship God alone.",
+    "shia": "Nūr explicitly identifies the light as the Quran and emphasizes sustained respect and assistance to Muhammad, including after his death. Al-Kāfī 1/4/13/2 separately attributes to al-Ṣādiq the interpretation of the light as ʿAlī and the Imams.",
+    "test": "The Arabic report’s route is abbreviated after ʿAlī ibn Ibrāhīm. Al-Majlisī calls it mursal (2/354), and al-Behbūdī is displayed as not selecting it. Muslim 2408a independently reports the Book and the Household through Zayd ibn Arqam, but does not interpret 7:157 or enumerate Imams. A teacher-based application remains distinguishable from the verse’s immediate wording.",
+    "editionNote": "Report speaker follows the Arabic text (Abū ʿAbd Allāh); English display and Arabic must be checked separately. The two trusts witness supports a related proposition, not authentication of this route.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "7:157 · focal commentary",
+        "url": "https://quran.com/7:157/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "7:157 · focal commentary",
+        "url": "https://thaqalayn.com/quran/7/157"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/2 · Mirʾāt 2/354",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/2"
+      },
+      {
+        "name": "Muslim · Ṣaḥīḥ",
+        "locator": "Report 2408a · Book and Household; Zayd ibn Arqam",
+        "url": "https://sunnah.com/muslim:2408a"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/follow-light/"
+      },
+      {
+        "label": "Compare 7:158",
+        "href": "/quran/7/158/#tafsir"
+      },
+      {
+        "label": "Compare 64:8",
+        "href": "/quran/64/8/#tafsir"
+      },
+      {
+        "label": "The two trusts",
+        "href": "/explore/rope/"
+      },
+      {
+        "label": "The reference discrepancy",
+        "href": "/explore/sent-light/"
+      }
+    ]
+  },
+  "7:158": {
+    "checked": "2027-01-01",
+    "title": "A universal mission and the object of following",
+    "context": "The audience expands explicitly to all humanity. The verse commands belief in God and His unlettered Messenger, then following him. God alone possesses the dominion and gives life and death.",
+    "sunni": "Ibn Kathīr reads the passage with 6:19 and 3:20 as a universal rather than tribal mission. He records the claim of Muhammad’s universal commission in reports and distinguishes the Sender’s sovereignty from the follower’s obligation to the Messenger.",
+    "shia": "Nūr likewise argues against restricting Muhammad’s earliest mission to Arabia, while distinguishing the staged expansion of preaching from the scope of the commission. It cites an attributed account from al-Ḥasan al-Mujtabā about a Jewish question concerning the intended audience.",
+    "test": "The agreement on universal prophethood does not adjudicate how post-Prophetic teaching authority is transmitted. Nūr’s attributed al-Ḥasan narrative is not an independently authenticated occasion of revelation here; a full early route is needed for that historical claim. Kāfī 1/4/13/2 interprets the light in 7:157, not the command in 7:158.",
+    "editionNote": "Ibn Kathīr and Nūr direct digital excerpts; Nūr’s report is cited within the commentary, not a separately audited report.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "7:158 · focal commentary",
+        "url": "https://quran.com/7:158/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "7:158 · focal commentary",
+        "url": "https://thaqalayn.com/quran/7/158"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/2 · preceding verse 7:157, not 7:158",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/2"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/follow-light/"
+      },
+      {
+        "label": "Compare 7:157",
+        "href": "/quran/7/157/#tafsir"
+      },
+      {
+        "label": "Compare 64:8",
+        "href": "/quran/64/8/#tafsir"
+      },
+      {
+        "label": "Al-Ḥasan · biography",
+        "href": "/timeline/household/hasan/"
+      }
+    ]
+  },
+  "57:28": {
+    "checked": "2027-01-01",
+    "title": "Double mercy and a light for walking",
+    "context": "Read 57:27–29 together: the preceding community’s history, a command to believe and fear God, double mercy, light for walking and forgiveness, then a reminder that divine grace is not controlled by any group.",
+    "sunni": "Ibn Kathīr connects the double reward to believers from earlier scriptures accepting Muhammad, citing the report through Abū Mūsā al-Ashʿarī also found in Bukhārī 97. He also preserves readings of God’s grace toward the Muslim community; the emphasis is on faith and divine generosity.",
+    "shia": "Nūr entertains both a continued address to Christians and a fresh appeal to Muslims to intensify their faith. It includes the Ahl al-Bayt interpretation of light as the Imam. In Kāfī 1/4/13/3 Abū al-Jārūd asks al-Bāqir about 28:52–54 and the response recites 57:28, applying walking light to a guide followed.",
+    "test": "Al-Majlisī grades the report weak in Mirʾāt 2/356; al-Behbūdī grades it ṣaḥīḥ in Ṣaḥīḥ al-Kāfī 1:28. Two judgements of one chain are not independent transmissions. The Sunni witness establishes one double-reward proposition, not the identity of the Imam. Further evidence is required to settle the disputed chain and whether the application is exclusive.",
+    "editionNote": "Both named grades refer to this report only; the original critics’ full reasoning is not reproduced.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "57:28 · focal commentary",
+        "url": "https://quran.com/57:28/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "57:28 · focal commentary",
+        "url": "https://thaqalayn.com/quran/57/28"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/3 · Mirʾāt 2/356; Ṣaḥīḥ al-Kāfī 1:28",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/3"
+      },
+      {
+        "name": "Al-Bukhārī · Ṣaḥīḥ",
+        "locator": "Report 97 · Abū Mūsā · double reward",
+        "url": "https://sunnah.com/bukhari:97"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/walk/"
+      },
+      {
+        "label": "Compare 28:52",
+        "href": "/quran/28/52/#tafsir"
+      },
+      {
+        "label": "Compare 28:53",
+        "href": "/quran/28/53/#tafsir"
+      },
+      {
+        "label": "Compare 28:54",
+        "href": "/quran/28/54/#tafsir"
+      }
+    ]
+  },
+  "28:52": {
+    "checked": "2027-01-01",
+    "title": "Believers who received an earlier scripture",
+    "context": "28:48–51 addresses resistance to revelation, while 28:52–55 turns to recipients of earlier scripture who affirm the Quran. The first verse identifies the group before describing their response and reward.",
+    "sunni": "Ibn Kathīr places the verses together as a contrast between rejection and acceptance; he also refers to 3:199 and other passages concerning People of the Book who believe. He does not identify the group with a later lineage.",
+    "shia": "Nūr preserves multiple proposed occasions, including visitors linked with the Negus and Christians from Najrān. The alternatives are not identical historical reconstructions. Kāfī 1/4/13/3 begins Abū al-Jārūd’s question by citing 28:52 before moving to the response using 57:28.",
+    "test": "The report’s respondent makes an analogy of divine generosity to the listeners; the Quranic subject of 28:52 is not replaced by the Imams. Al-Majlisī and al-Behbūdī disagree about this one chain. The specific visiting group is not resolved by the two commentaries alone; independently located occasion reports would be needed.",
+    "editionNote": "Nūr’s alternative occasion reports remain citations within the commentary; the Kāfī reading is not an independent occasion report.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "28:52 · focal commentary",
+        "url": "https://quran.com/28:52/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "28:52 · focal commentary",
+        "url": "https://thaqalayn.com/quran/28/52"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/3 · question begins at 28:52",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/3"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/walk/"
+      },
+      {
+        "label": "Compare 28:53",
+        "href": "/quran/28/53/#tafsir"
+      },
+      {
+        "label": "Compare 28:54",
+        "href": "/quran/28/54/#tafsir"
+      },
+      {
+        "label": "Compare 57:28",
+        "href": "/quran/57/28/#tafsir"
+      }
+    ]
+  },
+  "28:53": {
+    "checked": "2027-01-01",
+    "title": "Continuity of submission before and after revelation",
+    "context": "28:53 gives the response of the group introduced in 28:52: hearing the recitation, acknowledging its divine origin, and recalling their prior submission. The grammatical subject remains that group.",
+    "sunni": "Ibn Kathīr explains prior submission as sincere monotheism and obedience before the new revelation. Acceptance of the Quran is a continuation of that commitment rather than a claim that a specific later community had already existed.",
+    "shia": "Nūr groups 28:53–54, discussing readiness to recognize truth and the expectation of the Prophet among earlier believers. The Kāfī conversation at 1/4/13/3 spans this passage but quotes its opening and reward endpoint rather than reciting every intervening clause.",
+    "test": "Do not treat an intervening verse as a separate direct quotation or independent witness merely because the report cites the passage’s endpoints. The comparison with 57:28 concerns reward and light; it does not identify who uttered the submission in 28:53. The disputed route cannot by itself establish this new claim.",
+    "editionNote": "Nūr 28:53–54 grouped commentary; compare Kāfī Arabic for the phrase indicating a span.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "28:53 · focal commentary",
+        "url": "https://quran.com/28:53/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "28:53 · focal commentary",
+        "url": "https://thaqalayn.com/quran/28/53"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/3 · passage endpoints and 57:28",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/3"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/walk/"
+      },
+      {
+        "label": "Compare 28:52",
+        "href": "/quran/28/52/#tafsir"
+      },
+      {
+        "label": "Compare 28:54",
+        "href": "/quran/28/54/#tafsir"
+      },
+      {
+        "label": "Compare 57:28",
+        "href": "/quran/57/28/#tafsir"
+      }
+    ]
+  },
+  "28:54": {
+    "checked": "2027-01-01",
+    "title": "Twice-received reward and the conduct that accompanies it",
+    "context": "The reward follows recognition of revelation, patient endurance, answering evil with good and giving from provision. Read 28:55 to see withdrawal from vain talk as another mark of the same group.",
+    "sunni": "Ibn Kathīr explains the two rewards through belief in both scriptures and connects the other clauses to restraint and spending. Bukhārī 97 separately preserves Abū Mūsā’s account of reward for a person accepting both his earlier prophet and Muhammad.",
+    "shia": "Nūr offers the two-scripture reading and a related possibility of belief in Muhammad before and after his appearance. Abū al-Jārūd cites this reward endpoint in Kāfī 1/4/13/3; the answer analogically applies the two portions of 57:28 and identifies its walking light with an Imam.",
+    "test": "These are related but distinct propositions: double reward in 28:54, and an attributed interpretation of light in 57:28. The Sunni report supports the former, not the latter. The Kāfī chain’s weak versus ṣaḥīḥ assessments do not become two witnesses by attaching them to four verses.",
+    "editionNote": "Joint commentary on 28:53–54; named grades and routes are discussed at 57:28.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "28:54 · focal commentary",
+        "url": "https://quran.com/28:54/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "28:54 · focal commentary",
+        "url": "https://thaqalayn.com/quran/28/54"
+      },
+      {
+        "name": "Al-Bukhārī · Ṣaḥīḥ",
+        "locator": "Report 97 · double reward",
+        "url": "https://sunnah.com/bukhari:97"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/3 · 28:54 quoted endpoint",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/3"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/walk/"
+      },
+      {
+        "label": "Compare 57:28",
+        "href": "/quran/57/28/#tafsir"
+      },
+      {
+        "label": "Compare 28:52",
+        "href": "/quran/28/52/#tafsir"
+      },
+      {
+        "label": "Compare 28:53",
+        "href": "/quran/28/53/#tafsir"
+      }
+    ]
+  },
+  "6:84": {
+    "checked": "2027-01-01",
+    "title": "Prophetic descent, guidance and good conduct",
+    "context": "The passage begins with Abraham’s argument in 6:83, then describes Isaac, Jacob, Noah and a series of prophets. The kinship term precedes a list that continues through 6:85–87; guidance and good action are stated alongside descent.",
+    "sunni": "Ibn Kathīr discusses both Noah’s descendants and the continuation of prophethood through Abraham’s line, then treats the inclusion of Jesus as evidence for descent through a mother. His discussion preserves a dispute about how to describe the family line, rather than defining religious merit by blood alone.",
+    "shia": "Nūr reads the pronoun as Abraham and explains the family as a divine favour, while stressing that the named figures themselves received guidance and acted rightly. Al-Mīzān’s traditions at 16:65–77 separately discuss offspring through daughters.",
+    "test": "The pronoun’s antecedent and the maternal-descent point must not be conflated: Noah and Abraham are both upstream of Jesus. The family line includes a mother, but being a descendant does not establish prophetic or Imam authority for every descendant. A separate appointment argument is required.",
+    "editionNote": "Ibn Kathīr groups the longer prophetic list; Nūr has a verse-specific unit. The Mīzān link concerns 16:72, not a report directly interpreting 6:84.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "6:84 · focal commentary",
+        "url": "https://quran.com/6:84/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "6:84 · focal commentary",
+        "url": "https://thaqalayn.com/quran/6/84"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · English digital edition",
+        "locator": "16:65–77 · traditions 6–8",
+        "url": "https://almizan.org/chapter-16-al-nahl/verses-65-77"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/descendants/"
+      },
+      {
+        "label": "Compare 6:85",
+        "href": "/quran/6/85/#tafsir"
+      },
+      {
+        "label": "Compare 16:72",
+        "href": "/quran/16/72/#tafsir"
+      },
+      {
+        "label": "Compare 3:61",
+        "href": "/quran/3/61/#tafsir"
+      }
+    ]
+  },
+  "6:85": {
+    "checked": "2027-01-01",
+    "title": "Jesus and descent through a mother",
+    "context": "The list of guided figures continues with Zechariah, John, Jesus and Elias. Since the preceding verse uses a term of descent, Jesus offers a test for a purely paternal definition when read with Mary’s story.",
+    "sunni": "Ibn Kathīr explicitly uses Jesus’ inclusion to explain why a daughter’s children can count as progeny. He transmits a debate between Yaḥyā ibn Yaʿmar and al-Ḥajjāj in which the Quranic list is used to defend al-Ḥasan and al-Ḥusayn’s descent from Muhammad.",
+    "shia": "Nūr groups 6:85–87 and emphasizes righteousness and divine choice within these families, not automatic rank by lineage. Al-Mīzān’s 16:72 tradition 6 from al-ʿAyyāshī attributes to al-Ṣādiq a related argument for sons through daughters.",
+    "test": "Muslim 2404d separately names al-Ḥasan and al-Ḥusayn among the family summoned at 3:61. This supports who attended, while Ibn Kathīr’s argument and the Mīzān tradition address the meaning of descent. These are convergent propositions, not identical reports or proof of exclusive authority. Full routes of the genealogical debate still require audit.",
+    "editionNote": "Ibn Kathīr’s historical anecdote is reported in the commentary; the al-ʿAyyāshī material is cited through al-Mīzān, not collated against its manuscripts.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "6:85 · focal commentary",
+        "url": "https://quran.com/6:85/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "6:85 · focal commentary",
+        "url": "https://thaqalayn.com/quran/6/85"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · English digital edition",
+        "locator": "16:65–77 · traditions 6",
+        "url": "https://almizan.org/chapter-16-al-nahl/verses-65-77"
+      },
+      {
+        "name": "Muslim · Ṣaḥīḥ",
+        "locator": "Report 2404d · Saʿd ibn Abī Waqqāṣ · Mubahilah participants",
+        "url": "https://sunnah.com/muslim:2404d"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/descendants/"
+      },
+      {
+        "label": "Compare 6:84",
+        "href": "/quran/6/84/#tafsir"
+      },
+      {
+        "label": "Compare 16:72",
+        "href": "/quran/16/72/#tafsir"
+      },
+      {
+        "label": "Compare 3:61",
+        "href": "/quran/3/61/#tafsir"
+      },
+      {
+        "label": "Fāṭimah · biography",
+        "href": "/timeline/household/fatima/"
+      }
+    ]
+  },
+  "16:72": {
+    "checked": "2027-01-01",
+    "title": "Children, grandchildren and helpers",
+    "context": "16:72 enumerates ordinary family and material blessings alongside the question of gratitude. The word ḥafadah is interpreted in relation to children and assistance; it does not name a single family or institute succession.",
+    "sunni": "Ibn Kathīr presents grandchildren as one explanation transmitted from Ibn ʿAbbās and others, and preserves alternatives involving helpers, servants and relations by marriage. The broader family context is the basis of these readings.",
+    "shia": "Nūr’s section on 16:72 reports the range from al-Ṭabarī and explains the sense of prompt assistance cited from al-Mīzān. Al-Mīzān’s narrations 6–8 preserve differing readings; narration 6, attributed to al-Ṣādiq through al-ʿAyyāshī, includes daughters’ sons and applies this to Muhammad’s family.",
+    "test": "The lexical range is not a dispute over different Quran text. Muslim 2404d establishes the named family gathered for Mubahilah, not the exclusive meaning of ḥafadah. The Twelver argument can rebut a purely paternal restriction; moving from kinship to authority needs other evidence and the report’s transmission needs independent review.",
+    "editionNote": "Thaqalayn’s Nūr view was inaccessible during this check; the individual Al-Islam vol. 8 section 10 was read instead. Compare al-Mīzān’s three cited traditions without collapsing the variants.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "16:72 · focal commentary",
+        "url": "https://quran.com/16:72/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 8 · section 10 · 16:72",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-8/section-10-faithful-and-unfaithful-ones-compared"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · English digital edition",
+        "locator": "16:65–77 · traditions 6–8",
+        "url": "https://almizan.org/chapter-16-al-nahl/verses-65-77"
+      },
+      {
+        "name": "Muslim · Ṣaḥīḥ",
+        "locator": "Report 2404d · Mubahilah family",
+        "url": "https://sunnah.com/muslim:2404d"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/descendants/"
+      },
+      {
+        "label": "Compare 6:84",
+        "href": "/quran/6/84/#tafsir"
+      },
+      {
+        "label": "Compare 6:85",
+        "href": "/quran/6/85/#tafsir"
+      },
+      {
+        "label": "Compare 3:61",
+        "href": "/quran/3/61/#tafsir"
+      }
+    ]
+  },
+  "57:13": {
+    "checked": "2027-01-01",
+    "title": "Why the hypocrites cannot borrow light",
+    "context": "Following the believers’ light in 57:12, this verse presents a request from hypocrites, a refusal and a barrier separating mercy from punishment. 57:14 supplies the contrast between outward association and inward deception.",
+    "sunni": "Ibn Kathīr presents the scene as the consequence of actual faith and obedience to God. He transmits explanations in which the hypocrites’ apparent light fails; the commentarial details are reports explaining the scene rather than additional words of the verse.",
+    "shia": "Nūr relates the request to the failure to gain light during worldly life and discusses the wall as a visible expression of the prior division in conviction and action. Kāfī 1/4/13/5 applies the preceding verse’s light to Imams leading believers; it does not directly cite 57:13.",
+    "test": "The report is already linked to 24:35 and 57:12: this is a contextual comparison, not a new testimony or a direct explanation of the barrier. Both commentators stress accountability. Access to a guide cannot substitute for actual faith and conduct; the precise identity of the light needs distinct support.",
+    "editionNote": "The Arabic of Kāfī report 5 is the source of the adjacent application; do not extrapolate a grade or a quotation to this verse.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "57:13 · focal commentary",
+        "url": "https://quran.com/57:13/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "57:13 · focal commentary",
+        "url": "https://thaqalayn.com/quran/57/13"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/5 · adjacent application at 57:12",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/5"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/resurrection/"
+      },
+      {
+        "label": "Compare 57:12",
+        "href": "/quran/57/12/#tafsir"
+      },
+      {
+        "label": "Compare 66:8",
+        "href": "/quran/66/8/#tafsir"
+      },
+      {
+        "label": "Kāfī 1/4/13/5 · report audit",
+        "href": "/turath/reports/thaqalayn-1-4-13-5/"
+      }
+    ]
+  },
+  "66:8": {
+    "checked": "2027-01-01",
+    "title": "Sincere repentance and the prayer to complete light",
+    "context": "The verse shifts from the preceding warnings to a command addressed to believers: sincere repentance, hope of forgiveness, and a future prayer for the completion of light. Even those accompanying the Prophet ask God for forgiveness.",
+    "sunni": "Ibn Kathīr describes repentance as a decisive return that repairs earlier wrongdoing and relates the light to 57:12–13. He cites explanations that the believers ask for its preservation after witnessing the failure of the hypocrites’ light.",
+    "shia": "Nūr distinguishes preventive obedience from repentance after sin, and sets out regret, abandonment of sin, determination and restitution as components of sincere repentance. Its discussion connects light with belief and good actions. The adjacent application to Imams in Kāfī 1/4/13/5 is relevant through 57:12 only.",
+    "test": "The verse addresses repentance and dependence on God; neither this verse nor the adjacent Kāfī report directly identifies an Imam in 66:8. The shared image is not another chain or proof of automatic salvation from group membership. Specific interpretation would require a report actually addressing the wording here.",
+    "editionNote": "Nūr and Ibn Kathīr read the verse directly. Kāfī 1/4/13/5 is a related source, not evidence for a direct attribution at 66:8.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "66:8 · focal commentary",
+        "url": "https://quran.com/66:8/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English display",
+        "locator": "66:8 · focal commentary",
+        "url": "https://thaqalayn.com/quran/66/8"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and named grading",
+        "locator": "1/4/13/5 · related application at 57:12",
+        "url": "https://thaqalayn.com/ar/hadith/1/4/13/5"
+      }
+    ],
+    "related": [
+      {
+        "label": "Return to the thematic comparison",
+        "href": "/explore/resurrection/"
+      },
+      {
+        "label": "Compare 57:12",
+        "href": "/quran/57/12/#tafsir"
+      },
+      {
+        "label": "Compare 57:13",
+        "href": "/quran/57/13/#tafsir"
+      },
+      {
+        "label": "Kāfī 1/4/13/5 · report audit",
+        "href": "/turath/reports/thaqalayn-1-4-13-5/"
+      }
+    ]
   }
 }

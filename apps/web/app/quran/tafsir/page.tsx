@@ -14,6 +14,8 @@ const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.tes
 const reviewedSupplemental=new Set(close.flatMap(r=>r.note?.supplementalContext??[]).filter(r=>supplementalTafsir.some(s=>s.id===r.id&&/Verse locator|locator-only/i.test(s.note||""))).map(s=>s.id));
 const subjects=[
  ["Light, the unseen, inspiration and the promised future",["24:35","24:36","57:12","16:68","16:69","2:1","2:3","6:158","67:30","61:9"]],
+ ["Revealed light, double reward and prophetic character",["64:8","68:4","7:157","7:158","57:28","28:52","28:53","28:54","57:13","66:8"]],
+ ["Descent through a mother and prophetic families",["6:84","6:85","16:72"]],
  ["The Quran and the Twelve Imams · focal passages",["58:12","3:134","39:18","2:164","19:12","41:17","18:19","11:46"]],
  ["Debt, obligations and legal distinctions",["2:282","4:24","8:41","5:5","65:1","5:89"]],
  ["The Hour, Jesus and the Qāʾim",["7:187","4:159","43:61"]],
