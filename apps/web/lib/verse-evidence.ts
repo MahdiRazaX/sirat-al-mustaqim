@@ -7,6 +7,7 @@ import {topics} from "./topics";
 import {studies as themes} from "./theme-studies";
 import {chapters} from "./chapters";
 import notes from "./tafsir-readings.json";
+import imamNotes from "./imam-tafsir-readings.json";
 
 export interface CloseReading {
  checked?:string;editionNote?:string;title:string;context:string;sunni:string;shia:string;test:string;
@@ -14,7 +15,7 @@ export interface CloseReading {
  related?:{label:string;href:string}[];
  supplementalContext?:{id:string;checked:string;note:string}[];
 }
-export const notesByVerse:Record<string,CloseReading>=notes;
+export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes};
 const pairs=reportPairs();
 const approvedHost=(url:string)=>["thaqalayn.com","sunnah.com"].includes(new URL(url).hostname);
 

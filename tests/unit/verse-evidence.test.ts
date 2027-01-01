@@ -9,13 +9,15 @@ import {atVerse,notesByVerse,verseIndex} from "../../apps/web/lib/verse-evidence
 import {chapters} from "../../apps/web/lib/chapters";
 import {studies} from "../../apps/web/lib/theme-studies";
 import supplemental from "../../apps/web/lib/supplemental-sources.json";
+import imamNotes from "../../apps/web/lib/imam-tafsir-readings.json";
+import previousNotes from "../../apps/web/lib/tafsir-readings.json";
 
 test("the tafsir index counts each focal verse once and distinguishes related passages",()=>{
  const rows=verseIndex();
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,87);
+ assert.equal(rows.filter(r=>r.note).length,95);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -433,5 +435,31 @@ test("all remaining supplemental source leads have verse-specific readings witho
  const generic=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
  const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
  assert.equal(generic.filter(r=>!audited.has(r.id)).length,0);
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("eight Imam focal readings are new, bilateral, exact and preserve previous supplemental audits",()=>{
+ const refs=["58:12","3:134","39:18","2:164","19:12","41:17","18:19","11:46"] as const;
+ assert.equal(Object.keys(imamNotes).length,8);
+ assert.equal(Object.keys(previousNotes).length,87);
+ for(const ref of refs){
+  assert.ok(!Object.hasOwn(previousNotes,ref),ref);
+  const n=notesByVerse[ref];
+  assert.equal(n.checked,"2027-01-01");
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  assert.ok(n.sources.some(s=>s.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")));
+  assert.ok(n.related?.some(l=>l.href.startsWith("/book/imams/#")));
+  assert.ok(n.related?.some(l=>l.href.startsWith("/timeline/household/")));
+  assert.equal(new Set(n.related?.map(l=>l.href)).size,n.related?.length);
+  assert.equal(verseIndex().filter(r=>r.ref===ref&&r.note).length,1);
+ }
+ assert.match(notesByVerse["58:12"].test,/ḥasan gharīb.*ḍaʿīf.*neither proves the ten-dirham detail/);
+ assert.match(notesByVerse["3:134"].test,/not independent corroboration/);
+ assert.match(notesByVerse["39:18"].test,/mursal.*did not select/);
+ assert.match(notesByVerse["2:164"].test,/same report.*not separate witnesses/);
+ assert.match(notesByVerse["19:12"].test,/weak according to the prevailing view.*two independent routes/);
+ assert.match(notesByVerse["41:17"].test,/without a named transmission chain/);
+ assert.match(notesByVerse["18:19"].test,/letter does not cite 18:19/);
+ assert.match(notesByVerse["11:46"].test,/not a literal prediction/);
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });

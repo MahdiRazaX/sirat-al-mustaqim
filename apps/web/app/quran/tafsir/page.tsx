@@ -13,6 +13,7 @@ const supplementalTafsir=supplemental.filter(r=>r.kind==="Tafsir");
 const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.test(r.note||"")).length;
 const reviewedSupplemental=new Set(close.flatMap(r=>r.note?.supplementalContext??[]).filter(r=>supplementalTafsir.some(s=>s.id===r.id&&/Verse locator|locator-only/i.test(s.note||""))).map(s=>s.id));
 const subjects=[
+ ["The Quran and the Twelve Imams · focal passages",["58:12","3:134","39:18","2:164","19:12","41:17","18:19","11:46"]],
  ["Debt, obligations and legal distinctions",["2:282","4:24","8:41","5:5","65:1","5:89"]],
  ["The Hour, Jesus and the Qāʾim",["7:187","4:159","43:61"]],
  ["Oppression, justice, allegiance and lineage",["28:4","5:56","4:40","4:97","48:10","33:5"]],
