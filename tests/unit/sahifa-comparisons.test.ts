@@ -14,15 +14,15 @@ const cases=[
  ["sahifa-farewell-ramadan","2:183","760a","disputed calendar calculation"],
  ["sahifa-arafah","42:11","6357","grammar of address"]
 ] as const;
-test("Eight existing Ṣaḥīfah guides have independent comparisons and precise source limits",()=>{
- for(const [id,verse,number,limitation] of cases){
+test("Eight existing Ṣaḥīfah guides have source-specific comparisons and precise source limits",()=>{
+ for(const [i,[id,verse,number,limitation]] of cases.entries()){
   const c=closeReadings.guides[id],g=researchGuides.find(g=>g.id===id);
   assert.ok(g?.verses.includes(verse),id);
   assert.equal(c.reviewedOn,"1 January 2027");
   assert.equal(c.sources[0].url,g?.url);
   assert.match(c.sources[0].locator,/Prayer \d+, §§/);
   assert.match(c.sources[1].url,/^https:\/\/thaqalayn\.com\/duas\/sahifa-sajjadiya-/);
-  assert.match(c.sources[1].locator,/Segments? \d+/);
+  assert.ok(c.sources[1].locator.includes(["3–14","14–16","17–23","3–14","65–71","20–29","88–95","104–108"][i]),id);
   assert.ok(c.sources.some(s=>s.url.startsWith("https://sunnah.com/")&&s.url.endsWith(number)),id);
   assert.ok(c.challenge.includes(limitation),id);
   assert.ok(guidesByPerson.sajjad.includes(id),id);
