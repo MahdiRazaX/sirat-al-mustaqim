@@ -205,7 +205,7 @@ for(const width of [320,390,1280,1440]){
   await annual.getByRole("link",{name:/17 Rabi al-Awwal/}).click();
   await expect(page).toHaveURL(/\/calendar\/prophet-birth\/$/);
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(22);
+  await expect(page.locator(".dl-index a")).toHaveCount(28);
   await page.locator("#dl-q").fill("32:24");
   await page.locator('.dl-index a[href="/dalalah/context-32-24/"]').click();
   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
@@ -881,5 +881,12 @@ for(const width of [320,390,1280,1440]){
    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
    await page.locator('.fw-back a[href="/dalalah/"]').click();
   }
+  await page.locator('.dl-index a[href="/dalalah/context-5-8/"]').click();
+  await page.getByText("Further sources and challenges",{exact:true}).click();
+  await page.locator('details a[href="/turath/reports/thaqalayn-2-1-136-5/"]').click();
+  await expect(page.locator("#transmission-audit")).toBeVisible();
+  await expect(page.locator("main")).toContainText("Mirʾāt 10/298");
+  await expect(page.locator("#transmission-audit a[href='/quran/5/8/#tafsir']")).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }

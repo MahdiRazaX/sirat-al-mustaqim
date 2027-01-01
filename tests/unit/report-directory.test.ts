@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,61);
+  assert.equal(transmissionAudits.size,65);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -298,4 +298,23 @@ test("intercession and incomparability reports distinguish later selection, disp
  assert.deepEqual(findReports("٣٤٦١","Sunni","context-5-99","notes").map(x=>x.id),[convey.id]);
  const contextual=findReports("٢٠:١٠٩","","context-20-109","notes");
  assert.ok(contextual.some(x=>x.id===intercede.id)&&contextual.some(x=>x.id===prayer.id));
+});
+
+test("justice reports retain the named grades, group scope and shared Companion route",()=>{
+ const ids=["thaqalayn-2-1-72-3","thaqalayn-2-1-136-5","muslim-1827","bukhari-2587"];
+ for(const id of ids){
+  const r=byId.get(id)!;
+  assert.ok(r.audit&&r.routes.length&&r.audit.grade&&r.audit.test,id);
+  assert.ok(r.audit.parallels.every(k=>k!==id&&byId.has(k)),id);
+  assert.ok(r.audit.sources.length===4);
+ }
+ const [mutual,warning,just,gift]=ids.map(id=>byId.get(id)!);
+ assert.match(mutual.audit!.grade!,/muwaththaq ka-l-ṣaḥīḥ.*9\/11.*ṣaḥīḥ/);
+ assert.match(warning.audit!.grade!,/ḍaʿīf.*10\/298/);
+ assert.equal(warning.routes[0].length,7);
+ assert.equal(just.routes.length,3);
+ assert.ok(just.routes.every(r=>r.slice(1).join("|")===just.routes[0].slice(1).join("|")));
+ assert.match(just.audit!.limit,/not three independent Companion witnesses/);
+ assert.match(gift.audit!.limit,/not another independent event witness/);
+ assert.deepEqual(findReports("٢/١/١٣٦/٥","Twelver Shia","","notes").map(r=>r.id),[warning.id]);
 });
