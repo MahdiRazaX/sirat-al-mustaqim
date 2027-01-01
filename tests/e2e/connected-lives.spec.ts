@@ -4,6 +4,41 @@ import catalogue from "../../research/editions/catalogue.json";
 import updates from "../../research/editions/updates.json";
 import {validUpdates} from "../../apps/web/lib/research-updates";
 
+for(const width of [320,390,1280,1440]){
+ test("Read a dedicated prophetic comparison and preserve its limits at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/prophets/ishaq/");
+  await page.locator('a[href="/prophets/husayn/?path=ishaq"]').click();
+  const path=page.getByLabel("Reading path");
+  await expect(path).toHaveValue("ishaq");
+  await expect(page.getByRole("status")).toContainText("1 of 26 questions");
+  await expect(page.locator(".hg-item")).toContainText("not two independent Companion witnesses");
+  await expect(page.locator('.hg-item a[href="https://sunnah.com/ibnmajah:144"]')).toBeVisible();
+  await expect(page.locator('.hg-item a[href="/quran/37/113/"]')).toBeVisible();
+  await expect(page.locator('.hg-ranges')).toContainText("Quran passages");
+  for(const [id,claim,href] of [
+   ["adam","self-defence","https://thaqalayn.com/quran/5/28"],
+   ["salih","not al-Ḥusayn","https://thaqalayn.com/quran/91/14"],
+   ["lut","individual responsibility","https://quran.com/11:81/tafsirs/en-tafisr-ibn-kathir"],
+   ["dhul-kifl","full page could not be opened","https://thaqalayn.com/quran/21/85"],
+   ["alyasa","distinct from designation","https://thaqalayn.com/quran/6/86"]
+  ] as const){
+   await path.selectOption(id);
+   await expect(page.locator(".hg-item")).toContainText(claim);
+   await expect(page.locator('.hg-item a[href="'+href+'"]').first()).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  }
+  await path.selectOption("shith");
+  await expect(page.getByRole("status")).toContainText("0 of 26 questions");
+  await expect(page.locator(".hg-pending")).toContainText("Open research question");
+  await expect(page.locator('.hg-start a[href="/book/prophets/#shith"]')).toBeVisible();
+  await page.getByRole("button",{name:"Show all"}).click();
+  await expect(page.getByRole("status")).toContainText("26 of 26 questions");
+  await expect(path.locator("option")).toHaveCount(32);
+ });
+}
+
 for(const width of [320,390,768,1440]){
  test("Find a person and follow the evidence at "+width,async({page})=>{
   await page.setViewportSize({width,height:870});

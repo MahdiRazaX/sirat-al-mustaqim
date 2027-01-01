@@ -8,10 +8,11 @@ import {evidenceItems} from "../../../lib/prophet-evidence";
 import {Passage} from "../passage";
 
 const categories=Array.from(new Set(evidenceItems.map(e=>e.kind)));
-const themes=readingPaths.slice(18);
+const themes=readingPaths.filter(p=>["water","migration","night","shirt","sacrifice","loyalty"].includes(p.id));
+const further=readingPaths.filter(p=>["hurr","pregnancy"].includes(p.id));
 const groups=[
- {label:"Prophets and figures",items:readingPaths.slice(0,16)},
- {label:"Further passages",items:readingPaths.slice(16,18)},
+ {label:"Prophets and figures",items:readingPaths.filter(p=>!themes.includes(p)&&!further.includes(p))},
+ {label:"Further passages",items:further},
  {label:"Across the stories",items:themes}
 ];
 
@@ -62,7 +63,8 @@ export default function Guide({initial,names}:{initial:string;names:Record<strin
       <summary>Quran passages · {furtherPassages[path].length}</summary>
       <ul className="prophet-sources">{furtherPassages[path].map(ref=><Passage key={ref} value={ref}/>)}</ul>
      </details>}
-     {!rows.length&&<p className="hg-pending">{current.id==="salih"?"The account of a calf in a prayer attributed to al-Ḥusayn is examined in the illustrated book. Its precise wording and chain remain open.":"Open research question. No specific transmitted connection to al-Ḥusayn is established here."}</p>}
+    {current.id==="salih"&&<p className="hg-pending">The separate account of a calf in a prayer attributed to al-Ḥusayn is examined in the illustrated book. Its precise wording and chain remain open.</p>}
+    {!rows.length&&<p className="hg-pending">Open research question. No specific transmitted connection to al-Ḥusayn is established here.</p>}
     </section>}
     {rows.map((e,i)=><details className="hg-item" key={e.id} open={i===0}>
      <summary><span className="prophet-label">{e.kind} · {e.verses[0]}</span><span>{e.title}</span></summary>

@@ -77,7 +77,7 @@ export const storyChapters: BookChapter[] = [
     reflection: "The passage leaves the father with his son alive. The reported conversation asks whether a father spared that loss can still feel its full weight for a child born far beyond his lifetime.",
     limit: "The verses describing the dream give no name for the son. The report’s exchange concerns grief and its reward. Its attribution requires further scrutiny before drawing a theological conclusion about the ransom itself.",
     sources: [["Ibn Kathīr · Abridged commentary on 37:107 · the ram and the identity of the son", "https://quran.com/37:107/tafsirs/en-tafisr-ibn-kathir"]],
-    studies: [], related: ["PH-IBR-01"]
+    studies: [], related: ["PH-IBR-01","PH-ISH-01"]
   },
   {
     id: "ismail-promise",
