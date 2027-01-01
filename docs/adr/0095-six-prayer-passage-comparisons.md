@@ -4,7 +4,7 @@ Date: 2027-01-01 Toronto. Original AI analysis; independent scholarly review pen
 
 ## Decision
 
-Add selected source-specific comparisons to six existing guides, not new index links or corpus copies. The original fifteen Dua guides now have comparisons; selected guide comparisons rise from 14 to 20 (including two book guides and two ziyarat). Existing guide attribution, text licence, Quran, 100 assessments, report records and daily feed remain unchanged.
+Add selected source-specific comparisons to six existing guides, not new index links or corpus copies. The original sixteen Dua guides now have comparisons; selected guide comparisons rise from 14 to 20 (including two book guides and two ziyarat). Existing guide attribution, text licence, Quran, 100 assessments, report records and daily feed remain unchanged.
 
 | Guide | Direct Sunni / Twelver tafsir pair | Early or Arabic witness, scope and challenge |
 | --- | --- | --- |
@@ -19,4 +19,4 @@ Each original guide has source links, specific locator and distinction between Q
 
 ## Acceptance
 
-Verify source pair, report destination, challenge, existing guide navigation, verse and Mizan links for all six, as well as the complete 15-guide boundary. Responsive browser cases at 320/390/1280/1440. Protected and public release must preserve the licensed snapshot and all 100 assessments per ADR 0044. No automatic score increase.
+Verify source pair, report destination, challenge, existing guide navigation, verse and Mizan links for all six, as well as the complete 16-guide boundary. Responsive browser cases at 320/390/1280/1440. Protected and public release must preserve the licensed snapshot and all 100 assessments per ADR 0044. No automatic score increase.

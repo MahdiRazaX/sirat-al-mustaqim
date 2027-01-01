@@ -40,9 +40,9 @@ const prayerCases=[
  ["dua-iftitah","15:49","https://sunnah.com/bukhari:6469","not establish a fully independent chain"],
  ["dua-abu-hamza","1:5","https://sunnah.com/tirmidhi/37/102","not settle every case"]
 ] as const;
-test("All fifteen original Dua guides now have substantive passage-level comparisons",()=>{
+test("All sixteen original Dua guides now have substantive passage-level comparisons",()=>{
  const original=researchGuides.filter(g=>g.category==="Dua"&&(g.id.startsWith("dua-")||/^sahifa-[a-z]/.test(g.id)));
- assert.equal(original.length,15);
+ assert.equal(original.length,16);
  assert.ok(original.every(g=>closeReadings.guides[g.id]));
  for(const [id,ref,report,limit] of prayerCases){
   const guide=original.find(g=>g.id===id),c=closeReadings.guides[id];
