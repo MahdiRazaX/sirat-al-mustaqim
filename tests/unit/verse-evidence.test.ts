@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,53);
+ assert.equal(rows.filter(r=>r.note).length,59);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -189,7 +189,7 @@ test("new contextual readings preserve distinctions between moral conduct, histo
  const locatorOnly=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
  const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
  assert.equal(locatorOnly.length,77);
- assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,41);
+ assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,47);
  for(const ref of refs){
   const n=notesByVerse[ref];
   assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
@@ -323,4 +323,24 @@ test("the opening prayer and related ethical readings separate six focal verses 
  assert.match(notesByVerse["2:177"].test,/neither sets a universal one-third rule/);
  assert.match(notesByVerse["2:186"].test,/marfūʿ.*mursal/);
  assert.match(notesByVerse["39:53"].test,/ḍaʿīf.*did not select/);
+});
+
+test("purification, prayer and fasting readings retain exact locators, alternative edition and independent-witness limits",()=>{
+ const refs=["4:43","17:78","4:101","4:102","73:20","2:187"];
+ for(const ref of refs){
+  const n=notesByVerse[ref],id=(["4:102","73:20"].includes(ref)?"almizan-":"tebyan-")+ref.replace(":","-");
+  const s=supplemental.find(x=>x.id===id)!;
+  assert.ok(s&&n.sources.some(x=>x.url===s.url));
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  assert.equal(n.supplementalContext?.[0].id,id);
+  assert.equal(n.checked,"2027-01-01");
+  assert.match(n.supplementalContext?.[0].note??"",/^In-context Arabic reading/);
+ }
+ assert.match(notesByVerse["4:43"].test,/does not provide a continuous separate route/);
+ assert.match(notesByVerse["17:78"].test,/not three prayers/);
+ assert.match(notesByVerse["4:101"].supplementalContext![0].note,/registered.*inaccessible/);
+ assert.ok(notesByVerse["4:101"].sources.some(x=>x.url.includes("najafdesertlibrary.com")&&x.locator.includes("p. 307")));
+ assert.match(notesByVerse["4:102"].test,/not two routes to a single event/);
+ assert.match(notesByVerse["73:20"].test,/not a second direct testimony/);
+ assert.match(notesByVerse["2:187"].test,/not independent transmissions/);
 });

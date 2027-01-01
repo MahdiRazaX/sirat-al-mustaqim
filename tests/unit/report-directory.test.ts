@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,65);
+  assert.equal(transmissionAudits.size,74);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -317,4 +317,33 @@ test("justice reports retain the named grades, group scope and shared Companion 
  assert.match(just.audit!.limit,/not three independent Companion witnesses/);
  assert.match(gift.audit!.limit,/not another independent event witness/);
  assert.deepEqual(findReports("٢/١/١٣٦/٥","Twelver Shia","","notes").map(r=>r.id),[warning.id]);
+});
+
+test("practice reports distinguish event witnesses, convergence, exact grades and abbreviated collection paths",()=>{
+ const ids=["bukhari-338","thaqalayn-3-1-40-1","thaqalayn-3-1-40-4","muslim-705d","thaqalayn-3-4-9-1","thaqalayn-34-1-30-1","muslim-686a","thaqalayn-34-1-59-1","thaqalayn-43-2-7-12"];
+ const topics=["dry-ablution","combined-prayers","travel-prayer"],refs=["4:43","17:78","4:101"];
+ for(const [i,id] of ids.entries()){
+  const r=byId.get(id)!;
+  assert.ok(r.audit&&r.routes.length&&r.audit.grade&&r.audit.test,id);
+  assert.equal(r.audit.context.verse,refs[Math.floor(i/3)]);
+  assert.ok(r.audit.parallels.every(k=>k!==id&&byId.has(k)),id);
+  assert.ok(r.audit.sources.length>=2&&r.audit.sources.every(s=>s.url.startsWith("https://")));
+  assert.ok(findReports(refs[Math.floor(i/3)],"",topics[Math.floor(i/3)],"notes").some(s=>s.id===id));
+  for(const n of r.audit.shared??[])assert.ok(r.routes.filter(t=>t.includes(n)).length>1,n);
+ }
+ const [b,d,a,m,c,t,j,p,s]=ids.map(id=>byId.get(id)!);
+ assert.match(b.audit!.limit,/shared historical subject/);
+ assert.match(d.audit!.grade!,/ḥasan or muwaththaq.*13\/171/);
+ assert.equal(a.routes.length,2);
+ assert.deepEqual(a.routes[0].slice(-2),a.routes[1].slice(-2));
+ assert.match(a.audit!.grade!,/first ṣaḥīḥ, second ḥasan.*13\/174/);
+ assert.equal(m.routes.length,4);
+ assert.ok(m.routes.every(r=>r.slice(-4).join("|")===m.routes[0].slice(-4).join("|")));
+ assert.match(c.audit!.grade!,/muwaththaq.*15\/51/);
+ assert.equal(t.routes[0][0],"Collection-side route not displayed");
+ assert.equal(j.routes.length,4);
+ assert.match(j.audit!.limit,/digital discrepancy is not evidence of deliberate alteration/);
+ assert.equal(p.routes[0][0],"Collection-side route not displayed");
+ assert.match(s.audit!.grade!,/ṣaḥīḥ.*3\/334/);
+ assert.deepEqual(findReports("٤٣/٢/٧/١٢","Twelver Shia","","chains").map(r=>r.id),[s.id]);
 });

@@ -3295,5 +3295,436 @@
         "href": "/timeline/household/sadiq/"
       }
     ]
+  },
+  "4:43": {
+    "title": "Purification when water is unavailable",
+    "context": "Following the accountability passage, 4:43 addresses conscious prayer, ritual impurity and substitution when water cannot be used or found. The words establish the religious exception; the reports clarify its manner. This is comparative religious history, not an individual ruling.",
+    "sunni": "Ibn Kathīr places the intoxication restriction before the fuller prohibition in 5:90–91 and understands the passing-through exception in relation to mosques. He cites competing accounts about mosque doors, preferring the Abū Bakr version and reading succession into it; that inference is not the wording of 4:43. His discussion of tayammum gives a practical example from ʿAmmār.",
+    "shia": "Nūr reads conscious prayer, washing and dry purification as distinct requirements and accommodation. Al-Ṭūsī discusses both travel and passage through mosques, preferring the latter for the earlier clause because dry purification is already addressed later. He interprets contact with women as intercourse and records a contrary literal-contact interpretation.",
+    "test": "Bukhārī 338 transmits ʿAmmār’s recollection through ʿAbd al-Raḥmān ibn Abzā; al-Kāfī 3/1/40/4 has two routes converging at Abū Ayyūb al-Khazzāz, who asks al-Ṣādiq and reports his demonstration after the ʿAmmār story. Al-Majlisī assigns the first ṣaḥīḥ and the second ḥasan (Mirʾāt 13/174); al-Behbūdī selects it as ṣaḥīḥ (1/205). The two collections support the same general account, but share ʿAmmār as the named historical subject; the latter does not provide a continuous separate route back to him. Al-Kāfī 3/1/40/1 is a separate demonstration attributed to al-Bāqir; Mirʾāt 13/171 says ḥasan or muwaththaq, al-Behbūdī ṣaḥīḥ (1/205). Compare hand and forehead wording before equating all details. The mosque-door dispute needs its own variant analysis.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:43 · surrounding commentary",
+        "url": "https://quran.com/4:43/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, §7 · 4:43 · purification",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-7-surah-nisa-verses-36-50"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Arabic digital edition",
+        "locator": "Quran 4:43 · surrounding discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=tebyan&ch=4&vr=43"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "338 · Book 7, report 5 · ʿAmmār’s account",
+        "url": "https://sunnah.com/bukhari:338"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "3/1/40/4 · al-Ṣādiq, two routes",
+        "url": "https://thaqalayn.com/hadith/3/1/40/4"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "3/1/40/1 · al-Bāqir’s demonstration",
+        "url": "https://thaqalayn.com/hadith/3/1/40/1"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "tebyan-4-43",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: al-Ṭūsī explicitly gives both interpretations of the passing-through clause, accepts the mosque reading, records sleep versus intoxication interpretations, and prefers intercourse for lāmastum. This is the author’s jurisprudential choice, not a claim that the contrary readings never circulated."
+      }
+    ],
+    "related": [
+      {
+        "label": "Mizan · dry ablution",
+        "href": "/mizan/dry-ablution/"
+      },
+      {
+        "label": "ʿAmmār’s recollection",
+        "href": "/turath/reports/bukhari-338/"
+      },
+      {
+        "label": "Compare al-Ṣādiq’s report",
+        "href": "/turath/reports/thaqalayn-3-1-40-4/"
+      },
+      {
+        "label": "Al-Bāqir’s demonstration",
+        "href": "/turath/reports/thaqalayn-3-1-40-1/"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      },
+      {
+        "label": "Imam al-Bāqir",
+        "href": "/timeline/household/baqir/"
+      },
+      {
+        "label": "Prayer during travel",
+        "href": "/quran/4/101/#tafsir"
+      }
+    ]
+  },
+  "17:78": {
+    "title": "Five prayers and the scope of the time windows",
+    "context": "The verse follows threats and proposed displacement and introduces the prayer command before the night devotion of 17:79. Its two broad intervals and separately named dawn recitation do not themselves enumerate every time boundary or unit of prayer.",
+    "sunni": "Ibn Kathīr identifies the solar decline as midday, naming al-Bāqir among authorities who share that interpretation. He reads four obligatory prayers in the interval and dawn as the fifth, deriving specific times from transmitted Prophetic practice. The darkness expression has variant explanations in his discussion; the dawn witness reports concern angels.",
+    "shia": "Nūr also reads the solar decline as noon and favors midnight for the end of the darkness interval. It expressly distinguishes the general Quranic outline from details learned through the Prophet and Imams. Al-Ṭūsī records midday and sunset interpretations of dulūk, with the former attributed to al-Bāqir and al-Ṣādiq; he rejects treating the whole interval as proof of the time of one individual prayer.",
+    "test": "Muslim 705d reports Ibn ʿAbbās on combining two pairs in Medina without fear or rain, explaining the act as avoidance of hardship. Its two threads converge at al-Aʿmash and the same Companion. Al-Kāfī 3/4/9/1 transmits al-Ṣādiq’s attribution of similar conduct without a special cause through Zurārah and Ibn Bukayr; al-Majlisī calls it muwaththaq (Mirʾāt 15/51), while al-Behbūdī did not select it. These are separately presented traditions with convergent substance, but the Imam’s report does not identify his source for the event. Al-Faqīh 34/1/30/1 explicitly attributes the five-prayer interpretation to al-Bāqir via Zurārah; al-Behbūdī did not select this version and its collection-side route is abbreviated. Five obligations are not three prayers; evidence for sometimes combining obligations is not proof of identical preferred times or a requirement always to combine them.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "17:78 · surrounding commentary",
+        "url": "https://quran.com/17:78/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 8, §9 · 17:78 · prayer times",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-8/section-9-times-prayer-and-midnight-prayer"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Arabic digital edition",
+        "locator": "Quran 17:78 · surrounding discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=tebyan&ch=17&vr=78"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "705d · Book 6, report 64 · combined prayers",
+        "url": "https://sunnah.com/muslim:705d"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "3/4/9/1 · al-Ṣādiq’s explanation",
+        "url": "https://thaqalayn.com/hadith/3/4/9/1"
+      },
+      {
+        "name": "Man lā yaḥḍuruhu al-Faqīh",
+        "locator": "34/1/30/1 · five obligations and verse interpretation",
+        "url": "https://thaqalayn.com/hadith/34/1/30/1"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "tebyan-17-78",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: the grouped 17:76–78 passage records competing senses of dulūk, variant descriptions of nightfall, the four-plus-one reading and al-Ṭūsī’s explicit reservation about treating the entire interval as the duration of one prayer."
+      }
+    ],
+    "related": [
+      {
+        "label": "Mizan · combined prayers",
+        "href": "/mizan/combined-prayers/"
+      },
+      {
+        "label": "Ibn ʿAbbās’s account",
+        "href": "/turath/reports/muslim-705d/"
+      },
+      {
+        "label": "Al-Ṣādiq’s account",
+        "href": "/turath/reports/thaqalayn-3-4-9-1/"
+      },
+      {
+        "label": "Al-Bāqir’s verse explanation",
+        "href": "/turath/reports/thaqalayn-34-1-30-1/"
+      },
+      {
+        "label": "Imam al-Bāqir",
+        "href": "/timeline/household/baqir/"
+      },
+      {
+        "label": "Night devotion",
+        "href": "/quran/73/20/#tafsir"
+      }
+    ]
+  },
+  "4:101": {
+    "title": "The travel concession and whether shortening is obligatory",
+    "context": "After the passage on migration, 4:101 explicitly addresses shortening in the context of travel and fear. The text states absence of blame. Whether this applies to safe travel and whether the shortened prayer is mandatory under specified conditions are two distinct questions.",
+    "sunni": "Ibn Kathīr treats fear as the prevalent context rather than a continuing prerequisite, adducing Yaʿlā’s exchange with ʿUmar and Ibn ʿUmar’s appeal to Prophetic practice in safety. He names a two-unit form of the originally four-unit prayer and attributes evaluations of the ʿUmar report to al-Tirmidhī and Ibn al-Madīnī.",
+    "shia": "Nūr argues that removal of blame can accompany an obligation and allows either the usual-context reading or an initially limited rule later extended. Al-Ṭūsī explicitly distinguishes the apparently permissive language from the Twelver rule of a different obligatory form for a qualified traveler; he preserves reports favoring fear-only and alternative meanings.",
+    "test": "Muslim 686a gives Yaʿlā ibn Umayyah’s question to ʿUmar, whose reply attributes the concession to the Prophet. Ibn Kathīr and al-Ṭūsī reuse this report; neither commentary is another eyewitness. Tahdhīb 43/2/7/12 attributes a distinction between travel and fear to al-Bāqir through Zurārah and Ḥarīz; al-Ghaffārī grades it ṣaḥīḥ (3/334), al-Behbūdī did not select it. Al-Faqīh 34/1/59/1 attributes to al-Bāqir the analogy of the permission language in 2:158 with obligatory pilgrimage practice. Its named interlocutors are Zurārah and Muḥammad ibn Muslim; the displayed chain begins with an abbreviated attribution and al-Behbūdī did not select it. The Twelver mandatory form has a specific interpretive argument, not merely the word permitted. These records do not settle all disputed journey distances, exemptions or the legal force of every Sunni position.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:101 · surrounding commentary",
+        "url": "https://quran.com/4:101/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, §15 · 4:101 · travel prayer",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-15-surah-nisa-verses-101-104-cut-short-prayer-while-travelling"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Arabic digital edition",
+        "locator": "Quran 4:101 · registered locator (unavailable in this check)",
+        "url": "https://holyquran.net/tafseer/view.php?book=tebyan&ch=4&vr=101"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Najaf Desert Library digital edition",
+        "locator": "Vol. 3, p. 307 · interpretation of 4:101",
+        "url": "https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D8%A7%D9%86-%D9%81%D9%8A-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86/v/3/p/307"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · beta Sunnah.com",
+        "locator": "686a · Book 6, report 4 · Arabic Yaʿlā attribution",
+        "url": "https://beta.sunnah.com/muslim:686a"
+      },
+      {
+        "name": "Tahdhīb al-Aḥkām",
+        "locator": "43/2/7/12 · vol. 3 p. 334 · safe travel and fear",
+        "url": "https://thaqalayn.com/hadith/43/2/7/12"
+      },
+      {
+        "name": "Man lā yaḥḍuruhu al-Faqīh",
+        "locator": "34/1/59/1 · analogy to 2:158",
+        "url": "https://thaqalayn.com/hadith/34/1/59/1"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "tebyan-4-101",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading via alternate edition: al-Tibyān vol. 3, p. 307 explicitly contrasts the grammatical appearance of permission with the Twelver obligation, preserves rival interpretations and cites Yaʿlā’s exchange. The registered holyquran.net 4:101 locator was inaccessible at this check; the independently opened Najaf Desert Library page is the actual source read; no edition-identity assertion."
+      }
+    ],
+    "related": [
+      {
+        "label": "Mizan · travel prayer",
+        "href": "/mizan/travel-prayer/"
+      },
+      {
+        "label": "Yaʿlā and ʿUmar",
+        "href": "/turath/reports/muslim-686a/"
+      },
+      {
+        "label": "Al-Bāqir on the two situations",
+        "href": "/turath/reports/thaqalayn-43-2-7-12/"
+      },
+      {
+        "label": "Al-Bāqir’s analogy",
+        "href": "/turath/reports/thaqalayn-34-1-59-1/"
+      },
+      {
+        "label": "Imam al-Bāqir",
+        "href": "/timeline/household/baqir/"
+      },
+      {
+        "label": "Prayer under danger",
+        "href": "/quran/4/102/#tafsir"
+      }
+    ],
+    "editionNote": "The opened beta Sunnah.com English heading gives Yahya b. Umayya, but the Arabic names Yaʿlā ibn Umayyah, consistent with the two commentaries. This is a digital translation discrepancy, not evidence of a change in the Arabic report. The original al-Tibyān locator did not open; the alternate Arabic edition at vol. 3, p. 307 was consulted."
+  },
+  "4:102": {
+    "title": "Prayer under danger and continuity of worship",
+    "context": "The conditional address to the Prophet describes a historical situation of danger. The next verse requires remembrance and restoration of regular prayer when secure. The concern here is what the religious exception means, not guidance on combat.",
+    "sunni": "Ibn Kathīr discusses multiple forms of prayer during danger and distinguishes congregational and individual forms. He records disagreement over the reduced number of units, including the opinion attributed to Ibn ʿAbbās. The passage cannot be read as one universal number for every circumstance.",
+    "shia": "Nūr recounts an occasion associated with al-Ḥudaybiyyah in 6 AH and emphasizes the continuity of prayer. Al-Mīzān treats the Prophet-led congregation as an illustrative case; he connects the following verse with the continuing obligation rather than a universal arrangement for every danger, and collects other occasion traditions including ʿUsfān.",
+    "test": "Bukhārī 942, via Shuʿayb, al-Zuhrī, Sālim and Ibn ʿUmar, describes a Prophetic prayer in Najd. It does not date the revelation or identify the Hudaybiyyah incident. Tahdhīb 43/2/7/10, via Abān ibn ʿUthmān and Zurārah from al-Ṣādiq, specifies the sunset prayer as a separate ritual case; al-Ghaffārī grades the report muwaththaq ka-l-ṣaḥīḥ (3/333), while al-Behbūdī did not select it. These are different reported settings and propositions, not two routes to a single event. Establishing the exact occasion would require collation of the occasion reports and their chronology; common worship principles do not establish all historical details.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:102 · surrounding commentary",
+        "url": "https://quran.com/4:102/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, §15 · 4:102 · prayer in danger",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-15-surah-nisa-verses-101-104-cut-short-prayer-while-travelling"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "Quran 4:102 · surrounding discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=4&vr=102"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "942 · Book 12, report 1 · Ibn ʿUmar’s account",
+        "url": "https://sunnah.com/bukhari:942"
+      },
+      {
+        "name": "Tahdhīb al-Aḥkām",
+        "locator": "43/2/7/10 · vol. 3 p. 333 · distinct ritual case",
+        "url": "https://thaqalayn.com/hadith/43/2/7/10"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-4-102",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: the digital locator redirects to 4:101–104. Al-Ṭabāṭabāʾī connects the examples of prayer to the obligation that remains in 4:103, while his narrative section juxtaposes the Hudaybiyyah, ʿUsfān and other reports. They are attributed accounts, not a resolved chronology."
+      }
+    ],
+    "related": [
+      {
+        "label": "Safe travel and shortening",
+        "href": "/quran/4/101/#tafsir"
+      },
+      {
+        "label": "Related Mizan question · travel prayer",
+        "href": "/mizan/travel-prayer/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      },
+      {
+        "label": "Night devotion",
+        "href": "/quran/73/20/#tafsir"
+      }
+    ]
+  },
+  "73:20": {
+    "title": "Night devotion: relief, chronology and obligation",
+    "context": "The closing verse of al-Muzzammil returns to the opening night vigil and acknowledges different durations and the difficulty of precisely reckoning them. It then names other continuing duties. Easing one requirement does not on its own repeal the others.",
+    "sunni": "Ibn Kathīr interprets recitation here as night prayer and the easing as removal of the earlier compulsory night vigil for the community. He holds the whole surah to be Meccan, interpreting the reference to later conflict as anticipatory and noting the possible Meccan origin of alms before later specification.",
+    "shia": "Nūr stresses manageable worship, continuing daily duties, charity and forgiveness. Al-Mīzān prefers a Medinan date for the closing verse in view of alms and conflict; he distinguishes relief in duration from invalidating the earlier practice, and distinguishes the Prophet’s apparent obligation from the recommended practice of believers. He also preserves reports describing abrogation.",
+    "test": "Muslim 746a presents ʿĀʾishah’s account through Saʿd ibn Hishām, Zurārah and Qatādah. She describes roughly a year between the opening command and easing, after which night devotion became voluntary; Ibn ʿAbbās’s reported assent at the end is not a second direct testimony from him. Tahdhīb 43/2/1/87 attributes to al-Ṣādiq, via al-Ḥalabī and Ḥammād ibn ʿUthmān, an accommodation of night worship on a journey. Al-Ghaffārī grades it ṣaḥīḥ (3/249); al-Behbūdī did not select it. That report is evidence for later teaching about accommodation, not a witness to the date of 73:20. The date and the technical sense of abrogation remain separate questions; the two commentators disagree about chronology.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "73:20 · surrounding commentary",
+        "url": "https://quran.com/73:20/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 18 · chapter 73, verse 20 · night vigil",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-18/surah-al-muzzammil-chapter-73"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "Quran 73:20 · surrounding discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=73&vr=20"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "746a · Book 6, report 168 · ʿĀʾishah’s recollection",
+        "url": "https://sunnah.com/muslim/6/168"
+      },
+      {
+        "name": "Tahdhīb al-Aḥkām",
+        "locator": "43/2/1/87 · vol. 3 p. 249 · accommodation",
+        "url": "https://thaqalayn.com/hadith/43/2/1/87"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-73-20",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: al-Mīzān argues from the obligatory alms and the reference to conflict for a likely Medinan setting, while preserving reports of shorter or longer intervals. The relaxation permits a feasible duration rather than forbidding the earlier longer duration; his own analysis separates this from the abrogation language in transmitted reports."
+      }
+    ],
+    "related": [
+      {
+        "label": "Prescribed prayers",
+        "href": "/quran/17/78/#tafsir"
+      },
+      {
+        "label": "Supplication and nearness",
+        "href": "/quran/2/186/#tafsir"
+      },
+      {
+        "label": "Worship and generosity",
+        "href": "/quran/2/177/#tafsir"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      },
+      {
+        "label": "Prayer in travel",
+        "href": "/quran/4/101/#tafsir"
+      }
+    ]
+  },
+  "2:187": {
+    "title": "The fasting passage: relief and differing occasion reports",
+    "context": "Following the Ramadan and supplication passages, the verse sets out the boundaries of religious fasting, mutual care between spouses and the restriction specific to retreat in mosques. It does not identify by name the people in the circumstances of its revelation. This is textual and historical analysis, not dietary or medical advice.",
+    "sunni": "Ibn Kathīr treats the verse as easing earlier restrictions. His reports distinguish the difficulty experienced by a Companion from reports about marital relations; he also cites explanations of the figurative dawn threads, including Sahl ibn Saʿd’s report of a clarification. The names and occasions are transmitted claims, not stated by the verse itself.",
+    "shia": "Nūr describes the mutual garment metaphor as protection, privacy and intimacy; its occasion narrative names Matʿam ibn Jubayr and describes hardship before the change. Al-Ṭūsī understands the night expression generically across the month, relates the earlier restriction to sleep, and interprets the dawn image as the appearance of the second dawn, recording another transmitted interpretation of daylight.",
+    "test": "Bukhārī 1915 transmits al-Barāʾ through Abū Isḥāq and Isrāʾīl; its narrative identifies Qays ibn Ṣirma. Al-Kāfī 4/2/18/4 names Khawwāt ibn Jubayr at the Trench and transmits through two upper paths converging on Ṣafwān ibn Yaḥyā, Ibn Muskān and Abū Baṣīr, from one of the two Imams without specifying which. Al-Majlisī (Mirʾāt 6/266) and al-Behbūdī (2/70–71) grade this record ṣaḥīḥ. Tahdhīb 44/2/4/1 explicitly cites Muḥammad ibn Yaʿqūb al-Kulaynī and repeats these routes; al-Ghaffārī grades it ṣaḥīḥ (4/247), but al-Behbūdī did not select that record. Thus the two Shia collection entries are not independent transmissions. Bukhārī and the Shia tradition share a motif, not the identity or established date of one eyewitness. Nūr’s different name also needs collation. Do not infer deliberate alteration from the differences.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "2:187 · surrounding commentary",
+        "url": "https://quran.com/2:187/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 2, §23 · 2:187 · Ramadan and mutual care",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-2/section-23-fasting-during-ramadan-rights-property"
+      },
+      {
+        "name": "Al-Ṭūsī · al-Tibyān · Arabic digital edition",
+        "locator": "Quran 2:187 · surrounding discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=tebyan&ch=2&vr=187"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · beta Sunnah.com",
+        "locator": "1915 · fasting chapter 15 · al-Barāʾ’s report",
+        "url": "https://beta.sunnah.com/bukhari:1915"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "4/2/18/4 · two paths to Abū Baṣīr",
+        "url": "https://thaqalayn.com/hadith/4/2/18/4"
+      },
+      {
+        "name": "Tahdhīb al-Aḥkām",
+        "locator": "44/2/4/1 · vol. 4 p. 247 · re-transmitted al-Kāfī record",
+        "url": "https://thaqalayn.com/hadith/44/2/4/1"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "tebyan-2-187",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: al-Ṭūsī discusses the generic singular night, the meaning of the garment figure, the change after the earlier rule and the figurative dawn threads. He distinguishes interpretation of the beginning of dawn from the received legal understanding, and describes a marker of nightfall. His exposition is not a replacement for the Quran wording."
+      }
+    ],
+    "related": [
+      {
+        "label": "Supplication in the fasting passage",
+        "href": "/quran/2/186/#tafsir"
+      },
+      {
+        "label": "Righteousness and worship",
+        "href": "/quran/2/177/#tafsir"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      },
+      {
+        "label": "Imam al-Bāqir · possible attribution",
+        "href": "/timeline/household/baqir/"
+      },
+      {
+        "label": "Imam al-Ṣādiq · possible attribution",
+        "href": "/timeline/household/sadiq/"
+      }
+    ],
+    "editionNote": "The comparison uses distinct named occasion reports: Qays in Bukhārī, Khawwāt in the early Twelver source and Matʿam in Nūr. No print comparison establishes whether Nūr’s name reflects another transmitted variant or a digital error. The difference is not a Quran text variation."
   }
 }
