@@ -6,6 +6,7 @@ import {CommunityNotes} from "../../../components/community-notes";
 import {notFound} from "next/navigation";
 import {studies} from "../../../lib/theme-studies";
 import {PrimaryVerse,SourceCredit,qlink} from "../../../components/verse-lens";
+import {notesByVerse} from "../../../lib/verse-evidence";
 import {RelatedMizan} from "../../../components/explore-entry";
 import "../../fieldwork.css";
 type Props={params:Promise<{slug:string}>};
@@ -32,6 +33,7 @@ export default async function Page(props:Props){
   <div className="fw-muted">Twelver Shia perspective · AI research and self-review · OpenAI Codex · {s.revised??"27 December 2026"}</div>
   <PrimaryVerse verse={s.verses[0]}/>
   {s.verses.length>1&&<nav className="fw-back"><strong>Read alongside</strong>{s.verses.slice(1).map(v=><Link key={v} href={qlink(v)}>{v}</Link>)}</nav>}
+  {s.verses.some(v=>notesByVerse[v])&&<nav className="fw-back" aria-label="Comparative tafsir"><strong>Compare commentaries by verse</strong>{s.verses.filter(v=>notesByVerse[v]).map(v=><Link key={v} prefetch={false} href={"/quran/"+v.replace(":","/")+"/#tafsir"}>Close reading · {v} →</Link>)}</nav>}
   {s.comparison&&<section id="compare" className="fw-inference">
    <div className="fw-label">In the sources · summaries</div>
    <h2>{s.comparison.question}</h2>
