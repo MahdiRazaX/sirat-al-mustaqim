@@ -1,0 +1,22 @@
+# ADR 0101 — Eleven existing book guide passage comparisons
+Date: 2027-01-01. Status: accepted for implementation, release verification under ADR 0044.
+
+## Evidence and boundaries
+Extend existing guides rather than creating new catalogue entries. Eleven previously locator-level book guides now compare the selected original edition passage with a distinct report, a parallel or contrary Sunni commentary, or both. The current scope is 37 selected guide comparisons: 24 original devotional guides and 13 books. Six separate Karbala comparisons are preserved. These are not 37 new studies or a whole-book review.
+
+- ʿUyūn, vol.1 ch.23 report 23-1, election and mutual invocation: opening routes converge at al-Ḥimyarī; compare Muslim 2404d and Ibn Kathīr at 35:32. Participant naming is distinct from grammatical allocation and designation.
+- Al-Amālī, assembly 31 no.2, al-Mufīd: Saʿd route compared to al-Miswar in Bukhārī 3714 and Muslim 2449a; the inheritance dispute in Bukhārī 4240–4241 is a separate context, not a new quotation of the anger report or 33:57.
+- Al-Khiṣāl, part 12 report 12-4: the Arabic identifies Khālid ibn Saʿīd ibn al-ʿĀṣ and ʿUthmān ibn al-Mughīrah, differing from the displayed English. The account invokes 2:195, and 42:38 is an editorial thematic relation. Bukhārī 4240–4241 supplies a distinct account concerning consultation and delayed allegiance, not all the enumerated objectors.
+- Al-Nuʿmānī, ch.16 reports 3, 5: distinct lower paths to al-Ṣādiq, a different nisba for the shared intermediary in Arabic report 3 versus the English; Ṭūsī 414 shares Muḥammad ibn Muslim with 3. Neither 7:187 nor the Sunni Mahdi report (Abū Dāwūd 4283, al-Albānī ṣaḥīḥ) provides a reappearance calendar.
+- Biḥār's linked Promised Mahdi, part 2 ch.26 reports 5, 6: compare Ṭūsī 411/412 directly; the later anthology repeats them and does not multiply witnesses.
+- Al-Ṭūsī, emissaries 294/295: Arabic final clause of 295 is absent from the inspected English rendering. Al-Muḥsinī's selected Ṣadūq parallel, Muʿjam 3/89/3 [3/243], calls its own route reliable and retains the clause; same correspondent, not independent. The geographical reading of 34:18 in Ibn Kathīr differs from this attributed interpretation.
+- Al-Kāfī selections, Book of Intellect entries 1/1 and 2/10: direct Arabic 1/1/0/1 and 1/1/0/10; named grades of the second report (Majlisī and Behbūdī ṣaḥīḥ) apply to that route, not the whole book. Bukhārī 137 and Muslim 361 share the narrower uncertainty report's witness. Verse links 5:6 and 4:43 are context.
+- Al-Mīzān volume 1, 1:6–7, commentary and traditions: path/ways and favoured people; Ibn Kathīr 1:6 and 4:69 provide alternate guidance categories, not identical institutional conclusions.
+- Nūr al-Qurʾān volume 8, section 9, individual entries for 16:68–69: broader uses of waḥy; compare Ibn Kathīr's grouped commentary and Bukhārī 5684 as a particular account, not medical advice or universal cure.
+- Divine Lights set 4, 24:35 notes 4–16: identify the actual sequence, including the absence of a separate Ḥusayn reference in notes 4–9; the mapping is a modern exegetical association. No meaning or motive inferred from the sequence.
+- Hidden Truths, exposition of 24:35: analogy of the lamp and glass and enduring divine guidance. Compare Ibn Kathīr's readings; 33:33 is a thematic association, not itself a citation.
+
+Every guide links the existing exact edition and specific public passage. Print edition collation and individual named grades are not established unless explicitly identified. A digital transcription or translation discrepancy is not evidence of textual alteration or intent. Collection or source labels are not authentication. No copyrighted texts, Quran changes, Mizan changes, source-permission changes or feed publication.
+
+## Navigation and tests
+Existing guide comparisons now appear directly in the verse's related-reading panel; explicitly labeled thematic, not a claim about the Quranic referent. Existing and new guide comparisons link a registered exact report directly while unregistered Thaqalayn locators retain a search path. Add reciprocal named-person guide links for the specific figures discussed. Unit tests enforce originals, exact edition/source locators, limitations and direct guide routing; browser tests exercise the 11 guides and source/verse/biography paths at 320/390/1280/1440. Coverage remains selected, not a review of all 100 book guides; do not raise a score just from the count.
