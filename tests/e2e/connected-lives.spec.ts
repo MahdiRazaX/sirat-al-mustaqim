@@ -52,7 +52,7 @@ for(const width of [320,390,768,1440]){
  test("Find a commentary by verse at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".ve-groups a")).toHaveCount(38);
+  await expect(page.locator(".ve-groups a")).toHaveCount(40);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#taf-query").fill("٣:٦١");
   await page.locator(".ve-index form button").click();
@@ -483,8 +483,8 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Moses, Aaron and the Tradition of Rank"})});
   await expect(group.locator("a")).toHaveCount(4);
-  await expect(page.locator(".taf-coverage")).toContainText("38 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("50 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("40 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("49 still lack one");
   for(const [ref,phrase] of [
    ["7:142","Aaron’s deputyship"],["20:29","What does Moses request"],["20:30","A named brother"],["20:32","Sharing Moses’ affair"]
   ]){
@@ -551,7 +551,7 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Inheritance and Fāṭimah’s Fadak claim"})});
   await expect(group.locator("a")).toHaveCount(3);
-  await expect(page.locator(".taf-coverage")).toContainText("38 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("40 in-context close readings");
   for(const [ref,id,phrase] of [["19:6","majma-19-6","Zechariah’s two inheritances"],["27:16","majma-27-16","What did Solomon inherit?"],["4:7","majma-4-7","Women’s shares"]]){
    await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
    const result=page.locator(".ve-index ol li a");
@@ -629,9 +629,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("38 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("27 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("50 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("40 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("28 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("49 still lack one");
   for(const [ref,phrase,link,id] of [
    ["49:6","Before accepting a report","https://sunnah.com/muslim:2771","almizan-49-6"],
    ["49:9","Reconciliation without erasing responsibility","https://sunnah.com/bukhari:2704","almizan-49-9"],
@@ -668,9 +668,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("38 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("27 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("50 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("40 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("28 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("49 still lack one");
   for(const group of ["Justice and impartial testimony","Consultation and authority"]){
    await expect(page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:group,exact:true})}).locator("a")).toHaveCount(2);
   }
@@ -729,3 +729,40 @@ for(const width of [320,390,1280,1440])test("new calendar evidence links and var
   await expect(page).toHaveURL(new RegExp("/calendar/"+id+"/$"));
  }
 });
+
+for(const width of [320,390,1280,1440]){
+ test("Compare the name variants and occultation reports at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/reports/");
+  await page.getByRole("searchbox",{name:"Search reports"}).fill("٢٢٣٠");
+  await page.getByRole("button",{name:"Search",exact:true}).click();
+  await expect(page.locator("#reports-found")).toHaveText("1 record");
+  await page.locator('.rr-list a[href="/turath/reports/tirmidhi-2230/"]').click();
+  await expect(page.locator(".rr-pair")).toContainText("does not contain the father's-name clause");
+  const long=page.locator(".rr details").filter({hasText:"Sunan Abī Dāwūd · Hadith 4282"});
+  await long.locator("summary").click();
+  await long.getByRole("link",{name:"Read this record"}).click();
+  await expect(page.locator(".rr-pair")).toContainText("material contrary evidence");
+  await expect(page.locator(".rr-routes").first().locator("ol")).toHaveCount(5);
+  await page.goto("/turath/reports/?q="+encodeURIComponent("١/٤/٨٠/٤")+"&level=notes");
+  await expect(page.locator("#reports-found")).toHaveText("1 record");
+  await page.locator('.rr-list a[href="/turath/reports/thaqalayn-1-4-80-4/"]').click();
+  await expect(page.locator(".rr-pair")).toContainText("eighteen");
+  await expect(page.locator(".rr-pair")).toContainText("twenty-eight");
+  await expect(page.locator("#transmission-audit a[href='/timeline/household/sadiq/']")).toBeVisible();
+  await expect(page.locator("#transmission-audit a[href='/quran/12/90/#tafsir']")).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  await page.goto("/turath/reports/thaqalayn-1-4-82-1/");
+  await expect(page.locator(".rr-pair")).toContainText("not a directly attested separate route");
+  await expect(page.locator(".rr-routes").first().locator("ol")).toHaveCount(4);
+  await expect(page.locator("#transmission-audit a[href='/quran/13/39/#tafsir']")).toBeVisible();
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await page.locator("#transmission-audit a[href='/quran/13/39/#tafsir']").click();
+   await expect(page.locator(".ve-note")).toContainText("duration of rule, not a date");
+   await page.locator('.ve-note a[href="/turath/reports/abudawud-4285/"]').click();
+   await expect(page.locator(".rr-pair")).toContainText("not the interval before the reappearance");
+  }
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+ });
+}

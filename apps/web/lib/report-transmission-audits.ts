@@ -1,6 +1,7 @@
 import {mawaddahAudits} from "./mawaddah-report-audits";
 import {trustAudits} from "./trust-report-audits";
 import {manzilahAudits} from "./manzilah-report-audits";
+import {mahdiAudits} from "./mahdi-report-audits";
 import type {Reading} from "./report-notes";
 
 // Dated supplemental report readings. These are not evidence pins or Mizan revisions.
@@ -53,5 +54,6 @@ export const transmissionAudits=new Map<string,Audit>([
  }],
  ...trustAudits,
  ...mawaddahAudits,
- ...manzilahAudits
+ ...manzilahAudits,
+ ...mahdiAudits
 ]);
