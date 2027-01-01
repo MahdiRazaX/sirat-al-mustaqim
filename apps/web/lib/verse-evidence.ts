@@ -8,6 +8,7 @@ import {studies as themes} from "./theme-studies";
 import {chapters} from "./chapters";
 import notes from "./tafsir-readings.json";
 import imamNotes from "./imam-tafsir-readings.json";
+import thematicNotes from "./thematic-tafsir-readings.json";
 import {devotionAudits} from "./devotion-report-audits";
 import {trustAudits} from "./trust-report-audits";
 
@@ -17,7 +18,7 @@ export interface CloseReading {
  related?:{label:string;href:string}[];
  supplementalContext?:{id:string;checked:string;note:string}[];
 }
-export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes};
+export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes};
 // Link these dated report-specific readings from their associated verse without treating them as approved Mizan evidence.
 for(const [id,audit] of [...devotionAudits,...trustAudits.filter(([id])=>id==="thaqalayn-1-4-59-1")]){
  const ref=audit.context.verse,note=notesByVerse[ref];

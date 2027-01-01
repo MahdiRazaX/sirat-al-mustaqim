@@ -10,6 +10,7 @@ import {chapters} from "../../apps/web/lib/chapters";
 import {studies} from "../../apps/web/lib/theme-studies";
 import supplemental from "../../apps/web/lib/supplemental-sources.json";
 import imamNotes from "../../apps/web/lib/imam-tafsir-readings.json";
+import thematicNotes from "../../apps/web/lib/thematic-tafsir-readings.json";
 import previousNotes from "../../apps/web/lib/tafsir-readings.json";
 
 test("the tafsir index counts each focal verse once and distinguishes related passages",()=>{
@@ -17,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,95);
+ assert.equal(rows.filter(r=>r.note).length,105);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -462,4 +463,31 @@ test("eight Imam focal readings are new, bilateral, exact and preserve previous 
  assert.match(notesByVerse["18:19"].test,/letter does not cite 18:19/);
  assert.match(notesByVerse["11:46"].test,/not a literal prediction/);
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+
+test("ten thematic focal readings use direct editions and preserve distinct claims",()=>{
+ const routes=[["24:35","light"],["24:36","light"],["57:12","light"],["16:68","bee"],["16:69","bee"],["2:1","openings"],["2:3","unseen"],["6:158","awaited-sign"],["67:30","receding-water"],["61:9","promise-of-guidance"]];
+ assert.equal(Object.keys(thematicNotes).length,routes.length);
+ for(const [ref,slug] of routes){
+  assert.ok(!Object.hasOwn(previousNotes,ref)&&!Object.hasOwn(imamNotes,ref),ref);
+  const n=notesByVerse[ref];
+  assert.equal(n.checked,"2027-01-01");
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  assert.equal(new URL(n.sources[1].url).hostname,"al-islam.org");
+  assert.ok(n.sources.some(s=>s.url==="https://thaqalayn.com/quran/"+ref.replace(":","/")));
+  assert.ok(n.related?.some(l=>l.href==="/explore/"+slug+"/"));
+  assert.ok(studies.find(s=>s.id===slug)?.verses.includes(ref));
+  assert.equal(verseIndex().filter(r=>r.ref===ref&&r.note).length,1);
+ }
+ assert.match(notesByVerse["24:35"].test,/different referents.*not two identical readings/);
+ assert.match(notesByVerse["24:36"].test,/rather than a fresh chain inspection/);
+ assert.match(notesByVerse["57:12"].test,/same long Kāfī entry/);
+ assert.match(notesByVerse["16:68"].test,/one transmission reference/);
+ assert.match(notesByVerse["16:69"].test,/not independent support for the allegory/);
+ assert.match(notesByVerse["2:1"].test,/not a way to derive prophecy dates/);
+ assert.match(notesByVerse["2:3"].test,/Do not count it twice/);
+ assert.match(notesByVerse["6:158"].test,/different sign/);
+ assert.match(notesByVerse["67:30"].test,/Neither names the twelfth Imam/);
+ assert.match(notesByVerse["61:9"].test,/counts once/);
 });
