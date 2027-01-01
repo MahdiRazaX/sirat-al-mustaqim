@@ -4,6 +4,7 @@ import {createHash} from "node:crypto";
 import {reports,findReports,byId} from "../../apps/web/lib/report-directory";
 import {readings} from "../../apps/web/lib/report-notes";
 import {transmissionAudits} from "../../apps/web/lib/report-transmission-audits";
+import {notesByVerse} from "../../apps/web/lib/verse-evidence";
 import {reportKey} from "../../apps/web/lib/report-path";
 import {register} from "../../apps/web/lib/build-register";
 import {publishedStudies} from "../../apps/web/lib/archive-records";
@@ -75,7 +76,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,115);
+  assert.equal(transmissionAudits.size,129);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -122,7 +123,7 @@ test("full al-Kāfī trust chapter distinguishes verse exegesis from appointment
   for(const n of [5,7])assert.match(byId.get(ids[n-1])!.audit!.grade!,/al-Behbūdī · ṣaḥīḥ/);
   assert.match(byId.get(ids[6])!.audit!.limit,/not explicitly quote 4:58/);
   assert.match(byId.get(ids[6])!.audit!.finding,/ʿālim.*not imām/);
-  assert.match(byId.get(ids[0])!.audit!.limit,/not a replacement of the Quran/);
+  assert.match(byId.get(ids[0])!.audit!.limit,/adds a reference to authorities.*Do not replace the Quran/);
   assert.match(byId.get("bukhari-4400")!.audit!.limit,/neither narrates handing the key back nor quotes 4:58/);
   assert.equal(reportKey("https://sunnah.com/bukhari/64/423"),"bukhari-4400");
   assert.deepEqual(findReports("١/٤/٥٩/٧","Twelver Shia","","chains").map(r=>r.id),[ids[6]]);
@@ -435,4 +436,31 @@ test("scope report audits distinguish the propositions, named grades, and shared
  assert.equal(byId.get("muslim-156")!.audit!.routes.length,3);
  assert.equal(new Set(byId.get("muslim-156")!.audit!.routes.map(p=>p.at(-1))).size,1);
  assert.match(byId.get("muslim-156")!.audit!.limit,/commander is unnamed/);
+});
+
+test("devotion and guidance audits connect actual routes, graded attribution, source limits and reciprocal verse links",()=>{
+ const expected=[
+  ["bukhari-1","2:177",1],["thaqalayn-2-1-43-1","2:177",1],["bukhari-1417","2:177",1],["bukhari-8","2:177",1],["thaqalayn-3-5-1-1","2:177",2],
+  ["bukhari-1145","42:11",2],["thaqalayn-1-3-19-1","42:11",1],["thaqalayn-2-2-59-2","2:186",2],
+  ["thaqalayn-1-4-1-1","1:5",1],["thaqalayn-3-4-1-1","1:5",1],["muslim-2699a","16:44",3],["thaqalayn-1-2-1-1","16:44",1],
+  ["thaqalayn-1-4-59-1","4:58",1],["thaqalayn-1-4-25-2","21:73",2],["thaqalayn-2-1-47-3","32:24",2]
+ ] as const;
+ for(const [id,ref,count] of expected){
+  const r=byId.get(id)!;
+  assert.ok(r.audit?.grade&&r.audit.test&&r.audit.sources.length>=3,id);
+  assert.equal(r.audit.context.verse,ref,id);
+  assert.equal(r.routes.length,count,id);
+  assert.ok(r.audit.parallels.every(k=>k!==id&&byId.has(k)),id);
+  assert.ok(findReports(ref,"","","notes").some(x=>x.id===id),id);
+  assert.ok(notesByVerse[ref].related?.some(x=>x.href==="/turath/reports/"+id+"/"),id);
+ }
+ assert.equal(byId.get("thaqalayn-2-1-43-1")!.links.find(x=>x.topic.id==="hatib-letter")?.role,"Supplement · Ethical principle");
+ assert.match(byId.get("thaqalayn-2-1-43-1")!.audit!.grade!,/ḥasan ka-l-ṣaḥīḥ.*8\/88/);
+ assert.match(byId.get("thaqalayn-3-5-1-1")!.audit!.limit,/9:60, not 2:177/);
+ assert.match(byId.get("thaqalayn-1-3-19-1")!.audit!.grade!,/ḍaʿīf.*2\/63/);
+ assert.match(byId.get("thaqalayn-2-2-59-2")!.routes[0].join(" "),/Unspecified link/);
+ assert.equal(new Set(byId.get("muslim-2699a")!.routes.map(x=>x.at(-1))).size,1);
+ assert.match(byId.get("thaqalayn-1-4-59-1")!.audit!.limit,/Do not replace the Quran/);
+ assert.match(byId.get("thaqalayn-2-1-47-3")!.audit!.grade!,/not established/);
+ assert.ok(findReports("١/٤/٥٩/١","Twelver Shia","","chains").some(x=>x.id==="thaqalayn-1-4-59-1"));
 });
