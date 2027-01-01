@@ -1,3 +1,4 @@
+import {trustsInheritanceAudits} from "./trusts-inheritance-report-audits";
 import {ablutionAudits} from "./ablution-report-audits";
 import {thematicAudits} from "./thematic-report-audits";
 import {devotionAudits} from "./devotion-report-audits";
@@ -77,5 +78,5 @@ export const transmissionAudits=new Map<string,Audit>([
  ...scopeAudits,
  ...devotionAudits,
  ...thematicAudits,
- ...ablutionAudits
+ ...ablutionAudits,...trustsInheritanceAudits
 ]);

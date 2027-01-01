@@ -1812,3 +1812,25 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Compare the exact Two Trusts and inheritance witnesses without merging their wording "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/reports/?q="+encodeURIComponent("٢٨/١/٣٣/١")+"&study=thaqalayn&level=notes");
+  await page.locator('main a[href="/turath/reports/thaqalayn-28-1-33-1/"]').first().click();
+  await expect(page.locator(".rr-pair")).toContainText("not two independent Abū Saʿīd testimonies");
+  await expect(page.locator('main a[href="https://thaqalayn.com/ar/hadith/28/1/33/1"]')).toBeVisible();
+  for(const [id,ref,limit] of [["muslim-2408d","3:103","not constitute independent Companion testimonies"],["tirmidhi-3786","3:103","The described occasion is different"],["malik-46-3","3:103","chain between Mālik and the Prophet is not displayed"],["thaqalayn-9-2-5-12","3:103","not a full primary report"],["bukhari-4240","19:6","not independent eyewitness testimony"],["muslim-1757c","19:6","material contrary evidence"],["thaqalayn-1-2-2-2","19:6","explicitly grades this Abū al-Bakhtarī route weak"],["thaqalayn-13-19-6-1","42:38","not narrated as the Saqīfah meeting itself"]] as const){
+   await page.goto("/turath/reports/"+id+"/");
+   await expect(page.locator(".rr-pair")).toContainText(limit);
+   const verse=page.locator('#transmission-audit a[href="/quran/'+ref.replace(":","/")+'/#tafsir"]');
+   await expect(verse).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+    await verse.click();
+    await expect(page.locator('.ve-note a[href="/turath/reports/'+id+'/"]').first()).toBeVisible();
+   }
+  }
+ });
+}
