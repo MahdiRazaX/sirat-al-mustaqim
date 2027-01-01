@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,43);
+  assert.equal(mainWords.length,55);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
@@ -182,4 +182,22 @@ test("fifteen scope guides preserve lexical contrasts, direct witnesses and coun
  assert.match(guides["jesus-sign"].sunni.text,/unnamed commander/);
  assert.match(guides["route-blocked"].shia.text,/reversed against the Arabic/);
  assert.match(guides["divine-justice"].sunni.text,/not independent Companion support/);
+});
+
+test("twelve new word guides distinguish addressee, recipients and scope",()=>{
+ const expected:Record<string,[string,number][]>={"straight-path": [["1:6", 3], ["6:153", 4]], "context-1-5": [["1:5", 4], ["2:45", 1], ["5:2", 38]], "context-1-7": [["1:7", 3], ["4:69", 8]], "context-2-177": [["2:177", 2], ["5:2", 40]], "context-2-186": [["2:186", 6], ["50:16", 10]], "context-3-159": [["3:159", 19], ["42:38", 7]], "context-4-58": [["4:58", 14], ["4:59", 4]], "context-4-83": [["4:83", 20], ["4:59", 12]], "context-24-55": [["24:55", 8], ["10:14", 3]], "succession": [["26:214", 1], ["26:215", 1]], "context-26-215": [["26:215", 1], ["17:24", 1]], "context-53-4": [["53:4", 5], ["53:3", 2]]};
+ for(const [id,refs] of Object.entries(expected)){
+  const g=guides[id];
+  assert.deepEqual(g.context.map(([v,,position])=>[v,position]),refs,id);
+  assert.equal(extendedFor(id),id);
+  assert.ok(g.sunni.sources.some(([title])=>title.startsWith("Ibn Kathīr")));
+  assert.ok(g.shia.sources.some(([title])=>title.startsWith("Nūr al-Qurʾān")));
+  assert.ok(g.further?.some(([,url])=>url==="/quran/"+notesById.get(id)?.verse.replace(":","/")+"/#tafsir"));
+ }
+ assert.match(guides["context-3-159"].sunni.text,/Darussalam displays ḍaʿīf/);
+ assert.match(guides["context-4-58"].shia.text,/does not quote the verse/);
+ assert.match(guides["context-4-83"].shia.text,/majhūl.*ṣaḥīḥ/);
+ assert.match(guides["context-24-55"].inference,/not identified by the suffix/);
+ assert.match(guides.succession.shia.text,/not been verified/);
+ assert.match(guides["context-53-4"].shia.text,/not evidence of deliberate change/);
 });

@@ -177,5 +177,137 @@ export const scopeWordGuides:Record<string,Guide>={
  challenge:"The amount of reward and the standard of justice must be distinguished; the verse is not a blanket verdict on a sect or historical group.",
  test:"A specific historical or theological claim requires direct evidence of the obligation, action and criterion used, rather than treating a universal principle as an individual judgment.",
  further:[close("4:40")]
- }
+ },
+  "straight-path":{
+    heading:"What makes the path straight?",
+    count:"The word at 1:6:3 is a definite Form X active participle functioning adjectivally. Its accusative ending agrees with the preceding path noun. It describes the path; it is not a proper name.",
+    context:[["1:6", "The request for guidance has a singular object path described as straight.", 3], ["6:153", "The indefinite participle at word 4 describes God's path; the following command to follow it contrasts with the plural paths from which one must abstain.", 4]],
+    sunni:{text:"Ibn Kathīr treats the request as continual guidance, encompassing obedience, Islam and revelation. Tirmidhī 2859 transmits the path parable through al-Nawwās ibn Samʿān (Darussalam: ṣaḥīḥ); Ibn Kathīr's use of that Companion is not a second independent witness.",sources:select("1:6",0,3,4)},
+    shia:{text:"Nūr relates multiple compatible descriptions of the path. Al-Mīzān explicitly treats identifying it with an Imam as jary, an application. Maʿānī al-akhbār 28/1/22/1, through al-Mufaḍḍal to al-Ṣādiq, distinguishes the Imam in this world from the bridge in the next; no named grade is displayed.",sources:select("1:6",1,2,5)},
+    inference:"The singular path and its moral quality are explicit. A specific exemplary guide is compatible with that category, but is not named by the adjective.",
+    challenge:"The comparison at 6:153 establishes the contrast with divergent ways, not the identity of a later leader. Conversely, a universal description does not exclude exemplary persons.",
+    test:"Establish the specific Imam's designation and the chain of the application report independently before treating the epithet as a succession proof.",
+    further:[close("1:6")]
+  },
+  "context-1-5":{
+    heading:"Does seeking help identify the source or exclude all means?",
+    count:"At 1:5:4 the Form X imperfect is first-person plural. The same object pronoun precedes both verbs; the ordering supports restriction of ultimate worship and reliance.",
+    context:[["1:5", "The first object is repeated at word 3 before seeking help; communal verbs address one divine addressee.", 4], ["2:45", "Word 1 is a plural Form X imperative instructing the audience to seek aid through patience and prayer.", 1], ["5:2", "Word 38 is Form VI, reciprocal cooperation, and is bounded by the following moral object.", 38]],
+    sunni:{text:"Ibn Kathīr distinguishes ultimate reliance and worship. Muslim 395a (Book 4 report 41) via Abū Hurayrah presents the recitation of 1:5 as shared between Lord and servant; it does not list forbidden created means.",sources:select("1:5",0,3)},
+    shia:{text:"Nūr and al-Mīzān distinguish dependent means from rival divine power. Al-Ṣadūq's Amālī 33/1 presents a distinct divine response to the prayer through a family attribution; no individual grade is displayed.",sources:select("1:5",1,2,4)},
+    inference:"The restriction concerns the addressee of this prayer; the lexical root alone does not make asking a human for lawful aid equivalent to worship.",
+    challenge:"Reciprocal cooperation in 5:2 is not a proof that every invocation is permissible. Conversely, a restriction on ultimate reliance does not settle all means of assistance.",
+    test:"Compare the intended addressee, requested action and the Quranic conditions on intercession before deriving a rule about a particular invocation.",
+    further:[close("1:5")]
+  },
+  "context-1-7":{
+    heading:"Does the verb of favour name its recipients?",
+    count:"Anʿamta at 1:7:3 is Form IV perfect in the second-person singular. The group receiving favour is identified by the relative construction and following preposition.",
+    context:[["1:7", "The speaker addresses God directly while the plural suffix refers to the favoured group.", 3], ["4:69", "At word 8 the same verb is third-person singular with God named at word 9. Four classes follow, supplying a Quranic explanation without giving a personal roster.", 8]],
+    sunni:{text:"Ibn Kathīr connects the favoured with 4:69; Tirmidhī 2954 interprets the two contrasting descriptions through ʿAdī (Darussalam: ḥasan). His report concerns the negative descriptions rather than listing the favoured.",sources:select("1:7",0,3,4)},
+    shia:{text:"Nūr and al-Mīzān read the class through guidance and obedience, with 4:69 as a cross-reference. Maʿānī 28/1/22/8 identifies followers of ʿAlī with the favoured; the route includes unnamed relational links and displays no individual grade.",sources:select("1:7",1,2,5)},
+    inference:"The parallel explicitly identifies categories enjoying divine favour. It permits testing a specific person's conduct against those classes without treating the relative pronoun as a list of names.",
+    challenge:"The two reports address different clauses; one cannot be counted as confirming or refuting the other. A community label does not establish the moral condition of every member.",
+    test:"A fully identified, independently assessed route specifying the positive group would strengthen the particular application, independently of the general categories.",
+    further:[close("1:7")]
+  },
+  "context-2-177":{
+    heading:"How does the abstract noun become an ethical description?",
+    count:"The abstract noun is accusative at 2:177:2 and occurs again at word 10 after the adversative particle. The intervening negation and following relative expression contrast external direction with a composite description.",
+    context:[["2:177", "The repeated noun frames an account of belief, giving, prayer, fidelity and endurance; it is not restricted to one external act.", 2], ["5:2", "Word 40 is the same noun in the genitive following a preposition, coordinated with taqwā as the object of reciprocal cooperation.", 40]],
+    sunni:{text:"Ibn Kathīr contrasts direction alone with obedience and combines this with generosity and belief. Bukhārī 1426, through Abū Hurayrah, concerns the priority of dependents in charity, not the revelation occasion of 2:177.",sources:select("2:177",0,4)},
+    shia:{text:"Nūr groups conviction, action and character; al-Mīzān distinguishes giving wealth from the later explicit zakat clause. Al-Kāfī 4/1/7/2 relates al-Bāqir's conditional approval of giving when family provision suffices; al-Majlisī (Mirʾāt 6/136) and al-Behbūdī (2/44) grade it ṣaḥīḥ.",sources:select("2:177",1,2,5)},
+    inference:"Righteousness is broader than a ritual token, and generosity has conditions. These reports supply different ethical illustrations, not a shared account of the verse's occasion.",
+    challenge:"Quranic moral criteria are not a label guaranteeing the uprightness of every adherent. The family-provision example does not impose a universal fractional donation rule.",
+    test:"Test any claimed exclusive interpretation against the full catalogue of virtues and a report that expressly connects that criterion to the proposed subject.",
+    further:[close("2:177")]
+  },
+  "context-2-186":{
+    heading:"What sort of nearness does the answer describe?",
+    count:"Qarīb at 2:186:6 is nominative and indefinite in the direct first-person answer. A present-tense verb of response follows. The verse shifts from the question addressed to the Messenger to God's own speech.",
+    context:[["2:186", "The description of nearness is followed by response to invocation and the reciprocal obligations of belief and response.", 6], ["50:16", "Aqrabu at word 10 is comparative; the context refers to God's knowledge of the inner self, using the image of the jugular vein.", 10]],
+    sunni:{text:"Ibn Kathīr reads nearness in the context of hearing and answering invocation. Muslim 2735c through Abū Hurayrah excludes sinful or kinship-breaking requests and cautions against impatience.",sources:select("2:186",0,3,4)},
+    shia:{text:"Nūr and al-Mīzān notice the direct answer and continuing divine response. Al-Kāfī 2/2/59/2 contains a Quran-related prayer in two incomplete routes; al-Majlisī describes them as marfūʿ and mursal (Mirʾāt 12/448). It asks for ability to live by scripture.",sources:select("2:186",1,2,5)},
+    inference:"Nearness and responsiveness are asserted, but the adjective does not specify spatial distance or an exact time and form of every answer.",
+    challenge:"The comparative image in 50:16 belongs to a passage about knowledge. Neither image authorizes inferring that the divine occupies physical space or guarantees every desired event.",
+    test:"Compare an explicitly theological explanation of the two descriptions with the actual conditions of invocation; retain unanswered requests as a question rather than a disproof.",
+    further:[close("2:186")]
+  },
+  "context-3-159":{
+    heading:"Who consults, who decides, and what is the subject?",
+    count:"Word 19 is a Form III imperative addressed to one person with a plural object. At word 23 the perfect verb addresses the same singular decision-maker; the plural group participates without that grammatical transition becoming a succession rule.",
+    context:[["3:159", "The Prophet is addressed in the context of mercy and consultation; the singular decision clause follows.", 19], ["42:38", "Shūrā is a nominative noun at word 7 describing the community's affairs, with a different grammatical structure.", 7]],
+    sunni:{text:"Ibn Kathīr gives examples of prophetic public consultation. Tirmidhī 2822 has the adviser report via Abū Hurayrah: the compiler calls it ḥasan, while Darussalam displays ḍaʿīf. Citation by Ibn Kathīr is not an independent Companion witness.",sources:select("3:159",0,3)},
+    shia:{text:"Nūr and al-Mīzān associate the command with participation and public governance rather than annulment of divine law. Al-Kāfī 1/1/0/36 relates counsel through Ḥumrān and Ṣafwān who share the upper route; an intermediary is unnamed and al-Behbūdī did not select it.",sources:select("3:159",1,2,4)},
+    inference:"The distinction of agent and consultees supports consultation as compatible with a commissioned leader. Neither word specifies the mechanism of selecting that leader.",
+    challenge:"A general obligation to consult does not establish that every office is elected; a divinely appointed office does not eliminate consultation in public affairs.",
+    test:"Identify independent evidence that either includes or excludes succession within the governed matters, rather than treating a Form III command as a constitutional procedure.",
+    further:[close("3:159")]
+  },
+  "context-4-58":{
+    heading:"Does the command to judge identify a specific officeholder?",
+    count:"At 4:58:14 the second-person plural imperfect is subjunctive after an; the earlier perfect at word 10 introduces the circumstance of judgment. Justice is the stated manner, not the name of an officeholder.",
+    context:[["4:58", "The instruction combines restoration of trusts and fair judgment between people; the two construction objects should not be conflated.", 14], ["4:59", "The next verse's Form IV plural imperative at word 4 introduces obedience; it is a separate duty from the judgment manner.", 4]],
+    sunni:{text:"Ibn Kathīr applies the command broadly, including the key-restoration account. Bukhārī 4400 via Ibn ʿUmar concerns entry and the key, not a statement that 4:58 was revealed on that occasion.",sources:select("4:58",0,4)},
+    shia:{text:"Nūr and al-Mīzān include spiritual trusts. Al-Kāfī 1/4/59/1–2 directly apply the verse to transfer of authority but share upper transmitters and are weak according to the common view in Mirʾāt 3/179,181; 1/4/59/5 is graded ṣaḥīḥ by al-Majlisī and al-Behbūdī but does not quote the verse.",sources:select("4:58",1,3,5,6,8)},
+    inference:"The verse specifies fair conduct and return of trusts. The Twelver application to transmitted knowledge/authority is consistent with the breadth of trusts, but the identity of its authorized recipient is additional evidence.",
+    challenge:"A general rule includes material and spiritual trusts without requiring every such trust to be an Imamate. A strong grade for a separate succession report is not a grade for the weaker direct interpretations.",
+    test:"Find an independently assessed explicit application naming the recipient and distinguish it from a stronger report about practice that does not cite this verse.",
+    further:[close("4:58")]
+  },
+  "context-4-83":{
+    heading:"What is being inferred and who can infer it?",
+    count:"Word 20 is Form X imperfect, with a plural subject and singular object suffix; the matter of security or fear introduced earlier is the contextual object.",
+    context:[["4:83", "The object is referred to the Messenger and holders of authority before those who can determine it obtain knowledge. The grammatical subject does not itself name individuals.", 20], ["4:59", "At word 12 a mutual-disagreement verb introduces referral to God and the Messenger; this is related but not identical to assessing a report.", 12]],
+    sunni:{text:"Ibn Kathīr warns against circulating unverified reports. Muslim 1479a connects 4:83 to ʿUmar's verification of a rumour with the Prophet; it does not enumerate successors.",sources:select("4:83",0,4)},
+    shia:{text:"Nūr and al-Mīzān distinguish the verification of news from referral of disputes. Al-Kāfī 2/1/160/1 applies the verse to disclosure; al-Majlisī grades it majhūl (Mirʾāt 11/60), al-Behbūdī ṣaḥīḥ (1/117–118). The second report cited by al-Mīzān through Ibn Abī al-Daylam still lacks an independently checked primary locator.",sources:select("4:83",1,3,5)},
+    inference:"The duty of qualified inference is explicit. Identification of who possesses authoritative understanding is a further interpretive and historical question.",
+    challenge:"The same title in neighboring verses permits linking their readings, but their actual instructions differ. Agreement on the verification principle is not agreement on an infallible interpreter.",
+    test:"Find and grade the explicit primary identification account and test its applicability to both contexts, without counting its citation as another witness.",
+    further:[close("4:83")]
+  },
+  "context-24-55":{
+    heading:"What does the emphasized promise establish about its beneficiaries?",
+    count:"The Form X imperfect at word 8 has emphatic lām and nūn with a plural object suffix. The comparable perfect at word 12 relates the promise to a prior realization; emphasis does not name a date or individual.",
+    context:[["24:55", "The antecedent names believers who act rightly. The following promises concern established religion, security and worship.", 8], ["10:14", "The plural noun khalāʾif at word 3 follows a collective divine appointment and is associated with a test of conduct.", 3]],
+    sunni:{text:"Ibn Kathīr sees a realization in early Islam and under the early caliphs. The passage's plural beneficiary and the account of early fears do not by themselves settle whether all the promised conditions are exhausted.",sources:select("24:55",0)},
+    shia:{text:"Nūr includes the early community and sees fullest realization under al-Mahdī. Al-Mīzān separates beneficiaries from an agent of fulfillment. Al-Ṭūsī Ghayba 27/1/28/4 (133) explicitly applies the verse to al-Mahdī; the al-Kāfī 1/4/12/3 identification of the Imams collectively is weak in Mirʾāt 2/351 and not selected by al-Behbūdī.",sources:select("24:55",1,4,2,3)},
+    inference:"The certainty and divine agent of the promise are expressed. Collective beneficiaries can coexist with a particular agent, but that agent is not identified by the suffix.",
+    challenge:"Early political success is evidence of one reading, not by itself evidence of worldwide security or of exclusive final fulfilment. A future application must distinguish the separate report's speaker from the wording of the promise.",
+    test:"Test the three promised conditions historically and the reports of future fulfillment separately, including their actual named speakers and independent transmission.",
+    further:[close("24:55")]
+  },
+  "succession":{
+    heading:"Does a command to warn kin also confer an office?",
+    count:"At word 1 the singular Form IV imperative directs the Messenger to warn. The possessive suffix in the object at word 2 specifies his kin; it supplies a group, not an office.",
+    context:[["26:214", "The immediate target is his closest relatives.", 1], ["26:215", "A second singular imperative instructs gentleness to believing followers, a different target from the circle of kin.", 1]],
+    sunni:{text:"Ibn Kathīr describes warnings to relatives and a wider public appeal. Bukhārī 4770 through Ibn ʿAbbās depicts the Ṣafā warning; its silence on an appointment does not prove that no separate gathering occurred.",sources:select("26:214",0,3)},
+    shia:{text:"Nūr records the family invitation and ʿAlī's response alongside the warning. Al-Mīzān distinguishes the accounts and discusses chronology and cited versions in al-Ṭabrisī and al-Thaʿlabī. A fully traced primary family-meal route and grade have not been verified in this guide.",sources:select("26:214",1,2)},
+    inference:"The command establishes priority of warning relatives, not a designation in its wording. The Twelver historical case requires the wording and transmission of the separate family-meal report.",
+    challenge:"The public appeal and meal need not be the same occasion. Neither absence of designation in one nor chronological plausibility of the other proves a connected chain.",
+    test:"Collate the earliest exact Arabic family-meal report variants and test whether their independently traced wording confers a continuing office.",
+    further:[close("26:214")]
+  },
+  "context-26-215":{
+    heading:"What does lowering the wing say about leadership?",
+    count:"A singular imperative at word 1 governs the wing image at word 2, with a relative complement at word 3 and a Form VIII verb of following at word 4.",
+    context:[["26:215", "The instruction concerns compassionate treatment of believing followers, not a bloodline roster.", 1], ["17:24", "The same singular imperative and wing image appear at word 1 concerning care for parents: a parallel ethical use with different recipients.", 1]],
+    sunni:{text:"Ibn Kathīr balances the family warning with gentleness to believing followers. Bukhārī 4770 concerns the neighboring warning; it is not an account of the origin of this image.",sources:select("26:215",0,4)},
+    shia:{text:"Nūr and al-Mīzān explain the metaphor of protective tenderness. Al-Amālī 29/1/73/10 attributes a later warning to al-Ṣādiq about prayer and intercession, via Umm Ḥamīda; the opening refers to a prior chain, with individual grading still open. It is an ethical comparison, not an explanation of the verse's occasion.",sources:select("26:215",1,2,3)},
+    inference:"The metaphor expresses care in conduct. Both contexts identify who should receive it; neither establishes political authority from the image alone.",
+    challenge:"Kinship and following can overlap but are not identical categories. Compassion does not imply exemption from accountability, and the later report cannot be used as an original revelation witness.",
+    test:"Recover the missing preceding route and named assessment if using the later report; test the proposed leadership inference against the recipient clause.",
+    further:[close("26:215")]
+  },
+  "context-53-4":{
+    heading:"What does the passive verb qualify?",
+    count:"Word 5 is a Form IV passive imperfect. The preceding indefinite revelation noun and restrictive construction carry the claim; the passive form does not identify the boundaries of every utterance.",
+    context:[["53:4", "The noun at word 4 and passive verb at word 5 characterize the referenced communication as revelation.", 5], ["53:3", "Word 2 is an active imperfect verb of speaking, under negation and qualified by the expression concerning desire.", 2]],
+    sunni:{text:"Ibn Kathīr affirms truthful communication; Abū Dāwūd 3646 attributes to ʿAbd Allāh ibn ʿAmr permission to write the Prophet's words. Muslim 2363 concerns practical advice and is relevant to the scope question, not a denial of revelation.",sources:select("53:4",0,4,5)},
+    shia:{text:"Nūr applies the passage to prophetic designation in later reports. Al-Mīzān treats the revelation context and pronoun antecedents as central. Al-Kāfī 1/4/52/1 relates delegated authority using other verses; its English display contains an erroneous verse pointer and an expansion relative to Arabic, not evidence of deliberate change.",sources:select("53:4",1,2,3)},
+    inference:"The passive verb affirms revealed communication; the referent and domain of that communication require contextual argument. It does not name ʿAlī in the Quranic clause.",
+    challenge:"An interpretation of all mundane advice as recited revelation needs to account for Muslim 2363. A narrow recitation reading does not alone disprove other separately established prophetic authority.",
+    test:"Compare the actual cited Arabic report clauses and graded designation evidence; separate delegated religious authority from the antecedent of the pronoun in 53:4.",
+    further:[close("53:4")]
+  },
 };

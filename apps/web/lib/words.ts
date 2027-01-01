@@ -50,12 +50,25 @@ export const mainWords=[
   ["context-28-4", "Yastaḍʿifu", "He oppresses", "Oppression"],
   ["route-blocked", "Mustaḍʿafīna", "Under constraint", "Migration"],
   ["divine-justice", "Yaẓlimu", "Does injustice", "Justice"],
+  ["straight-path", "Mustaqīm", "Straight, upright", "The opening prayer"],
+  ["context-1-5", "Nastaʿīn", "We seek help", "The opening prayer"],
+  ["context-1-7", "Anʿamta", "You bestowed favour", "The opening prayer"],
+  ["context-2-177", "Al-birr", "Righteousness", "Faith and conduct"],
+  ["context-2-186", "Qarīb", "Near", "Supplication"],
+  ["context-3-159", "Wa-shāwirhum", "Consult them", "Deliberation"],
+  ["context-4-58", "Taḥkumū", "You judge", "Trust and judgment"],
+  ["context-4-83", "Yastanbiṭūnahu", "They infer it", "Verification"],
+  ["context-24-55", "Layastakhlifannahum", "He will grant succession", "Promise and fulfilment"],
+  ["succession", "Wa-andhir", "Warn", "The kin summons"],
+  ["context-26-215", "Wa-ikhfiḍ", "Lower", "Compassion and conduct"],
+  ["context-53-4", "Yūḥā", "Is revealed", "Prophetic speech"],
 ] as const;
 export const termPath=(id:string)=>"/dalalah/"+id+"/";
 export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(id)?.verse===verse);
 // Navigation metadata is separate from the pinned evidence note. Altering the
 // note itself would invalidate its cumulative dossier, even for a link-only edit.
 const extendedLinks:Record<string,string>={
+"straight-path":"straight-path","context-1-5":"context-1-5","context-1-7":"context-1-7","context-2-177":"context-2-177","context-2-186":"context-2-186","context-3-159":"context-3-159","context-4-58":"context-4-58","context-4-83":"context-4-83","context-24-55":"context-24-55","succession":"succession","context-26-215":"context-26-215","context-53-4":"context-53-4",
   "last-document":"last-document","temporary-marriage":"temporary-marriage","khums-gains":"khums-gains","food-scripture":"food-scripture","divorce-home":"divorce-home","oath-expiation":"oath-expiation","hour-knowledge":"hour-knowledge","reappearance-date":"reappearance-date","jesus-death":"jesus-death","jesus-sign":"jesus-sign","yazid-pledge":"yazid-pledge","mahdi-name":"mahdi-name","context-28-4":"context-28-4","route-blocked":"route-blocked","divine-justice":"divine-justice",
   fadak:"fadak","context-19-6":"context-19-6","context-4-7":"fadak",
   manzilah:"manzilah","context-20-30":"manzilah","context-20-32":"manzilah",
