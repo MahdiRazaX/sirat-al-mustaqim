@@ -135,3 +135,16 @@ test("scope word guides connect exact grammar, contrary witnesses and their orig
  await page.getByRole("link",{name:/Compare sudden arrival/}).click();
  await expect(page.getByRole("heading",{level:1})).toContainText("sudden arrival");
 });
+
+test("opening prayer and authority word guides lead to exact grammar and research",async({page})=>{
+ test.setTimeout(120000);
+ for(const [id,verse,word,heading] of [["straight-path", "1:6", 3, "What makes the path straight?"], ["context-1-5", "1:5", 4, "Does seeking help identify the source or exclude all means?"], ["context-1-7", "1:7", 3, "Does the verb of favour name its recipients?"], ["context-2-177", "2:177", 2, "How does the abstract noun become an ethical description?"], ["context-2-186", "2:186", 6, "What sort of nearness does the answer describe?"], ["context-3-159", "3:159", 19, "Who consults, who decides, and what is the subject?"], ["context-4-58", "4:58", 14, "Does the command to judge identify a specific officeholder?"], ["context-4-83", "4:83", 20, "What is being inferred and who can infer it?"], ["context-24-55", "24:55", 8, "What does the emphasized promise establish about its beneficiaries?"], ["succession", "26:214", 1, "Does a command to warn kin also confer an office?"], ["context-26-215", "26:215", 1, "What does lowering the wing say about leadership?"], ["context-53-4", "53:4", 5, "What does the passive verb qualify?"]] as const){
+  await page.goto("/dalalah/"+id+"/");
+  await expect(page.getByRole("heading",{name:heading,exact:true})).toBeVisible();
+  await expect(page.locator('.dl-context a[href*="location=('+verse+':'+word+')"]')).toBeVisible();
+  await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
+  await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
+  await page.getByText("Further sources and challenges",{exact:true}).click();
+  await expect(page.getByRole("link",{name:"Close reading · "+verse+" ↗"})).toHaveAttribute("href","/quran/"+verse.replace(":","/")+"/#tafsir");
+ }
+});

@@ -242,7 +242,7 @@ for(const width of [320,390,1280,1440]){
   await annual.getByRole("link",{name:/17 Rabi al-Awwal/}).click();
   await expect(page).toHaveURL(/\/calendar\/prophet-birth\/$/);
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(43);
+  await expect(page.locator(".dl-index a")).toHaveCount(55);
   await page.locator("#dl-q").fill("32:24");
   await page.locator('.dl-index a[href="/dalalah/context-32-24/"]').click();
   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
@@ -898,7 +898,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(43);
+  await expect(page.locator(".dl-index a")).toHaveCount(55);
   for(const [id,verse,pos,source,claim] of [
    ["context-4-135","4:135",6,"https://sunnah.com/muslim:1827","Root identity is not semantic identity"],
    ["context-5-8","5:8",15,"https://thaqalayn.com/hadith/2/1/136/5","Mirʾāt 10/298"],
@@ -960,7 +960,7 @@ for(const width of [320,390,1280,1440]){
   await expect(page.locator(".dl-groups a")).toHaveCount(1);
   await expect(page.locator(".dl-groups a")).toHaveAttribute("href","/dalalah/oath-expiation/");
   await page.getByRole("button",{name:"Clear",exact:true}).click();
-  await expect(page.locator(".dl-index a")).toHaveCount(43);
+  await expect(page.locator(".dl-index a")).toHaveCount(55);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }
@@ -1154,7 +1154,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(43);
+  await expect(page.locator(".dl-index a")).toHaveCount(55);
   await page.locator("#dl-q").fill("٧:١٨٧");
   await expect(page.locator(".dl-index a")).toHaveCount(2);
   for(const id of ["hour-knowledge","reappearance-date"])
