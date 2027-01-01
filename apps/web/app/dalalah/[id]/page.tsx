@@ -38,6 +38,15 @@ export default async function WordPage({params}:Props){
   const links=relatedTo(id);
   const related=topics.filter(t=>links.includes(t.id)).sort((a,b)=>links.indexOf(a.id)-links.indexOf(b.id));
   const siblings=primaryFor(verse).filter(([key])=>key!==id);
+  // When a pinned note receives its own guide, keep the former extended
+  // guide reachable in both directions instead of dropping that route.
+  const formerTargets:Record<string,string>={"context-20-30":"manzilah","context-20-32":"manzilah","context-4-7":"fadak"};
+  const formerGuide=(key:string)=>formerTargets[key]??notesById.get(key)?.deep;
+  const former=formerGuide(id);
+  const previousGuides=extended===id?[...new Set([
+    ...(former&&former!==id&&guides[former]?[former]:[]),
+    ...Array.from(notesById.keys()).filter(key=>key!==id&&formerGuide(key)===id&&extendedFor(key)===key&&guides[key])
+  ])].filter(key=>!siblings.some(([sibling])=>sibling===key)):[];
   const data=getReadings(),row=data?.index.byRef.get(verse);
   const hits=data&&concordance(data.index,note);
   const title=guide?.heading??topics.find(t=>t.id===id)?.name??gloss;
@@ -113,6 +122,7 @@ export default async function WordPage({params}:Props){
         {reading&&<Link href={"/turath/#"+reading.id+"-sources"}>Sources in Turath</Link>}
         {extended&&extended!==id&&<Link href={termPath(extended)}>Extended study · {notesById.get(extended)?.gloss}</Link>}
         {siblings.filter(([key])=>key!==extended).map(([key,name])=><Link key={key} href={termPath(key)}>{name} · {verse}</Link>)}
+        {previousGuides.map(key=><Link key={key} href={termPath(key)}>Compare extended study · {notesById.get(key)?.gloss}</Link>)}
         {chaptersByVerse.get(verse)?.map(c=><Link key={c.id} href={chapterPath(c)} prefetch={false}>Book · {c.title}</Link>)}
         {verseLinks.get(verse)?.filter(l=>l.href.startsWith("/book/imams/")).map(l=><Link key={l.href} href={l.href} prefetch={false}>{l.label}</Link>)}
         <Link href="/dalalah/">All word studies →</Link>

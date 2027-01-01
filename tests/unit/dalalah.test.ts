@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,55);
+  assert.equal(mainWords.length,67);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
@@ -91,7 +91,7 @@ test("four new readings distinguish lexical forms, shared reports and actual cla
     assert.equal(guides[id].shia.sources.some(([title])=>title.startsWith("Nūr")),true);
   }
   for(const [id,deep] of [["context-4-7","fadak"],["context-20-30","manzilah"],["context-20-32","manzilah"]]){
-    assert.equal(extendedFor(id),deep);
+    assert.equal(extendedFor(id),id);
     assert.equal(notesById.get(id)?.deep,undefined);
     assert.ok(relatedTo(deep).includes(id));
   }
@@ -200,4 +200,24 @@ test("twelve new word guides distinguish addressee, recipients and scope",()=>{
  assert.match(guides["context-24-55"].inference,/not identified by the suffix/);
  assert.match(guides.succession.shia.text,/not been verified/);
  assert.match(guides["context-53-4"].shia.text,/not evidence of deliberate change/);
+});
+
+
+test("twelve further guides give distinct exact grammar and comparative evidence to existing questions",()=>{
+ const expected:Record<string,[string,number][]>= {"thaqalayn": [["4:59", 4], ["4:80", 2]], "ghadir-khumm": [["5:67", 3], ["5:99", 5]], "infallibility": [["53:3", 2], ["53:4", 5]], "occultation": [["28:5", 6], ["28:4", 9]], "context-20-30": [["20:30", 2], ["20:29", 3]], "context-20-32": [["20:32", 1], ["7:142", 16]], "context-3-59": [["3:59", 6], ["3:61", 17]], "context-3-64": [["3:64", 7], ["3:61", 17]], "context-33-32": [["33:32", 1], ["33:33", 24]], "context-33-34": [["33:34", 1], ["33:32", 1], ["33:33", 24]], "context-33-6": [["33:6", 7], ["4:23", 3]], "context-4-7": [["4:7", 2], ["4:11", 7]]};
+ for(const [id,refs] of Object.entries(expected)){
+  const g=guides[id];
+  assert.deepEqual(g.context.map(([v,,position])=>[v,position]),refs,id);
+  assert.equal(extendedFor(id),id);
+  assert.ok(g.sunni.sources.some(([title])=>title.startsWith("Ibn Kathīr")));
+  assert.ok(g.shia.sources.some(([title])=>title.startsWith("Nūr")));
+  assert.ok(g.further?.some(([,url])=>url==="/quran/"+notesById.get(id)?.verse.replace(":","/")+"/#tafsir"));
+ }
+ assert.match(guides.thaqalayn.shia.text,/converge on Abū Baṣīr/);
+ assert.match(guides["ghadir-khumm"].sunni.text,/Shuʿbah is unsure/);
+ assert.match(guides.occultation.shia.text,/jary/);
+ assert.match(guides["context-20-30"].sunni.text,/not two independent Companion witnesses/);
+ assert.match(guides["context-3-64"].shia.text,/share the lower witness/);
+ assert.match(guides["context-33-32"].count,/exclusive membership list/);
+ assert.match(guides["context-4-7"].challenge,/prior ownership/);
 });
