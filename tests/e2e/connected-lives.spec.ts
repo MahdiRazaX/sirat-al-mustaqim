@@ -242,7 +242,7 @@ for(const width of [320,390,1280,1440]){
   await annual.getByRole("link",{name:/17 Rabi al-Awwal/}).click();
   await expect(page).toHaveURL(/\/calendar\/prophet-birth\/$/);
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(55);
+  await expect(page.locator(".dl-index a")).toHaveCount(67);
   await page.locator("#dl-q").fill("32:24");
   await page.locator('.dl-index a[href="/dalalah/context-32-24/"]').click();
   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
@@ -898,7 +898,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(55);
+  await expect(page.locator(".dl-index a")).toHaveCount(67);
   for(const [id,verse,pos,source,claim] of [
    ["context-4-135","4:135",6,"https://sunnah.com/muslim:1827","Root identity is not semantic identity"],
    ["context-5-8","5:8",15,"https://thaqalayn.com/hadith/2/1/136/5","Mirʾāt 10/298"],
@@ -960,7 +960,7 @@ for(const width of [320,390,1280,1440]){
   await expect(page.locator(".dl-groups a")).toHaveCount(1);
   await expect(page.locator(".dl-groups a")).toHaveAttribute("href","/dalalah/oath-expiation/");
   await page.getByRole("button",{name:"Clear",exact:true}).click();
-  await expect(page.locator(".dl-index a")).toHaveCount(55);
+  await expect(page.locator(".dl-index a")).toHaveCount(67);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }
@@ -1154,7 +1154,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/dalalah/");
-  await expect(page.locator(".dl-index a")).toHaveCount(55);
+  await expect(page.locator(".dl-index a")).toHaveCount(67);
   await page.locator("#dl-q").fill("٧:١٨٧");
   await expect(page.locator(".dl-index a")).toHaveCount(2);
   for(const id of ["hour-knowledge","reappearance-date"])
@@ -1387,5 +1387,46 @@ for(const width of [320,390,1280,1440]){
     expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
    }
   }
+ });
+}
+
+
+for(const width of [320,390,1280,1440]){
+ test("Read twelve distinct authority, kinship and interpretation guides at "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/dalalah/");
+  await expect(page.locator(".dl-index a")).toHaveCount(67);
+  await page.locator("#dl-q").fill("٤:٥٩");
+  await expect(page.locator(".dl-index a")).toHaveCount(2);
+  await page.locator('.dl-index a[href="/dalalah/thaqalayn/"]').click();
+  await expect(page.locator("main")).toContainText("converge on Abū Baṣīr");
+  for(const [id,verse,pos,source,claim] of [
+   ["thaqalayn","4:59",4,"https://thaqalayn.com/hadith/1/4/64/1","converge on Abū Baṣīr"],
+   ["ghadir-khumm","5:67",3,"https://sunnah.com/tirmidhi:3713","Shuʿbah is unsure"],
+   ["infallibility","53:3",2,"https://sunnah.com/muslim:2363","worldly-advice account"],
+   ["occultation","28:5",6,"https://thaqalayn.com/hadith/27/1/28/14","historical referent and later application"],
+   ["context-20-30","20:30",2,"https://thaqalayn.com/hadith/28/1/30/1","not two independent Companion witnesses"],
+   ["context-20-32","20:32",1,"https://sunnah.com/bukhari:4416","representation during absence"],
+   ["context-3-59","3:59",6,"https://sunnah.com/muslim/44/50","different grammatical constructions"],
+   ["context-3-64","3:64",7,"https://thaqalayn.com/hadith/1/2/18/3","share the lower witness"],
+   ["context-33-32","33:32",1,"https://sunnah.com/tirmidhi:3787","Masculine plural alone"],
+   ["context-33-34","33:34",1,"https://thaqalayn.com/hadith/1/4/64/1","resumed address"],
+   ["context-33-6","33:6",7,"https://sunnah.com/bukhari/65/303","legally defined relationship"],
+   ["context-4-7","4:7",2,"https://thaqalayn.com/hadith/7/2/12/1","prior ownership"]
+  ] as const){
+   await page.goto("/dalalah/"+id+"/");
+   await expect(page.getByText("Extended word study · "+verse,{exact:true})).toBeVisible();
+   await expect(page.locator("main")).toContainText(claim);
+   await expect(page.locator(".dl-witnesses section")).toHaveCount(2);
+   await expect(page.locator('.dl-witnesses a[href="'+source+'"]')).toBeVisible();
+   await expect(page.locator('.dl-context a[href*="location=('+verse+':'+pos+')"]')).toBeVisible();
+   await expect(page.locator("#weigh a").first()).toHaveAttribute("href","/mizan/"+id+"/");
+   await page.getByText("Further sources and challenges",{exact:true}).click();
+   await expect(page.locator('details a[href="/quran/'+verse.replace(":","/")+'/#tafsir"]')).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  }
+  await page.getByRole("link",{name:/Compare Solomon and Fadak/}).click();
+  await expect(page.getByRole("heading",{level:1})).toContainText("Solomon");
  });
 }

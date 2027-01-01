@@ -310,4 +310,136 @@ export const scopeWordGuides:Record<string,Guide>={
     test:"Compare the actual cited Arabic report clauses and graded designation evidence; separate delegated religious authority from the antecedent of the pronoun in 53:4.",
     further:[close("53:4")]
   },
+  "thaqalayn":{
+    heading:"What does repeating the command to obey distinguish?",
+    count:"At 4:59:4 and :6 the two Form IV imperatives address the believers in the plural. Word 8 introduces the holders of authority by conjunction, without a third imperative. The relationship between objects is real, but the syntax alone does not state the conditions of their authority.",
+    context:[["4:59", "The dispute clause at words 15–18 directs referral to God and the Messenger, rather than naming the holders of authority as a third destination.", 4], ["4:80", "Word 2 is a singular Form IV jussive in a conditional construction; the corresponding perfect at word 5 assigns obedience to the Messenger to obedience to God.", 2]],
+    sunni:{text:"Ibn Kathīr relates the command to delegated leadership, including the military appointment attributed to Ibn ʿAbbās. Bukhārī 7145, via ʿAlī, describes a commander whose demand was refused and limits obedience to right conduct. The account is not a denial that lawful office has authority.",sources:select("4:59",0,4)},
+    shia:{text:"Nūr and al-Mīzān infer protected authority from the coordination with the Messenger. Al-Kāfī 1/4/64/1 attributes the specific identification to al-Ṣādiq through Abū Baṣīr; al-Majlisī gives ṣaḥīḥ for both routes (Mirʾāt 3/213), al-Behbūdī ṣaḥīḥ (1/33–35). Both routes converge on Abū Baṣīr; the two grades are not independent transmissions.",sources:select("4:59",1,3,5)},
+    inference:"The strongest Twelver reading distinguishes the authority named by 4:59 from an ordinary subordinate commander. That distinction needs the identification report; the repeated verb supplies a grammatical premise, not a named roster.",
+    challenge:"The referral instruction and ʿAlī's report are genuine counterpressure against unconditional obedience to every officeholder. Conversely conditional delegated command need not exhaust the verse's referent.",
+    test:"Test the classification of the holders of authority and the precise scope of the identification report against the full verse, not just the omitted repetition.",
+    further:[close("4:59"),compare("obedience-scope","Compare holders of authority")]
+  },
+  "ghadir-khumm":{
+    heading:"Does the command to convey specify the message's particular occasion?",
+    count:"The singular Form II imperative at 5:67:3 is followed by a relative construction about what was revealed. At word 13 the corresponding perfect occurs in the negative conditional; seriousness of the duty is not an explicit name.",
+    context:[["5:67", "The verse addresses the Messenger; words 14–18 connect conveying the message with divine protection.", 3], ["5:99", "The noun at word 5 is nominative in a restrictive statement of the Messenger's task. This general formulation is compatible with a specific proclamation.", 5]],
+    sunni:{text:"Ibn Kathīr reads a comprehensive obligation. Bukhārī 4612 relates ʿĀʾishah rejecting concealment. Tirmidhī 3713 has the shorter mawlā statement, Darussalam ṣaḥīḥ; Shuʿbah is unsure whether the Companion was Abū Sarīḥah or Zayd ibn Arqam. It does not cite 5:67 or supply the longer precedence question.",sources:select("5:67",0,4,5)},
+    shia:{text:"Nūr links the command to Ghadīr. Majmaʿ al-Bayān preserves alternative explanations. Al-Kāfī 1/4/64/4 attributes the linkage to al-Bāqir (Majlisī ḥasan, Mirʾāt 3/250; Behbūdī did not select it). The specific event and the completion claim are reported interpretation, not words inserted in the verse.",sources:select("5:67",1,3,6)},
+    inference:"General and specific applicability can coexist. A Twelver reading can argue from the urgency plus a specific reported occasion, but the imperative alone cannot establish a succession announcement.",
+    challenge:"The absence of a name does not disprove an occasion report. The short mawlā report does not independently establish the occasion of revelation.",
+    test:"Locate an independently transmitted occasion account that actually connects 5:67 with the designation, distinguishing it from the report of the proclamation itself.",
+    further:[close("5:67"),compare("mawla","Compare mawlā"),compare("context-5-99","Compare the noun of proclamation")]
+  },
+  "infallibility":{
+    heading:"Which speech is denied to arise from desire?",
+    count:"The active imperfect at 53:3:2 has a singular subject already described as the audience's companion. The negation concerns speaking from desire; word 2 of the next verse is a separate pronoun whose referent must be established.",
+    context:[["53:3", "The complement is introduced by a preposition. The issue is the source of speech, not a predicate about every human act.", 2], ["53:4", "The passive Form IV imperfect at word 5 describes revelation, paired with the restrictive expression in that verse.", 5]],
+    sunni:{text:"Ibn Kathīr reads the passage as truthful transmission. Abū Dāwūd 3646 has ʿAbd Allāh ibn ʿAmr's writing report. Muslim 2363 preserves a date-palm pollination account in its worldly-affairs chapter; the Arabic cites ʿĀʾishah and Anas through different lower routes converging at Ḥammād ibn Salamah.",sources:select("53:3",0,3,4)},
+    shia:{text:"Nūr argues against attributing personal motive to prophetic pronouncements and relates the matter to designation. Al-Mīzān narrows the seemingly general language by the setting of revelation and religious invitation. These are separate exegeses, not three new chains for one report.",sources:select("53:3",1,2)},
+    inference:"The negative and restrictive constructions support reliable conveyance of revelation. An extension to all binding religious direction needs an argument about the referent and nature of the speech.",
+    challenge:"The worldly-advice account is contrary evidence to unrestricted interpretation of all speech. It is not a report that the Quranic proclamation comes from desire.",
+    test:"Compare independent evidence on religious instructions with the relevant worldly-advice accounts, including the exact scope of the pronoun in 53:4.",
+    further:[close("53:3"),compare("context-53-4","Compare the passive description of revelation")]
+  },
+  "occultation":{
+    heading:"Who are the oppressed in the promise of reversal?",
+    count:"At 28:5:6 the Form X perfect is passive and plural; at 28:4:9 the same stem is active, singular and imperfect. The first names those subjected to oppression; the other describes the oppressor's conduct.",
+    context:[["28:5", "The relative clause identifies the recipients of the promised reversal through their condition; it does not supply their proper names.", 6], ["28:4", "The immediately prior clause describes Pharaoh weakening one group of the people. The historical context anchors the passive form.", 9]],
+    sunni:{text:"Ibn Kathīr identifies the recipients with Israel in the story of Mūsā and understands the reversal in that history. The Arabic commentary cites analogous passages about their inheritance.",sources:select("28:5",0,5)},
+    shia:{text:"Nūr extends the pattern to later restoration under al-Mahdī. Al-Mīzān differentiates narrative reference and later application (jary). Al-Ṭūsī, Ghayba 27/1/28/14 (no. 143), attributes an Ahlul Bayt application to ʿAlī through a named family route with intermediate narrators; no individual named grade is displayed.",sources:select("28:5",1,2,4)},
+    inference:"The historical referent and later application are distinct. A promised reversal may offer a pattern for interpreting the Qāʾim reports; the name and chronology of the Qāʾim must come from additional evidence.",
+    challenge:"The grammatical contrast with 28:4 supports a concrete historical audience. A report about later fulfilment need not deny it; the passive plural itself establishes no modern date.",
+    test:"Collate the report's complete route, names and critics and compare its specific application with the immediately surrounding Moses narrative.",
+    further:[close("28:5"),compare("context-28-4","Compare the active oppression verb")]
+  },
+  "context-20-30":{
+    heading:"Does the identification of Aaron transfer kinship or responsibility?",
+    count:"The accusative noun at 20:30:2 has a first-person possessive suffix. Aaron is named by the preceding word; the petition identifies a specific person, not simply an office.",
+    context:[["20:30", "The two-word specification names Aaron and his relationship to Moses.", 2], ["20:29", "Word 3 is an indefinite accusative noun naming a requested minister. The following named person answers who should assist.", 3]],
+    sunni:{text:"Ibn Kathīr recounts the benefit Moses sought for his brother, including prophethood. Bukhārī 4416 and Muslim 2404a give the comparison to ʿAlī, with the exclusion of subsequent prophethood; both report through Saʿd, not two independent Companion witnesses.",sources:select("20:30",0,3,4)},
+    shia:{text:"Nūr and al-Mīzān explain the requested named assistant and wider mission. Al-Ṣadūq, Maʿānī al-akhbār 28/1/30/1, records Jābir's explicit succession interpretation through Abū Hārūn; no named individual grade is displayed. That is an attributed interpretation of the rank report.",sources:[...select("20:30",1,2),["Al-Ṣadūq · Maʿānī al-akhbār · 28/1/30/1", "https://thaqalayn.com/hadith/28/1/30/1"]]},
+    inference:"The Prophet's reported analogy transfers a relationship of rank while expressly excluding prophethood. Literal brotherhood is not conveyed by the comparison. The extent of delegated rank still requires evidence.",
+    challenge:"Aaron's named kinship in the original prayer and the temporary setting of the rank report are serious limits to an automatic transfer of every property of the analogy.",
+    test:"Verify the Jābir attribution and examine whether the reported wording and independent context establish rank beyond the Prophet's absence.",
+    further:[close("20:30"),compare("manzilah","Compare the minister and rank report"),compare("context-20-32","Compare sharing the task")]
+  },
+  "context-20-32":{
+    heading:"What is the difference between sharing a task and replacing someone?",
+    count:"The Form IV imperative at 20:32:1 is a petition addressed to God with Aaron as singular object. The task belongs to the speaker; participation is not expressed as removal of the principal.",
+    context:[["20:32", "The imperative asks for participation in Moses' affair, following the request to strengthen him.", 1], ["7:142", "Word 16 is a distinct singular imperative with a first-person object (act in my place). The surrounding passage explicitly concerns Moses' absence.", 16]],
+    sunni:{text:"Ibn Kathīr interprets participation as counsel and recognizes the commission of both prophets. Muslim 2404a and Bukhārī 4416 preserve Saʿd's report with the prophethood exception; Bukhārī locates the comparison in the Tabūk setting.",sources:select("20:32",0,3,4)},
+    shia:{text:"Nūr situates the participation within mission and responsibility. Al-Mīzān distinguishes the receiving of revelation from its authoritative conveyance, and disputes al-Ālūsī's reduction to ordinary guidance while setting the succession question aside. The Maʿānī 28/1/30/1 Jābir interpretation makes the extension explicit but remains individually ungraded here.",sources:[...select("20:32",1,2),["Al-Ṣadūq · Maʿānī al-akhbār · 28/1/30/1", "https://thaqalayn.com/hadith/28/1/30/1"]]},
+    inference:"Sharing while the principal is present and representation during absence describe different functions. The Twelver argument needs a further premise to extend both to a permanent succession after death.",
+    challenge:"Neither imperative says what happens when Moses dies. A report comparing ranks cannot be used to restore the prophethood that it expressly excludes.",
+    test:"Identify a reliable report that states whether the analogy extends beyond deputation and what kind of binding authority is intended.",
+    further:[close("20:32"),compare("manzilah","Compare the minister"),compare("context-20-30","Compare Aaron's identity")]
+  },
+  "context-3-59":{
+    heading:"What can an analogy establish without equating every attribute?",
+    count:"At 3:59:6 the comparison particle attaches to a genitive noun. Context names Adam as the comparison case for Jesus; the relation is similarity in the relevant respect rather than identity.",
+    context:[["3:59", "The following account of Adam's creation supplies a counterexample to an inference from unusual birth.", 6], ["3:61", "Word 17 instead coordinates a possessed plural noun referring to ourselves in a reciprocal summons. This is not the comparison particle in 3:59.", 17]],
+    sunni:{text:"Ibn Kathīr argues that Adam's creation undermines an inference to divinity from a fatherless birth. Muslim 2404d concerns those called in response to the adjacent Mubahilah verse; it is not an independent account of Adam's creation.",sources:[...select("3:59",0,2),["Ṣaḥīḥ Muslim · 2404d · Book 44 report 50", "https://sunnah.com/muslim/44/50"]]},
+    shia:{text:"Nūr and Majmaʿ al-Bayān explain the reasoning from Adam to Jesus. ʿUyūn 12/1/16/1 attributes rejection of exaggerated claims to al-Riḍā in a theological discussion; no named individual grade is displayed. The reported discussion is not a report that ʿAlī is identified with Jesus or Adam.",sources:select("3:59",1,4,5)},
+    inference:"The relevant feature of an analogy must be specified. The Mubahilah argument about high status may draw on the participants named by a report without equating persons in every respect.",
+    challenge:"Comparison in one respect does not establish universal equivalence. The two verses have different grammatical constructions and rhetorical purposes.",
+    test:"Test a proposed shared predicate against the actual context and the wording of independent participant reports, without assuming that everything about one analogous person transfers.",
+    further:[close("3:59"),compare("mubahilah","Compare anfusanā"),compare("context-3-64","Compare the common terms")]
+  },
+  "context-3-64":{
+    heading:"What is common in the invitation, and what remains disputed?",
+    count:"The adjective at 3:64:7 is indefinite and genitive, describing the preceding term to which the scriptural communities are invited. The subsequent clauses specify its content; equivalence of all doctrines does not follow.",
+    context:[["3:64", "The content concerns exclusive worship and rejection of taking one another as lords. The adjective describes a common proposition.", 7], ["3:61", "The possessed plural at word 17 belongs to a separate reciprocal summons. It is not a description of the shared term.", 17]],
+    sunni:{text:"Ibn Kathīr includes explanations concerning impermissible obedience and submission to others. Bukhārī 7 attributes a letter containing 3:64 to the Prophet through the Heraclius account; the statement of the common term has a different setting from the Mubahilah invitation.",sources:select("3:64",0,5)},
+    shia:{text:"Nūr and Majmaʿ al-Bayān treat the appeal as a shared monotheistic basis; Majmaʿ relates it to 9:31. Kāfī 1/2/18/1 and 3 interpret 9:31 through al-Ṣādiq via Abū Baṣīr. Majlisī ḥasan (1/183) and unknown resembling ṣaḥīḥ (1/185) respectively; Behbūdī ṣaḥīḥ for both (1/7–8). They share the lower witness, and neither is a direct gloss of the adjective.",sources:select("3:64",1,4,7,8)},
+    inference:"Common terms invite agreement on a specific criterion. That gives a test for claims of office: authority cannot legitimately reverse divine instruction.",
+    challenge:"The verse does not classify every difference of interpretation as taking a human as a lord. Shared premises do not decide the succession dispute.",
+    test:"Identify exactly which religious direction contradicts revelation, and distinguish the report about 9:31 from a separate historical interpretation of 3:64.",
+    further:[close("3:64"),compare("context-3-59","Compare the analogy"),compare("mubahilah","Compare the reciprocal invitation")]
+  },
+  "context-33-32":{
+    heading:"Who is addressed before the purification clause?",
+    count:"At 33:32:1 the prefixed vocative introduces an accusative feminine plural; the following noun specifies the Prophet. In the next verse the purification verb has a masculine plural object at word 24. Gender and audience should be distinguished from an exclusive membership list.",
+    context:[["33:32", "The explicit address imposes conduct requirements on the wives, with distinction qualified by piety.", 1], ["33:33", "Word 24 is a Form II subjunctive with a second-person masculine plural object. The change is meaningful but grammatically permits a mixed group.", 24]],
+    sunni:{text:"Ibn Kathīr includes wives from the surrounding address and also the relatives of the cloak. Muslim 2424 from ʿĀʾishah reports the four under the cloak; Tirmidhī 3787 relates ʿUmar ibn Abī Salamah's account in Umm Salamah's home (compiler gharīb from this route; Darussalam ṣaḥīḥ). Neither explicitly excludes all other household usages.",sources:select("33:32",0,3,4)},
+    shia:{text:"Nūr and Majmaʿ distinguish conditional merit from purification, with a more restricted application of the latter. Kāfī 1/4/64/1 includes the Umm Salamah exchange in an account via Abū Baṣīr from al-Ṣādiq; Majlisī ṣaḥīḥ in both routes (3/213), Behbūdī ṣaḥīḥ (1/33–35). This is not another independent eyewitness account from Umm Salamah.",sources:[...select("33:32",1,2),["Al-Kulaynī · al-Kāfī · 1/4/64/1 · Mirʾāt 3/213", "https://thaqalayn.com/hadith/1/4/64/1"]]},
+    inference:"Distinct addressees can occur within one sequence. The change strengthens a reading in which the cloak gathering has special scope, when combined with the specific reports.",
+    challenge:"Masculine plural alone cannot prove exclusion of all wives. The explicit preceding address must not be erased, nor the special cloak identification lost.",
+    test:"Compare the actual replies to Umm Salamah and the precise grammatical boundaries of the purification clause, without carrying ordinary household usage into every technical claim.",
+    further:[close("33:32"),compare("purification","Compare the household expression"),compare("context-33-34","Compare the return to the feminine plural")]
+  },
+  "context-33-34":{
+    heading:"What does the resumed feminine command establish?",
+    count:"The first word of 33:34 is a feminine plural imperative with a prefixed conjunction. It returns to the audience explicitly addressed in 33:32. This establishes the framing address, not an automatic identification of every intervening pronoun.",
+    context:[["33:34", "The command concerns what is recited in the wives' homes; remembrance and transmission are the stated responsibilities.", 1], ["33:32", "The first word names the addressees through a feminine plural noun following a vocative.", 1], ["33:33", "The purification verb at word 24 has a masculine plural object before the feminine command resumes.", 24]],
+    sunni:{text:"Ibn Kathīr reads the remembrance instruction with Quran and Sunna and argues from the surrounding wives' context for inclusion. Tirmidhī 3787 and Muslim 2424 contain distinct named witnesses for the cloak, not independent direct commentaries on 33:34.",sources:select("33:34",0,3,4)},
+    shia:{text:"Nūr discusses remembrance of recited revelation and the meaning of wisdom; Majmaʿ recognizes the resumed address. Kāfī 1/4/64/1 applies the preceding purification clause to the specific family in its transmitted identification. Its grades concern that report, not a direct report of the meaning of 33:34.",sources:[...select("33:34",1,2),["Al-Kulaynī · al-Kāfī · 1/4/64/1 · Mirʾāt 3/213", "https://thaqalayn.com/hadith/1/4/64/1"]]},
+    inference:"Read the two questions separately: the wives are told to remember revelation; the scope of the purification clause is argued from the shift and reported gathering. One does not cancel the other.",
+    challenge:"A returned audience is evidence of context, but does not establish that there was no intervening change. The special gathering does not remove the wives' independent instruction.",
+    test:"Collate direct reports on the purification passage separately from evidence about remembering revelation at home.",
+    further:[close("33:34"),compare("purification","Compare the purification expression"),compare("context-33-32","Compare the initial feminine address")]
+  },
+  "context-33-6":{
+    heading:"Does a maternal title carry every consequence of literal descent?",
+    count:"At 33:6:7 the nominative feminine plural noun bears a third-person plural possessive suffix. The preceding subject is the Prophet's wives and the possessors are the believers; the title is expressed relationally.",
+    context:[["33:6", "The statement joins prophetic precedence, maternal status and the priority of relatives in the divine decree. Each clause has its own function.", 7], ["4:23", "Word 3 is the same feminine plural noun with a second-person plural suffix, in a list of prohibited family relationships. Similar morphology does not make the relationships identical.", 3]],
+    sunni:{text:"Ibn Kathīr limits the maternal designation to honor and marriage prohibition, not ordinary genealogical consequences. Bukhārī 4781 from Abū Hurayrah expressly cites the precedence clause with responsibility for debt and dependants, rather than maternal status.",sources:select("33:6",0,4)},
+    shia:{text:"Nūr and Majmaʿ interpret the Prophet's precedence and its authority implications. Kāfī 1/4/64/1 later cites this verse's kinship clause about the transfer of the Imamate. Neither that citation nor the Ghadīr argument in Majmaʿ makes the maternal title an office of succession.",sources:[...select("33:6",1,3),["Al-Kulaynī · al-Kāfī · 1/4/64/1 · kinship clause and succession", "https://thaqalayn.com/hadith/1/4/64/1"]]},
+    inference:"The same noun can denote a legally defined relationship rather than biological descent. Honor, prohibition and authority are separable claims.",
+    challenge:"The maternal designation should not be ignored, but its use does not extend every consequence of 4:23 to every relative of a wife. The report on precedence does not itself establish the extent of maternal rights.",
+    test:"Determine the precise consequence claimed and find a text expressly applying it to this designated relationship.",
+    further:[close("33:6"),compare("context-33-32","Compare the wives' address")]
+  },
+  "context-4-7":{
+    heading:"Does entitlement to a share determine what belongs to the estate?",
+    count:"The indefinite nominative noun occurs at 4:7:2 and :8 for men and women respectively; at word 18 its accusative recurrence emphasizes an assigned portion. The symmetry establishes entitlement without enumerating every asset or fraction.",
+    context:[["4:7", "The two named classes receive a share of property left by relatives, whether little or much; the final phrase describes the portion as prescribed.", 2], ["4:11", "Word 7 is a genitive noun of portion (ḥaẓẓ, a different root). Its numerical comparison specifies allocations among the children, not proof that a disputed asset entered the estate.", 7]],
+    sunni:{text:"Ibn Kathīr explains the entitlement in contrast to exclusions of women and minors. Bukhārī 4240–4241, via ʿĀʾishah through ʿUrwah, reports Fāṭimah's request and Abū Bakr's claimed prophetic charity exception. This one narrative contains both the dispute and refusal.",sources:select("4:7",0,3)},
+    shia:{text:"Nūr stresses prohibition of excluding women. Majmaʿ expressly argues that the general wording includes prophets. Kāfī 7/2/12/1 via Zurārah from al-Bāqir distinguishes ʿAlī's inheritance of knowledge from Fāṭimah's inheritance of belongings; Majlisī ḥasan (Mirʾāt 3/132), Behbūdī did not select it.",sources:select("4:7",1,2,4)},
+    inference:"The Quranic entitlement is a substantive premise for the Twelver case, but general eligibility and the specific charity exception must be compared. Evidence of a prior gift is a separate title claim.",
+    challenge:"The reported exception is the strongest counterclaim; its presence in one collection does not establish consensus. The noun alone cannot prove prior ownership, gift or the exact asset in dispute.",
+    test:"Test the exception's wording, transmission and compatibility with the Quranic rule, and independently document whether the claimed land was a prior gift or an estate asset.",
+    further:[close("4:7"),compare("fadak","Compare Solomon and Fadak"),compare("context-19-6","Compare Zechariah's inheritance")]
+  },
 };

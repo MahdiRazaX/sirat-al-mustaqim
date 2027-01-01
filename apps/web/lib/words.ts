@@ -62,16 +62,29 @@ export const mainWords=[
   ["succession", "Wa-andhir", "Warn", "The kin summons"],
   ["context-26-215", "Wa-ikhfiḍ", "Lower", "Compassion and conduct"],
   ["context-53-4", "Yūḥā", "Is revealed", "Prophetic speech"],
+  ["thaqalayn", "Aṭīʿū", "Obey", "Authority and obedience"],
+  ["ghadir-khumm", "Balligh", "Convey", "Ghadīr and proclamation"],
+  ["infallibility", "Yanṭiqu", "Speaks", "Prophetic speech"],
+  ["occultation", "Ustuḍʿifū", "Were oppressed", "Deliverance and restoration"],
+  ["context-20-30", "Akhī", "My brother", "Aaron and delegated authority"],
+  ["context-20-32", "Wa-ashrikhu", "Let him share", "Participation and representation"],
+  ["context-3-59", "Kamathali", "Like the example of", "Analogy and Mubahilah"],
+  ["context-3-64", "Sawāʾ", "Equitable", "Common terms and religious authority"],
+  ["context-33-32", "Nisāʾ al-nabī", "Wives of the Prophet", "Household and ethical address"],
+  ["context-33-34", "Wa-udhkur'na", "And remember", "Household and transmission"],
+  ["context-33-6", "Ummahātuhum", "Their mothers", "Household and legal analogy"],
+  ["context-4-7", "Naṣīb", "A share", "Fadak and inheritance"],
 ] as const;
 export const termPath=(id:string)=>"/dalalah/"+id+"/";
 export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(id)?.verse===verse);
 // Navigation metadata is separate from the pinned evidence note. Altering the
 // note itself would invalidate its cumulative dossier, even for a link-only edit.
 const extendedLinks:Record<string,string>={
+  "thaqalayn":"thaqalayn","ghadir-khumm":"ghadir-khumm","infallibility":"infallibility","occultation":"occultation","context-20-30":"context-20-30","context-20-32":"context-20-32","context-3-59":"context-3-59","context-3-64":"context-3-64","context-33-32":"context-33-32","context-33-34":"context-33-34","context-33-6":"context-33-6","context-4-7":"context-4-7",
 "straight-path":"straight-path","context-1-5":"context-1-5","context-1-7":"context-1-7","context-2-177":"context-2-177","context-2-186":"context-2-186","context-3-159":"context-3-159","context-4-58":"context-4-58","context-4-83":"context-4-83","context-24-55":"context-24-55","succession":"succession","context-26-215":"context-26-215","context-53-4":"context-53-4",
   "last-document":"last-document","temporary-marriage":"temporary-marriage","khums-gains":"khums-gains","food-scripture":"food-scripture","divorce-home":"divorce-home","oath-expiation":"oath-expiation","hour-knowledge":"hour-knowledge","reappearance-date":"reappearance-date","jesus-death":"jesus-death","jesus-sign":"jesus-sign","yazid-pledge":"yazid-pledge","mahdi-name":"mahdi-name","context-28-4":"context-28-4","route-blocked":"route-blocked","divine-justice":"divine-justice",
-  fadak:"fadak","context-19-6":"context-19-6","context-4-7":"fadak",
-  manzilah:"manzilah","context-20-30":"manzilah","context-20-32":"manzilah",
+  fadak:"fadak","context-19-6":"context-19-6",
+  manzilah:"manzilah",
   "twelve-successors":"twelve-successors",
   "kufa-letters":"kufa-letters","siffin-responsibility":"siffin-responsibility",
   "selective-return":"selective-return","companions-choice":"companions-choice",
@@ -80,7 +93,7 @@ const extendedLinks:Record<string,string>={
   "ayat-al-kursi":"ayat-al-kursi","context-5-99":"context-5-99"
 };
 export const extendedFor=(id:string)=>extendedLinks[id]??notesById.get(id)?.deep;
-const also:Record<string,string[]>={rijs:["purification"],jaail:["context-2-30","imamate"],manzilah:["context-7-142"],fadak:["context-19-6"],"context-19-6":["fadak"]};
+const also:Record<string,string[]>={mubahilah:["context-3-59"],rijs:["purification"],purification:["context-33-32","context-33-34"],"obedience-scope":["thaqalayn"],mawla:["ghadir-khumm"],jaail:["context-2-30","imamate"],manzilah:["context-7-142","context-20-30","context-20-32"],fadak:["context-19-6","context-4-7"],"context-19-6":["fadak"]};
 export const relatedTo=(key:string)=>[...new Set([
   ...(notesById.has(key)?[key]:[]),...(also[key]??[]),...Array.from(notesById).filter(([id])=>id===key||extendedFor(id)===key).map(([id])=>id)
 ])];
@@ -129,3 +142,4 @@ export function concordance(index:TextIndex,note:WordNote){
   });
   return {...focus,matches,total:matches.reduce((n,m)=>n+m.positions.length,0)};
 }
+
