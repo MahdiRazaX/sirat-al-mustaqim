@@ -1460,10 +1460,10 @@ for(const width of [320,390,1280,1440]){
    await expect(comparison.locator('a[href^="https://thaqalayn.com/duas/"]')).toBeVisible();
    await expect(comparison).toContainText("1 January 2027");
    await expect(page.locator('a[href="#v-'+verse+'"]')).toBeVisible();
-   await expect(page.locator('#links a[href="/people/sajjad/"]')).toBeVisible();
+   await expect(page.locator('#links a[href="/timeline/household/sajjad/"]')).toBeVisible();
    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
   }
-  await page.locator('#links a[href="/people/sajjad/"]').click();
+  await page.locator('#links a[href="/timeline/household/sajjad/"]').click();
   await expect(page.locator('a[href="/turath/reading/sahifa-arafah/"]')).toBeVisible();
  });
 }
