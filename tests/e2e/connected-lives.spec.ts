@@ -52,7 +52,7 @@ for(const width of [320,390,768,1440]){
  test("Find a commentary by verse at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".ve-groups a")).toHaveCount(59);
+  await expect(page.locator(".ve-groups a")).toHaveCount(65);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#taf-query").fill("٣:٦١");
   await page.locator(".ve-index form button").click();
@@ -483,8 +483,8 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Moses, Aaron and the Tradition of Rank"})});
   await expect(group.locator("a")).toHaveCount(4);
-  await expect(page.locator(".taf-coverage")).toContainText("59 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("30 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("24 still lack one");
   for(const [ref,phrase] of [
    ["7:142","Aaron’s deputyship"],["20:29","What does Moses request"],["20:30","A named brother"],["20:32","Sharing Moses’ affair"]
   ]){
@@ -551,7 +551,7 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Inheritance and Fāṭimah’s Fadak claim"})});
   await expect(group.locator("a")).toHaveCount(3);
-  await expect(page.locator(".taf-coverage")).toContainText("59 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
   for(const [ref,id,phrase] of [["19:6","majma-19-6","Zechariah’s two inheritances"],["27:16","majma-27-16","What did Solomon inherit?"],["4:7","majma-4-7","Women’s shares"]]){
    await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
    const result=page.locator(".ve-index ol li a");
@@ -629,9 +629,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("59 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("47 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("30 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("53 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("24 still lack one");
   for(const [ref,phrase,link,id] of [
    ["49:6","Before accepting a report","https://sunnah.com/muslim:2771","almizan-49-6"],
    ["49:9","Reconciliation without erasing responsibility","https://sunnah.com/bukhari:2704","almizan-49-9"],
@@ -668,9 +668,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("59 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("47 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("30 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("53 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("24 still lack one");
   for(const group of ["Justice and impartial testimony","Consultation and authority"]){
    await expect(page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:group,exact:true})}).locator("a")).toHaveCount(2);
   }
@@ -772,9 +772,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("59 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("47 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("30 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("53 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("24 still lack one");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Najrān, shared terms and the limits of obedience"})});
   await expect(group.locator("a")).toHaveCount(3);
   await page.locator("#taf-query").fill("٩:٣١");
@@ -814,9 +814,9 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("59 in-context close readings");
-  await expect(page.locator(".taf-coverage")).toContainText("47 of those");
-  await expect(page.locator(".taf-coverage")).toContainText("30 still lack one");
+  await expect(page.locator(".taf-coverage")).toContainText("65 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("53 of those");
+  await expect(page.locator(".taf-coverage")).toContainText("24 still lack one");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Intercession, divine incomparability and proclamation"})});
   await expect(group.locator("a")).toHaveCount(4);
   await page.locator("#taf-query").fill("٤٢:١١");
@@ -951,6 +951,44 @@ for(const width of [320,390,1280,1440]){
    ["thaqalayn-34-1-30-1","17:78","Collection-side route not displayed",1],
    ["muslim-686a","4:101","digital discrepancy is not evidence of deliberate alteration",4],
    ["thaqalayn-43-2-7-12","4:101","Tahdhīb 3/334",2]
+  ] as const){
+   await page.goto("/turath/reports/"+id+"/");
+   await expect(page.locator("main")).toContainText(claim);
+   await expect(page.locator(".rr-routes").first().locator("ol")).toHaveCount(chainCount);
+   await expect(page.locator('#transmission-audit a[href="/quran/'+ref.replace(":","/")+'/#tafsir"]')).toBeVisible();
+   await expect(page.locator("#transmission-audit")).toContainText("Independent review pending");
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  }
+ });
+}
+
+for(const width of [320,390,1280,1440]){
+ test("Read accountability and covenant comparisons with source routes at "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/quran/tafsir/");
+  const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Conduct, pardon and covenant"})});
+  await expect(group.locator("a")).toHaveCount(6);
+  for(const [ref,claim] of [["3:155","forgiveness for one act"],["9:101","access issue, not a textual variant"],["59:10","not a second eyewitness"],["60:1","narrator uncertainty"],["24:11","not a usable print volume"],["5:13","exact Arabic wording from identified editions"]] as const){
+   const path="/quran/"+ref.replace(":","/")+"/#tafsir";
+   await expect(group.locator('a[href="'+path+'"]')).toBeVisible();
+   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+    await group.locator('a[href="'+path+'"]').click();
+    await expect(page.locator(".ve-note")).toContainText(claim);
+    await expect(page.locator('.ve-note a[href="https://quran.com/'+ref+'/tafsirs/en-tafisr-ibn-kathir"]')).toBeVisible();
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+    await page.goto("/quran/tafsir/");
+   }
+  }
+  for(const [id,ref,claim,chainCount] of [
+   ["bukhari-3698","3:155","Pardon of a specific act",1],
+   ["muslim-2779a","9:101","no individual names",1],
+   ["muslim-3022a","59:10","not a second testimony",1],
+   ["bukhari-4890","60:1","additional exchange",2],
+   ["bukhari-4750","24:11","not four eyewitnesses",4],
+   ["thaqalayn-2-1-148-2","24:11","invalid volume",1],
+   ["bukhari-3456","5:13","does not cite 5:13",1],
+   ["thaqalayn-10-4-91-1","5:13","no individual named grade established",1]
   ] as const){
    await page.goto("/turath/reports/"+id+"/");
    await expect(page.locator("main")).toContainText(claim);

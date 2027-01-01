@@ -3726,5 +3726,398 @@
       }
     ],
     "editionNote": "The comparison uses distinct named occasion reports: Qays in Bukhārī, Khawwāt in the early Twelver source and Matʿam in Nūr. No print comparison establishes whether Nūr’s name reflects another transmitted variant or a digital error. The difference is not a Quran text variation."
+  },
+  "3:155": {
+    "title": "Uḥud: pardon does not erase the lapse",
+    "context": "The surrounding verses 3:152–155 distinguish disagreement, retreat, fear, relief and pardon. Verse 155 attributes the lapse to earlier conduct and announces forgiveness. It supplies no list of individuals or permanent immunity from later accountability.",
+    "sunni": "Ibn Kathīr includes a report through Shaqīq in which ʿAbd al-Raḥmān ibn ʿAwf raises the retreat and ʿUthmān invokes this pardon. It is a reported later exchange, not a named Quran statement.",
+    "shia": "Nūr distinguishes the steadfast, those pardoned after fleeing, martyrs and hypocrites; it records disagreement over the names of the steadfast while identifying ʿAlī. Al-Mīzān interprets prior sins as enabling temptation and distinguishes the unrestricted pardon of 3:155 from the particular consolations of 3:152–154.",
+    "test": "Bukhārī 3698 records Ibn ʿUmar acknowledging the retreat while defending ʿUthmān by the pardon; he separately explains absence from Badr and the pledge. Its displayed route is Mūsā ibn Ismāʿīl → Abū ʿAwāna → ʿUthmān ibn Mawhab → the conversation with Ibn ʿUmar. The two Sunni reports have different immediate attributions; neither independently verifies Nūr’s roster. Historical criticism must take pardon seriously, but forgiveness for one act does not make the act unreal or establish every later decision as correct. An early independent roster and explicit circumstances for a specific person would help resolve individual claims.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "3:155 · commentary in context",
+        "url": "https://quran.com/3:155/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 3, §16, 3:149–155",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-16-surah-aal-imran-verses-149-155-delinquency-dread-some-muslims-battle-uhud"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "3:149–155 · commentary at 3:155",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=3&vr=155"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "3698",
+        "url": "https://sunnah.com/bukhari:3698"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-3-155",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Ṭabāṭabāʾī interprets the causal phrase as referring to preceding wrongdoing, not simply the retreat itself. He rejects the claim that the wording specifically means a battlefield rumor, and distinguishes the pardon in 155 from the privileges described in preceding verses, without supplying a roster."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/uhud-pardon/"
+      },
+      {
+        "label": "Compare Quran 3:152",
+        "href": "/quran/3/152/#tafsir"
+      },
+      {
+        "label": "Ibn ʿUmar’s testimony · Bukhārī 3698",
+        "href": "/turath/reports/bukhari-3698/"
+      },
+      {
+        "label": "Imam ʿAlī",
+        "href": "/timeline/household/ali/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      }
+    ]
+  },
+  "9:101": {
+    "title": "Concealed hypocrisy and the limits of identification",
+    "context": "Verses 9:97–106 distinguish differing conduct among Bedouins, earlier believers, entrenched hypocrisy and others who acknowledge their faults. The statement of concealed hypocrisy gives no individual names. The neighboring praise is neither a roster of all residents nor a basis for condemning all members of a community.",
+    "sunni": "Ibn Kathīr distinguishes selective disclosure to Ḥudhayfa in connection with 9:74 from complete knowledge of every hypocrite. He quotes Qatāda against confidently assigning people to Paradise or punishment, and records differing explanations of the two punishments.",
+    "shia": "Nūr regards entrenched hypocrisy inside Medina as particularly difficult to discover and distinguishes ordinary knowledge from disclosure through revelation. Al-Mīzān explains the verb as habituation, and reads 9:100 in terms of faith and righteous conduct rather than unconditional approval of every later act.",
+    "test": "Muslim 2779a records Qays asking ʿAmmār about his support for ʿAlī. ʿAmmār denies that they received a special instruction withheld from everyone else, then reports Ḥudhayfa’s account of twelve hypocrites. The route through Shuʿba, Qatāda, Abū Naḍra and Qays ends in ʿAmmār relaying Ḥudhayfa; the final four are not fully recalled. The report itself provides no names or explicit citation of 9:101. A claim that this establishes a named person or a particular succession instruction would require separate evidence. Neither the commentaries nor this report licenses blanket accusation.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "9:101 · commentary in context",
+        "url": "https://quran.com/9:101/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 6, §13, 9:101–102",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-6/section-13-hypocrites-among-bedouins"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "9:101 · registered locator inaccessible",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=9&vr=101"
+      },
+      {
+        "name": "Al-Mīzān · alternate Arabic digital edition",
+        "locator": "Vol. 9, p. 376 · 9:100–101",
+        "url": "https://madrasatalwahy.org/Document/Book/Details/10121/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86-%D8%AC9"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English",
+        "locator": "2779a",
+        "url": "https://sunnah.com/muslim:2779a"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-9-101",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: The registered holyquran.net locator was unavailable; the separate Madrasat al-Waḥy Arabic digitization of al-Mīzān, vol. 9 p. 376, supplies the passage. It explains marad as persistent practice and reads the preceding praise through faith and righteous conduct. The passage does not provide names."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/hidden-hypocrisy/"
+      },
+      {
+        "label": "Compare Quran 9:100",
+        "href": "/quran/9/100/#tafsir"
+      },
+      {
+        "label": "Ḥudhayfa’s warning through ʿAmmār",
+        "href": "/turath/reports/muslim-2779a/"
+      },
+      {
+        "label": "Imam ʿAlī",
+        "href": "/timeline/household/ali/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      }
+    ],
+    "editionNote": "The original registered digital locator failed; the Arabic alternative shows p. 376. This is an access issue, not a textual variant or completed print collation."
+  },
+  "59:10": {
+    "title": "Praying for predecessors without surrendering truthful inquiry",
+    "context": "Within 59:6–10, the distribution of communal wealth is followed by descriptions of the emigrants, helpers and later believers. The later believers ask forgiveness for themselves and those who preceded them and seek freedom from hostility toward believers. Compare the duty of impartial testimony in 4:135.",
+    "sunni": "Ibn Kathīr presents the later believers in the communal-property discussion, citing Mālik’s inference that reviling the Companions disqualifies people from fayʾ. The fiscal and polemical conclusion is a juristic inference; the verse itself describes a prayer.",
+    "shia": "Nūr understands the prayer as mutual goodwill without self-conceit. Al-Mīzān considers whether the later believers are grammatically joined to the beneficiaries or introduced in a new sentence, and relates their fraternity to the generality of faith.",
+    "test": "Muslim 3022a gives ʿĀʾisha’s reproach for reviling those for whom forgiveness should be sought; this is her statement through ʿUrwa and Hishām, not a direct Prophetic statement or an explicit verse citation. Al-Ṣaḥīfa al-Sajjādiyya, supplication 4, prays for the faithful followers of messengers, especially the Prophet’s companions who fulfilled their companionship well, and for their followers. Its devotional attribution to al-Sajjād is not a second eyewitness to ʿĀʾisha’s exchange. Both reinforce goodwill, but neither makes every individual action immune to inquiry. A separately substantiated rule governing accurate, necessary testimony would narrow the boundary between criticism and abuse.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "59:10 · commentary in context",
+        "url": "https://quran.com/59:10/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 18, Sūrat al-Ḥashr, commentary on 59:10",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-18/surah-al-hashr-chapter-59"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "59:1–10 · commentary at 59:10",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=59&vr=10"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English",
+        "locator": "3022a",
+        "url": "https://sunnah.com/muslim:3022a"
+      },
+      {
+        "name": "Al-Ṣaḥīfa al-Sajjādiyya · William Chittick translation",
+        "locator": "Supplication 4 · followers and attesters",
+        "url": "https://al-islam.org/sahifa-al-kamilah-al-sajjadiyya-imam-ali-zayn-al-abidin/4-blessing-upon-attesters-messengers"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-59-10",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Ṭabāṭabāʾī weighs the grammatical attachment to earlier recipients of fayʾ and explains the request to remove animosity as inclusive of earlier and contemporary believers."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/later-believers/"
+      },
+      {
+        "label": "Compare Quran 4:135",
+        "href": "/quran/4/135/#tafsir"
+      },
+      {
+        "label": "ʿĀʾisha’s statement · Muslim 3022a",
+        "href": "/turath/reports/muslim-3022a/"
+      },
+      {
+        "label": "Imam al-Sajjād",
+        "href": "/timeline/household/sajjad/"
+      }
+    ]
+  },
+  "60:1": {
+    "title": "Ḥāṭib’s letter: conduct, explanation and the limits of pardon",
+    "context": "The verse censures secret support for hostile parties who expelled the Messenger and believers. It names no individual. Verses 60:8–9 distinguish legitimate kindness and justice toward those not fighting or expelling believers from allegiance to hostile parties.",
+    "sunni": "Ibn Kathīr relates the intercepted letter to Ḥāṭib, and records ʿAlī’s narration of the Prophet accepting the explanation about family protection. He notes the transmission question as to whether the verse citation is part of the report or explanatory material from ʿAmr ibn Dīnār.",
+    "shia": "Nūr reproduces a narrative from al-Ṭabrisī, naming the messenger Sāra and giving a longer list of those dispatched than the Sunni version. Al-Mīzān cites Tafsīr al-Qummī (the woman is Ṣafiyya in that recension) and the Sunni ʿAlī report, questioning whether the Badr statement can be taken as unconditional exemption from religious responsibility.",
+    "test": "Bukhārī 4890’s Arabic preserves both Ḥāṭib’s denial of disbelief and the Prophet’s acceptance, then the statement concerning Badr. The collection-side route is al-Ḥumaydī → Sufyān → ʿAmr ibn Dīnār → al-Ḥasan ibn Muḥammad ibn ʿAlī → ʿUbayd Allāh ibn Abī Rāfiʿ → ʿAlī. Its ending explicitly distinguishes narrator uncertainty about the verse citation from the event. The Qummī account cited by al-Mīzān does not display a separate connected route here; the common event cannot be counted twice as independently verified. Al-Mīzān also raises the case of Misṭaḥ in the slander reports against an unlimited interpretation of Badr immunity. That is an interpretive challenge requiring separate examination of the punishment reports. The different messenger names and lists need collation; no motive or textual alteration is established.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "60:1 · commentary in context",
+        "url": "https://quran.com/60:1/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 18, Sūrat al-Mumtaḥana, occasion of 60:1",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-18/surah-al-mumtahana-chapter-60"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "60:1–9 · narrative discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=60&vr=1"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "4890",
+        "url": "https://sunnah.com/bukhari:4890"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-60-1",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Mīzān juxtaposes the Qummī and Sunni versions, then challenges an absolute reading of the Badr pardon by testing its consequences against accountability and other transmitted cases. His criticism does not disprove the shared event."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/hatib-letter/"
+      },
+      {
+        "label": "Compare Quran 24:11",
+        "href": "/quran/24/11/#tafsir"
+      },
+      {
+        "label": "Compare Quran 3:155",
+        "href": "/quran/3/155/#tafsir"
+      },
+      {
+        "label": "ʿAlī’s account · Bukhārī 4890",
+        "href": "/turath/reports/bukhari-4890/"
+      },
+      {
+        "label": "Imam ʿAlī",
+        "href": "/timeline/household/ali/"
+      },
+      {
+        "label": "Prophet Muḥammad",
+        "href": "/timeline/household/muhammad/"
+      }
+    ]
+  },
+  "24:11": {
+    "title": "Slander: responsibility, named accounts and the evidentiary threshold",
+    "context": "The passage 24:11–26 rejects a serious slander, assigns responsibility according to participation and demands evidence rather than circulation of rumor. The Quran supplies no personal names. Its ethical and evidentiary rule must not be turned into an accusation of any named woman.",
+    "sunni": "Ibn Kathīr relates 24:11–20 to the vindication of ʿĀʾisha and identifies ʿAbd Allāh ibn Ubayy as the principal organizer. He presents al-Zuhrī’s composite report through four informants transmitting from ʿĀʾisha, rather than four independent eyewitnesses.",
+    "shia": "Nūr extracts the responsibility of both leaders and repeaters and emphasizes the absence of personal identification in the verse itself. Al-Mīzān cites the Sunni account and a Qummī narrative concerning Māriya through Zurārah from al-Bāqir. He raises objections to both sets, including the chronology of the law against slander, proposing that the slander verses preceded the penalty provision.",
+    "test": "Bukhārī 4750 attributes the narrative to ʿĀʾisha through four informants joined at al-Zuhrī; its multiple paths do not mean four independent witnesses. Al-Kāfī 2/1/148/2, cited by al-Mīzān on 24:19, is an ethical warning from al-Ṣādiq about broadcasting damaging matters, not a witness identifying the person vindicated in 24:11. The route through Ibn Abī ʿUmayr contains an unnamed associate; al-Majlisī grades it ḥasan ka-l-ṣaḥīḥ, al-Behbūdī did not select it. The displayed Mirʾāt 0/429 is not a usable print volume without collation. The Qummī occasion report and the Sunni account cannot be treated as interchangeable, and the route and chronology of the Qummī account need further verification. The shared principle against slander stands even if the historical attribution remains disputed.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "24:11 · commentary in context",
+        "url": "https://quran.com/24:11/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 11, §2, 24:11–18",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-11/section-2-scandal-against-ayshah"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "24:11–26 · exposition and narrative discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=24&vr=11"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "4750",
+        "url": "https://sunnah.com/bukhari:4750"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · alternative Arabic display",
+        "locator": "4750 · opening composite route",
+        "url": "https://ar.assabile.com/hadith/bukhari/4750"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "2/1/148/2",
+        "url": "https://thaqalayn.com/hadith/2/1/148/2"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-24-11",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Ṭabāṭabāʾī explains collective responsibility and the necessity of evidence, discusses both competing occasion traditions, and explicitly raises difficulties in the chronology of punishments. He cites al-Kāfī on the later verse 24:19, which must not be read as attestation of the occasion of 24:11."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/slander-burden/"
+      },
+      {
+        "label": "Compare Quran 24:19",
+        "href": "/quran/24/19/#tafsir"
+      },
+      {
+        "label": "Compare Quran 49:6",
+        "href": "/quran/49/6/#tafsir"
+      },
+      {
+        "label": "Composite narration · Bukhārī 4750",
+        "href": "/turath/reports/bukhari-4750/"
+      },
+      {
+        "label": "Al-Ṣādiq on speech · al-Kāfī 2/1/148/2",
+        "href": "/turath/reports/thaqalayn-2-1-148-2/"
+      },
+      {
+        "label": "Imam al-Bāqir",
+        "href": "/timeline/household/baqir/"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      }
+    ],
+    "editionNote": "The alternative Arabic Bukhārī display is a navigation aid, not an independent edition collation. The Mirʾāt volume 0/429 displayed by Thaqalayn requires printed-volume correction; no corrected volume is asserted."
+  },
+  "5:13": {
+    "title": "Covenant breach: distortion, accountability and fairness",
+    "context": "Verse 5:12 describes the Israelite covenant and its conditions; 5:13 describes breach, hardheartedness, distortion and neglect, expressly excepting some and calling for pardon. 5:14 discusses another covenant. These are specific historical-theological passages, not a warrant to treat every person belonging to a religion as blameworthy.",
+    "sunni": "Ibn Kathīr explains distortion in terms of corrupt interpretation and attribution to God of what was not revealed. He also records Qatāda’s view that the pardon instruction was superseded by 9:29, an interpretive claim rather than wording in 5:13 itself.",
+    "shia": "Nūr links breach to hardness of heart and loss of grace, and reads the surrounding covenant passages as a warning for subsequent believers. Al-Mīzān distinguishes interpretive distortion from omission, addition or alteration of words, and comments on the express exception. These are meanings proposed for the expression, not evidence for a change in any named Quran or hadith edition.",
+    "test": "Bukhārī 3456 attributes to the Prophet through Abū Saʿīd a warning that later people will imitate previous communities. It does not cite 5:13 or identify Muslim successors, sects or individual persons. Al-Khiṣāl 10/4/91/1 attributes to al-Ṣādiq an obligation to keep promises and return trusts irrespective of the recipient’s virtue, with a named route ending in al-Ḥusayn ibn Muṣʿab; no individual named grade was established. These are complementary ethical propositions, not reports of the same event. To establish a concrete alteration requires exact Arabic wording from identified editions, print locators, chronology and transmission comparison; this passage alone cannot establish it. A specific application to the Muslim community needs its own historical evidence.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "5:13 · commentary in context",
+        "url": "https://quran.com/5:13/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 4, §3, 5:12–19",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-3-surah-al-maidah-verses-12-19-covenants-jews-christians"
+      },
+      {
+        "name": "Al-Ṭabāṭabāʾī · al-Mīzān · Arabic digital edition",
+        "locator": "5:8–14 · commentary at 5:13",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=5&vr=13"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "3456",
+        "url": "https://sunnah.com/bukhari:3456"
+      },
+      {
+        "name": "Al-Khiṣāl · three inexcusable duties",
+        "locator": "10/4/91/1",
+        "url": "https://thaqalayn.com/hadith/10/4/91/1"
+      }
+    ],
+    "checked": "2027-01-01",
+    "supplementalContext": [
+      {
+        "id": "almizan-5-13",
+        "checked": "2027-01-01",
+        "note": "In-context Arabic reading: Al-Ṭabāṭabāʾī discusses the consequences of covenant breach, differentiates divine consequence and human choice, and treats distortion as encompassing faulty interpretation and changes in wording. He notes the exception in the verse. The discussion names no specific manuscript variants."
+      }
+    ],
+    "related": [
+      {
+        "label": "Related Mizan question",
+        "href": "/mizan/context-5-13/"
+      },
+      {
+        "label": "Compare Quran 5:12",
+        "href": "/quran/5/12/#tafsir"
+      },
+      {
+        "label": "Compare Quran 5:8",
+        "href": "/quran/5/8/#tafsir"
+      },
+      {
+        "label": "Warning about imitation · Bukhārī 3456",
+        "href": "/turath/reports/bukhari-3456/"
+      },
+      {
+        "label": "Three duties · al-Khiṣāl 3-118",
+        "href": "/turath/reports/thaqalayn-10-4-91-1/"
+      },
+      {
+        "label": "Imam al-Ṣādiq",
+        "href": "/timeline/household/sadiq/"
+      }
+    ]
   }
 }

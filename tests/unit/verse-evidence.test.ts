@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,59);
+ assert.equal(rows.filter(r=>r.note).length,65);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -189,7 +189,7 @@ test("new contextual readings preserve distinctions between moral conduct, histo
  const locatorOnly=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
  const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
  assert.equal(locatorOnly.length,77);
- assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,47);
+ assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,53);
  for(const ref of refs){
   const n=notesByVerse[ref];
   assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
@@ -343,4 +343,27 @@ test("purification, prayer and fasting readings retain exact locators, alternati
  assert.match(notesByVerse["4:102"].test,/not two routes to a single event/);
  assert.match(notesByVerse["73:20"].test,/not a second direct testimony/);
  assert.match(notesByVerse["2:187"].test,/not independent transmissions/);
+});
+
+test("accountability readings retain six checked passages and distinguish source claims from Quran wording",()=>{
+ const refs=["3:155","9:101","59:10","60:1","24:11","5:13"];
+ for(const ref of refs){
+  const n=notesByVerse[ref],id="almizan-"+ref.replace(":","-");
+  const original=supplemental.find(x=>x.id===id)!;
+  assert.ok(original&&n.sources.some(s=>s.url===original.url));
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  assert.equal(n.supplementalContext?.[0].id,id);
+  assert.equal(n.checked,"2027-01-01");
+  assert.match(n.supplementalContext?.[0].note??"",/^In-context Arabic reading/);
+  assert.ok(n.related?.some(x=>x.href.startsWith("/turath/reports/")));
+  assert.equal(new Set(n.related?.map(x=>x.href)).size,n.related?.length);
+ }
+ assert.match(notesByVerse["3:155"].test,/forgiveness for one act does not make the act unreal/);
+ assert.match(notesByVerse["9:101"].editionNote??"",/access issue, not a textual variant/);
+ assert.ok(notesByVerse["9:101"].sources.some(s=>s.locator.includes("p. 376")&&s.url.includes("madrasatalwahy.org")));
+ assert.match(notesByVerse["59:10"].test,/not a second eyewitness/);
+ assert.match(notesByVerse["60:1"].test,/narrator uncertainty/);
+ assert.match(notesByVerse["24:11"].test,/0\/429.*not a usable print volume/);
+ assert.match(notesByVerse["5:13"].test,/exact Arabic wording from identified editions/);
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });

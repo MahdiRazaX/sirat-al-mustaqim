@@ -75,7 +75,7 @@ test("All current Mizan report links are in the bibliography and a stale compari
 });
 
 test("twelve-leader audits distinguish common witnesses, different predicates and a missing Twelver link",()=>{
-  assert.equal(transmissionAudits.size,74);
+  assert.equal(transmissionAudits.size,82);
   const ids=["muslim-1821a","muslim-1821d","bukhari-7222","thaqalayn-1-4-126-18"];
   for(const id of ids){
     const r=byId.get(id)!;
@@ -346,4 +346,25 @@ test("practice reports distinguish event witnesses, convergence, exact grades an
  assert.equal(p.routes[0][0],"Collection-side route not displayed");
  assert.match(s.audit!.grade!,/ṣaḥīḥ.*3\/334/);
  assert.deepEqual(findReports("٤٣/٢/٧/١٢","Twelver Shia","","chains").map(r=>r.id),[s.id]);
+});
+
+test("eight accountability reports distinguish the eyewitness, relay, composite account and ungraded ethical comparison",()=>{
+ for(const [id,verse,routes] of [
+  ["bukhari-3698","3:155",1],["muslim-2779a","9:101",1],["muslim-3022a","59:10",1],
+  ["bukhari-4890","60:1",2],["bukhari-4750","24:11",4],["thaqalayn-2-1-148-2","24:11",1],
+  ["bukhari-3456","5:13",1],["thaqalayn-10-4-91-1","5:13",1]
+ ] as const){
+  const r=byId.get(id)!;
+  assert.equal(r.audit?.context.verse,verse);
+  assert.equal(r.routes.length,routes);
+  assert.ok(r.audit?.grade&&r.audit?.test&&r.audit.sources.length>=4);
+  assert.ok(findReports(verse,"","","notes").some(x=>x.id===id));
+  assert.ok(r.audit.parallels.every(p=>p!==id&&byId.has(p)));
+ }
+ assert.deepEqual(byId.get("muslim-2779a")!.routes[0].slice(-2),["ʿAmmār","Ḥudhayfa"]);
+ assert.ok(byId.get("bukhari-4750")!.routes.every(x=>x.at(-1)==="ʿĀʾisha"));
+ assert.match(byId.get("bukhari-4890")!.audit!.limit,/additional exchange/);
+ assert.match(byId.get("thaqalayn-2-1-148-2")!.audit!.grade!,/ḥasan ka-l-ṣaḥīḥ.*0\/429.*invalid volume/);
+ assert.match(byId.get("thaqalayn-10-4-91-1")!.audit!.grade!,/no individual named grade/);
+ assert.ok(findReports("١٠/٤/٩١/١","Twelver Shia","","chains").some(x=>x.id==="thaqalayn-10-4-91-1"));
 });
