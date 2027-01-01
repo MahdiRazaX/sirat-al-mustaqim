@@ -28,6 +28,6 @@ export function PassageComparison({collection,id}:{collection:"karbala"|"guides"
    return <li key={i}><a href={source.url}>{source.name} ↗</a> · {source.locator}
     {ref&&<Link href={"/turath/library/?q="+ref} prefetch={false}> · Compare report</Link>}</li>;
   })}</ol>
-  <small>Original AI analysis · 30 December 2026 · Independent review pending</small>
+  <small>Original AI analysis · {item.reviewedOn??"30 December 2026"} · Independent review pending</small>
  </details>;
 }

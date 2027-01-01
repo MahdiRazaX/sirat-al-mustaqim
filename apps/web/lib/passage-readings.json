@@ -345,6 +345,195 @@
           "url": "https://thaqalayn.com/hadith/27/1/46/6"
         }
       ]
+    },
+    "sahifa-illness": {
+      "title": "Gratitude for health does not forbid asking for relief",
+      "reading": "Paragraphs 1–4 juxtapose two states, not two kinds of people. Health is a means for obedience; illness can become a reason to reconsider wrongdoing. Paragraph 6 then actually asks for well-being and relief. Ayyūb likewise expresses his affliction directly in 21:83, and 21:84 recounts God’s response. Bukhārī 5641–5642 transmits through Abū Saʿīd and Abū Hurayrah that suffering may expiate wrongs. It supports the theme without attesting to Zayn al-ʿĀbidīn’s text.",
+      "challenge": "Do not infer that a particular sick person caused their illness, that suffering must be sought, or that help should be refused. The prayer addresses God about the speaker’s own condition; it is not a diagnosis of another person. The same Ṣaḥīfah prayer at the two sites does not furnish two chains. Its individual attribution is not graded here; Bukhārī is a collection attribution, not a new authentication.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṣaḥīfah al-Kāmilah al-Sajjādiyyah · Muhammadi Trust, 1988",
+          "locator": "Prayer 15, §§1–4 and 6",
+          "url": "https://al-islam.org/sahifa-al-kamilah-al-sajjadiyya-imam-ali-zayn-al-abidin/15-his-supplication-when-sick"
+        },
+        {
+          "name": "Thaqalayn · Ṣaḥīfah Sajjādiyyah, Arabic and English",
+          "locator": "Segments 3–14, contrast of health and illness; later request for relief",
+          "url": "https://thaqalayn.com/duas/sahifa-sajjadiya-his-supplication-when-sick"
+        },
+        {
+          "name": "Al-Bukhārī · Ṣaḥīḥ",
+          "locator": "Book 75, hadith 2; 5641–5642, Abū Saʿīd and Abū Hurayrah",
+          "url": "https://sunnah.com/bukhari:5641"
+        }
+      ]
+    },
+    "sahifa-makarim-al-akhlaq": {
+      "title": "A good act can be undermined by the giver’s attitude",
+      "reading": "In §3 the speaker asks both to be a means of benefit and to be protected from humiliating the recipient by invoking the favour afterward. This is the same ethical problem addressed by 2:262 and 2:264. Muslim 106a, from Abū Dharr, warns the person who continually calls in past favours alongside two distinct offences. The prayer broadens the concern to ego in worship and status, rather than prescribing a new distribution rule.",
+      "challenge": "There is a digital discrepancy at the earlier request about abundance: Al-Islam Arabic §3 shows al-naẓar, while Thaqalayn segment 14 reads al-baṭar; the displayed English in both conveys protection from ingratitude. This is not evidence of deliberate alteration or a manuscript reading. The central al-mann clause agrees at Thaqalayn segment 16. Neither the thematic Muslim report nor matching English authenticates the prayer individually.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṣaḥīfah al-Kāmilah al-Sajjādiyyah · Muhammadi Trust, 1988",
+          "locator": "Prayer 20, §§1–4, especially §3",
+          "url": "https://al-islam.org/sahifa-al-kamilah-al-sajjadiyya-imam-ali-zayn-al-abidin/20-his-supplication-noble-moral-traits-and"
+        },
+        {
+          "name": "Thaqalayn · Ṣaḥīfah Sajjādiyyah, Arabic and English",
+          "locator": "Segments 14–16; compare 14 (al-baṭar) and 16 (al-mann)",
+          "url": "https://thaqalayn.com/duas/sahifa-sajjadiya-his-supplication-on-noble-moral-traits"
+        },
+        {
+          "name": "Muslim · Ṣaḥīḥ",
+          "locator": "Book 1, hadith 199; 106a, Abū Dharr",
+          "url": "https://sunnah.com/muslim:106a"
+        }
+      ]
+    },
+    "sahifa-children": {
+      "title": "Care and education are obligations, not a guarantee of succession",
+      "reading": "Paragraphs 2–3 ask for children’s physical welfare alongside upright conduct and loyalty to God; §5 turns from the children to the parent’s responsibility for education. Quran 20:132 directs the Messenger to cultivate prayer in the household with patient persistence, while 25:74 is a petition for family well-being and exemplary piety. The report from Ibn ʿUmar in Bukhārī 7138 treats stewardship as accountable across multiple household roles.",
+      "challenge": "The prayer does contain language specific to the speaker’s own family and a request for sons. It does not state that girls have less worth or that descent alone confers religious authority. The general Sunnī duty of stewardship supports the practical comparison but offers no chain for this specific prayer. The request is not a prophecy about the children.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṣaḥīfah al-Kāmilah al-Sajjādiyyah · Muhammadi Trust, 1988",
+          "locator": "Prayer 25, §§2–5",
+          "url": "https://al-islam.org/sahifa-al-kamilah-al-sajjadiyya-imam-ali-zayn-al-abidin/25-his-supplication-his-children"
+        },
+        {
+          "name": "Thaqalayn · Ṣaḥīfah Sajjādiyyah, Arabic and English",
+          "locator": "Segments around 17–23; upbringing at 21",
+          "url": "https://thaqalayn.com/duas/sahifa-sajjadiya-his-supplication-for-his-children"
+        },
+        {
+          "name": "Al-Bukhārī · Ṣaḥīḥ",
+          "locator": "Book 93, hadith 2; 7138, Ibn ʿUmar",
+          "url": "https://sunnah.com/bukhari:7138"
+        }
+      ]
+    },
+    "sahifa-neighbours": {
+      "title": "Recognition of the Household and ordinary neighbourly rights",
+      "reading": "The opening defines a circle of neighbours and friends who recognize the Household’s right; the Al-Islam translator’s footnote interprets this as Imamate. Paragraph 2 then lists concrete duties, including meeting needs before being asked, protecting privacy and helping those wronged. In §3 the speaker asks to meet a wrong with goodness. Quran 4:36 lists neighbourly duties and 49:12 cautions against suspicion and intrusion; neither verse restricts that command to the circle in this prayer.",
+      "challenge": "Bukhārī 6014, from ʿĀʾishah, remembers Gabriel’s repeated emphasis on the neighbour, to the point of an expectation of inheritance. It does not actually confer inheritance and does not specify recognition of an Imam. Keep its wider neighbourly emphasis separate from the devotional opening. The footnote is the translator’s interpretation, not a new clause of the prayer; neither digital copy authenticates its authorship.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṣaḥīfah al-Kāmilah al-Sajjādiyyah · Muhammadi Trust, 1988",
+          "locator": "Prayer 26, §§1–4, §1 note 1",
+          "url": "https://al-islam.org/sahifa-al-kamilah-al-sajjadiyya-imam-ali-zayn-al-abidin/26-his-supplication-his-neighbours-and"
+        },
+        {
+          "name": "Thaqalayn · Ṣaḥīfah Sajjādiyyah, Arabic and English",
+          "locator": "Segments 3–14, duties and reciprocity",
+          "url": "https://thaqalayn.com/duas/sahifa-sajjadiya-for-his-neighbours-and-friends"
+        },
+        {
+          "name": "Al-Bukhārī · Ṣaḥīḥ",
+          "locator": "Book 78, hadith 45; 6014, ʿĀʾishah",
+          "url": "https://sunnah.com/bukhari:6014"
+        }
+      ]
+    },
+    "sahifa-repentance": {
+      "title": "Forgiveness must be read beside the claims of other people",
+      "reading": "Paragraphs 15–17 move from divine promises of pardon to a resolve not to repeat wrongdoing. In §18 the speaker acknowledges both remembered and forgotten obligations and asks for restitution to those owed. Quran 39:53 supplies hope, while 4:58 explicitly concerns returning entrusted rights. Bukhārī 2449, from Abū Hurayrah, calls for resolving wrongs against another person before the final reckoning.",
+      "challenge": "A petition that God compensate an injured person is not a declaration that the person’s outstanding claim has already been discharged; nor does the Sunni report say that prayer is irrelevant. Distinguish inward repentance, restoration of rights and practical questions of liability. The report is from Ṣaḥīḥ al-Bukhārī; no individual chain grade for the attributed Ṣaḥīfah text is established by that comparison.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṣaḥīfah al-Kāmilah al-Sajjādiyyah · Muhammadi Trust, 1988",
+          "locator": "Prayer 31, §§15–19, especially §18",
+          "url": "https://al-islam.org/sahifa-al-kamilah-al-sajjadiyya-imam-ali-zayn-al-abidin/31-his-supplication-repentance"
+        },
+        {
+          "name": "Thaqalayn · Ṣaḥīfah Sajjādiyyah, Arabic and English",
+          "locator": "Segments 65–71; remembered and forgotten claims and restoration",
+          "url": "https://thaqalayn.com/duas/sahifa-sajjadiya-in-mentioning-and-asking-for-repentance"
+        },
+        {
+          "name": "Al-Bukhārī · Ṣaḥīḥ",
+          "locator": "Book 46, hadith 10; 2449, Abū Hurayrah",
+          "url": "https://sunnah.com/bukhari:2449"
+        }
+      ]
+    },
+    "sahifa-completing-quran": {
+      "title": "Who inherits the knowledge of revelation?",
+      "reading": "Paragraph 4 moves from recitation towards understanding and submission to clear and ambiguous passages. Paragraph 5 uses the first-person plural for inheriting knowledge explained, and §6 describes Muhammad’s Household in the role of preserving that knowledge. This is a genuine devotional claim, distinguishable from Quran 16:44 (the Prophet’s explanatory task) and 35:32 (the recipients of inheritance). Muslim 2408a from Zayd ibn Arqam urges attachment to scripture and attention to the Household. Tirmidhī 3788 ties guidance to both, with Abū Saʿīd and Zayd routes joining at al-Aʿmash.",
+      "challenge": "The two narrations have overlapping witness Zayd; even the shorter English rendering of Tirmidhī foregrounds him, while Arabic names both routes. Tirmidhī calls the report ḥasan gharīb and Darussalam lists ṣaḥīḥ. Neither identifies every Imam by name or directly cites §5. Establishing exclusive Twelve-Imam interpretation needs additional evidence of attribution and succession, rather than reading that conclusion back into 35:32.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṣaḥīfah al-Kāmilah al-Sajjādiyyah · Muhammadi Trust, 1988",
+          "locator": "Prayer 42, §§4–6",
+          "url": "https://al-islam.org/sahifa-al-kamilah-al-sajjadiyya-imam-ali-zayn-al-abidin/42-his-supplication-upon-completing-reading"
+        },
+        {
+          "name": "Thaqalayn · Ṣaḥīfah Sajjādiyyah, Arabic and English",
+          "locator": "Segments 20–29, especially 23 (inheritance) and 29 (guardians)",
+          "url": "https://thaqalayn.com/duas/sahifa-sajjadiya-upon-completing-a-reading-of-the-quran"
+        },
+        {
+          "name": "Muslim · Ṣaḥīḥ",
+          "locator": "Book 44, hadith 55; 2408a, Zayd ibn Arqam",
+          "url": "https://sunnah.com/muslim:2408a"
+        },
+        {
+          "name": "Al-Tirmidhī · Jāmiʿ",
+          "locator": "Book 49, hadith 187; 3788, Arabic routes and separate compiler / Darussalam grades",
+          "url": "https://sunnah.com/tirmidhi:3788"
+        }
+      ]
+    },
+    "sahifa-farewell-ramadan": {
+      "title": "Fasting is required; night devotion is encouraged",
+      "reading": "Paragraph 20 distinguishes fasting as an obligation from being encouraged to stand in prayer, and associates the month with Quranic revelation and the Night of Decree. Paragraphs 21–23 turn to gratitude and the regret of parting; the rhetorical address to the month follows this distinction. Quran 2:183 and 2:185 establish the fasting obligation and its context. Muslim 760a from Abū Hurayrah promises forgiveness for fasting in faith and for prayer on the Night of Decree under the stated conditions.",
+      "challenge": "Neither prayer nor report declares every night practice legally compulsory or fixes a community’s disputed calendar calculation. The Qurʾanic obligation, the report’s qualified encouragement, and the poetic address to a period of time must not be treated as the same proposition. Muslim’s collection attribution does not independently prove that the Imām composed this supplication.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṣaḥīfah al-Kāmilah al-Sajjādiyyah · Muhammadi Trust, 1988",
+          "locator": "Prayer 45, §§20–23; also §20 note 9",
+          "url": "https://al-islam.org/sahifa-al-kamilah-al-sajjadiyya-imam-ali-zayn-al-abidin/45-his-supplication-bidding-farewell-month"
+        },
+        {
+          "name": "Thaqalayn · Ṣaḥīfah Sajjādiyyah, Arabic and English",
+          "locator": "Segments 88–95 around Night of Decree and observance",
+          "url": "https://thaqalayn.com/duas/sahifa-sajjadiya-farewell-to-the-month-of-ramadan"
+        },
+        {
+          "name": "Muslim · Ṣaḥīḥ",
+          "locator": "Book of Prayer–Travellers, chapter 25; 760a, Abū Hurayrah",
+          "url": "https://sunnah.com/muslim:760a"
+        }
+      ]
+    },
+    "sahifa-arafah": {
+      "title": "The One addressed and the family named in prayer",
+      "reading": "Paragraphs 1–4 address the Creator alone, expressly denying any like to Him; compare 42:11. In §§50–52 the speaker asks God to bestow blessings upon Muhammad and his Household. Quran 33:56 commands blessings upon the Prophet. Bukhārī 6357, from Kaʿb ibn ʿUjrah through ʿAbd al-Raḥmān ibn Abī Laylā, includes the family in the formula the Prophet teaches. The pairing explains how the family can be named while the prayer remains directed to God.",
+      "challenge": "The full supplication contains further theological claims, not all examined here. This selected passage establishes the grammar of address, not a blanket verdict on every form of intercession, nor the authenticity or obligation of every devotional formulation. The reported Sunni formula is independent in genre, not an attestation of the Ṣaḥīfah text. No individual grade for that text is established here.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṣaḥīfah al-Kāmilah al-Sajjādiyyah · Muhammadi Trust, 1988",
+          "locator": "Prayer 47, §§1–4 and 50–52",
+          "url": "https://al-islam.org/sahifa-al-kamilah-al-sajjadiyya-imam-ali-zayn-al-abidin/47-his-supplication-day-arafa"
+        },
+        {
+          "name": "Thaqalayn · Ṣaḥīfah Sajjādiyyah, Arabic and English",
+          "locator": "Segments 104–108, blessing upon Muhammad and his Household",
+          "url": "https://thaqalayn.com/duas/sahifa-sajjadiya-his-supplication-on-the-day-of-arafa"
+        },
+        {
+          "name": "Al-Bukhārī · Ṣaḥīḥ",
+          "locator": "Book 80, hadith 54; 6357, Kaʿb ibn ʿUjrah",
+          "url": "https://sunnah.com/bukhari:6357"
+        }
+      ]
     }
   }
 }

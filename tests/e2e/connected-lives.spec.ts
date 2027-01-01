@@ -1432,3 +1432,38 @@ for(const width of [320,390,1280,1440]){
   await expect(page.getByRole("heading",{level:1})).toContainText("Solomon");
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Eight Ṣaḥīfah passage comparisons preserve source scope at "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/duas/?q=Illness");
+  const card=page.locator("#sahifa-illness");
+  await expect(card).toBeVisible();
+  await card.getByRole("link",{name:"Compare the passages →"}).click();
+  await expect(page).toHaveURL(/\/turath\/reading\/sahifa-illness\//);
+  for(const [id,verse,claim,source] of [
+    ["sahifa-illness","21:83","diagnosis of another person","https://sunnah.com/bukhari:5641"],
+    ["sahifa-makarim-al-akhlaq","2:262","not evidence of deliberate alteration","https://sunnah.com/muslim:106a"],
+    ["sahifa-children","25:74","descent alone","https://sunnah.com/bukhari:7138"],
+    ["sahifa-neighbours","4:36","translator’s interpretation","https://sunnah.com/bukhari:6014"],
+    ["sahifa-repentance","39:53","outstanding claim","https://sunnah.com/bukhari:2449"],
+    ["sahifa-completing-quran","16:44","overlapping witness Zayd","https://sunnah.com/tirmidhi:3788"],
+    ["sahifa-farewell-ramadan","2:183","disputed calendar calculation","https://sunnah.com/muslim:760a"],
+    ["sahifa-arafah","42:11","grammar of address","https://sunnah.com/bukhari:6357"]
+  ] as const){
+   await page.goto("/turath/reading/"+id+"/");
+   const comparison=page.locator(".passage-comparison");
+   await comparison.locator("summary").click();
+   await expect(comparison).toContainText(claim);
+   await expect(comparison.locator('a[href="'+source+'"]')).toBeVisible();
+   await expect(comparison.locator('a[href^="https://thaqalayn.com/duas/"]')).toBeVisible();
+   await expect(comparison).toContainText("1 January 2027");
+   await expect(page.locator('a[href="#v-'+verse+'"]')).toBeVisible();
+   await expect(page.locator('#links a[href="/people/sajjad/"]')).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  }
+  await page.locator('#links a[href="/people/sajjad/"]').click();
+  await expect(page.locator('a[href="/turath/reading/sahifa-arafah/"]')).toBeVisible();
+ });
+}
