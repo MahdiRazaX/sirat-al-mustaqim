@@ -2,7 +2,7 @@ import type {Audit} from "./report-transmission-audits";
 import notes from "./tafsir-readings.json";
 
 const checked="1 January 2027";
-const sadiq={id:"sadiq",name:"Imam al-Ṣādiq"},sajjad={id:"sajjad",name:"Imam Zayn al-ʿĀbidīn"},kazim={id:"kazim",name:"Imam al-Kāẓim"},baqir={id:"baqir",name:"Imam al-Bāqir"},ali={id:"ali",name:"Imam ʿAlī"};
+const sadiq={id:"sadiq",name:"Imam al-Ṣādiq"},sajjad={id:"sajjad",name:"Imam Zayn al-ʿĀbidīn"},kazim={id:"kazim",name:"Imam al-Kāẓim"},ali={id:"ali",name:"Imam ʿAlī"};
 type Detail=Omit<Audit,"checked"|"context"|"sources">;
 function a(verse:keyof typeof notes,details:Detail,extra:Audit["sources"]=[]):Audit{
  return {checked,context:{verse,explanation:notes[verse].context},sources:[...extra,...notes[verse].sources.map(s=>({label:s.name+" · "+s.locator,url:s.url}))],...details};
@@ -68,11 +68,6 @@ export const devotionAudits:[string,Audit][]=[
  limit:"The report does not quote 16:44 or identify a particular successor. Muslim 2699a supports the importance of learning through a different witness and wording, not authentication of this majhūl route.",
  routes:[["ʿAlī ibn Ibrāhīm ibn Hāshim","Ibrāhīm ibn Hāshim (his father)","al-Ḥasan ibn Abī al-Ḥusayn al-Fārisī","ʿAbd al-Raḥmān ibn Zayd","His father","Imam al-Ṣādiq","Attributed to the Prophet"]],
  grade:"Al-Majlisī · majhūl · Mirʾāt 1/98; al-Behbūdī did not select it, as displayed by Thaqalayn.",parallels:["muslim-2699a"],test:"Compare independently graded versions of the specific obligation wording, not merely similar statements encouraging learning."})],
- ["thaqalayn-1-4-59-1",a("4:58",{title:"The successor’s trust, judgment and a textual variant",focus:"Trust, authority and textual provenance",terms:"الحسين بن محمد معلى بن محمد الحسن بن علي الوشاء أحمد بن عائذ ابن أذينة بريد العجلي خاصّة كذا نزلت",people:[baqir],
- finding:"Burayd attributes an explanation of 4:58 to al-Bāqir: the predecessor passes books, knowledge and arms to the successor and judges with justice. The report also applies 4:59 specifically to the Imams.",
- limit:"The wording attributed after 4:59 includes an additional reference to authorities and a statement about revelation. Do not replace the Quran with it. Report 2 shares al-Ḥusayn, Muʿallā and al-Washshāʾ; report 5 has a different graded route but does not expressly cite 4:58. Multiple propositions require separate evidence.",
- routes:[["al-Ḥusayn ibn Muḥammad","Muʿallā ibn Muḥammad","al-Ḥasan ibn ʿAlī al-Washshāʾ","Aḥmad ibn ʿĀʾidh","Ibn Udhayna","Burayd al-ʿIjlī","Imam al-Bāqir"]],
- grade:"Al-Majlisī · ḍaʿīf according to the prevalent view · Mirʾāt 3/179; al-Behbūdī did not select it, as displayed by Thaqalayn.",parallels:["thaqalayn-1-4-25-2","thaqalayn-1-4-1-1"],test:"Compare the additional wording in specific printed editions and distinguish an exegetical report from demonstrable textual change; read the general justice clause and reports 2 and 5 on their own terms."},[{label:"Al-Kāfī 1/4/59/2 · shared upper route; al-Majlisī weak prevailing, 3/181",url:"https://thaqalayn.com/hadith/1/4/59/2"},{label:"Al-Kāfī 1/4/59/5 · distinct route, both displayed grades ṣaḥīḥ; Mirʾāt 3/182",url:"https://thaqalayn.com/hadith/1/4/59/5"}])],
  ["thaqalayn-1-4-25-2",a("21:73",{title:"Two kinds of leadership, cited from two verses",focus:"Guidance and the criterion of conduct",terms:"محمد بن يحيى أحمد بن محمد محمد بن الحسين طلحة بن زيد أبو عبد الله أئمة يهدون يدعون إلى النار",people:[sadiq],
  finding:"Al-Ṣādiq is attributed a contrast between leaders guiding by God's command in 21:73 and leaders calling to the fire in 28:41. Prioritising divine judgment rather than desire is the report's explanation.",
  limit:"The report cites 21:73 and 28:41, not 32:24. It does not name the twelve; the two transmitter branches converge at the latter Muḥammad ibn Yaḥyā and Ṭalḥa, not two independent witnesses.",

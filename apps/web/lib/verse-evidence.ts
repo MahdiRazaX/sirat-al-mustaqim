@@ -9,6 +9,7 @@ import {chapters} from "./chapters";
 import notes from "./tafsir-readings.json";
 import imamNotes from "./imam-tafsir-readings.json";
 import {devotionAudits} from "./devotion-report-audits";
+import {trustAudits} from "./trust-report-audits";
 
 export interface CloseReading {
  checked?:string;editionNote?:string;title:string;context:string;sunni:string;shia:string;test:string;
@@ -18,7 +19,7 @@ export interface CloseReading {
 }
 export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes};
 // Link these dated report-specific readings from their associated verse without treating them as approved Mizan evidence.
-for(const [id,audit] of devotionAudits){
+for(const [id,audit] of [...devotionAudits,...trustAudits.filter(([id])=>id==="thaqalayn-1-4-59-1")]){
  const ref=audit.context.verse,note=notesByVerse[ref];
  const href="/turath/reports/"+id+"/";
  if(note&&!note.related?.some(r=>r.href===href))notesByVerse[ref]={...note,related:[...(note.related??[]),{label:"Transmission audit · "+audit.title,href}]};

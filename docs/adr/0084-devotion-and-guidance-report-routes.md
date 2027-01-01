@@ -4,7 +4,7 @@ Date: 2027-01-01. Original AI analysis; independent review pending.
 
 ## Scope
 
-Fifteen *existing* indexed reports were checked individually against their hosted digital Arabic and translated locators. The verse context is from the existing direct Ibn Kathīr and Nūr al-Qurʾān readings, with the sources retained. These are supplemental transmission notes, not new Mizan evidence pins, a changed assessment or a comprehensive chain authentication. No corpus text, feed or rights change.
+Fourteen *existing* indexed reports receive new dated audits; the previously audited 1/4/59/1 trust report was rechecked and enriched without replacing its shared-route data. Fifteen reports were checked individually against their hosted digital Arabic and translated locators. The verse context is from the existing direct Ibn Kathīr and Nūr al-Qurʾān readings, with the sources retained. These are supplemental transmission notes, not new Mizan evidence pins, a changed assessment or a comprehensive chain authentication. No corpus text, feed or rights change.
 
 | Focal verse | Sunni locator | Twelver locator | Distinction |
 |---|---|---|---|
