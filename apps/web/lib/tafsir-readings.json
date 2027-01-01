@@ -270,8 +270,8 @@
     "title": "Why does the story of Mūsā enter the story of al-Qāʾim?",
     "context": "Pharaoh divides the population and weakens one group in 28:4. In 28:5 the same people become the intended leaders and heirs. The word aʾimmah means leaders. The next verse names Pharaoh and Hāmān, and 28:7 turns to the mother of Mūsā.",
     "sunni": "Ibn Kathīr identifies the oppressed people as the Children of Israel. Pharaoh tries to protect his rule by killing their sons. The reversal takes place in their own history, as Ibn Kathīr illustrates with 7:137 and 26:59.",
-    "shia": "Nūr al-Qurʾān sees in the continuing verbal forms a pattern that can recur. It moves from Israel’s deliverance to the Prophet’s community and then to a worldwide restoration of justice under al-Mahdī.",
-    "test": "Al-Ṭūsī’s report 143 attributes to ʿAlī an application to the Prophet’s family and their Mahdī. Al-Ṣadūq’s account from Ḥakīmah has the infant recite 28:5–6. These are different claims. The recitation places the child inside a story of deliverance. The explicit identification comes from the interpretation attributed to ʿAlī. Its transmission requires separate assessment. The plural noun alone leaves the later identity open.",
+    "shia": "Nūr al-Qurʾān sees in the continuing verbal forms a pattern that can recur. It moves from Israel’s deliverance to the Prophet’s community and then to a worldwide restoration of justice under al-Mahdī. Al-Mīzān, by contrast, understands the present verb as narration of the past situation and explicitly classifies the Ahlul Bayt reports under later application (jary and inṭibāq). That preserves a Twelver application without making it the sole grammatical or historical referent.",
+    "test": "Al-Ṭūsī’s report 143 attributes to ʿAlī an application to the Prophet’s family and their Mahdī. Al-Ṣadūq’s account from Ḥakīmah has the infant recite 28:5–6. These are different claims. The recitation places the child inside a story of deliverance. The explicit identification comes from the interpretation attributed to ʿAlī. Its transmission requires separate assessment. The plural noun alone leaves the later identity open. Compare the report records for al-Kāfī 80/1, 2, 4 and 5. They address persistence, a numbered descendant, Joseph’s analogy and disputed birth respectively; those propositions cannot be combined as independent evidence for every detail. Compare the Sunni personal-name and father’s-name variants separately.",
     "sources": [
       {
         "name": "Ibn Kathīr · Tafsir",
@@ -292,6 +292,52 @@
         "name": "Al-Ṣadūq · Kamāl al-dīn",
         "locator": "Thaqalayn 39/2/40/1 · Ḥakīmah’s account, the mother of Mūsā and the seventh day",
         "url": "https://thaqalayn.com/hadith/39/2/40/1"
+      },
+      {
+        "name": "Al-Mīzān · Arabic digital edition",
+        "locator": "28:1–14 · grammatical reading of 28:5 and report discussion",
+        "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=28&vr=5"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition",
+        "locator": "28:5 · historical reversal",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura28-aya5.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · digital reading",
+        "locator": "28:5–6 · recurring application",
+        "url": "https://thaqalayn.com/quran/28/5"
+      }
+    ],
+    "checked": "2026-12-31",
+    "editionNote": "Arabic Ibn Kathīr at KSU, Nūr 28:5–6 on Thaqalayn and the registered Arabic al-Mīzān 28:1–14 locator were read. Earlier cited al-Ṭūsī and al-Ṣadūq accounts are retained as prior readings, not newly collated.",
+    "supplementalContext": [
+      {
+        "id": "almizan-28-5",
+        "checked": "2026-12-31",
+        "note": "In-context Arabic reading: the commentator prefers a circumstantial clause attached to the oppressed group in 28:4 and regards nurīdu as narration of the past state. He explains leadership and inheritance for the Israelites; in the report discussion he classifies the Ahlul Bayt reports as jary and inṭibāq. An application to later Imams is distinct from an exclusive original referent and does not establish a particular birth or date."
+      }
+    ],
+    "related": [
+      {
+        "label": "Occultation report comparisons",
+        "href": "/turath/reports/?study=occultation&level=notes"
+      },
+      {
+        "label": "Joseph’s recognition as a reported analogy",
+        "href": "/quran/12/90/#tafsir"
+      },
+      {
+        "label": "Conditional decree and expectations",
+        "href": "/quran/13/39/#tafsir"
+      },
+      {
+        "label": "Compare the disputed patronymic",
+        "href": "/turath/reports/abudawud-4282/"
+      },
+      {
+        "label": "Imam al-Mahdī · biography",
+        "href": "/timeline/household/mahdi/"
       }
     ]
   },
@@ -2161,6 +2207,113 @@
       {
         "label": "Imam ʿAlī · chronological biography",
         "href": "/timeline/household/ali/"
+      }
+    ]
+  },
+  "12:90": {
+    "title": "Recognition after concealment: Joseph and the Qāʾim",
+    "checked": "2026-12-31",
+    "editionNote": "The KSU Arabic Ibn Kathīr locator did not open; the Quran.com abridged English commentary for 12:89–92 and the Al-Islam.org Nūr passage were read. Al-Kāfī Arabic and English were checked individually; the Biḥār locator in Nūr remains a lead, not a separately collated witness.",
+    "context": "Joseph’s brothers do not recognize him at 12:58. At 12:89–90 he discloses his identity, then connects divine favour with patience and piety. The scene concerns Joseph, not an explicit prediction naming a later figure.",
+    "sunni": "Ibn Kathīr’s reading of 12:89–92 treats Joseph’s earlier concealment and eventual disclosure as likely occurring by God's command. It explains the brothers’ astonishment and their subsequent acknowledgment of his merit.",
+    "shia": "Nūr recounts the process of recognition, then cites a tradition attributed to al-Ṣādiq connecting the episode to al-Qāʾim. The application is also expressly argued in al-Kāfī 1/4/80/4. It is a reported prophetic pattern rather than a replacement of the verse’s narrative referent.",
+    "test": "Al-Majlisī grades al-Kāfī 80/4 ḥasan (Mirʾāt 4/37); al-Behbūdī did not select it. Its Arabic gives an eighteen-day distance, while the digital English has twenty-eight days. This is a translation discrepancy, not evidence of an Arabic deletion. The Arabic/English discrepancy merits print collation; Nūr’s Biḥār reference needs checking for dependence. The analogy supports the possibility of unrecognized presence, but does not establish an individual’s birth, identity or duration of occultation. Independently dated historical testimony and chain assessment would be required.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · abridged English",
+        "locator": "12:89–92 · disclosure and forgiveness",
+        "url": "https://quran.com/12:90/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 7, section 10, 12:90 · note 2 cites Biḥār 12:283",
+        "url": "https://al-islam.org/sw/node/29446"
+      },
+      {
+        "name": "Al-Kulaynī · Al-Kāfī",
+        "locator": "Thaqalayn 1/4/80/4 · Sadir’s report and named grade",
+        "url": "https://thaqalayn.com/hadith/1/4/80/4"
+      }
+    ],
+    "related": [
+      {
+        "label": "Read the transmission and translation comparison",
+        "href": "/turath/reports/thaqalayn-1-4-80-4/"
+      },
+      {
+        "label": "Imam al-Mahdī · biography",
+        "href": "/timeline/household/mahdi/"
+      },
+      {
+        "label": "Occultation study",
+        "href": "/mizan/occultation/"
+      },
+      {
+        "label": "Earlier recognition scene",
+        "href": "/quran/12/58/"
+      }
+    ]
+  },
+  "13:39": {
+    "title": "Conditional decree and why a date cannot be calculated",
+    "checked": "2026-12-31",
+    "editionNote": "Arabic Ibn Kathīr at KSU, the abridged English edition and Nūr on the exact verse were opened. Original summaries use the Arabic commentary; the Sunni explanations are not a single uniform position. Grades are cited from the individual digital records.",
+    "context": "13:38 speaks of divine permission and appointed terms. Verse 39 contrasts effacement and confirmation with the Mother Book; 13:40 leaves the Messenger’s role as conveyance and judgment to God. No date or individual Qāʾim is identified here.",
+    "sunni": "Ibn Kathīr's Arabic discussion records reports about changing annual decrees and exceptions for ultimate outcomes, a distinction between two books through ʿIkrima from Ibn ʿAbbās, and alternative interpretations in terms of forgiveness, lifespan and abrogation. The possibilities do not establish the specific dates discussed in later Twelver transmission.",
+    "shia": "Nūr distinguishes events fixed in the fundamental register from those conditional upon circumstances. Its treatment of badāʾ explains a change in what becomes manifest, not an acquisition of knowledge by God. Al-Kāfī 1/4/82/1 expressly cites the verse when describing altered earlier expectations and the absence of further timing information.",
+    "test": "Al-Majlisī grades 82/1 ṣaḥīḥ (Mirʾāt 4/170) and 82/2 ḍaʿīf (4/172); al-Behbūdī did not select either. 82/1 has upper branches converging at al-Ḥasan ibn Maḥbūb and Abū Ḥamza, and includes a confirmation reported by that same narrator. 82/2 has a different route warning against date-setting, not direct exegesis. Abū Dāwūd 4285 gives a duration of rule, not a date before it. A current deadline would need an explicitly current, independently authenticated textual warrant; neither commentary nor these earlier numbers gives one.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · abridged English",
+        "locator": "13:39 · commentary grouped with 13:38–39",
+        "url": "https://quran.com/13:39/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+        "locator": "Vol. 8, section 6, 13:39 · two registers and badāʾ",
+        "url": "https://al-islam.org/sw/node/29460"
+      },
+      {
+        "name": "Ibn Kathīr · Arabic digital edition",
+        "locator": "13:39 · multiple reports and meanings",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura13-aya39.html"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "Thaqalayn 1/4/82/1 · explicit citation and grade",
+        "url": "https://thaqalayn.com/hadith/1/4/82/1"
+      },
+      {
+        "name": "Al-Kāfī",
+        "locator": "Thaqalayn 1/4/82/2 · contrasting grade",
+        "url": "https://thaqalayn.com/hadith/1/4/82/2"
+      },
+      {
+        "name": "Sunan Abī Dāwūd",
+        "locator": "4285 · duration of reign; al-Albānī ḥasan",
+        "url": "https://sunnah.com/abudawud:4285"
+      }
+    ],
+    "related": [
+      {
+        "label": "Read the report about earlier expectations",
+        "href": "/turath/reports/thaqalayn-1-4-82-1/"
+      },
+      {
+        "label": "Read the warning against setting a date",
+        "href": "/turath/reports/thaqalayn-1-4-82-2/"
+      },
+      {
+        "label": "Read the Sunni reign-duration report",
+        "href": "/turath/reports/abudawud-4285/"
+      },
+      {
+        "label": "Reappearance date study",
+        "href": "/mizan/reappearance-date/"
+      },
+      {
+        "label": "Imam al-Mahdī · biography",
+        "href": "/timeline/household/mahdi/"
       }
     ]
   }

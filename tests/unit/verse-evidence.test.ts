@@ -15,7 +15,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,38);
+ assert.equal(rows.filter(r=>r.note).length,40);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -189,7 +189,7 @@ test("new contextual readings preserve distinctions between moral conduct, histo
  const locatorOnly=supplemental.filter(r=>r.kind==="Tafsir"&&/Verse locator|locator-only/i.test(r.note||""));
  const audited=new Set(Object.values(notesByVerse).flatMap(n=>n.supplementalContext??[]).map(r=>r.id));
  assert.equal(locatorOnly.length,77);
- assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,27);
+ assert.equal(locatorOnly.filter(r=>audited.has(r.id)).length,28);
  for(const ref of refs){
   const n=notesByVerse[ref];
   assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
@@ -236,5 +236,22 @@ test("justice, consultation and divine appointment preserve six focal supplement
  assert.ok(notesByVerse["42:38"].sources.some(x=>x.url==="https://sunnah.com/bukhari:7207"));
  assert.ok(notesByVerse["4:135"].related?.some(x=>x.href==="/quran/5/8/#tafsir"));
  assert.ok(notesByVerse["5:8"].related?.some(x=>x.href==="/quran/4/135/#tafsir"));
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
+});
+
+test("Mahdi contexts distinguish direct report application, conditional decree and original historical referent",()=>{
+ const a=notesByVerse["12:90"],b=notesByVerse["13:39"],c=notesByVerse["28:5"];
+ for(const n of [a,b,c]){
+  assert.equal(n.checked,"2026-12-31");
+  assert.ok(n.sources.length>=3&&n.related?.length);
+  assert.equal(new Set(n.related?.map(r=>r.href)).size,n.related?.length);
+ }
+ assert.match(a.test,/eighteen-day.*twenty-eight days.*translation discrepancy/);
+ assert.ok(a.related?.some(x=>x.href==="/turath/reports/thaqalayn-1-4-80-4/"));
+ assert.match(b.test,/ṣaḥīḥ.*ḍaʿīf.*duration of rule, not a date/);
+ assert.ok(b.sources.some(x=>x.url==="https://sunnah.com/abudawud:4285"));
+ assert.equal(c.supplementalContext?.[0].id,"almizan-28-5");
+ assert.match(c.supplementalContext?.[0].note??"",/past state.*jary and inṭibāq/);
+ assert.ok(c.related?.some(x=>x.href==="/turath/reports/?study=occultation&level=notes"));
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });
