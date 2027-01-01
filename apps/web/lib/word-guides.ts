@@ -1,3 +1,4 @@
+import {scopeWordGuides} from "./scope-word-guides";
 
 // AI-authored readings, distinct from the edition feed and from the Quran witness.
 type Citation=readonly [string,string];
@@ -13,6 +14,7 @@ const kafi=(n:number):Citation=>["Al-Kāfī · 1/4/64/"+n,"https://thaqalayn.com
 const report=(name:string,id:string):Citation=>[name,"https://sunnah.com/"+id];
 const muslim=report("Muslim · 2424","muslim:2424");
 export const guides:Record<string,Guide>={
+  ...scopeWordGuides,
   mubahilah:{
     heading:"Who is included in “ourselves”?",
     count:"The corpus records 298 instances of the root, including 295 uses of the noun nafs. Only three combine the plural anfus with “our”, allowing for case and an attached conjunction.",
