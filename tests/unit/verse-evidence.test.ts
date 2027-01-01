@@ -18,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,105);
+ assert.equal(rows.filter(r=>r.note).length,118);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -468,7 +468,7 @@ test("eight Imam focal readings are new, bilateral, exact and preserve previous 
 
 test("ten thematic focal readings use direct editions and preserve distinct claims",()=>{
  const routes=[["24:35","light"],["24:36","light"],["57:12","light"],["16:68","bee"],["16:69","bee"],["2:1","openings"],["2:3","unseen"],["6:158","awaited-sign"],["67:30","receding-water"],["61:9","promise-of-guidance"]];
- assert.equal(Object.keys(thematicNotes).length,routes.length);
+ assert.equal(Object.keys(thematicNotes).length,routes.length+13);
  for(const [ref,slug] of routes){
   assert.ok(!Object.hasOwn(previousNotes,ref)&&!Object.hasOwn(imamNotes,ref),ref);
   const n=notesByVerse[ref];
@@ -522,4 +522,33 @@ test("thematic report audits resolve exact Arabic locators, distinguish repeated
  assert.ok(findReports("57:12","","","notes").some(r=>r.id===k.id));
  assert.match(byId.get("thaqalayn-39-1-5-4")!.audit!.limit,/different sign/);
  assert.match(byId.get("thaqalayn-39-2-55-16")!.audit!.limit,/not a contemporary instruction/);
+});
+
+test("thirteen existing thematic supporting verses have distinct bilateral readings and bounded report claims",()=>{
+ const routes=[["64:8","sent-light"],["68:4","sent-light"],["7:157","follow-light"],["7:158","follow-light"],["57:28","walk"],["28:52","walk"],["28:53","walk"],["28:54","walk"],["6:84","descendants"],["6:85","descendants"],["16:72","descendants"],["57:13","resurrection"],["66:8","resurrection"]];
+ for(const [ref,slug] of routes){
+  assert.ok(!Object.hasOwn(previousNotes,ref)&&!Object.hasOwn(imamNotes,ref),ref);
+  const n=notesByVerse[ref];
+  assert.equal(n.checked,"2027-01-01");
+  assert.equal(n.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
+  if(ref==="16:72"){
+   assert.equal(new URL(n.sources[1].url).hostname,"al-islam.org");
+   assert.match(n.editionNote!,/inaccessible/);
+  }else assert.equal(n.sources[1].url,"https://thaqalayn.com/quran/"+ref.replace(":","/"));
+  assert.ok(studies.find(s=>s.id===slug)?.verses.includes(ref));
+  assert.ok(n.related?.some(l=>l.href==="/explore/"+slug+"/"));
+  assert.equal(verseIndex().filter(r=>r.ref===ref&&r.note).length,1);
+ }
+ assert.match(notesByVerse["64:8"].test,/converge.*not two independent witnesses/);
+ assert.match(notesByVerse["68:4"].test,/not establish alteration/);
+ assert.match(notesByVerse["7:157"].test,/mursal.*2408a/);
+ assert.match(notesByVerse["7:158"].test,/not the command in 7:158/);
+ assert.match(notesByVerse["57:28"].test,/weak.*ṣaḥīḥ.*not independent transmissions/);
+ assert.match(notesByVerse["28:53"].test,/not treat an intervening verse as a separate direct quotation/);
+ assert.match(notesByVerse["28:54"].test,/distinct propositions/);
+ assert.match(notesByVerse["6:85"].test,/not identical reports or proof of exclusive authority/);
+ assert.match(notesByVerse["16:72"].test,/not a dispute over different Quran text/);
+ assert.match(notesByVerse["57:13"].test,/not a new testimony/);
+ assert.match(notesByVerse["66:8"].test,/not another chain/);
+ assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
 });
