@@ -1318,3 +1318,38 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Thematic hadith routes and source limits at "+width,async({page})=>{
+  test.setTimeout(150000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/reports/?q="+encodeURIComponent("٣٩/٢/٣١/١٩")+"&level=passages");
+  await expect(page.locator("#reports-found")).toHaveText("1 record");
+  await page.locator('.rr-list a[href="/turath/reports/thaqalayn-39-2-31-19/"]').click();
+  await expect(page.locator(".rr-pair")).toContainText("last speaker");
+  await expect(page.getByText("Find in Arabic",{exact:false})).toContainText("غير واحد من أصحابنا");
+  await expect(page.getByRole("region",{name:"Transmission audit"})).toContainText("2:3");
+  await expect(page.locator(".rr-pair")).toContainText("not an independent chain");
+  for(const [id,ref,claim,locator] of [
+   ["thaqalayn-1-4-13-5","24:35","does not reproduce the individual clauses","1/4/13/5"],
+   ["thaqalayn-14-2-15-5","24:35","converge at Jābir","14/2/15/5"],
+   ["thaqalayn-39-1-5-2","2:3","not two independent chains","39/1/5/2"],
+   ["thaqalayn-39-1-5-3","2:3","wider unseen","39/1/5/3"],
+   ["thaqalayn-39-1-5-4","6:158","different sign","39/1/5/4"],
+   ["thaqalayn-27-1-27-3","67:30","unnamed group","27/1/27/3"],
+   ["thaqalayn-27-1-27-5","67:30","not the detailed claim","27/1/27/5"],
+   ["thaqalayn-39-2-55-16","61:9","not a contemporary instruction","39/2/55/16"]
+  ] as const){
+   await page.goto("/turath/reports/"+id+"/");
+   await expect(page.locator(".rr")).toContainText(claim);
+   await expect(page.locator(".rr-routes").first()).toBeVisible();
+   await expect(page.locator('a[href="https://thaqalayn.com/ar/hadith/'+locator+'"]').first()).toBeVisible();
+   await expect(page.locator('a[href="/quran/'+ref.replace(":","/")+'/#tafsir"]')).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  }
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await page.locator('a[href="/quran/61/9/#tafsir"]').click();
+   await expect(page.locator('.ve-note a[href="/turath/reports/thaqalayn-39-2-55-16/"]')).toBeVisible();
+  }
+ });
+}

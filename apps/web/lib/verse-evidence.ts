@@ -1,3 +1,4 @@
+import {thematicAudits} from "./thematic-report-audits";
 import {publishedStudies,grade} from "./archive-records";
 import {authentication} from "./evidence-views";
 import {debateFor} from "./debates";
@@ -20,10 +21,12 @@ export interface CloseReading {
 }
 export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes};
 // Link these dated report-specific readings from their associated verse without treating them as approved Mizan evidence.
-for(const [id,audit] of [...devotionAudits,...trustAudits.filter(([id])=>id==="thaqalayn-1-4-59-1")]){
- const ref=audit.context.verse,note=notesByVerse[ref];
+for(const [id,audit] of [...thematicAudits,...devotionAudits,...trustAudits.filter(([id])=>id==="thaqalayn-1-4-59-1")]){
+ for(const ref of [audit.context.verse,...(audit.relatedVerses??[])]){
+ const note=notesByVerse[ref];
  const href="/turath/reports/"+id+"/";
  if(note&&!note.related?.some(r=>r.href===href))notesByVerse[ref]={...note,related:[...(note.related??[]),{label:"Transmission audit · "+audit.title,href}]};
+ }
 }
 const pairs=reportPairs();
 const approvedHost=(url:string)=>["thaqalayn.com","sunnah.com"].includes(new URL(url).hostname);
