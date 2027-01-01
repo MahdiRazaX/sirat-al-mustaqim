@@ -11,6 +11,8 @@ import {chapters} from "./chapters";
 import notes from "./tafsir-readings.json";
 import imamNotes from "./imam-tafsir-readings.json";
 import imamContextNotes from "./imam-context-tafsir.json";
+import bookContextNotes from "./book-context-tafsir.json";
+import originalBooks from "./turath-books.json";
 import {imamVerseProvenance} from "./imam-verse-provenance";
 import thematicNotes from "./thematic-tafsir-readings.json";
 import {devotionAudits} from "./devotion-report-audits";
@@ -22,7 +24,13 @@ export interface CloseReading {
  related?:{label:string;href:string}[];
  supplementalContext?:{id:string;checked:string;note:string}[];
 }
-export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes};
+export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes};
+// The original book guide's selected passages are editorial reading links, not transmission claims.
+for(const guide of originalBooks)for(const ref of guide.verses){
+ const note=notesByVerse[ref];
+ const href="/turath/reading/"+guide.id+"/";
+ if(note&&!note.related?.some(x=>x.href===href))notesByVerse[ref]={...note,related:[...(note.related??[]),{label:"Original book guide · "+guide.title,href}]};
+}
 // Preserve a single reverse link per Imam, with the specific source relationship.
 for(const [id,rows] of Object.entries(imamVerseProvenance)){
  for(const row of rows){
