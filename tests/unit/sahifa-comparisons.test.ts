@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {closeReadings} from "../../apps/web/lib/edition-matches";
 import {guidesByPerson} from "../../apps/web/lib/reading-people";
 import {researchGuides} from "../../apps/web/lib/turath-paths";
+import {guideComparisonsByVerse} from "../../apps/web/lib/guide-comparisons";
 
 const cases=[
  ["sahifa-illness","21:83","5641","refused"],
@@ -27,7 +28,7 @@ test("Eight existing Ṣaḥīfah guides have source-specific comparisons and pr
   assert.ok(c.challenge.includes(limitation),id);
   assert.ok(guidesByPerson.sajjad.includes(id),id);
  }
- assert.equal(Object.keys(closeReadings.guides).length,26);
+ assert.equal(Object.keys(closeReadings.guides).length,37);
  assert.equal(Object.keys(closeReadings.karbala).length,6);
 });
 
@@ -79,5 +80,48 @@ test("All eight original Ziyarat guides have selected passage comparisons; newer
   assert.ok((c.challenge+" "+c.reading).includes(limit),id);
   assert.equal(c.reviewedOn,"1 January 2027");
   assert.ok(c.sources.every(s=>s.locator.length>10));
+ }
+});
+
+
+const bookCases=[
+ ["uyun-akhbar-al-rida","3:61","https://sunnah.com/muslim:2404d","grammatical allocation"],
+ ["amali-al-mufid","33:57","https://thaqalayn.com/hadith/13/31/2/1","inheritance dispute"],
+ ["khisal","42:38","https://thaqalayn.com/hadith/10/13/3/1","editorial comparison"],
+ ["ghayba-numani","7:187","https://thaqalayn.com/hadith/27/1/50/6","identification needs edition collation"],
+ ["bihar-promised-mahdi","7:187","https://thaqalayn.com/hadith/27/1/50/3","not additional independent routes"],
+ ["ghayba-tusi","34:18","https://thaqalayn.com/hadith/9/3/89/3","not another independent correspondent"],
+ ["selections-usul-al-kafi","5:6","https://thaqalayn.com/hadith/1/1/0/10","not a grade for the complete English selection"],
+ ["mizan-fatiha","1:6","https://quran.com/1:6/tafsirs/en-tafisr-ibn-kathir","not an independent early transmitter"],
+ ["enlightening-commentary-nahl","16:68","https://sunnah.com/bukhari:5684","not medical advice"],
+ ["divine-lights-nur","24:35","https://quran.com/24:35/tafsirs/en-tafisr-ibn-kathir","not independently confirm"],
+ ["hidden-truths-light","24:35","https://quran.com/24:35/tafsirs/en-tafisr-ibn-kathir","separate thematic association"]
+] as const;
+
+test("Eleven original book guides retain exact edition and comparative source boundaries",()=>{
+ for(const [id,verse,source,limit] of bookCases){
+  const g=researchGuides.find(g=>g.id===id),c=closeReadings.guides[id];
+  assert.ok(g,id);
+  assert.ok(g.verses.includes(verse),id);
+  assert.equal(c.sources[0].url,g.url);
+  assert.ok(c.sources[0].name.includes(g.edition),id);
+  assert.ok(c.sources.some(s=>s.url===source),id);
+  assert.ok(c.sources.every(s=>s.locator.length>10),id);
+  assert.ok((c.reading+" "+c.challenge).includes(limit),id);
+  assert.equal(c.reviewedOn,"1 January 2027");
+ }
+ assert.ok(guidesByPerson.rida.includes("uyun-akhbar-al-rida"));
+ assert.ok(guidesByPerson.fatima.includes("amali-al-mufid"));
+ assert.ok(guidesByPerson.ali.includes("khisal"));
+});
+
+test("Every selected comparison has a reciprocal thematic link for each listed verse",()=>{
+ for(const [id] of Object.entries(closeReadings.guides)){
+  const g=researchGuides.find(g=>g.id===id);
+  assert.ok(g,id);
+  for(const verse of g.verses){
+   const found=guideComparisonsByVerse.get(verse)?.filter(link=>link.href==="/turath/reading/"+id+"/");
+   assert.equal(found?.length,1,id+" "+verse);
+  }
  }
 });

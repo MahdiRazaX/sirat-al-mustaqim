@@ -1748,3 +1748,45 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Eleven original book guides preserve source, counter-reading and verse paths at "+width,async({page})=>{
+  test.setTimeout(120000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/books/?q=3:61");
+  await page.locator("#uyun-akhbar-al-rida").getByRole("link",{name:"Compare the passages →"}).click();
+  await expect(page).toHaveURL(/uyun-akhbar-al-rida\/$/);
+  for(const [id,ref,source,limit] of [
+   ["uyun-akhbar-al-rida","3:61","https://sunnah.com/muslim:2404d","grammatical allocation"],
+   ["amali-al-mufid","33:57","https://thaqalayn.com/hadith/13/31/2/1","inheritance dispute"],
+   ["khisal","42:38","https://thaqalayn.com/hadith/10/13/3/1","editorial comparison"],
+   ["ghayba-numani","7:187","https://thaqalayn.com/hadith/27/1/50/6","identification needs edition collation"],
+   ["bihar-promised-mahdi","7:187","https://thaqalayn.com/hadith/27/1/50/3","not additional independent routes"],
+   ["ghayba-tusi","34:18","https://thaqalayn.com/hadith/9/3/89/3","not another independent correspondent"],
+   ["selections-usul-al-kafi","5:6","https://thaqalayn.com/hadith/1/1/0/10","not a grade for the complete English selection"],
+   ["mizan-fatiha","1:6","https://quran.com/1:6/tafsirs/en-tafisr-ibn-kathir","not an independent early transmitter"],
+   ["enlightening-commentary-nahl","16:68","https://sunnah.com/bukhari:5684","not medical advice"],
+   ["divine-lights-nur","24:35","https://quran.com/24:35/tafsirs/en-tafisr-ibn-kathir","not independently confirm"],
+   ["hidden-truths-light","24:35","https://quran.com/24:35/tafsirs/en-tafisr-ibn-kathir","separate thematic association"]
+  ] as const){
+   await page.goto("/turath/reading/"+id+"/");
+   const c=page.locator(".passage-comparison");
+   await c.locator("summary").click();
+   await expect(c).toContainText(limit);
+   await expect(c.locator('a[href="'+source+'"]').first()).toBeVisible();
+   await expect(page.locator('a[href="#v-'+ref+'"]').first()).toBeVisible();
+   await expect(page.locator('#links .fw-back > a:first-child').first()).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  }
+  await page.goto("/turath/reading/uyun-akhbar-al-rida/");
+  await page.locator(".passage-comparison summary").click();
+  await expect(page.locator('.passage-comparison a[href="/turath/reports/muslim-2404d/"]')).toBeVisible();
+  await expect(page.locator('#links a[href="/timeline/household/rida/"]')).toBeVisible();
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   await page.goto("/quran/3/61/#tafsir");
+   await expect(page.locator('a[href="/turath/reading/uyun-akhbar-al-rida/"]').first()).toBeVisible();
+   await page.locator('a[href="/turath/reading/uyun-akhbar-al-rida/"]').first().click();
+   await expect(page).toHaveURL(/uyun-akhbar-al-rida\/$/);
+  }
+ });
+}
