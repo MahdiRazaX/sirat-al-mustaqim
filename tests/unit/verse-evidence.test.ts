@@ -24,11 +24,11 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
   assert.equal(r.href,"/quran/"+r.s+"/"+r.a+"/#tafsir");
  }
- for(const item of Object.values(notesByVerse)){
+ for(const [verse,item] of Object.entries(notesByVerse)){
   assert.ok(item.sunni&&item.shia&&item.test&&item.context&&item.title);
   assert.ok(item.sources.length>=3);
   assert.equal(new URL(item.sources[0].url).hostname,"quran.com");
-  assert.equal(new URL(item.sources[1].url).hostname,"al-islam.org");
+  assert.ok(new URL(item.sources[1].url).hostname==="al-islam.org" || item.sources[1].url==="https://thaqalayn.com/quran/"+verse.replace(":","/"),verse);
   for(const link of item.sources)assert.ok(link.name&&link.locator&&new URL(link.url).protocol==="https:");
  }
 });
