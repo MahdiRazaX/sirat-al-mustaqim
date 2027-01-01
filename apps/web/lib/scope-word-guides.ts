@@ -574,4 +574,147 @@ export const scopeWordGuides:Record<string,Guide>={
   test:"Evaluate arguments about eligibility, selection and prior appointment separately, with dated evidence for each claimed event.",
   further:[close("42:38")]
  },
+ "aaron-exception":{
+  heading:"What is left of the analogy when prophethood is expressly excluded?",
+  count:"Ukhlufnī at 7:142:16 is a singular imperative with the speaker as its object; wa-aṣliḥ at word 19 is a separate Form IV imperative.",
+  context:[["7:142","The addressed man is Aaron. The prepositional phrase identifies the people among whom he is to act; the other commands describe his task.",16],["7:142","The reform command supplies substance to the temporary representation, not another office.",19],["20:30","The brother is named in Moses' earlier request for assistance. The relationship and the commission are distinguishable."]],
+  sunni:{text:"Ibn Kathīr reads the commission during Moses' forty-night absence. Bukhārī 4416 specifies Tabuk for the Manzilah comparison while Muslim 2404a lacks that event detail. Both routes terminate at Saʿd ibn Abī Waqqāṣ, not two independent Companion witnesses.",sources:select("7:142",0,4,5)},
+  shia:{text:"Nūr argues from the explicitly excluded prophethood to the other ranks of Aaron. Amālī 32/8 attributes a further rank pronouncement to al-Bāqir through Muḥammad ibn Muslim in a different narrative; the individual grade remains unverified. Al-Mīzān describes the real duty of reform during absence.",sources:select("7:142",1,2,6)},
+  inference:"The exception is in the later hadith, not the Quran command. A non-prophetic deputyship is substantial, but its duration must be argued from the evidence rather than read into the imperative.",
+  challenge:"The Tabuk setting gives one clear application; it does not eliminate other settings if independently established. Conversely, the analogy cannot silently override the chronology of Moses and Aaron.",
+  test:"A separately transmitted statement of continuing authority after the Prophet would address the disputed extension.",
+  further:[close("7:142"),compare("context-7-142","Compare the two imperatives")]
+ },
+ "uhud-pardon":{
+  heading:"What does the perfect verb of pardon establish?",
+  count:"At 3:155:15 ʿafā is a third-person singular perfect; the prior retreat at word 3 is a third-person plural Form V perfect. The passage asserts both acts.",
+  context:[["3:155","The grammatical subject after the pardon verb is God, not the people pardoned. They do not retrospectively become the grammatical subject of forgiveness.",15],["3:155","The earlier relative clause describes the people who turned back. A real lapse and subsequent pardon can both be true.",3],["3:152","The surrounding verse distinguishes obedience, disagreement and a test. The earlier sequence supplies context."]],
+  sunni:{text:"Ibn Kathīr gives the reported discussion in which ʿUthmān appeals to pardon. Bukhārī 3698 transmits Ibn ʿUmar's acknowledgement of his retreat and appeal to the pardon via ʿUthmān ibn Mawhab. Neither is a list supplied by the Quran.",sources:select("3:155",0,3)},
+  shia:{text:"Nūr distinguishes the steadfast and those who fled but were pardoned, acknowledging disagreements over the names of the steadfast. Al-Mīzān reads earlier wrongdoing as enabling the lapse, yet distinguishes this pardon from the relief in earlier verses. The identity of individuals rests on transmissions.",sources:select("3:155",1,2)},
+  inference:"Recognition of the pardon is necessary for a fair reading of the event. It does not make the description of retreat false or extend vindication to unrelated later actions.",
+  challenge:"Neither condemnation that ignores divine pardon nor a claim of permanent individual immunity follows from the perfect verb.",
+  test:"For later conduct, use an independently dated account rather than importing an assessment from this occurrence.",
+  further:[close("3:155")]
+ },
+ "hidden-hypocrisy":{
+  heading:"Whose knowledge is contrasted by the two imperfect verbs?",
+  count:"Taʿlamuhum at 9:101:13 is second-person singular, whereas naʿlamuhum at word 15 is first-person plural. Both attach the same third-person plural object.",
+  context:[["9:101","The negative particle precedes the address to the Messenger. The object is the group just described, not every possible object of prophetic knowledge.",13],["9:101","The contrasting divine subject repeats the same object; the distinction concerns who knows the people in question.",15],["9:100","The neighboring praise refers to a differently described group. Neither verse supplies a complete roster."]],
+  sunni:{text:"Ibn Kathīr distinguishes particular disclosure to Ḥudhayfa from knowledge of all concealed hypocrites. Muslim 2779a relates ʿAmmār's reply and his account from Ḥudhayfa; the report contains no individual names and no explicit citation of this verse.",sources:select("9:101",0,4)},
+  shia:{text:"Nūr connects the limitation to concealed conduct and disclosure through revelation. The registered Al-Mīzān locator failed previously; the Arabic alternative vol. 9 p. 376 explains ingrained conduct. It does not identify any person by name.",sources:select("9:101",1,3)},
+  inference:"The negative is real, but its attached object limits its immediate scope. General divine knowledge does not turn an editorial suspicion into an identified hypocrite.",
+  challenge:"Neither an equal blanket approval nor a blanket accusation is established by putting together the praise and warning.",
+  test:"Naming an individual requires a specific separately supported report, with its route and uncertainty exposed.",
+  further:[close("9:101")]
+ },
+ "civil-conflict":{
+  heading:"Does the word for believers settle responsibility in a conflict?",
+  count:"Al-muʾminīna at 49:9:4 is a genitive masculine plural Form IV active participle; baghat at word 9 is a feminine singular perfect referring to one of the two parties.",
+  context:[["49:9","The preposition introduces believers as the larger class to which both groups belong. The plural action then describes their conflict.",4],["49:9","The conditional clause changes to the singular feminine subject of transgression. Restoring justice is explicitly required later in the verse.",9],["49:10","The brotherhood instruction follows the justice condition rather than abolishing it."]],
+  sunni:{text:"Ibn Kathīr treats continuing belief despite wrongdoing as compatible with the demand for justice. Bukhārī 2704 is the Abū Bakrah account of reconciliation through al-Ḥasan; its displayed English Abu Bakr is not the Arabic name Abū Bakrah. The commentary cites this same witness.",sources:select("49:9",0,3)},
+  shia:{text:"Nūr connects reconciliation with stopping wrongdoing. Al-Mīzān distinguishes transgression, return and restoration of rights. Kāfī 2/1/72/3 from al-Ṣādiq is an ethical report, graded muwaththaq ka-l-ṣaḥīḥ by Majlisī (Mirʾāt 9/11) and ṣaḥīḥ by Behbūdī (1/90), not eyewitness testimony to al-Ḥasan's settlement.",sources:select("49:9",1,2,6)},
+  inference:"The common description of belief is compatible with unequal responsibility. A historical settlement is a distinct action from the evaluation of every earlier act.",
+  challenge:"Neither the noun nor the report about al-Ḥasan identifies the aggressor in every later conflict; that demands event-specific evidence.",
+  test:"Compare contemporaneous accounts and reported settlement terms rather than assigning collective blame.",
+  further:[close("49:9"),select("49:9",4,5)[0],select("49:9",4,5)[1]]
+ },
+ "later-believers":{
+  heading:"What precedence is asserted in the prayer for earlier believers?",
+  count:"At 59:10:11 sabaqūnā is a third-person plural perfect with a first-person plural object. The following faith phrase qualifies the precedence; ghillan at word 17 is an indefinite accusative noun.",
+  context:[["59:10","The relative clause identifies the brothers as those who preceded the speakers in faith, not in every deed or judgment.",11],["59:10","The prayer also asks for the removal of resentment toward believers. It is directed to God, not an assertion of infallibility.",17],["4:135","Impartial witness remains a separate moral duty even in the case of one's own relatives."]],
+  sunni:{text:"Ibn Kathīr explains the third group in the context of communal property and records Mālik's fiscal inference. Muslim 3022a reports ʿĀʾisha's statement through ʿUrwa and Hishām about the people for whom forgiveness should be sought. It is not direct prophetic speech.",sources:select("59:10",0,3)},
+  shia:{text:"Nūr identifies mutual goodwill and freedom from self-conceit. Al-Mīzān weighs the grammatical attachment to the preceding property recipients. Ṣaḥīfah supplication 4 prays for worthy Companions and followers in a devotion attributed to al-Sajjād, not another eyewitness to ʿĀʾisha's statement.",sources:select("59:10",1,2,4)},
+  inference:"The prayer gives a meaningful ethic of goodwill, without erasing the need for truthful, particular testimony.",
+  challenge:"A historical disagreement need not imply animosity towards a whole class. Nor does chronological precedence decide the validity of every act.",
+  test:"Separate the act of praying for forgiveness from a claim about particular conduct, and identify the evidence for the latter.",
+  further:[close("59:10")]
+ },
+ "hatib-letter":{
+  heading:"Is the expression of affection identical to the writer's inward motive?",
+  count:"Bi-l-mawaddah occurs twice, at 60:1:11 and 35. Both are prepositional phrases; the earlier verb concerns offering, the latter concerning concealment.",
+  context:[["60:1","The phrase qualifies an act toward the opponents described as expelling the Messenger and believers.",11],["60:1","The repeated phrase follows a verb of confiding; the Quran distinguishes hidden and public conduct.",35],["60:8","The later passage explicitly allows kindness and justice toward people who are not hostile in the described ways."]],
+  sunni:{text:"Ibn Kathīr transmits the letter episode through ʿAlī and records uncertainty over attribution of the verse citation. Bukhārī 4890 gives the explanation of concern for relatives and its acceptance, then the Badr statement. ʿAmr ibn Dīnār's uncertainty concerns whether the verse citation is embedded in the transmitted account.",sources:select("60:1",0,3)},
+  shia:{text:"Nūr draws on al-Ṭabrisī, with a differently named courier from the Qummī recension cited by Al-Mīzān. The latter challenges unrestricted immunity from the Badr statement; its citation of Qummī here does not independently establish a connected route.",sources:select("60:1",1,2)},
+  inference:"The act in the verse is identifiable; the specific writer's motive and accepted explanation come from the report. It is a mistake to equate all affection with this hostile context.",
+  challenge:"A favorable account of motive does not make the act described in the verse permissible in every context, and the differing courier names do not demonstrate deliberate textual change.",
+  test:"An independent early account with its own route would help distinguish the surrounding narrative particulars.",
+  further:[close("60:1")]
+ },
+ "slander-burden":{
+  heading:"How is responsibility distributed between a group and each participant?",
+  count:"Ik'tasaba at 24:11:19 is a third-person masculine singular Form VIII perfect, following the distributive construction with imriʾin at word 16.",
+  context:[["24:11","The text assigns each participant an acquired share of wrongdoing, while it separately identifies the greater burden of a leader without naming that person.",19],["24:11","The singular noun in the distributive phrase is indefinite; membership of the group does not make the share of every person equal.",16],["24:15","The later rebuke describes circulation of unverified speech. It is not another description of the chief burden."]],
+  sunni:{text:"Ibn Kathīr places the passage in the account of ʿĀʾisha; Bukhārī 4750 joins four informants in al-Zuhrī's composite transmission from her. Four intermediate tellers do not constitute four independent eyewitnesses.",sources:select("24:11",0,3,4)},
+  shia:{text:"Nūr emphasizes individual participation without the verse naming its subjects. Al-Mīzān discusses the competing Māriya and ʿĀʾisha occasions and chronology problems. Kāfī 2/1/148/2 on 24:19 has an unnamed associate and Majlisī's ḥasan ka-l-ṣaḥīḥ attribution; its displayed 0/429 locator needs print reconciliation. It does not identify the victim.",sources:select("24:11",1,2,5)},
+  inference:"The ethical rule about personal responsibility is explicit. Occasion reports are a different layer of evidence and must explain their historical disagreements.",
+  challenge:"One cannot move from collective involvement to identical individual responsibility, or from the absence of names to a different named occasion without support.",
+  test:"Seek early independent evidence addressing which person was accused and the chronological objections; no defamatory claim follows from this syntax.",
+  further:[close("24:11")]
+ },
+ "basra-authority":{
+  heading:"Does the maternal title establish command over believers?",
+  count:"Ummahātuhum at 33:6:7 is nominative feminine plural with the possessive suffix referring to believers. Awlā at word 2 separately describes the Prophet's precedence.",
+  context:[["33:6","The two clauses assign different relationships. The wife's title is not the adjective describing the Prophet's own precedence.",7],["33:6","The earlier comparative is predicated of the Prophet; the inheritance clause repeats it with a new subject.",2],["33:53","The later verse gives the prohibition on marrying his wives after him. This is a concrete consequence, not an appointment to govern."]],
+  sunni:{text:"Ibn Kathīr distinguishes honor and marriage restrictions from actual kinship. Bukhārī 7100 (92/51, Abū Maryam from ʿAmmār) acknowledges ʿĀʾisha's enduring marital status while refusing to make that settle the choice posed during the Basra conflict. Bukhārī 7101 has a different hearer, Abū Wāʾil, but the same speaker.",sources:[...select("33:6",0),["Bukhārī 7100 · Book 92 report 51","https://sunnah.com/bukhari/92/51"],["Bukhārī 7101 · Book 92 report 52","https://sunnah.com/bukhari/92/52"]]},
+  shia:{text:"Nūr explicitly distinguishes symbolic parentage from legal inheritance. Nahj al-Balāghah Letter 1 attributes to ʿAlī a defense of his own pledge and criticism of the other parties, including ʿĀʾisha. The compilation's note supplies differing messenger attributions; a connected early chain or individual grade is not verified.",sources:[...select("33:6",1),["Nahj al-Balāghah · Letter 1, Arabic and English, note 1","https://al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-1-addressed-people-kufa-proceeding-battle-jamal"]]},
+  inference:"Respect for the Quranic title is compatible with asking whether a particular political decision was justified. The two sources describe distinct claims, not a shared verse citation.",
+  challenge:"The title does not itself authorize or forbid a specific political decision. Neither the shared ʿAmmār witness nor the later compilation resolves each event's details.",
+  test:"Compare the dated historical accounts and legal claims separately from the title.",
+  further:[close("33:6")]
+ },
+ "delayed-pledge":{
+  heading:"Does consultation among believers prove when a particular pledge was given?",
+  count:"Baynahum at 42:38:8 is an accusative location adverb with a third-person plural possessive suffix. It locates deliberation, not a historical interval.",
+  context:[["42:38","The surrounding list gives shared traits. The suffix identifies mutuality without supplying a date, election procedure or record of attendance.",8],["48:10","The pledge clause addresses the Prophet directly with a defined object. The same word family in later reports concerns different recipients."]],
+  sunni:{text:"Ibn Kathīr gives the council as an example of deliberation. Bukhārī 4240–4241 (64/278) gives ʿĀʾisha's account through ʿUrwa and Ibn Shihāb. It distinguishes delayed allegiance during Fāṭimah's lifetime from later reconciliation and ʿAlī's expressed complaint of exclusion; both chronological details matter.",sources:[...select("42:38",0),["Bukhārī 4240–4241 · Book 64 report 278","https://sunnah.com/bukhari/64/278"]]},
+  shia:{text:"Nūr distinguishes communal affairs from divine appointment. Nahj Letter 6 invokes recognition by the earlier electors in a later argument to Muʿāwiyah. The distinct Sermon 74 (about the ʿUthmān council) attributes to ʿAlī a claim of greater entitlement and willingness to preserve communal order. The compilation does not provide a verified connected route at these locators.",sources:[...select("42:38",1,4),["Nahj al-Balāghah · Sermon 74, Arabic and English","https://al-islam.org/nahjul-balagha-part-1-sermons/sermon-74-you-have-certainly-known"]]},
+  inference:"The grammar of mutual consultation cannot itself establish a historical pledge. The Sunni narrative provides contrary evidence to both immediate unanimity and a perpetual absence of allegiance.",
+  challenge:"Reconciliation does not automatically prove prior approval, just as an expressed objection does not by itself negate any later cooperation.",
+  test:"Compare the earliest dated accounts of each pledge and their chains before extending a claim about one to another.",
+  further:[close("42:38"),compare("pledge-kinship","Compare recognition and eligibility")]
+ },
+ "successor-precedents":{
+  heading:"Does shūrā prescribe the selection procedure or name its participants?",
+  count:"Shūrā at 42:38:7 is a nominative noun, paired with the preceding possessed nominative amruhum. Neither is an imperative naming electors.",
+  context:[["42:38","The nominal construction characterizes the group's shared affairs. It does not say whether advice is binding on a particular decision-maker.",7],["42:38","Amruhum at word 6 identifies their affair, the scope over which consultation occurs.",6],["3:159","The Prophet is individually addressed to consult and then to resolve; comparing an address to a description prevents conflation."]],
+  sunni:{text:"Ibn Kathīr links the devotional characteristic to 3:159 and illustrates it with the council formed by ʿUmar. Bukhārī 7207 (al-Miswar via Ḥumayd and al-Zuhrī) reports the delegated process; it is not a direct prophetic rule specifying that process.",sources:select("42:38",0,3)},
+  shia:{text:"Nūr reserves divine appointment by interpreting 2:124; Al-Mīzān explains the merits of counsel without this specific claim at the lexical passage. Nahj Sermon 74 attributes to ʿAlī a claim of preferential right in the ʿUthmān selection; its separate source list is a lead, not a verified chain. Letter 6's invocation of collective recognition remains contrary evidence against excluding every role for it.",sources:[...select("42:38",1,2,4),["Nahj al-Balāghah · Sermon 74, alternative source leads","https://al-islam.org/nahjul-balagha-part-1-sermons/sermon-74-you-have-certainly-known"]]},
+  inference:"The practice described is real, but the choice of procedure requires historical or normative evidence outside this noun. The specific Twelver appointment claim remains an argued theological extension.",
+  challenge:"One historical council cannot make its particular membership a universal requirement without further evidence; neither does a theological objection prove the council never occurred.",
+  test:"Seek independently attested normative instructions on the disputed office and distinguish the nomination and decision processes.",
+  further:[close("42:38"),compare("delayed-pledge","Compare a distinct historical pledge")]
+ },
+ "dry-ablution":{
+  heading:"What triggers the substitute imperative?",
+  count:"Fatayammamū at 4:43:38 combines a result particle with a second-person plural Form V imperative; the preceding negated verb tajidū at word 36 is jussive.",
+  context:[["4:43","The command to resort to clean earth follows the inability condition. The following commands describe the substituted act, not a literal repetition of every washing motion.",38],["4:43","The inability construction identifies the unavailability of water in the stated circumstances.",36],["5:6","The parallel purification passage gives the same substitute command within its own preparation instructions."]],
+  sunni:{text:"Ibn Kathīr explains the exception and recounts ʿAmmār's practical case. Bukhārī 338 transmits his recollection through ʿAbd al-Raḥmān ibn Abzā; it is an explanation of the act, not a new verse.",sources:select("4:43",0,3)},
+  shia:{text:"Nūr distinguishes washing and dry purification; al-Ṭūsī gives competing readings of the passage-through and contact clauses. Kāfī 3/1/40/4 has two routes converging at Abū Ayyūb al-Khazzāz; Majlisī grades them ṣaḥīḥ and ḥasan (Mirʾāt 13/174), and Behbūdī selects the record (1/205). It recounts ʿAmmār and al-Ṣādiq's demonstration; 3/1/40/1 describes al-Bāqir's demonstration.",sources:select("4:43",1,2,4,5)},
+  inference:"The result particle connects the exception to its condition. Differences in demonstrated action require comparing the transmissions, not treating a substitute as grammatically identical to washing.",
+  challenge:"The shared historical subject ʿAmmār does not make al-Ṣādiq's reported demonstration a separate connected eyewitness route to him.",
+  test:"Compare the actual demonstrated motions, the separate report routes and their legal conditions; this is not an individual legal ruling.",
+  further:[close("4:43")]
+ },
+ "combined-prayers":{
+  heading:"Does a time boundary establish the number or grouping of prayers?",
+  count:"Li-dulūki at 17:78:3 is a preposition with a genitive verbal noun; ghasaqi at word 6 is a genitive noun following ilā. Neither is a numerical specification.",
+  context:[["17:78","The first boundary gives the relation of the prayer instruction to the sun's decline; the dawning recitation is separately named.",3],["17:78","The second boundary is linked to the night, so translating the first noun alone does not determine the interval.",6],["11:114","The distinct instruction about the two ends of daytime and near portions of night uses different time expressions."]],
+  sunni:{text:"Ibn Kathīr includes al-Bāqir among proponents of the noon meaning, deriving four prayers within the broader interval and dawn as a fifth. Muslim 705d reports Ibn ʿAbbās's combination account in Medina; its two paths meet at al-Aʿmash and the same Companion.",sources:select("17:78",0,3)},
+  shia:{text:"Nūr favors noon and midnight while distinguishing the time outline from details in reports. Al-Ṭūsī records both noon and sunset meanings of dulūk. Kāfī 3/4/9/1 through Zurārah from al-Ṣādiq is muwaththaq (Majlisī, Mirʾāt 15/51), not selected by Behbūdī; the Imam's attribution gives no separate link back to Ibn ʿAbbās.",sources:select("17:78",1,2,4,5)},
+  inference:"The combined-prayer argument uses historical conduct and the scope of the time expression together; the verse's syntax does not independently enumerate combinations.",
+  challenge:"The common four-plus-one reading does not resolve every practical condition, nor does the difference in time interpretation invalidate the underlying obligation.",
+  test:"Compare separately transmitted accounts of actual combinations and their explicit qualifications, without turning a lexical study into a personal ruling.",
+  further:[close("17:78")]
+ },
+ "fasting-dawn":{
+  heading:"Is the thread image literal or explained within the verse?",
+  count:"Al-khayṭu at 2:187:36 is a nominative masculine noun; the phrase specifying dawn at word 42 supplies the figurative comparison's referent.",
+  context:[["2:187","The paired light and dark threads belong to a visibility comparison; the later completion clause is distinct.",36],["2:187","The noun dawn is genitive after min. The phrase limits the image rather than naming an independent object test.",42],["97:5","Dawn also occurs as an endpoint in a different setting, the Night of Decree."]],
+  sunni:{text:"Ibn Kathīr reads the dawn phrase as clarification of the figure and relates distinct earlier circumstances associated with the fasting provision. Bukhārī 1915 transmits al-Barāʾ's occasion account naming Qays ibn Ṣirma; this is not the same claim as the explanation of the thread image.",sources:select("2:187",0,3)},
+  shia:{text:"Nūr describes the figurative boundary and gives an occasion naming Matʿam ibn Jubayr. Al-Ṭūsī distinguishes the generic night and dawn. Kāfī 4/2/18/4 names Khawwāt ibn Jubayr, graded ṣaḥīḥ by Majlisī (Mirʾāt 6/266) and Behbūdī (2/70–71); Tahdhīb 44/2/4/1 retransmits the same record, graded ṣaḥīḥ by al-Ghaffārī (4/247). Neither resolves the differing names in Nūr.",sources:select("2:187",1,2,4,5)},
+  inference:"The grammatical explanation identifies the image, while the occasion reports concern how the provision was received. The named variants do not change the Quran wording.",
+  challenge:"The two Twelver collection records share their route and do not multiply corroboration; a separate print comparison is needed for the differing names.",
+  test:"Compare the exact transmitted accounts and their chronological claims, without treating this religious-historical study as health or dietary guidance.",
+  further:[close("2:187")]
+ },
 };

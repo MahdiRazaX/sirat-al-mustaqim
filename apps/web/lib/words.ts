@@ -86,12 +86,26 @@ export const mainWords=[
   ["household-heirs", "Al-arḥām", "Blood relationships", "Kinship and office"],
   ["delegation-rank", "Wa-anfusanā", "And ourselves", "Mubāhalah and representation"],
   ["pledge-kinship", "Wa-amruhum", "Their affair", "Consultation and recognition"],
+  ["aaron-exception", "Ukhlufnī", "Represent me", "Aaron and the exception"],
+  ["uhud-pardon", "ʿAfā", "He pardoned", "Pardon and conduct"],
+  ["hidden-hypocrisy", "Taʿlamuhum", "You know them", "Disclosure and knowledge"],
+  ["civil-conflict", "Al-muʾminīna", "The believers", "Faith and conflict"],
+  ["later-believers", "Sabaqūnā", "They preceded us", "Precedence and forgiveness"],
+  ["hatib-letter", "Bi-l-mawaddah", "With affection", "Allegiance and conduct"],
+  ["slander-burden", "Ik'tasaba", "Earned", "Individual responsibility"],
+  ["basra-authority", "Ummahātuhum", "Their mothers", "Status and authority"],
+  ["delayed-pledge", "Baynahum", "Among them", "Consultation and chronology"],
+  ["successor-precedents", "Shūrā", "Mutual counsel", "Consultation and selection"],
+  ["dry-ablution", "Fatayammamū", "Then resort to", "Purification and substitution"],
+  ["combined-prayers", "Li-dulūki", "At the sun's decline", "Prayer and time boundaries"],
+  ["fasting-dawn", "Al-khayṭu", "The thread", "Figurative expression and dawn"],
 ] as const;
 export const termPath=(id:string)=>"/dalalah/"+id+"/";
 export const primaryFor=(verse:string)=>mainWords.filter(([id])=>notesById.get(id)?.verse===verse);
 // Navigation metadata is separate from the pinned evidence note. Altering the
 // note itself would invalidate its cumulative dossier, even for a link-only edit.
 const extendedLinks:Record<string,string>={
+  "aaron-exception":"aaron-exception","uhud-pardon":"uhud-pardon","hidden-hypocrisy":"hidden-hypocrisy","civil-conflict":"civil-conflict","later-believers":"later-believers","hatib-letter":"hatib-letter","slander-burden":"slander-burden","basra-authority":"basra-authority","delayed-pledge":"delayed-pledge","successor-precedents":"successor-precedents","dry-ablution":"dry-ablution","combined-prayers":"combined-prayers","fasting-dawn":"fasting-dawn",
   "context-5-13":"context-5-13","context-5-3":"context-5-3","context-5-56":"context-5-56","context-69-44":"context-69-44","context-7-142":"context-7-142","prophetic-choice":"prophetic-choice","prayer-leadership":"prayer-leadership","mawla-meaning":"mawla-meaning","two-trusts-words":"two-trusts-words","household-heirs":"household-heirs","delegation-rank":"delegation-rank","pledge-kinship":"pledge-kinship",
   "thaqalayn":"thaqalayn","ghadir-khumm":"ghadir-khumm","infallibility":"infallibility","occultation":"occultation","context-20-30":"context-20-30","context-20-32":"context-20-32","context-3-59":"context-3-59","context-3-64":"context-3-64","context-33-32":"context-33-32","context-33-34":"context-33-34","context-33-6":"context-33-6","context-4-7":"context-4-7",
 "straight-path":"straight-path","context-1-5":"context-1-5","context-1-7":"context-1-7","context-2-177":"context-2-177","context-2-186":"context-2-186","context-3-159":"context-3-159","context-4-58":"context-4-58","context-4-83":"context-4-83","context-24-55":"context-24-55","succession":"succession","context-26-215":"context-26-215","context-53-4":"context-53-4",
@@ -122,6 +136,10 @@ also["mubahilah"]=[...new Set([...(also["mubahilah"]??[]),"delegation-rank"])];
 also["pledge-kinship"]=[...new Set([...(also["pledge-kinship"]??[]),"saqifah"])];
 also["saqifah"]=[...new Set([...(also["saqifah"]??[]),"pledge-kinship"])];
 
+for(const [key,other] of [["aaron-exception","context-2-30"],["delayed-pledge","saqifah"],["successor-precedents","saqifah"],["basra-authority","context-33-6"]] as const){
+  also[key]=[...new Set([...(also[key]??[]),other])];
+  also[other]=[...new Set([...(also[other]??[]),key])];
+}
 export const relatedTo=(key:string)=>[...new Set([
   ...(notesById.has(key)?[key]:[]),...(also[key]??[]),...Array.from(notesById).filter(([id])=>id===key||extendedFor(id)===key).map(([id])=>id)
 ])];
