@@ -497,3 +497,34 @@ test("ablution report comparisons distinguish collection dependence, repeated lo
  assert.deepEqual(findReports("٤١/١/٤/٢٩","Twelver Shia","wudu-feet","notes").map(r=>r.id),["thaqalayn-41-1-4-29"]);
  assert.ok(notesByVerse["5:6"].related?.some(x=>x.href==="/turath/reports/thaqalayn-41-1-4-29/"));
 });
+
+test("Two Trusts, estate and consultation audits identify the displayed routes and distinct propositions",()=>{
+ const ids=["muslim-2408a","muslim-2408d","tirmidhi-3786","malik-46-3","thaqalayn-28-1-33-1","thaqalayn-9-2-5-12","bukhari-3714","bukhari-4240","muslim-1757c","muslim-1759a","thaqalayn-1-2-2-2","thaqalayn-13-19-6-1","thaqalayn-32-1-67-2","bukhari-6830"];
+ for(const id of ids){
+  const r=byId.get(id)!;
+  assert.ok(r.audit,id);
+  assert.equal(r.audit.checked,"1 January 2027");
+  assert.ok(r.audit.arabicLocator&&r.audit.sources.length>=3,id);
+  assert.ok(r.audit.parallels.every(k=>k!==id&&byId.has(k)),id);
+  assert.ok(notesByVerse[r.audit.context.verse].related?.some(x=>x.href==="/turath/reports/"+id+"/"),id);
+  for(const name of r.audit.shared??[])assert.ok(r.routes.flat().includes(name),id+" "+name);
+ }
+ const audit=(id:string)=>byId.get(id)!.audit!;
+ assert.deepEqual(byId.get("muslim-2408a")!.routes[0].slice(-2),byId.get("muslim-2408d")!.routes[0].slice(-2));
+ assert.match(audit("muslim-2408d").limit,/not constitute independent Companion testimonies/);
+ assert.match(audit("tirmidhi-3786").grade!,/ḥasan gharīb.*Darussalam.*ṣaḥīḥ/);
+ assert.match(byId.get("malik-46-3")!.routes[0].join(" "),/Unspecified transmission: balāgh/);
+ assert.match(audit("thaqalayn-28-1-33-1").limit,/not two independent Abū Saʿīd testimonies/);
+ assert.equal(byId.get("thaqalayn-9-2-5-12")!.routes.length,0);
+ assert.deepEqual(byId.get("bukhari-4240")!.routes[0].slice(-5),byId.get("muslim-1759a")!.routes[0].slice(-5));
+ assert.match(audit("muslim-1757c").limit,/material contrary evidence/);
+ assert.match(audit("thaqalayn-1-2-2-2").grade!,/ḍaʿīf.*1\/103/);
+ assert.equal(byId.get("thaqalayn-32-1-67-2")!.routes.length,0);
+ assert.deepEqual(findReports("٢٨/١/٣٣/١","Twelver Shia","thaqalayn","notes").map(r=>r.id),["thaqalayn-28-1-33-1"]);
+ assert.deepEqual(findReports("٤٢٤٠","Sunni","fadak","notes").map(r=>r.id),["bukhari-4240"]);
+ assert.equal(reports.length,244);
+ assert.equal(new Set([...readings.keys(),...transmissionAudits.keys()]).size,192);
+ assert.equal(reports.filter(r=>r.routes.length).length,217);
+ assert.equal(reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator)).length,123);
+ assert.equal(reports.filter(r=>Boolean(r.reading?.grade||r.audit?.grade||r.assessment||r.passage?.grade)).length,206);
+});
