@@ -1,7 +1,9 @@
 import {kamilEdition,closeReadings} from "../lib/edition-matches";
 import Link from "next/link";
 import {communityStudies} from "../lib/community";
-import {type Guide,type Section,sections,textGuide,guidePath,devotionalURL,destination,sectionOf,findTexts,devotionalReports} from "../lib/turath-paths";
+import {type Guide,type Section,sections,textGuide,guidePath,devotionalURL,destination,sectionOf,findTexts,devotionalReports,researchGuides} from "../lib/turath-paths";
+import originalBooks from "../lib/turath-books.json";
+import expandedBooks from "../lib/phase2-books.json";
 import "../app/fieldwork.css";
 import "./turath-collection.css";
 
@@ -37,10 +39,11 @@ function GuideCard({entry:e}:{entry:Guide}){
    </div>
  </article>;
 }
-export function Collection({section,query}:{section:Section;query?:string|string[]}) {
+export function Collection({section,query,review}:{section:Section;query?:string|string[];review?:string|string[]}) {
  const q=typeof query==="string"?query.trim().slice(0,100):"";
  const {entries,texts}=findTexts(q);
- const local=entries.filter(e=>sectionOf(e.category)===section);
+ const comparedOnly=section==="books"&&review==="compared";
+ const local=entries.filter(e=>sectionOf(e.category)===section&&(!comparedOnly||!!closeReadings.guides[e.id]));
  const guides=local.filter(e=>!devotionalReports.includes(e));
  const reports=local.filter(e=>devotionalReports.includes(e));
  const rows=texts.filter(t=>(t.section==="Ziyarat"?"ziyarat":"duas")===section);
@@ -48,6 +51,12 @@ export function Collection({section,query}:{section:Section;query?:string|string
  const categories=Array.from(new Set(guides.map(g=>g.category)));
  const books=section==="books";
  const here=destination(section);
+ const bookGuides=researchGuides.filter(e=>sectionOf(e.category)==="books");
+ const comparedBooks=bookGuides.filter(e=>!!closeReadings.guides[e.id]).length;
+ const coreBooks=[...originalBooks,...expandedBooks];
+ const coreCompared=coreBooks.filter(e=>!!closeReadings.guides[e.id]).length;
+ const originalCompared=originalBooks.filter(e=>!!closeReadings.guides[e.id]).length;
+ const bookSearch=(compared:boolean,term=q)=>{const params=new URLSearchParams(); if(term)params.set("q",term); if(compared)params.set("review","compared"); return here+(params.size?"?"+params.toString():"");};
  return <div className="fieldwork tc">
   <nav className="fw-back" aria-label="Turath library"><Link href="/turath/">← Turath</Link>
    {Object.entries(sections).map(([k,label])=><Link key={k} href={destination(k as Section)} aria-current={section===k?"page":undefined}>{label}</Link>)}
@@ -57,13 +66,15 @@ export function Collection({section,query}:{section:Section;query?:string|string
    <div className="fw-label">Turath · Shia library</div>
    <h1>{sections[section]} <span lang="ar" dir="rtl">{arabic[section]}</span></h1>
    <p>{lead[section]}</p>
+   {books&&<aside aria-label="Book comparison coverage" className="tc-note"><strong>{originalCompared} of {originalBooks.length} original book guides include a passage comparison.</strong> {coreCompared} of {coreBooks.length} original and expanded book guides; {comparedBooks} of {bookGuides.length} entries in this section including the source shelf and report guides. These are selected passages, not reviews of complete books. <nav className="fw-back" aria-label="Filter book comparisons"><Link href={bookSearch(false)} aria-current={!comparedOnly?"page":undefined}>All book guides</Link><Link href={bookSearch(true)} aria-current={comparedOnly?"page":undefined}>With passage comparisons</Link></nav></aside>}
   </header>
   <form className="fw-input" role="search" action={here} key={q}>
+   {comparedOnly&&<input type="hidden" name="review" value="compared"/>}
    <label htmlFor="tc-lookup">Search {sections[section].toLowerCase()} by title, author or theme</label>
    <input id="tc-lookup" type="search" placeholder={hints[section]} dir="auto" name="q" defaultValue={q} maxLength={100}/>
    <button>Search</button>
   </form>
-  {q&&<p>Results for “<bdi>{q}</bdi>” · <Link href={here}>Clear search</Link></p>}
+  {q&&<p>Results for “<bdi>{q}</bdi>” · <Link href={books?bookSearch(comparedOnly,""):here}>Clear search</Link></p>}
   <nav className="fw-back tc-jumps" aria-label="Jump to section">
    {groups.map(group=><a key={group} href={"#list-"+group}>{names[group]} ({rows.filter(r=>r.section===group).length})</a>)}
    {categories.map(cat=><a key={cat} href={"#guide-"+cat}>{books?cat:"Study guides"} ({guides.filter(g=>g.category===cat).length})</a>)}

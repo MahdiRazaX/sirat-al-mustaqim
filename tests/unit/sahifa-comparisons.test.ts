@@ -28,7 +28,7 @@ test("Eight existing Ṣaḥīfah guides have source-specific comparisons and pr
   assert.ok(c.challenge.includes(limitation),id);
   assert.ok(guidesByPerson.sajjad.includes(id),id);
  }
- assert.equal(Object.keys(closeReadings.guides).length,37);
+ assert.equal(Object.keys(closeReadings.guides).length,48);
  assert.equal(Object.keys(closeReadings.karbala).length,6);
 });
 
@@ -124,4 +124,30 @@ test("Every selected comparison has a reciprocal thematic link for each listed v
    assert.equal(found?.length,1,id+" "+verse);
   }
  }
+});
+
+test("All 22 original books now have passage-specific comparisons, not a claim about the expanded shelf",()=>{
+ const bookIds=[...bookCases.map(c=>c[0]),"glimpses-musnad","mizan-al-hikmah","message-najran","fatimah-fadak","maqtal-muqarram","nafas-al-mahmum","tuhaf-al-uqul","nahj-letter-53","ghurar-justice","saduq-kursi","murajaat-48"];
+ assert.equal(new Set(bookIds).size,22);
+ for(const id of bookIds){
+  const g=researchGuides.find(x=>x.id===id),c=closeReadings.guides[id];
+  assert.ok(g&&c,id);
+  assert.equal(c.sources[0].url,g.url);
+  assert.ok(c.sources[0].name.includes(g.edition),id);
+  assert.ok(c.sources.length>=(bookCases.some(x=>x[0]===id)?2:4),id);
+  assert.ok(c.sources.every(s=>s.locator.length>10),id);
+  assert.equal(c.reviewedOn,"1 January 2027");
+  for(const ref of g.verses)assert.ok(guideComparisonsByVerse.get(ref)?.some(r=>r.href==="/turath/reading/"+id+"/"),id+ref);
+ }
+ const books=researchGuides.filter(g=>g.category!=="Dua"&&g.category!=="Ziyarat");
+ assert.equal(books.length,200);
+ assert.equal(books.filter(g=>closeReadings.guides[g.id]).length,24);
+ assert.equal(Object.keys(closeReadings.guides).length,48);
+ assert.match(closeReadings.guides["glimpses-musnad"].challenge,/specific chain weak/);
+ assert.match(closeReadings.guides["mizan-al-hikmah"].challenge,/Neither re-publication constitutes an independent chain/);
+ assert.match(closeReadings.guides["fatimah-fadak"].reading,/30:38/);
+ assert.match(closeReadings.guides["saduq-kursi"].challenge,/reference problem/);
+ assert.match(closeReadings.guides["murajaat-48"].challenge,/real grade disagreement/);
+ assert.ok(guidesByPerson.fatima.includes("fatimah-fadak"));
+ assert.ok(guidesByPerson.hasan.includes("tuhaf-al-uqul"));
 });
