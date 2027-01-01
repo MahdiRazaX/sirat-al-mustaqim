@@ -1,4 +1,4 @@
-import {kamilEdition} from "../lib/edition-matches";
+import {kamilEdition,closeReadings} from "../lib/edition-matches";
 import Link from "next/link";
 import {communityStudies} from "../lib/community";
 import {type Guide,type Section,sections,textGuide,guidePath,devotionalURL,destination,sectionOf,findTexts,devotionalReports} from "../lib/turath-paths";
@@ -27,7 +27,7 @@ function GuideCard({entry:e}:{entry:Guide}){
     <p className="tc-location">{report&&!arabic?"Report ":""}{edition.locator}</p>
     {pointer&&e.url.startsWith("https://thaqalayn.com/")&&<Link prefetch={false} href={"/turath/library/?q="+pointer}>View in report index{arabic?" · "+pointer:""}</Link>}
    </div>
-   <div><p>{e.description}</p><Link prefetch={false} href={guidePath(e)}>Read alongside the Quran →</Link>
+   <div><p>{e.description}</p><Link prefetch={false} href={guidePath(e)}>{closeReadings.guides[e.id]?"Compare the passages →":"Read alongside the Quran →"}</Link>
     <details className="tc-related"><summary>Related studies &amp; citation</summary>
     <nav aria-label={"Compare "+e.title} className="tc-links">
      {e.verses.map(ref=><Link key={ref} prefetch={false} href={"/explore/?ref="+ref}>Quran {ref}</Link>)}

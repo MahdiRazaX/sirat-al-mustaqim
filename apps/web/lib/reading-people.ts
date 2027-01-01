@@ -9,7 +9,7 @@ export const readingsByPerson:Record<string,string[]>={
 };
 export const guidesByPerson:Record<string,string[]>={
  mahdi:["toussi-mahdi","raisi-deputies","sadr-mahdi","golpaygani-unseen","dua-nudba","bihar-promised-mahdi","ghayba-numani","ghayba-tusi","ziyarat-al-yasin"],
- sajjad:["sahifa-parents"],husayn:["ziyarat-ashura"],
+ sajjad:["sahifa-parents","sahifa-illness","sahifa-makarim-al-akhlaq","sahifa-children","sahifa-neighbours","sahifa-repentance","sahifa-completing-quran","sahifa-farewell-ramadan","sahifa-arafah"],husayn:["ziyarat-ashura"],
  askari:["raisi-deputies","shelf-occultation-twelfth-imam-historical-background"]
 };
 export function relatedPeople(index:Record<string,string[]>,item:string){
