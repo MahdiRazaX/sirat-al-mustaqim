@@ -27,7 +27,7 @@ test("every Mizan question has a language note at the matching verse, without cr
   }
 });
 test("each extended reading has specific external evidence for both sides and a challenge",()=>{
-  assert.equal(mainWords.length,22);
+  assert.equal(mainWords.length,28);
   assert.deepEqual(Object.keys(guides).sort(),mainWords.map(w=>w[0]).sort());
   for(const [id,guide] of Object.entries(guides)){
     assert.ok(relatedTo(id).some(key=>Object.hasOwn(debates,key)));
@@ -125,4 +125,31 @@ test("four further guides distinguish recitation, collective predicates, chronol
   assert.match(guides["siffin-responsibility"].shia.text,/full route and individual grade remain unverified/);
   assert.match(guides["selective-return"].challenge,/67:8 is a lexical counterexample/);
   assert.match(guides["companions-choice"].sunni.text,/not two independent Companion witnesses/);
+});
+
+test("six justice and authority related guides retain exact morphology, source limitations and Mizan identities",()=>{
+ const expected=[
+  ["context-4-135",[["4:135",6],["5:8",8],["72:14",5],["49:9",30]]],
+  ["context-5-8",[["5:8",15],["4:135",27]]],
+  ["context-20-109",[["20:109",7],["2:255",26],["53:26",14]]],
+  ["context-42-11",[["42:11",15],["112:4",4],["2:255",42]]],
+  ["ayat-al-kursi",[["2:255",42],["38:34",6],["42:11",15]]],
+  ["context-5-99",[["5:99",5],["5:67",3],["13:40",11]]]
+ ] as const;
+ for(const [id,refs] of expected){
+  const g=guides[id];
+  assert.deepEqual(g.context.map(([v,,pos])=>[v,pos]),refs);
+  assert.equal(extendedFor(id),id);
+  assert.ok(g.further?.some(([,url])=>url==="/quran/"+notesById.get(id)?.verse.replace(":","/")+"/#tafsir"));
+  assert.equal(notesById.get(id)?.deep,undefined);
+  assert.ok(g.shia.sources.some(([title])=>title.startsWith("Nūr")));
+ }
+ assert.match(guides["context-4-135"].count,/Root identity is not semantic identity/);
+ assert.match(guides["context-5-8"].shia.text,/ḍaʿīf \(Mirʾāt 10\/298\)/);
+ assert.match(guides["context-20-109"].challenge,/not a standing unconditional grant/);
+ assert.match(guides["context-42-11"].shia.text,/not a second independent transmission/);
+ assert.match(guides["ayat-al-kursi"].sunni.text,/note 51/);
+ assert.match(guides["ayat-al-kursi"].shia.text,/unclear trailing text/);
+ assert.match(guides["context-5-99"].sunni.text,/Shuʿbah expresses the uncertainty/);
+ assert.match(guides["context-5-99"].shia.text,/converge at Ibn Udhaynah/);
 });
