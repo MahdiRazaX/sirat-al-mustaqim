@@ -1,0 +1,22 @@
+{
+  "31:34": {
+    "checked":"2027-01-01",
+    "title":"Knowledge of the Hour and what human beings can know",
+    "context":"The preceding verse, 31:33, urges responsibility before God. This closing verse turns from that duty to the limits of human foreknowledge: the Hour, rainfall, the womb, future gain and place of death. It does not frame uncertainty as a reason to abandon preparation.",
+    "sunni":"Ibn Kathīr relates the first clause to 7:187 and explicitly distinguishes God's ultimate knowledge from information that God discloses to His creatures. He cites the Gabriel account attributed to Abū Hurayrah and other accounts of the five keys of unseen knowledge.",
+    "shia":"Nūr connects the hidden timing of death and judgment to the need for persistent readiness, treating the examples of nearby unknown events as a reminder of human limits. On 7:187 it separately cites an attributed analogy between the Qāʾim's reappearance and the Hour.",
+    "test":"Bukhārī 50 explicitly cites 31:34, not 7:187. The latter association is interpretive. Distinguish predictions based on evidence from comprehensive divine knowledge, and the timing of the Hour from any attributed timing of the Qāʾim; the verse gives no deadline.",
+    "sources":[{"name":"Ibn Kathīr · English abridgement","locator":"31:34 · knowledge of the Hour and the Abū Hurayrah narration","url":"https://quran.com/31:34/tafsirs/en-tafisr-ibn-kathir"},{"name":"Nūr al-Qurʾān · English commentary","locator":"31:34 · concluding verse","url":"https://thaqalayn.com/quran/31/34"},{"name":"Al-Bukhārī · Ṣaḥīḥ","locator":"50 · Book 2 report 43","url":"https://sunnah.com/bukhari:50"}],
+    "related":[{"label":"The Hour and the reported analogy · 7:187","href":"/quran/7/187/#tafsir"}]
+  },
+  "22:2": {
+    "checked":"2027-01-01",
+    "title":"Universal dread and the distinction from a selective gathering",
+    "context":"The opening address to all humanity in 22:1 is followed by images of the overwhelming fear of the Hour. The verse concerns the extraordinary state of people; it is not a statement about the conduct of a named community today.",
+    "sunni":"Ibn Kathīr cites the accounts attributed to ʿImrān ibn Ḥuṣayn and Abū Saʿīd concerning the fear of judgment and the Prophet's reassurance to his companions. These have different transmitters and wording even when they share the theme.",
+    "shia":"Nūr stresses the comprehensiveness of the opening address and interprets the imagery of 22:2 as the terror of the preparations for resurrection. Its distinct commentary on 27:83 interprets the selected gathering in that verse as rajʿah before universal resurrection.",
+    "test":"Bukhārī 6530 actually contains imagery of 22:2, not the wording of 27:83. Neither the verse nor the report resolves the differing Sunni and Twelver readings of selective gathering by itself. Compare the explicit evidence for each view and do not generalize an eschatological report into a present judgment on others.",
+    "sources":[{"name":"Ibn Kathīr · English abridgement","locator":"22:1–2 · Abū Saʿīd and ʿImrān versions","url":"https://quran.com/22:2/tafsirs/en-tafisr-ibn-kathir"},{"name":"Nūr al-Qurʾān · English commentary","locator":"22:1–2 · universal address","url":"https://thaqalayn.com/quran/22/2"},{"name":"Al-Bukhārī · Ṣaḥīḥ","locator":"6530 · Book 81 report 119","url":"https://sunnah.com/bukhari:6530"}],
+    "related":[{"label":"Compare the disputed selective gathering · 27:83","href":"/quran/27/83/#tafsir"}]
+  }
+}

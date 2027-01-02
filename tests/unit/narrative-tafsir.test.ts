@@ -18,7 +18,7 @@ test("All 52 narrative guides now have close readings at their focal verse, with
   assert.ok(note?.context&&note.sunni&&note.shia&&note.test,story.id);
   assert.equal(note.related?.filter(x=>x.href===storyPath(story.id)).length,1,story.id);
  }
- assert.equal(verseIndex().filter(x=>x.note).length,228);
+ assert.equal(verseIndex().filter(x=>x.note).length,230);
  for(const [ref,n] of Object.entries(newNotes)){
   assert.ok(![earlier,original,imam,imamContext,thematic,book].some(x=>Object.hasOwn(x,ref)),ref);
   assert.equal(n.checked,"2027-01-01");

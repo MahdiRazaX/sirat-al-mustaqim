@@ -24,7 +24,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
   const offset=(number-1)*size;
   const readingCount=new Set([...readings.keys(),...transmissionAudits.keys()]).size;
   const routeCount=reports.filter(r=>r.routes.length>0).length;
-  const passageCount=reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator)).length;
+  const passageCount=reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator||r.arabicCheck)).length;
   const gradeCount=reports.filter(hasGradingAttribution).length;
   function address(n:number){
     const q=new URLSearchParams();

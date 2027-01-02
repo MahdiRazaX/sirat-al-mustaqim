@@ -1,3 +1,6 @@
+import {finalRegisterReportAudits} from "./final-register-report-audits";
+import {successionVerseReportAudits} from "./succession-verse-report-audits";
+import {earlyHistoryReportAudits} from "./early-history-report-audits";
 import {successionPrayerAudits} from "./succession-prayer-audits";
 import {contextReportAudits} from "./context-report-audits";
 import {trustsInheritanceAudits} from "./trusts-inheritance-report-audits";
@@ -80,5 +83,5 @@ export const transmissionAudits=new Map<string,Audit>([
  ...scopeAudits,
  ...devotionAudits,
  ...thematicAudits,
- ...ablutionAudits,...trustsInheritanceAudits,...contextReportAudits,...successionPrayerAudits
+ ...ablutionAudits,...trustsInheritanceAudits,...contextReportAudits,...successionPrayerAudits,...earlyHistoryReportAudits,...successionVerseReportAudits,...finalRegisterReportAudits
 ]);
