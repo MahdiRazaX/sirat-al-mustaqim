@@ -4312,6 +4312,688 @@
           "locator": "1/4/126/1 · al-Jawād, visitor identified as al-Khiḍr; Mirʾāt 6/203 ṣaḥīḥ; al-Behbūdī non-selection"
         }
       ]
+    },
+    "bhanji-bees": {
+      "title": "Grammatical address, honeybees and the scope of a sign",
+      "reading": "Bhanji's subsection i interprets the feminine verb forms at 16:68–69 as pointing to female workers and argues that this supports the Quran's divine origin. The Quranic Arabic Corpus parses the imperative at 16:68 word 6 as second-person feminine singular. Ibn Kathīr comments on the creature's divine direction, dwelling and honey; Nūr classifies this use of waḥy as a form distinct from prophetic revelation. Al-Mīzān cites a report through ʿAlī ibn Mughīrah from al-Ṣādiq in the tafsir attributed to al-Qummī, applying the image metaphorically to the household and their teaching. Modern honeybee biology distinguishes female workers from male drones.",
+      "challenge": "A feminine grammatical form is not automatically an exclusive biological classification, especially when a collective animal noun is addressed. The observed worker sex is consistent with the passage but does not prove a claim about what every historical society knew or a theological conclusion by itself. Bukhārī 5684 concerns a particular attributed episode rather than a general medical prescription. Al-Mīzān explicitly treats its report application as metaphorical, so it is neither a replacement of the literal creature nor a second experiment; the earlier chain is not independently graded. The two university biology resources describe worker sex and foraging directly; neither establishes the author’s claim about the history of scientific knowledge.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Muslim Bhanji · Tabligh Centre of KSI Jamat · Al-Islam.org",
+          "locator": "Scientific examples · subsection i on honey bees",
+          "url": "https://al-islam.org/authenticity-quran-muslim-bhanji/some-brief-examples-scientific-data-quran"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "16:68 · focal commentary",
+          "url": "https://quran.com/16:68/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 8 · section 9 · 16:68–69",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-8/section-9-guidance-bounties-allah-man"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "16:69 · focal commentary",
+          "url": "https://quran.com/16:69/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Quranic Arabic Corpus · University of Leeds",
+          "url": "https://corpus.quran.com/wordbyword.jsp?chapter=16&verse=68",
+          "locator": "16:68 word 6 · second-person feminine singular imperative"
+        },
+        {
+          "name": "Al-Ṭabāṭabāʾī · al-Mīzān English display",
+          "url": "https://almizan.org/chapter-16-al-nahl/verses-65-77",
+          "locator": "16:65–77; printed vol. 24 pp. 123–150 · traditions no. 3 and author comment"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:5684",
+          "locator": "5684 · Abū Saʿīd al-Khudrī; specific episode; collection attribution"
+        },
+        {
+          "name": "University of California Riverside · Center for Integrative Bee Research",
+          "url": "https://ciber.ucr.edu/learn-about-honey-bees",
+          "locator": "Learn About Honey Bees · three castes and worker sex"
+        },
+        {
+          "name": "Penn State · Frost Entomological Museum",
+          "url": "https://ento.psu.edu/about/facilities/frost/exhibits/honey-bees",
+          "locator": "Honey Bees exhibit · foragers and workers' sex"
+        }
+      ]
+    },
+    "leghaei-fingerprints": {
+      "title": "Insect communication and philosophical interpretation",
+      "reading": "Chapter 11, in the insect subsection, discusses waggle dances, diverse signals and production of honey, and cites 16:68 directly. The catalogue's 16:69 link continues the Quranic passage. Ibn Kathīr and Nūr both connect the insect's activity to divine direction; Nūr distinguishes this from prophetic revelation, while al-Mīzān includes the earlier al-Qummī teaching analogy. Barron and colleagues' study on honeybee dance behavior, archived by USDA, describes direction and distance information conveyed in the waggle phase and the relationship between dances and resource value.",
+      "challenge": "The empirical finding is evidence for communication in honeybees, not an empirical test of the author's metaphysical design argument. The chapter's exact flower/nectar counts are not established by this paper; they depend on resources and conditions and should not be treated as Quranic measurements. The Quran does not specify waggle-dance mechanics. Bukhārī 5684 and the al-Qummī account concern different propositions (a reported bodily benefit and a teaching analogy), not independent entomological experiments or clinical evidence. The guide remains a philosophical comparison rather than a scientific endorsement.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Mansour Leghaei · English edition · Al-Islam.org",
+          "locator": "Chapter 11 · examples of insect communication and honey production",
+          "url": "https://al-islam.org/ultimate-questions-philosophy-religion-mansour-leghaei/chapter-11-fingerprints-god"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "16:68 · focal commentary",
+          "url": "https://quran.com/16:68/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 8 · section 9 · 16:68–69",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-8/section-9-guidance-bounties-allah-man"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "16:69 · focal commentary",
+          "url": "https://quran.com/16:69/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Quranic Arabic Corpus · University of Leeds",
+          "url": "https://corpus.quran.com/wordbyword.jsp?chapter=16&verse=68",
+          "locator": "16:68 word 6 · second-person feminine singular imperative"
+        },
+        {
+          "name": "Al-Ṭabāṭabāʾī · al-Mīzān English display",
+          "url": "https://almizan.org/chapter-16-al-nahl/verses-65-77",
+          "locator": "16:65–77; printed vol. 24 pp. 123–150 · traditions no. 3 and author comment"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:5684",
+          "locator": "5684 · Abū Saʿīd al-Khudrī; specific episode; collection attribution"
+        },
+        {
+          "name": "Barron et al. · Octopamine modulates honey bee dance behavior · USDA archive",
+          "url": "https://www.ars.usda.gov/arsuserfiles/60360510/publications/Barron_et_al-2007%28M-4173%29.pdf",
+          "locator": "Introduction · resource recruitment, waggle phase and direction/distance; published 2007"
+        }
+      ]
+    },
+    "sadr-mahdi": {
+      "title": "Inheritance, the number of a saying and the future application",
+      "reading": "Ṣadr's opening Quranic subsection cites a saying numbered 205 in his reference, attributed to ʿAlī, and its recitation of 28:5. The Al-Islam.org Arabic/English Nahj al-balāghah Part 2 instead numbers the corresponding wording 209. Al-Ṭūsī, Kitāb al-Ghayba no. 143 (27/1/28/14), attributes a more explicit interpretation of 28:5 to ʿAlī about the family and their Mahdi. Ibn Kathīr reads 28:5 in the historical reversal of Pharaoh's oppression; Nūr applies the pattern to later examples. The editorial parallel 21:105 concerns righteous inheritance, with Ibn Kathīr preserving multiple senses and Nūr including the future Mahdi interpretation. Abū Dāwūd 4283 attributes a report on future justice through the Prophet's family to ʿAlī.",
+      "challenge": "The difference between 205 and 209 is a locator discrepancy between editions, not evidence of a changed saying; the earlier source history of the exact Nahj wording remains to be established. Al-Ṭūsī's Arabic does not reproduce the camel metaphor; its explicit interpretive identification is a distinct report and no individual named grading has been established here. The Sunni report speaks of justice rather than the specific application of 28:5 or 21:105. The original narrative in 28:4–6 and the later confessional application should remain distinguished; neither verse names the final Imam or dates his reappearance.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Sayyid Ṣadr al-Dīn al-Ṣadr · English edition · Al-Islam.org",
+          "locator": "Chapter 1 · Quranic verses on the Mahdi · reference to Nahj al-balāghah, saying 205",
+          "url": "https://al-islam.org/al-mahdi-sayyid-sadruddin-sadr/chapter-1"
+        },
+        {
+          "name": "Ibn Kathīr · Tafsir",
+          "locator": "Quran.com · abridged English, 28:5 · narrative of Mūsā and Pharaoh, comments on 28:4–6",
+          "url": "https://quran.com/al-qasas/5/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Al-Islam.org · vol. 13, section 1, 28:5–6 · form of the verbs and recurring examples, notes 6–7",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-13/section-1-narrative-moses"
+        },
+        {
+          "name": "Ibn Kathīr · Tafsir",
+          "locator": "Quran.com · abridged English, 21:105 · opening explanation and Mujāhid’s report from Ibn ʿAbbās",
+          "url": "https://quran.com/al-anbya/105/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Al-Islam.org · vol. 10, section 7, 21:104–106 · the righteous servants and notes 24–26",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-10/section-7-righteous-shall-inherit-earth"
+        },
+        {
+          "name": "Al-Sharīf al-Raḍī · Nahj al-balāghah Part 2 · Arabic/English display",
+          "url": "https://al-islam.org/sw/node/20908",
+          "locator": "Sayings, number 209 · corresponding Arabic/English wording and explicit 28:5; Ṣadr cites number 205"
+        },
+        {
+          "name": "Al-Ṭūsī · Kitāb al-Ghayba · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/27/1/28/14",
+          "locator": "27/1/28/14 · no. 143; 28:5 attributed to ʿAlī; individual grade not established"
+        },
+        {
+          "name": "Sunan Abī Dāwūd · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/abudawud:4283",
+          "locator": "4283 · ʿAlī through Abū al-Ṭufayl and Fiṭr; al-Albānī ṣaḥīḥ"
+        }
+      ]
+    },
+    "yazdi-recognition": {
+      "title": "The twelve-leader argument and distinct authority premises",
+      "reading": "Yazdī's introduction draws a distinction at the lexical level between an imam followed and a successor, then argues that religious and social succession should coincide. It combines continuation of the religious community, recognition of a living Imam, the reports on twelve leaders and Household arguments. The article's link for Muhammad's mortality incorrectly displays 2:144: the quotation belongs to 3:144, not the Qiblah verse. The guide's 2:124 and 4:59 provide editorial parallels. Ibn Kathīr recognizes Abraham's commission and reads delegated authority in 4:59 with limits; Nūr develops divine commission and an Imam-specific interpretation. Muslim 1821a is transmitted by Jābir ibn Samurah, who asks his father about the final words on Quraysh. Al-Kāfī 1/4/64/1, through Abū Baṣīr, explicitly associates 4:59 with particular Imams.",
+      "challenge": "The Muslim wording supplies a number and tribal affiliation, not all twelve names or exhaustive proof of continuity through occultation. Other reports with Jābir as the common Companion cannot simply be counted as independent witnesses. Al-Majlisī grades both routes of 1/4/64/1 ṣaḥīḥ (Mirʾāt 3/213); al-Behbūdī ṣaḥīḥ vol. 1 pp. 33–35. These are specific Twelver report judgments, not cross-tradition authentication of the whole succession argument. Bukhārī 7145 explicitly limits obedience in ʿAlī's report. Distinguish a duty of lawful obedience, a theological appointment premise and identification of successors; the wrong verse number is a digital citation error, not a textual alteration.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Sayyid Muḥammad Riḍā Mudarrisī Yazdī · English edition · Al-Islam.org",
+          "locator": "Introduction to recognition of the Imams · distinction between imamate and caliphate",
+          "url": "https://al-islam.org/shiism-sunnism-sayyid-muhammad-ridha-mudarrisi-yazdi/introduction-recognition-imams-light-traditions"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English, Quran.com",
+          "locator": "2:124 · Abraham as an example and the closing discussion of who qualifies for the promise",
+          "url": "https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+          "locator": "Vol. 1, section 15, 2:124 · eligibility, the meaning of injustice, note 3 and divine commission",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/section-15-surah-al-baqarah-verses-124-132"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "4:58–59 · delegated command and obedient conduct",
+          "url": "https://quran.com/4:59/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 4, §8 · 4:59, identity of those in authority",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-nisa-verses-51-59-leaning-injustice-evil-avoided"
+        },
+        {
+          "name": "Quran reader · verse reference",
+          "url": "https://quran.com/3/144",
+          "locator": "3:144 · the Prophet's mortality; article displays 2:144"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/muslim:1821a",
+          "locator": "1821a · Jābir ibn Samurah and his father, twelve and Quraysh; collection attribution"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/64/1",
+          "locator": "1/4/64/1 · Abū Baṣīr, 4:59; Mirʾāt 3/213 ṣaḥīḥ in both chains; al-Behbūdī ṣaḥīḥ vol.1 pp.33–35"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:7145",
+          "locator": "7145 · ʿAlī, obedience in what is right; collection attribution"
+        }
+      ]
+    },
+    "hayat-light": {
+      "title": "Multiple light-parable readings and houses of remembrance",
+      "reading": "Majlisī explicitly collects several readings of 24:35, including the believer, the Quran, the prophetic lineage and competing household applications. His account attributed to ʿAlī ibn Ibrāhīm from al-Ṣādiq associates the niche, lamp and glass with Fāṭimah, al-Ḥasan and al-Ḥusayn and then Fāṭimah again. Compare al-Kāfī 1/4/13/5 (Arabic Ṣāliḥ ibn Sahl, with appended route) and al-Tawḥīd 14/2/15/5 (Jābir ibn Yazīd from al-Bāqir), which associates elements with the Prophet's knowledge and ʿAlī. Ibn Kathīr preserves faith and revelation readings, and Nūr develops multiple aspects of guidance. On 24:36, Ibn Kathīr reads houses as mosques; the book's additional household application and Nūr's attributed report do not erase that reading.",
+      "challenge": "The two early reports have differing referents and transmission routes; they do not establish one exclusive mapping, and recurrence in Ḥayāt al-qulūb is not an additional independent witness. Al-Behbūdī did not select al-Kāfī 1/4/13/5; the cited display does not provide al-Majlisī's individual judgment, and al-Tawḥīd's individual grade remains unestablished. The later book claims Sunni and Twelver transmission of the special houses account through Buraydah, but a shared Companion would not in itself demonstrate independence. Its exact early locator and grade require further collation; the Quran itself names no house or person. Keep the reported personal applications distinct from its parable and ethical setting.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Muḥammad Bāqir al-Majlisī · Volume 3 · English edition · Al-Islam.org",
+          "locator": "Part 10 · first verse and the reports following it",
+          "url": "https://al-islam.org/hayat-al-qulub-vol3-allamah-muhammad-baqir-al-majlisi/part-10-exegesis-verse-noor"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "24:35 · focal commentary",
+          "url": "https://quran.com/24:35/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 11 · section 5 · 24:35",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-11/section-5-allah-light"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "24:36 · focal commentary",
+          "url": "https://quran.com/24:36/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic",
+          "url": "https://thaqalayn.com/ar/hadith/1/4/13/5",
+          "locator": "1/4/13/5 · Ṣāliḥ ibn Sahl and appended route"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn English",
+          "url": "https://thaqalayn.com/hadith/1/4/13/5",
+          "locator": "1/4/13/5 · al-Behbūdī non-selection, no displayed al-Majlisī individual grade"
+        },
+        {
+          "name": "Al-Ṣadūq · al-Tawḥīd · Thaqalayn Arabic/English",
+          "url": "https://thaqalayn.com/hadith/14/2/15/5",
+          "locator": "14/2/15/5 · Jābir ibn Yazīd from al-Bāqir; individual grade not established"
+        }
+      ]
+    },
+    "ayoub-husayn": {
+      "title": "Shared devotion and disagreement about the verse of affection",
+      "reading": "Ayoub's Al-Serat article compares Sunni and Twelver devotional narratives about the household and the Prophet's love for al-Ḥusayn. It explicitly adduces 42:23 and discusses the cloak tradition at 33:33 while warning that some expressions of communal conflict in later literature have been projected backward. The claim of general exegetical agreement on 42:23 needs qualification: Ibn Kathīr adduces the broader Quraysh kinship interpretation, and Bukhārī 4818 preserves Ibn ʿAbbās correcting Saʿīd ibn Jubayr's narrower answer. Nūr canvasses alternatives and gives an Ahl al-Bayt application. Al-Kāfī 8/1/66/1 reports Ismāʿīl ibn ʿAbd al-Khāliq hearing al-Ṣādiq explicitly identify the four of the cloak; Mirʾāt 15/221 and al-Behbūdī (vol. 3 p.384) both ṣaḥīḥ. Muslim 2424 transmits the cloak event through Ṣafiyyah bint Shaybah from ʿĀʾisha.",
+      "challenge": "The Sunni and Twelver sources can establish shared subject matter and overlapping identification in particular reports without settling 42:23's sole referent. Bukhārī records a contrary exegetical witness; Muslim 2424 concerns the cloak and 33:33, not the explanation of 42:23. Ibn Kathīr also includes the wives within the household context of 33:32–34, while Nūr stresses the particular cloak application. Ayoub's later comparative article and its citations are not another historical eyewitness, nor does devotion establish a specific succession mechanism. Evaluate each attributed account and genre independently.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Mahmoud Ayoub · Al-Serat 12 (1986) · Al-Islam.org",
+          "locator": "Section on the excellences of the Ahl al-Bayt",
+          "url": "https://al-islam.org/al-serat/vol-12-1986/excellences-imam-husayn-sunni-hadith-tradition-mahmoud-ayoub/excellences-imam"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "42:23–24 · Ibn ʿAbbās’s reply",
+          "url": "https://quran.com/ash-shuraa/23/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 16, 42:23, interpretations and cited al-Sajjād account",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-16/surah-al-shura-chapter-42-verses-1-26"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "33:32–34 · section on the wives as household members and the cloak narration",
+          "url": "https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 14, §4 · 33:33 and the three discussions of purification after 33:34",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-14/section-4-ahlul-bayt-divinely-made-pure"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:4818",
+          "locator": "4818 · Ibn ʿAbbās and Saʿīd ibn Jubayr, 42:23; collection attribution"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/8/1/66/1",
+          "locator": "8/1/66/1 · Ismāʿīl ibn ʿAbd al-Khāliq, Mirʾāt 15/221 ṣaḥīḥ; al-Behbūdī ṣaḥīḥ vol.3 p.384"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/muslim:2424",
+          "locator": "2424 · Ṣafiyyah bint Shaybah from ʿĀʾisha; cloak; collection attribution"
+        }
+      ]
+    },
+    "hayat-mubahilah-days": {
+      "title": "Permission to worship and the limits of the chronology",
+      "reading": "In the extended account of the Najran delegation, al-Majlisī's compilation includes a narrative in which the visitors are permitted to pray according to their practice, followed by a three-day interval before the Prophet's invitation and discussion of Jesus. Both direct commentaries read 3:59 as an analogy with Adam; 3:61 concerns the subsequent challenge. Ibn Kathīr's commentary includes a Najran report and Nūr develops the significance of the four selected family members. Muslim 2404d, Saʿd through his son ʿĀmir, specifically names those four. Al-Ṣadūq's Amālī 29/1/79/1 preserves a debate attributed to al-Riḍā in which the third argument for the family's distinction is the wording of 3:61. The appeal to common worship in 3:64 is an adjacent Quranic argument; Bukhārī 7 transmits that verse in the letter to Heraclius.",
+      "challenge": "The long narrative is not identical to either short report. Its interval precedes the renewed invitation; it is not a verified duration of the whole debate. Neither Muslim's family-selection account nor the report of al-Riḍā's interpretation supplies the visitors' prayer or interval. No individual named chain grade or independent contemporary witness for that detail has been established here. Bukhārī's letter is a separate episode, not a second source for the chronology. Distinguish the Quran's theological argument, the narrated encounter and the later interpretation of the expression referring to selves.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Muḥammad Bāqir al-Majlisī · Volume 2 · English edition · Al-Islam.org",
+          "url": "https://al-islam.org/hayat-al-qulub-vol-2-muhammad-baqir-majlisi/account-mubahila-imprecation-ceremony",
+          "locator": "Account of the Mubāhalah · later narrative · the visitors’ prayer in the mosque and the following paragraph on the three-day interval"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "3:59 · focal commentary",
+          "url": "https://quran.com/3:59/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 3, §6 · 3:59",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-6-surah-aal-imran-verses-55-64-promise-rescue-jesus"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "3:59–63 · The Challenge to the Mubahalah, ending with Abū ʿUbaydah",
+          "url": "https://quran.com/3:61/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 3, §6 · 3:61, commentary and explanations 1 and 5",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-6-surah-aal-imran-verses-55-64-promise-rescue-jesus"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "3:64 · focal commentary",
+          "url": "https://quran.com/3:64/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 3, §6 · 3:64",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-6-surah-aal-imran-verses-55-64-promise-rescue-jesus"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Arabic and English",
+          "url": "https://sunnah.com/muslim:2404d",
+          "locator": "2404d · Saʿd through ʿĀmir, concluding family-selection account"
+        },
+        {
+          "name": "Al-Ṣadūq · al-Amālī · Thaqalayn",
+          "url": "https://thaqalayn.com/hadith/29/1/79/1",
+          "locator": "29/1/79/1 · al-Rayyān ibn al-Ṣalt; al-Riḍā’s third argument, individual grade not established"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+          "url": "https://sunnah.com/bukhari:7",
+          "locator": "7 · Ibn ʿAbbās from Abū Sufyān, letter to Heraclius and citation of 3:64"
+        }
+      ]
+    },
+    "taff-ibn-sad": {
+      "title": "Where the reconstruction marks a change of historical source",
+      "reading": "The editor explicitly separates a discontinuity in the surviving Abū Mikhnaf material and a passage which al-Ṭabarī supplies from ʿAwānah ibn al-Ḥakam through Hishām, from ʿAmmār ibn ʿAbd Allāh ibn Yasār and his father. The reconstruction's note 4 cites the same underlying Abū Mikhnaf chain in al-Ṭabarī and Maqātil al-Ṭālibiyyīn, with a name variant. Note 23 likewise identifies a shared Ḥumayd ibn Muslim witness in al-Ṭabarī, Maqātil and al-Irshād. The editorial links 5:8 and 49:6 concern impartial judgement and verification. Both direct commentaries on the latter verse discuss investigation of a report; al-Kāfī 2/1/72/3 attributes to al-Ṣādiq an ethic of mutual trust and avoidance of injustice; Muslim 2771 provides a Sunni example of exoneration.",
+      "challenge": "Three books do not automatically provide three independent witnesses. The editor's references to earlier works are exact leads, not a claim that the cited physical editions have been inspected. The additional chain in the bracketed passage is a separately attributed report, not another route for every sentence of Abū Mikhnaf. An individual named grading for these historical chains is not established; variant names and the dependence of the reconstructions require edition-level checking. The Quranic verses and the two ethical reports are thematic parallels, not historical evidence for the events.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Abū Mikhnaf · reconstructed and edited by Muḥammad Hādī al-Yūsufī al-Gharawī · Revised edition · Umar Kumo translation · Al-Islam.org",
+          "url": "https://al-islam.org/event-taff-earliest-historical-account-tragedy-karbala-abu-mikhnaf/events-3rd-8th-muharram",
+          "locator": "Selected chapter · bracketed editorial note distinguishing source traditions and footnotes 4 and 23"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "5:7–11 · covenant, fair testimony and refusal to witness an unjust gift",
+          "url": "https://quran.com/5:8/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 4 §2 · 5:7–8, covenant and justice",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-2-surah-al-maidah-verses-6-11-special-cleanliness-prayer-equity-enjoined"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "49:4–6 · investigation of news",
+          "url": "https://quran.com/49:6/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 17 · 49:6; reported occasion, meaning of fisq and investigation",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-17/surah-al-hujurat-chapter-49"
+        },
+        {
+          "name": "The Event of Ṭaff · editor's reconstruction and notes · Umar Kumo translation",
+          "url": "https://al-islam.org/event-taff-earliest-historical-account-tragedy-karbala-abu-mikhnaf/events-3rd-8th-muharram",
+          "locator": "Opening bracketed editorial note; note 4 (Ṭabarī 5:407, Maqātil p.74, Irshād p.226); note 23 (Ṭabarī 5:412, Maqātil p.78, Irshād p.228), references as printed"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Arabic and English",
+          "url": "https://thaqalayn.com/hadith/2/1/72/3",
+          "locator": "2/1/72/3 · ʿAlī ibn ʿUqbah from al-Ṣādiq; al-Majlisī Mirʾāt 9/11 muwaththaq ka-l-ṣaḥīḥ; al-Behbūdī 1/90 ṣaḥīḥ"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Arabic and English",
+          "url": "https://sunnah.com/muslim:2771",
+          "locator": "2771 · Anas’s account, exoneration; thematic connection only"
+        }
+      ]
+    },
+    "qazwini-ghadir": {
+      "title": "The core declaration, alternative names and the added prayer",
+      "reading": "Qazwīnī's opening list presents Sunni judgements about widespread transmission. The passage quoting al-Dhahabī distinguishes the core declaration from the appended prayer, and the entries for al-Suyūṭī and al-Manāwī overlap by citation. In Tirmidhī 3713, Shuʿbah transmits through Salamah ibn Kuhayl and Abū al-Ṭufayl, but is uncertain whether the Companion is Abū Sarīḥah or Zayd ibn Arqam. Tirmidhī also mentions a route through Maymūn to Zayd. He calls the report ḥasan gharīb; the Darussalam display labels it ṣaḥīḥ. Al-Kāfī 1/4/64/4 attributes to al-Bāqir an explicit interpretation connecting 5:55, 5:67 and the declaration. Nūr reads 5:67 and the completion wording of 5:3 in relation to Ghadīr; Ibn Kathīr at 5:67 treats the wider duty of conveying revelation and at 5:3 preserves the ʿArafah account.",
+      "challenge": "The uncertainty is not two independent Companion witnesses. Citing later scholarly judgements about a report is different from counting independently transmitted wordings. Tirmidhī 3713 does not transmit the appended prayer or specify the revelation occasion of both verses. Al-Majlisī calls al-Kāfī's specific report ḥasan, while al-Behbūdī did not select it; non-selection is not a stated weak grade. Bukhārī 45 attributes the ʿArafah setting of 5:3 to ʿUmar through Ṭāriq ibn Shihāb. These sources leave divergent chronology and the intended scope of mawlā open; a shared declaration does not alone determine all subsequent institutional claims.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Muḥammad Ḥusaynī Qazwīnī · English edition · Al-Islam.org",
+          "url": "https://al-islam.org/imamate-caliphate-islamic-perspective-muhammad-husayni-qazwini/chapter-4-great-event-ghadir-khumm-sunni-sources",
+          "locator": "Chapter 4 · opening discussion of multiple transmission of the Ghadir report"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "5:67 · conveyance of revelation and ʿĀʾisha’s account",
+          "url": "https://quran.com/5:67/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 4, §10 · 5:67, appointment and Ghadīr",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-10-surah-al-maidah-verses-67-77-christian-deviation-truth"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "5:3 · religious completion, ʿArafah report and variants",
+          "url": "https://quran.com/5:3/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 4, §1 · 5:3, the day of completion",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-1-surah-al-maidah-verses-1-5-general-discipline"
+        },
+        {
+          "name": "Jāmiʿ al-Tirmidhī · Arabic and English",
+          "url": "https://sunnah.com/tirmidhi:3713",
+          "locator": "3713 · Shuʿbah’s uncertainty, alternate Maymūn route; Tirmidhī ḥasan gharīb, Darussalam ṣaḥīḥ"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/64/4",
+          "locator": "1/4/64/4 · al-Bāqir; al-Majlisī Mirʾāt 3/250 ḥasan, al-Behbūdī non-selection"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+          "url": "https://sunnah.com/bukhari:45",
+          "locator": "45 · Ṭāriq ibn Shihāb from ʿUmar; alternative occasion of 5:3"
+        }
+      ]
+    },
+    "tawhid-speeches": {
+      "title": "Acknowledging divine lordship and undertaking worship",
+      "reading": "The third speech opens with 10:30–31 and develops monotheism as a commitment that informs conduct rather than a merely abstract assertion. At 10:31 Ibn Kathīr treats recognition of the source of provision and governance as an argument against associating others in worship; Nūr similarly connects the acknowledged divine acts to responsibility. The editorial parallel 1:5 explicitly relates worship and seeking aid to God. Muslim 395a, through Abū Hurayrah, presents al-Fātiḥah as a dialogue between God and the worshipper. Al-Ṣadūq's Amālī 29/1/33/1 attributes a longer response to each recitation to the Prophet through al-ʿAskarī and his forefathers; the two accounts distinguish recognition from the practice of prayer.",
+      "challenge": "The verse moves from the interlocutors' acknowledgement to a question about piety; the speaker develops practical implications beyond the words of the verse. The Sunni and Twelver reports have different transmission and wording rather than being identical quotations. No named individual grade for the Amālī route is established in the inspected display. Neither 1:5 nor 10:31 specifies a human political office or the details of a contemporary programme. The parallel therefore illustrates an ethical and devotional inference, not an endorsement of all the author's subsequent positions.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Sayyid ʿAlī Khamenei · English edition · Al-Islam.org",
+          "url": "https://al-islam.org/tawhid-monotheism-six-speeches-sayyid-ali-khamenei/third-speech-worship-and-submission-based-god",
+          "locator": "Third speech · opening appeal to 10:31"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/10:31/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "10:31 · 10:31–33 · acknowledgement of lordship"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+          "url": "https://thaqalayn.com/quran/10/31",
+          "locator": "10:31 · 10:31 · provision, senses and life"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "1:5 · surrounding verse commentary",
+          "url": "https://quran.com/1:5/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 1 · 1:5 · commentary and explanations",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-1/surah-al-fatiha-chapter-1"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Arabic and English",
+          "url": "https://sunnah.com/muslim:395a",
+          "locator": "395a · Abū Hurayrah; divine response to al-Fātiḥah"
+        },
+        {
+          "name": "Al-Ṣadūq · al-Amālī · Arabic and English",
+          "url": "https://thaqalayn.com/hadith/29/1/33/1",
+          "locator": "29/1/33/1 · al-ʿAskarī through his forefathers; distinct responses at 1:5, individual grade not established"
+        }
+      ]
+    },
+    "haqq-yaqin-routes": {
+      "title": "A ring, a garment and the scope of overlapping reports",
+      "reading": "Al-Majlisī's sixth objective argues from accounts said to circulate in both traditions, beginning with the attributed donation of a ring during prayer at 5:55. Al-Ṭabarī's report 12210 from al-Suddī mentions the ring while retaining the broader class of believers; Ibn Kathīr discusses the general sense and reservations about specific transmission routes. Nūr gives the particular identification of ʿAlī weight in its interpretation of authority. Al-Kāfī 1/4/64/3 instead describes a donated garment and attributes the interpretation to al-Ṣādiq. Its neighbouring report 1/4/64/4, attributed to al-Bāqir, connects the verse with 5:67 and Ghadīr; Tirmidhī 3713 preserves the core declaration through Abū al-Ṭufayl.",
+      "challenge": "The ring and garment descriptions are variant reports, not a demonstrated textual alteration of the Quran or interchangeable details of a single authenticated event. Al-Majlisī's own Mirʾāt 3/249 calls report 3 weak according to the prevalent opinion; 3/250 calls report 4 ḥasan. Al-Behbūdī did not select either, not a second explicit weak grade. Tirmidhī calls 3713 ḥasan gharīb (the publisher labels it ṣaḥīḥ); its wording does not establish the donation or the exact linked revelation chronology. The claimed overall number of routes needs individual verification, and neither the general nor particular exegetical reading by itself settles the complete authority doctrine.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Muḥammad Bāqir al-Majlisī · English edition · Al-Islam.org",
+          "url": "https://al-islam.org/haqq-al-yaqin-muhammad-baqir-al-majlisi/sixth-objective-widely-related-traditions-two-sects",
+          "locator": "Sixth objective · opening discussion of reports concerning Imam ʿAlī"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "5:54–56 · comments on allegiance and the closing words of 5:55",
+          "url": "https://quran.com/5:55/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 4, §8 · 5:55, occasion of revelation and explanations 2 and 11, then 5:56",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-al-maidah-verses-51-56-relation-muslims-their-opponents"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "5:67 · conveyance of revelation and ʿĀʾisha’s account",
+          "url": "https://quran.com/5:67/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 4, §10 · 5:67, appointment and Ghadīr",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-10-surah-al-maidah-verses-67-77-christian-deviation-truth"
+        },
+        {
+          "name": "Al-Ṭabarī · Jāmiʿ al-bayān · KSU Arabic edition",
+          "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya55.html",
+          "locator": "5:55 · report 12210 from al-Suddī, general class and ring"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/64/3",
+          "locator": "1/4/64/3 · garment; Mirʾāt 3/249 weak according to prevalent opinion, al-Behbūdī non-selection"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/64/4",
+          "locator": "1/4/64/4 · linked interpretive account; Mirʾāt 3/250 ḥasan, al-Behbūdī non-selection"
+        },
+        {
+          "name": "Jāmiʿ al-Tirmidhī · Arabic and English",
+          "url": "https://sunnah.com/tirmidhi:3713",
+          "locator": "3713 · core declaration, Tirmidhī ḥasan gharīb; Darussalam ṣaḥīḥ"
+        }
+      ]
+    },
+    "qurashi-ali": {
+      "title": "Individual legal responsibility rather than collective blame",
+      "reading": "Al-Qurashī's biography, in the subsection on retaliation, attributes to ʿAlī a refusal to extend responsibility to others. Compare the attributed testament in Nahj al-balāghah Letter 47, which couples counsel concerning community welfare with restraint from collective revenge. The editorial parallels 5:8 and 2:178 bring attention to justice even toward opponents and the legal provision for remission. Both direct commentaries distinguish fairness from enmity in 5:8 and discuss the limits of retaliation and pardon at 2:178. Bukhārī 4498 records Ibn ʿAbbās's explanation of the provision for remission and compensation in the latter verse.",
+      "challenge": "The biography and compiled testament are not independent eyewitness reports simply because they appear in two books. The legal commentary attributed to Ibn ʿAbbās is not the wording of ʿAlī’s testament and does not verify its historical attribution. A full route and an individually established named grade for the precise dialogue in the biography are lacking here. Treat these as comparative ethical and legal readings; neither the verse nor the attributions give private individuals a licence for vengeance.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Bāqir Sharīf al-Qurashī · English biography · Al-Islam.org",
+          "url": "https://al-islam.org/life-ali-ibn-abi-talib-baqir-sharif-al-qurashi/martyrdom-imam-ali",
+          "locator": "Martyrdom of Imam ʿAlī · Retaliation subsection · legal responsibility"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "5:7–11 · covenant, fair testimony and refusal to witness an unjust gift",
+          "url": "https://quran.com/5:8/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 4 §2 · 5:7–8, covenant and justice",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-2-surah-al-maidah-verses-6-11-special-cleanliness-prayer-equity-enjoined"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/2:178/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "2:178 · 2:178–179 · retaliation and remission"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+          "url": "https://thaqalayn.com/quran/2/178",
+          "locator": "2:178 · 2:178–179 · retaliation and pardon"
+        },
+        {
+          "name": "Al-Sharīf al-Raḍī · Nahj al-balāghah Part 2 · Arabic and English",
+          "url": "https://al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-47-will-imam-hasan-and-imam-husayn-after-he-was",
+          "locator": "Letter 47 · final counsel against collective blame; individual attribution not authenticated here"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+          "url": "https://sunnah.com/bukhari:4498",
+          "locator": "4498 · Ibn ʿAbbās on 2:178, provision for remission and compensation"
+        }
+      ]
+    },
+    "mutahhari-nahj": {
+      "title": "A bibliography is a starting point, not a passage-level attestation",
+      "reading": "Muṭahharī's bibliography explains its dependence on ʿAbd al-Zahrāʾ’s lists and acknowledges missing publication information and lost works. The opening entries include Abū ʿUbayd's al-Amwāl (Cairo) and Aḥmad ibn Ḥanbal's Kitāb al-Zuhd (a manuscript listed in Damascus). Compare the specific instruction on fair governance in Nahj al-balāghah Letter 53 with the editorial link 4:58: Ibn Kathīr discusses the return of trusts and fair judgement, while Nūr also discusses the assignment of authority. Al-Kāfī 1/4/59/1 gives an explicitly succession-related interpretation attributed to al-Bāqir; Muslim 1827 attributes commendation of just judgement and responsibility to the Prophet through ʿAbd Allāh ibn ʿAmr. The editorial link 49:6 concerns investigation before accepting reports.",
+      "challenge": "A pre-Raḍī author in the bibliography is not a verified pre-Raḍī witness to Letter 53. A passage must be located, compared in Arabic, and assigned its own transmission evidence. Al-Majlisī gives the specific al-Kāfī interpretation a weak grade according to the prevalent opinion (Mirʾāt 3/179); al-Behbūdī did not select it. Muslim's report shares a moral theme but does not transmit the letter or determine its attribution. No single parallel or later bibliography establishes the authenticity of the whole anthology.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Murtaḍā Muṭahharī · English edition · Al-Islam.org",
+          "url": "https://al-islam.org/glimpses-nahjul-balagha-murtadha-mutahhari/bibliography-some-sources-nahjul-balagha",
+          "locator": "Bibliography of sources for Nahj al-balāghah · opening entries"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "49:4–6 · investigation of news",
+          "url": "https://quran.com/49:6/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 17 · 49:6; reported occasion, meaning of fisq and investigation",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-17/surah-al-hujurat-chapter-49"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "4:58 · the trust and the order to judge justly",
+          "url": "https://quran.com/4:58/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 4, §8 · 4:58, deposit and justice",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-nisa-verses-51-59-leaning-injustice-evil-be-avoided"
+        },
+        {
+          "name": "Al-Sharīf al-Raḍī · Nahj al-balāghah Part 2 · Arabic and English",
+          "url": "https://al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-53-order-malik-al-ashtar",
+          "locator": "Letter 53 · governance and justice; compilation, not an earlier independent chain"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/59/1",
+          "locator": "1/4/59/1 · Burayd from al-Bāqir; Mirʾāt 3/179 weak according to prevalent opinion, al-Behbūdī non-selection"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Arabic and English",
+          "url": "https://sunnah.com/muslim:1827",
+          "locator": "1827 · ʿAbd Allāh ibn ʿAmr via ʿAmr ibn Aws; justice in authority"
+        }
+      ]
+    },
+    "vittor-batin": {
+      "title": "Inheritance of knowledge and the explanatory role of the Prophet",
+      "reading": "Vittor's chapter distinguishes custody of the Book from the inherited capacity to explain its inward meaning. Its editor's note 2 references al-Kāfī p.156, report 590; the wording on inherited knowledge corresponds to Thaqalayn 1/4/32/1, attributed to al-Ṣādiq via Muḥammad ibn Muslim. At 35:32 Ibn Kathīr considers the three classes of inheritors within a broader elected community; Nūr includes a reading concerning the Prophet's household. In ʿUyūn 11/2/23/1 the debate attributed to al-Riḍā via al-Rayyān ibn al-Ṣalt argues for the latter identification. At 16:44 both direct commentaries discuss the Prophet's role in explaining what was revealed. Muslim 2408a, from Zayd ibn Arqam, provides a separate report reminding the audience of the Book and the household.",
+      "challenge": "The explicit teaching about inherited knowledge in al-Kāfī is not identical to a report that names all twelve successors or gives them exclusive exegetical authority. Al-Majlisī grades 1/4/32/1 ṣaḥīḥ (Mirʾāt 3/11); al-Behbūdī did not select it, which is not a second grade. The same editor's note cites a separate letter attributed to al-Riḍā at p.160, report 598; its matching locator is not established here. Zayd's report and the subsequent discussion of the household do not supply the same argument about esoteric succession. 16:44 names the Prophet's explanatory task, not an explicit later roster; the proposed continuity is a theological inference, not a direct Quranic identification or a description of every Sunni position.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Luis Alberto Vittor · Second edition · Al-Islam.org",
+          "url": "https://al-islam.org/shiite-islam-orthodoxy-or-heterodoxy-2nd-edition-luis-alberto-vittor/chapter-9-imamate-esoteric",
+          "locator": "Chapter 9 · opening discussion of the inward dimension of inheritance"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "35:32 · verse commentary (read surrounding group as printed)",
+          "url": "https://quran.com/35:32/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary",
+          "locator": "35:32 · direct commentary on Thaqalayn",
+          "url": "https://thaqalayn.com/quran/35/32"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "16:43–44 · previous messengers and the Prophet’s explanatory duty",
+          "url": "https://quran.com/16:44/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 8, §6 · commentary on 16:43–44",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-8/section-6-seek-guidance-people-quran"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/32/1",
+          "locator": "1/4/32/1 · Muḥammad ibn Muslim from al-Ṣādiq; Mirʾāt 3/11 ṣaḥīḥ, al-Behbūdī non-selection"
+        },
+        {
+          "name": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā · Thaqalayn",
+          "url": "https://thaqalayn.com/hadith/11/2/23/1",
+          "locator": "11/2/23/1 · al-Rayyān ibn al-Ṣalt; first verse in the debate, individual grade not established"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Arabic and English",
+          "url": "https://sunnah.com/muslim:2408a",
+          "locator": "2408a · Zayd ibn Arqam; Book and household, later definition of household"
+        }
+      ]
     }
   }
 }

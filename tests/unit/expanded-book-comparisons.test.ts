@@ -69,6 +69,21 @@ const cases=[
  ["shomali-wilayah-witness","https://thaqalayn.com/hadith/1/4/9/4","not an exhaustive roster"],
  ["khalfan-physicians","https://sunnah.com/bukhari:5678","not a clinical trial"],
  ["nuri-names","https://sunnah.com/abudawud:4282","not a compilation of 182 independent chains"],
+
+ ["bhanji-bees","https://sunnah.com/bukhari:5684","not automatically an exclusive biological classification"],
+ ["leghaei-fingerprints","https://sunnah.com/bukhari:5684","not an empirical test"],
+ ["sadr-mahdi","https://thaqalayn.com/hadith/27/1/28/14","locator discrepancy between editions"],
+ ["yazdi-recognition","https://sunnah.com/muslim:1821a","not all twelve names"],
+ ["hayat-light","https://thaqalayn.com/hadith/14/2/15/5","do not establish one exclusive mapping"],
+ ["ayoub-husayn","https://sunnah.com/bukhari:4818","contrary exegetical witness"],
+ ["hayat-mubahilah-days","https://sunnah.com/muslim:2404d","not a verified duration of the whole debate"],
+ ["taff-ibn-sad","https://thaqalayn.com/hadith/2/1/72/3","not automatically provide three independent witnesses"],
+ ["qazwini-ghadir","https://sunnah.com/tirmidhi:3713","not two independent Companion witnesses"],
+ ["tawhid-speeches","https://sunnah.com/muslim:395a","different transmission and wording"],
+ ["haqq-yaqin-routes","https://thaqalayn.com/hadith/1/4/64/3","not a demonstrated textual alteration"],
+ ["qurashi-ali","https://sunnah.com/bukhari:4498","not independent eyewitness reports"],
+ ["mutahhari-nahj","https://sunnah.com/muslim:1827","not a verified pre-Raḍī witness"],
+ ["vittor-batin","https://thaqalayn.com/hadith/1/4/32/1","not identical to a report that names all twelve"],
 ] as const;
 
 test("Selected expanded book comparisons preserve edition, exact witnesses, limits and reverse verse paths",()=>{
@@ -83,8 +98,8 @@ test("Selected expanded book comparisons preserve edition, exact witnesses, limi
   assert.ok(r.sources.every(x=>x.url.startsWith("https://")&&x.locator&&x.name),id);
   for(const v of g.verses)assert.ok(guideComparisonsByVerse.get(v)?.some(x=>x.href===guidePath(g)),id+" "+v);
  }
- assert.equal(Object.keys(closeReadings.guides).length,110);
- assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,86);
+ assert.equal(Object.keys(closeReadings.guides).length,124);
+ assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,100);
  assert.equal(originals.filter(x=>closeReadings.guides[x.id]).length,22);
- assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,64);
+ assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,78);
 });

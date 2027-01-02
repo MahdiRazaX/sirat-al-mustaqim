@@ -1842,11 +1842,11 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/turath/books/");
   const coverage=page.getByLabel("Book comparison coverage");
   await expect(coverage).toContainText("22 of 22 original book guides");
-  await expect(coverage).toContainText("86 of 100 original and expanded book guides");
+  await expect(coverage).toContainText("100 of 100 original and expanded book guides");
   await coverage.getByRole("link",{name:"With passage comparisons"}).click();
   await expect(page).toHaveURL(/review=compared/);
-  await expect(coverage).toContainText("86 of 200 entries in this section");
-  await expect(page.locator(".tc-card")).toHaveCount(86);
+  await expect(coverage).toContainText("100 of 200 entries in this section");
+  await expect(page.locator(".tc-card")).toHaveCount(100);
   await page.locator("#tc-lookup").fill("Glimpses");
   await page.getByRole("button",{name:"Search",exact:true}).click();
   await expect(page).toHaveURL(/review=compared/);
