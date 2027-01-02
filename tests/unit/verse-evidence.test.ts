@@ -18,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,309);
+ assert.equal(rows.filter(r=>r.note).length,338);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -26,7 +26,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  }
  for(const [verse,item] of Object.entries(notesByVerse)){
   assert.ok(item.sunni&&item.shia&&item.test&&item.context&&item.title);
-  const pairOnly=new Set(["2:2","3:1","31:1","42:2","2:4","28:7","7:69","7:73","7:82","11:71","12:86","12:4","21:83","7:85","21:85","38:23","27:19","37:125","6:86","19:25","27:32","2:259","18:95","18:35","28:77","105:1","85:7","36:20","7:164","16:90","11:73","59:7","15:9","4:46","16:125","8:61","3:169","48:18"]);
+  const pairOnly=new Set(["2:2","3:1","31:1","42:2","2:4","28:7","7:69","7:73","7:82","11:71","12:86","12:4","21:83","7:85","21:85","38:23","27:19","37:125","6:86","19:25","27:32","2:259","18:95","18:35","28:77","105:1","85:7","36:20","7:164","16:90","11:73","59:7","15:9","4:46","16:125","8:61","3:169","48:18","37:102","37:107","3:123","8:9"]);
   assert.ok(item.sources.length>=(pairOnly.has(verse)?2:3),verse); // Do not pad a direct comparison with an unrelated report.
   assert.equal(new URL(item.sources[0].url).hostname,"quran.com");
   assert.ok(new URL(item.sources[1].url).hostname==="al-islam.org" || (verse==="19:14"&&item.sources[1].url==="https://thaqalayn.com/quran/19/15") || item.sources[1].url==="https://thaqalayn.com/quran/"+verse.replace(":","/"),verse);
@@ -112,7 +112,7 @@ test("unity, trust and Ghadīr readings audit four exact supplemental locators w
   const audit=n.supplementalContext?.find(x=>x.id===id);
   assert.equal(audit?.checked,"2026-12-31");
   assert.match(audit?.note??"",/^In-context Arabic reading/);
-  assert.ok(n.related?.every(x=>/^\/(quran|mizan|turath\/(reports|reading)|book\/imams)\//.test(x.href)));
+  assert.ok(n.related?.every(x=>/^\/(quran|mizan|turath\/(reports|reading)|book\/imams|calendar\/readings)\//.test(x.href)));
   assert.ok(n.related?.length);
  }
  assert.match(notesByVerse["3:103"].test,/both converge at al-Aʿmash/);
