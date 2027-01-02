@@ -2508,6 +2508,225 @@
           "url": "https://sunnah.com/bukhari:4986"
         }
       ]
+    },
+    "howard-irshad": {
+      "title": "A biography, a source catalogue and a report are not the same witness",
+      "reading": "Howard identifies al-Irshād as a historical account of the twelve with particular attention to evidence for designation. His description of the distribution of chapters explains why al-Mufīd's account of ʿAlī and of al-Ḥusayn occupies much more space than several later lives. A direct earlier report in al-Kāfī attributes to al-Jawād through Abū Hāshim al-Jaʿfarī and al-Barqī a narrative of a visitor who affirms the succession. Al-Majlisī grades it sound; al-Behbūdī did not select it.",
+      "challenge": "Muslim 1821a attributes to Jābir ibn Samura a count of twelve rulers associated with Quraysh. The two lines converge at Ḥuṣayn, not two Companion witnesses, and do not identify the individuals. The Twelver report does identify a succession, but is a different attributed utterance. Howard is a bibliographer, not another historical eyewitness. Neither Quran 4:59 nor 21:73 contains a list of the twelve names; the proposed application must be argued from evidence outside the verses.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Ian Keith Anderson Howard · Al-Serat 3, no. 3 (1977) · Al-Islam.org",
+          "locator": "Section on Kitāb al-Irshād",
+          "url": "https://al-islam.org/al-serat/vol-3-no-3-1977/great-shii-works-kitab-al-irshad-al-mufid-ian-keith-anderson-howard/great"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī, Thaqalayn Arabic and English",
+          "locator": "1/4/126/1 · Abū Hāshim from al-Jawād, Mirʾāt 6:203 ṣaḥīḥ; al-Behbūdī did not select",
+          "url": "https://thaqalayn.com/hadith/1/4/126/1"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+          "locator": "1821a · Jābir ibn Samura, two lines through Ḥuṣayn; collection inclusion",
+          "url": "https://sunnah.com/muslim:1821a"
+        }
+      ]
+    },
+    "howard-martyrdom": {
+      "title": "How many independent witnesses survive in these chronicles?",
+      "reading": "Howard distinguishes the earlier works and the later authors who preserved their material. His al-Mufīd section traces substantial overlap with the recension of Abū Mikhnaf associated with Ibn al-Kalbī, which also supplies much of al-Ṭabarī's account. The discussion of Abū al-Faraj identifies other lines and collections. Compare the individual Arabic passages concerning the Kufan correspondence: al-Mufīd 2:38 and al-Ṭabarī 4:262 preserve a similar narrative but different counts of documents.",
+      "challenge": "A modern comparison of the books is not itself an independent early witness. Shared underlying transmission can explain literary agreement; it cannot prove every element of either recension. The two chronicles need to be collated by source unit, not counted as two votes for each scene. Quran 49:6 provides an editorial standard of verification, while 33:23 is an ethical connection rather than a statement that dates or names this event. No individual grade for each historical report has been established.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Ian Keith Anderson Howard · Al-Serat 12, no. 1 (1986) · Al-Islam.org",
+          "locator": "Introduction · early accounts and their authors",
+          "url": "https://al-islam.org/al-serat/vol-12-no-1-spring-1986/arabic-accounts-al-husayns-martyrdom-howard/arabic-accounts-al-husayns-martyrdom"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 38 · the letters and editorial name variants",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/38"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh, Arabic",
+          "locator": "Najaf Desert Library, vol. 4, p. 262 · the letters and conditional reply",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري/v/4/p/262"
+        },
+        {
+          "name": "Al-Balādhurī · Ansāb al-ashrāf, Arabic",
+          "locator": "Najaf Desert Library, vol. 3, p. 158, paragraph 17 and preceding letters",
+          "url": "https://najafdesertlibrary.com/book/أنساب-الأشراف/v/3/p/158"
+        }
+      ]
+    },
+    "golpaygani-fadak": {
+      "title": "Inheritance, governance and an alleged lifetime gift",
+      "reading": "The sermon edition gives an inheritance argument using Solomon's inheritance in 27:16 and Zechariah's request in 19:5–6. The linked text attributes the speech through a later family transmission cited from al-Iḥtijāj. In Bukhārī 4240–41, ʿĀʾishah's narrative preserves Abū Bakr's stated reason for refusing property and Fāṭimah's disagreement. A separate attribution to al-Kāẓim in al-Kāfī describes Fadak as a grant during the Prophet's lifetime; al-Majlisī rates its route unknown.",
+      "challenge": "A lifetime grant and an inherited estate are distinct legal claims. Ibn Kathīr construes 27:16 as inheritance of knowledge and authority rather than estate; Nūr favors wealth and government and rejects inherited prophethood. Neither commentary is an independent witness to the dispute. The Quranic word warrants close grammatical and legal argument, not an automatic judgment about title to this particular property. The collected speech requires its own transmission and manuscript study.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Luṭfullāh Ṣāfī Golpāygānī · English edition · Al-Islam.org",
+          "locator": "Fadak sermon · opening praise and testimony",
+          "url": "https://al-islam.org/fatimiyyah-ashura-lutfullah-safi-golpaygani/historic-fadak-sermon-fatimah"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "locator": "4240–4241 · ʿĀʾishah through ʿUrwah and al-Zuhrī; collection attribution",
+          "url": "https://sunnah.com/bukhari:4240"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī, Thaqalayn Arabic and English",
+          "locator": "1/4/130/5 · attributed to Mūsā al-Kāẓim; Mirʾāt 6:267 majhūl",
+          "url": "https://thaqalayn.com/hadith/1/4/130/5"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "27:16 · inheritance and the prophetic estate",
+          "url": "https://quran.com/27:16/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English display",
+          "locator": "27:16 · material inheritance, government and differing interpretations",
+          "url": "https://thaqalayn.com/quran/27/16"
+        }
+      ]
+    },
+    "khetia-fatima": {
+      "title": "Circulation of the sermon is not a transcript of the encounter",
+      "reading": "Khetia's chapter distinguishes the study of remembered conflict and reception from reconstruction of each historical detail. His discussion of the sermon considers different transmissions: Ibn Abī Ṭayfūr, the abbreviated version cited by al-Murtaḍā, al-Jawharī as preserved by Ibn Abī al-Ḥadīd, and the longer family attribution in al-Iḥtijāj. These forms should be compared for shared material and differences before inferring their date of circulation.",
+      "challenge": "Bukhārī's ʿĀʾishah report independently preserves the property disagreement and later burial; it does not transmit each sentence of the sermon. Al-Kāfī 1/4/130/5 gives the different claim of a lifetime grant with an unknown grade from al-Majlisī. Neither supplies a chain for every speech version. The call to avoid injury in 33:57 and the verification standard in 49:6 guide inquiry without identifying any historical actor in their own wording. A full manuscript comparison and independent routes remain necessary.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Vinay Khetia · English study · Al-Islam.org",
+          "locator": "Chapter 2 · §2.1 on Shia hadith and the early succession dispute",
+          "url": "https://al-islam.org/fatimah-motif-contention-and-suffering-islamic-sources-vinay-khetia/chapter-2-fatimah-motif"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "locator": "4240–4241 · ʿĀʾishah through ʿUrwah and al-Zuhrī; collection attribution",
+          "url": "https://sunnah.com/bukhari:4240"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī, Thaqalayn Arabic and English",
+          "locator": "1/4/130/5 · attributed to Mūsā al-Kāẓim; Mirʾāt 6:267 majhūl",
+          "url": "https://thaqalayn.com/hadith/1/4/130/5"
+        }
+      ]
+    },
+    "thaqalayn-versions": {
+      "title": "Remembering the family, following guidance and non-separation",
+      "reading": "The comparison article cites the Cairo edition of Muslim, part 7, pp. 122–123, then examines versions with additional wording. Muslim 2408a preserves Zayd ibn Arqam's recollection through Yazīd ibn Ḥayyān: it distinguishes guidance in the Book and an admonition regarding the household. Tirmidhī 3788 combines lines through al-Aʿmash from ʿAṭiyyah/Abū Saʿīd and Ḥabīb/Zayd; it includes adherence and non-separation. The compiler records ḥasan gharīb, and the displayed Darussalam grade is ṣaḥīḥ.",
+      "challenge": "The common attribution to Zayd is not a second Companion witness simply because the collections differ. Abū Saʿīd supplies a distinct attribution in the combined version, but its chain must be tested separately. Maʿānī al-Akhbār 28/1/33/1 explicitly treats the meaning of the two weighty things; it is a distinct attributed explanation and the digital locator displays no named individual grade. No single version may inherit the judgment of another; the article's quotation of a compiler's claim about another collection's conditions is not that collection's inclusion. Quran 3:103 and 4:59 are the editorial interpretive connections.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "No individual author credited on the linked edition · English study · cited Cairo edition of Ṣaḥīḥ Muslim · Al-Islam.org",
+          "locator": "Some Sahih Versions of the Hadith · Muslim, part 7, pp. 122–123",
+          "url": "https://al-islam.org/hadith-al-thaqalayn/some-sahih-versions-hadith"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com",
+          "locator": "2408a · Zayd through Yazīd ibn Ḥayyān; collection attribution",
+          "url": "https://sunnah.com/muslim:2408a"
+        },
+        {
+          "name": "Jāmiʿ al-Tirmidhī · Sunnah.com",
+          "locator": "3788 · two combined attribution lines; compiler ḥasan gharīb, Darussalam ṣaḥīḥ",
+          "url": "https://sunnah.com/tirmidhi:3788"
+        },
+        {
+          "name": "Al-Ṣadūq · Maʿānī al-Akhbār, Thaqalayn",
+          "locator": "28/1/33/1 · meaning of the two weighty things; no named grade displayed",
+          "url": "https://thaqalayn.com/hadith/28/1/33/1"
+        }
+      ]
+    },
+    "qurashi-hasan": {
+      "title": "Which conditions can be demonstrated as part of the settlement?",
+      "reading": "Al-Qurashī presents differing accounts of the initiator of the agreement and discusses conditions item by item, including the disputed reliability of some clauses. Bukhārī 2704 is a narrative through al-Ḥasan al-Baṣrī with a distinct Prophetic saying attributed through Abū Bakrah, not Abū Bakr. Al-Mufīd describes the agreement and reported promises with additional historical detail. Neither is the original signed instrument.",
+      "challenge": "Al-Ṭabarī's 5:324 includes dates in Rabīʿ I and Jumādā I; they may concern different stages of the transition. Do not harmonize them into one exact date without additional evidence. Quran 8:61 and 49:9 articulate peace and justice, not the wording of the actual agreement. Political administration and religious office remain distinct propositions. Each claimed clause needs independent evidence and named transmission evaluation.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Bāqir Sharīf al-Qurashī · English biography · Al-Islam.org",
+          "locator": "Chapter 18 · opening comparison of peace terms",
+          "url": "https://al-islam.org/life-imam-al-hasan-al-mujtaba-baqir-sharif-al-qurashi/chapter-18-stipulations-peace-making"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "locator": "2704 · al-Ḥasan al-Baṣrī and separately Abū Bakrah; collection attribution",
+          "url": "https://sunnah.com/bukhari:2704"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād, Āl al-Bayt Institute 2nd ed. 1414/1993, Arabic",
+          "locator": "2:13–15 · settlement narrative and attributed terms; not a graded chain for each clause",
+          "url": "https://babelmadina.com/livre/irshad/124"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh, Dār al-Maʿārif Arabic",
+          "locator": "5:324 · variant reports on the date of transfer",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري-تاريخ-الأمم-والملوك-دار-المعارف/v/5/p/324"
+        }
+      ]
+    },
+    "qurashi-zayn": {
+      "title": "The general sermon and a dated historical circumstance require different evidence",
+      "reading": "Al-Qurashī's numbered sermons and his own explanatory paragraphs are distinguishable. Sermon 2 urges inner exhortation and accounting; its footnote names al-Durr al-Naẓīm p. 137 and al-Yaʿqūbī 3:46. A distinct narrative in al-Kāfī 2/1/32/2 attributes to ʿAlī ibn al-Ḥusayn through Abū Ḥamzah al-Thumālī a conversation about trust during concerns over Ibn al-Zubayr. The second compiler-side route converges at Ibn Maḥbūb; al-Majlisī's displayed judgment is unknown through a Sunni transmitter, and al-Behbūdī did not select the report.",
+      "challenge": "Bukhārī 6416 preserves Ibn ʿUmar's admonition about the transient life through a separate attribution. Its moral overlap does not identify the audience or date of the Imam's sermon. Ibn Kathīr and Nūr on 16:125 explain wise and appropriate modes of invitation; Nūr emphasizes differences among audiences. The Quranic principle and 33:23 are editorial connections, not evidence that the speech occurred at a particular public occasion. The original footnoted editions require independent collation.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Bāqir Sharīf al-Qurashī · English biography · Al-Islam.org",
+          "locator": "Chapter 10 · sermons · introductory discussion",
+          "url": "https://al-islam.org/life-imam-zayn-al-abidin-baqir-sharif-al-qurashi/chapter-10-some-his-sermons-and-wise-sayings"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī, Thaqalayn Arabic and English",
+          "locator": "2/1/32/2 · Abū Ḥamzah from ʿAlī ibn al-Ḥusayn; Mirʾāt 8:17 majhūl bi-sunnī; not selected by al-Behbūdī",
+          "url": "https://thaqalayn.com/hadith/2/1/32/2"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+          "locator": "6416 · Ibn ʿUmar and transience; collection attribution",
+          "url": "https://sunnah.com/bukhari:6416"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "16:125 · invitation with wisdom and appropriate disputation",
+          "url": "https://quran.com/16:125/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn",
+          "locator": "16:125 · different audiences and methods",
+          "url": "https://thaqalayn.com/quran/16/125"
+        }
+      ]
+    },
+    "nahj-sermon-three": {
+      "title": "Competing recollections of legitimacy and procedure",
+      "reading": "The Arabic opening ascribed to ʿAlī gives a critical recollection of the earlier succession; the explanatory notes about preservation of the sermon are not part of the attributed speech. Al-Sharīf al-Raḍī is a much later compiler, and the linked edition does not display a connected chain with an individual grade for the sermon. Muslim 1823a transmits Ibn ʿUmar's account of his father's choices about nomination. Bukhārī 3700 gives ʿAmr ibn Maymūn's account of the six-member council.",
+      "challenge": "The Sunni narratives establish reported procedures, not proof that everyone accepted their legitimacy. The sermon makes a distinct attributed argument; literary and historical collation is needed before treating the exact wording as a contemporary transcript. The verse 28:83 appears in the sermon; the guide's 42:38 and 4:58 are related ethical principles, not the quoted verse. Neither procedure nor the later compiler's selection by itself establishes divine designation.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Attributed to Imam ʿAlī (peace be upon him) · compiled by al-Sharīf al-Raḍī · Part 1 · Sermons · Arabic and English · Al-Islam.org",
+          "locator": "Sermon 3 · opening passage and editorial note 1",
+          "url": "https://al-islam.org/nahjul-balagha-part-1-sermons/sermon-3-allah-son-abu-quhafah"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com",
+          "locator": "1823a · Ibn ʿUmar, nomination and non-nomination; collection attribution",
+          "url": "https://sunnah.com/muslim:1823a"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+          "locator": "3700 · ʿAmr ibn Maymūn, council; collection attribution",
+          "url": "https://sunnah.com/bukhari:3700"
+        }
+      ]
     }
   }
 }
