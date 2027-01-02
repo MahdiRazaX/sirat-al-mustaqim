@@ -1931,3 +1931,21 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [320,390,1280,1440]){
+ test("Context report routes distinguish interpretation and edition errors "+width,async({page})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:855});
+  for(const [id,ref,limit] of [["thaqalayn-13-41-4-1","4:83","This is a reference error"],["thaqalayn-1-4-12-3","24:55","grades this route weak"],["thaqalayn-28-1-22-3","1:6","not a Quranic proper name"],["thaqalayn-2-1-99-26","3:159","missing links"],["tirmidhi-2954","1:7","not independent Companion testimony"]] as const){
+   await page.goto("/turath/reports/"+id+"/");
+   await expect(page.locator(".rr-pair")).toContainText(limit);
+   const verse=page.locator('#transmission-audit a[href="/quran/'+ref.replace(":","/")+'/#tafsir"]');
+   await expect(verse).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+    await verse.click();
+    await expect(page.locator('.ve-note a[href="/turath/reports/'+id+'/"]').first()).toBeVisible();
+   }
+  }
+ });
+}
