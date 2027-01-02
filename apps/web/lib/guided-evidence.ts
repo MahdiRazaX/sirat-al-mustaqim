@@ -159,6 +159,34 @@ export const guidedEvidence:Record<string,Checkpoint>={
   shia:t("Al-Kāfī · 1/4/80/5 · Zurārah from al-Ṣādiq; Mirʾāt 4/39","1/4/80/5","This account anticipates dispute over the birth and attributes a prayer for recognition to al-Ṣādiq. Al-Majlisī grades the route majhūl; al-Behbūdī did not select it. Report 1 anticipates an absence but has a separate uncertain or weak grade."),
   limit:"The attributed anticipation of disagreement is not itself an independently dated birth record. Different routes and grades do not combine into a uniform authentication; the Sunni prediction does not resolve the historical question.",
   test:"Seek dated testimony of the birth and independent preservation of the earlier predictions. Distinguish the theological expectation, a disputed historical identification and confidence in a particular route."
+ },
+ "household-heirs":{
+  verse:"33:6",quran:"The verse names the Prophet's wives as mothers of the believers and assigns priority to blood relations in God's decree. It does not list those forbidden to receive charity or name the successors.",
+  sunni:s("Ṣaḥīḥ Muslim · 2408a, book 44 · Zayd ibn Arqam via Yazīd ibn Ḥayyān","muslim:2408a","Zayd distinguishes wives' family membership from the relatives subject to a charity restriction. He identifies several families, not only the figures gathered under the cloak. These are his answers to later questions, distinct from the sermon."),
+  shia:t("Al-Kāfī · 1/4/64/1 · Abū Baṣīr; Mirʾāt 3/213","1/4/64/1","The explanation attributed to al-Ṣādiq applies the kinship clause to the transfer of authority after al-Ḥusayn. Al-Majlisī grades both routes ṣaḥīḥ; they converge at Abū Baṣīr. This is an attributed interpretation, not merely a definition of recipients of charity."),
+  limit:"A relation can determine one legal right without defining every use of the Household. The later questions to Zayd and the report attributed to al-Ṣādiq address different propositions. Muslim 2408d also phrases Zayd's answer differently.",
+  test:"List the family groups in Zayd's explanation, then identify exactly which clause al-Ṣādiq invokes and for what purpose. What additional evidence would establish that the categories have identical boundaries?"
+ },
+ "context-19-6":{
+  verse:"19:6",quran:"Zakariyyā asks for an heir connected with the house of Yaʿqūb. Neither the request nor the narrative directly identifies the contents of the estate or mentions Fadak.",
+  sunni:s("Sunan Abī Dāwūd · 3641, book 26, report 1 · Abū al-Dardāʾ; al-Albānī","abudawud:3641","The report in the knowledge chapter presents scholars as inheriting prophetic knowledge rather than money. It comes through Kathīr ibn Qays from Abū al-Dardāʾ; the displayed al-Albānī grade is ṣaḥīḥ."),
+  shia:t("Al-Kāfī · 1/2/2/2 · Abū al-Bakhtarī from al-Ṣādiq; Mirʾāt 1/103","1/2/2/2","The report likewise describes scholarly inheritance through the prophets' teachings, adding a concern for the reliability of knowledge. Al-Majlisī grades it ḍaʿīf; al-Behbūdī did not select it."),
+  limit:"The parallel educational maxims have different lower transmitters and different grading attributions. They are not two eyewitness accounts of a dispute over a specific estate. The direct commentaries differ in their application of inheritance to property and knowledge.",
+  test:"Compare the subject of each maxim with the Quranic request for an heir. An explicit early application to a particular estate would address a distinct legal inference; do not make the educational setting do that work alone."
+ },
+ fadak:{
+  verse:"27:16",quran:"Solomon succeeds David; the passage immediately mentions knowledge and communication with birds. Neither the inheritance verb nor the narrative names Fadak or specifies a gift by the Prophet Muhammad.",
+  sunni:s("Ṣaḥīḥ al-Bukhārī · 4240–41, book 64, report 278 · ʿĀʾishah via ʿUrwah","bukhari:4240","The report relates Fāṭimah's claim for inherited property and Abū Bakr's refusal based on an attributed prophetic estate rule. It also records a dispute and a later reconciliation with ʿAlī. Collection attribution is not a new assessment of every historical detail."),
+  shia:t("Al-Kāfī · 1/4/130/5 · ʿAlī ibn Asbāṭ, attributed exchange of al-Kāẓim with al-Mahdī; Mirʾāt 6/267","1/4/130/5","The later account presents Fadak as a gift before the Prophet's death, invoking 17:26, witnesses and earlier possession. The route includes an uncertain intermediary; al-Majlisī labels it majhūl, and al-Behbūdī did not select it."),
+  limit:"These are not two versions of the same event. A valid gift during life would raise a different property question from inheritance after death; a reported refusal does not independently demonstrate that a gift occurred or failed. Ibn Kathīr and Nūr also read Solomon's inheritance differently.",
+  test:"Separate the claimed title, the date of acquisition, possession and the estate rule. An independently dated record of the gift or an explicit contrary title record could materially change the conclusion."
+ },
+ "khums-gains":{
+  verse:"8:41",quran:"The allocation of a fifth is set within a passage recalling the encounter at Badr. The breadth of the acquisition expression and the intended scope of the allocation must be examined separately.",
+  sunni:s("Ṣaḥīḥ al-Bukhārī · 53, book 2, chapter 40 · Ibn ʿAbbās via Abū Jamrah","bukhari:53","The delegation of ʿAbd al-Qays receives an instruction to give a fifth of the spoils alongside other obligations. The Arabic names maghnam, not a computation of annual trade profit. This is a collection attribution."),
+  shia:t("Al-Kāfī · 1/4/130/12 · Aḥmad ibn Muḥammad ibn ʿĪsā ibn Yazīd; Mirʾāt 6/273","1/4/130/12","The attributed written reply defines benefit to include profit from trade, cultivation after expenses and gifts. The recipient of the question is not named in the displayed wording; al-Majlisī grades the record majhūl, and al-Behbūdī did not select it."),
+  limit:"The delegation report does not settle the extension to ordinary income, and the later letter is evidence of a distinct interpretation with a transmission gap. A broader definition of gain need not alone establish the full method of assessing khums.",
+  test:"Distinguish the verse's setting, the report's wording about spoils and the later definition of benefit. Seek an expressly applicable, separately graded early instruction on non-war gains before extending the legal rule."
  }
 };
 export function checkpointVersePath(ref:string){return "/quran/"+ref.replace(":","/")+"/#tafsir";}

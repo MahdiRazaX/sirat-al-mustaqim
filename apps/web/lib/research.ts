@@ -46,7 +46,12 @@ export const paths=[
   {id:"mahdi",title:"What identifies the promised Mahdi?",label:"Al-Qāʾim",intro:"Test three distinct propositions: descent, the naming variants, and the evidence for a particular hidden Imam. The Quran passages provide related contexts, not a list of names.",
     steps:[["mahdi-lineage","What does descent establish?","Distinguish a prediction concerning Fāṭimah's descendants from a specifically identified line."],
       ["mahdi-name","Which wording names a father?","Compare the compiler's labelled versions before treating the additional wording as unanimous."],
-      ["absence-birth","Does a prediction prove a birth?","Distinguish the prediction of an absence, the reports about a disputed birth, and evidence that a particular birth occurred."]]}
+      ["absence-birth","Does a prediction prove a birth?","Distinguish the prediction of an absence, the reports about a disputed birth, and evidence that a particular birth occurred."]]},
+  {id:"kinship-property",title:"What does kinship establish about rights and property?",label:"Kinship and inheritance",intro:"Distinguish family membership, succession in knowledge, inheritance of property and a claimed gift before death. Compare the fifth of gains as a different legal question, not an automatic extension of the Fadak dispute.",
+    steps:[["household-heirs","Who counts for which purpose?","Compare the wives and kinship clauses with the definition supplied in a report about charity and a reported interpretation of succession."],
+      ["context-19-6","What kind of inheritance?","Read Zakariyyā’s request and compare two reports about knowledge. Test whether their context establishes a universal estate rule."],
+      ["fadak","Estate or prior gift?","Distinguish Abū Bakr’s attributed rule and the later report of a gift. Ask which issue each would settle if its provenance were established."],
+      ["khums-gains","What counts as a gain?","Read the Badr setting, then compare the delegation instruction and the letter about ordinary gains. Separate the category of property from the rule applied to it."]]}
 ];
 export function url(params:Record<string,string>={}){
   const query=new URLSearchParams(Object.entries(params).filter(([,v])=>v)).toString();

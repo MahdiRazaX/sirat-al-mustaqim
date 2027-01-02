@@ -42,7 +42,8 @@ export function findReports(text:string,tradition:string,study:string,level:stri
   const terms=evidenceKey(text).split(" ").filter(Boolean);
   return reports.filter(r=>(!tradition||tradition===r.tradition) &&
     (!study||r.links.some(l=>l.topic.id===study)) &&
-    (level!=="passages"||r.passage||r.audit?.arabicLocator||r.arabicCheck) && (level!=="notes"||r.reading||r.audit) && (level!=="chains"||r.routes.length) &&
+    (level!=="passages"||hasArabicPassage(r)) && (level!=="notes"||r.reading||r.audit) && (level!=="chains"||r.routes.length) &&
+    (level!=="missing-chains"||!r.routes.length) && (level!=="missing-passages"||!hasArabicPassage(r)) && (level!=="missing-grades"||!hasGradingAttribution(r)) &&
     (pointer?r.id==="thaqalayn-"+pointer[1].replaceAll("/","-"):
       number?r.id.endsWith("-"+terms[0]):
       ref?r.audit?.context.verse===ref.surah+":"+ref.ayah||r.audit?.relatedVerses?.includes(ref.surah+":"+ref.ayah)||r.links.some(l=>l.topic.verse===ref.surah+":"+ref.ayah):terms.every(t=>r.key.includes(t))));
@@ -51,4 +52,8 @@ export function findReports(text:string,tradition:string,study:string,level:stri
 // A documented grading gap is not itself a grading or collection attribution.
 export function hasGradingAttribution(r:ReportPage){
  return [r.reading?.grade,r.audit?.grade,r.assessment,r.passage?.grade].some(v=>Boolean(v?.trim())&&!/^No grade assigned\b/i.test(v!.trim()));
+}
+
+export function hasArabicPassage(r:ReportPage){
+ return Boolean(r.passage||r.audit?.arabicLocator||r.arabicCheck);
 }

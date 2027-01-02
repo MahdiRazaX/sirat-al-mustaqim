@@ -7,7 +7,7 @@ import {notesByVerse} from "../../apps/web/lib/verse-evidence";
 
 test("every existing journey step has a distinct evidence checkpoint at its actual focal verse",()=>{
  const steps=paths.flatMap(path=>path.steps.map(([id],i)=>({id,path:path.id,step:i+1})));
- assert.equal(steps.length,22);
+ assert.equal(steps.length,26);
  assert.deepEqual(Object.keys(guidedEvidence).sort(),steps.map(x=>x.id).sort());
  for(const {id,path,step} of steps){
   const g=guidedEvidence[id];
@@ -23,7 +23,7 @@ test("every existing journey step has a distinct evidence checkpoint at its actu
   const req=selection(Object.fromEntries(new URL(readAt(path,step),"https://example.org").searchParams));
   assert.equal(req.path.steps[req.step-1][0],id);
  }
- assert.equal(new Set(Object.values(guidedEvidence).map(x=>x.test)).size,22);
+ assert.equal(new Set(Object.values(guidedEvidence).map(x=>x.test)).size,26);
 });
 test("the guided comparisons preserve the actual limits of the witnesses",()=>{
  assert.match(guidedEvidence.thaqalayn.limit,/Muslim's wording/);
@@ -46,4 +46,14 @@ test("worship and Mahdi journeys preserve source-specific claims",()=>{
  assert.match(guidedEvidence["mahdi-name"].limit,/real counterpoint/);
  assert.match(guidedEvidence["absence-birth"].shia.observation,/majhūl/);
  assert.match(guidedEvidence["absence-birth"].limit,/not itself an independently dated birth record/);
+});
+
+test("kinship and property checkpoints distinguish the relevant propositions and named grading",()=>{
+ assert.deepEqual(paths.find(p=>p.id==="kinship-property")?.steps.map(s=>s[0]),["household-heirs","context-19-6","fadak","khums-gains"]);
+ assert.match(guidedEvidence["household-heirs"].sunni.observation,/answers to later questions/);
+ assert.match(guidedEvidence["household-heirs"].shia.observation,/converge at Abū Baṣīr/);
+ assert.match(guidedEvidence["context-19-6"].shia.observation,/ḍaʿīf/);
+ assert.match(guidedEvidence.fadak.limit,/gift during life/);
+ assert.match(guidedEvidence.fadak.shia.observation,/majhūl/);
+ assert.match(guidedEvidence["khums-gains"].shia.observation,/recipient of the question is not named/);
 });

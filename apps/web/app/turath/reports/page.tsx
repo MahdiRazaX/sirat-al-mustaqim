@@ -1,5 +1,5 @@
 import Link from "next/link";
-import {findReports,reports,hasGradingAttribution} from "../../../lib/report-directory";
+import {findReports,reports,hasGradingAttribution,hasArabicPassage} from "../../../lib/report-directory";
 import {reportPath} from "../../../lib/report-path";
 import {readings} from "../../../lib/report-notes";
 import {transmissionAudits} from "../../../lib/report-transmission-audits";
@@ -24,14 +24,14 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
   const offset=(number-1)*size;
   const readingCount=new Set([...readings.keys(),...transmissionAudits.keys()]).size;
   const routeCount=reports.filter(r=>r.routes.length>0).length;
-  const passageCount=reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator||r.arabicCheck)).length;
+  const passageCount=reports.filter(hasArabicPassage).length;
   const gradeCount=reports.filter(hasGradingAttribution).length;
-  function address(n:number){
+  function address(n:number,material=level){
     const q=new URLSearchParams();
     if(query)q.set("q",query);
     if(study)q.set("study",study.id);
     if(tradition)q.set("tradition",tradition);
-    if(level)q.set("level",level);
+    if(material)q.set("level",material);
     if(n>1)q.set("page",String(n));
     return path+(q.size?"?"+q:"")+"#reports-found";
   }
@@ -57,6 +57,13 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
        <li><strong>{passageCount}</strong> records include an Arabic passage check</li>
        <li><strong>{gradeCount}</strong> records carry a grading or collection attribution (not necessarily an individual grade)</li>
       </ul>
+      <h3>Documentation gaps</h3>
+      <p>These totals cover the whole index. The links preserve your current search, tradition and study filters. Absence of documentation is not a weak grade.</p>
+      <nav aria-label="Documentation gaps">
+        <Link href={address(1,"missing-chains")}>{reports.length-routeCount} without mapped routes</Link>
+        <Link href={address(1,"missing-passages")}>{reports.length-passageCount} without Arabic passage checks</Link>
+        <Link href={address(1,"missing-grades")}>{reports.length-gradeCount} without named attribution</Link>
+      </nav>
     </section>
     <form action={path} role="search" key={JSON.stringify([query,tradition,level,study?.id])}>
       {study&&<input type="hidden" name="study" value={study.id}/>}
@@ -64,7 +71,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
       <label>Tradition<select name="tradition" defaultValue={tradition}>
         <option value="">Both traditions</option><option>Sunni</option><option>Twelver Shia</option></select></label>
       <label>Material<select name="level" defaultValue={level}><option value="">All records</option>
-        <option value="notes">Close readings</option><option value="passages">Arabic passage checks</option><option value="chains">With chains</option></select></label>
+        <option value="notes">Close readings</option><option value="passages">Arabic passage checks</option><option value="chains">With chains</option><option value="missing-chains">Without mapped routes</option><option value="missing-passages">Without Arabic passage checks</option><option value="missing-grades">Without named attribution</option></select></label>
       <button type="submit">Search</button>
     </form>
     <nav aria-label="Browse reports"><Link href={path}>Clear filters</Link>

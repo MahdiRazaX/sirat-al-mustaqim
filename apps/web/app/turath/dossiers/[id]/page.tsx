@@ -15,6 +15,7 @@ import {readerURL} from "../../../../lib/quran-reference";
 import {passageReading} from "../../../../lib/passage-readings";
 import {reportPath} from "../../../../lib/report-path";
 import {people,events} from "../../../../lib/history";
+import {paths,readAt} from "../../../../lib/research";
 import {termPath} from "../../../../lib/words";
 import "../../reports/reports.css";
 import "../dossiers.css";
@@ -34,13 +35,15 @@ export default async function EvidenceFile({params}:Props){
   const {topic,group}=series[position];
   const next=series[(position+1)%series.length];
   const mizan="/mizan/"+id+"/";
+  const journey=paths.find(p=>p.steps.some(s=>s[0]===id));
+  const guided=journey?readAt(journey.id,journey.steps.findIndex(s=>s[0]===id)+1):null;
   await connection();
   const data=released?await publicResearch():null;
   const study=data&&publishedStudies({studies:data.studies.filter(s=>s.id===id),editions:data.editions.filter(e=>e.id===id)})[0];
   const dossier=study&&collectionDossier(study);
   if(!dossier)return <article className="rr fd"><Link href="/turath/dossiers/">← All dossiers</Link>
     <h1>{topic.name}</h1><p>This dossier is waiting for a matching edition and review. Its conclusions are withheld.</p><p>Independent scholarly review pending.</p>
-    <Link href={mizan}>Check the current study →</Link></article>;
+    <nav><Link href={mizan}>Check the current study →</Link>{guided&&<Link href={guided}>Guided reading →</Link>}</nav></article>;
   const {decision:d,review,word,test,focus,reading,sources,verses,paired,related,parent}=dossier;
   const comparison=passageReading(id,d.reassessment.revision);
   const note=cumulative(dossier);
@@ -64,7 +67,7 @@ export default async function EvidenceFile({params}:Props){
   const profiles=people.filter(p=>p.topics.includes(id)||associated.has(p.id)||(["mubahilah","delegation-rank"].includes(id)&&["ali","muhammad"].includes(p.id)));
   const selected=sources.some(s=>s.report?.id===focus?.id&&s.selected);
   return <article className="rr fd">
-    <nav><Link href="/turath/dossiers/">← All dossiers</Link><Link href={"/turath/dossiers/?group="+encodeURIComponent(group)}>{group}</Link><Link href={mizan}>Open Mīzān</Link><Link href={"/research/?view=compare&study="+id}>Evidence map</Link></nav>
+    <nav><Link href="/turath/dossiers/">← All dossiers</Link><Link href={"/turath/dossiers/?group="+encodeURIComponent(group)}>{group}</Link><Link href={mizan}>Open Mīzān</Link><Link href={"/research/?view=compare&study="+id}>Evidence map</Link>{guided&&<Link href={guided}>Guided reading →</Link>}</nav>
     <header><p className="rr-tag">Evidence dossier {position+1} / {series.length} · Quran {topic.verse}</p>
       <h1>{test.title}</h1><p>{d.question}</p>
       <small>AI analysis · {sources.length} source locations · {verses.length} Quran passages</small>

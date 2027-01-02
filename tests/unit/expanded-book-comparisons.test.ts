@@ -37,6 +37,14 @@ const cases=[
  ["pooya-unseen", "https://sunnah.com/bukhari:50", "not possession"],
  ["golpaygani-unseen", "https://thaqalayn.com/hadith/39/2/31/19", "not two independent witnesses"],
  ["mutahhari-unseen", "https://thaqalayn.com/hadith/2/1/14/5", "does not establish identical doctrines"],
+ ["bashvi-mubahalah", "https://sunnah.com/tirmidhi:2999", "selection in the encounter"],
+ ["qazwini-household", "https://sunnah.com/tirmidhi:3787", "contrary exegetical witness"],
+ ["rizvi-vicegerency", "https://thaqalayn.com/hadith/1/4/2/2", "theological necessity argument"],
+ ["jalali-household", "https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir", "shared tradition"],
+ ["masoud-cloak", "https://sunnah.com/tirmidhi:3787", "expanded wording"],
+ ["shahba-cloak", "https://sunnah.com/tirmidhi:3787", "complete compiler-to-Jābir chain"],
+ ["encyclopedia-household", "https://sunnah.com/muslim:2408a", "Zayd’s subsequent definition"],
+ ["tijani-imamate", "https://thaqalayn.com/hadith/1/4/2/2", "unnamed link"],
 ] as const;
 
 test("Selected expanded book comparisons preserve edition, exact witnesses, limits and reverse verse paths",()=>{
@@ -51,8 +59,8 @@ test("Selected expanded book comparisons preserve edition, exact witnesses, limi
   assert.ok(r.sources.every(x=>x.url.startsWith("https://")&&x.locator&&x.name),id);
   for(const v of g.verses)assert.ok(guideComparisonsByVerse.get(v)?.some(x=>x.href===guidePath(g)),id+" "+v);
  }
- assert.equal(Object.keys(closeReadings.guides).length,78);
- assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,54);
+ assert.equal(Object.keys(closeReadings.guides).length,86);
+ assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,62);
  assert.equal(originals.filter(x=>closeReadings.guides[x.id]).length,22);
- assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,32);
+ assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,40);
 });
