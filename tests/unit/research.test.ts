@@ -11,7 +11,7 @@ import {household} from "../../apps/web/lib/household";
 
 test("guided readings reference existing studies and every step can be reopened",()=>{
   const ids=new Set(series.map(s=>s.id));
-  assert.equal(new Set(paths.map(p=>p.id)).size,7);
+  assert.equal(new Set(paths.map(p=>p.id)).size,23);
   for(const path of paths)for(const [i,[id,title,prompt]] of path.steps.entries()){
     assert.ok(ids.has(id)&&title&&prompt,id);
     const href=readAt(path.id,i+1);

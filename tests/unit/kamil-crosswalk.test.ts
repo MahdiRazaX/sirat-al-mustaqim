@@ -25,7 +25,15 @@ test("selected locators map exactly to attributed alternate Arabic pages without
  }
  assert.equal(kamilPointerFromUrl("https://thaqalayn.com/ar/hadith/24/2/14/12"),"24/2/14/12");
  assert.match(alternate["24/2/14/12"].furtherPages![0].label,/117/);
- assert.match(alternate["24/2/79/5"].note,/start on p\. 374 was unavailable/);
+ const w=alternate["24/2/79/5"];
+ assert.match(w.locator,/pp\. 374–377.*\[621\].*\[622\]/);
+ assert.equal(new URL(w.url).hostname,"akhbariyyah.net");
+ assert.match(w.note,/printed \[622\] numbers it separately/);
+ assert.match(w.note,/digital \/79\/6 instead corresponds to printed \[623\]/);
+ assert.match(w.note,/not a manuscript collation, a named grade/);
+ assert.equal(w.furtherPages?.length,2);
+ assert.ok(w.furtherPages?.every(p=>new URL(p.url).hostname==="najafdesertlibrary.com"));
+ assert.equal(kamilMatchFromUrl("https://thaqalayn.com/hadith/24/2/79/6"),undefined);
  assert.match(alternate["24/2/106/2"].note,/unnamed intermediary/);
  assert.match(alternate["24/2/14/13"].note,/do not determine the Kāmil version/);
  for(const n of [10,11,12,13])assert.ok(byId.get(`thaqalayn-24-2-14-${n}`));

@@ -17,8 +17,8 @@ for(const width of [390,1440])test("documentation gaps and new Arabic checks wor
  await nav.getByRole("link",{name:"0 without Arabic passage checks"}).click();
  await expect(page.locator("#reports-found")).toContainText("0 records");
  await expect(page.getByText("Every record in the current index has an Arabic passage check.")).toBeVisible();
- await nav.getByRole("link",{name:"35 without named attribution"}).click();
- await expect(page.locator("#reports-found")).toContainText("35 records");
+ await nav.getByRole("link",{name:"46 without grade, chain-status or collection attribution"}).click();
+ await expect(page.locator("#reports-found")).toContainText("46 records");
  await page.goto(path+"?q=4%3A58&tradition=Twelver+Shia&study=context-4-58");
  await expect(nav.getByRole("link",{name:"0 without Arabic passage checks"})).toHaveAttribute("href",/q=4%3A58&study=context-4-58&tradition=Twelver\+Shia&level=missing-passages/);
  for(const id of ids){

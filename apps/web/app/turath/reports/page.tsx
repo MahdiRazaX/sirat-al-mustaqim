@@ -1,5 +1,6 @@
 import Link from "next/link";
 import {findReports,reports,hasGradingAttribution,hasArabicPassage} from "../../../lib/report-directory";
+import {gradeKinds} from "../../../lib/report-grading-evidence";
 import {reportPath} from "../../../lib/report-path";
 import {readings} from "../../../lib/report-notes";
 import {transmissionAudits} from "../../../lib/report-transmission-audits";
@@ -25,7 +26,10 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
   const readingCount=new Set([...readings.keys(),...transmissionAudits.keys()]).size;
   const routeCount=reports.filter(r=>r.routes.length>0).length;
   const passageCount=reports.filter(hasArabicPassage).length;
+  const routeGapCount=reports.filter(r=>!r.routes.length&&r.routeGapReview).length;
   const gradeCount=reports.filter(hasGradingAttribution).length;
+  const gradeBreakdown=Object.entries(gradeKinds).map(([key,label])=>({key,label,count:reports.filter(r=>r.grading===key).length}));
+  const namedCount=reports.filter(r=>r.grading==="named-grade").length;
   function address(n:number,material=level){
     const q=new URLSearchParams();
     if(query)q.set("q",query);
@@ -54,15 +58,22 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
       <ul>
        <li><strong>{readingCount}</strong> close readings with a finding and limitation</li>
        <li><strong>{routeCount}</strong> of {reports.length} records show at least one selected transmission route</li>
+       <li><strong>{routeGapCount}</strong> of {reports.length-routeCount} records without mapped routes have individual provenance reviews (not added chains)</li>
        <li><strong>{passageCount}</strong> records include an Arabic passage check</li>
-       <li><strong>{gradeCount}</strong> records carry a grading or collection attribution (not necessarily an individual grade)</li>
+       <li><strong>{namedCount}</strong> records have a named individual evaluation (including adverse or qualified evaluations)</li>
       </ul>
+      <h3>Grading provenance</h3>
+      <p>Each record appears in one category. Collection inclusion, a description of a missing chain link, an assessment of one narrator and non-selection are not individual grades.</p>
+      <nav aria-label="Grading provenance">
+        {gradeBreakdown.map(({key,label,count})=><Link key={key} href={address(1,key)}>{count} · {label}</Link>)}
+        <Link href={address(1,"without-individual-grade")}>{reports.length-namedCount} without named individual evaluation</Link>
+      </nav>
       <h3>Documentation gaps</h3>
       <p>These totals cover the whole index. The links preserve your current search, tradition and study filters. Absence of documentation is not a weak grade.</p>
       <nav aria-label="Documentation gaps">
         <Link href={address(1,"missing-chains")}>{reports.length-routeCount} without mapped routes</Link>
         <Link href={address(1,"missing-passages")}>{reports.length-passageCount} without Arabic passage checks</Link>
-        <Link href={address(1,"missing-grades")}>{reports.length-gradeCount} without named attribution</Link>
+        <Link href={address(1,"missing-grades")}>{reports.length-gradeCount} without grade, chain-status or collection attribution</Link>
       </nav>
     </section>
     <form action={path} role="search" key={JSON.stringify([query,tradition,level,study?.id])}>
@@ -71,7 +82,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
       <label>Tradition<select name="tradition" defaultValue={tradition}>
         <option value="">Both traditions</option><option>Sunni</option><option>Twelver Shia</option></select></label>
       <label>Material<select name="level" defaultValue={level}><option value="">All records</option>
-        <option value="notes">Close readings</option><option value="passages">Arabic passage checks</option><option value="chains">With chains</option><option value="missing-chains">Without mapped routes</option><option value="missing-passages">Without Arabic passage checks</option><option value="missing-grades">Without named attribution</option></select></label>
+        <option value="notes">Close readings</option><option value="passages">Arabic passage checks</option><option value="chains">With chains</option><option value="missing-chains">Without mapped routes</option><option value="missing-passages">Without Arabic passage checks</option><option value="missing-grades">Without grade, chain-status or collection attribution</option><option value="without-individual-grade">Without named individual evaluation</option>{gradeBreakdown.map(({key,label})=><option key={key} value={key}>{label}</option>)}</select></label>
       <button type="submit">Search</button>
     </form>
     <nav aria-label="Browse reports"><Link href={path}>Clear filters</Link>
@@ -85,6 +96,8 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
         <span className="rr-tag">{r.tradition} · {r.reading||r.audit?"Close reading":r.passage?.kind??"Source record"}</span>
         <strong>{r.audit?.title??r.reading?.title??r.work}</strong>
         <span>{r.reading||r.audit?r.label:r.locator}</span>
+        <small>{gradeKinds[r.grading]}</small>
+        {r.routeGapReview&&<small>Route provenance reviewed · {r.routeGapReview.kind}</small>}
         <small>{r.routes.length?"Transmission route available · ":""}{study?r.links.find(l=>l.topic.id===study.id)?.role:r.links.length+" study "+(r.links.length===1?"link":"links")}</small>
       </Link>)}</div>
     {pager}

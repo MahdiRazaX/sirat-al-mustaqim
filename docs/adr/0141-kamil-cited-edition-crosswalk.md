@@ -20,6 +20,8 @@ Extend the existing 13 digital-to-print mappings to 22. Preserve the Thaqalayn E
 
 Sunni comparison passages are [Ibn Mājah 144](https://sunnah.com/ibnmajah:144), [Tirmidhī 3775](https://sunnah.com/tirmidhi:3775) and [Tirmidhī 3733](https://sunnah.com/tirmidhi:3733); the existing individual Arabic report checks retain the specific transmission and grading distinctions. The digital page heading sometimes names the next chapter even where the preceding report continues (p. 117). The Najaf Desert Library p. 138 and p. 374 fetches were unavailable; the former was checked via Almntqim p. 138, the latter is explicitly partial. These hosts represent the cited print edition, not independent manuscript witnesses.
 
+**Follow-up:** ADR 0147 locates the previously unavailable p. 374 opening in a second digital transcription of this same edition, with pp. 374–377 and a split report numbering. The historical limitations above describe the original batch; see that ADR for the corrected current pointer.
+
 ## Navigation and tests
 
 The report index lists the 22 selected matches from volume 24, retains both original source links, states translation credit, and shows the checked continuations. The individual register, standalone tafsir and comparative readings link to the exact matching pointer; Arabic and English Thaqalayn source URLs normalize only for that pointer. Unmatched or chapter-level references do not inherit a match. Reverse index links retain the existing related readings and register context; no new report route, named grade or Mizan scale is counted. Unit and responsive browser tests cover locator uniqueness, original attribution, reciprocal links and boundary cases.

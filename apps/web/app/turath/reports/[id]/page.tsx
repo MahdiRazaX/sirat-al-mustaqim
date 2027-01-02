@@ -6,6 +6,7 @@ import {witnessPath} from "../../../../lib/witness-path";
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import {byId,reports,hasArabicPassage,hasGradingAttribution,type ReportPage} from "../../../../lib/report-directory";
+import {gradeKinds} from "../../../../lib/report-grading-evidence";
 import {reportPath} from "../../../../lib/report-path";
 import {biographyPath} from "../../../../lib/people-directory";
 import {readerURL} from "../../../../lib/quran-reference";
@@ -32,7 +33,6 @@ export default async function Report({params}:Props){
   const comparisons=comparisonsIndex.cards.filter(c=>comparisonsIndex.sources.some(p=>p.record===r.id&&c.refs.includes(p.id)));
   const marks=note?.shared??[];
   const parallel=(note?.parallels??[]).map(k=>byId.get(k)!);
-  const grade=note?.grade||r.assessment||r.passage?.grade;
   return <article className="rr">
     <nav><Link href="/turath/reports/">← All reports</Link><Link href="/turath/hadith/">Hadith search</Link></nav>
     <header>
@@ -59,11 +59,29 @@ export default async function Report({params}:Props){
     <section><h2>Transmission</h2>
       {r.routes.length?<><p>Selected links run from later transmitters toward the attributed speaker or witness. Highlighted names identify overlap within the displayed routes or with a comparison below.</p>
         <Chain row={r} marks={marks}/></>:<p>No chain has been mapped for this record. Its independence remains unassessed here.</p>}
-      <p><b>Grading and attribution</b> · {grade||"No individual grade recorded here."}</p>
+      {r.routeGapReview&&<section aria-label="Route provenance review" id="route-provenance-review">
+        <h3>Route provenance review</h3>
+        <p><b>{r.routeGapReview.kind}</b> · No selected route added</p>
+        <p>{r.routeGapReview.finding}</p>
+        <h4>Limits and missing evidence</h4>
+        <p>{r.routeGapReview.limit}</p>
+        <ul>{r.routeGapReview.sources.map(source=><li key={source.url}><a href={source.url}>{source.label} ↗</a></li>)}</ul>
+        <p className="rr-fine">Original AI analysis · {r.routeGapReview.checked} · Related witnesses are not a mapped route for this record. No grade or Mizan assessment changed.</p>
+      </section>}
+      <section aria-label="Grading provenance" id="grading-provenance">
+        <h3>Grading and attribution</h3>
+        <p><b>{gradeKinds[r.grading]}</b> · {r.grade||"No individual grade recorded here."}</p>
+        {r.gradeCheck&&<>
+          <p>{r.gradeCheck.limit}</p>
+          <nav><a href={r.gradeCheck.url}>{r.gradeCheck.label} ↗</a></nav>
+          <p className="rr-fine">Original AI source comparison · {r.gradeCheck.checked} · Attribution to the named evaluator, not an independent authentication. Further print and manuscript collation remains open.</p>
+        </>}
+        <nav><Link href={"/turath/reports/?level="+r.grading+"#reports-found"}>Other records in this grading category</Link></nav>
+      </section>
       {(!r.routes.length||!hasArabicPassage(r)||!hasGradingAttribution(r))&&<nav aria-label="Documentation still to check">
         {!r.routes.length&&<Link href="/turath/reports/?level=missing-chains#reports-found">Other records without mapped routes</Link>}
         {!hasArabicPassage(r)&&<Link href="/turath/reports/?level=missing-passages#reports-found">Other records without Arabic passage checks</Link>}
-        {!hasGradingAttribution(r)&&<Link href="/turath/reports/?level=missing-grades#reports-found">Other records without named attribution</Link>}
+        {!hasGradingAttribution(r)&&<Link href="/turath/reports/?level=missing-grades#reports-found">Other records without grade, chain-status or collection attribution</Link>}
       </nav>}
     </section>
     {!!parallel.length&&<section><h2>Compare the accounts</h2>

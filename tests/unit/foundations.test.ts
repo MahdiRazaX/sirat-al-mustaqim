@@ -1,6 +1,7 @@
 import {chainReading,chainStudies,sharedNames} from "../../apps/web/lib/chain-reading";
 import chainData from "../../apps/web/lib/chain-readings.json";
 import {cumulative} from "../../apps/web/lib/cumulative";
+import {debates} from "../../apps/web/lib/debates";
 import proposals from "../../apps/web/lib/cumulative.json";
 import {test} from "node:test";
 import assert from "node:assert/strict";
@@ -27,6 +28,8 @@ const studies=editions.map(e=>{
     references:e.citations.map(c=>({...c,question:c.work}))};
 });
 const rows=publishedStudies({studies,editions});
+// A valid daily feed update can precede a new digest-bound editorial review.
+const reviewed=(s:typeof rows[number])=>s.edition?.digest===debates[s.id]?.digest;
 test("The sixteen foundations have two traditions, a traceable central report and a precise revision test",()=>{
   assert.equal(foundations.length,16);
   for(const {id,topic,digest} of foundations){
@@ -153,9 +156,17 @@ test("cumulative findings match the exact dossier, both traditions and all 100 s
   assert.equal(proposals.length,100);
   assert.equal(new Set(proposals.map(r=>r.reason)).size,100);
   assert.deepEqual(new Set(proposals.map(r=>r.id)),new Set(series.map(s=>s.id)));
-  const counts=new Map<string,number>();
+  const countStatuses=(items:typeof proposals)=>Object.fromEntries(["Upheld","Narrowed","Open"].map(status=>[status,items.filter(r=>r.status===status).length]));
+  assert.deepEqual(countStatuses(proposals),{Upheld:61,Narrowed:34,Open:5});
+  const counts=new Map<string,number>(["Upheld","Narrowed","Open"].map(status=>[status,0]));
   for(const s of rows){
-    const d=collectionDossier(s)!;
+    const d=collectionDossier(s);
+    if(!reviewed(s)){
+      assert.equal(d,null,s.id);
+      assert.equal(evidenceFor(s,"all"),null,s.id);
+      continue;
+    }
+    assert.ok(d,s.id);
     const note=cumulative(d);
     assert.ok(note,s.id);
     assert.equal(note.status==="Open",d.decision.open);
@@ -169,7 +180,7 @@ test("cumulative findings match the exact dossier, both traditions and all 100 s
     assert.equal(cumulative(stale),null);
     assert.equal(cumulative({...d,decision:{...d.decision,winner:"Changed"}}),null);
   }
-  assert.deepEqual(Object.fromEntries(counts),{Upheld:61,Narrowed:34,Open:5});
+  assert.deepEqual(Object.fromEntries(counts),countStatuses(proposals.filter(p=>rows.some(s=>s.id===p.id&&reviewed(s)))));
 });
 
 test("chain notes open only for the five reviewed dossiers and resolve every source",()=>{
@@ -177,8 +188,11 @@ test("chain notes open only for the five reviewed dossiers and resolve every sou
   const ids:string[]=[];
   assert.equal(chainReading(null),null);
   for(const s of rows){
-    const dossier=collectionDossier(s)!;
-    const note=cumulative(dossier)!;
+    const dossier=collectionDossier(s);
+    if(!reviewed(s)){assert.equal(dossier,null,s.id);continue;}
+    assert.ok(dossier,s.id);
+    const note=cumulative(dossier);
+    assert.ok(note,s.id);
     const reading=chainReading(note);
     assert.equal(!!reading,note.status==="Open",s.id);
     if(!reading)continue;
@@ -206,12 +220,21 @@ test("chain notes open only for the five reviewed dossiers and resolve every sou
     changed.studies.find(c=>c.id===s.id)!.reports.pop();
     assert.equal(chainReading(note,changed),null);
   }
-  assert.equal(ids.length,5);
-  assert.deepEqual(new Set(ids),new Set(chainStudies));
-  assert.deepEqual(seenReports,new Set(Object.keys(chainData.reports)));
-  assert.deepEqual(seenPeople,new Set(Object.keys(chainData.people)));
-  assert.deepEqual(seenSources,new Set(Object.keys(chainData.sources)));
-  assert.equal(new Set(Object.values(chainData.sources).map(s=>s.url)).size,seenSources.size);
+  assert.equal(chainStudies.length,5);
+  const expected=chainData.studies.filter(c=>rows.some(s=>s.id===c.id&&reviewed(s)));
+  assert.deepEqual(new Set(ids),new Set(expected.map(c=>c.id)));
+  const reportKeys=new Set(expected.flatMap(c=>c.reports));
+  const peopleKeys=new Set(expected.flatMap(c=>c.people));
+  assert.deepEqual(seenReports,reportKeys);
+  assert.deepEqual(seenPeople,peopleKeys);
+  const refs=[
+    ...expected.flatMap(c=>c.sources),
+    ...Object.entries(chainData.reports).filter(([key])=>reportKeys.has(key)).flatMap(([,r])=>[r.source,...r.sources]),
+    ...Object.entries(chainData.people).filter(([key])=>peopleKeys.has(key)).flatMap(([,p])=>p.sources)
+  ];
+  assert.deepEqual(seenSources,new Set(refs));
+  // Static review registry still has unique destinations, even for withheld cards.
+  assert.equal(new Set(Object.values(chainData.sources).map(s=>s.url)).size,Object.keys(chainData.sources).length);
 });
 
 test("a new grade, route, critic or destination invalidates the affected panel",()=>{
