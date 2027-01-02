@@ -1,0 +1,7 @@
+# ADR 0128 — Twelve revelation, faith and mercy verse readings
+
+Date: 2027-01-01. Proposed pending responsive CI and exact protected and public release checks. Original AI analysis; independent review pending.
+
+Individually reopen both direct commentaries at 42:51, 26:193, 26:194, 6:59, 49:14, 7:156, 13:28, 16:78, 25:74, 89:27, 3:8 and 19:87. Distinguish the common commentary block at 26:193–194 from the two verse-specific propositions; not two independent testimonies. Connect existing book and devotional guides by exact reciprocal Quran links. Verify Bukhārī 2, 50, 4778, 6469, 6502, 7138 and 4169, Muslim 2999, Tirmidhī 2140 (book 32 report 8, compiler ḥasan and preference for the Anas route), al-Kāfī 1/4/3/2 (Mirʾāt 2/288 majhūl), 2/1/14/5 (7/126 muwaththaq resembling ṣaḥīḥ), 3/3/12/2 (13/285 weak according to the prevalent view), Kāmil 24/2/79/1 and Biḥār 92/339 report 8. Reported interpretive additions of 89:27–30 are not Quran wording. Nūr's cited Nūr al-Thaqalayn for 25:74 and historical examples at 13:28 remain primary-source collation leads, not independently graded confirmations.
+
+Expected distinct standalone notes 254 (4.07% of 6,236); 5,982 lack comparable individual notes. Existing 77 audited supplemental locators are unchanged. No automatic score increase or claim of comprehensive tafsir. No licensed content, Mizan assessment, feed, source rights or permissions change.
