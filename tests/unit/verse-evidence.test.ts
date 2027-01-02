@@ -112,7 +112,7 @@ test("unity, trust and Ghadīr readings audit four exact supplemental locators w
   const audit=n.supplementalContext?.find(x=>x.id===id);
   assert.equal(audit?.checked,"2026-12-31");
   assert.match(audit?.note??"",/^In-context Arabic reading/);
-  assert.ok(n.related?.every(x=>/^\/(quran|mizan|turath\/(reports|reading)|book\/imams)\//.test(x.href)));
+  assert.ok(n.related?.every(x=>/^\/(quran|mizan|turath\/(reports|reading)|book\/imams|calendar\/readings)\//.test(x.href)));
   assert.ok(n.related?.length);
  }
  assert.match(notesByVerse["3:103"].test,/both converge at al-Aʿmash/);
