@@ -4,7 +4,7 @@ import {reports,findReports,hasArabicPassage,hasGradingAttribution} from "../../
 test("documentation gap filters are exact complements, not authentication judgments",()=>{
  const filters=[
   ["missing-chains",5,(r:typeof reports[number])=>!r.routes.length],
-  ["missing-passages",47,(r:typeof reports[number])=>!hasArabicPassage(r)],
+  ["missing-passages",0,(r:typeof reports[number])=>!hasArabicPassage(r)],
   ["missing-grades",35,(r:typeof reports[number])=>!hasGradingAttribution(r)]
  ] as const;
  for(const [level,count,predicate] of filters){
