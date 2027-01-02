@@ -14,17 +14,17 @@ export const people=[
 
 // Keep existing public fragments stable when inserting events into the chronology.
 export const events=[
-  ["622","Migration to Medina","Abū Bakr accompanies the Prophet from Mecca to Medina.",["muhammad","abu-bakr"],"succession","event-0",null],
-  ["632","Return from the Farewell Pilgrimage","The meaning of the declaration at Ghadir Khumm is contested. Compare what the reports establish about authority.",["muhammad","ali"],"ghadir-khumm","event-1",null],
+  ["622","Migration to Medina","Abū Bakr accompanies the Prophet from Mecca to Medina.",["muhammad","abu-bakr"],"succession","event-0","migration"],
+  ["632","Return from the Farewell Pilgrimage","The meaning of the declaration at Ghadir Khumm is contested. Compare what the reports establish about authority.",["muhammad","ali"],"ghadir-khumm","event-1","ghadir"],
   ["632","Saqifah and the public pledge","The Prophet dies. Reports distinguish a pledge at Saqifah from the subsequent public pledge.",["muhammad","abu-bakr","umar","ali"],"saqifah","event-2","saqifah"],
   ["632","The dispute over Fadak","After the Prophet’s death, Fāṭimah contests the administration of Fadak. Accounts of an earlier gift raise a separate question about who owned the land before his death.",["fatima","abu-bakr","ali","aisha","muhammad"],"fadak","event-fadak","fadak"],
-  ["634","Change of leadership","ʿUmar succeeds Abū Bakr as caliph.",["abu-bakr","umar"],"succession","event-3",null],
-  ["644","The next caliphate","Abū Luʾluʾa attacks ʿUmar, who dies of his wounds. The caliph’s son later kills Hormozān after accusing him of involvement. The accusation does not establish complicity. ʿUthmān succeeds ʿUmar.",["umar","uthman"],"succession","event-4",null],
-  ["656","ʿAlī becomes caliph","Following the killing of ʿUthmān, ʿAlī is chosen as caliph.",["uthman","ali"],"imamate","event-5",null],
+  ["634","Change of leadership","ʿUmar succeeds Abū Bakr as caliph.",["abu-bakr","umar"],"succession","event-3","succession-634"],
+  ["644","The next caliphate","Abū Luʾluʾa attacks ʿUmar, who dies of his wounds. The caliph’s son later kills Hormozān after accusing him of involvement. The accusation does not establish complicity. ʿUthmān succeeds ʿUmar.",["umar","uthman"],"succession","event-4","council-644"],
+  ["656","ʿAlī becomes caliph","Following the killing of ʿUthmān, ʿAlī is chosen as caliph.",["uthman","ali"],"imamate","event-5","accession-656"],
   ["656","Jamal · The Battle of the Camel","ʿĀʾishah, Ṭalḥah and al-Zubayr go to Basra. ʿAlī seeks support in Kufa. His forces prevail near Basra.",["ali","aisha","hasan"],"context-33-6","event-jamal","jamal"],
   ["657","Ṣiffīn","The armies of ʿAlī and Muʿāwiyah meet late in 36 AH. The main fighting follows in Ṣafar 37 AH. Both dates fall in 657 CE. The sources give different dates for these stages of the same confrontation.",["ali","muawiyah"],"imamate","event-6","siffin"],
-  ["658","Nahrawān","ʿAlī confronts the Khārijites at Nahrawān.",["ali"],"imamate","event-7",null],
-  ["661","Kufa and the succession","Following ʿAlī’s death in Kufa, al-Ḥasan receives the pledge. Later in 661 he reaches an agreement with Muʿāwiyah. The agreement and its public confirmation are separate moments in the account.",["ali","hasan","muawiyah"],"succession","event-8",null],
+  ["658","Nahrawān","ʿAlī confronts the Khārijites at Nahrawān.",["ali"],"imamate","event-7","nahrawan"],
+  ["661","Kufa and the succession","Following ʿAlī’s death in Kufa, al-Ḥasan receives the pledge. Later in 661 he reaches an agreement with Muʿāwiyah. The agreement and its public confirmation are separate moments in the account.",["ali","hasan","muawiyah"],"succession","event-8","settlement-661"],
   ["680","Karbala","Muʿāwiyah’s rule ends. Yazīd succeeds him. Al-Ḥusayn is killed at Karbala.",["muawiyah","husayn"],"purification","event-9","karbala"],
 ] as const;
 
@@ -50,4 +50,21 @@ export const timelineSubjects:Record<string,TimelineSubject[]>={
   "event-7":[personSubject("ali"),namedSubject("kharijites","the Khārijites")],
   "event-8":[personSubject("ali"),personSubject("hasan"),personSubject("muawiyah")],
   "event-9":[personSubject("muawiyah"),namedSubject("yazid","Yazīd"),personSubject("husayn")]
+};
+
+// Provenance labels are about each linked proposition, not a claim that the Quran
+// itself names every historical actor or that a thematic reference is a report.
+export const historicalVerseRefs:Record<string,{ref:string;relation:string}> = {
+ "event-0":{ref:"9:40",relation:"Quranic episode; the companion is not named"},
+ "event-1":{ref:"5:67",relation:"Disputed transmitted exegetical association"},
+ "event-2":{ref:"42:38",relation:"Editorial ethical context"},
+ "event-fadak":{ref:"17:26",relation:"Disputed transmitted exegetical association"},
+ "event-3":{ref:"42:38",relation:"Editorial ethical context"},
+ "event-4":{ref:"4:58",relation:"Editorial ethical context"},
+ "event-5":{ref:"28:83",relation:"Citation in attributed Nahj al-Balāghah sermon 3"},
+ "event-jamal":{ref:"33:6",relation:"Editorial context for standing of the Prophet’s wives"},
+ "event-6":{ref:"49:9",relation:"Editorial ethical context"},
+ "event-7":{ref:"4:59",relation:"Citation in attributed Nahj al-Balāghah sermon 125"},
+ "event-8":{ref:"49:9",relation:"Editorial ethical context"},
+ "event-9":{ref:"3:169",relation:"Editorial theological context"}
 };

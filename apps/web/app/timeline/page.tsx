@@ -20,7 +20,7 @@ export default function Timeline(){
   <p>Follow twelve events and the lives connected to them. The dates link to historical references. The related debates explore questions of meaning and authority.</p>
   <nav className="cross-time" aria-label="Other timelines"><Link href="/prophets/">Lives of the Prophets →</Link><Link href="/calendar/">Islamic calendar →</Link></nav>
   <Link className="history-entry" href="/research/?view=explore">Follow one person through the timeline →</Link>
-  <Link className="history-entry" href="/turath/history/">Compare five events in Sunni and Twelver Shia sources →</Link>
+  <Link className="history-entry" href="/turath/history/">Compare all twelve events in Sunni and Twelver Shia sources →</Link>
   <Link className="history-entry" href="/timeline/household/">Follow the Prophet and his household · Fourteen lives →</Link>
   <h2>Biographies</h2>
   <Link className="history-entry" href="/people/">Find a person by name in Arabic or English →</Link>

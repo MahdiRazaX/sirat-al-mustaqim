@@ -5,7 +5,7 @@ import {researchGuides,devotionalReports} from "./turath-paths";
 import {stories,storySources} from "./stories";
 import {topics} from "./topics";
 import type {VerseStudy} from "./verse-study";
-import {events} from "./history";
+import {events,historicalVerseRefs} from "./history";
 
 export function adjacentVerse(s:number,v:number,step:1|-1) {
  const count=chapters[s-1]?.ayahCount;
@@ -49,7 +49,7 @@ export function connectedVerse(ref:string,studies:VerseStudy[]){
  const prayers=guides.filter(e=>(e.category==="Dua"||e.category==="Ziyarat")&&!devotionalReports.includes(e));
  const episodes=stories.flatMap(s=>s.chapters.flatMap(c=>c.entries.filter(e=>e.verse===ref)
   .map(e=>({story:s.title,chapter:c.title,passage:e,href:"/turath/stories/"+s.id+"/#"+e.id}))));
- const timeline=events.filter(e=>ids.has(e[4]));
+ const timeline=events.filter(e=>ids.has(e[4])||historicalVerseRefs[e[5]]?.ref===ref);
  const reports=new Map<string,{url:string;title:string;from:string}>();
  function report(url:string,title:string,from:string){
   if(!/^https:\/\/(?:thaqalayn\.com\/hadith\/|sunnah\.com\/)/.test(url)||reports.has(url))return;
