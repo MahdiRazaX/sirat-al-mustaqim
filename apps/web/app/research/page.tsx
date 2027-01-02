@@ -5,6 +5,8 @@ import {MyPath,ReadingPlace,Resume} from "../../components/my-path";
 import {VerseCard,SourceCredit} from "../../components/verse-lens";
 import {getReadings} from "../../lib/reading-index";
 import {collection,selection,paths,readAt,compare,url,type Entry,type Query} from "../../lib/research";
+import {guidedStudyCount} from "../../lib/guided-paths";
+import {series} from "../../lib/dossier-collection";
 import {readerURL} from "../../lib/quran-reference";
 import {termPath} from "../../lib/words";
 import {guidedEvidence,checkpointVersePath} from "../../lib/guided-evidence";
@@ -32,21 +34,29 @@ function EvidenceCheckpoint({id}:{id:string}){
       <Link href={checkpointVersePath(note.verse)}>Read the verse commentary →</Link>
       <Link href={"/turath/dossiers/"+id+"/"}>Inspect the source dossier →</Link>
     </nav>
-    <p className="rp-check-credit">Original AI reading exercise · 1 January 2027 · Based on cited editions and documented earlier comparisons; independent scholarly review pending.</p>
+    <p className="rp-check-credit">Original AI reading exercise · {note.checked??"1 January 2027"} · Based on cited editions and documented earlier comparisons; independent scholarly review pending.</p>
   </section>;
+}
+function JourneyNext({path,step}:{path:typeof paths[number];step:number}){
+  const next=path.steps[step];
+  return <nav className="rp-next" aria-label="Next reading">
+          {step>1&&<Link href={readAt(path.id,step-1)+"#passage"}>← Previous</Link>}
+          {next?<Link className="rp-action" href={readAt(path.id,step+1)+"#passage"}>Next · {next[1]} →</Link>:
+          <Link className="rp-action" href={readAt(paths[(paths.indexOf(path)+1)%paths.length].id,1)}>Next journey · {paths[(paths.indexOf(path)+1)%paths.length].label} →</Link>}
+        </nav>;
 }
 function Journey({path,step,rows,active}:{path:typeof paths[number];step:number;rows:Entry[];active:boolean}){
   const [id,title,prompt]=path.steps[step-1];
   const entry=rows.find(r=>r.id===id);
   const verse=entry&&getReadings()?.index.byRef.get(entry.topic.verse);
   const address=readAt(path.id,step);
-  const next=path.steps[step];
   const label=path.label+" · "+step+" · "+title;
   return <>
     <header className="rp-lead">
       <div className="rp-overline">Guided reading</div>
       <h1>{path.title}</h1>
       <p>{path.intro}</p>
+      <small>{guidedStudyCount} of {series.length} studies have guided checkpoints · {paths.length} journeys</small>
       <nav className="rp-tabs" aria-label="Choose a reading journey">
         <Link href="/book/">Illustrated book</Link>{paths.map(g=>
         <Link key={g.id} prefetch={false} href={readAt(g.id,1)} aria-current={g===path?"page":undefined}>{g.label}</Link>)}</nav>
@@ -82,13 +92,9 @@ function Journey({path,step,rows,active}:{path:typeof paths[number];step:number;
           </nav>
         </section>
         <EvidenceCheckpoint id={id}/>
-        <nav className="rp-next" aria-label="Next reading">
-          {step>1&&<Link href={readAt(path.id,step-1)+"#passage"}>← Previous</Link>}
-          {next?<Link className="rp-action" href={readAt(path.id,step+1)+"#passage"}>Next · {next[1]} →</Link>:
-          <Link className="rp-action" href={readAt(paths[(paths.indexOf(path)+1)%paths.length].id,1)}>Next journey · {paths[(paths.indexOf(path)+1)%paths.length].label} →</Link>}
-        </nav>
+        <JourneyNext path={path} step={step}/>
         <SourceCredit/>
-      </article>:<div><p role="status">This reading needs a matching study and source edition. The documented reading exercise remains available below.</p><EvidenceCheckpoint id={id}/></div>}
+      </article>:<div><p role="status">This reading needs a matching study and source edition. The documented reading exercise remains available below.</p><EvidenceCheckpoint id={id}/><JourneyNext path={path} step={step}/></div>}
     </div>
   </>;
 }
