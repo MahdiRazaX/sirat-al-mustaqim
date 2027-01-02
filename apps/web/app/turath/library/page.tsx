@@ -1,5 +1,7 @@
+import {byId} from "../../../lib/report-directory";
+import {reportPath} from "../../../lib/report-path";
 import {notesByVerse} from "../../../lib/verse-evidence";
-import {alternate,closeReadings,imprint} from "../../../lib/edition-matches";
+import {alternate,closeReadings,imprint,kamilPointerFromUrl} from "../../../lib/edition-matches";
 import {lives,periodId} from "../../../lib/life-stories";
 import {household} from "../../../lib/household";
 import {guidePath,researchGuides} from "../../../lib/turath-paths";
@@ -21,6 +23,8 @@ const url=(id:string|number,n=1)=>path+"?q="+encodeURIComponent(String(id))+(n==
 const fmt=(n:number)=>n.toLocaleString("en-US");
 const related=new Map<string,Map<string,string>>();
 function connect(source:string,href:string,title:string){
+  const kamil=kamilPointerFromUrl(source);
+  if(kamil)source="https://thaqalayn.com/hadith/"+kamil;
   if(!source.startsWith("https://thaqalayn.com/hadith/"))return;
   const links=related.get(source)??new Map<string,string>();links.set(href,title);related.set(source,links);
 }
@@ -76,7 +80,8 @@ export default async function Library({searchParams}:Props){
    {selection&&result?<section>
       <p className="fw-label">Thaqalayn · Volume {selection.volume.number}</p>
       <h2><a href={selection.work.url}>{selection.work.title}</a> <bdi lang="ar">{selection.work.arabic}</bdi></h2>
-      {String(pointer[0])==="24"&&<p><a href={imprint}>Kāmil al-Ziyārāt · al-Qayyūmī edition, 1417 AH ↗</a> · Matched pages are linked first. Other entries retain their original digital references.</p>}
+      {String(pointer[0])==="24"&&<p><a href={imprint}>Kāmil al-Ziyārāt · al-Qayyūmī edition, 1417 AH ↗</a> · {Object.keys(alternate).length} selected report locators have matched Arabic passages. The rest retain their original digital references.</p>}
+      {String(pointer[0])==="24"&&<details className="fw-fold"><summary>Browse matched passages ({Object.keys(alternate).length})</summary><p>These are comparisons of existing report locators, not additional independent witnesses or a whole-book collation.</p><div className="fw-numbers">{Object.entries(alternate).map(([id,m])=><Link key={id} prefetch={false} href={url(id)}>{id} · {m.locator}</Link>)}</div></details>}
       <p>{selection.work.author}{selection.work.translator&&" · Translation credited to "+selection.work.translator}</p>
       <nav className="fw-back fw-quick">{selection.work.volumes.map(v=><Link prefetch={false} key={v.pointer} href={url(v.pointer)} aria-current={v.pointer===pointer[0]?"page":undefined}>Vol. {v.number}</Link>)}</nav>
       <p>Reference order follows the provider’s volume ID, book, chapter and report. A volume ID can differ from the printed volume number.</p>
@@ -87,7 +92,9 @@ export default async function Library({searchParams}:Props){
        <div className="fw-reports">{result.ids.map(id=>{
          const original=alternate[id];
          const source="https://thaqalayn.com/hadith/"+id;
-         return <article key={id}><Link prefetch={false} href={url(id)}>{id}</Link>{original&&<details className="fw-fold"><summary>Arabic comparison · {original.locator}</summary><p><a href={original.url}>{original.edition} ↗</a></p><p>{original.note}</p></details>}<span><a href={source}>English ↗</a> <a href={"https://thaqalayn.com/ar/hadith/"+id} lang="ar" dir="rtl">العربية</a></span>
+         const registered=original&&byId.get("thaqalayn-"+id.replaceAll("/","-"));
+         return <article key={id}><Link prefetch={false} href={url(id)}>{id}</Link>{original&&<details className="fw-fold"><summary>Arabic comparison · {original.locator}</summary><p><a href={original.url}>{original.edition} ↗</a></p><p>{original.note}</p>{original.furtherPages?.map(page=><p key={page.url}><a href={page.url}>{page.label} ↗</a></p>)}<small>Original AI comparison{original.checked?" · "+original.checked:""}. Digital witnesses of the same work; no individual grade implied.</small></details>}<span><a href={source}>English ↗</a> <a href={"https://thaqalayn.com/ar/hadith/"+id} lang="ar" dir="rtl">العربية</a></span>
+          {registered&&<Link prefetch={false} href={reportPath(registered.id)}>Compare the report and its route →</Link>}
           {[...(related.get(source)??[])].map(([href,title])=><Link key={href} prefetch={false} href={href}>{title} →</Link>)}</article>;
        })}</div>
        <nav className="fw-back">{page>1&&<Link href={url(query,page-1)}>← Previous reports</Link>}{page<result.pages&&<Link href={url(query,page+1)}>More reports →</Link>}</nav></>:<p role="status">No report at this location. <Link href={url(pointer[0])}>Browse the volume</Link></p>}

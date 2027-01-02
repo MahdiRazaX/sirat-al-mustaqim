@@ -1,22 +1,4 @@
 {
-  "24/2/71/1": {
-    "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/323",
-    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
-    "locator": "p. 323 · ch. 71, reports 1–2 [548–549]",
-    "note": "The visit and overnight stay at al-Ḥusayn’s grave occupy two numbered units here. Thaqalayn groups them together. This Arabic text reads al-Balkhī where Thaqalayn reads al-Bajalī, and gives the place reading where the latter also brackets a time reading. The differences need a manuscript check."
-  },
-  "24/2/71/3": {
-    "url": "https://almntqim.com/1133_%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/324_%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9",
-    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
-    "locator": "p. 324 · ch. 71, report 4 [551]",
-    "note": "Zayd al-Shaḥḥām transmits the comparison concerning the visitor who recognizes the Imam’s right. This chapter concerns ʿĀshūrāʾ, but its report lacks the explicit day phrase found in Thaqalayn’s Arabic. The text leaves the extent of that knowledge open."
-  },
-  "24/2/71/4": {
-    "url": "https://almntqim.com/1133_%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/324_%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9",
-    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
-    "locator": "p. 324 · ch. 71, report 5 [552]",
-    "note": "The comparison with a companion bleeding before al-Ḥusayn follows the same route through Muḥammad ibn Jumhūr. Both readings leave his intermediary unnamed. The devotional comparison supplies no missing name."
-  },
   "24/2/6/1": {
     "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/64",
     "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
@@ -35,6 +17,19 @@
     "locator": "p. 81 · ch. 9, report 1, opening",
     "note": "Ṣafwān al-Jammāl recalls ʿĀmir asking about burial at al-Raḥbah. The reply places the grave near Najaf, outside Kufa. These landmarks alone cannot settle a modern location."
   },
+  "24/2/11/1": {
+    "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/92",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "p. 92 · ch. 11, report 1, chain and opening",
+    "note": "The two editions attribute the Najaf salutation to al-Sajjād through al-Ṣādiq, al-Kāẓim and al-Riḍā. The Arabic print adds Mahdī to the name of the earlier transmitter ʿAlī ibn Ṣadaqa and lacks the bracketed repetition of the greeting in Thaqalayn. These are digital textual differences, not judgments on the chain or separate visits.",
+    "checked": "2027-01-02",
+    "furtherPages": [
+      {
+        "label": "p. 93 · continuation",
+        "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/93"
+      }
+    ]
+  },
   "24/2/14/10": {
     "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/116",
     "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
@@ -47,11 +42,95 @@
     "locator": "p. 116 · ch. 14, report 11 [126]",
     "note": "Yaʿlā ibn Murrah reports the Prophet’s bond with al-Ḥusayn and the prayer for those who love him. The longer scene of the child at play begins in the following report. The brief saying itself gives no line of succession."
   },
+  "24/2/14/12": {
+    "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/116",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "pp. 116–117 · ch. 14, report 12",
+    "note": "The printed route names ʿAbd al-Aʿlā ibn Ḥammād without the bracketed alternative in Thaqalayn. Both give the same affection scene and the concluding saying through Yaʿlā al-ʿĀmirī. Ibn Mājah 144 and Tirmidhī 3775 share related lower transmitters; the repeated proposition should not be counted as independent testimony or used to grade the Kāmil route.",
+    "checked": "2027-01-02",
+    "furtherPages": [
+      {
+        "label": "p. 117 · conclusion",
+        "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/117"
+      }
+    ]
+  },
+  "24/2/14/13": {
+    "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/117",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "p. 117 · ch. 14, report 13, before ch. 15",
+    "note": "The pronoun at the beginning continues the preceding route; the printed name is Naṣr ibn ʿAlī, while Thaqalayn displays Naḍr but transliterates Naṣr. Tirmidhī 3733 explicitly adds love of the Prophet to the condition and gives the longer family chain. Its named ḥasan gharīb judgment and the displayed Darussalam weak grade do not determine the Kāmil version.",
+    "checked": "2027-01-02"
+  },
+  "24/2/19/2": {
+    "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/137",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "pp. 137–138 · ch. 19, report 2, chain and conclusion",
+    "note": "The displayed route passes through Muḥammad ibn Sinān, ʿAmmār ibn Marwān and Samāʿah; the two texts leave this earlier prophet unnamed in report 2. Footnote 3 on p. 137 discusses a variant with Abū Baṣīr in ʿIlal al-sharāʾiʿ and the possibility of Samāʿah transmitting directly or through him. That observation about the link is not a blanket individual grade. The continuation at p. 138 was checked on the second digital host.",
+    "checked": "2027-01-02",
+    "furtherPages": [
+      {
+        "label": "p. 138 · conclusion (Almntqim)",
+        "url": "https://almntqim.com/1133_%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/138_%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9"
+      }
+    ]
+  },
+  "24/2/19/3": {
+    "url": "https://almntqim.com/1133_%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/138_%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "pp. 138–139 · ch. 19, report 3 [163]",
+    "note": "Al-Qayyūmī’s displayed text reads qāʾiman where Thaqalayn brackets it. Both identify the speaker’s interpretation of 19:54 as Ismāʿīl ibn Ḥizqīl and include the subsequent return motif. That identification and the return claim are report wording, not names or a return doctrine expressly stated by the Quran. The print’s numbering does not provide an independent witness.",
+    "checked": "2027-01-02",
+    "furtherPages": [
+      {
+        "label": "p. 139 · continuation",
+        "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/139"
+      }
+    ]
+  },
+  "24/2/71/1": {
+    "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/323",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "p. 323 · ch. 71, reports 1–2 [548–549]",
+    "note": "The visit and overnight stay at al-Ḥusayn’s grave occupy two numbered units here. Thaqalayn groups them together. This Arabic text reads al-Balkhī where Thaqalayn reads al-Bajalī, and gives the place reading where the latter also brackets a time reading. The differences need a manuscript check."
+  },
+  "24/2/71/3": {
+    "url": "https://almntqim.com/1133_%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/324_%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "p. 324 · ch. 71, report 4 [551]",
+    "note": "Zayd al-Shaḥḥām transmits the comparison concerning the visitor who recognizes the Imam’s right. This chapter concerns ʿĀshūrāʾ, but its report lacks the explicit day phrase found in Thaqalayn’s Arabic. The text leaves the extent of that knowledge open."
+  },
+  "24/2/71/4": {
+    "url": "https://almntqim.com/1133_%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/324_%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "p. 324 · ch. 71, report 5 [552]",
+    "note": "The comparison with a companion bleeding before al-Ḥusayn follows the same route through Muḥammad ibn Jumhūr. Both readings leave his intermediary unnamed. The devotional comparison supplies no missing name."
+  },
   "24/2/72/1": {
     "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/333",
     "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
     "locator": "p. 333 · ch. 72, report 1 [557]",
     "note": "The call of forgiveness for visitors to al-Ḥusayn is transmitted through Hārūn ibn Khārijah. This reading specifies the night of mid-Shaʿbān. Both chains refer to unnamed companions."
+  },
+  "24/2/79/1": {
+    "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/358",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "p. 358 · ch. 79, report 1 [617], chain and opening",
+    "note": "The opening salutation follows the same sequence through al-Razzāz, Ibn Abī al-Khaṭṭāb and al-Ḥasan ibn ʿAṭiyyah. The checked print opening reads al-ḥāʾir and akramtanī where Thaqalayn also displays bracketed alternatives. Its greeting omits the additional adjective al-ṭayyibāt in the digital text. The print footnote on thār supplies an explanation, not a separate sentence of the attributed prayer. This is a match of the opening, not a complete liturgical collation.",
+    "checked": "2027-01-02",
+    "furtherPages": [
+      {
+        "label": "p. 359 · continuation",
+        "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/359"
+      }
+    ]
+  },
+  "24/2/79/5": {
+    "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/375",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "p. 375 · ch. 79, report 5, continuation and heir salutations",
+    "note": "The checked continuation preserves al-Mufaḍḍal and Jābir al-Juʿfī and the same heir salutations from Adam to Muḥammad. The printed editor flags a chain difficulty and notes their absence or a different formulation in other devotional works; the footnote proposes possibilities rather than a settled correction. The start on p. 374 was unavailable, so only this overlap and the note are matched. This does not establish that the entire familiar Ziyārat Wārith is identical.",
+    "checked": "2027-01-02"
   },
   "24/2/84/1": {
     "url": "https://almntqim.com/%D9%A1%D9%A1%D9%A3%D9%A3_%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D8%B9%D9%81%D8%B1-%D8%A8%D9%86-%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D9%82%D9%88%D9%84%D9%88%D9%8A%D9%87/%D9%A4%D9%A3%D9%A5_%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D9%A8%D9%A4-%D9%88%D8%AF%D8%A7%D8%B9-%D9%82%D8%A8%D8%B1-%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86-%D8%A8%D9%86-%D8%B9%D9%84%D9%8A-%D8%B9%D9%84%D9%8A%D9%87%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85",
@@ -76,5 +155,19 @@
     "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
     "locator": "p. 520 · ch. 103, report 1 [802], opening",
     "note": "The greeting addresses al-Hādī and al-ʿAskarī together and allows a salutation from the entrance. The introductory attribution leaves the speaker unnamed."
+  },
+  "24/2/106/1": {
+    "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/536",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "p. 536 · ch. 106, report 1 [826]",
+    "note": "Both displays identify Saʿd ibn Saʿd asking al-Riḍā about the visit to Fāṭimah daughter of Mūsā, with a promise of reward. The print chapter identifies Qum; neither report body supplies her birth or death date. The footnote points to other collections, not a new independent route or an individual grade.",
+    "checked": "2027-01-02"
+  },
+  "24/2/106/2": {
+    "url": "https://najafdesertlibrary.com/book/%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/v/1/p/536",
+    "edition": "Kāmil al-Ziyārāt · Arabic · Jawād al-Qayyūmī and committee, eds. · Nashr al-Fiqāhah, 1st ed., Ghadīr 1417 AH",
+    "locator": "p. 536 · ch. 106, report 2 [827]",
+    "note": "The second report explicitly names the aunt in Qum and is attributed to the son of al-Riḍā. It passes through an unnamed intermediary after ʿAmrakī. The earlier report is differently attributed and should not fill that gap. No individual grade is displayed in these passages; the parallel wording does not prove a historical date.",
+    "checked": "2027-01-02"
   }
 }
