@@ -8,7 +8,7 @@ import {readingConnection,type CalendarConnection} from "./calendar-crosswalk";
 
 export const dates=[...observances].sort((a,b)=>a.month-b.month||a.day-b.day);
 export const calendarLink=(id:string)=>"/calendar/readings/?event="+encodeURIComponent(id);
-export const hijriLabel=(item:Observance)=>item.day+" "+hijriMonths[item.month-1][0];
+export const hijriLabel=(item:Observance)=>item.dateRule==="first-thursday-evening"?"First Thursday evening of Rajab":item.day+" "+hijriMonths[item.month-1][0];
 export type DateEntry=Observance&{links:{text:string;href:string}[];terms:string;connection?:CalendarConnection};
 
 export function linkedDate(item:Observance):DateEntry{

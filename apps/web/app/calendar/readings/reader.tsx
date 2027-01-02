@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import {useEffect,useRef,useState} from "react";
-import {dateZones,daylight,dateLabel,hijriMonths,localHijri,minYear,maxYear,monthLength,normalizeReading,type HijriDate} from "../../../lib/hijri";
+import {dateZones,daylight,dateLabel,hijriMonths,localHijri,minYear,maxYear,monthLength,normalizeReading,readingDay,type HijriDate} from "../../../lib/hijri";
 import {calendarSources} from "../../../lib/prophet-observances";
 import type {DateEntry} from "../../../lib/calendar-index";
 import {westernDigits} from "../../../lib/quran-reference";
@@ -20,10 +20,10 @@ function initial({records,params,now}:Props):Settings{
  const year=valid("year",minYear,maxYear,today.year);
  const month=item?.month??valid("month",1,12,today.month);
  const same=year===today.year&&month===today.month;
- const day=item?.day??valid("day",1,monthLength(year,month),same?today.day:1);
+ const day=item?readingDay(item,year):valid("day",1,monthLength(year,month),same?today.day:1);
  return {year,month,day,zone,view:params.view==="list"?"list":"month",event:item?.id??""};
 }
-function shortDate(r:DateEntry){return r.day+" "+hijriMonths[r.month-1][0]}
+function shortDate(r:DateEntry){return r.dateRule==="first-thursday-evening"?"First Thursday evening of Rajab":r.day+" "+hijriMonths[r.month-1][0]}
 function hrefFor(s:Settings){
  const p=new URLSearchParams({year:String(s.year),month:String(s.month),day:String(s.day)});
  if(s.event)p.set("event",s.event);
@@ -32,13 +32,14 @@ function hrefFor(s:Settings){
  return "/calendar/readings/?"+p.toString();
 }
 export default function Calendar(props:Props){
- const {records}=props;
+ const {records:sourceRecords}=props;
  const [selected,set]=useState(()=>initial(props));
  const [clock,tick]=useState(props.now);
  const [query,find]=useState("");
  const [kind,filter]=useState("");
  const panel=useRef<HTMLElement>(null);
  const {year,month,day,zone,view}=selected;
+ const records=sourceRecords.map(r=>({...r,day:readingDay(r,year)})).sort((a,b)=>a.month-b.month||a.day-b.day);
  const today=localHijri(new Date(clock),zone);
  const current=month===today.month&&year===today.year;
  const length=monthLength(year,month);
@@ -72,8 +73,8 @@ export default function Calendar(props:Props){
   const year=newYear+(newMonth<1?-1:newMonth>12?1:0);
   const month=newMonth<1?12:newMonth>12?1:newMonth;
   if(year<minYear||year>maxYear)return;
-  const nearest=records.find(r=>r.month===month&&r.day<=monthLength(year,month));
-  change({year,month,day:nearest?.day??1});
+  const nearest=sourceRecords.filter(r=>r.month===month&&readingDay(r,year)<=monthLength(year,month)).sort((a,b)=>readingDay(a,year)-readingDay(b,year))[0];
+  change({year,month,day:nearest?readingDay(nearest,year):1});
  }
  function showDate(d:number){
   const time=daylight(year,month,d);
@@ -94,7 +95,7 @@ export default function Calendar(props:Props){
   const occurs=r.day<=monthLength(year,r.month);
   return <li key={r.id}>
    <button type="button" className="hc-entry" onClick={()=>open(r)} disabled={!occurs}>
-    <span>{shortDate(r)}<small>{occurs?dateLabel(daylight(year,r.month,r.day)):"No corresponding day"}</small></span>
+    <span>{shortDate(r)}<small>{occurs?dateLabel(daylight(year,r.month,r.day))+(r.dateRule?" · evening":""):"No corresponding day"}</small></span>
     <span>{r.title}<small>{r.kind}</small></span><span aria-hidden="true">→</span>
    </button>
   </li>;
@@ -152,7 +153,7 @@ export default function Calendar(props:Props){
      const source=calendarSources[r.source];
      const other=r.related?records.filter(a=>a.related===r.related&&a.id!==r.id):[];
      return <article key={r.id} className="hc-reading">
-      <p className="hc-kicker">{r.kind}</p><h2>{r.title}</h2><p>{r.note}</p>
+      <p className="hc-kicker">{r.kind}</p><h2>{r.title}</h2>{r.dateRule&&<p className="hc-eve">This selection is the Thursday daylight date; the observance begins that evening, not the preceding sunset.</p>}<p>{r.note}</p>
       {other.length>0&&<div className="hc-alternate">{r.related==="qadr"?"Other nights of Qadr":"Related dates in the sources"}
        {other.map(alt=><button key={alt.id} type="button" onClick={()=>open(alt)}>{shortDate(alt)} →</button>)}</div>}
       <p className="hc-source"><a href={source.url}>{source.title} ↗</a><br/>{r.locator}</p>
