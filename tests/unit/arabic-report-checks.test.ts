@@ -4,7 +4,7 @@ import {arabicReportChecks} from "../../apps/web/lib/arabic-report-checks";
 import {reportKey} from "../../apps/web/lib/report-path";
 import {reports,byId,findReports} from "../../apps/web/lib/report-directory";
 test("Arabic wording checks retain the registered edition and are individually searchable",()=>{
- assert.equal(arabicReportChecks.size,20);
+ assert.equal(arabicReportChecks.size,37);
  for(const [id,a] of arabicReportChecks){
   const r=byId.get(id)!;
   assert.ok(r.audit||r.reading,id);
@@ -13,8 +13,16 @@ test("Arabic wording checks retain the registered edition and are individually s
   assert.ok(findReports(a.locator,"","","passages").some(x=>x.id===id),id);
   assert.equal(r.arabicCheck,a);
  }
- assert.ok(reports.filter(r=>r.passage||r.audit?.arabicLocator||r.arabicCheck).length>=164);
+ assert.equal(reports.filter(r=>r.passage||r.audit?.arabicLocator||r.arabicCheck).length,181);
  assert.match(arabicReportChecks.get("thaqalayn-24-2-14-10")!.finding,/could not be reopened/);
  assert.match(arabicReportChecks.get("tirmidhi-3733")!.finding,/weak/);
  assert.match(arabicReportChecks.get("abudawud-4282")!.finding,/paternal-name/);
+});
+test("new checks retain named grades, route convergence and Quran-context boundaries",()=>{
+ assert.match(arabicReportChecks.get("thaqalayn-1-4-80-5")!.finding,/rather than reporting a birth/);
+ assert.match(arabicReportChecks.get("thaqalayn-1-4-82-1")!.finding,/denies a later time/);
+ assert.match(arabicReportChecks.get("thaqalayn-3-4-1-1")!.finding,/19:31, not 1:5/);
+ assert.match(arabicReportChecks.get("thaqalayn-3-4-9-1")!.finding,/muwaththaq/);
+ assert.match(arabicReportChecks.get("thaqalayn-1-2-18-3")!.finding,/not a new primary witness/);
+ assert.match(arabicReportChecks.get("tirmidhi-3095")!.finding,/Darussalam displays weak/);
 });

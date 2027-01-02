@@ -117,6 +117,48 @@ export const guidedEvidence:Record<string,Checkpoint>={
   shia:report("Al-Mufīd · Al-Irshād · Dār al-Mufīd Arabic vol. 2 pp. 114–115","https://ablibrary.net/book_content/b/4068/114?lang=ar","The previously documented account names Zayd ibn Arqam and attributes a protest to him; the Arabic page was not successfully reopened in this review."),
   limit:"Different named speakers and remembered remarks cannot be combined into one quotation. They may be separate recollections or related versions; dependence remains unresolved.",
   test:"Compare named witnesses and exact propositions rather than merging accounts. An earlier independent route documenting the remarks would materially clarify the comparison."
+ },
+ "wudu-feet":{
+  verse:"5:6",quran:"The verse joins washing and wiping to different parts of the body; the case of the feet and its syntactic attachment are debated. The final clause gives purification, not difficulty, as the purpose.",
+  sunni:s("Ṣaḥīḥ al-Bukhārī · 159 · Ḥumrān from ʿUthmān","bukhari:159","Ḥumrān describes ʿUthmān demonstrating ablution and washing the feet, then relating the Prophet's practice. Ibn Kathīr's commentary also adduces reports of incomplete washing."),
+  shia:t("Al-Kāfī · 3/1/19/8 · Zurārah; Mirʾāt 3/104","3/1/19/8","Zurārah transmits a statement requiring wiping rather than substituting washing as the obligation. The named Imam is implicit in the displayed Arabic; al-Majlisī grades it ḥasan, al-Behbūdī ṣaḥīḥ."),
+  limit:"These are different report routes, not alternate translations of one testimony. The Sunni report establishes a contrary practice; the Twelver report supplies an explicit rule. Neither alone settles the grammar of every recitation.",
+  test:"Compare the verse's two verbs, the attachment of the feet and the documented bare-foot practices. What evidence would show whether the washing or wiping was intended as the obligatory act?"
+ },
+ "combined-prayers":{
+  verse:"17:78",quran:"The verse sets a span from the sun's decline to the darkness of night and singles out dawn recitation. Both cited commentaries relate the passage to five prayers; exact practice requires additional evidence.",
+  sunni:s("Ṣaḥīḥ Muslim · 705d · Ibn ʿAbbās via Saʿīd ibn Jubayr","muslim:705d","The account reports combining in Medina without fear or rainfall. Wakīʿ and Abū Muʿāwiyah's branches converge at al-Aʿmash and ultimately Ibn ʿAbbās, who explains the aim as avoiding hardship."),
+  shia:t("Al-Kāfī · 3/4/9/1 · Zurārah from al-Ṣādiq; Mirʾāt 15/51","3/4/9/1","Al-Ṣādiq attributes combined congregational prayers without an exceptional cause to the Prophet and explains the purpose as greater latitude. Al-Majlisī grades this route muwaththaq; al-Behbūdī did not select it."),
+  limit:"The reports converge on a practice without the exceptional causes mentioned, through different named routes. A permission and an everyday obligation are different propositions; neither excerpt abolishes five distinct prayers.",
+  test:"Compare the wording about causes, the speaker supplying each explanation and the timings. What additional evidence would determine whether combination is occasional or ordinarily permissible?"
+ },
+ "fasting-dawn":{
+  verse:"2:187",quran:"The verse gives dawn and nightfall as the temporal limits. The phrase about distinguishable threads is qualified by dawn in the present text.",
+  sunni:s("Ṣaḥīḥ al-Bukhārī · 1916 · ʿAdī ibn Ḥātim via al-Shaʿbī","bukhari:1916","ʿAdī recalls trying to distinguish physical cords; the Prophet's explanation treats the contrast as night and approaching daylight. The testimony is about the interpretation of the phrase."),
+  shia:report("Nūr al-Qurʾān · Thaqalayn · 2:187, The Dawn","https://thaqalayn.com/quran/2/187","The commentary distinguishes the early, vertically appearing light from the later spreading light on the horizon. It also retells ʿAdī's story, citing Majmaʿ al-Bayān vol. 2 p. 281, not another eyewitness."),
+  limit:"The common ʿAdī incident cannot be counted twice as independent historical confirmation. The direct commentary explains the passage, not an independently graded additional report. Exact local timetables require a separate astronomical and juristic inquiry.",
+  test:"Compare the qualifying phrase about dawn, the single remembered incident and the commentary's horizon description. Identify which question requires astronomical evidence rather than another retelling."
+ },
+ "mahdi-lineage":{
+  verse:"33:33",quran:"The purification clause concerns the Household. It supplies neither a birth record nor a genealogy of the Mahdi. The association here is editorial context.",
+  sunni:s("Sunan Abī Dāwūd · 4284, book 38 no. 6 · Umm Salamah","abudawud/38/6","Umm Salamah transmits a prediction linking the Mahdi with Fāṭimah's descendants. Al-Albānī grades the report ṣaḥīḥ in this edition; the prediction does not state his father's identity."),
+  shia:t("Al-Kāfī · 1/4/126/1 · al-Jawād via Abū Hāshim; Mirʾāt 6/203","1/4/126/1","Al-Jawād is the attributed narrator of a recognition account that lists successors and ends with an unnamed son of al-Ḥasan. Al-Majlisī grades the route ṣaḥīḥ; al-Behbūdī did not select it."),
+  limit:"The descent claim is compatible with the Twelver line but is broader than it. The latter account supplies the distinctive designation within its own tradition, not an independent Sunni identification.",
+  test:"Map the two genealogical propositions separately. Which evidence would uniquely identify the promised descendant rather than only establish descent from the Household?"
+ },
+ "mahdi-name":{
+  verse:"33:5",quran:"The instruction on naming people by their fathers concerns attribution of parentage, not the future redeemer. This is a related interpretive context.",
+  sunni:s("Sunan Abī Dāwūd · 4282 · Ibn Masʿūd via Zirr and ʿĀṣim","abudawud:4282","The compiler preserves versions including a father's-name formula, while Sufyān's wording specifies the man's matching name; the compiler aligns ʿUmar and Abū Bakr's wording with Sufyān. Al-Albānī grades the entry ḥasan ṣaḥīḥ."),
+  shia:t("Al-Kāfī · 1/4/126/1 · al-Jawād via Abū Hāshim; Mirʾāt 6/203","1/4/126/1","The final figure is described by descent from al-Ḥasan without giving his personal name. This is not a variant Arabic wording of Abū Dāwūd's report."),
+  limit:"The father's-name wording is a real counterpoint to the Twelver identification; the compiler preserves variation rather than uniform wording. All recorded Sunni branches here converge at ʿĀṣim, not multiple Companion witnesses.",
+  test:"Compare the compiler's explicit version labels with the genealogy in the Twelver account. Collate early manuscripts and other routes before judging the status of the longer wording."
+ },
+ "absence-birth":{
+  verse:"28:5",quran:"The divine promise to the oppressed follows the narrative of Pharaoh and the Israelites. Application to al-Qāʾim is an exegetical analogy, not an explicit birth notice.",
+  sunni:s("Sunan Abī Dāwūd · 4284 · Umm Salamah; al-Albānī","abudawud/38/6","The prediction about descent from Fāṭimah does not specify an occultation or establish that a particular person was already born at the time of transmission."),
+  shia:t("Al-Kāfī · 1/4/80/5 · Zurārah from al-Ṣādiq; Mirʾāt 4/39","1/4/80/5","This account anticipates dispute over the birth and attributes a prayer for recognition to al-Ṣādiq. Al-Majlisī grades the route majhūl; al-Behbūdī did not select it. Report 1 anticipates an absence but has a separate uncertain or weak grade."),
+  limit:"The attributed anticipation of disagreement is not itself an independently dated birth record. Different routes and grades do not combine into a uniform authentication; the Sunni prediction does not resolve the historical question.",
+  test:"Seek dated testimony of the birth and independent preservation of the earlier predictions. Distinguish the theological expectation, a disputed historical identification and confidence in a particular route."
  }
 };
 export function checkpointVersePath(ref:string){return "/quran/"+ref.replace(":","/")+"/#tafsir";}

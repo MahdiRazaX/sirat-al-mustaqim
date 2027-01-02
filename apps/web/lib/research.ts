@@ -38,7 +38,15 @@ export const paths=[
       ["route-blocked","Could the party turn back?","Look for the point at which an invitation becomes a constraint."],
       ["water-order","Who controlled the water?","Separate an instruction from its transmission and execution."],
       ["ashura-eve","Why one more night?","What does a witness tell us about the request, and what does the verse illuminate?"],
-      ["kufa-court","How many witnesses?","Follow the names behind the accounts. Which sources repeat a single route?"]]}
+      ["kufa-court","How many witnesses?","Follow the names behind the accounts. Which sources repeat a single route?"]]},
+  {id:"worship",title:"How do revealed commands become worship practices?",label:"Worship and law",intro:"Compare an act of purification, the timing of prayers and the language of dawn. Separate the verse, reported practice and legal inference.",
+    steps:[["wudu-feet","Wiping or washing?","Inspect the grammatical attachment of the feet and the two differently attributed descriptions of ablution."],
+      ["combined-prayers","What does combining establish?","Compare the purpose attributed to the Prophet with the limits of a legal permission."],
+      ["fasting-dawn","What does a metaphor specify?","Compare the two traditions' reading of dawn and identify the common transmitter in the explanatory story."]]},
+  {id:"mahdi",title:"What identifies the promised Mahdi?",label:"Al-Qāʾim",intro:"Test three distinct propositions: descent, the naming variants, and the evidence for a particular hidden Imam. The Quran passages provide related contexts, not a list of names.",
+    steps:[["mahdi-lineage","What does descent establish?","Distinguish a prediction concerning Fāṭimah's descendants from a specifically identified line."],
+      ["mahdi-name","Which wording names a father?","Compare the compiler's labelled versions before treating the additional wording as unanimous."],
+      ["absence-birth","Does a prediction prove a birth?","Distinguish the prediction of an absence, the reports about a disputed birth, and evidence that a particular birth occurred."]]}
 ];
 export function url(params:Record<string,string>={}){
   const query=new URLSearchParams(Object.entries(params).filter(([,v])=>v)).toString();
