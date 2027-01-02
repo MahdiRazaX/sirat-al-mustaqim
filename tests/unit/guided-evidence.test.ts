@@ -7,7 +7,7 @@ import {notesByVerse} from "../../apps/web/lib/verse-evidence";
 
 test("every existing journey step has a distinct evidence checkpoint at its actual focal verse",()=>{
  const steps=paths.flatMap(path=>path.steps.map(([id],i)=>({id,path:path.id,step:i+1})));
- assert.equal(steps.length,16);
+ assert.equal(steps.length,22);
  assert.deepEqual(Object.keys(guidedEvidence).sort(),steps.map(x=>x.id).sort());
  for(const {id,path,step} of steps){
   const g=guidedEvidence[id];
@@ -23,7 +23,7 @@ test("every existing journey step has a distinct evidence checkpoint at its actu
   const req=selection(Object.fromEntries(new URL(readAt(path,step),"https://example.org").searchParams));
   assert.equal(req.path.steps[req.step-1][0],id);
  }
- assert.equal(new Set(Object.values(guidedEvidence).map(x=>x.test)).size,16);
+ assert.equal(new Set(Object.values(guidedEvidence).map(x=>x.test)).size,22);
 });
 test("the guided comparisons preserve the actual limits of the witnesses",()=>{
  assert.match(guidedEvidence.thaqalayn.limit,/Muslim's wording/);
@@ -35,4 +35,15 @@ test("the guided comparisons preserve the actual limits of the witnesses",()=>{
  assert.match(guidedEvidence["kufa-court"].limit,/cannot be combined/);
  for(const id of ["kufa-letters","route-blocked","water-order","ashura-eve","kufa-court"])
   assert.match(guidedEvidence[id].quran,/thematic|editorial|moral|does not record/);
+});
+test("worship and Mahdi journeys preserve source-specific claims",()=>{
+ assert.deepEqual(paths.find(p=>p.id==="worship")?.steps.map(s=>s[0]),["wudu-feet","combined-prayers","fasting-dawn"]);
+ assert.deepEqual(paths.find(p=>p.id==="mahdi")?.steps.map(s=>s[0]),["mahdi-lineage","mahdi-name","absence-birth"]);
+ assert.match(guidedEvidence["wudu-feet"].shia.observation,/ḥasan, al-Behbūdī ṣaḥīḥ/);
+ assert.match(guidedEvidence["combined-prayers"].sunni.observation,/converge at al-Aʿmash/);
+ assert.match(guidedEvidence["fasting-dawn"].limit,/cannot be counted twice/);
+ assert.match(guidedEvidence["mahdi-lineage"].limit,/broader/);
+ assert.match(guidedEvidence["mahdi-name"].limit,/real counterpoint/);
+ assert.match(guidedEvidence["absence-birth"].shia.observation,/majhūl/);
+ assert.match(guidedEvidence["absence-birth"].limit,/not itself an independently dated birth record/);
 });
