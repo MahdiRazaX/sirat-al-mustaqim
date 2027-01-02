@@ -1274,5 +1274,1069 @@
         "href": "/turath/reading/mutahhari-hudaybiyyah/"
       }
     ]
+  },
+  "1:1": {
+    "checked": "2027-01-02",
+    "title": "The basmalah: written invocation and ritual recitation",
+    "context": "The invocation begins this reader’s numbered opening chapter. Its divine names frame the praise and petition which follow. The same expression occurs inside 27:30, while chapter 9 has no opening basmalah.",
+    "sunni": "Ibn Kathīr gives divergent opinions on whether it is counted as a verse in the opening chapter or every surah and whether it is recited audibly. He distinguishes agreement on its occurrence in al-Naml from those questions.",
+    "shia": "Nūr affirms the chapter-opening formula as part of the surahs except chapter 9, cites the question of Muʿāwiyah ibn ʿAmmār to al-Ṣādiq and develops the invocation as directing action to God.",
+    "test": "Al-Kāfī’s ṣaḥīḥ judgment concerns a particular report about recitation. Al-Nasāʾī 905 presents Abū Hurayrah’s practice, graded ṣaḥīḥ by Darussalam; different audible practices and numbering conventions are not proof of textual alteration. Preserve the reader’s existing edition and distinguish prayer practice from written wording.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/1:1/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "1:1 · How many Ayat and Basmalah aloud in the Prayer"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/1/1",
+        "locator": "1:1 · Is the Phrase Bismi Allah a Part of Each Surah?"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "url": "https://thaqalayn.com/hadith/3/4/21/1",
+        "locator": "3/4/21/1 · Muʿāwiyah ibn ʿAmmār; Mirʾāt 5/106 ṣaḥīḥ; al-Behbūdī non-selection"
+      },
+      {
+        "name": "Sunan al-Nasāʾī · Sunnah.com",
+        "url": "https://sunnah.com/nasai:905",
+        "locator": "905 · Nuʿaym al-Mujmir and Abū Hurayrah; Darussalam ṣaḥīḥ"
+      },
+      {
+        "name": "Muḥsin Qarāʾatī · English commentary · Al-Islam.org",
+        "locator": "Surah al-Fātiḥah · introductory lessons and the basmalah",
+        "url": "https://al-islam.org/commentary-prayer-muhsin-qaraati/surah-al-fatihah"
+      },
+      {
+        "name": "ʿAbd al-Ḥusayn Sharaf al-Dīn al-Mūsawī · English edition · Al-Islam.org",
+        "locator": "Chapter 2 · opening evidence on the basmalah in prayer",
+        "url": "https://al-islam.org/questions-jurisprudence-abd-al-husayn-sharaf-al-din-al-musawi/chapter-two-basmala-quranic-verse-it"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · A Commentary on Prayer",
+        "href": "/turath/reading/qaraati-prayer-fatiha/"
+      },
+      {
+        "label": "Related book guide · Questions on Jurisprudence",
+        "href": "/turath/reading/sharaf-basmala/"
+      },
+      {
+        "label": "Read along · 1:2",
+        "href": "/quran/1/2/#tafsir"
+      },
+      {
+        "label": "Read along · 27:30",
+        "href": "/quran/27/30/#tafsir"
+      }
+    ]
+  },
+  "1:2": {
+    "checked": "2027-01-02",
+    "title": "Praise attributed to the Lord of all worlds",
+    "context": "After the invocation, the declaration of praise identifies its recipient through lordship. The following mercy and judgment statements develop why that address matters before worship and request in 1:5.",
+    "sunni": "Ibn Kathīr distinguishes praise (ḥamd) from gratitude (shukr), describing praise for attributes as well as bounties, and relates traditions about its merit.",
+    "shia": "Nūr connects the universal lordship with divine essence, attributes and acts; the dependency of created things explains why all praise belongs ultimately to God. It cites a merit report from al-Ṣādiq with attribution to the Prophet.",
+    "test": "Muslim 395a records the worshipper’s praise and the divine answer. Al-Ṣadūq’s assembly 33 report 1 offers an expanded family attribution with no displayed named grade. Their common theme is not an identical report or a demonstration of a particular metaphysics of manifestation.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/1:2/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "1:2 · Difference between Praise and Thanks"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/1/2",
+        "locator": "1:2 · Lord of the Worlds; Virtue of The Verse"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/muslim:395a",
+        "locator": "395a · al-ʿAlāʾ from his father from Abū Hurayrah; opening prayer’s responses; collection attribution"
+      },
+      {
+        "name": "Al-Ṣadūq · al-Amālī · Thaqalayn",
+        "url": "https://thaqalayn.com/hadith/29/1/33/1",
+        "locator": "assembly 33 report 1 · expanded divine responses; no named grade displayed"
+      },
+      {
+        "name": "Rūḥullāh Mūsawī Khomeini · Tafsir Surah al-Ḥamd · English edition · Al-Islam.org",
+        "locator": "Part 2 · opening section on praise and recitation",
+        "url": "https://al-islam.org/a-commentary-on-the-chapter-of-praise-tafsir-surah-al-hamd/part-2-commentary-surah-al-hamd-extracted"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · A Commentary on the Chapter of Praise",
+        "href": "/turath/reading/khomeini-hamd/"
+      },
+      {
+        "label": "Read along · 1:1",
+        "href": "/quran/1/1/#tafsir"
+      },
+      {
+        "label": "Read along · 1:5",
+        "href": "/quran/1/5/#tafsir"
+      }
+    ]
+  },
+  "27:30": {
+    "checked": "2027-01-02",
+    "title": "The invocation inside Solomon’s letter",
+    "context": "The Queen reports that a distinguished letter has come to her; 27:30 identifies the sender and includes the invocation, while 27:31 gives the substance of the demand. This is a narrated letter within a Quranic narrative.",
+    "sunni": "Ibn Kathīr reads the brief, direct letter as Solomon’s invitation to submission, recounting the Queen’s recognition of its unusual delivery.",
+    "shia": "Nūr discusses several explanations of why she regarded the letter as noble and notes that the Arabic Quranic presentation need not reproduce the historical language of Solomon’s document.",
+    "test": "Both commentaries identify the invocation inside the letter. Unlike a dispute over counting an opening verse or audible recitation, its occurrence here is explicit. Al-Kāfī 3/4/21/1 concerns prayer recitation; it does not establish the letter’s original language or manuscript history.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/27:30/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "27:30 · 27:29–31 · the noble letter"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/27/30",
+        "locator": "27:30 · 27:28–31 · content and form of Solomon’s letter"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "url": "https://thaqalayn.com/hadith/3/4/21/1",
+        "locator": "3/4/21/1 · Muʿāwiyah ibn ʿAmmār; Mirʾāt 5/106 ṣaḥīḥ; al-Behbūdī non-selection"
+      },
+      {
+        "name": "ʿAbd al-Ḥusayn Sharaf al-Dīn al-Mūsawī · English edition · Al-Islam.org",
+        "locator": "Chapter 2 · opening evidence on the basmalah in prayer",
+        "url": "https://al-islam.org/questions-jurisprudence-abd-al-husayn-sharaf-al-din-al-musawi/chapter-two-basmala-quranic-verse-it"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Questions on Jurisprudence",
+        "href": "/turath/reading/sharaf-basmala/"
+      },
+      {
+        "label": "Read along · 1:1",
+        "href": "/quran/1/1/#tafsir"
+      },
+      {
+        "label": "Read along · 27:31",
+        "href": "/quran/27/31/#tafsir"
+      }
+    ]
+  },
+  "36:82": {
+    "checked": "2027-01-02",
+    "title": "Divine command is not a creature’s deliberation",
+    "context": "The preceding verses answer an objection to renewed life by appealing to the One who first created life and the heavens and earth. The command formula supplies the theological basis for the response.",
+    "sunni": "Ibn Kathīr reads this close of Yā Sīn as the unrestricted efficacy of God’s will, citing a report illustrating the absence of limits to His giving and command.",
+    "shia": "Nūr explicitly distinguishes the creative command from human speech or sound; the command expression conveys divine will, not the need for an existing addressee or instrument.",
+    "test": "Al-Kāfī 1/3/14/3 attributes to Abū al-Ḥasan an answer to Ṣafwān’s question about will and distinguishes human intention from God’s act. Both named judgments are ṣaḥīḥ; the report uses the command formula but does not itself identify this verse. Neither the analogy nor the formula is a physical mechanism or measurable timescale.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/36:82/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "36:82 · 36:81–83 · creation and divine command"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/36/82",
+        "locator": "36:82 · 36:82–83 · direct act of divine will"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "url": "https://thaqalayn.com/hadith/1/3/14/3",
+        "locator": "1/3/14/3 · Ṣafwān ibn Yaḥyā; Mirʾāt 2/16 and al-Behbūdī ṣaḥīḥ"
+      },
+      {
+        "name": "Sayyid ʿAbd al-Ḥusayn Dastghayb Shīrāzī · English commentary · Al-Islam.org",
+        "locator": "Closing exposition of 36:82–83",
+        "url": "https://al-islam.org/heart-quran-commentary-sura-al-yasin-sayyid-abdul-husayn-dastghaib-shirazi/ayat-no-82-83"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Heart of the Quran · A Commentary on Yā Sīn",
+        "href": "/turath/reading/heart-yasin/"
+      },
+      {
+        "label": "Read along · 36:83",
+        "href": "/quran/36/83/#tafsir"
+      },
+      {
+        "label": "Read along · 3:59",
+        "href": "/quran/3/59/#tafsir"
+      }
+    ]
+  },
+  "36:83": {
+    "checked": "2027-01-02",
+    "title": "Sovereignty, sanctification and the return",
+    "context": "The last verse moves from the efficacy of the command to universal dominion and humanity’s return. Its closing assertion of accountability answers the earlier denial of resurrection.",
+    "sunni": "Ibn Kathīr explains malakūt through control of creation and the return of all affairs to God; resurrection brings judgment according to deeds.",
+    "shia": "Nūr emphasizes unconditioned sovereignty, reasoning that renewed life poses no obstacle to the One who owns and governs all things.",
+    "test": "Dastghayb’s connected book discusses 36:82–83 without a bodily conception of God. The separately graded al-Kāfī report on will supports the distinction from creaturely processes, not every metaphysical proposition about divine attributes. Do not interpret the expression of sovereignty as a physical description or infer an examination of every cosmological claim.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/36:83/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "36:83 · 36:81–83 · sovereignty and recompense"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/36/83",
+        "locator": "36:83 · 36:82–83 · sovereignty and restoration"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "url": "https://thaqalayn.com/hadith/1/3/14/3",
+        "locator": "1/3/14/3 · Ṣafwān ibn Yaḥyā; Mirʾāt 2/16 and al-Behbūdī ṣaḥīḥ"
+      },
+      {
+        "name": "Sayyid ʿAbd al-Ḥusayn Dastghayb Shīrāzī · English commentary · Al-Islam.org",
+        "locator": "Closing exposition of 36:82–83",
+        "url": "https://al-islam.org/heart-quran-commentary-sura-al-yasin-sayyid-abdul-husayn-dastghaib-shirazi/ayat-no-82-83"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Heart of the Quran · A Commentary on Yā Sīn",
+        "href": "/turath/reading/heart-yasin/"
+      },
+      {
+        "label": "Read along · 36:82",
+        "href": "/quran/36/82/#tafsir"
+      },
+      {
+        "label": "Read along · 2:255",
+        "href": "/quran/2/255/#tafsir"
+      }
+    ]
+  },
+  "2:170": {
+    "checked": "2027-01-02",
+    "title": "Reasoned fidelity rather than inherited conformity",
+    "context": "The preceding admonition in 2:168–169 concerns what is permissible and false claims about God. Here the refusal to follow revelation is defended by appeal to ancestral conduct, and the next verse develops a failure to heed a call.",
+    "sunni": "Ibn Kathīr explains imitation of inherited polytheistic practices; he also relates an occasion through Ibn Isḥāq attributed to Ibn ʿAbbās concerning a group who declined the invitation to Islam.",
+    "shia": "Nūr rejects blind reliance on ancestors lacking knowledge or guidance, but explicitly distinguishes the case in which ancestors actually have wisdom or guidance. It also reads 2:171 as a parallel about hearing without understanding.",
+    "test": "The objection is not a rejection of every ancestral practice or of kindness to parents. Bukhārī 2620 records Asmāʾ’s question about her non-Muslim mother; al-Kāfī’s Zakariyyā account similarly attributes kindness to al-Ṣādiq, but is graded majhūl by al-Majlisī. These distinct witnesses concern family care, not the specific revelation occasion. The related spiritual guide’s rule 1 cites 5:54; 2:170 is an editorial parallel.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/2:170/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "2:170 · 2:170–171 · imitation and refusal"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/2/170",
+        "locator": "2:170 · 2:170–171 · blind following condemned"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/bukhari:2620",
+        "locator": "2620 · Asmāʾ and her mother; collection attribution"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "url": "https://thaqalayn.com/hadith/2/1/69/11",
+        "locator": "2/1/69/11 · Zakariyyā ibn Ibrāhīm; Mirʾāt 8/423 majhūl; al-Behbūdī non-selection"
+      },
+      {
+        "name": "Murtaḍā Muṭahharī, Muḥammad Ḥusayn Ṭabāṭabāʾī and Rūḥullāh Khomeini · Collected works · part 2 · Al-Islam.org",
+        "locator": "Part 2.3 · rule 1, Renunciation of Customs, Usages and Social Formalities (cites 5:54)",
+        "url": "https://al-islam.org/light-within-me-mutahhari-tabatabai-khomeini/part-23-rules-attaining-spiritual-perfection"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Light Within Me",
+        "href": "/turath/reading/light-within-practice/"
+      },
+      {
+        "label": "Read along · 2:171",
+        "href": "/quran/2/171/#tafsir"
+      },
+      {
+        "label": "Read along · 5:54",
+        "href": "/quran/5/54/#tafsir"
+      }
+    ]
+  },
+  "9:119": {
+    "checked": "2027-01-02",
+    "title": "Being with the truthful: practice and identification",
+    "context": "The command follows the preceding account of forgiveness of those who stayed behind (9:118). It links God-consciousness with association with truthful people, rather than providing a list of names in the verse.",
+    "sunni": "Ibn Kathīr reads the command alongside the experience of the three penitents whose truthful admission preceded relief, and cites the wider prophetic teaching about repeated truthfulness.",
+    "shia": "Nūr first gives the general ethical reading and then identifies the Prophet, his household and the Imams as exemplary truthful figures on the basis of attributed traditions.",
+    "test": "Bukhārī 6094 concerns truthfulness as a habit leading to righteousness. Al-Kāfī 2/1/51/1 attributes truthfulness and returning trusts without discrimination to every prophet, with ḥasan and ṣaḥīḥ named evaluations. Neither explicitly names every later Imam in 9:119. Makārem Shīrāzī’s continuity argument must be distinguished from the verse’s stated ethical command; additional particular evidence is needed for an exclusive identification.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/9:119/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "9:119 · 9:118–119 · order to speak the truth"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/9/119",
+        "locator": "9:119 · 9:119 · general duty and specific household interpretation"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/bukhari:6094",
+        "locator": "6094 · Ibn Masʿūd; habitual truthfulness; collection attribution"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "url": "https://thaqalayn.com/hadith/2/1/51/1",
+        "locator": "2/1/51/1 · al-Ḥusayn ibn Abī al-ʿAlāʾ from al-Ṣādiq; Mirʾāt 8/180 ḥasan; al-Behbūdī ṣaḥīḥ 1 p.80"
+      },
+      {
+        "name": "Nāṣir Makārim Shīrāzī · English edition · Al-Islam.org",
+        "locator": "Chapter 5 · There is Always an Imam; The Position of the Imam",
+        "url": "https://al-islam.org/our-belief-naser-makarem-shirazi/chapter-5-imamate"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Our Belief",
+        "href": "/turath/reading/makarem-belief/"
+      },
+      {
+        "label": "Read along · 9:118",
+        "href": "/quran/9/118/#tafsir"
+      },
+      {
+        "label": "Read along · 2:124",
+        "href": "/quran/2/124/#tafsir"
+      }
+    ]
+  },
+  "13:11": {
+    "checked": "2027-01-02",
+    "title": "Divine protection and the conditions of communal change",
+    "context": "Within a passage about God’s comprehensive knowledge, the verse describes guardians, divine command, change within a people and the inability of other protectors to avert divine judgment. The conditional clause is part of that theological context.",
+    "sunni": "Ibn Kathīr chiefly explains the succession of guarding and recording angels, connecting the passage with divine knowledge of apparent and concealed action.",
+    "shia": "Nūr distinguishes conditional guardianship from a guarantee of immunity and develops the change clause as a social principle: a community’s internal conduct is central to its condition.",
+    "test": "Amīnī’s chapter 11 discusses human development and preparation for the Mahdī. The verse can inform that ethical argument, but it supplies neither a timetable for his advent nor a prediction of guaranteed worldly outcomes. Do not blame particular individuals for harm merely because collective moral change is discussed; the passage also asserts God’s ultimate judgment.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/13:11/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "13:11 · 13:10–11 · knowledge and guardian angels"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/13/11",
+        "locator": "13:11 · 13:11 · alterations must have their onset in ourselves"
+      },
+      {
+        "name": "Ibrāhīm Amīnī · English edition · Al-Islam.org",
+        "locator": "Chapter 11 · opening discussion of human development, interests and social cooperation",
+        "url": "https://al-islam.org/al-imam-al-mahdi-just-leader-humanity-ibrahim-amini/chapter-11-minds-people-prepare-advent-mahdi"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Al-Imam al-Mahdi · The Just Leader of Humanity",
+        "href": "/turath/reading/amini-just-leader/"
+      },
+      {
+        "label": "Read along · 24:55",
+        "href": "/quran/24/55/#tafsir"
+      },
+      {
+        "label": "Read along · 8:53",
+        "href": "/quran/8/53/#tafsir"
+      }
+    ]
+  },
+  "10:31": {
+    "checked": "2027-01-02",
+    "title": "From provision and governance to worship",
+    "context": "The sequence asks who gives sustenance, grants hearing and sight, brings life from death and governs affairs. The question anticipates an admission about Allah; 10:32 draws its implication for truth and error.",
+    "sunni": "Ibn Kathīr relates the acknowledgement of divine lordship to the obligation of worshipping Allah alone, citing other Quranic challenges about provision and divine ownership.",
+    "shia": "Nūr likewise treats the questions as arguments for God’s existence and right to worship. Its examples of life and death include created biological and social processes; those are explanatory illustrations rather than a scientific demonstration.",
+    "test": "The related speech explicitly quotes this verse as an appeal to reason about worship. A shared acknowledgement of provision does not itself demonstrate the authority of any particular ruler or later representative. Distinguish the Quranic question, devotional application and any further proposition concerning institutional obedience.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/10:31/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "10:31 · 10:31–33 · acknowledgement of lordship"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/10/31",
+        "locator": "10:31 · 10:31 · provision, senses and life"
+      },
+      {
+        "name": "Sayyid ʿAlī Khamenei · English edition · Al-Islam.org",
+        "locator": "Third Speech · Tawhid – Motivator For Action; explicit citation of 10:31",
+        "url": "https://al-islam.org/tawhid-monotheism-six-speeches-sayyid-ali-khamenei/third-speech-worship-and-submission-based-god"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Tawhid · Monotheism in Six Speeches",
+        "href": "/turath/reading/tawhid-speeches/"
+      },
+      {
+        "label": "Read along · 1:5",
+        "href": "/quran/1/5/#tafsir"
+      },
+      {
+        "label": "Read along · 10:32",
+        "href": "/quran/10/32/#tafsir"
+      }
+    ]
+  },
+  "84:7": {
+    "checked": "2027-01-02",
+    "title": "Receiving the record in the right hand",
+    "context": "After describing the human being’s striving toward the Lord, the surah contrasts the recipient of the record in the right hand (84:7) with the one given it behind the back (84:10). The verdict in 84:8 follows the first sign.",
+    "sunni": "Ibn Kathīr reads this passage as affirming recompense following the encounter with one’s deeds and introduces the distinction between presentation and interrogation.",
+    "shia": "Nūr regards receiving the record in the right hand as an honor signifying righteous effort and deliverance; the description leads to an easy accounting.",
+    "test": "Bukhārī 6537 records ʿĀʾisha’s question citing 84:7–8 and a response explaining presentation versus detailed questioning. The report supports the specific distinction, not every later account of the record’s form. Amīnī’s comparative reading is an exposition, not an extra historical witness to the hereafter.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/84:7/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "84:7 · 84:6–15 · recompense for deeds"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/84/7",
+        "locator": "84:7 · 84:7–8 · receiving the record and easy reckoning"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/bukhari:6537",
+        "locator": "6537 · ʿĀʾisha; presentation versus detailed questioning; collection attribution"
+      },
+      {
+        "name": "Ibrāhīm Amīnī · English edition · Al-Islam.org",
+        "locator": "Accounting of Deeds · opening Quranic citations, distribution of records and Easy and Hard accounting discussion",
+        "url": "https://al-islam.org/resurrection-maad-quran-ibrahim-amini/accounting-deeds"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Resurrection in the Quran",
+        "href": "/turath/reading/amini-accounting/"
+      },
+      {
+        "label": "Read along · 84:8",
+        "href": "/quran/84/8/#tafsir"
+      },
+      {
+        "label": "Read along · 99:7",
+        "href": "/quran/99/7/#tafsir"
+      }
+    ]
+  },
+  "84:8": {
+    "checked": "2027-01-02",
+    "title": "An easy accounting is not an absent account",
+    "context": "The easy accounting follows receipt of the record in the right hand and precedes joyful return to one’s people. The opposite account in later verses makes the contrast meaningful.",
+    "sunni": "Ibn Kathīr cites the prophetic reply to ʿĀʾisha distinguishing mere presentation of the record from a detailed examination that leads to punishment.",
+    "shia": "Nūr discusses divine forgiveness and relief from severe interrogation; it also recounts attributed reports linking accounting with a person’s wisdom and responsibility.",
+    "test": "Bukhārī 6537 is an explicit verse-connected report with a collection attribution. The Nūr and Ibn Kathīr citations of the presentation distinction are linked witnesses, not two independent reports merely because two books cite it. Ease does not mean that no deeds are presented or that no wrongs matter.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/84:8/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "84:8 · 84:7–8 · presentation and discussion"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/84/8",
+        "locator": "84:8 · 84:8 · the meaning of an easy reckoning"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/bukhari:6537",
+        "locator": "6537 · ʿĀʾisha; presentation versus detailed questioning; collection attribution"
+      },
+      {
+        "name": "Ibrāhīm Amīnī · English edition · Al-Islam.org",
+        "locator": "Accounting of Deeds · opening Quranic citations, distribution of records and Easy and Hard accounting discussion",
+        "url": "https://al-islam.org/resurrection-maad-quran-ibrahim-amini/accounting-deeds"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Resurrection in the Quran",
+        "href": "/turath/reading/amini-accounting/"
+      },
+      {
+        "label": "Read along · 84:7",
+        "href": "/quran/84/7/#tafsir"
+      },
+      {
+        "label": "Read along · 99:8",
+        "href": "/quran/99/8/#tafsir"
+      }
+    ]
+  },
+  "99:7": {
+    "checked": "2027-01-02",
+    "title": "The significance of even a small good deed",
+    "context": "After the earth reports what it has witnessed and people are shown their deeds, the verse explicitly includes the smallest weight of good. The next verse gives the paired statement about evil.",
+    "sunni": "Ibn Kathīr reads the two closing verses as recompense for minute acts, citing a report about different intentions and consequences of keeping horses and other examples of small forms of goodness.",
+    "shia": "Nūr reads the term for minute weight as stressing the completeness and precision of divine accounting and considers the embodiment of deeds in light of the preceding statement that deeds are shown.",
+    "test": "Bukhārī 1417 urges charity even of a very small amount, a distinct ethical witness rather than a report assigning the revelation occasion of 99:7. The quantity expression concerns moral significance, not a scientific assertion about modern atomic structure. Do not collapse the display of deeds into a claim about the exact physics of resurrection.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/99:7/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "99:7 · 99:6–8 · recompense for every minute deed"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/99/7",
+        "locator": "99:7 · 99:7–8 · the smallest weight and the embodiment of deeds"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/bukhari:1417",
+        "locator": "1417 · ʿAdī ibn Ḥātim; charity even in a small amount; collection attribution"
+      },
+      {
+        "name": "Ibrāhīm Amīnī · English edition · Al-Islam.org",
+        "locator": "Accounting of Deeds · opening Quranic citations, distribution of records and Easy and Hard accounting discussion",
+        "url": "https://al-islam.org/resurrection-maad-quran-ibrahim-amini/accounting-deeds"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Resurrection in the Quran",
+        "href": "/turath/reading/amini-accounting/"
+      },
+      {
+        "label": "Read along · 99:8",
+        "href": "/quran/99/8/#tafsir"
+      },
+      {
+        "label": "Read along · 84:7",
+        "href": "/quran/84/7/#tafsir"
+      }
+    ]
+  },
+  "99:8": {
+    "checked": "2027-01-02",
+    "title": "Small wrongdoing and the limits of a calculation",
+    "context": "The last verse mirrors the previous one, with evil in the place of good. The symmetry makes the significance of conduct explicit even where humans regard a deed as insignificant.",
+    "sunni": "Ibn Kathīr reads both verses together as a warning against belittling evil and a reminder that consequences extend even to small acts.",
+    "shia": "Nūr likewise stresses the precision of moral accounting and discusses the view that a person encounters deeds themselves in the hereafter, beyond a mere list.",
+    "test": "The parallel with 84:8 and Bukhārī 6537 distinguishes the comprehensive display of conduct from the severity of reckoning. These verses do not provide a human formula for assigning a person’s final fate, or cancel statements about divine forgiveness. Do not infer an exact ledger arithmetic from the paired moral wording alone.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/99:8/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "99:8 · 99:6–8 · recompense for every minute deed"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/99/8",
+        "locator": "99:8 · 99:7–8 · precision of accounting"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/bukhari:6537",
+        "locator": "6537 · ʿĀʾisha; presentation versus detailed questioning; collection attribution"
+      },
+      {
+        "name": "Ibrāhīm Amīnī · English edition · Al-Islam.org",
+        "locator": "Accounting of Deeds · opening Quranic citations, distribution of records and Easy and Hard accounting discussion",
+        "url": "https://al-islam.org/resurrection-maad-quran-ibrahim-amini/accounting-deeds"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Resurrection in the Quran",
+        "href": "/turath/reading/amini-accounting/"
+      },
+      {
+        "label": "Read along · 99:7",
+        "href": "/quran/99/7/#tafsir"
+      },
+      {
+        "label": "Read along · 84:8",
+        "href": "/quran/84/8/#tafsir"
+      }
+    ]
+  },
+  "80:1": {
+    "checked": "2027-01-02",
+    "title": "An unnamed subject and two reported interpretations",
+    "context": "The verse uses third-person verbs describing a frown and turning away. It does not identify the subject by name. The following verses disclose the reason and shift into second-person address, making the interpretation of the subject a real exegetical question.",
+    "sunni": "Ibn Kathīr follows the account that the Prophet was addressing someone whose guidance he hoped for when Ibn Umm Maktūm approached. The source presents the ensuing admonition as correction of conduct.",
+    "shia": "Nūr records that widely transmitted explanation but also presents an alternative attributing the gesture to a man of the Umayyads, reporting its support from al-Ṣādiq and al-Murtaḍā. It discusses the absence of a personal name and the grammatical and moral arguments.",
+    "test": "Al-Tirmidhī 3331’s ʿĀʾisha route is graded ḥasan gharīb by the compiler, who also records a form stopping at ʿUrwah without ʿĀʾisha. Tehrānī’s recorded discussion names ʿUthmān as a proposed subject, but the alternative in Nūr only identifies an Umayyad man. Neither the pronoun nor the general description proves a particular named person. A complete chain and Arabic edition for the more specific claim remain open.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/80:1/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "80:1 · 80:1–10 · account of Ibn Umm Maktūm"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/80/1",
+        "locator": "80:1 · 80:1–2 · competing occasions of revelation"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/tirmidhi:3331",
+        "locator": "3331 · Hishām ibn ʿUrwah from his father from ʿĀʾisha; al-Tirmidhī ḥasan gharīb; alternate stopped link at ʿUrwah"
+      },
+      {
+        "name": "Sayyid Muḥammad Ḥusayn Ḥusaynī Ṭihrānī · English edition · Al-Islam.org",
+        "locator": "Part 3 · opening dialogue on 80:1–2 and second reason for the alternative subject",
+        "url": "https://al-islam.org/shining-sun-memory-allamah-tabatabai-sayyid-muhammad-husayn-husayni-tehrani/3-quranic-discourses"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Shining Sun · In Memory of ʿAllāmah Ṭabāṭabāʾī",
+        "href": "/turath/reading/shining-sun-abasa/"
+      },
+      {
+        "label": "Read along · 80:2",
+        "href": "/quran/80/2/#tafsir"
+      },
+      {
+        "label": "Read along · 68:4",
+        "href": "/quran/68/4/#tafsir"
+      }
+    ]
+  },
+  "80:2": {
+    "checked": "2027-01-02",
+    "title": "The blind questioner and the moral priority of guidance",
+    "context": "The second verse explains the occasion of the frown through the arrival of a blind questioner. In 80:3–10 the concern is the seeker’s capacity for purification and reminder, irrespective of another person’s social standing.",
+    "sunni": "Ibn Kathīr identifies the questioner as Ibn Umm Maktūm in the Prophetic-admonition account; the moral instruction places sincere seeking above status.",
+    "shia": "Nūr gives both the prophetic and Umayyad-subject explanations. Its alternative concerns who is blamed, not whether the disabled seeker should be treated with dignity.",
+    "test": "Al-Tirmidhī 3331 supports the first account through Hishām, ʿUrwah and ʿĀʾisha, with the compiler’s acknowledgement of a form lacking the Companion link. The later theological claim about infallibility and Tehrānī’s proposed named subject are interpretations needing evidence independent of that route. The ethical instruction does not depend on deciding the disputed identity.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/80:2/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "80:2 · 80:1–10 · the sincere seeker"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/80/2",
+        "locator": "80:2 · 80:1–2 · occasion and alternative attribution"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/tirmidhi:3331",
+        "locator": "3331 · Hishām ibn ʿUrwah from his father from ʿĀʾisha; al-Tirmidhī ḥasan gharīb; alternate stopped link at ʿUrwah"
+      },
+      {
+        "name": "Sayyid Muḥammad Ḥusayn Ḥusaynī Ṭihrānī · English edition · Al-Islam.org",
+        "locator": "Part 3 · opening dialogue on 80:1–2 and second reason for the alternative subject",
+        "url": "https://al-islam.org/shining-sun-memory-allamah-tabatabai-sayyid-muhammad-husayn-husayni-tehrani/3-quranic-discourses"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Shining Sun · In Memory of ʿAllāmah Ṭabāṭabāʾī",
+        "href": "/turath/reading/shining-sun-abasa/"
+      },
+      {
+        "label": "Read along · 80:1",
+        "href": "/quran/80/1/#tafsir"
+      },
+      {
+        "label": "Read along · 53:3",
+        "href": "/quran/53/3/#tafsir"
+      }
+    ]
+  },
+  "2:143": {
+    "checked": "2027-01-02",
+    "title": "A middle community and testimony about revelation",
+    "context": "The change of prayer direction frames the designation of a middle community and the reciprocal witness relation between that community and the Messenger. The verse also explains the former direction as a test of following him.",
+    "sunni": "Ibn Kathīr explains wasaṭ through justice and excellence and cites the report in which Muḥammad and his community testify that Noah delivered the message. It directly connects the verse to the prayer-direction discussion.",
+    "shia": "Nūr reads moderation broadly across religious practice and considers witness as exemplary conduct. A general interpretation of the community can be distinguished from the more particular Twelver understanding of the Imams as witnesses.",
+    "test": "Bukhārī 3339 (Abū Saʿīd) states the collective testimony concerning Noah. Al-Kāfī 1/4/9/4 gives the more particular attribution to al-Bāqir; al-Majlisī says disputed but personally ḥasan. Its 1/4/9/2 parallel through the same Burayd al-ʿIjlī to al-Ṣādiq is weak in Mirʾāt. The shared immediate questioner is not a new independent witness merely because the Imam or upper path differs; neither removes the need to explain the plural Quranic address.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/2:143/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "2:143 · 2:143 · the community and its virtues"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/2/143",
+        "locator": "2:143 · 2:143 · moderation, prayer direction and model community"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/bukhari:3339",
+        "locator": "3339 · Abū Saʿīd al-Khudrī; Noah and testimony; collection attribution"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "url": "https://thaqalayn.com/hadith/1/4/9/4",
+        "locator": "1/4/9/4 · Burayd al-ʿIjlī from al-Bāqir; Mirʾāt 2/343 disputed, personally ḥasan; al-Behbūdī non-selection"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "url": "https://thaqalayn.com/hadith/1/4/9/2",
+        "locator": "1/4/9/2 · Burayd al-ʿIjlī from al-Ṣādiq; Mirʾāt 2/338 weak; al-Behbūdī non-selection"
+      },
+      {
+        "name": "Mohammad Ali Shomali · Message of Thaqalayn 13, no. 4 (2013) · Al-Islam.org",
+        "locator": "Part 5 · concept of witness; roles of a witness; explicit 4:41",
+        "url": "https://al-islam.org/message-thaqalayn/vol-13-no-4-winter-2013/imamate-and-wilayah-part-5-mohammad-ali-shomali/imamate"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Imamate and Wilayah · Part 5",
+        "href": "/turath/reading/shomali-wilayah-witness/"
+      },
+      {
+        "label": "Read along · 4:41",
+        "href": "/quran/4/41/#tafsir"
+      },
+      {
+        "label": "Read along · 22:78",
+        "href": "/quran/22/78/#tafsir"
+      }
+    ]
+  },
+  "4:41": {
+    "checked": "2027-01-02",
+    "title": "The Messenger as witness and a later claim of continuous testimony",
+    "context": "Following the passage on God’s justice and recompense, the question imagines a witness from every community and the Messenger as witness over these people. It does not name all later witnesses.",
+    "sunni": "Ibn Kathīr describes the testimony on the Day of Resurrection and includes the account of Ibn Masʿūd reciting the verse to the Prophet, whose response was tears.",
+    "shia": "Nūr likewise recounts Ibn Masʿūd’s experience, discusses kinds of witnesses and explicitly extends the argument after the Prophet’s lifetime to the Imams, citing an attribution to al-Ṣādiq.",
+    "test": "Bukhārī 4582 relates the Prophet hearing this verse, not a list of successors. Al-Kāfī 1/4/9/1 through Samāʿah explicitly attributes the every-generation witness application to al-Ṣādiq, but al-Majlisī grades it weak and al-Behbūdī did not select it. Shomali’s subsequent continuity argument is an inference from these related texts; the shared Ibn Masʿūd story is not two independent witnesses.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/4:41/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "4:41 · 4:41–42 · the Prophet’s testimony"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/4/41",
+        "locator": "4:41 · 4:41 · multiple witnesses and the Imam application"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/bukhari:4582",
+        "locator": "4582 · Ibn Masʿūd recites 4:41 to the Prophet; collection attribution"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "url": "https://thaqalayn.com/hadith/1/4/9/1",
+        "locator": "1/4/9/1 · Samāʿah from al-Ṣādiq; Mirʾāt 2/337 weak; al-Behbūdī non-selection"
+      },
+      {
+        "name": "Mohammad Ali Shomali · Message of Thaqalayn 13, no. 4 (2013) · Al-Islam.org",
+        "locator": "Part 5 · concept of witness; roles of a witness; explicit 4:41",
+        "url": "https://al-islam.org/message-thaqalayn/vol-13-no-4-winter-2013/imamate-and-wilayah-part-5-mohammad-ali-shomali/imamate"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Imamate and Wilayah · Part 5",
+        "href": "/turath/reading/shomali-wilayah-witness/"
+      },
+      {
+        "label": "Read along · 2:143",
+        "href": "/quran/2/143/#tafsir"
+      },
+      {
+        "label": "Read along · 16:89",
+        "href": "/quran/16/89/#tafsir"
+      }
+    ]
+  },
+  "3:2": {
+    "checked": "2027-01-02",
+    "title": "A clear statement of divine life after the opening letters",
+    "context": "The opening letters in 3:1 are followed by an explicit declaration of God’s oneness and life and sustenance of all. 3:3 continues with revelation confirming earlier scriptures.",
+    "sunni": "Ibn Kathīr refers back to 2:255 and reports a connection between declarations of divine life and the Greatest Name. He treats the clear declaration separately from the abbreviated letters.",
+    "shia": "Nūr contrasts the dependent life and capacities of creatures with God’s independent and sustaining life; it also relates devotional language from Jawshan al-Kabīr to the divine names.",
+    "test": "The explicit assertion in 3:2 does not decode 3:1. Sobḥānī’s proposal concerning special knowledge of the initials requires a separate authenticated statement, not simply their adjacency to this verse. The prayer citation is devotional comparison rather than a proof of a hidden physical or linguistic code.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/3:2/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "3:2 · 3:1–4 · divine life and the reference to 2:255"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/3/2",
+        "locator": "3:2 · 3:1–4 · the independent Ever-Living"
+      },
+      {
+        "name": "Muhammad Sobhanie, compiler · Volume 3 · Juz 3 · Al-Islam.org",
+        "locator": "Commentary on 3:1–34 · opening discussion of abbreviated letters",
+        "url": "https://al-islam.org/light-quran-analytical-reflective-tafsir-volume-3/commentary-third-chapter-verses-1-34"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · In the Light of the Quran · An Analytical and Reflective Tafsir",
+        "href": "/turath/reading/sobhanie-letters/"
+      },
+      {
+        "label": "Read along · 3:1",
+        "href": "/quran/3/1/#tafsir"
+      },
+      {
+        "label": "Read along · 2:255",
+        "href": "/quran/2/255/#tafsir"
+      }
+    ]
+  },
+  "3:121": {
+    "checked": "2027-01-02",
+    "title": "Uhud as the exegetical setting, not a complete roster",
+    "context": "This verse begins a retrospective account of a moment of collective struggle and the Messenger’s responsibility. The following verses address hesitation, reliance upon God and recollection of Badr.",
+    "sunni": "Ibn Kathīr identifies the passage with Uhud according to several earlier authorities and dates it to Shawwāl 3 AH, with a more particular mid-month report attributed to ʿIkrimah.",
+    "shia": "Nūr puts the verse in the Uhud and divine-assistance passage and highlights differing responses and reliance on God. The contextual identification is exegetical; the verse itself does not give the event’s year or all participants’ names.",
+    "test": "Sabouri’s Medina chapter supplies the broad date 3 AH/625 CE; his discussion emphasizes later verses. The catalogue link to 3:121 is editorial. Bukhārī 3698 concerns one individual’s conduct and invocation of 3:155, not the detailed chronology of this verse. Distinguish a broadly shared historical setting from corroboration of individual details.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/3:121/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "3:121 · 3:121–123 · identification and historical date"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/3/121",
+        "locator": "3:121 · 3:121–122 · Uhud and reliance"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/bukhari:3698",
+        "locator": "3698 · Ibn Mawhab questions Ibn ʿUmar; collection attribution"
+      },
+      {
+        "name": "Abolfazl Sabouri · English biography · Al-Islam.org",
+        "locator": "In Medina · list of battles",
+        "url": "https://al-islam.org/brief-history-muhammad-last-prophet-abolfazl-sabouri/medina-battles"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · A Brief History of Muhammad, the Last Prophet",
+        "href": "/turath/reading/sabouri-medina/"
+      },
+      {
+        "label": "Read along · 3:123",
+        "href": "/quran/3/123/#tafsir"
+      },
+      {
+        "label": "Read along · 3:155",
+        "href": "/quran/3/155/#tafsir"
+      }
+    ]
+  },
+  "48:1": {
+    "checked": "2027-01-02",
+    "title": "The opening described as a clear victory",
+    "context": "The first verse announces a decisive opening; 48:2–3 connects it with divine favor and aid. The subsequent verses concern believers and covenant. It does not give the full treaty wording.",
+    "sunni": "Ibn Kathīr identifies the opening with the events surrounding the Ḥudaybiyyah settlement in Dhū al-Qaʿdah 6 AH, explaining why a negotiated settlement was regarded as a victory.",
+    "shia": "Nūr likewise examines the interpretation in terms of Ḥudaybiyyah and its longer consequences, distinguishing the opening from later successes.",
+    "test": "Bukhārī 2698 and Muslim 1783b converge at Abū Isḥāq from al-Barāʾ. Al-Kāfī 8/1/503/1 is a distinct attributed account about the disputed written title. The reports give context to the settlement, but the divine declaration in 48:1 does not decide who physically wrote its revised title or the Prophet’s literacy. A different report wording need not be an altered Quran text.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/48:1/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "48:1 · 48:1–3 · Ḥudaybiyyah as the clear victory"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/48/1",
+        "locator": "48:1 · 48:1–3 · the opening interpreted through the settlement"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/bukhari:2698",
+        "locator": "2698 · Abū Isḥāq from al-Barāʾ; collection attribution"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+        "url": "https://sunnah.com/muslim:1783b",
+        "locator": "1783b · Abū Isḥāq from al-Barāʾ; collection attribution"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+        "url": "https://thaqalayn.com/hadith/8/1/503/1",
+        "locator": "8/1/503/1 · Muʿāwiyah ibn ʿAmmār from al-Ṣādiq; no named grade established in displayed record"
+      },
+      {
+        "name": "Murtaḍā Muṭahharī · English edition · Al-Islam.org",
+        "locator": "The Event of Hudaybiyyah · dispute over the written title",
+        "url": "https://al-islam.org/unschooled-prophet-murtadha-mutahhari/event-hudaybiyyah"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · The Unschooled Prophet",
+        "href": "/turath/reading/mutahhari-hudaybiyyah/"
+      },
+      {
+        "label": "Read along · 48:10",
+        "href": "/quran/48/10/#tafsir"
+      },
+      {
+        "label": "Read along · 48:18",
+        "href": "/quran/48/18/#tafsir"
+      }
+    ]
+  },
+  "2:178": {
+    "checked": "2027-01-02",
+    "title": "Accountability, limits and the possibility of pardon",
+    "context": "The verse addresses legal accountability for homicide and introduces remission and fair compensation; 2:179 gives the life-preserving purpose. It is not permission for collective blame or private vengeance.",
+    "sunni": "Ibn Kathīr places the rule within the discussion of equal retaliation and forgiveness; he relates historical legal explanations and notes interpretive distinctions in the jurisprudence.",
+    "shia": "Nūr emphasizes restraint of revenge and the possibility of pardon and compensation alongside accountability. Some of its legal and comparative claims concern historical jurisprudence and should not be confused with a verified modern empirical claim.",
+    "test": "The related biography’s account of ʿAlī’s attributed final instructions distinguishes individual responsibility from wider retaliation; the verse association is editorial, not an explicit citation in the reported instruction. A complete route and source-specific legal interpretation remain open. This reading does not prescribe contemporary criminal law or authorize private enforcement.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/2:178/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "2:178 · 2:178–179 · retaliation and remission"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/2/178",
+        "locator": "2:178 · 2:178–179 · retaliation and pardon"
+      },
+      {
+        "name": "Bāqir Sharīf al-Qurashī · English biography · Al-Islam.org",
+        "locator": "Martyrdom of Imam ʿAlī · Retaliation section (individual responsibility)",
+        "url": "https://al-islam.org/life-ali-ibn-abi-talib-baqir-sharif-al-qurashi/martyrdom-imam-ali"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · The Life of Ali ibn Abi Talib",
+        "href": "/turath/reading/qurashi-ali/"
+      },
+      {
+        "label": "Read along · 2:179",
+        "href": "/quran/2/179/#tafsir"
+      },
+      {
+        "label": "Read along · 5:8",
+        "href": "/quran/5/8/#tafsir"
+      }
+    ]
+  },
+  "17:36": {
+    "checked": "2027-01-02",
+    "title": "Knowledge, testimony and responsibility for a claim",
+    "context": "The passage already forbids several forms of wrongful conduct; this verse forbids following what one does not know and assigns accountability to hearing, sight and understanding. It precedes the prohibition of arrogance.",
+    "sunni": "Ibn Kathīr explains the prohibition of speech without knowledge, including falsely claiming to have seen or heard something, and discusses the accountability of the senses.",
+    "shia": "Nūr distinguishes knowledge and warranted reliance on a qualified specialist from unfounded conjecture. It also applies the verse to listening, speech and transmission of rumor through teachings attributed to the Imams.",
+    "test": "Man lā yaḥḍuruh al-faqīh 35/3/166/1 attributes to ʿAlī advice to his son Muḥammad ibn al-Ḥanafiyyah explicitly connecting restraint in speech with 17:36. No named individual grade was established at the displayed locator. Khalfan’s related chapter discusses spiritual support alongside physician and medicine; the verse connection is editorial, not evidence for a medical intervention or a substitute for verified clinical care.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/17:36/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "17:36 · 17:36 · do not speak without knowledge"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/17/36",
+        "locator": "17:36 · 17:36 · knowledge, assurance and restraint"
+      },
+      {
+        "name": "Al-Ṣadūq · Man lā yaḥḍuruh al-faqīh · Thaqalayn",
+        "url": "https://thaqalayn.com/hadith/35/3/166/1",
+        "locator": "35/3/166/1 · will to Muḥammad ibn al-Ḥanafiyyah; named individual grade not established"
+      },
+      {
+        "name": "Muhammad M. Khalfan · English edition · Al-Islam.org",
+        "locator": "Prescription 10 · discussion of supplication alongside physician and medicine",
+        "url": "https://al-islam.org/prescriptions-physicians-islamic-perspective-muhammad-m-khalfan/prescription-10-transcending"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · Prescriptions for Physicians · An Islamic Perspective",
+        "href": "/turath/reading/khalfan-physicians/"
+      },
+      {
+        "label": "Read along · 17:35",
+        "href": "/quran/17/35/#tafsir"
+      },
+      {
+        "label": "Read along · 49:6",
+        "href": "/quran/49/6/#tafsir"
+      }
+    ]
+  },
+  "19:7": {
+    "checked": "2027-01-02",
+    "title": "John’s given name and the scope of the uniqueness statement",
+    "context": "Zakariyyā’s plea in 19:2–6 is answered with the announcement of a son named Yaḥyā. The statement about samiyyan adds significance to the name; the following verse expresses surprise given the circumstances.",
+    "sunni": "Ibn Kathīr presents the response to the prayer and gives alternative glosses of samiyyan involving the name or likeness, rather than a list of later titles.",
+    "shia": "Nūr explicitly distinguishes unprecedented use of the name from unprecedented personal qualities, and connects the statement to the acceptance of the prayer.",
+    "test": "The related Nūrī chapter enumerates names, titles and agnomens of al-Mahdī from varied attributions. This Quranic example of naming John is an editorial comparison, not a report listing the Mahdī’s names or an identification of a later figure with John. A specific title must be evaluated at its own source and route.",
+    "editionNote": "Original comparative AI analysis. The two direct commentary locators are separate from book connections, which are editorial unless a citation is identified. Named grades belong to the cited edition, not a new grading.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Quran.com English abridgement",
+        "url": "https://quran.com/19:7/tafsirs/en-tafisr-ibn-kathir",
+        "locator": "19:7 · 19:7 · acceptance of Zakariyyā’s supplication"
+      },
+      {
+        "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+        "url": "https://thaqalayn.com/quran/19/7",
+        "locator": "19:7 · 19:7–8 · the name and possible meanings of samiyyan"
+      },
+      {
+        "name": "Mīrzā Ḥusayn Nūrī Ṭabarsī · English edition · Al-Islam.org",
+        "locator": "Chapter 2 · opening 182-name register and names, titles and agnomens",
+        "url": "https://al-islam.org/shooting-star-mirza-husayn-noori-tabarsi/chapter-2-names-titles-kuniyats-imam-reason-naming-him-such"
+      }
+    ],
+    "related": [
+      {
+        "label": "Related book guide · The Shooting Star",
+        "href": "/turath/reading/nuri-names/"
+      },
+      {
+        "label": "Read along · 19:12",
+        "href": "/quran/19/12/#tafsir"
+      },
+      {
+        "label": "Read along · 33:5",
+        "href": "/quran/33/5/#tafsir"
+      }
+    ]
   }
 }

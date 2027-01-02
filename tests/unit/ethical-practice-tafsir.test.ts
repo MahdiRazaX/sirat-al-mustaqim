@@ -16,7 +16,7 @@ const cases=[
  ["67:2","https://thaqalayn.com/hadith/2/1/11/4","ḍaʿīf"]
 ] as const;
 test("twelve ethical-practice passages have separate direct commentaries and source-specific limits",()=>{
- assert.equal(Object.keys(notesByVerse).length,266);
+ assert.equal(Object.keys(notesByVerse).length,289);
  for(const [v,source,phrase] of cases){
   const n=notesByVerse[v];
   assert.ok(n,v);
