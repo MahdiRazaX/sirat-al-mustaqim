@@ -21,9 +21,17 @@ const cases=[
  ["sobhanie-letters", "https://quran.com/3:1/tafsirs/en-tafisr-ibn-kathir", "argument from silence"],
  ["leghaei-clear", "https://thaqalayn.com/hadith/1/4/22/3", "not a second explicit grade"],
  ["pooya-baqarah", "https://sunnah.com/bukhari:4986", "post-Prophetic collection"],
+ ["howard-irshad", "https://thaqalayn.com/hadith/1/4/126/1", "not another historical eyewitness"],
+ ["howard-martyrdom", "https://al-islam.org/al-serat/vol-12-no-1-spring-1986/arabic-accounts-al-husayns-martyrdom-howard/arabic-accounts-al-husayns-martyrdom", "Shared underlying transmission"],
+ ["golpaygani-fadak", "https://sunnah.com/bukhari:4240", "distinct legal claims"],
+ ["khetia-fatima", "https://thaqalayn.com/hadith/1/4/130/5", "does not transmit each sentence"],
+ ["thaqalayn-versions", "https://sunnah.com/tirmidhi:3788", "not a second Companion witness"],
+ ["qurashi-hasan", "https://babelmadina.com/livre/irshad/124", "not the wording of the actual agreement"],
+ ["qurashi-zayn", "https://thaqalayn.com/hadith/2/1/32/2", "does not identify the audience or date"],
+ ["nahj-sermon-three", "https://sunnah.com/muslim:1823a", "not proof that everyone accepted"],
 ] as const;
 
-test("fourteen expanded book comparisons preserve edition, exact witnesses, limits and reverse verse paths",()=>{
+test("twenty-two expanded book comparisons preserve edition, exact witnesses, limits and reverse verse paths",()=>{
  for(const [id,url,phrase] of cases){
   const g=expanded.find(g=>g.id===id)!;
   const r=closeReadings.guides[id];
@@ -35,8 +43,8 @@ test("fourteen expanded book comparisons preserve edition, exact witnesses, limi
   assert.ok(r.sources.every(x=>x.url.startsWith("https://")&&x.locator&&x.name),id);
   for(const v of g.verses)assert.ok(guideComparisonsByVerse.get(v)?.some(x=>x.href===guidePath(g)),id+" "+v);
  }
- assert.equal(Object.keys(closeReadings.guides).length,62);
- assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,38);
+ assert.equal(Object.keys(closeReadings.guides).length,70);
+ assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,46);
  assert.equal(originals.filter(x=>closeReadings.guides[x.id]).length,22);
- assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,16);
+ assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,24);
 });

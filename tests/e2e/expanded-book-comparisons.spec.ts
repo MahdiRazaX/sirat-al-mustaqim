@@ -15,6 +15,14 @@ const cases=[
  ["sobhanie-letters", "https://quran.com/3:1/tafsirs/en-tafisr-ibn-kathir", "argument from silence", "3:2"],
  ["leghaei-clear", "https://thaqalayn.com/hadith/1/4/22/3", "not a second explicit grade", "3:7"],
  ["pooya-baqarah", "https://sunnah.com/bukhari:4986", "post-Prophetic collection", "2:282"],
+ ["howard-irshad", "https://thaqalayn.com/hadith/1/4/126/1", "not another historical eyewitness", "4:59"],
+ ["howard-martyrdom", "https://al-islam.org/al-serat/vol-12-no-1-spring-1986/arabic-accounts-al-husayns-martyrdom-howard/arabic-accounts-al-husayns-martyrdom", "Shared underlying transmission", "49:6"],
+ ["golpaygani-fadak", "https://sunnah.com/bukhari:4240", "distinct legal claims", "27:16"],
+ ["khetia-fatima", "https://thaqalayn.com/hadith/1/4/130/5", "does not transmit each sentence", "49:6"],
+ ["thaqalayn-versions", "https://sunnah.com/tirmidhi:3788", "not a second Companion witness", "3:103"],
+ ["qurashi-hasan", "https://babelmadina.com/livre/irshad/124", "not the wording of the actual agreement", "49:9"],
+ ["qurashi-zayn", "https://thaqalayn.com/hadith/2/1/32/2", "does not identify the audience or date", "16:125"],
+ ["nahj-sermon-three", "https://sunnah.com/muslim:1823a", "not proof that everyone accepted", "42:38"],
 ] as const;
 
 for(const width of [390,1440]){
@@ -22,8 +30,8 @@ for(const width of [390,1440]){
   await page.setViewportSize({width,height:855});
   test.setTimeout(150000);
   await page.goto("/turath/books/?review=compared");
-  await expect(page.getByLabel("Book comparison coverage")).toContainText("38 of 100 original and expanded book guides");
-  await expect(page.locator(".tc-card")).toHaveCount(38);
+  await expect(page.getByLabel("Book comparison coverage")).toContainText("46 of 100 original and expanded book guides");
+  await expect(page.locator(".tc-card")).toHaveCount(46);
   for(const [id,url,phrase,verse] of cases){
    await page.goto("/turath/reading/"+id+"/");
    const c=page.locator(".passage-comparison");
