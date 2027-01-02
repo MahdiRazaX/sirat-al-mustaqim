@@ -32,7 +32,7 @@ test("seven new standalone ethical verse readings retain exact commentary contex
   assert.ok(n.related?.some(l=>l.href.startsWith("/quran/")),ref);
   assert.equal(verseIndex().filter(x=>x.ref===ref&&x.note).length,1,ref);
  }
- assert.equal(verseIndex().filter(x=>x.note).length,266);
+ assert.equal(verseIndex().filter(x=>x.note).length,289);
  assert.equal(verseIndex().flatMap(x=>x.questions).length,100);
  assert.match(notesByVerse["49:13"].shia,/Ḥanān transmitting from ʿUqbah/);
  assert.match(notesByVerse["49:13"].shia,/majhūl and Behbūdī ṣaḥīḥ/);

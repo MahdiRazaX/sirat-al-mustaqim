@@ -43,7 +43,7 @@ test("24 distinct context readings do not overwrite any earlier close reading",(
   assert.ok(n.context&&n.sunni&&n.shia&&n.test&&n.editionNote);
   assert.ok(n.related.some(x=>x.href.startsWith("/timeline/household/")));
  }
- assert.equal(Object.keys(notesByVerse).length,266);
+ assert.equal(Object.keys(notesByVerse).length,289);
  assert.match(notes["19:14"].editionNote,/grouped passage/);
  assert.match(notes["58:13"].editionNote,/returned an error/);
  assert.match(notes["18:20"].test,/does not cite either cave verse/);
