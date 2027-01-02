@@ -39,15 +39,23 @@ const cases=[
  ["shahba-cloak", "https://sunnah.com/tirmidhi:3787", "complete compiler-to-Jābir chain", "33:33"],
  ["encyclopedia-household", "https://sunnah.com/muslim:2408a", "Zayd’s subsequent definition", "33:33"],
  ["tijani-imamate", "https://thaqalayn.com/hadith/1/4/2/2", "unnamed link", "2:124"],
+ ["jafariyan-tahrif", "https://sunnah.com/bukhari:4987", "particular verse was deliberately altered", "4:46"],
+ ["enquiries-transmission", "https://sunnah.com/bukhari:4986", "different immediate witnesses", "15:9"],
+ ["ordoni-fadak", "https://thaqalayn.com/hadith/1/4/130/5", "same legal title", "59:6"],
+ ["qurashi-baqir", "https://sunnah.com/muslim:1218a", "The two men named Jābir are different", "16:43"],
+ ["qurashi-rida", "https://al-islam.org/sw/node/39221", "2 or 5 Ramaḍān", "12:55"],
+ ["mutahhari-hudaybiyyah", "https://thaqalayn.com/hadith/8/1/503/1", "not independent Companion witnesses", "48:18"],
+ ["azadari-forty", "https://sunnah.com/bukhari:1303", "not corroboration", "3:169"],
+ ["qurashi-sadiq", "https://thaqalayn.com/hadith/7/6/1/1", "weak according to the prevalent opinion", "4:58"],
 ] as const;
 
 for(const width of [390,1440]){
  test("expanded book close readings, cited reports and reader backlinks at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
-  test.setTimeout(210000);
+  test.setTimeout(270000);
   await page.goto("/turath/books/?review=compared");
-  await expect(page.getByLabel("Book comparison coverage")).toContainText("62 of 100 original and expanded book guides");
-  await expect(page.locator(".tc-card")).toHaveCount(62);
+  await expect(page.getByLabel("Book comparison coverage")).toContainText("70 of 100 original and expanded book guides");
+  await expect(page.locator(".tc-card")).toHaveCount(70);
   for(const [id,url,phrase,verse] of cases){
    await page.goto("/turath/reading/"+id+"/");
    const c=page.locator(".passage-comparison");

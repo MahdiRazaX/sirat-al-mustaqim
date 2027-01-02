@@ -18,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,254);
+ assert.equal(rows.filter(r=>r.note).length,266);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -26,7 +26,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  }
  for(const [verse,item] of Object.entries(notesByVerse)){
   assert.ok(item.sunni&&item.shia&&item.test&&item.context&&item.title);
-  const pairOnly=new Set(["2:2","3:1","31:1","42:2","2:4","28:7","7:69","7:73","7:82","11:71","12:86","12:4","21:83","7:85","21:85","38:23","27:19","37:125","6:86","19:25","27:32","2:259","18:95","18:35","28:77","105:1","85:7","36:20","7:164","16:90"]);
+  const pairOnly=new Set(["2:2","3:1","31:1","42:2","2:4","28:7","7:69","7:73","7:82","11:71","12:86","12:4","21:83","7:85","21:85","38:23","27:19","37:125","6:86","19:25","27:32","2:259","18:95","18:35","28:77","105:1","85:7","36:20","7:164","16:90","11:73","59:7","15:9","4:46","16:125","8:61","3:169","48:18"]);
   assert.ok(item.sources.length>=(pairOnly.has(verse)?2:3),verse); // Do not pad a direct comparison with an unrelated report.
   assert.equal(new URL(item.sources[0].url).hostname,"quran.com");
   assert.ok(new URL(item.sources[1].url).hostname==="al-islam.org" || (verse==="19:14"&&item.sources[1].url==="https://thaqalayn.com/quran/19/15") || item.sources[1].url==="https://thaqalayn.com/quran/"+verse.replace(":","/"),verse);
@@ -636,12 +636,15 @@ test("all 22 original book guides have separately located close readings, includ
  const books=JSON.parse(readFileSync("apps/web/lib/turath-books.json","utf8")) as {id:string;verses:string[]}[];
  const added=JSON.parse(readFileSync("apps/web/lib/book-context-tafsir.json","utf8")) as Record<string,typeof notesByVerse[string]>;
  assert.equal(books.length,22);
- assert.equal(Object.keys(added).length,15);
+ assert.equal(Object.keys(added).length,27);
+ const originalRefs=Object.keys(added).filter(ref=>added[ref].checked==="2027-01-01");
+ assert.equal(originalRefs.length,15);
  for(const book of books)for(const verse of book.verses){
   assert.ok(notesByVerse[verse],book.id+" "+verse);
   assert.ok(notesByVerse[verse].related?.some(r=>r.href==="/turath/reading/"+book.id+"/"),book.id+" "+verse);
  }
- for(const [ref,note] of Object.entries(added)){
+ for(const ref of originalRefs){
+  const note=added[ref];
   assert.equal(note.checked,"2027-01-01");
   assert.equal(note.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
   assert.equal(note.sources[1].url,"https://thaqalayn.com/quran/"+ref.replace(":","/"));

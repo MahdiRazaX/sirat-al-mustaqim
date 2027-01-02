@@ -45,6 +45,14 @@ const cases=[
  ["shahba-cloak", "https://sunnah.com/tirmidhi:3787", "complete compiler-to-Jābir chain"],
  ["encyclopedia-household", "https://sunnah.com/muslim:2408a", "Zayd’s subsequent definition"],
  ["tijani-imamate", "https://thaqalayn.com/hadith/1/4/2/2", "unnamed link"],
+ ["jafariyan-tahrif", "https://sunnah.com/bukhari:4987", "particular verse was deliberately altered"],
+ ["enquiries-transmission", "https://sunnah.com/bukhari:4986", "different immediate witnesses"],
+ ["ordoni-fadak", "https://thaqalayn.com/hadith/1/4/130/5", "same legal title"],
+ ["qurashi-baqir", "https://sunnah.com/muslim:1218a", "The two men named Jābir are different"],
+ ["qurashi-rida", "https://al-islam.org/sw/node/39221", "2 or 5 Ramaḍān"],
+ ["mutahhari-hudaybiyyah", "https://thaqalayn.com/hadith/8/1/503/1", "not independent Companion witnesses"],
+ ["azadari-forty", "https://sunnah.com/bukhari:1303", "not corroboration"],
+ ["qurashi-sadiq", "https://thaqalayn.com/hadith/7/6/1/1", "weak according to the prevalent opinion"],
 ] as const;
 
 test("Selected expanded book comparisons preserve edition, exact witnesses, limits and reverse verse paths",()=>{
@@ -59,8 +67,8 @@ test("Selected expanded book comparisons preserve edition, exact witnesses, limi
   assert.ok(r.sources.every(x=>x.url.startsWith("https://")&&x.locator&&x.name),id);
   for(const v of g.verses)assert.ok(guideComparisonsByVerse.get(v)?.some(x=>x.href===guidePath(g)),id+" "+v);
  }
- assert.equal(Object.keys(closeReadings.guides).length,86);
- assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,62);
+ assert.equal(Object.keys(closeReadings.guides).length,94);
+ assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,70);
  assert.equal(originals.filter(x=>closeReadings.guides[x.id]).length,22);
- assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,40);
+ assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,48);
 });

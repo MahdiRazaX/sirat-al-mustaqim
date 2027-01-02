@@ -3350,6 +3350,280 @@
           "url": "https://sunnah.com/muslim:1825"
         }
       ]
+    },
+    "jafariyan-tahrif": {
+      "title": "What sort of change is being alleged?",
+      "reading": "Jaʿfariyān distinguishes manipulation of meaning from alteration of the text and uses 4:46 to illustrate the former. In the next section he treats recitational differences and allegations of additions or omissions as distinct questions. Ibn Kathīr discusses misleading speech, while Nūr emphasizes distortion of wording and meaning. Al-Kāfī 1/2/22/3 through Ayyūb ibn al-Ḥurr from al-Ṣādiq directs readers to refer disputed material to the Book and Sunnah; both al-Majlisī and al-Behbūdī label that route ṣaḥīḥ.",
+      "challenge": "Bukhārī 4987, through Ibn Shihāb from Anas, describes the copying and standardization of manuscripts in ʿUthmān's reign. That is not itself evidence that a particular verse was deliberately altered. Jaʿfariyān's statements about the origins of variant readings are historical arguments, not the direct wording of 4:46. A specific allegation requires the exact Arabic in named manuscript or print witnesses, with date, edition, and a plausible textual explanation. The theological claim of preservation in 15:9 and the historical collation question cannot replace one another.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Rasūl Jaʿfariyān · Al-Tawhid 3, no. 4 · Part 1 · Al-Islam.org",
+          "locator": "Introduction, §1 semantic alteration and §2 textual alteration; preservation arguments and recitational differences",
+          "url": "https://al-islam.org/al-tawhid/vol3-n4/study-sunni-shii-traditions-tahrif-part-1-jafariyan/study-sunni-shii-traditions-concerning-tahrif-part-1"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "4:44–46 · displacement of words, speech examples",
+          "url": "https://quran.com/4:46/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+          "locator": "4:46 · the preceding hostility and alternative wording",
+          "url": "https://thaqalayn.com/quran/4/46"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/2/22/3",
+          "locator": "1/2/22/3 · Ayyūb ibn al-Ḥurr; Mirʾāt 1/229 ṣaḥīḥ; Ṣaḥīḥ al-Kāfī 1/11 ṣaḥīḥ"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:4987",
+          "locator": "4987 · Ibn Shihāb from Anas · standardization; collection attribution"
+        }
+      ]
+    },
+    "enquiries-transmission": {
+      "title": "Preservation and the history of collection",
+      "reading": "Question 36 of the Makārem Shīrāzī collection presents preservation as the dominant Sunni and Twelver view, naming several Imami authors and invoking successive transmission. Nūr and Ibn Kathīr both identify the protected reminder as the Quran. Bukhārī 4986 recounts an initial collection from written materials and reciters through Zayd ibn Thābit; 4987 concerns a subsequent effort to standardize copies. These reports describe historical activities, not rival revelations.",
+      "challenge": "The two Bukhārī entries involve different immediate witnesses, Zayd and Anas, but are in one collection and concern related stages of preservation. Al-Kāfī 1/2/22/3 separately makes the Book and Sunnah criteria for reports (both named appraisals ṣaḥīḥ); it is not a manuscript catalogue. The modern work cites several earlier scholars, not a new independent eyewitness. Its polemical statements about motives are not evidence. Verify a particular alleged variant against a specified Arabic witness; avoid attributing an isolated report to all Sunni or all Twelver readers.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Sayyid Husain Husaini · Volume 1 · Shahnawaz Mahdavi translation · Al-Islam.org",
+          "locator": "Question 36 · preservation and attributed positions of earlier scholars",
+          "url": "https://al-islam.org/180-questions-enquiries-about-islam-volume-1-practical-laws/noble-quran"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "15:6–9 · reply to accusation, final preservation statement",
+          "url": "https://quran.com/15:9/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+          "locator": "15:9 · emphatic clauses and Thaqalayn discussion",
+          "url": "https://thaqalayn.com/quran/15/9"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:4986",
+          "locator": "4986 · Zayd ibn Thābit · first collection; collection attribution"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:4987",
+          "locator": "4987 · Ibn Shihāb from Anas · later copying; collection attribution"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/2/22/3",
+          "locator": "1/2/22/3 · al-Majlisī Mirʾāt 1/229 and al-Behbūdī 1/11 ṣaḥīḥ"
+        }
+      ]
+    },
+    "ordoni-fadak": {
+      "title": "The legal category, a gift and an inheritance are three propositions",
+      "reading": "Ordoni construes the acquisition of Fadak without military expedition as evidence of the Prophet's control of the property and then argues for a gift made during his lifetime. Al-Kāfī 1/4/130/5 attributes the prior-gift claim and testimony by ʿAlī and Umm Ayman to Mūsā al-Kāẓim in a later discussion with al-Mahdī. Bukhārī 4240–41 preserves ʿĀʾishah's account of Fāṭimah's estate claim and Abū Bakr's appeal to the reported inheritance exception. The two do not address precisely the same legal title.",
+      "challenge": "Both commentaries at 59:6 distinguish property received without expedition. The verse does not name Fadak or attest a transfer to Fāṭimah. Al-Kāfī's route includes an unnamed intermediary tentatively identified as al-Sayyārī; al-Majlisī grades it majhūl. Bukhārī's record gives the estate dispute but is not a direct refutation of a previously completed gift. Ordoni's appeal to theological infallibility is a premise of his argument; his quotation of earlier traditions is not an independent eyewitness. A dated document or reliable independent route about the gift would materially change the assessment.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Abu Muhammad Ordoni · English edition · Al-Islam.org",
+          "locator": "Fadak becomes the Prophet's personal property · argument for a prior gift; cited witnesses",
+          "url": "https://al-islam.org/fatima-gracious-abu-muhammad-ordoni/abu-bakr-versus-fatima-az-zahra-sa"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "59:6–7 · Banū al-Naḍīr and fayʾ",
+          "url": "https://quran.com/59:6/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+          "locator": "59:6 · disposal of property without expedition",
+          "url": "https://thaqalayn.com/quran/59/6"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:4240",
+          "locator": "4240–41 · ʿĀʾishah · estate and refusal; collection attribution"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/130/5",
+          "locator": "1/4/130/5 · ʿAlī ibn Asbāṭ, uncertain intermediary; Mirʾāt 6/267 majhūl"
+        }
+      ]
+    },
+    "qurashi-baqir": {
+      "title": "A family teaching tradition and its specific routes",
+      "reading": "Al-Qurashī distinguishes transmission with a named ancestral chain from attribution by the Imam without naming that chain, and cites reports to Jābir al-Juʿfī about inherited Prophetic teaching. Muslim 1218a gives a directly relevant example of Sunni preservation of a family route: Jaʿfar from his father Muḥammad al-Bāqir, recounting his conversation with Jābir ibn ʿAbd Allāh about pilgrimage. The two men named Jābir are different. Al-Kāfī 1/2/16/10 attributes to al-Ṣādiq an application of 16:43 to seeking guidance from the Imams.",
+      "challenge": "Ibn Kathīr reads 16:43 in the context of previous messengers being human and people familiar with prior scriptures. Nūr also presents the particular household application. Muslim's route supports actual transmission through al-Bāqir but does not independently attest al-Qurashī's cited statements to Jābir al-Juʿfī. In al-Kāfī 1/2/16/10, al-Majlisī gives ḥasan or muwaththaq and al-Behbūdī ṣaḥīḥ. Do not infer authentication of all transmissions from the status of a single identified record.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Bāqir Sharīf al-Qurashī · English biography · Al-Islam.org",
+          "locator": "Chapter 6 · The Tradition, The Reports of the Imams and The Traditions of Imam al-Bāqir",
+          "url": "https://al-islam.org/life-imam-muhammad-ibn-ali-al-baqir-baqir-shareef-al-qurashi/chapter-6-his-talents-and-his-genius"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "16:43–44 · Prophets are human and prior scripture experts",
+          "url": "https://quran.com/16:43/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+          "locator": "16:43 · explanation of Ahl al-Dhikr and reported identifications",
+          "url": "https://thaqalayn.com/quran/16/43"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/muslim:1218a",
+          "locator": "1218a · Jaʿfar from Muḥammad al-Bāqir, Jābir ibn ʿAbd Allāh · pilgrimage; collection attribution"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/2/16/10",
+          "locator": "1/2/16/10 · Ḥamzah ibn al-Ṭayyār; Mirʾāt 1/169 ḥasan or muwaththaq; Ṣaḥīḥ al-Kāfī 1/6–7 ṣaḥīḥ"
+        }
+      ]
+    },
+    "qurashi-rida": {
+      "title": "Reported stewardship analogy and political appointment",
+      "reading": "Al-Qurashī argues that al-Maʾmūn had political reasons for offering the succession; his account discusses an invitation from al-Faḍl and the Imam's limits on accepting office. Al-Ṣadūq's ʿUyūn, 40-1 and 40-2, expressly attributes a citation of 12:55 to al-Riḍā contrasting Joseph's requested administrative responsibility with his own claimed compulsion. The former route contains an unspecified group; the latter names al-Rayyān ibn al-Ṣalt. Nūr recounts the same distinction, while Ibn Kathīr explains Joseph's competence in the immediate narrative.",
+      "challenge": "Madelung, comparing Ṭabarī and Ṣūlī among other sources, records 2 or 5 Ramaḍān 201 AH for the public pledge and competing reports about the proposal's initiator. The documented appointment and hesitant acceptance do not independently prove all of al-Qurashī's asserted motives. Nūr cites Wasāʾil al-Shīʿah 12/146 for a similar statement; textual overlap does not establish a separate route or direct dependence on ʿUyūn. No named individual grade was established for 40-1 or 40-2 in the inspected edition. Religious authority, public political appointment and the justification offered for accepting it remain different claims.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Bāqir Sharīf al-Qurashī · English biography · Al-Islam.org",
+          "locator": "Chapter 15 · Al-Maʾmūn's Motives and Al-Faḍl's Letter; attitude of the Imam",
+          "url": "https://al-islam.org/life-imam-ali-bin-musa-al-ridha-baqir-sharif-al-qurashi/chapter-15-imam-al-ridha-and-regency"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "12:54–55 · Joseph's rank with the king",
+          "url": "https://quran.com/12:55/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+          "locator": "12:55 · Explanations and note 7 citing Wasāʾil al-Shīʿah 12/146",
+          "url": "https://thaqalayn.com/quran/12/55"
+        },
+        {
+          "name": "Al-Ṣadūq · ʿUyūn akhbār al-Riḍā · Ali Peiravi, Al-Islam.org English and Arabic",
+          "locator": "Vol. 2, chapter 40, reports 40-1 and 40-2 · direct reported citation of 12:55; distinct routes",
+          "url": "https://al-islam.org/sw/node/39221"
+        },
+        {
+          "name": "Wilferd Madelung · Encyclopaedia Iranica",
+          "locator": "ʿAlī al-Reżā · I/8 (1985), pp. 877–880 · appointment, 201 AH pledge-date variants and acceptance",
+          "url": "https://www.iranicaonline.org/articles/ali-al-reza/"
+        }
+      ]
+    },
+    "mutahhari-hudaybiyyah": {
+      "title": "Who wrote and who erased at the treaty?",
+      "reading": "Muṭahharī tests the different accounts of the disputed title at Ḥudaybiyyah to assess what they establish about the Prophet's writing. Bukhārī 2698 attributes the writing to ʿAlī and erasure of the title to the Prophet. Muslim 1783b also proceeds through Abū Isḥāq from al-Barāʾ, so the two are not independent Companion witnesses. A different route in al-Kāfī 8/1/503/1, from Muʿāwiyah ibn ʿAmmār to al-Ṣādiq, presents the revised wording at Suhayl's objection and an order to write, without specifying erasure or naming the writer anew.",
+      "challenge": "The separate report's command and ensuing writing cannot themselves identify whose hand wrote the revised wording. The Qurʾan's commendation in 48:18 concerns the pledge, not the literacy of the Prophet or each pen stroke of the treaty. Compare a full Arabic print collation of the reported forms and syntactic subjects before assessing Muṭahharī's preferred account. A ḥadīth in a named Sunni collection is a collection attribution, and no named individual grade for the al-Kāfī account was established in the displayed record.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Murtaḍā Muṭahharī · English edition · Al-Islam.org",
+          "locator": "The Event of Hudaybiyyah · differing reports about the title and replacement wording",
+          "url": "https://al-islam.org/unschooled-prophet-murtadha-mutahhari/event-hudaybiyyah"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "48:18–19 · pledge and near victory",
+          "url": "https://quran.com/48:18/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Al-Islam.org English edition",
+          "locator": "Vol. 17 · Surah al-Fath, verses 17–29, section 18–19",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-17/surah-al-fath-verses-17-29"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:2698",
+          "locator": "2698 · Shuʿbah, Abū Isḥāq, al-Barāʾ; collection attribution"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/muslim:1783b",
+          "locator": "1783b · Abū Isḥāq from al-Barāʾ; collection attribution"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/8/1/503/1",
+          "locator": "8/1/503/1 · Ibn Abī ʿUmayr and others, Muʿāwiyah ibn ʿAmmār; no named grade established"
+        }
+      ]
+    },
+    "azadari-forty": {
+      "title": "Grief, remembrance and particular promised rewards",
+      "reading": "The anthology's first entry attributes enduring grief for al-Ḥusayn to the Prophet and cites Mustadrak al-Wasāʾil 10/318; the second and third entries associate grief with al-Riḍā and al-Kāẓim. The brief anthology locators are not complete chains. Kāmil al-Ziyārāt 24/2/71/1, from Jābir al-Juʿfī to al-Ṣādiq, compares certain visitation acts with solidarity with the martyrs and has a variant relating ground/time. Anas's account in Bukhārī 1303 describes the Prophet's tears for his son Ibrāhīm with a constraint on speech.",
+      "challenge": "The Sunni narration is a parallel about grief, not corroboration of the anthology's first wording or its particular reward promises. Neither commentary at 3:169 institutes a specific mourning custom; both discuss the life of martyrs. No full primary route or named individual grade for the anthology's first entry was established in this check. The Kāmil report also lacks a named individual grade here; its English variant note should be retained. Do not derive an unrestricted legal ruling from a shared theme of mourning.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Agha Jawad Muhaddathi · Shahnawaz Mahdavi translation · World Federation of KSIMC · Al-Islam.org",
+          "locator": "Traditions 1–3 · enduring sorrow and annual remembrance; first entry cites Mustadrak 10/318",
+          "url": "https://al-islam.org/forty-hadith-azadari/ahadith-traditions"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "locator": "3:169–171 · life and provision of martyrs; reports of Uḥud",
+          "url": "https://quran.com/3:169/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+          "locator": "3:169 · intermediate life and the merit of martyrs",
+          "url": "https://thaqalayn.com/quran/3/169"
+        },
+        {
+          "name": "Ibn Qūlawayh · Kāmil al-Ziyārāt · al-Milani translation, Thaqalayn",
+          "url": "https://thaqalayn.com/hadith/24/2/71/1",
+          "locator": "24/2/71/1 · Jābir al-Juʿfī; displayed variant, no named individual grade"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:1303",
+          "locator": "1303 · Thābit from Anas · mercy and grief; collection attribution"
+        }
+      ]
+    },
+    "qurashi-sadiq": {
+      "title": "Justice in office and the provenance of an attributed letter",
+      "reading": "Al-Qurashī presents al-Najāshī as seeking instructions for his public role in Ahwāz and gives a reply attributed to al-Ṣādiq addressing finances, choice of advisers and care for those under his responsibility. Both direct commentaries at 4:58 recount the return of the sanctuary key and extend the ethical duty broadly. Nūr also presents the leadership application of the trust. Muslim 1827, from ʿAbd Allāh ibn ʿAmr, praises impartial decisions within families and public responsibilities.",
+      "challenge": "Neither the shared key narrative nor Muslim 1827 authenticates the attributed al-Najāshī letter. Al-Kāfī 7/6/1/1 through Sulaymān ibn Khālid to al-Ṣādiq reserves adjudication to a qualified Imam or prophetic successor; al-Majlisī's judgment is weak according to the prevalent opinion and al-Behbūdī did not select it. This narrower proposition is about authority to adjudicate and should not be silently equated with ethical counsel for a governor. The letter's original document, route and named appraisal remain to be established; avoid treating editorial or discriminatory language in the modern English presentation as a general Quranic rule.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Bāqir Sharīf al-Qurashī · English biography · Al-Islam.org",
+          "locator": "His Letters and Advices · A Letter to al-Najjāshī and The Answer of the Imam",
+          "url": "https://al-islam.org/life-imam-jafar-al-sadiq-baqir-shareef-al-qurashi/his-letters-and-advices"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/4:58/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "4:58 · deposits and judging fairly"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English commentary",
+          "url": "https://thaqalayn.com/quran/4/58",
+          "locator": "4:58 · the general rule and its leadership application"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/muslim:1827",
+          "locator": "1827 · ʿAbd Allāh ibn ʿAmr; impartial rulings and families; collection attribution"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/7/6/1/1",
+          "locator": "7/6/1/1 · Sulaymān ibn Khālid; Mirʾāt 4/265 weak on prevalent opinion; al-Behbūdī non-selection"
+        }
+      ]
     }
   }
 }
