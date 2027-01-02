@@ -22,6 +22,7 @@ const supplementalTafsir=supplemental.filter(r=>r.kind==="Tafsir");
 const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.test(r.note||"")).length;
 const reviewedSupplemental=new Set(close.flatMap(r=>r.note?.supplementalContext??[]).filter(r=>supplementalTafsir.some(s=>s.id===r.id&&/Verse locator|locator-only/i.test(s.note||""))).map(s=>s.id));
 const subjects=[
+ ["Additional book guides · interpretation, kinship, property and stewardship",["11:73","59:6","59:7","15:9","4:46","3:7","16:125","8:61","16:43","12:55","3:169","48:18"]],
  ["Revelation, faith, mercy and the serene soul",["42:51","26:193","26:194","6:59","49:14","7:156","13:28","16:78","25:74","89:27","3:8","19:87"]],
  ["Ethical conduct · patience, prayer and responsibility",["2:45","2:153","2:286","4:1","16:90","17:23","20:114","21:107","29:45","41:34","59:18","67:2"]],
  ["Quran narratives · testimony, faith and generosity",["19:25","66:11","27:32","68:24","2:259","18:95","58:1","76:8","18:35","28:77","40:28","105:1","85:7","36:20","7:164","14:24","2:261"]],

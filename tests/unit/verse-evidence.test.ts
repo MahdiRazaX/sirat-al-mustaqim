@@ -18,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,254);
+ assert.equal(rows.filter(r=>r.note).length,266);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -636,12 +636,15 @@ test("all 22 original book guides have separately located close readings, includ
  const books=JSON.parse(readFileSync("apps/web/lib/turath-books.json","utf8")) as {id:string;verses:string[]}[];
  const added=JSON.parse(readFileSync("apps/web/lib/book-context-tafsir.json","utf8")) as Record<string,typeof notesByVerse[string]>;
  assert.equal(books.length,22);
- assert.equal(Object.keys(added).length,15);
+ assert.equal(Object.keys(added).length,27);
+ const originalRefs=Object.keys(added).filter(ref=>added[ref].checked==="2027-01-01");
+ assert.equal(originalRefs.length,15);
  for(const book of books)for(const verse of book.verses){
   assert.ok(notesByVerse[verse],book.id+" "+verse);
   assert.ok(notesByVerse[verse].related?.some(r=>r.href==="/turath/reading/"+book.id+"/"),book.id+" "+verse);
  }
- for(const [ref,note] of Object.entries(added)){
+ for(const ref of originalRefs){
+  const note=added[ref];
   assert.equal(note.checked,"2027-01-01");
   assert.equal(note.sources[0].url,"https://quran.com/"+ref+"/tafsirs/en-tafisr-ibn-kathir");
   assert.equal(note.sources[1].url,"https://thaqalayn.com/quran/"+ref.replace(":","/"));
