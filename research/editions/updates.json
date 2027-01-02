@@ -331,5 +331,21 @@
       "test": "A plural group can follow a single guardian. To test that claim, look for an independent early explanation carrying the identification in 5:55 into the repeated list in 5:56 and requiring obedience to that individual. A weakness in one route to the story cannot settle the other routes.",
       "model": "OpenAI Codex · GPT-6 · comparative analysis and AI self-review"
     }
+  },
+  {
+    "id": "khums-gains",
+    "base": "53cff836584d8fded7a79d8e4cefe12b48554e35dccd176d5510c353859971ba",
+    "issued": "2027-01-02T11:04:26Z",
+    "sources": [
+      "ibn-khums-gains",
+      "nur-khums-gains",
+      "kafi-1-4-130-12"
+    ],
+    "analysis": {
+      "answer": "At 8:41 the Quran specifies a fifth in the setting of Badr. Ibn Kathīr's English abridgement distinguishes battle spoils from fayʾ. Nūr al-Qurʾān argues for wider gains and expressly allows a second route: even if the verse concerns only spoils, other applications could rest on reports. Al-Kāfī 1/4/130/12 records a written reply defining benefit as commercial profit, agricultural gain after expenses and a gift. Its Arabic names Aḥmad ibn Muḥammad ibn ʿĪsā ibn Yazīd but not the addressee or the rate. Al-Majlisī calls it majhūl (Mirʾāt 6/273); al-Behbūdī did not select it. The Twelver extension is intelligible, but this letter alone cannot establish a general annual levy.",
+      "challenge": "The surrounding military argument supports Ibn Kathīr's narrower reading. The breadth of the expression in 8:41 need not enlarge the class of acquisitions to which it applies. Conversely, narrowing this verse does not disprove a separately established duty on profits. Being excluded from al-Behbūdī's selection is not an individual grade of fabrication.",
+      "test": "Locate independently transmitted, individually assessed reports that explicitly connect khums itself to non-war earnings and explain allowable expenses. Distinguish the scope of gains, the rate, the timing and the recipients. Evidence that the letter concerns a narrower obligation or an exceptional collection would weaken a general application.",
+      "model": "OpenAI ChatGPT · GPT-6.2 · comparative AI analysis and self-review"
+    }
   }
 ]
