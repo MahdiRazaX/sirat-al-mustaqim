@@ -547,6 +547,261 @@ export const guidedEvidence:Record<string,Checkpoint>={
     },
     "limit": "The sources give different applications of a verification rule, not two accounts of the earlier rumor. Nūr also reasons about leadership and independent judgment; referral here does not itself enumerate the holders of authority or establish unconditional obedience in every matter.",
     "test": "Distinguish the verse's instruction, the reported confirmation of a particular rumor and the later Imam's attributed admonition. What independently sourced evidence would be needed to identify the authority in every period?"
+  },
+  "context-1-5": {
+    "checked": "2 January 2027",
+    "verse": "1:5",
+    "quran": "The prayer shifts from speaking about God to addressing Him directly, bringing exclusive worship and the request for help together.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 1:5",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya5.html",
+      "observation": "Ibn Kathīr reads the foregrounded object of both verbs as exclusive and explains worship as the goal, seeking help as what enables it. He also relates the division of the opening prayer in the report from Abū Hurayrah."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 1:5",
+      "url": "https://thaqalayn.com/quran/1/5",
+      "observation": "Nūr distinguishes ultimate divine agency from the ordinary means through which assistance reaches people. Dependence on God and the use of means therefore are not automatically competing propositions."
+    },
+    "limit": "The two commentaries converge on exclusive worship. Neither the grammar nor an example of ordinary assistance by itself settles which forms of ritual invocation are justified.",
+    "test": "Identify the two verbs, their object and their different purposes. What further evidence would be required to distinguish ordinary assistance from a contested devotional practice?"
+  },
+  "straight-path": {
+    "checked": "2 January 2027",
+    "verse": "1:6",
+    "quran": "A worshipper who already addresses God in 1:5 nevertheless asks for guidance in 1:6. The plural petition is repeated in prayer.",
+    "sunni": {
+      "label": "Ibn Kathīr · Quran.com English abridgement · 1:6",
+      "url": "https://quran.com/1:6/tafsirs/en-tafisr-ibn-kathir",
+      "observation": "The abridged commentary brings together direction and success in following it. Its discussion explicitly answers why an already guided believer still needs to ask for firmness and continued guidance."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 1:6",
+      "url": "https://thaqalayn.com/quran/1/6",
+      "observation": "Nūr similarly treats guidance as recurring and capable of degrees, rather than a possession acquired once. Its answer applies even to the prayer of a person already close to God."
+    },
+    "limit": "Both readings allow continuing guidance. Naming a particular guide or identifying a particular historical institution demands additional testimony; the petition itself supplies no name.",
+    "test": "Distinguish discovering the path, persisting on it and increasing in guidance. Which of these needs would disappear if an individual had already accepted the faith?"
+  },
+  "context-1-7": {
+    "checked": "2 January 2027",
+    "verse": "1:7",
+    "quran": "The concluding petition describes a path by its people and contrasts it with paths associated with anger and deviation.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 1:7",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya7.html",
+      "observation": "Ibn Kathīr treats the description in 1:7 as clarifying the straight path and connects those favored by God to the classes enumerated in 4:69. He also transmits particular early identifications of the contrasting paths."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 1:7",
+      "url": "https://thaqalayn.com/quran/1/7",
+      "observation": "Nūr likewise uses 4:69 to explain the favored groups, connecting the petition to following righteous exemplars and their conduct, not simply to an abstract direction."
+    },
+    "limit": "The parallel use of 4:69 is a shared scriptural argument, not two independent historical witnesses. Particular historical glosses must not become blanket judgments about living individuals or communities.",
+    "test": "Read 4:69 against 1:7. Separate the Quranic categories, the commentators’ historical identifications and the behavior the worshipper is being asked to avoid."
+  },
+  "context-2-186": {
+    "checked": "2 January 2027",
+    "verse": "2:186",
+    "quran": "Within a passage about fasting, the verse answers a question concerning God with a direct promise of nearness and response, followed by a call for faith and obedience.",
+    "sunni": {
+      "label": "Ibn Kathīr · Quran.com English abridgement · 2:186",
+      "url": "https://quran.com/2:186/tafsirs/en-tafisr-ibn-kathir",
+      "observation": "The abridged commentary cites reports about supplication receiving different forms of response, including prevention of harm, and warns against impatience or requests involving misconduct."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 2:186",
+      "url": "https://thaqalayn.com/quran/2/186",
+      "observation": "Nūr draws attention to the place of this verse in the fasting sequence and its direct invitation to pray. It connects response with the relationship of the worshipper to God rather than with physical distance."
+    },
+    "limit": "A promise of response does not specify that every requested outcome must occur in the form or time desired. Direct prayer alone does not adjudicate every separately argued doctrine of intercession.",
+    "test": "Compare the direct answer here with the commands on fasting around it. Identify what comes from the verse and what is supplied by the cited accounts about forms of response."
+  },
+  "context-20-109": {
+    "checked": "2 January 2027",
+    "verse": "20:109",
+    "quran": "The scene concerns the final gathering; the exception to ineffective intercession is governed by divine permission and approved speech.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 20:109",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya109.html",
+      "observation": "Ibn Kathīr compares this exception with 2:255, 53:26 and 21:28. He also cites the judgment-day account in which the Prophet is granted permission after supplicating, rather than acting with autonomous power."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 20:109",
+      "url": "https://thaqalayn.com/quran/20/109",
+      "observation": "Nūr similarly interprets the exception as subject to divine authorization and the suitability of the intercessor and beneficiary. Its discussion rejects a conception of intercession as an unrestricted substitute for moral responsibility."
+    },
+    "limit": "The verse sets a condition, not a complete list of authorized intercessors or a technique for obtaining intercession. The specific persons and circumstances supplied by reports require separate transmission review.",
+    "test": "Read the conditions in 20:109 beside 2:255 and 21:28. Which proposed claims would require a separate report naming a person, and which follow from the verse alone?"
+  },
+  "ayat-al-kursi": {
+    "checked": "2 January 2027",
+    "verse": "2:255",
+    "quran": "The verse begins with God's uniqueness and sustaining life, then connects divine knowledge, permission, the expanse of the kursī and the effortless preservation of heaven and earth.",
+    "sunni": {
+      "label": "Ibn Kathīr · Quran.com English abridgement · 2:255",
+      "url": "https://quran.com/2:255/tafsirs/en-tafisr-ibn-kathir",
+      "observation": "The abridgement attributes the footstool interpretation to Ibn ʿAbbās, explicitly distinguishing it from a prophetic report. It reports al-Ḥākim's authenticity judgment for that attribution and separately explains the absence of fatigue in preserving creation."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 2:255",
+      "url": "https://thaqalayn.com/quran/2/255",
+      "observation": "Nūr interprets the expanse in terms of God's knowledge and comprehensive sovereignty, while also citing a comparison of the scale of the kursī and throne attributed to al-Ṣādiq. The scale comparison is not an independent grade of the report."
+    },
+    "limit": "The comparison of creation to a ring in a desert occurs in both discussions with different attributions and formulations; shared imagery is not proof of independent transmission. Neither establishes bodily dimensions for God from this verse.",
+    "test": "Separate the explanation of the kursī, the attributed size comparison, the report on the verse's excellence and the verse's statement about preservation. Which proposition does each actually support?"
+  },
+  "context-42-11": {
+    "checked": "2 January 2027",
+    "verse": "42:11",
+    "quran": "The creator of the heavens and earth makes pairs among creatures, while the same verse denies likeness to God and affirms hearing and sight.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 42:11",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya11.html",
+      "observation": "Ibn Kathīr contrasts the creation of pairs with the incomparable Creator, for whom no analogue exists; the affirmation of hearing and sight follows the denial of likeness."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 42:11",
+      "url": "https://thaqalayn.com/quran/42/11",
+      "observation": "Nūr extends that denial to divine essence and attributes and distinguishes God's knowledge and perception from the bounded senses of created beings."
+    },
+    "limit": "Denying bodily likeness does not by itself require treating every reference to a created throne or other object as figurative. Nor does a literal object establish God's bodily location.",
+    "test": "Identify the subject of each statement about pairs, incomparability, hearing and seeing. What would an interpretation of 2:255 have to add to claim that God occupies a bounded place?"
+  },
+  "context-3-59": {
+    "checked": "2 January 2027",
+    "verse": "3:59",
+    "quran": "Jesus is compared with Adam in the context of the dispute about Jesus; Adam's creation illustrates the efficacy of God's command.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 3:59",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya59.html",
+      "observation": "Ibn Kathīr argues that fatherless birth does not imply divinity: Adam's creation without either parent makes the inference inconsistent if applied to Jesus alone."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 3:59",
+      "url": "https://thaqalayn.com/quran/3/59",
+      "observation": "Nūr presents the same comparison in the setting of a reported encounter with Christian interlocutors, highlighting an argument from a premise the interlocutors already accept."
+    },
+    "limit": "The analogy concerns creation by divine power, not an assertion that the two prophets have identical histories or attributes. Agreement on the scriptural argument does not independently authenticate details of the reported encounter.",
+    "test": "State the premise challenged by 3:59. Which part is the explicit Quranic comparison, and which part in the commentary reconstructs the occasion of the dispute?"
+  },
+  "context-3-64": {
+    "checked": "2 January 2027",
+    "verse": "3:64",
+    "quran": "The invitation to the People of the Book identifies common terms of worship, rejects partners and human lordship alongside God, and anticipates refusal.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 3:64",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya64.html",
+      "observation": "Ibn Kathīr reads the appeal as general to Jews and Christians and discusses its use in the reported letter to Heraclius. He explicitly offers alternatives to reconcile the chronology of that letter with the Najrān delegation."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 3:64",
+      "url": "https://thaqalayn.com/quran/3/64",
+      "observation": "Nūr emphasizes cooperation on shared principles without relinquishing the religious disagreement, explaining that the ending leaves the invitation intact even if it is refused."
+    },
+    "limit": "Common terms are a proposed basis for cooperation, not evidence that the earlier dispute was resolved. The reported letter and delegation also need not belong to one occasion.",
+    "test": "Compare the movement from 3:59 to the invitation in 3:64. Which conditions are shared principles, and which proposed chronology would need independent evidence about the audiences?"
+  },
+  "context-2-177": {
+    "checked": "2 January 2027",
+    "verse": "2:177",
+    "quran": "The verse moves beyond an exclusive focus on direction toward a composite account of righteousness, combining faith, spending, prayer, obligations and perseverance.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 2:177",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya177.html",
+      "observation": "Ibn Kathīr reads charitable spending on designated recipients and the giving of zakāt as distinct parts of the verse, alongside conviction, keeping promises and patience."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 2:177",
+      "url": "https://thaqalayn.com/quran/2/177",
+      "observation": "Nūr likewise treats the description as joining belief and practical duties, distinguishing assistance to those in need from the independently named obligatory alms."
+    },
+    "limit": "The verse's critique of reducing righteousness to orientation does not abolish the prayer direction; nor do two separately listed forms of giving settle every calculation of particular legal obligations.",
+    "test": "Sort the attributes of righteousness into conviction, worship, material giving and conduct under difficulty. Which items would be missed if the reader reduced the verse to just a direction or a doctrinal formula?"
+  },
+  "context-33-32": {
+    "checked": "2 January 2027",
+    "verse": "33:32",
+    "quran": "This verse explicitly addresses the Prophet's wives in the feminine plural and conditions their distinction upon piety, including how they speak.",
+    "sunni": {
+      "label": "Ibn Kathīr · Quran.com English abridgement · 33:32",
+      "url": "https://quran.com/33:32/tafsirs/en-tafisr-ibn-kathir",
+      "observation": "The abridgement treats the guidance as an instruction to the wives and an example for other women; its combined treatment of the next verse also argues that the surrounding address supports including the wives in the household."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 33:32",
+      "url": "https://thaqalayn.com/quran/33/32",
+      "observation": "Nūr distinguishes the manner of speaking from its content and attends to the conditional nature of the wives' distinction. Those observations concern the explicit addressees of this verse."
+    },
+    "limit": "The initial feminine address is evidence for continuity, but is not a complete account of the grammatical transition within 33:33. The commentators' conclusions about that clause must be examined with its own wording and the cloak reports.",
+    "test": "Mark the address in 33:32 and the forms in the purification clause. Which inference relies on continuity, and what separate evidence would establish the group described by the shifted forms?"
+  },
+  "context-33-34": {
+    "checked": "2 January 2027",
+    "verse": "33:34",
+    "quran": "The instruction to remember what is recited in the wives' houses brings the domestic audience to the foreground after the purification clause.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 33:34",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya34.html",
+      "observation": "Ibn Kathīr links the wisdom named alongside God's signs to Prophetic practice and presents access to revelation in the homes as a special educational opportunity."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 33:34",
+      "url": "https://thaqalayn.com/quran/33/34",
+      "observation": "Nūr distinguishes remembering from communicating what is learned and discusses whether wisdom denotes the deeper content of revelation or Prophetic practice, favoring the former explanation."
+    },
+    "limit": "The explicit return to the wives is compatible with either a continuous household address or a distinct intervening address. It cannot alone exclude or include anyone in the purification clause.",
+    "test": "Compare the domestic possessive forms before and after the purification clause. Test both readings of the intervening audience, then identify what the reported cloak participants actually establish."
+  },
+  "context-33-6": {
+    "checked": "2 January 2027",
+    "verse": "33:6",
+    "quran": "The verse joins the Prophet's precedence, the maternal status of his wives and the priority of blood relationships in a single discussion of different kinds of relationship.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 33:6",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya6.html",
+      "observation": "Ibn Kathīr explains the maternal designation through respect and prohibition of marriage, distinguishing that status from ordinary rules of access to relatives."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 33:6",
+      "url": "https://thaqalayn.com/quran/33/6",
+      "observation": "Nūr connects blood-relative priority with the ending of the earlier inheritance arrangements between brothers in faith, and notes that the honorary maternal relationship does not confer inheritance from the wives."
+    },
+    "limit": "A title may have several consequences without transferring every consequence of biological motherhood. Neither reading makes this verse a complete roster for the purification clause.",
+    "test": "Distinguish the Prophet's precedence, the wives' maternal designation and the inheritance priority of blood relatives. Which statement is being invoked in a household membership argument, and why?"
+  },
+  "succession": {
+    "checked": "2 January 2027",
+    "verse": "26:214",
+    "quran": "The Quran commands the Prophet to warn his closest kin. It does not quote his speech at a particular gathering or name a successor.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 26:214–220 (via 26:215)",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura26-aya215.html",
+      "observation": "The Arabic commentary covering 26:214–220 cites the public Ṣafā warning through Ibn ʿAbbās; it also records family-meal reports from ʿAlī, one with responsibility for debts and succession among the family, another with brotherhood and companionship. A longer al-Bayhaqī version includes an unnamed intermediary out of Ibn Isḥāq."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 26:214 (shared 26:214–217 section)",
+      "url": "https://thaqalayn.com/quran/26/214",
+      "observation": "Nūr's shared commentary on 26:214–217 gives a family-meal narrative in which Abū Lahab interrupts the first invitation and ʿAlī alone responds at the later gathering; it reads the response as bearing on succession."
+    },
+    "limit": "The public warning and meals must not be collapsed into one event. Both commentaries relate meal traditions; different formulations and chain limitations require comparison, not an assumption of independent corroboration or of the same scope of succession.",
+    "test": "Separate the warning command, the Ṣafā account, the family relationship in the meal reports and the claim of general succession. Which exact wording and chain would have to establish the last claim?"
+  },
+  "context-26-215": {
+    "checked": "2 January 2027",
+    "verse": "26:215",
+    "quran": "The command following the warning to close kin instructs the Prophet to be gentle with believing followers; 26:216 then addresses disobedience.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 26:214–220 (via 26:215)",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura26-aya215.html",
+      "observation": "The Ibn Kathīr section covering 26:214–220 distinguishes the warning to the Prophet's relatives from the conduct directed toward believers. It also records family gathering versions with materially different descriptions of the offered relationship."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 26:215 (shared 26:214–217 section)",
+      "url": "https://thaqalayn.com/quran/26/215",
+      "observation": "The Nūr section shared with 26:214 emphasizes the combination of admonition and affection and interprets the following disobedience clause in relation to the kin who rejected the invitation."
+    },
+    "limit": "This is the same pair of commentary sections used at 26:214, not two new independent witnesses. Neither relational category by itself defines a hereditary right, and the reports of a summons remain separate from this ethical instruction.",
+    "test": "Read 26:214–216 in order. Who is the audience of each instruction, and what additional testimony would connect the command to treat believing followers gently with a particular office?"
   }
 };
 export function checkpointVersePath(ref:string){return "/quran/"+ref.replace(":","/")+"/#tafsir";}

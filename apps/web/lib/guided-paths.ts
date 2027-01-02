@@ -231,6 +231,105 @@ export const paths=[
       "Compare a reported verification of rumor and an explicit application of the verse."
     ]
   ]
+},
+{
+  "id": "prayer-guidance",
+  "title": "How does a believer continue to seek guidance?",
+  "label": "Prayer and guidance",
+  "intro": "Follow dependence, repeated guidance, righteous examples, divine nearness and intercession. Distinguish what prayer says directly from conditions and persons identified in commentary and reports.",
+  "steps": [
+    [
+      "context-1-5",
+      "What do worship and assistance share?",
+      "Identify the two distinct requests and their common object."
+    ],
+    [
+      "straight-path",
+      "Why ask for guidance again?",
+      "Compare explanations of persistence after belief."
+    ],
+    [
+      "context-1-7",
+      "Who exemplifies the path?",
+      "Trace the categories to 4:69 without turning them into labels for contemporary people."
+    ],
+    [
+      "context-2-186",
+      "What does response to prayer mean?",
+      "Distinguish the promise of nearness from later accounts of response."
+    ],
+    [
+      "context-20-109",
+      "Who may intercede?",
+      "Compare the permission condition with the reported circumstances."
+    ]
+  ]
+},
+{
+  "id": "divine-uniqueness",
+  "title": "How does divine uniqueness shape faithful practice?",
+  "label": "Divine uniqueness",
+  "intro": "Compare sustaining power, the denial of likeness, the creation of Jesus, an invitation to common worship and the practical content of righteousness.",
+  "steps": [
+    [
+      "ayat-al-kursi",
+      "What does the kursī explain?",
+      "Compare the distinct interpretations and attributed scale comparisons."
+    ],
+    [
+      "context-42-11",
+      "Does hearing imply bodily likeness?",
+      "Read both affirmations in the same verse."
+    ],
+    [
+      "context-3-59",
+      "What follows from fatherless creation?",
+      "Test the analogy with Adam."
+    ],
+    [
+      "context-3-64",
+      "What makes common ground possible?",
+      "Distinguish invitation, condition and reported occasion."
+    ],
+    [
+      "context-2-177",
+      "What does belief require in practice?",
+      "Compare convictions and independently named obligations."
+    ]
+  ]
+},
+{
+  "id": "household-address",
+  "title": "Where does the household address change?",
+  "label": "Household and audience",
+  "intro": "Trace the wives' address, the return to their homes, different familial relationships and the Prophet's warning to kin. Keep the Quranic terms separate from claims supplied by reports.",
+  "steps": [
+    [
+      "context-33-32",
+      "Who receives the initial instruction?",
+      "Compare explicit address and the inference of continuity."
+    ],
+    [
+      "context-33-34",
+      "What does the return to the homes establish?",
+      "Test two possible structures of the intervening clause."
+    ],
+    [
+      "context-33-6",
+      "What does the maternal title confer?",
+      "Separate honor and different legal consequences."
+    ],
+    [
+      "succession",
+      "Does warning relatives designate a successor?",
+      "Compare the Ṣafā and meal traditions without conflating them."
+    ],
+    [
+      "context-26-215",
+      "Who receives the instruction of gentleness?",
+      "Distinguish believing followers from the audience of the warning."
+    ]
+  ]
 }
 ];
 

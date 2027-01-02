@@ -8,7 +8,7 @@ import {notesByVerse} from "../../apps/web/lib/verse-evidence";
 
 test("every existing journey step has a distinct evidence checkpoint at its actual focal verse",()=>{
  const steps=paths.flatMap(path=>path.steps.map(([id],i)=>({id,path:path.id,step:i+1})));
- assert.equal(steps.length,56);
+ assert.equal(steps.length,71);
  assert.deepEqual(Object.keys(guidedEvidence).sort(),steps.map(x=>x.id).sort());
  for(const {id,path,step} of steps){
   const g=guidedEvidence[id];
@@ -25,7 +25,7 @@ test("every existing journey step has a distinct evidence checkpoint at its actu
   const req=selection(Object.fromEntries(new URL(readAt(path,step),"https://example.org").searchParams));
   assert.equal(req.path.steps[req.step-1][0],id);
  }
- assert.equal(new Set(Object.values(guidedEvidence).map(x=>x.test)).size,56);
+ assert.equal(new Set(Object.values(guidedEvidence).map(x=>x.test)).size,71);
 });
 test("the guided comparisons preserve the actual limits of the witnesses",()=>{
  assert.match(guidedEvidence.thaqalayn.limit,/Muslim's wording/);
@@ -62,7 +62,7 @@ test("kinship and property checkpoints distinguish the relevant propositions and
 
 
 test("new legal, ethical and future-promise checkpoints preserve provenance and editorial limits",()=>{
- assert.equal(guidedStudyCount,56);
+ assert.equal(guidedStudyCount,71);
  assert.deepEqual(guidedRoutesForVerse("99:99"),[]);
  const groups=[{"id":"law-in-context","studies":["dry-ablution","travel-prayer","food-scripture","divorce-home","oath-expiation"]},{"id":"ethical-testimony","studies":["uhud-pardon","hidden-hypocrisy","later-believers","hatib-letter","slander-burden"]},{"id":"promise-return","studies":["earth-inheritance","religion-promise","selective-return","jesus-death","jesus-sign"]}];
  for(const group of groups){
@@ -96,4 +96,21 @@ test("prophetic teaching, rank and justice checkpoints distinguish quotation, in
  assert.match(guidedEvidence["context-4-135"].shia.observation,/Both al-Majlisī and al-Behbūdī/);
  assert.match(guidedEvidence["context-4-58"].shia.observation,/neither its wording nor the heading quotes 4:58/);
  assert.match(guidedEvidence["context-4-83"].shia.observation,/majhūl; al-Behbūdī judges it ṣaḥīḥ/);
+});
+
+test("prayer, divine uniqueness and household address distinguish direct commentary from reported occasions",()=>{
+ const groups=[{"id":"prayer-guidance","studies":["context-1-5","straight-path","context-1-7","context-2-186","context-20-109"]},{"id":"divine-uniqueness","studies":["ayat-al-kursi","context-42-11","context-3-59","context-3-64","context-2-177"]},{"id":"household-address","studies":["context-33-32","context-33-34","context-33-6","succession","context-26-215"]}];
+ for(const group of groups){
+  assert.deepEqual(paths.find(p=>p.id===group.id)?.steps.map(s=>s[0]),group.studies);
+  for(const id of group.studies)assert.equal(guidedEvidence[id].checked,"2 January 2027");
+ }
+ assert.match(guidedEvidence["context-1-7"].limit,/shared scriptural argument/);
+ assert.match(guidedEvidence["context-2-186"].sunni.label,/English abridgement/);
+ assert.match(guidedEvidence["ayat-al-kursi"].sunni.observation,/distinguishing it from a prophetic report/);
+ assert.match(guidedEvidence["context-3-64"].sunni.observation,/alternatives to reconcile the chronology/);
+ assert.match(guidedEvidence["context-33-34"].limit,/either a continuous household address or a distinct intervening address/);
+ assert.match(guidedEvidence.succession.sunni.observation,/unnamed intermediary/);
+ assert.match(guidedEvidence.succession.limit,/must not be collapsed/);
+ assert.equal(guidedEvidence.succession.sunni.url,guidedEvidence["context-26-215"].sunni.url);
+ assert.match(guidedEvidence["context-26-215"].limit,/not two new independent witnesses/);
 });
