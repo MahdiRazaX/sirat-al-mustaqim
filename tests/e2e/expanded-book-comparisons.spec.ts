@@ -58,15 +58,23 @@ const cases=[
  ["wofis-jawad", "https://thaqalayn.com/hadith/1/4/73/13", "confessional enumeration", "19:12"],
  ["rizvi-prophet", "https://sunnah.com/bukhari:3", "not sermon 192", "33:21"],
  ["sabouri-medina", "https://sunnah.com/bukhari:3698", "does not present a complete roster", "3:155"],
+ ["light-within-practice","https://sunnah.com/bukhari:2620","not two chains of a single event","2:170"],
+ ["makarem-belief","https://thaqalayn.com/hadith/2/1/51/1","does not itself provide a roster","9:119"],
+ ["amini-just-leader","https://thaqalayn.com/hadith/1/1/0/21","not a demonstrated manuscript change","13:11"],
+ ["amini-accounting","https://thaqalayn.com/hadith/2/1/203/2","not an independent immediate route","84:7"],
+ ["shining-sun-abasa","https://sunnah.com/tirmidhi:3331","cannot establish ʿUthmān’s identity","80:1"],
+ ["shomali-wilayah-witness","https://thaqalayn.com/hadith/1/4/9/4","not an exhaustive roster","4:41"],
+ ["khalfan-physicians","https://sunnah.com/bukhari:5678","not a clinical trial","2:3"],
+ ["nuri-names","https://sunnah.com/abudawud:4282","not a compilation of 182 independent chains","19:7"],
 ] as const;
 
 for(const width of [390,1440]){
  test("expanded book close readings, cited reports and reader backlinks at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
-  test.setTimeout(320000);
+  test.setTimeout(400000);
   await page.goto("/turath/books/?review=compared");
-  await expect(page.getByLabel("Book comparison coverage")).toContainText("78 of 100 original and expanded book guides");
-  await expect(page.locator(".tc-card")).toHaveCount(78);
+  await expect(page.getByLabel("Book comparison coverage")).toContainText("86 of 100 original and expanded book guides");
+  await expect(page.locator(".tc-card")).toHaveCount(86);
   for(const [id,url,phrase,verse] of cases){
    await page.goto("/turath/reading/"+id+"/");
    const c=page.locator(".passage-comparison");
@@ -88,21 +96,21 @@ for(const width of [390,1440]){
   await page.setViewportSize({width,height:855});
   await page.goto("/turath/books/");
   const nav=page.getByLabel("Filter book comparisons");
-  await nav.getByRole("link",{name:"Without passage comparisons · 22"}).click();
-  await expect(nav.getByRole("link",{name:"Without passage comparisons · 22"})).toHaveAttribute("aria-current","page");
-  await expect(page.locator(".tc-card")).toHaveCount(22);
+  await nav.getByRole("link",{name:"Without passage comparisons · 14"}).click();
+  await expect(nav.getByRole("link",{name:"Without passage comparisons · 14"})).toHaveAttribute("aria-current","page");
+  await expect(page.locator(".tc-card")).toHaveCount(14);
   const expected=[...originals,...expanded].filter(x=>!Object.hasOwn(comparisons.guides,x.id)).map(x=>x.id).sort();
   expect((await page.locator(".tc-card").evaluateAll(cards=>cards.map(c=>c.id))).sort()).toEqual(expected);
-  await page.locator("#tc-lookup").fill("Light Within Me");
+  await page.locator("#tc-lookup").fill("Ultimate Questions in Philosophy of Religion");
   await page.getByRole("button",{name:"Search",exact:true}).click();
   await expect(page).toHaveURL(/review=uncompared/);
   await expect(page.locator(".tc-card")).toHaveCount(1);
-  await expect(page.locator("#light-within-practice")).toBeVisible();
+  await expect(page.locator("#leghaei-fingerprints")).toBeVisible();
   await page.getByRole("link",{name:"Clear search"}).click();
-  await expect(page.locator(".tc-card")).toHaveCount(22);
+  await expect(page.locator(".tc-card")).toHaveCount(14);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
-  await page.locator("#light-within-practice").getByRole("link",{name:"Read alongside the Quran"}).click();
-  await expect(page).toHaveURL(/turath\/reading\/light-within-practice/);
+  await page.locator("#leghaei-fingerprints").getByRole("link",{name:"Read alongside the Quran"}).click();
+  await expect(page).toHaveURL(/turath\/reading\/leghaei-fingerprints/);
   await expect(page.locator(".passage-comparison")).toHaveCount(0);
  });
 }

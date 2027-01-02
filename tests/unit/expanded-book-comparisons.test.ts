@@ -61,6 +61,14 @@ const cases=[
  ["wofis-jawad", "https://thaqalayn.com/hadith/1/4/73/13", "confessional enumeration"],
  ["rizvi-prophet", "https://sunnah.com/bukhari:3", "not sermon 192"],
  ["sabouri-medina", "https://sunnah.com/bukhari:3698", "does not present a complete roster"],
+ ["light-within-practice","https://sunnah.com/bukhari:2620","not two chains of a single event"],
+ ["makarem-belief","https://thaqalayn.com/hadith/2/1/51/1","does not itself provide a roster"],
+ ["amini-just-leader","https://thaqalayn.com/hadith/1/1/0/21","not a demonstrated manuscript change"],
+ ["amini-accounting","https://thaqalayn.com/hadith/2/1/203/2","not an independent immediate route"],
+ ["shining-sun-abasa","https://sunnah.com/tirmidhi:3331","cannot establish ʿUthmān’s identity"],
+ ["shomali-wilayah-witness","https://thaqalayn.com/hadith/1/4/9/4","not an exhaustive roster"],
+ ["khalfan-physicians","https://sunnah.com/bukhari:5678","not a clinical trial"],
+ ["nuri-names","https://sunnah.com/abudawud:4282","not a compilation of 182 independent chains"],
 ] as const;
 
 test("Selected expanded book comparisons preserve edition, exact witnesses, limits and reverse verse paths",()=>{
@@ -75,8 +83,8 @@ test("Selected expanded book comparisons preserve edition, exact witnesses, limi
   assert.ok(r.sources.every(x=>x.url.startsWith("https://")&&x.locator&&x.name),id);
   for(const v of g.verses)assert.ok(guideComparisonsByVerse.get(v)?.some(x=>x.href===guidePath(g)),id+" "+v);
  }
- assert.equal(Object.keys(closeReadings.guides).length,102);
- assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,78);
+ assert.equal(Object.keys(closeReadings.guides).length,110);
+ assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,86);
  assert.equal(originals.filter(x=>closeReadings.guides[x.id]).length,22);
- assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,56);
+ assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,64);
 });
