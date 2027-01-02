@@ -16,6 +16,8 @@ import {studies as themes} from "./theme-studies";
 import {chapters} from "./chapters";
 import reportContextNotes from "./report-context-tafsir.json";
 import biographyContextNotes from "./biography-context-tafsir.json";
+import calendarContextNotes from "./calendar-context-tafsir.json";
+import {observances} from "./prophet-observances";
 import notes from "./tafsir-readings.json";
 import imamNotes from "./imam-tafsir-readings.json";
 import imamContextNotes from "./imam-context-tafsir.json";
@@ -36,7 +38,13 @@ export interface CloseReading {
  related?:{label:string;href:string}[];
  supplementalContext?:{id:string;checked:string;note:string}[];
 }
-export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes,...prophetContextNotes,...narrativeContextNotes,...reportContextNotes,...biographyContextNotes};
+export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes,...prophetContextNotes,...narrativeContextNotes,...reportContextNotes,...biographyContextNotes,...calendarContextNotes};
+// Calendar associations give context, not an identification of an occasion of revelation or proof of a date.
+for(const occasion of observances)for(const ref of occasion.verses??[]){
+ const note=notesByVerse[ref];
+ const href="/calendar/readings/?event="+encodeURIComponent(occasion.id);
+ if(note&&!note.related?.some(x=>x.href===href))notesByVerse[ref]={...note,related:[...(note.related??[]),{label:"Calendar context · "+occasion.title,href}]};
+}
 // Focal story links are editorial navigation, not reports on the occasion of revelation.
 // Explicitly map both pre-existing biography slugs rather than returning a broken link.
 for(const story of quranStories){

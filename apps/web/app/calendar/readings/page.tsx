@@ -2,6 +2,7 @@ import Link from "next/link";
 import {dates,linkedDate} from "../../../lib/calendar-index";
 import {calendarCoverage} from "../../../lib/calendar-crosswalk";
 import Calendar from "./reader";
+import {notesByVerse} from "../../../lib/verse-evidence";
 import "./calendar.css";
 
 export const metadata={
@@ -9,7 +10,12 @@ export const metadata={
  description:"Browse Hijri months, examine alternative dates and follow commemorations into the Quran, biographies and historical evidence.",
  alternates:{canonical:"/calendar/readings/"}
 };
-const entries=dates.map(linkedDate);
+// Add a distinct direct link to the comparative note without replacing the Quran reader link.
+const entries=dates.map(item=>{
+ const entry=linkedDate(item);
+ const comparisons=(item.verses??[]).filter(ref=>notesByVerse[ref]).map(ref=>({text:"Comparative tafsir · "+ref+" · "+notesByVerse[ref].title,href:"/quran/"+ref.replace(":","/")+"/#tafsir"}));
+ return {...entry,links:[...entry.links,...comparisons]};
+});
 type Props={searchParams:Promise<Record<string,string|string[]|undefined>>};
 export default async function CalendarPage({searchParams}:Props){
  const input=await searchParams;
