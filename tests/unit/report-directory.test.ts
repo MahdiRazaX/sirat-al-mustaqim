@@ -523,9 +523,9 @@ test("Two Trusts, estate and consultation audits identify the displayed routes a
  assert.deepEqual(findReports("٢٨/١/٣٣/١","Twelver Shia","thaqalayn","notes").map(r=>r.id),["thaqalayn-28-1-33-1"]);
  assert.deepEqual(findReports("٤٢٤٠","Sunni","fadak","notes").map(r=>r.id),["bukhari-4240"]);
  assert.equal(reports.length,244);
- assert.equal(new Set([...readings.keys(),...transmissionAudits.keys()]).size,209);
- assert.equal(reports.filter(r=>r.routes.length).length,223);
- assert.equal(reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator)).length,127);
+ assert.equal(new Set([...readings.keys(),...transmissionAudits.keys()]).size,217);
+ assert.equal(reports.filter(r=>r.routes.length).length,229);
+ assert.equal(reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator)).length,133);
  assert.equal(reports.filter(hasGradingAttribution).length,206);
 });
 
@@ -546,3 +546,23 @@ test("Two Trusts, estate and consultation audits identify the displayed routes a
  assert.deepEqual(findReports("٢٨/١/٢٢/٨","Twelver Shia","","chains").map(x=>x.id),["thaqalayn-28-1-22-8"]);
  });
 
+test("Prayer leadership, the requested writing and the family invitation have distinct scope and witnesses",()=>{
+ const ids=["bukhari-678","bukhari-687","muslim-418a","thaqalayn-3-4-56-7","muslim-2387","bukhari-4431","ahmad-1371","ahmad-883"];
+ for(const id of ids){
+  const r=byId.get(id)!,a=r.audit!;
+  assert.ok(a?.arabicLocator&&a.test&&r.routes.length,id);
+  assert.equal(a.sources[0].url,r.url);
+  assert.ok(a.parallels.every(p=>p!==id&&byId.has(p)),id);
+  assert.ok(findReports(a.context.verse,"","","notes").some(x=>x.id===id),id);
+  assert.ok(notesByVerse[a.context.verse].related?.some(x=>x.href==="/turath/reports/"+id+"/"),id);
+ }
+ const audit=(id:string)=>byId.get(id)!.audit!;
+ assert.deepEqual(byId.get("bukhari-687")!.routes,byId.get("muslim-418a")!.routes);
+ assert.match(audit("muslim-418a").limit,/not create two independent primary witnesses/);
+ assert.match(audit("thaqalayn-3-4-56-7").grade!,/majhūl ka-l-ṣaḥīḥ.*al-Behbūdī.*ṣaḥīḥ/);
+ assert.match(audit("muslim-2387").limit,/intention to write, not the completed text/);
+ assert.match(audit("bukhari-4431").limit,/third instruction is not recoverable/);
+ assert.match(audit("ahmad-1371").grade!,/ḍaʿīf.*unknown standing/);
+ assert.match(audit("ahmad-883").limit,/qualifier fī ahlī/);
+ assert.equal(byId.get("ahmad-883")!.routes[0].at(-1),byId.get("ahmad-1371")!.routes[0].at(-1));
+});
