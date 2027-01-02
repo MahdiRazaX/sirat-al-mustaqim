@@ -1,0 +1,20 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {arabicReportChecks} from "../../apps/web/lib/arabic-report-checks";
+import {reportKey} from "../../apps/web/lib/report-path";
+import {reports,byId,findReports} from "../../apps/web/lib/report-directory";
+test("Arabic wording checks retain the registered edition and are individually searchable",()=>{
+ assert.equal(arabicReportChecks.size,20);
+ for(const [id,a] of arabicReportChecks){
+  const r=byId.get(id)!;
+  assert.ok(r.audit||r.reading,id);
+  assert.equal(reportKey(a.source),id);
+  assert.match(a.locator,/\p{Script=Arabic}/u);
+  assert.ok(findReports(a.locator,"","","passages").some(x=>x.id===id),id);
+  assert.equal(r.arabicCheck,a);
+ }
+ assert.ok(reports.filter(r=>r.passage||r.audit?.arabicLocator||r.arabicCheck).length>=164);
+ assert.match(arabicReportChecks.get("thaqalayn-24-2-14-10")!.finding,/could not be reopened/);
+ assert.match(arabicReportChecks.get("tirmidhi-3733")!.finding,/weak/);
+ assert.match(arabicReportChecks.get("abudawud-4282")!.finding,/paternal-name/);
+});

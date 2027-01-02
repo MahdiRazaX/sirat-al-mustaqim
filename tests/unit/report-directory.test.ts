@@ -523,10 +523,10 @@ test("Two Trusts, estate and consultation audits identify the displayed routes a
  assert.deepEqual(findReports("٢٨/١/٣٣/١","Twelver Shia","thaqalayn","notes").map(r=>r.id),["thaqalayn-28-1-33-1"]);
  assert.deepEqual(findReports("٤٢٤٠","Sunni","fadak","notes").map(r=>r.id),["bukhari-4240"]);
  assert.equal(reports.length,244);
- assert.equal(new Set([...readings.keys(),...transmissionAudits.keys()]).size,217);
- assert.equal(reports.filter(r=>r.routes.length).length,229);
- assert.equal(reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator)).length,133);
- assert.equal(reports.filter(hasGradingAttribution).length,206);
+ assert.equal(new Set([...readings.keys(),...transmissionAudits.keys()]).size,244);
+ assert.equal(reports.filter(r=>r.routes.length).length,239);
+ assert.equal(reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator)).length,144);
+ assert.equal(reports.filter(hasGradingAttribution).length,209);
 });
 
  test("Context reports preserve exact Arabic source, named route limits and reciprocal reading links",()=>{
@@ -565,4 +565,65 @@ test("Prayer leadership, the requested writing and the family invitation have di
  assert.match(audit("ahmad-1371").grade!,/ḍaʿīf.*unknown standing/);
  assert.match(audit("ahmad-883").limit,/qualifier fī ahlī/);
  assert.equal(byId.get("ahmad-883")!.routes[0].at(-1),byId.get("ahmad-1371")!.routes[0].at(-1));
+});
+
+test("Early historical reports retain names, independent witnesses and ungraded attributed sermons",()=>{
+ const ids=["bukhari-2704","bukhari-3181","bukhari-3748","bukhari-447","bukhari-7100","thaqalayn-32-1-156-3","thaqalayn-32-2-58-362"];
+ for(const id of ids){
+  const r=byId.get(id)!;const a=r.audit!;
+  assert.ok(a?.arabicLocator&&a.test,id);
+  assert.equal(a.sources[0].url,r.url);
+  assert.ok(a.parallels.every(p=>p!==id&&byId.has(p)),id);
+  assert.ok(findReports(a.context.verse,"","","notes").some(x=>x.id===id),id);
+  assert.ok(notesByVerse[a.context.verse].related?.some(x=>x.href==="/turath/reports/"+id+"/"),id);
+ }
+ assert.match(byId.get("bukhari-2704")!.audit!.finding,/Abū Bakrah.*Abu Bakr/);
+ assert.match(byId.get("bukhari-447")!.audit!.limit,/not evidence of deliberate alteration/);
+ assert.match(byId.get("bukhari-3748")!.audit!.limit,/separate cloak narration/);
+ for(const id of ids.slice(5)){
+  assert.equal(byId.get(id)!.routes.length,0);
+  assert.equal(byId.get(id)!.audit!.grade,undefined);
+  assert.equal(hasGradingAttribution(byId.get(id)!),false);
+ }
+});
+
+test("Completion and throne verse reports keep the quoted verse and common witnesses explicit",()=>{
+ const ids=["bukhari-3706","bukhari-4350","bukhari-4606","bukhari-45","bukhari-4066","muslim-810","abudawud-1460"];
+ for(const id of ids){
+  const r=byId.get(id)!;const a=r.audit!;
+  assert.ok(a?.arabicLocator&&a.test&&r.routes.length,id);
+  assert.equal(a.sources[0].url,r.url);
+  assert.ok(a.parallels.every(p=>p!==id&&byId.has(p)),id);
+  assert.ok(findReports(a.context.verse,"","","notes").some(x=>x.id===id),id);
+  assert.ok(notesByVerse[a.context.verse].related?.some(x=>x.href==="/turath/reports/"+id+"/"),id);
+ }
+ const a=byId.get("bukhari-4606")!.audit!;
+ assert.equal(a.context.verse,"5:3");
+ assert.ok(a.relatedVerses?.includes("5:67"));
+ assert.match(a.limit,/not a quoted revelation of 5:67/);
+ assert.deepEqual(byId.get("bukhari-4606")!.routes[0].slice(-3),byId.get("bukhari-45")!.routes[0].slice(-3));
+ assert.deepEqual(byId.get("muslim-810")!.routes[0].slice(-4),byId.get("abudawud-1460")!.routes[0].slice(-4));
+ assert.match(byId.get("abudawud-1460")!.audit!.grade!,/Al-Albānī.*ṣaḥīḥ/);
+});
+
+test("Every registered locator now has an individual reading; quotation and related verse remain distinct",()=>{
+ const ids=["thaqalayn-2-1-148-7","bihar-43-261","thaqalayn-29-1-30-1","thaqalayn-27-1-30-6","thaqalayn-34-1-22-1","thaqalayn-9-3-40-1","bukhari-1393","bukhari-50","bukhari-6013","bukhari-6530","bukhari-6565","muslim-2907a","thaqalayn-11-2-6-10"];
+ for(const id of ids){
+  const r=byId.get(id)!,a=r.audit!;
+  assert.ok(a?.arabicLocator&&a.test&&r.routes.length,id);
+  assert.equal(a.sources[0].url,r.url);
+  assert.ok(a.parallels.every(p=>p!==id&&byId.has(p)),id);
+  assert.ok(findReports(a.context.verse,"","","notes").some(x=>x.id===id),id);
+  assert.ok(notesByVerse[a.context.verse].related?.some(x=>x.href==="/turath/reports/"+id+"/"),id);
+ }
+ assert.equal(reports.filter(r=>!r.reading&&!r.audit).length,0);
+ assert.equal(byId.get("bukhari-50")!.audit!.context.verse,"31:34");
+ assert.ok(byId.get("bukhari-50")!.audit!.relatedVerses?.includes("7:187"));
+ assert.equal(byId.get("bukhari-6530")!.audit!.context.verse,"22:2");
+ assert.ok(byId.get("bukhari-6530")!.audit!.relatedVerses?.includes("27:83"));
+ assert.match(byId.get("thaqalayn-11-2-6-10")!.audit!.finding,/302 AH.*230 AH/);
+ assert.match(byId.get("thaqalayn-34-1-22-1")!.audit!.grade!,/Al-Behbūdī.*ṣaḥīḥ.*p. 25/);
+ assert.match(byId.get("bihar-43-261")!.audit!.finding,/registered Misbah locator was unavailable/);
+ assert.ok(byId.get("bihar-43-261")!.audit!.sources.some(x=>x.url==="https://books.rafed.net/view/972/page/261"));
+ for(const id of ["bihar-43-261","thaqalayn-29-1-30-1","thaqalayn-27-1-30-6","thaqalayn-9-3-40-1","thaqalayn-11-2-6-10"])assert.equal(byId.get(id)!.audit!.grade,undefined);
 });

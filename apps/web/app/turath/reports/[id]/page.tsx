@@ -47,6 +47,12 @@ export default async function Report({params}:Props){
     {note?<div className="rr-pair"><section><h2>What it supports</h2><p>{note.finding}</p></section>
       <section><h2>Where the argument stops</h2><p>{note.limit}</p></section></div>:
       <p>{r.passage?.summary||r.note||"This record locates the source. A close reading of this passage has yet to be added here."}</p>}
+    {r.arabicCheck&&<section aria-label="Arabic wording check" id="arabic-check">
+      <h2>Arabic wording check</h2><p>Find in Arabic · <bdi lang="ar" dir="rtl">{r.arabicCheck.locator}</bdi></p>
+      <p>{r.arabicCheck.finding}</p><nav><a href={r.arabicCheck.source}>Checked source edition ↗</a>
+        {r.arabicCheck.alternate&&<a href={r.arabicCheck.alternate.url}>{r.arabicCheck.alternate.label} ↗</a>}</nav>
+      <p className="rr-fine">Original AI comparison · {r.arabicCheck.checked} · Digital wording only; individual grades and edition witnesses remain distinct.</p>
+    </section>}
     <section><h2>Transmission</h2>
       {r.routes.length?<><p>Selected links run from later transmitters toward the attributed speaker or witness. Highlighted names identify overlap within the displayed routes or with a comparison below.</p>
         <Chain row={r} marks={marks}/></>:<p>No chain has been mapped for this record. Its independence remains unassessed here.</p>}
