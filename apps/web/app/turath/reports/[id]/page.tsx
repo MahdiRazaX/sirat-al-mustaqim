@@ -4,7 +4,7 @@ import comparisonsIndex from "../../../../lib/witnesses.json";
 import {witnessPath} from "../../../../lib/witness-path";
 import Link from "next/link";
 import {notFound} from "next/navigation";
-import {byId,reports,type ReportPage} from "../../../../lib/report-directory";
+import {byId,reports,hasArabicPassage,hasGradingAttribution,type ReportPage} from "../../../../lib/report-directory";
 import {reportPath} from "../../../../lib/report-path";
 import {biographyPath} from "../../../../lib/people-directory";
 import {readerURL} from "../../../../lib/quran-reference";
@@ -57,6 +57,11 @@ export default async function Report({params}:Props){
       {r.routes.length?<><p>Selected links run from later transmitters toward the attributed speaker or witness. Highlighted names identify overlap within the displayed routes or with a comparison below.</p>
         <Chain row={r} marks={marks}/></>:<p>No chain has been mapped for this record. Its independence remains unassessed here.</p>}
       <p><b>Grading and attribution</b> · {grade||"No individual grade recorded here."}</p>
+      {(!r.routes.length||!hasArabicPassage(r)||!hasGradingAttribution(r))&&<nav aria-label="Documentation still to check">
+        {!r.routes.length&&<Link href="/turath/reports/?level=missing-chains#reports-found">Other records without mapped routes</Link>}
+        {!hasArabicPassage(r)&&<Link href="/turath/reports/?level=missing-passages#reports-found">Other records without Arabic passage checks</Link>}
+        {!hasGradingAttribution(r)&&<Link href="/turath/reports/?level=missing-grades#reports-found">Other records without named attribution</Link>}
+      </nav>}
     </section>
     {!!parallel.length&&<section><h2>Compare the accounts</h2>
       <p>Compare the wording, speaker and occasion. Unmarked routes may still depend on each other.</p>

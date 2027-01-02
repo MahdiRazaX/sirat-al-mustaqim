@@ -31,6 +31,14 @@ const cases=[
  ["pooya-unseen", "https://sunnah.com/bukhari:50", "not possession", "6:59"],
  ["golpaygani-unseen", "https://thaqalayn.com/hadith/39/2/31/19", "not two independent witnesses", "2:3"],
  ["mutahhari-unseen", "https://thaqalayn.com/hadith/2/1/14/5", "does not establish identical doctrines", "49:14"],
+ ["bashvi-mubahalah", "https://sunnah.com/tirmidhi:2999", "selection in the encounter", "3:61"],
+ ["qazwini-household", "https://sunnah.com/tirmidhi:3787", "contrary exegetical witness", "33:33"],
+ ["rizvi-vicegerency", "https://thaqalayn.com/hadith/1/4/2/2", "theological necessity argument", "2:124"],
+ ["jalali-household", "https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir", "shared tradition", "11:73"],
+ ["masoud-cloak", "https://sunnah.com/tirmidhi:3787", "expanded wording", "33:33"],
+ ["shahba-cloak", "https://sunnah.com/tirmidhi:3787", "complete compiler-to-Jābir chain", "33:33"],
+ ["encyclopedia-household", "https://sunnah.com/muslim:2408a", "Zayd’s subsequent definition", "33:33"],
+ ["tijani-imamate", "https://thaqalayn.com/hadith/1/4/2/2", "unnamed link", "2:124"],
 ] as const;
 
 for(const width of [390,1440]){
@@ -38,8 +46,8 @@ for(const width of [390,1440]){
   await page.setViewportSize({width,height:855});
   test.setTimeout(210000);
   await page.goto("/turath/books/?review=compared");
-  await expect(page.getByLabel("Book comparison coverage")).toContainText("54 of 100 original and expanded book guides");
-  await expect(page.locator(".tc-card")).toHaveCount(54);
+  await expect(page.getByLabel("Book comparison coverage")).toContainText("62 of 100 original and expanded book guides");
+  await expect(page.locator(".tc-card")).toHaveCount(62);
   for(const [id,url,phrase,verse] of cases){
    await page.goto("/turath/reading/"+id+"/");
    const c=page.locator(".passage-comparison");
