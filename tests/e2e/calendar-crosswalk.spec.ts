@@ -51,3 +51,28 @@ for(const width of [390,1440])test("calendar historical readings and final-day v
   await expect(page).toHaveURL(new RegExp("/calendar/"+id+"/$"));
  }
 });
+
+for(const width of [390,1440])test("calendar devotional and pilgrimage routes at "+width,async({page})=>{
+ test.setTimeout(60000);
+ await page.setViewportSize({width,height:820});
+ for(const [id,source,verse] of [
+  ["ziyarat-ashura","Kāmil al-Ziyārāt 2/71/1","20/109"],
+  ["ziyarat-arbaeen","Tahdhīb al-aḥkām","16/44"],
+  ["ziyarat-husayn-shaban","Kāmil al-Ziyārāt 2/72/1","39/53"],
+  ["dua-arafah","Mustadrak al-wasāʾil","16/78"],
+  ["tarwiyah","Al-Kāfī 4/3/157/1","2/197"],
+  ["tashriq","Ṣaḥīḥ Muslim 1141b","2/203"],
+ ]){
+  await page.goto("/calendar/"+id+"/");
+  const compare=page.getByRole("region",{name:"Connected calendar comparison"});
+  await compare.locator('a[href*="event='+id+'"]').click();
+  await expect(page).toHaveURL(new RegExp("event="+id));
+  const annual=page.getByRole("region",{name:"Annual calendar comparison"});
+  await annual.getByText("Sources and limits").click();
+  await expect(annual.getByRole("link",{name:new RegExp(source)})).toBeVisible();
+  await expect(page.locator(".hc-reading a[href='/quran/"+verse+"/']")).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+  await annual.locator('a[href="/calendar/'+id+'/"]').click();
+  await expect(page).toHaveURL(new RegExp("/calendar/"+id+"/$"));
+ }
+});
