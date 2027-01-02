@@ -17,6 +17,9 @@ import {chapters} from "./chapters";
 import reportContextNotes from "./report-context-tafsir.json";
 import biographyContextNotes from "./biography-context-tafsir.json";
 import calendarContextNotes from "./calendar-context-tafsir.json";
+import prophetEvidenceNotes from "./prophet-evidence-tafsir.json";
+import {evidenceItems} from "./prophet-evidence";
+import {readingPaths} from "./prophet-paths";
 import {observances} from "./prophet-observances";
 import notes from "./tafsir-readings.json";
 import imamNotes from "./imam-tafsir-readings.json";
@@ -38,7 +41,15 @@ export interface CloseReading {
  related?:{label:string;href:string}[];
  supplementalContext?:{id:string;checked:string;note:string}[];
 }
-export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes,...prophetContextNotes,...narrativeContextNotes,...reportContextNotes,...biographyContextNotes,...calendarContextNotes};
+export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes,...prophetContextNotes,...narrativeContextNotes,...reportContextNotes,...biographyContextNotes,...calendarContextNotes,...prophetEvidenceNotes};
+// A connection leads to the particular evidence question, never to a claim that
+// a prophet's narrative refers to a later historical event or proves a report.
+for(const evidence of evidenceItems)for(const ref of evidence.verses){
+ const note=notesByVerse[ref];
+ const path=readingPaths.find(p=>p.evidence.includes(evidence.id));
+ const href="/prophets/husayn/?"+(path?"path="+path.id+"&":"")+"evidence="+evidence.id+"#"+evidence.id;
+ if(note&&!note.related?.some(x=>x.href===href))notesByVerse[ref]={...note,related:[...(note.related??[]),{label:evidence.kind+" · "+evidence.title,href}]};
+}
 // Calendar associations give context, not an identification of an occasion of revelation or proof of a date.
 for(const occasion of observances)for(const ref of occasion.verses??[]){
  const note=notesByVerse[ref];

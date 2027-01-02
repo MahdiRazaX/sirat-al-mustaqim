@@ -98,7 +98,7 @@ export const evidenceItems:EvidenceItem[]=[
  },
  {
   id:"PH-ADM-01",kind:"Thematic comparison",title:"Restraint is not the same as refusing self-defence",verses:["5:27","5:28","5:29"],
-  reading:"In 5:28 one son of Ādam refuses to respond to the threat of murder in kind because he fears God. Ibn Kathīr reads this as pious restraint and relates it to reports about civil strife. Nūr al-Qurʾān distinguishes refusing to commit murder from relinquishing legitimate self-defence. The two readings give a useful distinction for studying the ethical choices of al-Ḥusayn and his companions.",
+  reading:"In 5:28 one son of Ādam refuses to respond to the threat of murder in kind because he fears God. Ibn Kathīr reads this as pious restraint and relates it to reports about civil strife. Nūr al-Qurʾān emphasizes that the refusal to murder comes from reverence for God rather than inability. Distinguishing this refusal from relinquishing legitimate self-defence is an editorial question, not an explicit ruling in that commentary. The two readings give a useful distinction for studying the ethical choices of al-Ḥusayn and his companions.",
   limit:"The Quran does not name either son here, nor does it identify the events of Karbala. The comparison is editorial, not a report that al-Ḥusayn interpreted this verse. A command to abstain from murder cannot by itself settle the law of self-defence or each historical action.",
   sources:[["Ibn Kathīr · abridged English · 5:27–31","https://quran.com/5:28/tafsirs/en-tafisr-ibn-kathir"],["Nūr al-Qurʾān · 5:28","https://thaqalayn.com/quran/5/28"],["Mizan · The companions’ choice","/mizan/companions-choice/"]]
  },

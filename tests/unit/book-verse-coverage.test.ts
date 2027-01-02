@@ -11,7 +11,7 @@ test("All 100 current book guides have a direct close reading at each of 110 dis
  const distinct=new Set(all.flatMap(g=>g.verses));
  assert.equal(distinct.size,110);
  for(const g of all)for(const ref of g.verses)assert.ok(notesByVerse[ref],g.id+" "+ref);
- assert.equal(Object.keys(notesByVerse).length,338);
+ assert.equal(Object.keys(notesByVerse).length,358);
  for(const ref of refs){
   const n=added[ref];
   assert.equal(n.checked,"2027-01-02");

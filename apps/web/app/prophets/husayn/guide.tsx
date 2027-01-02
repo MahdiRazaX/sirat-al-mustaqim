@@ -16,15 +16,17 @@ const groups=[
  {label:"Across the stories",items:themes}
 ];
 
-export default function Guide({initial,names}:{initial:string;names:Record<string,string>}){
+export default function Guide({initial,focus,names,covered}:{initial:string;focus:string;names:Record<string,string>;covered:string[]}){
  const [path,setPath]=useState(readingPaths.some(p=>p.id===initial)?initial:"");
  const [kind,setKind]=useState("");
+ const [selected,setSelected]=useState(focus);
  const current=readingPaths.find(p=>p.id===path);
  const rows=evidenceItems.filter(e=>(!current||current.evidence.includes(e.id))&&(!kind||kind===e.kind));
  const choices=categories.filter(k=>!current||evidenceItems.some(e=>e.kind===k&&current.evidence.includes(e.id)));
  function choose(id:string){
   setPath(id);
   setKind("");
+  setSelected("");
   window.history.replaceState(window.history.state,"","/prophets/husayn/"+(id?"?path="+id:""));
  }
  return <>
@@ -66,11 +68,11 @@ export default function Guide({initial,names}:{initial:string;names:Record<strin
     {current.id==="salih"&&<p className="hg-pending">The separate account of a calf in a prayer attributed to al-Ḥusayn is examined in the illustrated book. Its precise wording and chain remain open.</p>}
     {!rows.length&&<p className="hg-pending">Open research question. No specific transmitted connection to al-Ḥusayn is established here.</p>}
     </section>}
-    {rows.map((e,i)=><details className="hg-item" key={e.id} open={i===0}>
+    {rows.map((e,i)=><details className="hg-item" id={e.id} key={e.id} open={selected?selected===e.id:i===0}>
      <summary><span className="prophet-label">{e.kind} · {e.verses[0]}</span><span>{e.title}</span></summary>
      <div>
       <p>{e.reading}</p>
-      <nav className="prophet-links" aria-label={"Quran references for "+e.title}>{e.verses.map(v=><Link key={v} prefetch={false} href={"/quran/"+v.replace(":","/")+"/"}>Quran {v} →</Link>)}</nav>
+      <nav className="prophet-links" aria-label={"Quran references for "+e.title}>{e.verses.flatMap(v=>[<Link key={v} prefetch={false} href={"/quran/"+v.replace(":","/")+"/"}>Quran {v} →</Link>,...(covered.includes(v)?[<Link key={v+"-tafsir"} prefetch={false} href={"/quran/"+v.replace(":","/")+"/#tafsir"}>Tafsir {v} →</Link>]:[])])}</nav>
       <p className="hg-limit"><b>What remains open</b> {e.limit}</p>
       <p className="prophet-label">Sources and related reading</p>
       <ul>{e.sources.map(([label,url])=><li key={url}>{url.startsWith("/")?<Link prefetch={false} href={url}>{label} →</Link>:<a href={url}>{label} ↗</a>}</li>)}</ul>

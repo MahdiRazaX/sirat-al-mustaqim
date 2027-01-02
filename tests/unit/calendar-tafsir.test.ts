@@ -31,7 +31,7 @@ test("Eight calendar-linked standalone readings have individual commentary, prec
   assert.ok(n.related?.some(l=>l.href==="/calendar/"+event+"/"),ref);
   assert.equal(verseIndex().filter(x=>x.ref===ref&&x.note).length,1,ref);
  }
- assert.equal(verseIndex().filter(x=>x.note).length,338);
+ assert.equal(verseIndex().filter(x=>x.note).length,358);
  assert.equal(verseIndex().flatMap(x=>x.questions).length,100);
  assert.match(notesByVerse["7:180"].shia,/majhūl/);
  assert.match(notesByVerse["59:24"].shia,/same/);

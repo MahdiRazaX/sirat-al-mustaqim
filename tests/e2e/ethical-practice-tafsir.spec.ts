@@ -4,7 +4,7 @@ for(const width of [390,1440])test("Ethical practice: direct commentary route at
  test.setTimeout(150000);
  await page.setViewportSize({width,height:855});
  await page.goto("/quran/tafsir/");
- await expect(page.locator(".taf-coverage")).toContainText("338 in-context close readings");
+ await expect(page.locator(".taf-coverage")).toContainText("358 in-context close readings");
  await expect(page.getByRole("heading",{name:"Ethical conduct · patience, prayer and responsibility"})).toBeVisible();
  for(const ref of cases){
   const path="/quran/"+ref.replace(":","/")+"/#tafsir";
