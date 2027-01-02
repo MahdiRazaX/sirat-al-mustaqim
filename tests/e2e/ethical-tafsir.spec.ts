@@ -13,7 +13,7 @@ for(const width of [390,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("220 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("228 in-context close readings");
   for(const [ref,source,limit] of cases){
    if(process.env.SIRAT_EMPTY_EDITION==="1")continue;
    await page.goto("/quran/"+ref.replace(":","/")+"/#tafsir");

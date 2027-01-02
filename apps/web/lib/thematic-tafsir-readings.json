@@ -2297,5 +2297,435 @@
         "href": "/timeline/household/baqir/"
       }
     ]
+  },
+  "9:36": {
+    "checked": "2027-01-01",
+    "title": "Twelve months, four sacred months, and a separate chronological epoch",
+    "context": "The verse specifies a twelve-month order and four sacred months and condemns wrongdoing. The following verse criticises moving the restrictions between months. The verse itself does not enumerate the four names or designate the first civil month or establish the year numbering.",
+    "sunni": "Ibn Kathīr distinguishes the four from a pre-Islamic group said to recognise eight. His section on the sacred months cites the Prophetic enumeration of three consecutive months and Rajab; Bukhārī 3197 supplies a connected route through Ibn Sīrīn, the son of Abū Bakrah, and Abū Bakrah.",
+    "shia": "Nūr reads the calendar restriction as fixed rather than changeable by custom and understands the latter clause in relation to aggression against the community. Al-Faqīh 35/3/112/3 attributes three consecutive sacred months and Rajab to an Imam without naming a complete chain in the entry; Behbūdī did not include it in Ṣaḥīḥ al-Faqīh.",
+    "test": "The reported identification overlaps, but the Faqīh wording associates pilgrimage and Rajab with the sacred months and does not independently name all three. Neither supplies the civil epoch or first month; Bukhārī 3934 separately concerns the migration epoch. Nūr’s astronomical illustration is not a precise equivalence of lunar and solar years. The historical conflict language is not a general license to harm present-day religious communities.",
+    "editionNote": "Direct digital commentary passages; report grades are attributed to their named evaluators, not new scholarly grades. Print collation remains open.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "9:36 · focal commentary",
+        "url": "https://quran.com/9:36/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 6 · At-Tawbah 36–37 · calendar restriction and postponement",
+        "url": "https://al-islam.org/book/export/html/29255"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English, Sunnah.com",
+        "locator": "3197 · Abū Bakrah via his son and Ibn Sīrīn; four months",
+        "url": "https://sunnah.com/bukhari:3197"
+      },
+      {
+        "name": "Al-Ṣadūq · Man lā yaḥḍuruhu al-faqīh · Thaqalayn",
+        "locator": "35/3/112/3 · Imam attribution; incomplete displayed chain; Behbūdī not included",
+        "url": "https://thaqalayn.com/hadith/35/3/112/3"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English, Sunnah.com",
+        "locator": "3934 · Sahl ibn Saʿd; migration epoch",
+        "url": "https://sunnah.com/bukhari:3934"
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare Quran 9:37",
+        "href": "/quran/9/37/#tafsir"
+      },
+      {
+        "label": "Compare Quran 2:197",
+        "href": "/quran/2/197/#tafsir"
+      },
+      {
+        "label": "Historical and devotional new year",
+        "href": "/calendar/new-year/"
+      }
+    ]
+  },
+  "2:185": {
+    "checked": "2027-01-01",
+    "title": "Ramadan, revelation and completing the actual month",
+    "context": "Following 2:183–184, this verse names Ramaḍān and connects it with revelation, guidance and fasting. It repeats the alternative days for illness or travel and gives ease and gratitude as governing themes. The verse is not a calendar calculation or a specification of witness numbers for the new moon.",
+    "sunni": "Ibn Kathīr discusses the revelation of the Quran in Ramaḍān, the obligation for those present and the exceptions. His section on ease cites a general instruction from Anas about avoiding hardship; it does not make every report about calendars a statement of the verse itself.",
+    "shia": "Nūr treats the repeated dispensation as significant, including the legal view that the exemption is itself a duty when its conditions apply. In Tahdhīb 44/2/2/21, Hārūn ibn Ḥamzah reports al-Ṣādiq accepting a completed 29-day month when marked by sightings. Al-Ghaffārī calls this apparently sound (4:215), Behbūdī sound (p. 350).",
+    "test": "Bukhārī 1909 (Abū Hurayrah via Muḥammad ibn Ziyād) addresses sighting and completing thirty days of Shaʿbān if obscured; the Tahdhīb report addresses the completed fasting month. They are different propositions, with a separate Faqīh report through Muḥammad ibn Qays and al-Bāqir attributing end-of-month guidance to ʿAlī (Behbūdī not included). These do not settle all modern local sighting disputes or individual religious rulings.",
+    "editionNote": "Direct digital commentary passages; report grades are attributed to their named evaluators, not new scholarly grades. Print collation remains open.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "2:185 · focal commentary",
+        "url": "https://quran.com/2:185/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 2 · section 23 · 2:185",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-2/section-23-fasting-during-ramadan-rights-property"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English, Sunnah.com",
+        "locator": "1909 · Abū Hurayrah; sighting and obscured Shaʿbān",
+        "url": "https://sunnah.com/bukhari:1909"
+      },
+      {
+        "name": "Al-Ṭūsī · Tahdhīb al-aḥkām · Thaqalayn",
+        "locator": "44/2/2/21 · Hārūn ibn Ḥamzah; Ghaffārī apparently ṣaḥīḥ 4:215; Behbūdī ṣaḥīḥ p. 350",
+        "url": "https://thaqalayn.com/hadith/44/2/2/21"
+      },
+      {
+        "name": "Al-Ṣadūq · Man lā yaḥḍuruhu al-faqīh · Thaqalayn",
+        "locator": "35/2/15/4 · Muḥammad ibn Qays, al-Bāqir, ʿAlī; Behbūdī not included",
+        "url": "https://thaqalayn.com/hadith/35/2/15/4"
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare Quran 2:183",
+        "href": "/quran/2/183/#tafsir"
+      },
+      {
+        "label": "Compare Quran 2:187",
+        "href": "/quran/2/187/#tafsir"
+      },
+      {
+        "label": "Opening of Ramadan",
+        "href": "/calendar/ramadan/"
+      },
+      {
+        "label": "Al-Ṣaḥīfah · prayer 44",
+        "href": "/turath/reading/sahifa-44/"
+      }
+    ]
+  },
+  "2:197": {
+    "checked": "2027-01-01",
+    "title": "Pilgrimage season and the purpose of its restrictions",
+    "context": "This verse follows the rites and restrictions in 2:196. It locates pilgrimage within known months and places restraint, avoidance of disputation and provision within the practice of piety. It does not name day eight or prescribe its movements in its own wording.",
+    "sunni": "Ibn Kathīr reviews a report attributed to Ibn ʿAbbās on entering iḥrām during the pilgrimage months, and a more reliable statement attributed to Jābir rather than to the Prophet. He records the first ten days of Dhū al-Ḥijjah alongside the two preceding months, citing the Ibn ʿUmar report and Ibn Jarīr’s preference.",
+    "shia": "Nūr identifies Shawwāl, Dhū al-Qaʿdah and the initial ten days of Dhū al-Ḥijjah, distinguishing phases of the ritual, and interprets preparation in material and moral terms. Al-Kāfī 4/3/157/1 through Muʿāwiyah ibn ʿAmmār gives specific Tarwiyah instructions from al-Ṣādiq; Majlisī ḥasan ka-l-ṣaḥīḥ, Behbūdī ṣaḥīḥ.",
+    "test": "Muslim 1218a recounts the pilgrimage via Jaʿfar, his father and Jābir, a distinct route from Muʿāwiyah ibn ʿAmmār to Jaʿfar. The latter is an Imam’s instruction, the former Jābir’s narrative. Neither is a second Quranic text or independently establishes an identical entire legal code. Compare the season definition with the actual day-specific rites.",
+    "editionNote": "Direct digital commentary passages; report grades are attributed to their named evaluators, not new scholarly grades. Print collation remains open.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "2:197 · focal commentary",
+        "url": "https://quran.com/2:197/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 2 · section 25 · 2:197",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-2/section-25-no-warfare-during-pilgrimage-months-warning-against-hypocrites"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English, Thaqalayn",
+        "locator": "4/3/157/1 · Muʿāwiyah ibn ʿAmmār; Majlisī ḥasan ka-l-ṣaḥīḥ; Behbūdī ṣaḥīḥ",
+        "url": "https://thaqalayn.com/hadith/4/3/157/1"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English, Sunnah.com",
+        "locator": "1218a · Jābir through Muḥammad al-Bāqir and Jaʿfar",
+        "url": "https://sunnah.com/muslim:1218a"
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare Quran 2:196",
+        "href": "/quran/2/196/#tafsir"
+      },
+      {
+        "label": "Compare Quran 2:203",
+        "href": "/quran/2/203/#tafsir"
+      },
+      {
+        "label": "Day of Tarwiyah",
+        "href": "/calendar/tarwiyah/"
+      },
+      {
+        "label": "Al-Ṣādiq · biography",
+        "href": "/timeline/household/sadiq/"
+      }
+    ]
+  },
+  "2:203": {
+    "checked": "2027-01-01",
+    "title": "Numbered days, departing early, and remembering God",
+    "context": "The concluding pilgrimage passage permits a shorter or longer stay under the condition of piety, and ends in accountability before God. It does not list day numbers in the Arabic itself. The date range for ritual practice and the commencing time of remembrance are distinct questions.",
+    "sunni": "Ibn Kathīr records the interpretation that the numbered days are 11–13 Dhū al-Ḥijjah, in contrast to the known days at the beginning of the month. He also records a four-day interpretation transmitted from Ibn ʿAbbās through Miqsam, including the sacrifice day, and explains remembrance across several ritual contexts.",
+    "shia": "Nūr explains the choice between departing after two or three days as the primary sense and also notes an interpretation concerning forgiveness after sincere pilgrimage. Al-Kāfī 4/3/196/1 treats remembrance from noon on the sacrifice day, distinguished by location; Majlisī is listed as ḥasan (digital Mirʾāt locator 8:208 still needs print collation); Behbūdī grades it ṣaḥīḥ.",
+    "test": "Muslim 1141a and 1141b both go back to Nubayshah al-Hudhalī; the additional remembrance wording is not a second Companion witness. The shared practice does not eliminate the day-10 versus 11–13 interpretive difference. A general reference to food and worship is not a substitute for the precise route and wording.",
+    "editionNote": "Direct digital commentary passages; report grades are attributed to their named evaluators, not new scholarly grades. Print collation remains open.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "2:203 · focal commentary",
+        "url": "https://quran.com/2:203/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 2 · section 25 · 2:203",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-2/section-25-no-warfare-during-pilgrimage-months-warning-against-hypocrites"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English, Thaqalayn",
+        "locator": "4/3/196/1 · Majlisī ḥasan; digital Mirʾāt locator 8:208 needs print collation; Behbūdī ṣaḥīḥ",
+        "url": "https://thaqalayn.com/hadith/4/3/196/1"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English, Sunnah.com",
+        "locator": "1141a · Nubayshah; days of eating and drinking",
+        "url": "https://sunnah.com/muslim:1141a"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English, Sunnah.com",
+        "locator": "1141b · same witness; remembrance wording",
+        "url": "https://sunnah.com/muslim:1141b"
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare Quran 2:197",
+        "href": "/quran/2/197/#tafsir"
+      },
+      {
+        "label": "Compare Quran 22:28",
+        "href": "/quran/22/28/#tafsir"
+      },
+      {
+        "label": "Days of Tashrīq",
+        "href": "/calendar/tashriq/"
+      }
+    ]
+  },
+  "7:180": {
+    "checked": "2027-01-01",
+    "title": "Divine names, invocation and the reported Ahl al-Bayt interpretation",
+    "context": "The verse instructs invocation using God’s beautiful names and warns against distortion of those names. It does not enumerate a list, identify the names with specified people, or furnish a complete theory of intercession in its own words.",
+    "sunni": "Ibn Kathīr cites the ninety-nine-names report from Abū Hurayrah and argues that God’s names are not limited to that number, pointing to the report of supplication invoking even undisclosed names. He reads the distortion clause in connection with attributing divine names to idols.",
+    "shia": "Nūr stresses ethical reflection of attributes within human limits and cites a report identifying the Ahl al-Bayt with the beautiful names in an interpretive sense. Al-Kāfī 1/3/23/4 has this direct attribution to al-Ṣādiq via Muʿāwiyah ibn ʿAmmār. The two upper transmitters converge at Aḥmad ibn Isḥāq and Saʿdān ibn Muslim; Majlisī calls the route majhūl (2:115), Behbūdī does not include it.",
+    "test": "The Sunni Abū Hurayrah report does not identify the names with the Imams; a separate Twelver account, 1/3/5/2, insists the names refer to the one divine reality and are not themselves objects of worship. The reported Imam association is a particular exegetical claim, not a direct Quranic identification or an authentication of Jawshan Kabīr. The theological interpretation and its disputed transmission must remain distinct.",
+    "editionNote": "Direct digital commentary passages; report grades are attributed to their named evaluators, not new scholarly grades. Print collation remains open.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "7:180 · focal commentary",
+        "url": "https://quran.com/7:180/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 6 · section 22 · 7:180",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-6/section-22-progeny-adam-will-bear-witness-against"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English, Sunnah.com",
+        "locator": "2736 · Abū Hurayrah through al-Aʿraj; ninety-nine names",
+        "url": "https://sunnah.com/bukhari:2736"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English, Thaqalayn",
+        "locator": "1/3/23/4 · Muʿāwiyah ibn ʿAmmār; Majlisī majhūl, Mirʾāt 2:115",
+        "url": "https://thaqalayn.com/hadith/1/3/23/4"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English, Thaqalayn",
+        "locator": "1/3/5/2 · Hishām ibn al-Ḥakam; Majlisī ḥasan, 1:303; Behbūdī not included",
+        "url": "https://thaqalayn.com/hadith/1/3/5/2"
+      },
+      {
+        "name": "Al-Kafʿamī · Al-Miṣbāḥ · Arabic digital edition",
+        "locator": "p. 247 · chapter 28 · opening of Jawshan Kabīr",
+        "url": "https://almntqim.com/١٣٩٩_المصباح-الكفعمي/٢٤٧_الصفحة"
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare Quran 59:24",
+        "href": "/quran/59/24/#tafsir"
+      },
+      {
+        "label": "Compare Quran 17:110",
+        "href": "/quran/17/110/#tafsir"
+      },
+      {
+        "label": "Jawshan Kabīr · calendar reading",
+        "href": "/calendar/dua-jawshan/"
+      },
+      {
+        "label": "Al-Ṣādiq · biography",
+        "href": "/timeline/household/sadiq/"
+      }
+    ]
+  },
+  "59:24": {
+    "checked": "2027-01-01",
+    "title": "Creation, form and the distinction between the names and the Named",
+    "context": "The final verse of al-Ḥashr continues the declaration of divine attributes in 59:22–23, adding three creation-related names and the glorification of God by creation. It is a statement of divine uniqueness, not a list of the full names or number of prayer repetitions.",
+    "sunni": "Ibn Kathīr distinguishes proportioning, bringing into existence and giving form. He links 82:8 and refers back to his interpretation of 7:180 regarding the beautiful names. The ninety-nine report cited again has the same Abū Hurayrah witness, not fresh corroboration.",
+    "shia": "Nūr similarly distinguishes origination from giving particular form and reads the divine attributes as unlimited. Al-Kāfī 1/3/5/2 and 1/3/16/2 both give the discussion between al-Ṣādiq and Hishām ibn al-Ḥakam about names referring to one reality; their displayed chains are the same, and Majlisī grades each ḥasan at 1:303 and 2:39 respectively.",
+    "test": "Those two occurrences are not independent witnesses. The distinction resists reading the names as separately worshipped beings; it also guards against conflating the related Ahl al-Bayt interpretation of 7:180 with the plain wording at 59:24. Jawshan Kabīr uses the names devotionally; the verse does not establish its chain, hundred sections, or exclusive date.",
+    "editionNote": "Direct digital commentary passages; report grades are attributed to their named evaluators, not new scholarly grades. Print collation remains open.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "59:24 · focal commentary",
+        "url": "https://quran.com/59:24/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 18 · chapter 59 · 59:24",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-18/surah-al-hashr-chapter-59"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English, Thaqalayn",
+        "locator": "1/3/5/2 · Hishām; Majlisī ḥasan 1:303; Behbūdī not included",
+        "url": "https://thaqalayn.com/hadith/1/3/5/2"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English, Thaqalayn",
+        "locator": "1/3/16/2 · same chain; Majlisī ḥasan 2:39; Behbūdī not included",
+        "url": "https://thaqalayn.com/hadith/1/3/16/2"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English, Sunnah.com",
+        "locator": "2736 · Abū Hurayrah; names",
+        "url": "https://sunnah.com/bukhari:2736"
+      },
+      {
+        "name": "Al-Kafʿamī · Al-Miṣbāḥ · Arabic digital edition",
+        "locator": "p. 247 · chapter 28 · opening of Jawshan Kabīr",
+        "url": "https://almntqim.com/١٣٩٩_المصباح-الكفعمي/٢٤٧_الصفحة"
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare Quran 7:180",
+        "href": "/quran/7/180/#tafsir"
+      },
+      {
+        "label": "Compare Quran 82:8",
+        "href": "/quran/82/8/#tafsir"
+      },
+      {
+        "label": "Jawshan Kabīr · source limits",
+        "href": "/calendar/dua-jawshan/"
+      }
+    ]
+  },
+  "15:49": {
+    "checked": "2027-01-01",
+    "title": "The announcement of mercy alongside accountability",
+    "context": "After describing the security of the righteous in 15:45–48, the command to the Prophet addresses God’s servants with forgiveness and mercy. The next verse immediately announces punishment. Reading one alone omits the deliberate contrast in the adjacent text.",
+    "sunni": "Ibn Kathīr treats 49 and 50 together as a command to convey both mercy and punishment and explains their practical connection with hope and fear. This is one grouped interpretation rather than two separately transmitted explanations.",
+    "shia": "Nūr understands the announcement as opening hope to repentant wrongdoers after the preceding promise to the righteous. Al-Kāfī 2/1/33/1 presents al-Ṣādiq relaying Luqmān’s counsel and his father’s image of two balanced lights; the route leaves uncertainty between al-Ḥārith and his father. Majlisī grades it weak (8:29), Behbūdī does not include it.",
+    "test": "Muslim 2755 via Abū Hurayrah illustrates mercy and punishment by contrasting what believers and unbelievers would hope for if they knew their extent. It does not attribute the image of two lights to the Prophet. Iftitāḥ similarly juxtaposes mercy and judgment, but its notebook introduction is not itself a direct attribution of the prayer’s composition to the Imam.",
+    "editionNote": "Direct digital commentary passages; report grades are attributed to their named evaluators, not new scholarly grades. Print collation remains open.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "15:49 · focal commentary",
+        "url": "https://quran.com/15:49/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 8 · section 4 · 15:49–50",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-8/section-4-reward-righteous-angles-give-abraham"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English, Thaqalayn",
+        "locator": "2/1/33/1 · alternative lower witness; Majlisī weak 8:29",
+        "url": "https://thaqalayn.com/hadith/2/1/33/1"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English, Sunnah.com",
+        "locator": "2755 · Abū Hurayrah via al-ʿAlāʾ from his father",
+        "url": "https://sunnah.com/muslim:2755"
+      },
+      {
+        "name": "Ibn Ṭāwūs · Iqbāl al-aʿmāl · Arabic digital edition",
+        "locator": "1:138 · chapter 15 · introduction to Iftitāḥ",
+        "url": "https://najafdesertlibrary.com/book/إقبال-الأعمال/v/1/p/138"
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare Quran 15:50",
+        "href": "/quran/15/50/#tafsir"
+      },
+      {
+        "label": "Compare Quran 39:53",
+        "href": "/quran/39/53/#tafsir"
+      },
+      {
+        "label": "Iftitāḥ · source and nightly practice",
+        "href": "/calendar/dua-iftitah/"
+      },
+      {
+        "label": "Iftitāḥ · comparative reading",
+        "href": "/turath/reading/dua-iftitah/"
+      }
+    ]
+  },
+  "15:50": {
+    "checked": "2027-01-01",
+    "title": "Punishment, moral uncertainty and the paired promise of mercy",
+    "context": "The warning continues the same announcement begun in 15:49. Its placement does not identify a living group as doomed or disclose an individual’s final judgment. The next passage turns to the account of Abraham’s guests.",
+    "sunni": "Ibn Kathīr’s shared passage understands the two verses as maintaining hope of mercy and fear of punishment rather than treating either as a license for despair or presumption.",
+    "shia": "Nūr distinguishes the repentant wrongdoer and the persistently disobedient in its explanatory grouping of four categories. A separate account in al-Kāfī 2/1/33/12 through Abū ʿUbaydah al-Ḥadhdhāʾ from al-Ṣādiq concerns uncertainty about past and future wrongdoing. Majlisī calls it ṣaḥīḥ (8:43); Behbūdī did not include it.",
+    "test": "The latter report emphasises fear specifically, not a numerical balance of hope and fear. It must be distinguished from the weak two-lights report in the same chapter, which has a different chain. Muslim 2755 supplies a separate parallel to the general juxtaposition, not a second witness to either Imam report. Iftitāḥ is a devotional application, not an exclusive exegesis of the verse.",
+    "editionNote": "Direct digital commentary passages; report grades are attributed to their named evaluators, not new scholarly grades. Print collation remains open.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement, Quran.com",
+        "locator": "15:50 · focal commentary",
+        "url": "https://quran.com/15:50/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · An Enlightening Commentary, Al-Islam.org",
+        "locator": "Vol. 8 · section 4 · 15:49–50",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-8/section-4-reward-righteous-angles-give-abraham"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English, Thaqalayn",
+        "locator": "2/1/33/12 · Abū ʿUbaydah; Majlisī ṣaḥīḥ 8:43; Behbūdī not included",
+        "url": "https://thaqalayn.com/hadith/2/1/33/12"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī · Arabic and English, Thaqalayn",
+        "locator": "2/1/33/1 · Majlisī weak 8:29; different chain",
+        "url": "https://thaqalayn.com/hadith/2/1/33/1"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English, Sunnah.com",
+        "locator": "2755 · Abū Hurayrah; mercy and punishment",
+        "url": "https://sunnah.com/muslim:2755"
+      },
+      {
+        "name": "Ibn Ṭāwūs · Iqbāl al-aʿmāl · Arabic digital edition",
+        "locator": "1:138 · chapter 15 · introduction to Iftitāḥ",
+        "url": "https://najafdesertlibrary.com/book/إقبال-الأعمال/v/1/p/138"
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare Quran 15:49",
+        "href": "/quran/15/49/#tafsir"
+      },
+      {
+        "label": "Compare Quran 4:17",
+        "href": "/quran/4/17/#tafsir"
+      },
+      {
+        "label": "Iftitāḥ · calendar reading",
+        "href": "/calendar/dua-iftitah/"
+      },
+      {
+        "label": "Al-Ṣādiq · biography",
+        "href": "/timeline/household/sadiq/"
+      }
+    ]
   }
 }
