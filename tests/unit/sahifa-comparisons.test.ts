@@ -141,7 +141,7 @@ test("All 22 original books now have passage-specific comparisons, not a claim a
  }
  const books=researchGuides.filter(g=>g.category!=="Dua"&&g.category!=="Ziyarat");
  assert.equal(books.length,200);
- assert.equal(books.filter(g=>closeReadings.guides[g.id]).length,70);
+ assert.equal(books.filter(g=>closeReadings.guides[g.id]).length,78);
  assert.equal(Object.keys(closeReadings.guides).length,102);
  assert.match(closeReadings.guides["glimpses-musnad"].challenge,/specific chain weak/);
  assert.match(closeReadings.guides["mizan-al-hikmah"].challenge,/Neither re-publication constitutes an independent chain/);
