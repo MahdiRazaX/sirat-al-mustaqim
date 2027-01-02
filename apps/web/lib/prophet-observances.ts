@@ -2,7 +2,7 @@
 // local moon sightings. Verse and reading links give context, not date proofs.
 // Only bibliographic references, factual dates and original study notes appear here.
 export type Observance = {
-  id:string; month:number; day:number; title:string;
+  id:string; month:number; day:number; title:string; dateRule?:"first-thursday-evening";
   kind:"History"|"Remembrance"|"Worship"|"Celebration";
   note:string; source:string; locator:string; related?:string;
   people?:string[]; verses?:string[]; studies?:string[]; prophets?:string[];
@@ -53,6 +53,12 @@ export const calendarSources:Record<string,{title:string;url:string}> = {
   "arbaeen-tahdhib":{title:"Al-Ṭūsī · Tahdhīb al-aḥkām · Arabic display",url:"https://almntqim.com/١١٦٦_تهذيب-الأحكام-الشيخ-الطوسي-ج-٦/١١٣_الصفحةباب-من-الزيادات"},
   "shaban-ziyarah-kamil":{title:"Ibn Qūlawayh · Kāmil al-Ziyārāt · Al-Milani translation",url:"https://thaqalayn.com/hadith/24/2/72/1"},
   "arafah-mustadrak":{title:"Al-Nūrī · Mustadrak al-wasāʾil, vol. 10 · Arabic Rafed display",url:"https://lib.rafed.net/view.php?b_id=1152&page=37&type=c_fbook"},
+  "newyear-iqbal":{title:"Ibn Ṭāwūs · Iqbāl al-aʿmāl · Arabic digital edition",url:"https://najafdesertlibrary.com/book/إقبال-الأعمال/v/1/p/32"},
+  "raghaib-iqbal":{title:"Ibn Ṭāwūs · Iqbāl al-aʿmāl · Arabic digital edition",url:"https://najafdesertlibrary.com/book/إقبال-الأعمال/v/3/p/185"},
+  "ummdawud-iqbal":{title:"Ibn Ṭāwūs · Iqbāl al-aʿmāl · Arabic digital edition",url:"https://najafdesertlibrary.com/book/إقبال-الأعمال/v/3/p/241"},
+  "kumayl-misbah":{title:"Al-Ṭūsī · Miṣbāḥ al-mutahajjid · Arabic digital edition",url:"https://najafdesertlibrary.com/book/مصباح-المتهجد/v/1/p/852"},
+  "jawshan-kafami":{title:"Al-Kafʿamī · Al-Miṣbāḥ · Arabic digital edition",url:"https://almntqim.com/١٣٩٩_المصباح-الكفعمي/٢٤٧_الصفحة"},
+  "iftitah-iqbal":{title:"Ibn Ṭāwūs · Iqbāl al-aʿmāl · Arabic digital edition",url:"https://najafdesertlibrary.com/book/إقبال-الأعمال/v/1/p/138"},
   "fatima-procession":{
     title:"Al-ʿAbbās Shrine · Al-Kafeel · Procession report 9618",
     url:"https://alkafeel.net/news/index?id=9618&lang=en"
@@ -72,6 +78,9 @@ const prophet={people:["muhammad"],prophets:["muhammad"]};
 const fatimiyya={related:"fatimiyya",people:["fatima"],studies:["fadak"],reading:reading("khetia-fatima")};
 
 export const observances:Observance[] = [
+  entry(1,1,"new-year","History","Islamic New Year · historical and devotional calendars",
+    "The annual card marks the chronological beginning of the Hijri year in Muḥarram. Bukhārī 3934 places the epoch at the Prophet’s arrival in Medina, not his birth or death, without naming the first month. Ibn Ṭāwūs (Iqbāl 1:32) preserves a different devotional starting point, Ramaḍān. His proposed distinction between worship and historical dating is interpretation rather than a report establishing the civil date. Quran 9:36 concerns the twelve months, and 2:185 the significance of Ramaḍān.",
+    {"source":"newyear-iqbal","locator":"Vol. 1 p. 32 · chapter 2","people":["muhammad","sadiq"],"verses":["9:36","2:185"]}),
   entry(1,2,"karbala-arrival","History","Arrival at Karbala",
     "Imam al-Ḥusayn (peace be upon him) reached Karbala in 61 AH. Follow the accounts of the road from Mecca and the interception of his party.",
     {people:["husayn"],event:"event-9",studies:["route-blocked","hurr-prayer"],reading:"/turath/stories/karbala/"}),
@@ -164,6 +173,12 @@ export const observances:Observance[] = [
     "Consider the place of Fāṭimah al-Zahrāʾ (peace be upon her) in the accounts of the cloak and the invitation to mutual invocation.",
     {people:["fatima"],studies:["purification","mubahilah"],verses:["33:33","3:61"],reading:"/turath/stories/mubahilah/"}),
 
+  entry(7,15,"dua-ummdawud","Worship","Duʿāʾ Umm Dāwūd · the mid-Rajab prayer",
+    "Ibn Ṭāwūs preserves multiple accounts of the prayer and reports differences in wording and attribution. The account of Umm Dāwūd’s son in detention provides its narrative setting, and other routes are raised to al-Kāẓim. The later source presents a particular date and sequence of recitations; it does not by itself establish an independently authenticated chain for every part. Quran 2:186 and 40:60 frame prayer as calling upon God; Muslim 2735a likewise concerns patience in supplication, not this sequence or date.",
+    {"source":"ummdawud-iqbal","locator":"Vol. 3 pp. 241–242 · chapter 65","people":["sadiq","kazim"],"verses":["2:186","40:60"]}),
+  entry(7,1,"raghaib","Worship","Laylat al-Raghāʾib · attribution and the first Thursday evening",
+    "This reading follows the annual first-Thursday-evening rule, not a fixed 1 Rajab. Ibn Ṭāwūs reports a prescribed devotion from unnamed books; the direct route is not shown. Mohammed Al-Hilli calls the chain weak and discusses practice in hope rather than an established recommendation. Muslim 1144b provides contrary evidence concerning singling out Friday night for prayer; the two propositions require separate assessment. Quran 97:1 and 112:1 concern the recited passages, not a date for this prayer.",
+    {"dateRule":"first-thursday-evening","source":"raghaib-iqbal","locator":"Vol. 3 p. 185 · chapter 10, first Friday of Rajab","people":["muhammad"],"verses":["97:1","112:1"]}),
   entry(7,1,"baqir-birth","Celebration","Birth of Imam al-Bāqir",
     "The Rajab notice opens with the birth of Imam Muḥammad al-Bāqir (peace be upon him). The biography follows his life and teaching.",
     {people:["baqir"],reading:reading("qurashi-baqir")}),
@@ -195,6 +210,9 @@ export const observances:Observance[] = [
     "The Twelver calendar marks the beginning of the mission of Prophet Muḥammad (peace and blessings be upon him and his family). Read the commands to recite and to warn.",
     {...prophet,verses:["96:1","74:2"],studies:["context-16-44"],reading:reading("shelf-seal-prophets-and-his-message")}),
 
+  entry(8,15,"dua-kumayl","Worship","Duʿāʾ Kumayl · the mid-Shaʿbān association",
+    "Al-Ṭūsī labels the text the prayer of al-Khiḍr and attributes its recitation by Imam ʿAlī while prostrating on the middle night of Shaʿbān to Kumayl. The introductory wording is not a fully displayed chain. Later devotional transmissions preserve the account, not necessarily independent attestation. Quran 7:156 and 39:53 give context for expansive mercy and turning to God; Bukhārī 6306 provides a distinct prayer of repentance attributed to the Prophet, not proof of the occasion or wording of Kumayl.",
+    {"source":"kumayl-misbah","locator":"P. 852 (digital display) · report 910/25","people":["ali"],"verses":["7:156","39:53"],"reading":"/turath/reading/dua-kumayl/"}),
   entry(8,3,"husayn-birth","Celebration","Birth of Imam al-Ḥusayn",
     "Read about Imam al-Ḥusayn (peace be upon him) in the reports of the Prophet’s household, then follow his later journey to Karbala.",
     {people:["husayn"],verses:["3:61","33:33"],studies:["mubahilah","purification"],reading:"/turath/stories/karbala/"}),
@@ -214,6 +232,12 @@ export const observances:Observance[] = [
   entry(8,15,"ziyarat-husayn-shaban","Worship","Mid-Shaʿbān visitation of Imam al-Ḥusayn",
     "Kāmil al-Ziyārāt 2/72/1 expressly identifies mid-Shaʿbān as the occasion for this visitation, through Hārūn ibn Khārijah from Imam al-Ṣādiq. The preceding unnamed intermediary leaves a transmission question. Muslim 977a offers general permission for grave visitation, not an independent report about mid-Shaʿbān. Read Quran 39:53 and 3:169 as related teachings on hope and those killed in God’s way, not as proof of the promised reward or date.",
     {source:"shaban-ziyarah-kamil",locator:"2/72/1 · Arabic route and English translation",people:["husayn","sadiq"],verses:["39:53","3:169"]}),
+  entry(9,23,"dua-iftitah","Worship","Duʿāʾ al-Iftitāḥ · nightly Ramadan devotion",
+    "The annual card is placed on 23 Ramaḍān, while Ibn Ṭāwūs’s record says the prayer is for each night of the month. His source attributes a notebook of prayers to the second deputy Muḥammad ibn ʿUthmān; the introduction does not say that the Imam personally dictated this text. Compare the praise of divine mercy and justice with Quran 15:49–50, and the separate Sunni report of Ramadan night prayer in Muslim 759a. A general practice does not authenticate a particular formula.",
+    {"source":"iftitah-iqbal","locator":"Vol. 1 p. 138 · chapter 15","people":["mahdi"],"verses":["15:49","15:50"],"reading":"/turath/reading/dua-iftitah/"}),
+  entry(9,19,"dua-jawshan","Worship","Duʿāʾ Jawshan Kabīr · divine names and Ramadan practice",
+    "Al-Kafʿamī’s Miṣbāḥ presents the prayer with one hundred sections of divine names and a repeated appeal for rescue. Al-Majlisī cites the same compiler in Biḥār 78:333 and notes his parallel work with the same chain; that is not independent corroboration. The annual 19 Ramaḍān entry is a devotional placement, not an established exclusive date in the opening of the text. Quran 7:180 and 59:24 concern divine names. Tirmidhī 3513 gives a different supplication for the Night of Decree.",
+    {"source":"jawshan-kafami","locator":"P. 247 · chapter 28, opening of Jawshan Kabīr","people":["muhammad","sajjad"],"verses":["7:180","59:24"]}),
   entry(9,1,"ramadan-start","Worship","Opening of Ramadan",
     "The Quran connects Ramadan with revelation and fasting. The opening prayer of the month in the Ṣaḥīfah offers a devotional reading of that connection.",
     {locator:"Moon-Sighting Committee · 17 February 2026 notice · first day set for 19 February",verses:["2:183","2:185","2:187"],studies:["fasting-dawn"],reading:reading("sahifa-44")}),

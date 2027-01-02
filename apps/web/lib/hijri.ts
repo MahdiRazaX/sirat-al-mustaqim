@@ -40,3 +40,10 @@ export function dateLabel(day:Date,options:Intl.DateTimeFormatOptions={day:"nume
 export function normalizeReading(s:string){
  return s.normalize("NFD").replace(/\p{M}|[ʿʾ‘’']/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
 }
+
+// The annual rule identifies the Thursday civil day and its following evening.
+// In the tabular reading view, resolve the weekday afresh for the selected year.
+export function readingDay(item:{month:number;day:number;dateRule?:"first-thursday-evening"},year:number){
+ if(item.dateRule!=="first-thursday-evening")return item.day;
+ return 1+(4-daylight(year,item.month,1).getUTCDay()+7)%7;
+}

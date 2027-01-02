@@ -4,17 +4,18 @@ import {calendarConnections,calendarCoverage,annualConnections,readingConnection
 import {observances as annual} from "../../apps/web/lib/observances";
 import {observances as readings} from "../../apps/web/lib/prophet-observances";
 
-test("all 77 reading records are linked by identity without collapsing the 89 annual records",()=>{
- assert.deepEqual(calendarCoverage,{annual:89,reading:77,matchedAnnual:75,differentDates:3});
- assert.equal(new Set(calendarConnections.map(c=>c.readingId)).size,77);
- assert.equal(annual.filter(a=>!annualConnections(a.id).length).length,14);
+test("all 83 reading records are linked by identity without collapsing the 89 annual records",()=>{
+ assert.deepEqual(calendarCoverage,{annual:89,reading:83,matchedAnnual:81,differentDates:3});
+ assert.equal(new Set(calendarConnections.map(c=>c.readingId)).size,83);
+ assert.equal(annual.filter(a=>!annualConnections(a.id).length).length,8);
  for(const r of readings){
   const c=readingConnection(r.id)!;
   assert.ok(c);
   const a=annual.find(x=>x.id===c.annualId)!;
   assert.equal(a.month,r.month,r.id);
   assert.ok(annualConnections(a.id).includes(c));
-  if(c.relation!=="different date")assert.equal(Number(a.rule.match(/\d+/)?.[0]),r.day,r.id);
+  if(r.dateRule)assert.equal(a.rule,"First Thursday evening of Rajab");
+  else if(c.relation!=="different date")assert.equal(Number(a.rule.match(/\d+/)?.[0]),r.day,r.id);
  }
  assert.equal(readingConnection("mubahalah")?.annualId,"mubahilah");
  assert.equal(annualConnections("ziyarat-ashura").length,1);
@@ -24,7 +25,7 @@ test("date conflicts, combined cards and night notation cannot become extra inde
  assert.deepEqual(annualConnections("prophet-birth").map(c=>c.readingId),["mawlid-12","mawlid-17"]);
  assert.deepEqual(annualConnections("prophet-hasan").map(c=>c.readingId),["prophet-death","hasan-death-28"]);
  assert.equal(readingConnection("muslim-aqil")?.relation,"combined record");
- assert.equal(calendarConnections.filter(c=>c.relation==="named night").length,3);
+ assert.equal(calendarConnections.filter(c=>c.relation==="named night").length,6);
  const birth=readingConnection("mawlid-12")!;
  assert.ok(birth.sources.some(s=>s.href.includes("/1/4/111/0")&&s.text.includes("introductory chronology")));
  assert.ok(birth.sources.some(s=>s.href.includes("1162e")&&s.text.includes("neither")));
@@ -101,4 +102,35 @@ test("six devotional and pilgrimage identities distinguish shared reports and da
  assert.match(readingConnection("tashriq")!.sources[2].text,/not a second independent companion/);
  assert.match(readingConnection("ziyarat-husayn-shaban")!.sources[0].text,/unspecified group/);
  assert.match(readingConnection("dua-arafah")!.sources[0].text,/Bishr and Bashīr/);
+});
+
+test("Six calendar sources keep rule-based nights and recurrent prayers distinct",()=>{
+ for(const id of ["new-year","raghaib","dua-ummdawud","dua-kumayl","dua-jawshan","dua-iftitah"]){
+  const r=readings.find(x=>x.id===id)!;
+  const c=readingConnection(id)!;
+  assert.equal(c.annualId,id);
+  assert.ok(r.verses!.length>=2&&c.sources.length>=2,id);
+  assert.ok(c.sources.every(s=>s.locator&&s.href.startsWith("https://")),id);
+  assert.equal(new Set(c.sources.map(s=>s.href)).size,c.sources.length,id);
+ }
+ assert.match(readingConnection("raghaib")!.readingDate,/First Thursday evening/);
+ assert.match(readingConnection("raghaib")!.sources[1].text,/chain weak/);
+ assert.match(readingConnection("new-year")!.sources[0].text,/does not identify the first month/);
+ assert.match(readingConnection("dua-ummdawud")!.sources[0].text,/additions/);
+ assert.match(readingConnection("dua-kumayl")!.sources[1].text,/not.*independent|no independent/);
+ assert.match(readingConnection("dua-jawshan")!.sources[1].text,/same chain/);
+ assert.match(readingConnection("dua-iftitah")!.sources[0].text,/not directly attribute composition/);
+});
+
+import {daylight,readingDay} from "../../apps/web/lib/hijri";
+test("Raghaib recurs on a calculated Thursday, not a constant Hijri day",()=>{
+ const r=readings.find(x=>x.id==="raghaib")!;
+ const days=new Set<number>();
+ for(let y=1440;y<=1460;y++){
+  const d=readingDay(r,y); days.add(d);
+  assert.ok(d>=1&&d<=7);
+  assert.equal(daylight(y,r.month,d).getUTCDay(),4);
+ }
+ assert.equal(days.size,7);
+ assert.equal(readingDay(readings.find(x=>x.id==="dua-ummdawud")!,1448),15);
 });

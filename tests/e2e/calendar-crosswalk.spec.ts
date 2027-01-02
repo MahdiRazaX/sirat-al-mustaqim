@@ -76,3 +76,30 @@ for(const width of [390,1440])test("calendar devotional and pilgrimage routes at
   await expect(page).toHaveURL(new RegExp("/calendar/"+id+"/$"));
  }
 });
+
+for(const width of [390,1440])test("Remaining recurrent devotion and historical-year readings at "+width,async({page})=>{
+ test.setTimeout(60000);
+ await page.setViewportSize({width,height:820});
+ for(const [id,source,verse] of [
+  ["new-year","Ṣaḥīḥ al-Bukhārī 3934","9/36"],["raghaib","Iqbāl al-aʿmāl 3:185","97/1"],
+  ["dua-ummdawud","Iqbāl al-aʿmāl 3:241","2/186"],["dua-kumayl","Miṣbāḥ al-mutahajjid p. 852","7/156"],
+  ["dua-jawshan","Al-Miṣbāḥ p. 247","7/180"],["dua-iftitah","Iqbāl al-aʿmāl 1:138","15/49"]
+ ]){
+  await page.goto("/calendar/"+id+"/");
+  const compare=page.getByRole("region",{name:"Connected calendar comparison"});
+  await compare.locator('a[href*="event='+id+'"]').click();
+  const record=page.locator(".hc-reading").filter({has:page.locator('a[href="/calendar/'+id+'/"]')});
+  const annual=record.getByRole("region",{name:"Annual calendar comparison"});
+  await annual.getByText("Sources and limits").click();
+  await expect(annual.getByRole("link",{name:new RegExp(source)})).toBeVisible();
+  await expect(record.locator("a[href='/quran/"+verse+"/']").first()).toBeVisible();
+  if(id==="raghaib"){
+   await expect(page.locator(".hc-selected")).toContainText("Thursday");
+   await expect(page.getByText("This selection is the Thursday daylight date",{exact:false})).toBeVisible();
+   await expect(annual).toContainText("First Thursday evening of Rajab");
+  }
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+  await annual.locator('a[href="/calendar/'+id+'/"]').click();
+  await expect(page).toHaveURL(new RegExp("/calendar/"+id+"/$"));
+ }
+});
