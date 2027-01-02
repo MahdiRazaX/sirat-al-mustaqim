@@ -22,6 +22,7 @@ const supplementalTafsir=supplemental.filter(r=>r.kind==="Tafsir");
 const locatorOnly=supplementalTafsir.filter(r=>/Verse locator|locator-only/i.test(r.note||"")).length;
 const reviewedSupplemental=new Set(close.flatMap(r=>r.note?.supplementalContext??[]).filter(r=>supplementalTafsir.some(s=>s.id===r.id&&/Verse locator|locator-only/i.test(s.note||""))).map(s=>s.id));
 const subjects=[
+ ["Ethical conduct · patience, prayer and responsibility",["2:45","2:153","2:286","4:1","16:90","17:23","20:114","21:107","29:45","41:34","59:18","67:2"]],
  ["Quran narratives · testimony, faith and generosity",["19:25","66:11","27:32","68:24","2:259","18:95","58:1","76:8","18:35","28:77","40:28","105:1","85:7","36:20","7:164","14:24","2:261"]],
  ["Lives of the prophets · focal passages",["2:31","19:56","7:69","7:73","7:82","11:71","12:86","12:4","21:83","7:85","21:85","38:23","27:19","37:125","6:86","21:87","19:30","33:40"]],
  ["Original book guides · belief, Luqmān, Sabaʾ and inheritance",["2:256","2:257","31:12","31:13","31:14","31:15","31:16","31:17","31:18","31:19","34:18","34:19","35:31","35:32","35:33"]],
