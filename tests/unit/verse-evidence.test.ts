@@ -18,7 +18,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,213);
+ assert.equal(rows.filter(r=>r.note).length,220);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -469,7 +469,7 @@ test("eight Imam focal readings are new, bilateral, exact and preserve previous 
 
 test("ten thematic focal readings use direct editions and preserve distinct claims",()=>{
  const routes=[["24:35","light"],["24:36","light"],["57:12","light"],["16:68","bee"],["16:69","bee"],["2:1","openings"],["2:3","unseen"],["6:158","awaited-sign"],["67:30","receding-water"],["61:9","promise-of-guidance"]];
- assert.equal(Object.keys(thematicNotes).length,routes.length+13+14+6);
+ assert.equal(Object.keys(thematicNotes).length,routes.length+13+14+6+7);
  for(const [ref,slug] of routes){
   assert.ok(!Object.hasOwn(previousNotes,ref)&&!Object.hasOwn(imamNotes,ref),ref);
   const n=notesByVerse[ref];
