@@ -5,7 +5,7 @@ for(const width of [390,1440]){
   await page.setViewportSize({width,height:850});
   await page.goto("/quran/tafsir/");
   await expect(page.locator(".taf-coverage")).toContainText("51 of 51 distinct verses linked in the fourteen household life chapters");
-  await expect(page.locator(".taf-coverage")).toContainText("358 of 6,236 Quran verses (5.74%)");
+  await expect(page.locator(".taf-coverage")).toContainText("388 of 6,236 Quran verses (6.22%)");
   for(const [id,ref,period,title] of [
    ["muhammad","93:6","1","Shelter before the prophetic mission"],
    ["fatima","33:41","3","Remembrance and the prayer taught to Fāṭimah"],

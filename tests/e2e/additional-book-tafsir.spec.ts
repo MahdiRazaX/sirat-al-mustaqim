@@ -4,7 +4,7 @@ for(const width of [390,1440])test("Additional book-linked tafsir routes at "+wi
  test.setTimeout(150000);
  await page.setViewportSize({width,height:855});
  await page.goto("/quran/tafsir/");
- await expect(page.locator(".taf-coverage")).toContainText("358 in-context close readings");
+ await expect(page.locator(".taf-coverage")).toContainText("388 in-context close readings");
  await expect(page.getByRole("heading",{name:"Additional book guides · interpretation, kinship, property and stewardship"})).toBeVisible();
  for(const ref of cases){
   const path="/quran/"+ref.replace(":","/")+"/#tafsir";

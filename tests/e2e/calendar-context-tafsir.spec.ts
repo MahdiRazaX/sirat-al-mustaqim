@@ -12,7 +12,7 @@ for(const width of [390,1440])test("Calendar to verse comparison and back at "+w
  await page.setViewportSize({width,height:850});
  await page.goto("/quran/tafsir/");
  await expect(page.getByLabel("Tafsir coverage")).toContainText("76 of 76 distinct verses linked in the current connected calendar readings");
- await expect(page.getByLabel("Tafsir coverage")).toContainText("358 of 6,236 Quran verses (5.74%)");
+ await expect(page.getByLabel("Tafsir coverage")).toContainText("388 of 6,236 Quran verses (6.22%)");
  for(const [id,ref,title] of cases){
    const url="/calendar/readings/?event="+id;
    const href="/quran/"+ref.replace(":","/")+"/#tafsir";
