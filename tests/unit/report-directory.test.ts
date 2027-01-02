@@ -1,7 +1,7 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
-import {reports,findReports,byId} from "../../apps/web/lib/report-directory";
+import {reports,findReports,byId,hasGradingAttribution} from "../../apps/web/lib/report-directory";
 import {readings} from "../../apps/web/lib/report-notes";
 import {transmissionAudits} from "../../apps/web/lib/report-transmission-audits";
 import {notesByVerse} from "../../apps/web/lib/verse-evidence";
@@ -526,7 +526,7 @@ test("Two Trusts, estate and consultation audits identify the displayed routes a
  assert.equal(new Set([...readings.keys(),...transmissionAudits.keys()]).size,209);
  assert.equal(reports.filter(r=>r.routes.length).length,223);
  assert.equal(reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator)).length,127);
- assert.equal(reports.filter(r=>Boolean(r.reading?.grade||r.audit?.grade||r.assessment||r.passage?.grade)).length,206);
+ assert.equal(reports.filter(hasGradingAttribution).length,206);
 });
 
  test("Context reports preserve exact Arabic source, named route limits and reciprocal reading links",()=>{
@@ -534,6 +534,7 @@ test("Two Trusts, estate and consultation audits identify the displayed routes a
  for(const id of ids){const r=byId.get(id)!;const a=r.audit!;assert.ok(a?.arabicLocator&&a.test&&r.routes.length,id);assert.equal(a.sources[0].url,r.url);assert.ok(a.parallels.every(p=>p!==id&&byId.has(p)),id);assert.ok(findReports(a.context.verse,"","","notes").some(x=>x.id===id),id);assert.ok(notesByVerse[a.context.verse].related?.some(x=>x.href==="/turath/reports/"+id+"/"),id);for(const n of a.shared??[])assert.ok(r.routes.filter(t=>t.includes(n)).length>1,n);}
  assert.match(byId.get("thaqalayn-13-41-4-1")!.audit!.limit,/5:59 and 5:63.*4:59 and 4:83/);
  assert.equal(byId.get("thaqalayn-13-41-4-1")!.assessment,"");
+ assert.equal(hasGradingAttribution(byId.get("thaqalayn-13-41-4-1")!),false);
  assert.match(byId.get("thaqalayn-1-4-12-3")!.audit!.grade!,/ḍaʿīf.*2\/351/);
  assert.match(byId.get("thaqalayn-2-1-99-26")!.audit!.grade!,/mursal.*9\/258/);
  assert.ok(byId.get("thaqalayn-2-1-99-26")!.routes[0].includes("Raised / missing links"));
