@@ -636,7 +636,7 @@ test("all 22 original book guides have separately located close readings, includ
  const books=JSON.parse(readFileSync("apps/web/lib/turath-books.json","utf8")) as {id:string;verses:string[]}[];
  const added=JSON.parse(readFileSync("apps/web/lib/book-context-tafsir.json","utf8")) as Record<string,typeof notesByVerse[string]>;
  assert.equal(books.length,22);
- assert.equal(Object.keys(added).length,27);
+ assert.equal(Object.keys(added).length,50);
  const originalRefs=Object.keys(added).filter(ref=>added[ref].checked==="2027-01-01");
  assert.equal(originalRefs.length,15);
  for(const book of books)for(const verse of book.verses){

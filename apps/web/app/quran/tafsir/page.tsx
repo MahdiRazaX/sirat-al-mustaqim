@@ -6,6 +6,7 @@ import {quranStories} from "../../../lib/quran-stories";
 import {topics} from "../../../lib/topics";
 import books from "../../../lib/turath-books.json";
 import expandedBooks from "../../../lib/phase2-books.json";
+import {chapters} from "../../../lib/chapters";
 import supplemental from "../../../lib/supplemental-sources.json";
 
 export const metadata={title:"Tafsir by verse",alternates:{canonical:"/quran/tafsir/"}};
@@ -15,11 +16,9 @@ const thematicRefs=new Set(studies.flatMap(s=>s.verses));
 const closeRefs=new Set(close.map(r=>r.ref));
 const completeThemes=studies.filter(s=>s.verses.every(ref=>closeRefs.has(ref))).length;
 const completeBooks=books.filter(b=>b.verses.every(ref=>closeRefs.has(ref))).length;
-const completeExpandedBooks=expandedBooks.filter(b=>b.verses.every(ref=>closeRefs.has(ref))).length;
+const completeExpanded=expandedBooks.filter(b=>b.verses.every(ref=>closeRefs.has(ref))).length;
 const bookRefs=new Set([...books,...expandedBooks].flatMap(b=>b.verses));
-// The canonical reader has 6,236 verses; the index lists curated records only.
-const totalQuranVerses=6236;
-const uncoveredVerseCount=totalQuranVerses-close.length;
+const totalVerses=chapters.reduce((sum,c)=>sum+c.ayahCount,0);
 const prophetStories=quranStories.filter(s=>s.categories.includes("prophets"));
 const coveredProphets=prophetStories.filter(s=>closeRefs.has(s.focus)).length;
 const coveredStories=quranStories.filter(s=>closeRefs.has(s.focus)).length;
@@ -91,7 +90,7 @@ export default async function TafsirIndex({searchParams}:{searchParams:Promise<{
    <label htmlFor="taf-query">Verse, surah or topic</label>
    <div><input id="taf-query" name="q" dir="auto" defaultValue={q} placeholder="3:61, al-Qāʾim, authority…" maxLength={100}/><button>Search</button></div>
   </form>
-  <aside className="taf-coverage" aria-label="Tafsir coverage"><strong>{close.length} in-context close readings</strong><p>{completeThemes} of {studies.length} thematic readings have a close reading for every linked passage ({[...thematicRefs].filter(ref=>closeRefs.has(ref)).length} of {thematicRefs.size} distinct verses). This is coverage of those guides, not of the whole Quran.</p><p>{completeBooks} of {books.length} original book guides have an in-context close reading at every linked verse. {completeExpandedBooks} of {expandedBooks.length} expanded book guides also have notes at every linked verse ({[...bookRefs].filter(ref=>closeRefs.has(ref)).length} of {bookRefs.size} distinct book-linked verses). These counts refer to verse notes, not book passage comparisons or whole-book reviews.</p><p>{coveredProphets} of {prophetStories.length} prophet narratives and {coveredStories} of {quranStories.length} Quran narrative guides have a close reading at their focal verse. This does not imply coverage of every linked passage.</p><p>{close.length.toLocaleString("en-US")} of {totalQuranVerses.toLocaleString("en-US")} Quran verses ({(100*close.length/totalQuranVerses).toFixed(2)}%) have standalone in-context notes; {uncoveredVerseCount.toLocaleString("en-US")} do not. {directComparisons} include separate Sunni and Twelver Shia commentary fields. The library also records {supplementalTafsir.length} supplemental tafsir leads, including {locatorOnly} locator-only source records. {reviewedSupplemental.size} of those now have an in-context supplemental audit in the close readings; {locatorOnly-reviewedSupplemental.size} still lack one. Source records tied to Mizan dossiers remain unchanged. A locator is a reading lead, not an in-context quotation or an independent witness.</p></aside>
+  <aside className="taf-coverage" aria-label="Tafsir coverage"><strong>{close.length} in-context close readings</strong><p>{completeThemes} of {studies.length} thematic readings have a close reading for every linked passage ({[...thematicRefs].filter(ref=>closeRefs.has(ref)).length} of {thematicRefs.size} distinct verses). This is coverage of those guides, not of the whole Quran.</p><p>{completeBooks} of {books.length} original book guides have an in-context close reading at every linked verse. {completeExpanded} of {expandedBooks.length} expanded book guides also have notes at every linked verse ({[...bookRefs].filter(ref=>closeRefs.has(ref)).length} of {bookRefs.size} distinct book-linked verses). These counts refer to verse notes, not book passage comparisons or whole-book reviews.</p><p>{coveredProphets} of {prophetStories.length} prophet narratives and {coveredStories} of {quranStories.length} Quran narrative guides have a close reading at their focal verse. This does not imply coverage of every linked passage.</p><p>{close.length} of {totalVerses.toLocaleString("en-US")} Quran verses ({(100*close.length/totalVerses).toFixed(2)}%) have standalone in-context notes; {(totalVerses-close.length).toLocaleString("en-US")} do not. {directComparisons} include separate Sunni and Twelver Shia commentary fields. The library also records {supplementalTafsir.length} supplemental tafsir leads, including {locatorOnly} locator-only source records. {reviewedSupplemental.size} of those now have an in-context supplemental audit in the close readings; {locatorOnly-reviewedSupplemental.size} still lack one. Source records tied to Mizan dossiers remain unchanged. A locator is a reading lead, not an in-context quotation or an independent witness.</p></aside>
   {!q&&<section>
    <h2>{close.length} close readings</h2>
    <p>Read Ibn Kathīr and Nūr al-Qurʾān side by side. Each page separates the surrounding verses, the two commentaries and the inference drawn from reports.</p>
