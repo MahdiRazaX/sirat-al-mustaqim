@@ -292,6 +292,261 @@ export const guidedEvidence:Record<string,Checkpoint>={
   shia:report("ʿUyūn Akhbār al-Riḍā · 12/1/16/1 · vol. 2, 46-1 · al-Ḥasan ibn al-Jahm","https://thaqalayn.com/hadith/12/1/16/1","In the attributed dialogue with al-Maʾmūn, al-Riḍā identifies the leader as the Mahdi from his progeny and Jesus as praying behind him. The surrounding discussion rejects deification of prophets and Imams. No named individual grade is shown."),
   limit:"The broader prayer motif and the specific identity claim occur in distinct transmissions. Neither report directly quotes 43:61, and the unnamed commander cannot be silently supplied with the later report's name or lineage.",
   test:"Distinguish the verse's referent, the unnamed commander in Muslim and the specific attribution in ʿUyūn. Identify what further independent evidence would connect the verse to that particular person."
- }
+ },
+  "infallibility": {
+    "checked": "2 January 2027",
+    "verse": "53:3",
+    "quran": "The negation of speech from desire follows the denial that the addressee's companion went astray; 53:4 then identifies revelation.",
+    "sunni": {
+      "label": "Sunan Abī Dāwūd · 3646 · ʿAbd Allāh ibn ʿAmr; al-Albānī ṣaḥīḥ",
+      "url": "https://sunnah.com/abudawud:3646",
+      "observation": "The report recounts concern about recording Muhammad's speech in anger and pleasure, followed by his permission to write. Ibn Kathīr also includes the account in his 53:1–4 discussion; that citation is not a new transmission."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn digital · 53:3–4",
+      "url": "https://thaqalayn.com/quran/53/3",
+      "observation": "The commentary extends the defense against private desire to statements and decisions concerning ʿAlī, citing reports associated with his succession and Ghadīr. Those reports are presented within the commentary, not authenticated here."
+    },
+    "limit": "The report concerns truthful speech in the context of recording it; the commentary argues for wider protection. Neither supports treating every later attribution as genuine or equating human technical advice with revealed legislation.",
+    "test": "Read 53:1–4, then classify recited revelation, recorded teaching and ordinary expertise (Muslim 2363) separately. What establishes that a particular report belongs to the protected class?"
+  },
+  "context-53-4": {
+    "checked": "2 January 2027",
+    "verse": "53:4",
+    "quran": "The emphatic restriction in 53:4 follows 53:3; the antecedent of the pronoun and the kind of speech under discussion must be read together.",
+    "sunni": {
+      "label": "Ibn Kathīr · Quran.com English abridgement · 53:1–4",
+      "url": "https://quran.com/53:4/tafsirs/en-tafisr-ibn-kathir",
+      "observation": "The grouped explanation treats the verse as assurance that the commanded communication reaches people without alteration; it also cites the writing report of ʿAbd Allāh ibn ʿAmr and an answer about intercession."
+    },
+    "shia": {
+      "label": "Al-Kāfī · 1/4/52/1 · Abū Isḥāq al-Naḥwī from al-Ṣādiq",
+      "url": "https://thaqalayn.com/hadith/1/4/52/1",
+      "observation": "The attribution advances a distinct argument about entrusting religious matters to the Messenger and then ʿAlī and the Imams; the report cites 59:7 and 4:80. Its similar second route converges at ʿĀṣim ibn Ḥumayd and Abū Isḥāq. Al-Behbūdī did not select it; no individual weak grade follows from that."
+    },
+    "limit": "The pronoun is not a list of future interpreters. Nūr's wider application at 53:3–4 and the Kāfī attribution are arguments of scope, not a second Quran text or proof of each Imam's particular statements.",
+    "test": "Mark the referent of the pronoun, the two distinct Quran citations in Kāfī, and the conclusion about delegation. Which step still needs an independently traceable report?"
+  },
+  "context-69-44": {
+    "checked": "2 January 2027",
+    "verse": "69:44",
+    "quran": "Read 69:43–47 as a conditional defense of revelation: the consequence depends on a hypothetical false attribution.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 69:44",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura69-aya44.html",
+      "observation": "The explanation rejects the opponents' allegation that Muhammad added to, diminished or invented the message and attributed it to God. The condition describes what would happen if that allegation were true."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn digital · 69:44–47",
+      "url": "https://thaqalayn.com/quran/69/44",
+      "observation": "The commentary treats the four linked verses as an argument for the integrity of Quranic revelation and draws a moral lesson for other people who claim to speak for God."
+    },
+    "limit": "Both interpreters read the same conditional text; agreement does not multiply historical testimony. Neither declares that the threatened condition occurred, nor identifies the reliability of a later transmitter.",
+    "test": "Separate the condition from its consequence and the commentators' ethical application. What sort of evidence, distinct from this conditional, would demonstrate that a particular attribution was false?"
+  },
+  "context-16-44": {
+    "checked": "2 January 2027",
+    "verse": "16:44",
+    "quran": "The verse continues the discussion of earlier messengers and identifies an explanatory purpose for the Reminder sent to Muhammad, alongside people's reflection.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 16:44",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura16-aya44.html",
+      "observation": "Ibn Kathīr identifies the Reminder as the Quran and the Prophet as clarifying matters left general or difficult to understand. Readers' reflection is directed toward guidance."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn verse edition · 16:44",
+      "url": "https://thaqalayn.com/quran/16/44",
+      "observation": "Nūr proposes a distinction between public revelation and divinely given explanatory knowledge particular to the Prophet. Its discussion also gives a broader role to trustworthy expertise, not just recitation."
+    },
+    "limit": "The shared premise of a teaching function is exegetical agreement, not agreement on every report that claims to preserve that teaching. The verse does not itself settle the identity or authority of all later teachers.",
+    "test": "Try applying both interpretations to a general prayer command. What can the Prophet explain, and what independent provenance would establish that a later detailed instruction preserves his explanation?"
+  },
+  "context-5-99": {
+    "checked": "2 January 2027",
+    "verse": "5:99",
+    "quran": "Between the warning and assurance of 5:98 and the contrast of good and bad in 5:100, 5:99 assigns conveyance to the Messenger and knowledge of concealed matters to God.",
+    "sunni": {
+      "label": "Ibn Kathīr · Quran.com English abridgement · 5:96–99",
+      "url": "https://quran.com/5:99/tafsirs/en-tafisr-ibn-kathir",
+      "observation": "The grouped commentary sets the duty of conveying within God's warning and knowledge of what people reveal or hide; it does not supply a named successor in the discussion of this verse."
+    },
+    "shia": {
+      "label": "Al-Kāfī · 1/4/64/4 · al-Bāqir; Mirʾāt 3/250",
+      "url": "https://thaqalayn.com/hadith/1/4/64/4",
+      "observation": "The account connects 5:55, 5:67 and 5:3 with the declaration about ʿAlī and a duty to explain authority as other religious obligations were explained. The named hearers converge in ʿUmar ibn Udhaynah's report. Al-Majlisī: ḥasan; al-Behbūdī did not select it."
+    },
+    "limit": "Nūr at 5:98–99 stresses the recipient's responsibility; the separate Kāfī narrative interprets other verses as a particular commission. General conveyance neither rules out a particular commission nor demonstrates the narrative by itself.",
+    "test": "Compare the general duty here to the specified charge attributed in Kāfī. Identify exactly which passage the report cites, rather than treating 5:99 as its quoted text."
+  },
+  "manzilah": {
+    "checked": "2 January 2027",
+    "verse": "20:29",
+    "quran": "Moses asks God for a helper from his family as part of a petition to carry out the mission to Pharaoh; he has not yet named the brother at this point.",
+    "sunni": {
+      "label": "Ṣaḥīḥ al-Bukhārī · 4416 · Book 64, report 438 · Saʿd via Muṣʿab",
+      "url": "https://sunnah.com/bukhari:4416",
+      "observation": "The report places the rank analogy in the context of ʿAlī's deputyship on the Tabūk expedition, with prophecy explicitly excepted. The two upper paths named there converge at Shuʿbah."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Al-Islam.org · vol. 9 §2, 20:29–32",
+      "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-9/section-2-ministry-moses",
+      "observation": "The commentary treats the helper as bearing part of the leader's responsibility and relates this petition to the rank report. It argues a broader significance for ʿAlī rather than merely a word-for-word comparison."
+    },
+    "limit": "The historical analogy and Moses's revealed prayer are different texts. Nūr cites the rank tradition; its reuse does not establish another eyewitness. The analogy can support a wider office but its duration and extent need independent evidence.",
+    "test": "From 20:29 alone, identify who chooses the assistant and what task he will assist. Then test how much the reported Tabūk appointment adds beyond this analogy."
+  },
+  "context-20-30": {
+    "checked": "2 January 2027",
+    "verse": "20:30",
+    "quran": "20:30 identifies Aaron as Moses's brother, the person requested in 20:29; it is a named relationship in that earlier narrative, not a name for a later Imam.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 20:30",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya30.html",
+      "observation": "Ibn Kathīr explains the petition as assistance by Moses's brother and cites attributed comments by Ibn ʿAbbās and ʿĀʾishah about his prophethood and its benefit to Moses."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Al-Islam.org · vol. 9 §2, 20:29–32",
+      "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-9/section-2-ministry-moses",
+      "observation": "Nūr distinguishes Aaron's being a relative from his being an appointed messenger who follows Moses as leader. The discussion also states that Aaron died before Moses, which constrains a literal chronological parallel."
+    },
+    "limit": "Kinship, office and chronological succession are separate propositions. Saʿd's rank report does not make ʿAlī literally Moses's brother or a prophet, and the two tafsirs discuss the same earlier story rather than independent sightings.",
+    "test": "Read 20:29–32 and mark the person, relation and task separately. What evidence would show that the analogy transfers a function rather than the whole biography?"
+  },
+  "context-20-32": {
+    "checked": "2 January 2027",
+    "verse": "20:32",
+    "quran": "20:32 requests participation in Moses's affair, followed by the aim of abundant remembrance in 20:33–35.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 20:32",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya32.html",
+      "observation": "At this verse Ibn Kathīr glosses sharing the affair in terms of sharing consultation. The short entry should be read beside his explanation of Aaron's prophethood at 20:29–30."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Al-Islam.org · vol. 9 §2, 20:29–32",
+      "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-9/section-2-ministry-moses",
+      "observation": "Nūr reads the partnership as a participation in both the work and messenger rank, with Aaron remaining subordinate to Moses. It later relates this to the distinction from prophethood in the rank report."
+    },
+    "limit": "Consultation and a shared prophetic mission are not identical roles. Neither interpretation of Aaron's participation alone specifies an office held after another person's death. The rank report expressly excludes one important feature.",
+    "test": "Compare the petition with God's answer at 20:36. Which aspect of the requested partnership can still make sense under the non-prophetic exception, and what additional evidence would establish permanent succession?"
+  },
+  "context-7-142": {
+    "checked": "2 January 2027",
+    "verse": "7:142",
+    "quran": "The forty-night appointment is paired with Moses's instruction to Aaron to act in his place among the people and maintain proper conduct.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 7:142",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura7-aya142.html",
+      "observation": "The commentary places Aaron's deputyship before Moses leaves for the mountain and regards the reform instruction as a reminder to an already honored prophet. It separately discusses traditions on the month of the appointment."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn verse edition · 7:142, Tradition of Rank",
+      "url": "https://thaqalayn.com/quran/7/142",
+      "observation": "Nūr invokes the rank report and distinguishes the Twelver inference of immediate vicegerency for ʿAlī from the temporary setting of Tabūk. It cites other attributed occasions; these require individual source and route checks."
+    },
+    "limit": "The direct text identifies an appointment during Moses's absence. An extension to lifelong or posthumous authority is a proposition of analogy and transmission, not another Quran clause. Both commentaries share the verse's historical setting.",
+    "test": "Identify the temporal boundary and the reform instruction, then compare an analogy confined to that episode with a broader promise. What report independent of that context would distinguish the readings?"
+  },
+  "aaron-exception": {
+    "checked": "2 January 2027",
+    "verse": "7:142",
+    "quran": "7:142 is the earlier example of deputyship; the exclusion of later prophecy in the rank report is not wording in this verse itself.",
+    "sunni": {
+      "label": "Ṣaḥīḥ Muslim · 2404a · Saʿd through ʿĀmir; confirmation to Saʿīd",
+      "url": "https://sunnah.com/muslim:2404a",
+      "observation": "The account gives the rank analogy with the prophecy exception; Saʿīd ibn al-Musayyab relates asking Saʿd directly to confirm the report. Bukhārī 4416 also reaches Saʿd, through Muṣʿab, not a different Companion."
+    },
+    "shia": {
+      "label": "Maʿānī al-Akhbār · 28/1/30/1 · Abū Hārūn al-ʿAbdī from Jābir",
+      "url": "https://thaqalayn.com/hadith/28/1/30/1",
+      "observation": "The report presents Jābir's answer to a question about the rank saying, explaining succession in life and after death and obligatory obedience. Those are the attributed answer's words, not an extra prophetic clause. No named individual grade is displayed."
+    },
+    "limit": "The routes reach different named Companions, but the attributed matn and the accompanying interpretation must not be combined. A permanent succession claim needs the provenance of Jābir's explanation and consideration of the specific Tabūk context.",
+    "test": "Read the quotation and the words that answer the question as two distinct units. What would remain if the explanatory attribution were unestablished but Saʿd's reported analogy remained?"
+  },
+  "divine-justice": {
+    "checked": "2 January 2027",
+    "verse": "4:40",
+    "quran": "The verse pairs refusal to wrong anyone even by the smallest measure with multiplication of good and additional reward.",
+    "sunni": {
+      "label": "Ṣaḥīḥ Muslim · 2577a · Abū Dharr through Abū Idrīs",
+      "url": "https://sunnah.com/muslim:2577a",
+      "observation": "The report attributes a prohibition of oppression to God and enjoins people not to wrong one another. It concludes with individual accountability for deeds; the wording is transmitted as a divine saying through the Prophet, not Quran text."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn verse edition · 4:40, divine justice",
+      "url": "https://thaqalayn.com/quran/4/40",
+      "observation": "Nūr interprets the small measure and multiplied reward, arguing that the usual causes of injustice such as need and ignorance do not apply to God. The explanation is a theological inference."
+    },
+    "limit": "Ibn Kathīr likewise relates the verse to reckoning and divine reward. The distinct report reinforces the principle but is not an alternative wording of 4:40 or proof of a single numerical multiplier for every deed.",
+    "test": "Separate a minimum entitlement from a reward beyond it. What additional evidence would justify a claim about the exact arithmetic or final judgment of a particular person?"
+  },
+  "context-4-135": {
+    "checked": "2 January 2027",
+    "verse": "4:135",
+    "quran": "4:135 requires justice and testimony even against oneself and close relatives, and warns against bias toward either rich or poor and avoidance of testimony.",
+    "sunni": {
+      "label": "Ṣaḥīḥ Muslim · 1827 · Book 33, report 21 · ʿAbd Allāh ibn ʿAmr",
+      "url": "https://sunnah.com/muslim:1827",
+      "observation": "The report praises justice in rulings, family relations and entrusted responsibilities. Three collection-side names converge at Sufyān ibn ʿUyaynah; this is one connected report, not three Companion witnesses."
+    },
+    "shia": {
+      "label": "Al-Kāfī · 2/4/1/2 · Muʿāwiyah ibn Wahb; Mirʾāt 12/527",
+      "url": "https://thaqalayn.com/hadith/2/4/1/2",
+      "observation": "Al-Ṣādiq's attributed response about dealings with associates and the wider community includes giving testimony both for and against them, and returning entrusted property. Both al-Majlisī and al-Behbūdī grade it ṣaḥīḥ."
+    },
+    "limit": "The two reports complement rather than duplicate one another; the verse remains the direct instruction. Neither loyalty to a revered person nor dislike of an opponent establishes the truth of a particular disputed event.",
+    "test": "Apply the explicit standard to opposing narratives of one event. What documentary claim and independently traceable witness would you need before changing a judgment?"
+  },
+  "context-5-8": {
+    "checked": "2 January 2027",
+    "verse": "5:8",
+    "quran": "The instruction to bear fair witness in 5:8 expressly disallows the hatred of a group as a reason to abandon justice.",
+    "sunni": {
+      "label": "Ṣaḥīḥ al-Bukhārī · 2587 · Book 51, report 21 · al-Nuʿmān via ʿĀmir",
+      "url": "https://sunnah.com/bukhari:2587",
+      "observation": "Al-Nuʿmān recalls a gift his father withdrew after the Prophet asked whether his other children had received the like. The episode illustrates a different temptation to partiality, preference within one's household."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn verse edition · 5:8, invitation to justice",
+      "url": "https://thaqalayn.com/quran/5/8",
+      "observation": "The commentary explicitly rejects hostility or tribal rivalry as grounds for violating the rights of others and links impartiality with piety, consistent with the direct command."
+    },
+    "limit": "The report about a gift is an ethical parallel, not an occasion-of-revelation report for 5:8. The general standard does not pre-judge every historical accusation or settle every law of gifts.",
+    "test": "Compare the different biases in 4:135 and 5:8. In a contested claim, would you accept the same quality of evidence if the names of the parties were reversed?"
+  },
+  "context-4-58": {
+    "checked": "2 January 2027",
+    "verse": "4:58",
+    "quran": "4:58 addresses restoration of trusts to their rightful recipients and justice in judgment; the following verse addresses obedience.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 4:58",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya58.html",
+      "observation": "The commentary reports variants of the return of the Kaʿbah key to ʿUthmān ibn Ṭalḥah, including differing attributions about who requested it, and treats the command as general irrespective of the reported occasion."
+    },
+    "shia": {
+      "label": "Al-Kāfī · 1/4/59/5 · Ibn Abī Yaʿfūr; Mirʾāt 3/182",
+      "url": "https://thaqalayn.com/hadith/1/4/59/5",
+      "observation": "The attributed statement of al-Ṣādiq says an Imam knows his successor before death and delivers his testament to him. The report's heading relates to knowing the succeeding Imam; neither its wording nor the heading quotes 4:58. Al-Majlisī and al-Behbūdī: ṣaḥīḥ."
+    },
+    "limit": "Nūr also relates the key narrative and extends the trust language to leadership. Returning a physical deposit and entrusting an office are distinct applications; overlapping key narratives are not independently authenticated simply because two commentaries cite them.",
+    "test": "List the recipient of the key, the principle of fair judgment and the attributed rule of succession. Which separate testimony would identify a particular officeholder rather than establish a general duty?"
+  },
+  "context-4-83": {
+    "checked": "2 January 2027",
+    "verse": "4:83",
+    "quran": "4:83 rebukes immediate circulation of security or alarm news and recommends referral to the Messenger and those entrusted with authority so informed people can assess it.",
+    "sunni": {
+      "label": "Ṣaḥīḥ Muslim · 1479a · ʿUmar's reported account",
+      "url": "https://sunnah.com/muslim:1479a",
+      "observation": "The account describes ʿUmar's checking a circulated rumor that the Prophet had divorced his wives, and attributes a connection to 4:83 to ʿUmar. Ibn Kathīr cites this narrative and explains the extraction of reliable information."
+    },
+    "shia": {
+      "label": "Al-Kāfī · 2/1/160/1 · Muḥammad ibn ʿAjlān; Mirʾāt 11/60",
+      "url": "https://thaqalayn.com/hadith/2/1/160/1",
+      "observation": "The attributed statement of al-Ṣādiq explicitly invokes 4:83 to admonish publicizing confidential information. Al-Majlisī labels the route majhūl; al-Behbūdī judges it ṣaḥīḥ. The evaluations are not silently reconciled."
+    },
+    "limit": "The sources give different applications of a verification rule, not two accounts of the earlier rumor. Nūr also reasons about leadership and independent judgment; referral here does not itself enumerate the holders of authority or establish unconditional obedience in every matter.",
+    "test": "Distinguish the verse's instruction, the reported confirmation of a particular rumor and the later Imam's attributed admonition. What independently sourced evidence would be needed to identify the authority in every period?"
+  }
 };
 export function checkpointVersePath(ref:string){return "/quran/"+ref.replace(":","/")+"/#tafsir";}

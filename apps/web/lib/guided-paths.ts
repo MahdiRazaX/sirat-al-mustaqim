@@ -132,6 +132,105 @@ export const paths=[
       "Compare reports of Jesus's return while distinguishing the unnamed commander from an expressly identified descendant."
     ]
   ]
+},
+{
+  "id": "prophetic-teaching",
+  "title": "What is entrusted to the Prophet as teaching?",
+  "label": "Prophetic teaching",
+  "intro": "Read the limits of speech, revelation, false attribution, explanation and conveyance. Distinguish recited revelation, attributed explanations and claims about later authority.",
+  "steps": [
+    [
+      "infallibility",
+      "What kind of speech is protected?",
+      "Compare the assertion about desire with a report about recording speech."
+    ],
+    [
+      "context-53-4",
+      "What does the pronoun encompass?",
+      "Separate revealed communication from delegated religious decisions."
+    ],
+    [
+      "context-69-44",
+      "Is a conditional warning an event?",
+      "Distinguish what would follow from false ascription from an assertion that it happened."
+    ],
+    [
+      "context-16-44",
+      "What is the task of explanation?",
+      "Compare the text's explanatory commission with interpretations of its scope."
+    ],
+    [
+      "context-5-99",
+      "Does proclamation settle acceptance?",
+      "Read the general mission with the distinct report about a specific command."
+    ]
+  ]
+},
+{
+  "id": "rank-deputyship",
+  "title": "How far does the analogy of Aaron extend?",
+  "label": "Rank and deputyship",
+  "intro": "Compare the prayer for a helper, the named brother, participation, temporary deputyship and the explicit exception to the rank analogy. Separate the Quran narrative from reports and later interpretation.",
+  "steps": [
+    [
+      "manzilah",
+      "What does a helper's office mean?",
+      "Distinguish Moses's request from the later analogy about ʿAlī."
+    ],
+    [
+      "context-20-30",
+      "What follows from kinship?",
+      "Compare an explicitly named brother with the person compared to him."
+    ],
+    [
+      "context-20-32",
+      "Is sharing an affair inheriting it?",
+      "Compare distinct readings of sharing the mission."
+    ],
+    [
+      "context-7-142",
+      "What authority exists during absence?",
+      "Examine the timed appointment and its assigned duties."
+    ],
+    [
+      "aaron-exception",
+      "Which positions does the exception transfer?",
+      "Compare the report's words with an explicitly attributed explanation."
+    ]
+  ]
+},
+{
+  "id": "justice-trust",
+  "title": "What does justice require from those who hold a trust?",
+  "label": "Justice and trust",
+  "intro": "Follow divine justice, impartial testimony, fairness despite hostility, return of trusts and responsible verification. Distinguish moral principles, historical applications and claims about particular officeholders.",
+  "steps": [
+    [
+      "divine-justice",
+      "Is generosity a departure from justice?",
+      "Compare God's promise of fair reckoning with a separately attributed teaching."
+    ],
+    [
+      "context-4-135",
+      "Can loyalty override testimony?",
+      "Compare the sources about impartial judgment and truthful testimony."
+    ],
+    [
+      "context-5-8",
+      "Can an opponent still be treated fairly?",
+      "Distinguish the verse's anti-bias rule from an example involving a family gift."
+    ],
+    [
+      "context-4-58",
+      "Which trust is being returned?",
+      "Compare a property-related history with an attributed rule of succession."
+    ],
+    [
+      "context-4-83",
+      "Does referral mean unqualified obedience?",
+      "Compare a reported verification of rumor and an explicit application of the verse."
+    ]
+  ]
 }
 ];
 
