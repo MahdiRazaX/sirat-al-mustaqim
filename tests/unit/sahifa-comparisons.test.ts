@@ -29,7 +29,7 @@ test("Eight existing Ṣaḥīfah guides have source-specific comparisons and pr
   assert.ok(guidesByPerson.sajjad.includes(id),id);
  }
  assert.equal(Object.keys(closeReadings.guides).length,62);
- assert.equal(Object.keys(closeReadings.karbala).length,6);
+ assert.equal(Object.keys(closeReadings.karbala).length,16);
 });
 
 

@@ -186,6 +186,346 @@
           "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-14/section-3-excellent-pattern-apostle-muhammad"
         }
       ]
+    },
+    "letters": {
+      "title": "The promise and its verification",
+      "reading": "The three Arabic histories agree that Kufan letters purported to express support. Al-Mufīd 2:38 gives approximately 150 sheets; al-Ṭabarī 4:262 has about 53, and al-Balādhurī 3:158 about 50. The list of notable writers has spelling and grouping variations: al-Mufīd’s edition notes alternative name forms based on the other histories. This is evidence of variant textual transmission, not three separate counts to add together. The reply attributed to al-Ḥusayn in al-Ṭabarī and al-Mufīd makes his decision conditional on an assessment of actual support.",
+      "challenge": "The electronic Arabic al-Irshād 2:39 has al-Ḥasan in the sender line while identifying al-Ḥusayn in the surrounding narrative; al-Ṭabarī has al-Ḥusayn. This requires print and manuscript collation before identifying a scribal or digital error, never an inferred motive. Ibn Kathīr and Nūr on 49:6 treat verification of news, not the identity of the letter-writers. The histories share substantial wording; no independent named grade is supplied for each letter. A promise cannot establish its own fulfilment.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 38 · the letters and editorial name variants",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/38"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 39 · conditional reply, sender-line variant in this electronic display",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/39"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh, Arabic",
+          "locator": "Najaf Desert Library, vol. 4, p. 262 · the letters and conditional reply",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري/v/4/p/262"
+        },
+        {
+          "name": "Al-Balādhurī · Ansāb al-ashrāf, Arabic",
+          "locator": "Najaf Desert Library, vol. 3, p. 158, paragraph 17 and preceding letters",
+          "url": "https://najafdesertlibrary.com/book/أنساب-الأشراف/v/3/p/158"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "49:4–6 · investigation of news",
+          "url": "https://quran.com/49:6/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 17 · 49:6; reported occasion, meaning of fisq and investigation",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-17/surah-al-hujurat-chapter-49"
+        }
+      ]
+    },
+    "pledge": {
+      "title": "Who is named in the demand?",
+      "reading": "The written demand transmitted by al-Mufīd and al-Ṭabarī names Yazīd as beneficiary and Ibn Ziyād as the issuer. Al-Ṭabarī preserves a route through Hishām, Abū Mikhnaf, al-Naḍr ibn Ṣāliḥ and Ḥassān ibn Fāʾid al-ʿAbsī; Ḥassān presents himself as present when the correspondence was received. Al-Mufīd identifies a closely corresponding witness, with Qāʾid in the digital name. These are closely parallel accounts rather than independent letters.",
+      "challenge": "The related 48:10 explicitly concerns commitment to the Messenger. Ibn Kathīr places it in the pledge of al-Riḍwān; Nūr draws out divine fidelity in that prophetic pledge. Applying it to the demand upon al-Ḥusayn is an ethical and political comparison, not a reported quotation of the verse. Neither historical text supplies an independent letter from Yazīd for this particular demand. Exact name forms and attribution need critical collation; no individual named grade is established for the correspondence.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 86 · governor’s demand and Ḥassān ibn Qāʾid attribution",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/86"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh, Arabic",
+          "locator": "Dār al-Maʿārif, vol. 5, p. 411 · Ḥassān ibn Fāʾid via al-Naḍr and Abū Mikhnaf; correspondence",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري-تاريخ-الأمم-والملوك-دار-المعارف/v/5/p/411"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "48:10 · comparative passage on Quran.com",
+          "url": "https://quran.com/48:10/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 17 · Surah al-Fath, verse 10 heading and explanation (HTML edition)",
+          "url": "https://al-islam.org/book/export/html/29731"
+        }
+      ]
+    },
+    "kufa": {
+      "title": "Two distinct memories of the Prophet’s grandson",
+      "reading": "Bukhārī 3748 attributes the recollection of al-Ḥusayn’s resemblance to the Prophet to Anas through Muḥammad, Jarīr and Ḥusayn ibn Muḥammad. The historical account in al-Ṭabarī 4:349 explicitly gives Abū Mikhnaf through Sulaymān ibn Abī Rāshid to Ḥumayd ibn Muslim, who reports Zayd ibn Arqam’s objection and memory of affection. Al-Mufīd 2:115 continues Zayd’s attributed protest. The accounts differ in speaker, memory and reported expressions: not one combined speech.",
+      "challenge": "Bukhārī’s inclusion is a collection attribution; no individual named grade is supplied for the historical court route. A distinct report through ʿĀʾishah in Muslim 2424 actually cites purification of the household in the cloak setting; the Anas and Zayd accounts do not. Ibn Kathīr includes the wives in the contextual discussion and also retains the cloak report; Nūr reads the purification clause more narrowly. Respect for the family is common ground, not by itself a complete proof of the later office of Imamate.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "locator": "3748 · Book 62 report 93; Anas recollection, collection attribution",
+          "url": "https://sunnah.com/bukhari:3748"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh, Arabic",
+          "locator": "Najaf Desert Library, vol. 4, p. 349 · Abū Mikhnaf via Sulaymān ibn Abī Rāshid, Ḥumayd ibn Muslim, Zayd’s objection",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري/v/4/p/349"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 115 · continuation of Zayd’s protest",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/115"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+          "locator": "2424, Book 44 report 91 · cloak report through Ṣafiyyah bint Shaybah and ʿĀʾishah; collection attribution",
+          "url": "https://sunnah.com/muslim:2424"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "33:32–34 · section on the wives as household members and the cloak narration",
+          "url": "https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 14, §4 · 33:33 and the three discussions of purification after 33:34",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-14/section-4-ahlul-bayt-divinely-made-pure"
+        }
+      ]
+    },
+    "zaynab": {
+      "title": "Purification as an answer to humiliation",
+      "reading": "Al-Mufīd 2:115 and al-Ṭabarī 4:349 attribute a response to Zaynab that rejects the governor’s claim of humiliation and appeals to divine honour through Muḥammad and purification. The two Arabic texts differ slightly in the wording of purification; the latter does not reproduce the exact whole Quran clause either. Al-Ṭabarī’s surrounding narration is attributed to Ḥumayd ibn Muslim through Sulaymān ibn Abī Rāshid and Abū Mikhnaf. The closely corresponding historical accounts cannot establish two independently transmitted verbatim speeches.",
+      "challenge": "The separately transmitted cloak narration in Muslim 2424 is from ʿĀʾishah and explicitly cites the Quran; it is not a witness to Zaynab’s court exchange. Ibn Kathīr considers the wives in the surrounding context and preserves the cloak; Nūr uses the change of address and cloak to focus on the five. Zaynab’s allusion expresses the honour of the family and refusal to equate worldly power with divine judgement. It does not itself establish the full metaphysical definition or scope of purification. No named grade for the court speech is established.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 115 · Zaynab’s answer, purification wording",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/115"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh, Arabic",
+          "locator": "Najaf Desert Library, vol. 4, p. 349 · surrounding court transmission through Ḥumayd, variant wording",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري/v/4/p/349"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+          "locator": "2424 · ʿĀʾishah via Ṣafiyyah bint Shaybah; explicit purification citation",
+          "url": "https://sunnah.com/muslim:2424"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "33:32–34 · section on the wives as household members and the cloak narration",
+          "url": "https://quran.com/33:33/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 14, §4 · 33:33 and the three discussions of purification after 33:34",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-14/section-4-ahlul-bayt-divinely-made-pure"
+        }
+      ]
+    },
+    "memory": {
+      "title": "Remembering suffering and the scope of the report",
+      "reading": "Al-Ṣadūq’s assembly 17 report 4 attributes encouragement to remember the Household’s suffering to al-Riḍā through ʿAlī ibn al-Ḥasan ibn ʿAlī ibn Faḍḍāl and his father, Aḥmad ibn Muḥammad al-Hamadānī and Muḥammad ibn Ibrāhīm ibn Isḥāq. The displayed Arabic describes grief for what was inflicted on the Household; the digital English phrase about committing to them is not a clear rendering of that clause. No named grade is provided. Al-Tirmidhī 3775 transmits a distinct proposition about loving al-Ḥusayn; his own judgment and Darussalam’s are ḥasan.",
+      "challenge": "Kāmil al-Ziyārāt 24/2/14/11 and Ibn Mājah 144 share the lower route through Ibn Khaytham, Saʿīd ibn Abī Rāshid and Yaʿlā ibn Murrah; al-Tirmidhī has the same lower witness with a name variant for Saʿīd. These are not three independent witnesses. The distinct al-Riḍā report concerns remembrance, not a detailed record of Karbala or a prescription for every later form of mourning. Ibn Kathīr and Nūr on 33:21 treat following the Prophet’s example; the application to remembrance is editorial reflection rather than a citation within these narrations.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṣadūq · al-Amālī, Thaqalayn Arabic and English",
+          "locator": "29/1/17/4 · Assembly 17, the Ibn Faḍḍāl family route; no named grade displayed",
+          "url": "https://thaqalayn.com/hadith/29/1/17/4"
+        },
+        {
+          "name": "Jāmiʿ al-Tirmidhī · Sunnah.com Arabic and English",
+          "locator": "3775, Book 49 report 174 · compiler and Darussalam ḥasan",
+          "url": "https://sunnah.com/tirmidhi:3775"
+        },
+        {
+          "name": "Ibn Qūlawayh · Kāmil al-Ziyārāt, Thaqalayn",
+          "locator": "24/2/14/11 · Yaʿlā witness; no named grade at locator",
+          "url": "https://thaqalayn.com/hadith/24/2/14/11"
+        },
+        {
+          "name": "Sunan Ibn Mājah · Sunnah.com Arabic and English",
+          "locator": "144, Introduction · Yaʿlā; second abbreviated route",
+          "url": "https://sunnah.com/ibnmajah:144"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "33:21 · commentary on 33:21–22",
+          "url": "https://quran.com/33:21/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English display",
+          "locator": "33:21 · commentary on 33:21",
+          "url": "https://thaqalayn.com/quran/33/21"
+        }
+      ]
+    },
+    "mecca": {
+      "title": "A date variant and the limits of contemporary information",
+      "reading": "Al-Mufīd 2:66–67 associates the departure from Mecca with the eighth of Dhū al-Ḥijjah and explicitly says that news of Muslim ibn ʿAqīl’s situation had not reached al-Ḥusayn. Madelung records eighth and tenth alternatives, not a third exact date. The historian’s reconstruction is consistent with the possibility of a serious delay in news, but it is not a contemporary dispatch and does not independently authenticate each report. Al-Mufīd’s edition also points to al-Ṭabarī 5:347–381 as a closely related historical source.",
+      "challenge": "The two readings of 49:6 stress verification before acting on claims. This applies to readers reconstructing the decision as much as to the historical parties. A date of departure and the time at which adverse news was received are separate questions. Neither the alternate date nor a later retelling establishes what the Imam knew in his own mind. Critical collation and an independently located dated message would improve the reconstruction.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 66 · eighth of Dhū al-Ḥijjah, edition cross-references",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/66"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 67 · statement about news not yet received",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/67"
+        },
+        {
+          "name": "Wilferd Madelung · Encyclopaedia Iranica",
+          "locator": "Ḥosayn b. ʿAli i, Life and Significance in Shiʿism · modern historical reconstruction",
+          "url": "https://www.iranicaonline.org/articles/hosayn-b-ali-i/"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "49:4–6 · investigation of news",
+          "url": "https://quran.com/49:6/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 17 · 49:6; reported occasion, meaning of fisq and investigation",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-17/surah-al-hujurat-chapter-49"
+        }
+      ]
+    },
+    "halt": {
+      "title": "Authority and moral accountability",
+      "reading": "Al-Ṭabarī 4:308 and al-Mufīd 2:83 transmit parallel wording of a coercive instruction attributed to Ibn Ziyād. In al-Mufīd 2:83–84 the exchange distinguishes obedience to a political superior from obedience to God; a supporter invokes 28:41 in criticism of unjust leadership. The Arabic passage thus contains a reported citation of a different verse from the thematic link to 4:97.",
+      "challenge": "Ibn Kathīr and Nūr on 4:97–100 distinguish the availability of a genuine choice from the inability to act. The comparison with the coerced household is contextual, not a reported historical interpretation of 4:97. The cited 28:41 belongs to the historical speech attributed to the supporter, not a command naming any later figure in the Quran. Parallel accounts are not independently graded eyewitness testimony. No operational reconstruction is necessary to assess their ethical distinction.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Ṭabarī · Tārīkh, Arabic",
+          "locator": "Najaf Desert Library, vol. 4, p. 308 · parallel instruction and context of dispute over authority",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري/v/4/p/308"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 83 · coercive instruction and dispute over obedience",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/83"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 84 · reported citation of 28:41",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/84"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "4:97 · comparative passage on Quran.com",
+          "url": "https://quran.com/4:97/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 4, section 14 · 4:97–100, exception and explanation",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-14-surah-nisa-verses-97-100-believers-remaining-enemy"
+        }
+      ]
+    },
+    "return": {
+      "title": "Repentance and acknowledgment of responsibility",
+      "reading": "Both al-Mufīd 2:100 and al-Ṭabarī 4:325 preserve a confession attributed to al-Ḥurr about his earlier conduct and his appeal for repentance. Al-Mufīd’s version records al-Ḥusayn’s assurance of the possibility of repentance; al-Ṭabarī adds an exchange about his name and freedom. The related but not identical speech should not be combined as a single exact transcript.",
+      "challenge": "Ibn Kathīr and Nūr both read 39:53 with the next verse’s call to return to God. Bukhārī 4810 transmits a distinct question through Ibn ʿAbbās regarding repentance for serious wrongs; that is not a witness to al-Ḥurr’s confession. The historical account does not quote 39:53 in the exchange. The ethical parallel is editorial. No named individual grade is established for the maqtal speech, and accepting a person’s repentance does not reconstruct every detail of their earlier actions.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 100 · confession and assurance of repentance",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/100"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh, Arabic",
+          "locator": "Najaf Desert Library, vol. 4, p. 325 · parallel confession and additional name exchange",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري/v/4/p/325"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+          "locator": "4810 · Book 65 report 332, Ibn ʿAbbās; separate repentance question",
+          "url": "https://sunnah.com/bukhari:4810"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "39:53 · surrounding verse commentary",
+          "url": "https://quran.com/39:53/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "39:53–54 · commentary on hope and turning back",
+          "url": "https://al-islam.org/ur/node/29716"
+        }
+      ]
+    },
+    "martyrdom": {
+      "title": "The death, the witnesses and the theological reading",
+      "reading": "Al-Mufīd preserves Ḥumayd ibn Muslim’s recollection of al-Ḥusayn’s courage and Zaynab’s protest against the injustice in the surrounding community. Madelung’s reconstruction differs from al-Mufīd’s attribution of specific responsibility; the existing story accordingly leaves precise attribution unresolved. Bukhārī 3748 independently preserves Anas’s remembrance of the Prophet’s grandson in the aftermath. It is not a detailed maqtal.",
+      "challenge": "Ibn Kathīr reads 3:169–171 as the promise of life and blessing with God for those killed in God’s cause, including reports about the form of that life. Nūr relates the verse to the earlier circumstances of Uḥud but reads it generally, explaining life in the intermediate state. The theological application to al-Ḥusayn is an inference from the Quran and the historical claim of unjust killing, not a verse naming him or an authentication of each historical report. A specific historical attribution requires separate evidence. No detailed account of the violence is needed for this theological comparison.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 111 · Ḥumayd’s recollection of al-Ḥusayn’s composure",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/111"
+        },
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 112 · Zaynab’s appeal against the injustice",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/112"
+        },
+        {
+          "name": "Wilferd Madelung · Encyclopaedia Iranica",
+          "locator": "Ḥosayn b. ʿAli i, Life and Significance in Shiʿism · modern historical reconstruction",
+          "url": "https://www.iranicaonline.org/articles/hosayn-b-ali-i/"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+          "locator": "3748 · Anas’s remembrance in the aftermath; collection attribution",
+          "url": "https://sunnah.com/bukhari:3748"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement",
+          "locator": "3:169–171 · the martyrs and life with God",
+          "url": "https://quran.com/3:169/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · Thaqalayn English display",
+          "locator": "3:169 · The Alive in Eternal, discussion of intermediate life",
+          "url": "https://thaqalayn.com/quran/3/169"
+        }
+      ]
+    },
+    "tents": {
+      "title": "The survivors and the participant’s account",
+      "reading": "Al-Mufīd 2:113 recounts the women’s appeal for their possessions and Ḥumayd ibn Muslim’s statement that he intervened on behalf of the ill ʿAlī ibn al-Ḥusayn. Al-Ṭabarī 4:348 separately names the ill survivor and preserves a lament attributed to Zaynab through Abū Mikhnaf, Abū Zuhayr al-ʿAbsī and Qurrah ibn Qays. That second witness concerns the family’s suffering, not Ḥumayd’s claimed intervention. The former stands to benefit from his own favorable account.",
+      "challenge": "Ibn Kathīr and Nūr on 4:135 emphasize truthful testimony despite personal or family interest. The verse invites the reader to distinguish a participant’s claim about himself from corroboration by another witness; its words are not reported as recited in this episode. Another early version of the women’s appeal or an account from a member of the family could change confidence in the detail. No named grade of the historical claims is established. The recognition of surviving family members does not authenticate every later retelling.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Al-Mufīd · al-Irshād, Arabic",
+          "locator": "Najaf Desert Library, vol. 2, p. 113 · women’s appeal and Ḥumayd’s claim of intervention",
+          "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/113"
+        },
+        {
+          "name": "Al-Ṭabarī · Tārīkh, Arabic",
+          "locator": "Najaf Desert Library, vol. 4, p. 348 · ill survivor and attributed lament, Qurrah route",
+          "url": "https://najafdesertlibrary.com/book/تاريخ-الطبري/v/4/p/348"
+        },
+        {
+          "name": "Ibn Kathīr · English abridgement, Quran.com",
+          "locator": "4:135 · testimony against oneself and relatives",
+          "url": "https://quran.com/4:135/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Vol. 4 §20 · 4:135, Social Justice",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-20-surah-nisa-verses-135-141-equity-everyone-jewish-hypocrisy-condemned"
+        }
+      ]
     }
   },
   "guides": {

@@ -1,4 +1,5 @@
 import {PassageComparison} from "../../../../components/passage-comparison";
+import {closeReadings} from "../../../../lib/edition-matches";
 import Image from "next/image";
 import {karbalaArt} from "../../../../lib/collection-index";
 import {book,chapterPath} from "../../../../lib/book";
@@ -36,7 +37,8 @@ export default async function Page(props:Props){
   const menu=story.chapters.map(({title,entries})=>({title,entries:entries.map(({id,title})=>({id,title}))}));
   const passages=story.chapters.flatMap(c=>c.entries);
   const citations=[...new Set(passages.flatMap(p=>p.sources))];
-  const revision=createHash("sha256").update(JSON.stringify([storyEdition,story,citations.map(id=>storySources[id])])).digest("hex");
+  const comparisons=journey?passages.flatMap(p=>closeReadings.karbala[p.id]?[closeReadings.karbala[p.id]]:[]):[];
+  const revision=createHash("sha256").update(JSON.stringify([storyEdition,story,citations.map(id=>storySources[id]),...comparisons])).digest("hex");
   return <article className="chronicle">
     <header className={"chronicle-land "+story.scene}>
       <Landscape scene={story.scene}/>
@@ -70,6 +72,7 @@ export default async function Page(props:Props){
       <div className="chronicle-note">
         <span>Original AI analysis · Twelver Shia perspective · <a href="#edition">{citations.length} references</a></span>
         <p>{story.caution}</p>
+        {journey&&<p aria-label="Karbala comparison coverage">{comparisons.length} of {passages.length} episodes have dedicated passage comparisons. Original AI analysis, not scholarly authentication.</p>}
         {journey&&<p>Symbolic AI illustrations accompany the account. They do not establish the appearance of any person or place. <Link href="/book/">Explore the three collections →</Link></p>}
         <nav aria-label="People in this account">
           {story.people.map(id=><Link key={id} href={"/people/"+id+"/"}>{people.find(p=>p.id===id)?.short}</Link>)}

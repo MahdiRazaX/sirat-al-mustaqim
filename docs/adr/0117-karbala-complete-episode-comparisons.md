@@ -1,0 +1,15 @@
+# ADR 0117 — Dedicated comparison on every existing Karbala episode
+
+All 16 existing illustrated-journey passages have source-specific comparisons, including the ten previously absent. These are original analyses, not critical editions, scholarly authentication, or reconstructed violence. The UI reports dedicated comparison coverage separately from illustration and historical certainty; the edition digest incorporates the comparison records.
+
+- **Letters:** al-Irshād 2:38–39, al-Ṭabarī digital 4:262 and al-Balādhurī 3:158 differ in the count and names of the sheets' senders. The al-Irshād digital sender line has al-Ḥasan amid a narrative about al-Ḥusayn; print and manuscript collation required. Distinguish invitation, conditional response and verification. 49:6 is editorial context.
+- **Mecca:** al-Irshād 2:66–67 and Madelung's discussion of eighth/tenth Dhū al-Ḥijjah retain different date evidence and limits on information. Do not infer knowledge or motive.
+- **Halt:** al-Ṭabarī digital 4:308 and al-Irshād 2:83–84 share a coercive correspondence and authority dispute. 28:41 appears as a reported citation, 4:97 is thematic; do not conflate.
+- **Pledge:** al-Ṭabarī Dār al-Maʿārif 5:411 and al-Irshād 2:86 name the governor and the beneficiary of the attributed demand. The witness name varies; substantially shared material. 48:10 concerns a prophetic pledge, a different proposition.
+- **Return:** al-Irshād 2:100 and al-Ṭabarī digital 4:325 differ in the extent of the attributed dialogue. Bukhārī 4810 is a separate repentance witness. 39:53 is a thematic connection.
+- **Martyrdom:** al-Irshād 2:111–112, the Iranica reconstruction and Bukhārī 3748 are different types of witness; exact historical responsibility remains unresolved. Both direct commentaries on 3:169 address life with God; the application is explicitly interpretive.
+- **Tents:** al-Irshād 2:113 and al-Ṭabarī 4:348 distinguish the participant's own claims from a separate report of the survivors' suffering. 4:135 concerns moral responsibility for testimony.
+- **Kufa and Zaynab:** al-Ṭabarī digital 4:349 (Abū Mikhnaf via Sulaymān and Ḥumayd), al-Irshād 2:115, Bukhārī 3748 (Anas) and Muslim 2424 (ʿĀʾishah) preserve distinct propositions. A purification allusion in the historical speech is not a third independent proof of the cloak narrative. Compare Ibn Kathīr and Nūr on 33:33.
+- **Memory:** al-Amālī 29/1/17/4 has a named Ibn Faḍḍāl route but no individual grade displayed. The Arabic describes suffering inflicted on the family, while the digital English clause is unclear. Tirmidhī 3775 is ḥasan according to his own closing note and Darussalam. Kāmil 24/2/14/11 and Ibn Mājah 144 share lower transmitters and Yaʿlā with that report. 33:21 is editorial context, not a quoted instruction for every later devotional form.
+
+Digital source locators are retained with edition labels; no corpus copied. Missing historical chain grades and manuscript collation are explicitly unresolved. Nothing changes the Quran text, study assessments, permissions, daily feed, or illustrated artwork. The 16 comparisons are not 16 autonomous eyewitness accounts.
