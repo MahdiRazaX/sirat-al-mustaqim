@@ -17,8 +17,8 @@ for(const width of [390,1440])test("documentation gaps and new Arabic checks wor
  await nav.getByRole("link",{name:"0 without Arabic passage checks"}).click();
  await expect(page.locator("#reports-found")).toContainText("0 records");
  await expect(page.getByText("Every record in the current index has an Arabic passage check.")).toBeVisible();
- await nav.getByRole("link",{name:"35 without named attribution"}).click();
- await expect(page.locator("#reports-found")).toContainText("35 records");
+ await nav.getByRole("link",{name:"46 without grade, chain-status or collection attribution"}).click();
+ await expect(page.locator("#reports-found")).toContainText("46 records");
  await page.goto(path+"?q=4%3A58&tradition=Twelver+Shia&study=context-4-58");
  await expect(nav.getByRole("link",{name:"0 without Arabic passage checks"})).toHaveAttribute("href",/q=4%3A58&study=context-4-58&tradition=Twelver\+Shia&level=missing-passages/);
  for(const id of ids){
@@ -46,6 +46,28 @@ for(const offset of [0,16,32])for(const width of [390,1440])test("new Arabic wit
   await expect(panel).toContainText(check.finding);
   await expect(panel.getByRole("link",{name:"Checked source edition"})).toHaveAttribute("href",check.source);
   if(check.alternate)await expect(panel.locator('a[href="'+check.alternate.url+'"]')).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+ }
+});
+
+
+for(const width of [390,1440])test("grading provenance and source-specific follow-through at "+width,async({page})=>{
+ await page.setViewportSize({width,height:900});
+ await page.goto("/turath/reports/");
+ const nav=page.getByRole("navigation",{name:"Grading provenance"});
+ for(const [label,count] of [["Named individual evaluation",97],["Collection attribution only",98],["Chain characterization only",3],["Non-selection only",3],["Narrator evaluation only",1],["No individual grade recorded",42]] as const){
+  await nav.getByRole("link",{name:count+" · "+label,exact:true}).click();
+  await expect(page.locator("#reports-found")).toContainText(count+(count===1?" record":" records"));
+  await expect(page.locator(".rr-list a").first()).toContainText(label);
+ }
+ for(const [q,id,locator] of [["1/4/2/4","thaqalayn-1-4-2-4","p. 286"],["1/4/52/1","thaqalayn-1-4-52-1","p. 141"],["1/4/13/5","thaqalayn-1-4-13-5","p. 358"],["2/1/47/3","thaqalayn-2-1-47-3","p. 122"],["144","ibnmajah-144","no. 118"]]){
+  await page.goto("/turath/reports/?level=named-grade&q="+encodeURIComponent(q));
+  await page.locator('.rr-list a[href="/turath/reports/'+id+'/"]').click();
+  const panel=page.getByRole("region",{name:"Grading provenance"});
+  await expect(panel).toContainText("Named individual evaluation");
+  await expect(panel.getByRole("link",{name:new RegExp(locator.replace(".","\\."))})).toBeVisible();
+  await expect(panel).toContainText("not an independent authentication");
+  await expect(panel.getByRole("link",{name:"Other records in this grading category"})).toHaveAttribute("href","/turath/reports/?level=named-grade#reports-found");
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  }
 });
