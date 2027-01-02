@@ -17,6 +17,8 @@ for(const width of [390,1440])test("Eight exact calendar tafsir routes at "+widt
  for(const [ref,event,source,limit] of cases){
   await page.goto("/calendar/"+event+"/");
   const versePath="/quran/"+ref.replace(":","/")+"/";
+  await expect(page.locator('main a[href*="event='+event+'"]').first()).toBeVisible();
+  await page.goto("/calendar/readings/?event="+event);
   await expect(page.locator('main a[href="'+versePath+'"]').first()).toBeVisible();
   if(process.env.SIRAT_EMPTY_EDITION==="1")continue;
   await page.goto(versePath+"#tafsir");
