@@ -1,4 +1,7 @@
 import {test,expect} from "@playwright/test";
+import originals from "../../apps/web/lib/turath-books.json";
+import expanded from "../../apps/web/lib/phase2-books.json";
+import comparisons from "../../apps/web/lib/passage-readings.json";
 
 const cases=[
  ["saduq-one-god","https://sunnah.com/muslim:179a","independent eyewitnesses","2:255"],
@@ -47,15 +50,23 @@ const cases=[
  ["mutahhari-hudaybiyyah", "https://thaqalayn.com/hadith/8/1/503/1", "not independent Companion witnesses", "48:18"],
  ["azadari-forty", "https://sunnah.com/bukhari:1303", "not corroboration", "3:169"],
  ["qurashi-sadiq", "https://thaqalayn.com/hadith/7/6/1/1", "weak according to the prevalent opinion", "4:58"],
+ ["qurashi-yazid", "https://sunnah.com/bukhari:7111", "not the Prophet personally naming Yazīd", "48:10"],
+ ["amini-kazim", "https://thaqalayn.com/hadith/1/4/71/12", "not an independent witness", "2:124"],
+ ["jawad-newborn", "https://thaqalayn.com/hadith/1/4/122/3", "not two independent witnesses", "19:12"],
+ ["qurashi-hadi", "https://thaqalayn.com/hadith/1/4/123/7", "not necessarily the date of arrival", "49:6"],
+ ["qurashi-askari", "https://najafdesertlibrary.com/book/تحف-العقول-عن-آل-الرسول-صلى-الله-عليه-وآله/v/1/p/497", "digital reference discrepancy", "4:58"],
+ ["wofis-jawad", "https://thaqalayn.com/hadith/1/4/73/13", "confessional enumeration", "19:12"],
+ ["rizvi-prophet", "https://sunnah.com/bukhari:3", "not sermon 192", "33:21"],
+ ["sabouri-medina", "https://sunnah.com/bukhari:3698", "does not present a complete roster", "3:155"],
 ] as const;
 
 for(const width of [390,1440]){
  test("expanded book close readings, cited reports and reader backlinks at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
-  test.setTimeout(270000);
+  test.setTimeout(320000);
   await page.goto("/turath/books/?review=compared");
-  await expect(page.getByLabel("Book comparison coverage")).toContainText("70 of 100 original and expanded book guides");
-  await expect(page.locator(".tc-card")).toHaveCount(70);
+  await expect(page.getByLabel("Book comparison coverage")).toContainText("78 of 100 original and expanded book guides");
+  await expect(page.locator(".tc-card")).toHaveCount(78);
   for(const [id,url,phrase,verse] of cases){
    await page.goto("/turath/reading/"+id+"/");
    const c=page.locator(".passage-comparison");
@@ -69,5 +80,29 @@ for(const width of [390,1440]){
     await expect(page.locator('.ve-note a[href="/turath/reading/'+id+'/"]').first()).toBeVisible();
    }
   }
+ });
+}
+
+for(const width of [390,1440]){
+ test("Uncompared book filter exposes precisely the remaining catalogue gaps at "+width,async({page})=>{
+  await page.setViewportSize({width,height:855});
+  await page.goto("/turath/books/");
+  const nav=page.getByLabel("Filter book comparisons");
+  await nav.getByRole("link",{name:"Without passage comparisons · 22"}).click();
+  await expect(nav.getByRole("link",{name:"Without passage comparisons · 22"})).toHaveAttribute("aria-current","page");
+  await expect(page.locator(".tc-card")).toHaveCount(22);
+  const expected=[...originals,...expanded].filter(x=>!Object.hasOwn(comparisons.guides,x.id)).map(x=>x.id).sort();
+  expect((await page.locator(".tc-card").evaluateAll(cards=>cards.map(c=>c.id))).sort()).toEqual(expected);
+  await page.locator("#tc-lookup").fill("Light Within Me");
+  await page.getByRole("button",{name:"Search",exact:true}).click();
+  await expect(page).toHaveURL(/review=uncompared/);
+  await expect(page.locator(".tc-card")).toHaveCount(1);
+  await expect(page.locator("#light-within-practice")).toBeVisible();
+  await page.getByRole("link",{name:"Clear search"}).click();
+  await expect(page.locator(".tc-card")).toHaveCount(22);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  await page.locator("#light-within-practice").getByRole("link",{name:"Read alongside the Quran"}).click();
+  await expect(page).toHaveURL(/turath\/reading\/light-within-practice/);
+  await expect(page.locator(".passage-comparison")).toHaveCount(0);
  });
 }

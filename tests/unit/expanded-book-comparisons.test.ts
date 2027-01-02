@@ -53,6 +53,14 @@ const cases=[
  ["mutahhari-hudaybiyyah", "https://thaqalayn.com/hadith/8/1/503/1", "not independent Companion witnesses"],
  ["azadari-forty", "https://sunnah.com/bukhari:1303", "not corroboration"],
  ["qurashi-sadiq", "https://thaqalayn.com/hadith/7/6/1/1", "weak according to the prevalent opinion"],
+ ["qurashi-yazid", "https://sunnah.com/bukhari:7111", "not the Prophet personally naming Yazīd"],
+ ["amini-kazim", "https://thaqalayn.com/hadith/1/4/71/12", "not an independent witness"],
+ ["jawad-newborn", "https://thaqalayn.com/hadith/1/4/122/3", "not two independent witnesses"],
+ ["qurashi-hadi", "https://thaqalayn.com/hadith/1/4/123/7", "not necessarily the date of arrival"],
+ ["qurashi-askari", "https://najafdesertlibrary.com/book/تحف-العقول-عن-آل-الرسول-صلى-الله-عليه-وآله/v/1/p/497", "digital reference discrepancy"],
+ ["wofis-jawad", "https://thaqalayn.com/hadith/1/4/73/13", "confessional enumeration"],
+ ["rizvi-prophet", "https://sunnah.com/bukhari:3", "not sermon 192"],
+ ["sabouri-medina", "https://sunnah.com/bukhari:3698", "does not present a complete roster"],
 ] as const;
 
 test("Selected expanded book comparisons preserve edition, exact witnesses, limits and reverse verse paths",()=>{
@@ -67,8 +75,8 @@ test("Selected expanded book comparisons preserve edition, exact witnesses, limi
   assert.ok(r.sources.every(x=>x.url.startsWith("https://")&&x.locator&&x.name),id);
   for(const v of g.verses)assert.ok(guideComparisonsByVerse.get(v)?.some(x=>x.href===guidePath(g)),id+" "+v);
  }
- assert.equal(Object.keys(closeReadings.guides).length,94);
- assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,70);
+ assert.equal(Object.keys(closeReadings.guides).length,102);
+ assert.equal([...originals,...expanded].filter(x=>closeReadings.guides[x.id]).length,78);
  assert.equal(originals.filter(x=>closeReadings.guides[x.id]).length,22);
- assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,48);
+ assert.equal(expanded.filter(x=>closeReadings.guides[x.id]).length,56);
 });
