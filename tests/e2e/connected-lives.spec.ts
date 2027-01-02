@@ -89,7 +89,7 @@ for(const width of [320,390,768,1440]){
  test("Find a commentary by verse at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".ve-groups a")).toHaveCount(427);
+  await expect(page.locator(".ve-groups a")).toHaveCount(448);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.locator("#taf-query").fill("٣:٦١");
   await page.locator(".ve-index form button").click();
@@ -522,7 +522,7 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Moses, Aaron and the Tradition of Rank"})});
   await expect(group.locator("a")).toHaveCount(4);
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".taf-coverage")).toContainText("0 still lack one");
   for(const [ref,phrase] of [
    ["7:142","Aaron’s deputyship"],["20:29","What does Moses request"],["20:30","A named brother"],["20:32","Sharing Moses’ affair"]
@@ -590,7 +590,7 @@ for(const width of [320,390,1280,1440]){
   await page.goto("/quran/tafsir/");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Inheritance and Fāṭimah’s Fadak claim"})});
   await expect(group.locator("a")).toHaveCount(3);
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   for(const [ref,id,phrase] of [["19:6","majma-19-6","Zechariah’s two inheritances"],["27:16","majma-27-16","What did Solomon inherit?"],["4:7","majma-4-7","Women’s shares"]]){
    await page.goto("/quran/tafsir/?q="+encodeURIComponent(ref));
    const result=page.locator(".ve-index ol li a");
@@ -668,7 +668,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".taf-coverage")).toContainText("77 of those");
   await expect(page.locator(".taf-coverage")).toContainText("0 still lack one");
   for(const [ref,phrase,link,id] of [
@@ -707,7 +707,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".taf-coverage")).toContainText("77 of those");
   await expect(page.locator(".taf-coverage")).toContainText("0 still lack one");
   for(const group of ["Justice and impartial testimony","Consultation and authority"]){
@@ -811,7 +811,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".taf-coverage")).toContainText("77 of those");
   await expect(page.locator(".taf-coverage")).toContainText("0 still lack one");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Najrān, shared terms and the limits of obedience"})});
@@ -853,7 +853,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".taf-coverage")).toContainText("77 of those");
   await expect(page.locator(".taf-coverage")).toContainText("0 still lack one");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Intercession, divine incomparability and proclamation"})});
@@ -1046,7 +1046,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".taf-coverage")).toContainText("77 of those");
   await expect(page.locator(".taf-coverage")).toContainText("0 still lack one");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Prophetic speech, kin and household responsibilities"})});
@@ -1081,7 +1081,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".taf-coverage")).toContainText("77 of those");
   await expect(page.locator(".taf-coverage")).toContainText("0 still lack one");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Oppression, justice, allegiance and lineage"})});
@@ -1120,7 +1120,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(90000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".taf-coverage")).toContainText("77 of those");
   await expect(page.locator(".taf-coverage")).toContainText("0 still lack one");
   for(const [label,count] of [["Debt, obligations and legal distinctions",6],["The Hour, Jesus and the Qāʾim",3]] as const){
@@ -1201,7 +1201,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(120000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".taf-coverage")).toContainText("0 still lack one");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"The Quran and the Twelve Imams · focal passages",exact:true})});
   await expect(group.locator("a")).toHaveCount(32);
@@ -1304,7 +1304,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(150000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   const group=page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Light, the unseen, inspiration and the promised future",exact:true})});
   await expect(group.locator("a")).toHaveCount(10);
   await page.locator("#taf-query").fill("٢٤:٣٥");
@@ -1372,7 +1372,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(150000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Revealed light, double reward and prophetic character",exact:true})}).locator("a")).toHaveCount(10);
   await expect(page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Descent through a mother and prophetic families",exact:true})}).locator("a")).toHaveCount(3);
   await page.locator("#taf-query").fill("٦٤:٨");
@@ -1484,7 +1484,7 @@ for(const width of [320,390,1280,1440]){
   test.setTimeout(180000);
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".ve-groups section").filter({has:page.getByRole("heading",{name:"Opening letters and the Book’s authority",exact:true})}).locator("a")).toHaveCount(8);
   await page.locator("#taf-query").fill("٧٢:٢٧");
   await page.locator("#taf-query").press("Enter");
@@ -1523,7 +1523,7 @@ for(const width of [320,390,1280,1440]){
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/");
   const coverage=page.locator(".taf-coverage");
-  await expect(coverage).toContainText("427 in-context close readings");
+  await expect(coverage).toContainText("448 in-context close readings");
   await expect(coverage).toContainText("19 of 19 thematic readings");
   await expect(coverage).toContainText("not of the whole Quran");
   await page.locator("#taf-query").fill("٣٣:٥٧");
@@ -1717,7 +1717,7 @@ for(const width of [320,390,1280,1440]){
    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
   }
   await page.goto("/quran/tafsir/?q=5:6");
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   const focal=page.locator('ol a[href="/quran/5/6/#tafsir"]');
   await expect(focal).toBeVisible();
   if(process.env.SIRAT_EMPTY_EDITION!=="1"){
@@ -1795,7 +1795,7 @@ for(const width of [320,390,1280,1440]){
  test("Original book guides connect exact verses to close readings "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/quran/tafsir/?q="+encodeURIComponent("٢:٢٥٦"));
-  await expect(page.locator(".taf-coverage")).toContainText("427 in-context close readings");
+  await expect(page.locator(".taf-coverage")).toContainText("448 in-context close readings");
   await expect(page.locator(".taf-coverage")).toContainText("22 of 22 original book guides");
   await expect(page.locator('ol a[href="/quran/2/256/#tafsir"]')).toBeVisible();
   for(const [id,ref] of [["saduq-kursi","2:256"],["tuhaf-al-uqul","31:17"],["ghayba-tusi","34:18"],["uyun-akhbar-al-rida","35:32"]] as const){

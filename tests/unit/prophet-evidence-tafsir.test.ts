@@ -9,7 +9,7 @@ test("all fifty newly checked prophet-evidence references have independent close
  assert.equal(refs.size,68);
  assert.equal([...refs].filter(ref=>notesByVerse[ref]).length,68);
  assert.equal(Object.keys(notes).length,50);
- assert.equal(verseIndex().filter(row=>row.note).length,427);
+ assert.equal(verseIndex().filter(row=>row.note).length,448);
  for(const ref of Object.keys(notes)){
   const note=notesByVerse[ref];
   assert.ok(refs.has(ref),ref);

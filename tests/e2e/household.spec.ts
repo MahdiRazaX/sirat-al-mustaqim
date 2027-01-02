@@ -37,15 +37,17 @@ for(const width of [390,1440])test("Dalālah context links reach exact verse com
  await page.setViewportSize({width,height:900});
  await page.goto("/quran/tafsir/");
  const coverage=page.getByRole("complementary",{name:"Tafsir coverage"});
- await expect(coverage).toContainText("427 in-context close readings");
- await expect(coverage).toContainText("134 of 155 distinct verses in the extended Dalālah");
- await expect(coverage).toContainText("5,809");
+ await expect(coverage).toContainText("448 in-context close readings");
+ await expect(coverage).toContainText("155 of 155 distinct verses in the extended Dalālah");
+ await expect(coverage).toContainText("5,788");
  for(const [id,ref,grammar,source,limit] of [
   ["temporary-marriage","4:25",27,"https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya25.html","does not by itself settle"],
   ["context-2-186","50:16",10,"https://quran.ksu.edu.sa/tafseer/katheer/sura50-aya16.html","real exegetical difference"],
   ["thaqalayn","4:80",2,"https://quran.com/4:80/tafsirs/en-tafisr-ibn-kathir","different arguments"],
   ["oath-expiation","58:4",3,"https://quran.ksu.edu.sa/tafseer/katheer/sura58-aya4.html","do not make the two offences"],
-  ["straight-path","6:153",4,"https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya153.html","not separate Companion witnesses"]
+  ["straight-path","6:153",4,"https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya153.html","not separate Companion witnesses"],
+  ["kufa-letters","4:94",9,"https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya94.html","not independent witnesses"],
+  ["twelve-successors","50:36",10,"https://quran.com/50:36/tafsirs/en-tafisr-ibn-kathir","not proof"]
  ] as const){
   const href="/quran/"+ref.replace(":","/")+"/#tafsir";
   await page.goto("/dalalah/"+id+"/#uses");
@@ -58,8 +60,9 @@ for(const width of [390,1440])test("Dalālah context links reach exact verse com
    const note=page.locator(".ve-note");
    await expect(note).toContainText(limit);
    await expect(note.locator("a[href='"+source+"']")).toBeVisible();
-   const nur=ref==="58:4"?"https://al-islam.org/sw/node/29768":ref==="6:153"?"https://al-islam.org/fr/node/29394":"https://thaqalayn.com/quran/"+ref.replace(":","/");
+   const nur=ref==="58:4"?"https://al-islam.org/sw/node/29768":ref==="6:153"?"https://al-islam.org/fr/node/29394":ref==="50:36"?"https://al-islam.org/pt/node/29746":"https://thaqalayn.com/quran/"+ref.replace(":","/");
    await expect(note.locator("a[href='"+nur+"']")).toBeVisible();
+   if(ref==="4:94")await expect(note.locator("a[href='https://sunnah.com/tirmidhi/47/82']")).toBeVisible();
    await note.locator("a[href='/dalalah/"+id+"/#uses']").click();
    await expect(link).toBeVisible();
   }
