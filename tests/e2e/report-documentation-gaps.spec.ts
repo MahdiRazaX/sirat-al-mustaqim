@@ -14,12 +14,13 @@ for(const width of [390,1440])test("documentation gaps and new Arabic checks wor
  await expect(page.getByText("No chain has been mapped", {exact:false})).toBeVisible();
  await page.getByRole("link",{name:"Other records without mapped routes"}).click();
  await expect(page.locator("#reports-found")).toContainText("5 records");
- await nav.getByRole("link",{name:"47 without Arabic passage checks"}).click();
- await expect(page.locator("#reports-found")).toContainText("47 records");
+ await nav.getByRole("link",{name:"0 without Arabic passage checks"}).click();
+ await expect(page.locator("#reports-found")).toContainText("0 records");
+ await expect(page.getByText("Every record in the current index has an Arabic passage check.")).toBeVisible();
  await nav.getByRole("link",{name:"35 without named attribution"}).click();
  await expect(page.locator("#reports-found")).toContainText("35 records");
  await page.goto(path+"?q=4%3A58&tradition=Twelver+Shia&study=context-4-58");
- await expect(nav.getByRole("link",{name:"47 without Arabic passage checks"})).toHaveAttribute("href",/q=4%3A58&study=context-4-58&tradition=Twelver\+Shia&level=missing-passages/);
+ await expect(nav.getByRole("link",{name:"0 without Arabic passage checks"})).toHaveAttribute("href",/q=4%3A58&study=context-4-58&tradition=Twelver\+Shia&level=missing-passages/);
  for(const id of ids){
   const check=arabicReportChecks.get(id)!;
   await page.goto(path+"?q="+encodeURIComponent(check.locator)+"&level=passages");
@@ -28,6 +29,23 @@ for(const width of [390,1440])test("documentation gaps and new Arabic checks wor
   await expect(panel).toContainText(check.locator);
   await expect(panel).toContainText(check.finding);
   await expect(panel.getByRole("link",{name:"Checked source edition"})).toHaveAttribute("href",check.source);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+ }
+});
+
+const more=["bukhari-1","bukhari-1417","bukhari-338","bukhari-53","bukhari-5507","bukhari-6491","bukhari-7219","bukhari-4400","bukhari-4339","bukhari-3461","bukhari-2587","bukhari-3698","bukhari-3456","bukhari-4596","bukhari-4154","thaqalayn-2-1-72-3","thaqalayn-2-1-164-1","thaqalayn-8-1-66-1","thaqalayn-1-4-108-7","thaqalayn-2-2-34-1","thaqalayn-3-1-40-4","thaqalayn-1-3-23-6","thaqalayn-10-4-91-1","thaqalayn-3-4-2-15","thaqalayn-1-3-2-4","thaqalayn-1-3-10-9","thaqalayn-1-3-10-10","thaqalayn-2-1-139-9","thaqalayn-9-4-2-7","thaqalayn-29-1-32-8","thaqalayn-29-1-79-1","thaqalayn-29-1-26-2","thaqalayn-28-1-30-1","thaqalayn-12-1-1-270","thaqalayn-34-1-59-1","thaqalayn-43-2-7-12","muslim-1406d","muslim-1823","muslim-2404a","muslim-2404b","muslim-2699a","muslim-686a","muslim-193a","muslim-2704a","muslim-1827","muslim-2808a","abudawud-3646"];
+for(const offset of [0,16,32])for(const width of [390,1440])test("new Arabic witness checks "+offset+" can be searched and opened at "+width,async({page})=>{
+ test.setTimeout(190000);
+ await page.setViewportSize({width,height:900});
+ for(const id of more.slice(offset,offset+16)){
+  const check=arabicReportChecks.get(id)!;
+  await page.goto("/turath/reports/?q="+encodeURIComponent(check.locator)+"&level=passages");
+  await page.locator('.rr-list a[href="/turath/reports/'+id+'/"]').click();
+  const panel=page.getByRole("region",{name:"Arabic wording check"});
+  await expect(panel).toContainText(check.locator);
+  await expect(panel).toContainText(check.finding);
+  await expect(panel.getByRole("link",{name:"Checked source edition"})).toHaveAttribute("href",check.source);
+  if(check.alternate)await expect(panel.locator('a[href="'+check.alternate.url+'"]')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  }
 });

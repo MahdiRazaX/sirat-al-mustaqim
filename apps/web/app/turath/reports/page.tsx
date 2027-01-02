@@ -79,7 +79,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
         <Link key={v} href={path+"?q="+encodeURIComponent(v)}>{label}</Link>)}</nav>
     <h2 id="reports-found" tabIndex={-1}>{total>1?(offset+1)+"–"+Math.min(offset+size,results.length)+" of ":""}{results.length} {results.length===1?"record":"records"}</h2>
     {pager}
-    {!results.length&&<p>Try a shorter name or clear the filters to search all works.</p>}
+    {!results.length&&<p>{level==="missing-passages"&&passageCount===reports.length?"Every record in the current index has an Arabic passage check. This does not establish an authenticated transmission or independently verified edition.":"Try a shorter name or clear the filters to search all works."}</p>}
     <div className="rr-list">{results.slice(offset,offset+size).map(r=>
       <Link key={r.id} prefetch={false} href={reportPath(r.id)}>
         <span className="rr-tag">{r.tradition} · {r.reading||r.audit?"Close reading":r.passage?.kind??"Source record"}</span>
