@@ -21,9 +21,9 @@ export const readings=new Map<string,Reading>([
   ["thaqalayn-1-4-2-4",{
     title:"The covenant and Abraham’s descendants",focus:"Divine appointment",terms:"إبراهيم الإمامة الظالمين",
     finding:"The account attributed to al-Bāqir also distinguishes the stages of Abraham’s calling. The reply to his question about descendants places a condition on the covenant.",
-    limit:"The displayed Arabic has Muḥammad ibn al-Ḥusayn where the English renders al-Hassan. The matching Mirʾāt 2/286 transcription confirms al-Ḥusayn in this edition; other print witnesses remain to be collated. Similar teaching through different attributions still requires a dependence check.",
+    limit:"The displayed Arabic has Muḥammad ibn al-Ḥusayn where the English renders al-Hassan. A printed witness is needed to resolve the name. Similar teaching through different attributions still requires a dependence check.",
     routes:[["ʿAlī ibn Muḥammad","Sahl ibn Ziyād","Muḥammad ibn al-Ḥusayn","Isḥāq ibn ʿAbd al-ʿAzīz","Jābir","Imam al-Bāqir"]],
-    grade:"Al-Majlisī · ḍaʿīf (ضعيف) · Mirʾāt al-ʿuqūl 2/286; al-Behbūdī did not select it.",parallels:["thaqalayn-1-4-2-2",office]
+    grade:"The edition records al-Behbūdī’s non-inclusion. Its reason is unspecified.",parallels:["thaqalayn-1-4-2-2",office]
   }],
   ["muslim-2404d",{
     title:"The four summoned for Mubāhalah",focus:"Mubāhalah",terms:"مباهلة أنفسنا علي mubahila mubahala ourselves",
@@ -115,7 +115,7 @@ export const readings=new Map<string,Reading>([
     finding:"Yaʿlā describes play, an embrace and a declaration of affection. The narrative setting gives the saying a concrete example of conduct.",
     limit:"Yaʿlā also appears in Tirmidhī 3775 and Kāmil 2/14/11. Neither that shared witness nor the added scene supplies evidence about who spoke in Kufa.",
     routes:[["Yaḥyā ibn Sulaym","ʿAbd Allāh ibn ʿUthmān ibn Khuthaym","Saʿīd ibn Abī Rāshid",...sharedLove]],
-    grade:"Al-Albānī · ḥasan (حسن) · Ṣaḥīḥ Ibn Mājah no. 118, attributed by Dorar; Sunnah.com independently displays ḥasan without naming the grader.",shared:sharedLove,parallels:["tirmidhi-3775",love]
+    grade:"The displayed English entry marks the narration ḥasan.",shared:sharedLove,parallels:["tirmidhi-3775",love]
   }],
   ["tirmidhi-3775",{
     title:"How many witnesses describe this bond?",focus:"Al-Ḥusayn",terms:"حسين سبط الحسين hussein",
@@ -185,7 +185,7 @@ export const readings=new Map<string,Reading>([
     finding:"The first route attributes to al-Ṣādiq an argument from the Prophet’s character and the duty to obey him. The Arabic goes on to name ʿAlī as entrusted. The English makes a wider reference to the Imams explicit.",
     limit:"The character passage is 68:4. The displayed English cites 64:4, which concerns divine knowledge. The appended route ends at al-Bāqir and reports similarity without repeating the text. It cannot confirm each word of the first route.",
     routes:[["Ṣafwān ibn Yaḥyā","ʿĀṣim ibn Ḥumayd","Abū Isḥāq al-Naḥwī","Imam al-Ṣādiq"],["Ibn Abī Najrān","ʿĀṣim ibn Ḥumayd","Abū Isḥāq","Imam al-Bāqir"]],
-    shared:["ʿĀṣim ibn Ḥumayd"],grade:"Al-Majlisī · first route majhūl (مجهول), second ṣaḥīḥ (صحيح) · Mirʾāt 3/141; al-Behbūdī did not select it.",
+    shared:["ʿĀṣim ibn Ḥumayd"],grade:"Thaqalayn lists non-inclusion by al-Behbūdī without a reason. No positive grade assigned here.",
     parallels:["muslim-2363","abudawud-3646"]
   }],
   ["thaqalayn-8-1-143-1",{

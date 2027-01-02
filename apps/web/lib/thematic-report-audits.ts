@@ -23,7 +23,7 @@ export const thematicAudits:[string,Audit][]=[
  limit:"The English display does not identify Ibn Shammūn as clearly as the Arabic. The appended report does not reproduce the individual clauses, so it cannot prove that each identification, particularly 57:12, occurred in an independent second wording. Its route punctuation/structure requires print collation.",
  routes:[["ʿAlī ibn Muḥammad and Muḥammad ibn al-Ḥasan",...kafiMain],["ʿAlī ibn Muḥammad and Muḥammad ibn al-Ḥasan","Sahl ibn Ziyād","Mūsā ibn al-Qāsim al-Bajalī","ʿAlī ibn Jaʿfar","Imam al-Kāẓim"],["Muḥammad ibn Yaḥyā","Al-ʿAmrakī ibn ʿAlī","ʿAlī ibn Jaʿfar","Imam al-Kāẓim"]],
  shared:["ʿAlī ibn Muḥammad and Muḥammad ibn al-Ḥasan","Sahl ibn Ziyād","ʿAlī ibn Jaʿfar","Imam al-Kāẓim"],
- grade:"Al-Majlisī · first route ḍaʿīf (ضعيف), second ṣaḥīḥ (صحيح) · Mirʾāt 2/358; al-Behbūdī did not select it.",
+ grade:"Al-Majlisī · first route ḍaʿīf (ضعيف), second ṣaḥīḥ (صحيح) · Mirʾāt 2/358; al-Behbūdī did not select it. Non-selection is not a positive individual grade.",
  parallels:[lamp,water2],test:"Collate the appended route in a named Arabic print edition and check the exact clauses of the attributed parallel. The different mappings in al-Tawḥīd cannot authenticate this chain."}],
  [lamp,{...common("14/2/15/5","24:35",lightContext),title:"The lamp as knowledge held by ʿAlī",focus:"Light and guidance",terms:"صدر نبي الله المصباح العلم جابر بن يزيد",arabicLocator:"المصباح هو العلم",people:[p,ali,baqir],
  finding:"Jābir ibn Yazīd transmits an attributed reading of al-Bāqir relating the niche to the Prophet’s breast, the lamp to knowledge and the glass to ʿAlī. The two named transmitters before Jābir are joined in the displayed Arabic.",

@@ -105,7 +105,7 @@ export const gradeChecks:Record<string,GradeCheck> = {
     "checked": "2 January 2027"
   },
   "thaqalayn-1-4-13-5": {
-    "grade": "Al-Majlisī · first route ḍaʿīf (ضعيف), second ṣaḥīḥ (صحيح) · Mirʾāt 2/358; al-Behbūdī did not select it.",
+    "grade": "Al-Majlisī · first route ḍaʿīf (ضعيف), second ṣaḥīḥ (صحيح) · Mirʾāt 2/358; al-Behbūdī did not select it. Non-selection is not a positive individual grade.",
     "label": "Mirʾāt al-ʿuqūl · Dār al-Kutub al-Islāmiyya, 2nd ed., vol. 2, p. 358, report 5",
     "url": "https://books.rafed.net/view/1001/page/358",
     "limit": "Al-Majlisī distinguishes two isnāds and discusses an alternative mapping of the glass in Tafsīr ʿAlī ibn Ibrāhīm. The digital report displays three branches; do not assign the second classification to every branch, nor reconstruct wording absent from the abbreviated parallel.",
