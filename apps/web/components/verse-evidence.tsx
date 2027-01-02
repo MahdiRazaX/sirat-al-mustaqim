@@ -1,4 +1,5 @@
 import Link from "next/link";
+import {kamilMatchFromUrl} from "../lib/edition-matches";
 import {type StudyEvidence,type CloseReading} from "../lib/verse-evidence";
 
 export function ReadTogether({note}:{note:CloseReading}){
@@ -20,8 +21,9 @@ export function ReadTogether({note}:{note:CloseReading}){
    <p>{s.note}</p><small>Source record {s.id} · Supplemental annotation, not a revised Mizan dossier</small>
   </details>)}
   {note.editionNote&&<aside className="ve-related"><h4>Check the translation</h4><p>{note.editionNote}</p></aside>}
-  {note.sources.length>2&&<ul>{note.sources.slice(2).map(s=>
-   <li key={s.url+s.locator}><a href={s.url}>{s.name} · {s.locator} ↗</a></li>)}</ul>}
+  {note.sources.length>2&&<ul>{note.sources.slice(2).map(s=>{
+   const kamil=kamilMatchFromUrl(s.url);
+   return <li key={s.url+s.locator}><a href={s.url}>{s.name} · {s.locator} ↗</a>{kamil&&<Link href={"/turath/library/?q="+kamil.pointer} prefetch={false}> · Arabic edition comparison</Link>}</li>})}</ul>}
   {note.related?.length? <nav aria-label="Continue this comparison" className="vr-links">{note.related.map(link=><Link key={link.href} prefetch={false} href={link.href}>{link.label} →</Link>)}</nav>:null}
   <small>Editorial paraphrases · Independent review pending</small>
  </section>;

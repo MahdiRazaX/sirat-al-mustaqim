@@ -1,3 +1,4 @@
+import {kamilMatchFromUrl} from "../../../../lib/edition-matches";
 import {citedBy} from "../../../../lib/collection-index";
 import {ReadingLinks} from "../../../../components/reading-links";
 import comparisonsIndex from "../../../../lib/witnesses.json";
@@ -27,6 +28,7 @@ export default async function Report({params}:Props){
   const r=byId.get((await params).id);
   if(!r)notFound();
   const note=r.audit??r.reading;
+  const kamil=kamilMatchFromUrl(r.url);
   const comparisons=comparisonsIndex.cards.filter(c=>comparisonsIndex.sources.some(p=>p.record===r.id&&c.refs.includes(p.id)));
   const marks=note?.shared??[];
   const parallel=(note?.parallels??[]).map(k=>byId.get(k)!);
@@ -39,6 +41,7 @@ export default async function Report({params}:Props){
       <nav><a href={r.url}>Open source edition ↗</a>
         {r.url.startsWith("https://thaqalayn.com/hadith/")&&<a href={r.url.replace("/hadith/","/ar/hadith/")}>Arabic edition ↗</a>}</nav>
       <small>{r.edition}</small>
+      {kamil&&<nav aria-label="Edition comparison"><Link href={"/turath/library/?q="+kamil.pointer}>Compare the printed Arabic locator →</Link></nav>}
     </header>
     {comparisons.length>0&&<details><summary>Compare accounts · {comparisons.length} {comparisons.length===1?"question":"questions"}</summary>
       <nav>{comparisons.map(card=><Link key={card.id} href={witnessPath(card.id)} prefetch={false}>{card.title}</Link>)}</nav>
