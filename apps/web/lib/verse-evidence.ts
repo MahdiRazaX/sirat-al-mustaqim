@@ -18,6 +18,9 @@ import reportContextNotes from "./report-context-tafsir.json";
 import biographyContextNotes from "./biography-context-tafsir.json";
 import calendarContextNotes from "./calendar-context-tafsir.json";
 import prophetEvidenceNotes from "./prophet-evidence-tafsir.json";
+import dalalahContextNotes from "./dalalah-context-tafsir.json";
+import {guides} from "./word-guides";
+import {termPath} from "./words";
 import {evidenceItems} from "./prophet-evidence";
 import {readingPaths} from "./prophet-paths";
 import {observances} from "./prophet-observances";
@@ -41,7 +44,14 @@ export interface CloseReading {
  related?:{label:string;href:string}[];
  supplementalContext?:{id:string;checked:string;note:string}[];
 }
-export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes,...prophetContextNotes,...narrativeContextNotes,...reportContextNotes,...biographyContextNotes,...calendarContextNotes,...prophetEvidenceNotes};
+export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes,...prophetContextNotes,...narrativeContextNotes,...reportContextNotes,...biographyContextNotes,...calendarContextNotes,...prophetEvidenceNotes,...dalalahContextNotes};
+// These are editorial lexical comparisons, not reported occasions of revelation.
+export const dalalahContextRefs=new Set(Object.values(guides).flatMap(guide=>guide.context.map(([ref])=>ref)));
+for(const [id,guide] of Object.entries(guides))for(const [ref] of guide.context){
+ const note=notesByVerse[ref];
+ const href=termPath(id)+"#uses";
+ if(note&&!note.related?.some(link=>link.href===href))notesByVerse[ref]={...note,related:[...(note.related??[]),{label:"Dalālah · "+guide.heading,href}]};
+}
 // A connection leads to the particular evidence question, never to a claim that
 // a prophet's narrative refers to a later historical event or proves a report.
 for(const evidence of evidenceItems)for(const ref of evidence.verses){

@@ -7,6 +7,7 @@ import {getReadings} from "../../../lib/reading-index";
 import {notesById,mainWords,concordance,rootPath,grammarPath,termPath,relatedTo,versePath,primaryFor,extendedFor} from "../../../lib/words";
 import {scopeWordGuides} from "../../../lib/scope-word-guides";
 import {guides,type Guide} from "../../../lib/word-guides";
+import {notesByVerse} from "../../../lib/verse-evidence";
 import {topics} from "../../../lib/topics";
 import {BookmarkButton} from "../../../components/bookmarks";
 import {Commentaries,QuranLink} from "../../../components/explore-entry";
@@ -97,7 +98,8 @@ export default async function WordPage({params}:Props){
           </details>:<p className="fw-muted">A confirmed written-form count is unavailable. <a href={grammarPath(verse)}>Check the passage ↗</a></p>}
           <p className="fw-muted">The Quranic Arabic Corpus groups grammatical forms by root. Our written-form count uses the spelling in the reader. Similar spelling can carry different meanings.</p>
           {guide?<div className="dl-context">{guide.context.map(([v,s,position])=><div key={v}>
-            <Link href={versePath(v)} prefetch={false}>{v}</Link><p>{s}{position&&<> <a href={"https://corpus.quran.com/wordmorphology.jsp?location=("+v+":"+position+")"}>Grammar · word {position} ↗</a></>}</p>
+            <Link href={versePath(v)} prefetch={false}>{v}</Link><p>{s}{position&&<> <a href={"https://corpus.quran.com/wordmorphology.jsp?location=("+v+":"+position+")"}>Grammar · word {position} ↗</a></>}
+            {notesByVerse[v]&&<Link href={"/quran/"+v.replace(":","/")+"/#tafsir"} prefetch={false}>Compare tafsir · {v}</Link>}</p>
           </div>)}</div>:<div className="dl-links"><Link href={versePath(verse)}>Study {verse}</Link><Link href={versePath(note.parallel)}>Compare {note.parallel}</Link></div>}
         </section>
         <section id="readings">
