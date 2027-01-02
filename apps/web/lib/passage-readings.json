@@ -3624,6 +3624,295 @@
           "locator": "7/6/1/1 · Sulaymān ibn Khālid; Mirʾāt 4/265 weak on prevalent opinion; al-Behbūdī non-selection"
         }
       ]
+    },
+    "qurashi-yazid": {
+      "title": "A specific prophetic pledge and a later contested allegiance",
+      "reading": "Al-Qurashī distinguishes al-Ḥusayn’s refusal from the demand for allegiance and records differing versions of a brief letter: al-Ṭabarī and al-Balādhurī include Ibn ʿUmar, al-Yaʿqūbī omits him, and the Ibn ʿAsākir version is less severe. Ibn Kathīr connects 48:10 with the pledge at al-Ḥudaybiyyah, including different reported numbers; Nūr reads the Prophet’s authority as representing God and stresses fulfilling the covenant. In Bukhārī 7111 Nāfiʿ transmits Ibn ʿUmar’s response to the rejection of Yazīd in Medina: Ibn ʿUmar applies a prophetic warning against betrayal to the pledge.",
+      "challenge": "The Quranic setting is the Prophet’s covenant, not an endorsement of every later ruler. The identification of the Yazīd pledge as binding is Ibn ʿUmar’s application, not the Prophet personally naming Yazīd. Al-Kāfī 1/3/23/6 through Ḥamza ibn Bazīʿ to al-Ṣādiq cites this verse in a discussion of created intermediaries; al-Majlisī grades it ḥasan, while al-Behbūdī did not select it. These passages support distinct propositions; neither establishes a general duty of unconditional obedience. The letter accounts require separate Arabic collation; differences do not establish an editor’s motive.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Bāqir Sharīf al-Qurashī · English biography · Al-Islam.org",
+          "url": "https://al-islam.org/life-imam-husayn-research-and-analysis-baqir-shareef-al-qurashi/allegiance-yazid",
+          "locator": "Opposition group and Emphatic orders to Walid"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/48:10/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "48:10 · pledge at al-Ḥudaybiyyah"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary",
+          "url": "https://al-islam.org/book/export/html/29731",
+          "locator": "48:10 · divine authority, promise and fulfilment"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:7111",
+          "locator": "7111 · Nāfiʿ from Ibn ʿUmar; collection attribution"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/3/23/6",
+          "locator": "1/3/23/6 · Ḥamza ibn Bazīʿ; Mirʾāt 2/118 ḥasan; al-Behbūdī non-selection"
+        }
+      ]
+    },
+    "amini-kazim": {
+      "title": "Designation, testament and the limits of a report",
+      "reading": "Amīnī’s testimony section cites Sulaymān ibn Khālid (note 16). Al-Kāfī 1/4/71/12 transmits from Aḥmad ibn Idrīs through Muḥammad ibn ʿAbd al-Jabbār, Ṣafwān, Ibn Muskān and Sulaymān that al-Ṣādiq identifies Abū al-Ḥasan as the one after him. Al-Majlisī calls this report ṣaḥīḥ; al-Behbūdī also selects it as ṣaḥīḥ. Ibn Kathīr sees Abraham’s appointment in 2:124 as resulting from his obedience; Nūr distinguishes the Imamate from earlier prophethood and emphasizes that wrongdoers are excluded.",
+      "challenge": "Amīnī’s use of Sulaymān is not an independent witness of the designation beyond that report. Al-Kāfī 1/4/71/13 presents a public testament naming multiple people, including Mūsā and ʿAbd Allāh; al-Majlisī grades it weak. A civil testament and a designation of religious office need not have identical functions. Bukhārī 7145, through ʿAlī, limits obedience to what is right, but does not identify the seventh Imam. The verse itself names Abraham, not al-Kāẓim; the historical designation depends on particular transmission, not only the analogy.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Ibrāhīm Amīnī · English edition · Al-Islam.org",
+          "url": "https://al-islam.org/imamate-and-imams-ibrahim-amini/seventh-imam-musa-al-kadhim",
+          "locator": "Texts proving his Imamate · note 16"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/2:124/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "2:124 · Abraham’s trials and leadership"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary",
+          "url": "https://thaqalayn.com/quran/2/124",
+          "locator": "2:124 · imamate and exclusion of wrongdoers"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/71/12",
+          "locator": "1/4/71/12 · Sulaymān ibn Khālid; Mirʾāt 3/337 ṣaḥīḥ; al-Behbūdī Ṣaḥīḥ al-Kāfī 1 p.36"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/71/13",
+          "locator": "1/4/71/13 · multiple named testament beneficiaries; Mirʾāt 3/337 weak"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:7145",
+          "locator": "7145 · ʿAlī; obedience in what is right; collection attribution"
+        }
+      ]
+    },
+    "jawad-newborn": {
+      "title": "Childhood wisdom and the historical question of designation",
+      "reading": "Ala’i addresses the age objection after discussing paternity and cites ʿAlī ibn Asbāṭ (note 17). Ibn Kathīr reads 19:12–15 as John’s early knowledge and commitment to scripture. Nūr explicitly connects the example with al-Jawād, al-Hādī and the Mahdī. Al-Kāfī 1/4/91/7 and 1/4/122/3 transmit through the same Ḥusayn ibn Muḥammad → Muʿallā → ʿAlī ibn Asbāṭ route; the comparison of childhood wisdom and maturity is made within the reports themselves.",
+      "challenge": "These are not two independent witnesses to al-Jawād’s designation. Al-Majlisī grades the first weak according to the prevalent opinion and the second weak; neither is selected by al-Behbūdī. Medoff records accession aged about seven and a challenge within the community; Rajab and Ramaḍān are rival birth-month accounts. The Quran establishes John’s childhood wisdom, not a named later successor. A possibility argument answers an objection based solely on age; the claim of actual appointment still needs historical evidence. No corresponding Sunni report directly identifying the succession was established here.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Muhammad Nassir Hussaini Ala’i · Message of Thaqalayn 17, no. 2 (2016) · Al-Islam.org",
+          "url": "https://al-islam.org/message-thaqalayn/vol-17-no-2-summer-2016/imam-jawad-blessed-newborn-alai/imam-jawad",
+          "locator": "Imamate at a young age · note 17"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/19:12/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "19:12 · John’s knowledge and character in verses 12–15"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-9/section-1-zachariah-and-john",
+          "locator": "19:12 · John and the explicit Imam analogy"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/91/7",
+          "locator": "1/4/91/7 · ʿAlī ibn Asbāṭ; Mirʾāt 4/249 weak according to prevalent opinion; al-Behbūdī non-selection"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/122/3",
+          "locator": "1/4/122/3 · same immediate route; Mirʾāt 6/100 weak; al-Behbūdī non-selection"
+        },
+        {
+          "name": "Louis Medoff · Encyclopaedia Iranica (2016)",
+          "url": "https://www.iranicaonline.org/articles/mohammad-al-jawad/",
+          "locator": "Entry on Muḥammad al-Jawād · childhood accession and disputed birth month"
+        }
+      ]
+    },
+    "qurashi-hadi": {
+      "title": "A copied invitation and a historian’s date",
+      "reading": "Al-Qurashī presents the allegations, invitation and anxiety in Medina. Al-Kāfī 1/4/123/7 says Muḥammad ibn Yaḥyā’s unnamed companion obtained a copy of a letter from Yaḥyā ibn Harthama in 243 AH. It presents reassurance and a formal invitation; this is not necessarily evidence that the relocation was freely chosen. Ibn Kathīr at 49:6 discusses verification and unknown transmitters; Nūr gives the reported al-Walīd incident and the legal discussion about reliable reports. Muslim 1479a presents ʿUmar’s checking a rumour with the Prophet and connects it to 4:83.",
+      "challenge": "Madelung dates al-Hādī’s arrival to 233 AH; the 243 AH reference concerns acquiring the copy, not necessarily the date of arrival. His use of al-Kulaynī and al-Mufīd’s records of the invitation is not independently witnessed archival proof. The al-Kāfī report has an unnamed link and al-Majlisī grades it mursal; al-Behbūdī did not select it. Muslim’s report is a parallel example of verification, not testimony about al-Hādī. Neither cordial wording nor disputed dates establish the motives of the ruler without further evidence.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Bāqir Sharīf al-Qurashī · Study and Analysis · English edition · Al-Islam.org",
+          "url": "https://al-islam.org/life-imam-ali-al-hadi-study-and-analysis-baqir-shareef-al-qurashi/imam-al-hadi-samarra",
+          "locator": "Frustrating plot, letter and worry of Medina"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/49:6/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "49:6 · verification of reports"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-17/surah-al-hujurat-chapter-49",
+          "locator": "49:6 · verification and legal inference"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/123/7",
+          "locator": "1/4/123/7 · letter copy obtained 243 AH; Mirʾāt 6/124 mursal; al-Behbūdī non-selection"
+        },
+        {
+          "name": "Wilferd Madelung · Encyclopaedia Iranica I/8, pp. 861–862",
+          "url": "https://www.iranicaonline.org/articles/ali-al-hadi-abul-hasan-b/",
+          "locator": "Arrival in Samarra in 233 AH; sources for the letter"
+        },
+        {
+          "name": "Ṣaḥīḥ Muslim · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/muslim:1479a",
+          "locator": "1479a · ʿUmar verifies rumour; collection attribution"
+        }
+      ]
+    },
+    "qurashi-askari": {
+      "title": "Authority conveyed in letters and the difference between verse references",
+      "reading": "Al-Qurashī’s first letter, addressed to Isḥāq al-Naysābūrī, identifies Ibrāhīm ibn ʿAbdah as a representative and Muḥammad ibn Mūsā as a courier. The second letter’s incomplete preservation is acknowledged by the author. The English Tuḥaf al-ʿUqūl parallel is the same attributed letter, not an independent autograph. The Arabic digital edition at pp.496–497 includes the names and closes with wording of 9:105, including the believers. The English Tuḥaf page instead links 9:94; the Arabic ending and al-Qurashī’s 9:105 reference fit each other. Ibn Kathīr extends 4:58 to obligations owed to God and people; Nūr also discusses spiritual leadership as a trust.",
+      "challenge": "This is a digital reference discrepancy, not demonstrated textual alteration. Al-Qurashī’s note also cites Tuḥaf, Biḥār and Rijāl al-Kashshī, but those references alone do not establish independent chains or delivery. The edition’s imprint and manuscript collation remain to be checked; no named individual grading or autograph has been established. 4:58 supplies an ethical and exegetical framework, not the actual appointment of a courier. Bukhārī 4400, through Ibn ʿUmar, reports that the Prophet asked ʿUthmān ibn Ṭalḥa for the Kaʿba key. This is a different historical setting: it neither supplies the letter’s provenance nor explicitly identifies the revelation occasion of 4:58.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Bāqir Sharīf al-Qurashī · English biography · Al-Islam.org",
+          "url": "https://al-islam.org/the-life-of-imam-hasan-al-askari-baqir-shareef-al-qurashi/his-letters",
+          "locator": "Letters nos. 1–2 · note 6"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/4:58/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "4:58 · rights of God and people"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-4/section-8-surah-nisa-verses-51-59-leaning-injustice-evil-be-avoided",
+          "locator": "4:58 · trust and fair judgment"
+        },
+        {
+          "name": "Ibn Shuʿba al-Ḥarrānī · Tuḥaf al-ʿUqūl · English Al-Islam.org",
+          "url": "https://al-islam.org/tuhaf-al-uqul-ibn-shuba-al-harrani/narrations-imam-al-askari",
+          "locator": "Imam Al-Askari’s Message To Is’haq Ibn Ismaeel An-Nisapuri"
+        },
+        {
+          "name": "Tuḥaf al-ʿUqūl · Najaf Desert Library Arabic digital edition",
+          "url": "https://najafdesertlibrary.com/book/تحف-العقول-عن-آل-الرسول-صلى-الله-عليه-وآله/v/1/p/496",
+          "locator": "p.496 · names of representative and courier; imprint unconfirmed"
+        },
+        {
+          "name": "Tuḥaf al-ʿUqūl · same Arabic digital edition",
+          "url": "https://najafdesertlibrary.com/book/تحف-العقول-عن-آل-الرسول-صلى-الله-عليه-وآله/v/1/p/497",
+          "locator": "p.497 · closing citation of Quran 9:105; imprint unconfirmed"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:4400",
+          "locator": "4400 · Ibn ʿUmar; ʿUthmān ibn Ṭalḥa brings the sanctuary key; collection attribution"
+        }
+      ]
+    },
+    "wofis-jawad": {
+      "title": "Counting the Imams and distinguishing age from appointment",
+      "reading": "The WOFIS chapter’s heading counts the Prophet and Fāṭimah in addition to the first nine Imams. Its opening gives the accession at age eight and the date 17 Ṣafar 203 AH. Medoff instead describes age seven and records disputes about childhood succession and birth-month traditions. In al-Kāfī 1/4/73/13 the father of al-Khayrānī recounts an earlier designation by al-Riḍā and the comparison with Jesus. Ibn Kathīr explains John’s early wisdom in 19:12–15; Nūr adds the explicit later-Imam applications.",
+      "challenge": "Age seven versus eight may reflect counting completed years versus the next year, but a definite reconciliation would require verified dates and conventions. WOFIS’s roster is a confessional enumeration, not a Quranic list. Al-Majlisī grades the al-Khayrānī report majhūl and al-Behbūdī did not select it; the route is different from the Ibn Asbāṭ route but has its own limits. Neither the John nor Jesus analogy is itself an independently verified historical designation of al-Jawād. No direct Sunni witness of this particular appointment was located.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "World Organization for Islamic Services · WOFIS English edition · Al-Islam.org",
+          "url": "https://al-islam.org/brief-history-fourteen-infallibles/eleventh-infallible-ninth-imam",
+          "locator": "The eleventh infallible · ninth Imam · Imamate"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/19:12/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "19:12 · wisdom granted to John"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-9/section-1-zachariah-and-john",
+          "locator": "19:12 · John and later Imam analogies"
+        },
+        {
+          "name": "Al-Kulaynī · al-Kāfī · Thaqalayn Arabic and English",
+          "url": "https://thaqalayn.com/hadith/1/4/73/13",
+          "locator": "1/4/73/13 · father of al-Khayrānī; Mirʾāt 3/378 majhūl; al-Behbūdī non-selection"
+        },
+        {
+          "name": "Louis Medoff · Encyclopaedia Iranica (2016)",
+          "url": "https://www.iranicaonline.org/articles/mohammad-al-jawad/",
+          "locator": "Entry on Muḥammad al-Jawād · childhood accession and disputed birth month"
+        }
+      ]
+    },
+    "rizvi-prophet": {
+      "title": "Early testimony, moral example and prophetic finality",
+      "reading": "Rizvi’s lesson describes Khadīja entrusting Muhammad with commercial responsibilities and later responding to the first revelation; it identifies ʿAlī and Khadīja among the earliest believers. Bukhārī 3 has ʿĀʾisha’s account of Khadīja’s reassurance about the Prophet’s character. Nahj al-Balāgha sermon 192 attributes to ʿAlī testimony about his childhood association with the Prophet and the early community. The direct comments on 33:21 discuss the Prophet as an example amid adversity; Nūr also applies the example beyond the immediate episode.",
+      "challenge": "ʿĀʾisha transmits the revelation narrative without being a direct eyewitness of that first event, and her account does not name ʿAlī’s conversion there. The English sermon edition gives neither a complete chain nor a named individual grade for the testimony. Nūr’s Nahj citation at 33:21 is saying 9, not sermon 192. Quran 33:40’s designation of the Prophet as seal of the prophets is distinct from the historical order of first believers or a claim about the Imamate. Moral testimony and relative chronology require different evidence.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Sayyid Muhammad Rizvi · English lessons · Al-Islam.org",
+          "url": "https://al-islam.org/islam-faith-practice-history-sayyid-muhammad-rizvi/lesson-36-prophet-islam-muhammad-al-mustafa",
+          "locator": "Lesson 36 · The Early Life and The Beginning of Mission"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/33:21/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "33:21 · the Prophet’s example in verses 21–22"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary",
+          "url": "https://thaqalayn.com/quran/33/21",
+          "locator": "33:21 · the broader model and Nahj saying 9"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:3",
+          "locator": "3 · ʿĀʾisha’s account of the first revelation; collection attribution"
+        },
+        {
+          "name": "Nahj al-Balāgha · English Al-Islam.org edition",
+          "url": "https://al-islam.org/nahjul-balagha-part-1-sermons/sermon-192-praise-be-allah-who-wears-apparel-honour-dignity",
+          "locator": "Sermon 192 · Amir al-Mu’minin’s high position; route not supplied"
+        }
+      ]
+    },
+    "sabouri-medina": {
+      "title": "A setback, pardon and the scope of historical identification",
+      "reading": "Sabouri’s Medina chapter dates the Uhud episode to 3 AH/625 CE and discusses it alongside 3:139–143 and 3:151–154. Its catalogue connections to 3:121 and 3:155 are editorial. Ibn Kathīr at 3:155 interprets the setback in light of prior actions and divine pardon and cites a report in Aḥmad’s collection. Nūr distinguishes those pardoned from those described as hypocritical. Al-Mīzān discusses prior actions and the moral meaning of the retreat in its 149–155 block. Bukhārī 3698 records Ibn Mawhab’s questioning of Ibn ʿUmar about ʿUthmān, who acknowledges his flight and invokes the verse’s pardon.",
+      "challenge": "The verse itself does not present a complete roster. Ibn Kathīr’s report through Aḥmad and Bukhārī’s question-and-answer account both invoke the same Quranic pardon; do not count the shared verse as an additional historical witness. Bukhārī 3698 also treats the Badr absence and the pledge as distinct questions. Neither the pardon nor an individual account alone justifies blanket conclusions about every participant’s later conduct. Exact identification in the narrative requires comparison with dated sources, and collection attribution is not a newly assigned individual grade.",
+      "reviewedOn": "2 January 2027",
+      "sources": [
+        {
+          "name": "Abolfazl Sabouri · English biography · Al-Islam.org",
+          "url": "https://al-islam.org/brief-history-muhammad-last-prophet-abolfazl-sabouri/medina-battles",
+          "locator": "List of Famous Battles · The Second Battle—Uhud"
+        },
+        {
+          "name": "Ibn Kathīr · Quran.com English abridgement",
+          "url": "https://quran.com/3:155/tafsirs/en-tafisr-ibn-kathir",
+          "locator": "3:155 · Some of the Believers Give Flight"
+        },
+        {
+          "name": "Nūr al-Qurʾān · English commentary",
+          "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-16-surah-aal-imran-verses-149-155-delinquency-dread-some-muslims-battle-uhud",
+          "locator": "3:155 · pardon and distinction from hypocrisy"
+        },
+        {
+          "name": "Al-Ṭabāṭabāʾī · al-Mīzān · HolyQuran.net Arabic",
+          "url": "https://holyquran.net/tafseer/view.php?book=almizan&ch=3&vr=155",
+          "locator": "3:149–155 · prior actions and divine pardon"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com Arabic and English",
+          "url": "https://sunnah.com/bukhari:3698",
+          "locator": "3698 · Ibn Mawhab questions Ibn ʿUmar; collection attribution"
+        }
+      ]
     }
   }
 }

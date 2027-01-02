@@ -42,8 +42,10 @@ function GuideCard({entry:e}:{entry:Guide}){
 export function Collection({section,query,review}:{section:Section;query?:string|string[];review?:string|string[]}) {
  const q=typeof query==="string"?query.trim().slice(0,100):"";
  const {entries,texts}=findTexts(q);
- const comparedOnly=section==="books"&&review==="compared";
- const local=entries.filter(e=>sectionOf(e.category)===section&&(!comparedOnly||!!closeReadings.guides[e.id]));
+ const coreBooks=[...originalBooks,...expandedBooks];
+ const coreIds=new Set(coreBooks.map(e=>e.id));
+ const reviewMode=section==="books"&&(review==="compared"||review==="uncompared")?review:"all";
+ const local=entries.filter(e=>sectionOf(e.category)===section&&(reviewMode==="all"||(reviewMode==="compared"?!!closeReadings.guides[e.id]:coreIds.has(e.id)&&!closeReadings.guides[e.id])));
  const guides=local.filter(e=>!devotionalReports.includes(e));
  const reports=local.filter(e=>devotionalReports.includes(e));
  const rows=texts.filter(t=>(t.section==="Ziyarat"?"ziyarat":"duas")===section);
@@ -53,10 +55,9 @@ export function Collection({section,query,review}:{section:Section;query?:string
  const here=destination(section);
  const bookGuides=researchGuides.filter(e=>sectionOf(e.category)==="books");
  const comparedBooks=bookGuides.filter(e=>!!closeReadings.guides[e.id]).length;
- const coreBooks=[...originalBooks,...expandedBooks];
  const coreCompared=coreBooks.filter(e=>!!closeReadings.guides[e.id]).length;
  const originalCompared=originalBooks.filter(e=>!!closeReadings.guides[e.id]).length;
- const bookSearch=(compared:boolean,term=q)=>{const params=new URLSearchParams(); if(term)params.set("q",term); if(compared)params.set("review","compared"); return here+(params.size?"?"+params.toString():"");};
+ const bookSearch=(mode:typeof reviewMode,term=q)=>{const params=new URLSearchParams(); if(term)params.set("q",term); if(mode!=="all")params.set("review",mode); return here+(params.size?"?"+params.toString():"");};
  return <div className="fieldwork tc">
   <nav className="fw-back" aria-label="Turath library"><Link href="/turath/">← Turath</Link>
    {Object.entries(sections).map(([k,label])=><Link key={k} href={destination(k as Section)} aria-current={section===k?"page":undefined}>{label}</Link>)}
@@ -66,21 +67,21 @@ export function Collection({section,query,review}:{section:Section;query?:string
    <div className="fw-label">Turath · Shia library</div>
    <h1>{sections[section]} <span lang="ar" dir="rtl">{arabic[section]}</span></h1>
    <p>{lead[section]}</p>
-   {books&&<aside aria-label="Book comparison coverage" className="tc-note"><strong>{originalCompared} of {originalBooks.length} original book guides include a passage comparison.</strong> {coreCompared} of {coreBooks.length} original and expanded book guides; {comparedBooks} of {bookGuides.length} entries in this section including the source shelf and report guides. These are selected passages, not reviews of complete books. <nav className="fw-back" aria-label="Filter book comparisons"><Link href={bookSearch(false)} aria-current={!comparedOnly?"page":undefined}>All book guides</Link><Link href={bookSearch(true)} aria-current={comparedOnly?"page":undefined}>With passage comparisons</Link></nav></aside>}
+   {books&&<aside aria-label="Book comparison coverage" className="tc-note"><strong>{originalCompared} of {originalBooks.length} original book guides include a passage comparison.</strong> {coreCompared} of {coreBooks.length} original and expanded book guides; {comparedBooks} of {bookGuides.length} entries in this section including the source shelf and report guides. These are selected passages, not reviews of complete books. <nav className="fw-back" aria-label="Filter book comparisons"><Link href={bookSearch("all")} aria-current={reviewMode==="all"?"page":undefined}>All book guides</Link><Link href={bookSearch("compared")} aria-current={reviewMode==="compared"?"page":undefined}>With passage comparisons</Link><Link href={bookSearch("uncompared")} aria-current={reviewMode==="uncompared"?"page":undefined}>Without passage comparisons · {coreBooks.length-coreCompared}</Link></nav></aside>}
   </header>
   <form className="fw-input" role="search" action={here} key={q}>
-   {comparedOnly&&<input type="hidden" name="review" value="compared"/>}
+   {reviewMode!=="all"&&<input type="hidden" name="review" value={reviewMode}/>}
    <label htmlFor="tc-lookup">Search {sections[section].toLowerCase()} by title, author or theme</label>
    <input id="tc-lookup" type="search" placeholder={hints[section]} dir="auto" name="q" defaultValue={q} maxLength={100}/>
    <button>Search</button>
   </form>
-  {q&&<p>Results for “<bdi>{q}</bdi>” · <Link href={books?bookSearch(comparedOnly,""):here}>Clear search</Link></p>}
+  {q&&<p>Results for “<bdi>{q}</bdi>” · <Link href={books?bookSearch(reviewMode,""):here}>Clear search</Link></p>}
   <nav className="fw-back tc-jumps" aria-label="Jump to section">
    {groups.map(group=><a key={group} href={"#list-"+group}>{names[group]} ({rows.filter(r=>r.section===group).length})</a>)}
    {categories.map(cat=><a key={cat} href={"#guide-"+cat}>{books?cat:"Study guides"} ({guides.filter(g=>g.category===cat).length})</a>)}
    {reports.length>0&&<a href="#reports">Hadith ({reports.length})</a>}
   </nav>
-  {!local.length&&!rows.length&&<p>No titles or guides matched. Try a shorter phrase or <Link href={"/search/?q="+encodeURIComponent(q)}>search the whole collection</Link>.</p>}
+  {!local.length&&!rows.length&&<p>{reviewMode==="uncompared"?"No original or expanded book guides without a passage comparison match this search.":"No titles or guides matched."} Try a shorter phrase or <Link href={"/search/?q="+encodeURIComponent(q)}>search the whole collection</Link>.</p>}
   {groups.map(group=><details className="tc-group" key={group+":"+q} open={!!q||rows.length<12}>
    <summary>{names[group]} · {rows.filter(t=>t.section===group).length}</summary>
    <ul className="tc-index" aria-label={names[group]} id={"list-"+group}>{rows.filter(t=>t.section===group).map(t=>{const guide=textGuide(t);return <li key={t.id} id={"text-"+t.id}>
