@@ -1,3 +1,4 @@
+import {contextReportAudits} from "./context-report-audits";
 import {trustsInheritanceAudits} from "./trusts-inheritance-report-audits";
 import {ablutionAudits} from "./ablution-report-audits";
 import {thematicAudits} from "./thematic-report-audits";
@@ -60,7 +61,7 @@ for(const [id,rows] of Object.entries(imamVerseProvenance)){
  }
 }
 // Link these dated report-specific readings from their associated verse without treating them as approved Mizan evidence.
-for(const [id,audit] of [...thematicAudits,...devotionAudits,...ablutionAudits,...trustsInheritanceAudits,...trustAudits.filter(([id])=>id==="thaqalayn-1-4-59-1")]){
+for(const [id,audit] of [...thematicAudits,...devotionAudits,...ablutionAudits,...trustsInheritanceAudits,...contextReportAudits,...trustAudits.filter(([id])=>id==="thaqalayn-1-4-59-1")]){
  for(const ref of [audit.context.verse,...(audit.relatedVerses??[])]){
  const note=notesByVerse[ref];
  const href="/turath/reports/"+id+"/";

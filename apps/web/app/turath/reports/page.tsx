@@ -1,5 +1,5 @@
 import Link from "next/link";
-import {findReports,reports} from "../../../lib/report-directory";
+import {findReports,reports,hasGradingAttribution} from "../../../lib/report-directory";
 import {reportPath} from "../../../lib/report-path";
 import {readings} from "../../../lib/report-notes";
 import {transmissionAudits} from "../../../lib/report-transmission-audits";
@@ -25,7 +25,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
   const readingCount=new Set([...readings.keys(),...transmissionAudits.keys()]).size;
   const routeCount=reports.filter(r=>r.routes.length>0).length;
   const passageCount=reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator)).length;
-  const gradeCount=reports.filter(r=>Boolean(r.reading?.grade||r.audit?.grade||r.assessment||r.passage?.grade)).length;
+  const gradeCount=reports.filter(hasGradingAttribution).length;
   function address(n:number){
     const q=new URLSearchParams();
     if(query)q.set("q",query);

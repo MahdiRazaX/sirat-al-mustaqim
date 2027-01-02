@@ -45,3 +45,8 @@ export function findReports(text:string,tradition:string,study:string,level:stri
       number?r.id.endsWith("-"+terms[0]):
       ref?r.audit?.context.verse===ref.surah+":"+ref.ayah||r.audit?.relatedVerses?.includes(ref.surah+":"+ref.ayah)||r.links.some(l=>l.topic.verse===ref.surah+":"+ref.ayah):terms.every(t=>r.key.includes(t))));
 }
+
+// A documented grading gap is not itself a grading or collection attribution.
+export function hasGradingAttribution(r:ReportPage){
+ return [r.reading?.grade,r.audit?.grade,r.assessment,r.passage?.grade].some(v=>Boolean(v?.trim())&&!/^No grade assigned\b/i.test(v!.trim()));
+}
