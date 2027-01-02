@@ -1017,7 +1017,7 @@ export const guidedEvidence:Record<string,Checkpoint>={
       "observation": "The short formula extends the Prophet's mawlā relationship to ʿAlī. Shuʿbah is uncertain whether the Companion was Abū Sarīḥah or Zayd ibn Arqam. Al-Tirmidhī calls it ḥasan gharīb; the display gives the Darussalam ṣaḥīḥ label."
     },
     "shia": {
-      "label": "Al-Amālī (al-Mufīd) · 29/1/26/2 · Abū Isḥāq",
+      "label": "Al-Amālī (al-Ṣadūq) · 29/1/26/2 · Abū Isḥāq",
       "url": "https://thaqalayn.com/hadith/29/1/26/2",
       "observation": "The attributed response of ʿAlī ibn al-Ḥusayn to Abū Isḥāq explains the formula as announcement of the Imam after the Prophet. It is an explicit interpretation by a later Imam, not an additional prophetic sentence. No individual grade is displayed."
     },

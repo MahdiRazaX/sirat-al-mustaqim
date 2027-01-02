@@ -130,6 +130,7 @@ test("deliverance, covenant and authority checkpoints preserve chronology, grade
  assert.match(guidedEvidence.wilayah.sunni.observation,/weak or containing unknown transmitters/);
  assert.match(guidedEvidence["context-5-3"].limit,/Abū al-Jārūd as excepted/);
  assert.match(guidedEvidence["mawla-meaning"].sunni.observation,/Shuʿbah is uncertain/);
+ assert.match(guidedEvidence["mawla-meaning"].shia.label,/al-Ṣadūq.*29\/1\/26\/2/);
  assert.match(guidedEvidence["mawla-meaning"].shia.observation,/not an additional prophetic sentence/);
  assert.match(guidedEvidence["delegation-rank"].shia.observation,/not an independent eyewitness/);
  assert.match(guidedEvidence["two-trusts-words"].shia.observation,/overlaps at ʿAṭiyyah and Abū Saʿīd/);
