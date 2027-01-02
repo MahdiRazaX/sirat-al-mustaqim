@@ -1057,6 +1057,244 @@ export const guidedEvidence:Record<string,Checkpoint>={
     },
     "limit": "Ibn Kathīr at 3:103 identifies the rope with the covenant or Quran; Nūr emphasizes collective unity. Muslim's family wording should not be replaced with Tirmidhī's joint adherence wording; the Shia and Sunni reports sharing ʿAṭiyyah and Abū Saʿīd do not supply independent lower witnesses.",
     "test": "Compare what each report actually says about holding the Book, the kindred and their continued relationship. Which proposition has separate lower transmission and which is shared?"
+  },
+  "context-4-7": {
+    "checked": "2 January 2027",
+    "verse": "4:7",
+    "quran": "The verse grants both men and women assigned shares in what parents and relatives leave, whether little or much. Estate classification comes before allocation.",
+    "sunni": {
+      "label": "Ṣaḥīḥ al-Bukhārī · 4240–4241 · ʿĀʾishah via ʿUrwah",
+      "url": "https://sunnah.com/bukhari:4240",
+      "observation": "The account records Fāṭimah's claim to assets and Abū Bakr's reliance on an alleged prophetic-estate exception. It presents a dispute about disposition, not a denial that women generally inherit."
+    },
+    "shia": {
+      "label": "Al-Kāfī · 7/2/12/1 · Zurārah from al-Bāqir; Mirʾāt 3/132",
+      "url": "https://thaqalayn.com/hadith/7/2/12/1",
+      "observation": "The attributed Imam distinguishes ʿAlī's inheritance of knowledge from Fāṭimah's inheritance of the Prophet's belongings. Al-Majlisī grades it ḥasan; al-Behbūdī did not select it."
+    },
+    "limit": "Ibn Kathīr's English abridgement on 4:7 and Nūr at 4:7 both affirm the general shares against exclusion. This supports the general entitlement, not title to each property; a pre-death gift and an estate exception raise separate questions. Muslim 1759a and Bukhārī 4240 share ʿĀʾishah via ʿUrwah rather than supplying independent lower testimony.",
+    "test": "Identify the asset, its ownership at death or earlier transfer, and the scope of the alleged exception before calculating a share."
+  },
+  "prayer-leadership": {
+    "checked": "2 January 2027",
+    "verse": "4:102",
+    "quran": "The verse addresses the Prophet's leadership of prayer in danger. Its use here is editorial comparison, not an account of his final illness or an appointment procedure.",
+    "sunni": {
+      "label": "Ṣaḥīḥ al-Bukhārī · 687 · ʿUbaydullāh ibn ʿAbdullāh from ʿĀʾishah",
+      "url": "https://sunnah.com/bukhari:687",
+      "observation": "The attributed account states that Abū Bakr was assigned congregational prayer during illness; the Prophet subsequently prayed seated, with Abū Bakr following him and the congregation following Abū Bakr. Muslim 418a shares the lower narrator and ʿĀʾishah. Bukhārī 678 comes from Abū Mūsā and also reports the appointment to prayer."
+    },
+    "shia": {
+      "label": "Sayyid Murtaḍā al-ʿAskarī · The Prophet's Last Prayer · Al-Islam.org · Imamat and analysis sections",
+      "url": "https://al-islam.org/prophets-last-prayer-sayyid-murtadha-al-askari/prophets-last-prayer",
+      "observation": "The Twelver author expressly presents the Sunni succession inference, including the attributed al-Ashʿarī argument from preference in prayer, then challenges the inference and compares other prayer deputies. This is a later analytical argument, not another bedside witness."
+    },
+    "limit": "Ibn Kathīr and Nūr discuss the ritual situation of 4:102, not transfer of political office. Repeated appointment to prayer can indicate trust and suitability; neither the cited assignment nor the direct verse states that it binds the community after the Prophet's death.",
+    "test": "What additional wording would turn a temporary worship duty into a named appointment to political leadership? Separate evidence for each office."
+  },
+  "last-document": {
+    "checked": "2 January 2027",
+    "verse": "2:282",
+    "quran": "The immediate rule concerns dated debts, their written record and witnesses. It supplies an editorial analogy about the importance of documentation, not the text of a lost document.",
+    "sunni": {
+      "label": "Ṣaḥīḥ al-Bukhārī · 4431 · Ibn ʿAbbās",
+      "url": "https://sunnah.com/bukhari:4431",
+      "observation": "Ibn ʿAbbās reports a request to write something to prevent misguidance and disagreement over it; no completed document or named successor appears. Muslim 2387 is ʿĀʾishah's distinct report of an intended writing concerning Abū Bakr."
+    },
+    "shia": {
+      "label": "Al-Kāfī · 1/4/126/1 · al-Jawād through Abū Hāshim; Mirʾāt 6/203",
+      "url": "https://thaqalayn.com/hadith/1/4/126/1",
+      "observation": "The account identifies al-Khiḍr as the questioner and attributes to him testimony about ʿAlī and the succeeding Imams. Al-Majlisī grades it ṣaḥīḥ; al-Behbūdī did not select it. It does not describe the Thursday exchange."
+    },
+    "limit": "Ibn Kathīr and Nūr on 2:282 discuss recording debts. Neither supplies the requested document's content. The Twelver named-succession report and the Sunni report about Abū Bakr are evidence of distinct propositions and occasions, not competing transcripts of the unfinished writing.",
+    "test": "Look for an expressly linked early witness naming both the Thursday request and its intended contents; absent that link do not merge the three accounts."
+  },
+  "pledge-kinship": {
+    "checked": "2 January 2027",
+    "verse": "42:38",
+    "quran": "Consultation is praised as a communal practice alongside prayer and generosity. The verse does not name a tribe, a candidate or a specific election method.",
+    "sunni": {
+      "label": "Ṣaḥīḥ al-Bukhārī · 6830 · Ibn ʿAbbās reports ʿUmar's later address",
+      "url": "https://sunnah.com/bukhari:6830",
+      "observation": "ʿUmar recounts the Saqīfah dispute, including the argument that Arabs would recognize Quraysh, and warns against an allegiance without consultation. 4240–4241 separately attributes to ʿAlī an objection that his family was not consulted and had a claim through kinship."
+    },
+    "shia": {
+      "label": "Nahj al-Balāghah · sermon 67 · question about the Saqīfah arguments · Al-Islam.org Arabic & English",
+      "url": "https://al-islam.org/nahjul-balagha-part-1-sermons/sermon-67-why-didnt-you-argue",
+      "observation": "The brief attributed retort challenges an argument from the Prophet's tree that disregards its fruit. The lengthy historical commentary below it is not part of the sermon. The compiled passage does not supply a connected chain."
+    },
+    "limit": "Ibn Kathīr on 42:38 links counsel to decisions and the succession council; Nūr distinguishes consultation in public affairs from divinely assigned matters, including Imamate. A Quraysh criterion alone cannot distinguish eligible Quraysh candidates, and an appeal to closer kinship alone does not settle the office without an additional premise.",
+    "test": "Compare a broad tribal eligibility rule, a closer family claim and an explicit divine appointment. What evidence would distinguish their conclusions?"
+  },
+  "successor-precedents": {
+    "checked": "2 January 2027",
+    "verse": "42:38",
+    "quran": "The injunction commends consultation but does not itself settle a single binding method of replacing the Prophet or a later ruler.",
+    "sunni": {
+      "label": "Ṣaḥīḥ al-Bukhārī · 7218 · ʿAbdullāh ibn ʿUmar",
+      "url": "https://sunnah.com/bukhari:7218",
+      "observation": "The reported answer treats both appointing a successor (Abū Bakr's practice) and leaving the matter open (ʿUmar's account of the Prophet) as precedents. 7219, from Anas, describes ʿUmar's public appeal for allegiance to Abū Bakr as a different occasion."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 42:38",
+      "url": "https://thaqalayn.com/quran/42/38",
+      "observation": "The commentary affirms consultation for administration and cites an attributed reply of ʿAlī about issues already governed by Quran and Sunnah; it explicitly exempts divine matters including Imamate from consultation."
+    },
+    "limit": "Ibn Kathīr's reference to ʿUmar's council and the cited Bukhārī answer document the Sunni procedural argument. Nūr supplies the Twelver distinction between office appointed by God and ordinary affairs. The reported view of ʿUmar is not an independent report of the Prophet's intention; whether explicit designation occurred remains a separate disputed premise.",
+    "test": "Test whether the reported alternatives are both procedures accepted by ʿUmar, then identify what other source would establish that the Prophet required one of them."
+  },
+  "civil-conflict": {
+    "checked": "2 January 2027",
+    "verse": "49:9",
+    "quran": "The Quran calls the two parties believers while requiring reconciliation, correction of aggression and a just settlement. Recognition as believers does not erase responsibility.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 49:9",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura49-aya9.html",
+      "observation": "Ibn Kathīr invokes the description of both groups as believers against automatic exclusion through sin and connects the verse to the report about al-Ḥasan's reconciliation. Bukhārī 2704 attributes the latter prophecy to Abū Bakrah (Arabic; not Abū Bakr despite the English display)."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 49:9",
+      "url": "https://thaqalayn.com/quran/49/9",
+      "observation": "Nūr extends the reconciliation principle to earlier stages of contention, emphasizes correction of wrongdoing and insists that reconciliation restore justice rather than merely quiet the dispute."
+    },
+    "limit": "Bukhārī 2704, quoted in the commentary, is not an extra independent witness each time it is quoted. Both readings preserve communal status while requiring justice; this does not make both positions equally correct or determine every individual's accountability.",
+    "test": "Locate the verse's terms for faith, wrongdoing and equitable settlement. Which separate evidence is needed to identify the aggressor in a later conflict?"
+  },
+  "basra-authority": {
+    "checked": "2 January 2027",
+    "verse": "33:6",
+    "quran": "The Prophet's precedence and the maternal title of his wives are stated separately. The verse establishes neither a military command for the wives nor a rule resolving political disagreements.",
+    "sunni": {
+      "label": "Ṣaḥīḥ al-Bukhārī · 7100 · Abū Maryam hearing ʿAmmār",
+      "url": "https://sunnah.com/bukhari:7100",
+      "observation": "The attributed address in Kufa recognizes ʿĀʾishah's status as the Prophet's wife in both worlds while insisting that loyalty to God must not be confused with following her political position. This preserves respect and disagreement within the same report."
+    },
+    "shia": {
+      "label": "Nahj al-Balāghah · letter 1 · address to Kufa · Al-Islam.org Arabic & English",
+      "url": "https://al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-1-addressed-people-kufa-proceeding-battle-jamal",
+      "observation": "The attributed letter appeals to Kufans and presents ʿAlī's account of the dispute over ʿUthmān, the earlier allegiance and subsequent conflict. The separate commentary's claims about motives are not the letter's wording."
+    },
+    "limit": "Ibn Kathīr and Nūr on 33:6 distinguish the Prophet's own precedence from his wives' maternal status. Bukhārī's attributed speech and the later compiled letter are different voices; neither proves a duty to obey every appeal by any respected relative.",
+    "test": "Separate the title, reported address and claim to binding authority. Find a specific instruction establishing a political command before inferring one from the title."
+  },
+  "siffin-responsibility": {
+    "checked": "2 January 2027",
+    "verse": "49:9",
+    "quran": "The text gives a principle for opposing aggression and restoring justice, but no list of individual intentions or participants in Ṣiffīn.",
+    "sunni": {
+      "label": "Ṣaḥīḥ Muslim · 2916a · Umm Salamah; compare Bukhārī 447",
+      "url": "https://sunnah.com/muslim:2916a",
+      "observation": "The attributed prophetic prediction identifies the rebellious group in relation to ʿAmmār. Bukhārī 447 reaches Abū Saʿīd via ʿIkrimah, while Muslim reaches Umm Salamah via Saʿīd ibn Abī al-Ḥasan and his mother. Bukhārī 3181 separately attributes a warning against overconfidence in one's judgement to Sahl ibn Ḥunayf."
+    },
+    "shia": {
+      "label": "Nahj al-Balāghah · letter 58 · report of the dispute with the Syrians · Al-Islam.org Arabic & English",
+      "url": "https://al-islam.org/node/20886",
+      "observation": "The letter attributed to ʿAlī affirms a shared God, Prophet and religious call, but describes a conflict about responsibility for ʿUthmān and claims the opposing party initially rejected reconciliation. The speaker's judgement of outward conduct is distinct from individual intentions."
+    },
+    "limit": "Ibn Kathīr and Nūr on 49:9 require distinguishing aggression from membership of the believing community. The two prophetic reports have distinct Companion attributions; their wider transmission still needs collation. The letter is an attributed retrospective position, not a census of everyone's knowledge or motive.",
+    "test": "Evaluate the indicated group, the claims of the parties and individual responsibility in separate columns; what testimony could establish what a particular individual knew?"
+  },
+  "temporary-marriage": {
+    "checked": "2 January 2027",
+    "verse": "4:24",
+    "quran": "The disputed clause concerns enjoyment and due payment in lawful marriage. Its wording does not give an explicit date or announce a later prophetic prohibition.",
+    "sunni": {
+      "label": "Ṣaḥīḥ Muslim · 1406d · Sabrah al-Juhanī through his son",
+      "url": "https://sunnah.com/muslim:1406d",
+      "observation": "The reported statement permits the practice earlier and announces a prohibition until the Day of Resurrection. This is a separate hadith claim concerning legal repeal, not a phrase found in the canonical verse."
+    },
+    "shia": {
+      "label": "Al-Kāfī · 5/3/94/3 · Ibn Abī ʿUmayr via an unnamed intermediary",
+      "url": "https://thaqalayn.com/hadith/5/3/94/3",
+      "observation": "The attributed statement from al-Ṣādiq supplies a specified term in its explanatory recitation. Al-Majlisī's displayed grade is ḥasan; al-Behbūdī did not select it. The digital Mirʾāt locator displays volume 0, p. 227; print volume requires verification."
+    },
+    "limit": "Ibn Kathīr at 4:24 presents the prohibition argument and earlier interpretations; Nūr takes the clause as temporary marriage and disputes repeal. The extra wording in the report is not canonical text in the approved Quran reader. A recital or explanation, a legal permission and a later repeal claim need separate evidence; this does not settle present legal practice.",
+    "test": "Identify the words in the verse itself and the extra language in the transmitted account; what dated independent evidence and interpretive rule would establish repeal?"
+  },
+  "hurr-prayer": {
+    "checked": "2 January 2027",
+    "verse": "4:102",
+    "quran": "The verse gives guidance for prayer in danger. Connecting it to Karbala is thematic, not an assertion that the verse was revealed for that episode.",
+    "sunni": {
+      "label": "Al-Ṭabarī · Tārīkh · Muhaddith Arabic digital · entry 445 · report of joint prayer and separate claims",
+      "url": "https://muhaddith.org/ar/b/tbtrk/p/445",
+      "observation": "The Arabic history attributes joint congregational prayer to al-Ḥusayn and al-Ḥurr's company, followed by a distinct exchange about political claims and instructions. The narrative does not describe a pledge at the prayer."
+    },
+    "shia": {
+      "label": "Al-Mufīd · Al-Irshād · Najaf Desert Arabic digital · vol. 2 p. 79",
+      "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/79",
+      "observation": "Al-Mufīd gives a similar exchange in which al-Ḥurr declines to lead separately, and al-Ḥusayn leads the prayers. He also preserves al-Ḥusayn's subsequent claim to the rightful authority of the Ahlul Bayt. The parallel wording may reflect shared historical material."
+    },
+    "limit": "The direct commentaries on 4:102 concern worship, not this event. Both accounts support religious deference; neither explicitly makes it a political transfer of authority. Similar wording is not two independently established routes. The Muhaddith entry has its own pagination; it is an alternate Arabic locator, not the cited Al-Aʿlamī printed page.",
+    "test": "Identify which phrases describe worship and which concern authority. What independent wording would establish that a political commitment was made?"
+  },
+  "yazid-pledge": {
+    "checked": "2 January 2027",
+    "verse": "48:10",
+    "quran": "The verse is about allegiance to the Prophet and fidelity to God's covenant; the Karbala connection is editorial, not a claim that the same authority or promise attaches to Yazīd.",
+    "sunni": {
+      "label": "Al-Ṭabarī · Tārīkh · Muhaddith Arabic digital · entry 445 · governor's reported letter",
+      "url": "https://muhaddith.org/ar/b/tbtrk/p/445",
+      "observation": "The directive attributed to ʿUbayd Allāh ibn Ziyād requires allegiance from al-Ḥusayn and his followers before a further decision. The wording reserves the outcome; it includes no express guarantee of safe passage."
+    },
+    "shia": {
+      "label": "Al-Mufīd · Al-Irshād · Najaf Desert Arabic digital · vol. 2 p. 86",
+      "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/86",
+      "observation": "Al-Mufīd attributes the letter-reading account to Ḥassān ibn Qāʾid al-ʿAbsī and preserves the demand and reserved decision. The parallel is a shared document tradition, not independently established copies of an original signed letter."
+    },
+    "limit": "Ibn Kathīr expressly identifies the verse's pledge as the Hudaybiyyah pledge; Nūr also treats allegiance to the Messenger as a covenant with God. A demand by a later governor is not the same pledge. Both historical accounts distinguish a prerequisite from a promised outcome, without proving the precise unwritten expectations.",
+    "test": "What would the letter need to say to guarantee a specified consequence? Compare a condition for review with an unconditional assurance."
+  },
+  "negotiation-terms": {
+    "checked": "2 January 2027",
+    "verse": "49:6",
+    "quran": "The verse urges verification before accepting consequential news. Its application to a later disputed historical report is editorial rather than an identification of the original occasion.",
+    "sunni": {
+      "label": "Al-Ṭabarī · Tārīkh · Muhaddith Arabic digital · entry 445 · Abū Mikhnaf · rival reports of the negotiations",
+      "url": "https://muhaddith.org/ar/b/tbtrk/p/445",
+      "observation": "Abū Mikhnaf attributes one three-option account to Mujālid ibn Saʿīd, al-Ṣaqʿab ibn Zuhayr and others; via ʿAbd al-Raḥmān ibn Jundab, ʿUqbah ibn Simʿān specifically denies the alleged personal handover to Yazīd and transfer to a frontier. The denial is not a denial of all negotiations."
+    },
+    "shia": {
+      "label": "Al-Mufīd · Al-Irshād · Najaf Desert Arabic digital · vol. 2 p. 87",
+      "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/87",
+      "observation": "Al-Mufīd preserves the reported letter from ʿUmar ibn Saʿd presenting three options, including the disputed one. The proposition occurs in a negotiator's account rather than a verbatim statement with independently established authorization from al-Ḥusayn."
+    },
+    "limit": "Ibn Kathīr and Nūr on 49:6 discuss verification of claims, including the report concerning al-Walīd. The historical accounts share material; the accompanying witness's denial is meaningful contrary testimony, but cannot prove that every private exchange was heard. The specific terms remain disputed, without assigning motives.",
+    "test": "Separate the negotiator's representations, the accompanying witness's denial and any independently attested words of al-Ḥusayn; what evidence could adjudicate the exact offer?"
+  },
+  "companions-choice": {
+    "checked": "2 January 2027",
+    "verse": "33:23",
+    "quran": "The verse praises believers faithful to a divine covenant; Ibn Kathīr and Nūr discuss earlier applications. Karbala is a thematic connection, not an assertion of the verse's original occasion.",
+    "sunni": {
+      "label": "Al-Ṭabarī · Tārīkh · Muhaddith Arabic digital · entry 445 · Abū Mikhnaf · attributed testimony of ʿAlī ibn al-Ḥusayn",
+      "url": "https://muhaddith.org/ar/b/tbtrk/p/445",
+      "observation": "The history preserves the attributed speech releasing companions from obligation and their replies of continued loyalty. It gives named attributions from several participants, not proof that everyone faced identical practical choices."
+    },
+    "shia": {
+      "label": "Al-Mufīd · Al-Irshād · Rafed Arabic digital · vol. 2 pp. 91–92",
+      "url": "https://books.rafed.net/view/429/page/91",
+      "observation": "The narration attributed to ʿAlī ibn al-Ḥusayn describes his father's permission, praise of companions and the response first voiced by al-ʿAbbās. The continuation on p. 92 specifically addresses the sons of ʿAqīl. The cited speech substantially overlaps the history."
+    },
+    "limit": "The report supports a voluntary moral commitment rather than an unconditional command to stay. Permission from a leader is not a guarantee of practical freedom or absence of social pressure. Their attributed covenant is not evidence that 33:23 was first revealed for these companions.",
+    "test": "Identify the words of permission and the responses independently. What evidence would distinguish permission in principle from a genuinely available choice for particular people?"
+  },
+  "hurr-return": {
+    "checked": "2 January 2027",
+    "verse": "39:53",
+    "quran": "The verse invites those who have wronged themselves not to despair of God's mercy. Both direct commentaries emphasize repentance; connecting it to al-Ḥurr is thematic, not a claim of original revelation.",
+    "sunni": {
+      "label": "Al-Ṭabarī · Tārīkh · Muhaddith Arabic digital · entry 445 · al-Ḥurr's attributed acknowledgement and repentance",
+      "url": "https://muhaddith.org/ar/b/tbtrk/p/445",
+      "observation": "The historical narrative presents al-Ḥurr acknowledging his earlier obstruction and seeking repentance. It records a response of forgiveness attributed to al-Ḥusayn. The acknowledgement is difficult to reconcile with an account of uninterrupted political support."
+    },
+    "shia": {
+      "label": "Al-Mufīd · Al-Irshād · Najaf Desert Arabic digital · vol. 2 p. 100",
+      "url": "https://najafdesertlibrary.com/book/الإرشاد/v/2/p/100",
+      "observation": "The continuation of the attributed dialogue in al-Irshād records al-Ḥurr's acknowledgement and request for repentance, with al-Ḥusayn's affirmative answer. The shared wording is a parallel historical account, not an independently judged report chain."
+    },
+    "limit": "Earlier religious courtesy and subsequent repentance need not contradict each other. 39:53 supports the moral framework; the historical sources document reported conduct and speech rather than independent proof of divine judgement. No claim of a complete psychological reconstruction.",
+    "test": "Distinguish earlier deference, acknowledgement of wrongdoing and the reported response; what source would establish uninterrupted support rather than a change in conduct?"
   }
 };
 export function checkpointVersePath(ref:string){return "/quran/"+ref.replace(":","/")+"/#tafsir";}

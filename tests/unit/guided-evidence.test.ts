@@ -8,7 +8,8 @@ import {notesByVerse} from "../../apps/web/lib/verse-evidence";
 
 test("every existing journey step has a distinct evidence checkpoint at its actual focal verse",()=>{
  const steps=paths.flatMap(path=>path.steps.map(([id],i)=>({id,path:path.id,step:i+1})));
- assert.equal(steps.length,86);
+ assert.equal(steps.length,100);
+ assert.deepEqual(steps.map(s=>s.id).sort(),topics.map(t=>t.id).sort());
  assert.deepEqual(Object.keys(guidedEvidence).sort(),steps.map(x=>x.id).sort());
  for(const {id,path,step} of steps){
   const g=guidedEvidence[id];
@@ -25,7 +26,7 @@ test("every existing journey step has a distinct evidence checkpoint at its actu
   const req=selection(Object.fromEntries(new URL(readAt(path,step),"https://example.org").searchParams));
   assert.equal(req.path.steps[req.step-1][0],id);
  }
- assert.equal(new Set(Object.values(guidedEvidence).map(x=>x.test)).size,86);
+ assert.equal(new Set(Object.values(guidedEvidence).map(x=>x.test)).size,100);
 });
 test("the guided comparisons preserve the actual limits of the witnesses",()=>{
  assert.match(guidedEvidence.thaqalayn.limit,/Muslim's wording/);
@@ -62,7 +63,7 @@ test("kinship and property checkpoints distinguish the relevant propositions and
 
 
 test("new legal, ethical and future-promise checkpoints preserve provenance and editorial limits",()=>{
- assert.equal(guidedStudyCount,86);
+ assert.equal(guidedStudyCount,100);
  assert.deepEqual(guidedRoutesForVerse("99:99"),[]);
  const groups=[{"id":"law-in-context","studies":["dry-ablution","travel-prayer","food-scripture","divorce-home","oath-expiation"]},{"id":"ethical-testimony","studies":["uhud-pardon","hidden-hypocrisy","later-believers","hatib-letter","slander-burden"]},{"id":"promise-return","studies":["earth-inheritance","religion-promise","selective-return","jesus-death","jesus-sign"]}];
  for(const group of groups){
@@ -134,4 +135,31 @@ test("deliverance, covenant and authority checkpoints preserve chronology, grade
  assert.match(guidedEvidence["mawla-meaning"].shia.observation,/not an additional prophetic sentence/);
  assert.match(guidedEvidence["delegation-rank"].shia.observation,/not an independent eyewitness/);
  assert.match(guidedEvidence["two-trusts-words"].shia.observation,/overlaps at ʿAṭiyyah and Abū Saʿīd/);
+});
+
+test("the remaining fourteen catalogue studies have reciprocal checkpoints with distinct propositions",()=>{
+ const groups=[{"id":"succession-procedure","studies":["prayer-leadership","last-document","pledge-kinship","successor-precedents"]},{"id":"legal-disagreements","studies":["context-4-7","temporary-marriage"]},{"id":"civil-reconciliation","studies":["civil-conflict","basra-authority","siffin-responsibility"]},{"id":"karbala-choices","studies":["hurr-prayer","yazid-pledge","negotiation-terms","companions-choice","hurr-return"]}];
+ for(const group of groups){
+  assert.deepEqual(paths.find(p=>p.id===group.id)?.steps.map(s=>s[0]),group.studies);
+  for(const id of group.studies)assert.equal(guidedEvidence[id].checked,"2 January 2027",id);
+ }
+ assert.equal(guidedRoutesForVerse("42:38").length,4);
+ assert.equal(guidedRoutesForVerse("33:6").length,3);
+ assert.equal(guidedRoutesForVerse("4:102").length,2);
+ assert.equal(guidedRoutesForVerse("49:9").length,2);
+ assert.equal(guidedRoutesForVerse("49:6").length,2);
+ assert.match(guidedEvidence["prayer-leadership"].sunni.observation,/shares the lower narrator/);
+ assert.match(guidedEvidence["last-document"].shia.observation,/does not describe the Thursday exchange/);
+ assert.match(guidedEvidence["context-4-7"].limit,/rather than supplying independent lower testimony/);
+ assert.match(guidedEvidence["pledge-kinship"].shia.observation,/not part of the sermon/);
+ assert.match(guidedEvidence["successor-precedents"].limit,/not an independent report/);
+ assert.match(guidedEvidence["temporary-marriage"].shia.observation,/print volume requires verification/);
+ assert.match(guidedEvidence["civil-conflict"].sunni.observation,/Abū Bakrah/);
+ assert.match(guidedEvidence["basra-authority"].shia.observation,/not the letter's wording/);
+ assert.match(guidedEvidence["siffin-responsibility"].limit,/distinct Companion attributions/);
+ for(const id of groups[3].studies)assert.match(guidedEvidence[id].quran,/thematic|editorial/);
+ assert.match(guidedEvidence["hurr-prayer"].limit,/alternate Arabic locator/);
+ assert.match(guidedEvidence["negotiation-terms"].sunni.observation,/specifically denies/);
+ assert.match(guidedEvidence["companions-choice"].limit,/not a guarantee/);
+ assert.match(guidedEvidence["hurr-return"].limit,/not an independently|rather than independent/);
 });

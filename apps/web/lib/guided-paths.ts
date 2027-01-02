@@ -429,7 +429,109 @@ export const paths=[
       "Distinguish formulations and shared lower transmission."
     ]
   ]
-}
+},
+  {
+    "id": "succession-procedure",
+    "title": "What establishes a succession procedure?",
+    "label": "Succession procedure",
+    "intro": "Compare delegated worship, an unfinished document, family or tribal claims and reported precedents. Each supports a distinct proposition.",
+    "steps": [
+      [
+        "prayer-leadership",
+        "What does leading prayer establish?",
+        "Separate an assigned worship duty from a binding political appointment."
+      ],
+      [
+        "last-document",
+        "What can an unfinished document establish?",
+        "Keep the requested writing separate from other succession reports."
+      ],
+      [
+        "pledge-kinship",
+        "Whose kinship is relevant?",
+        "Compare the argument from Quraysh with the narrower family claim."
+      ],
+      [
+        "successor-precedents",
+        "Which precedents establish a rule?",
+        "Distinguish a reported choice of procedure from a command of the Prophet."
+      ]
+    ]
+  },
+  {
+    "id": "legal-disagreements",
+    "title": "How are legal disagreements tested?",
+    "label": "Legal disagreements",
+    "intro": "Separate the Quranic rule from disputed reports, the property or practice at issue, and the interpretive rules used to resolve a disagreement.",
+    "steps": [
+      [
+        "context-4-7",
+        "What property is subject to inheritance?",
+        "Identify the estate or gift before applying the general rule."
+      ],
+      [
+        "temporary-marriage",
+        "What establishes a legal repeal?",
+        "Compare canonical wording, transmitted explanation and the alleged later prohibition."
+      ]
+    ]
+  },
+  {
+    "id": "civil-reconciliation",
+    "title": "What does justice require amid communal conflict?",
+    "label": "Civil reconciliation",
+    "intro": "Distinguish the community's religious status, respect for the Prophet's family, responsibility for aggression and the conditions of a just settlement.",
+    "steps": [
+      [
+        "civil-conflict",
+        "Does communal status erase wrongdoing?",
+        "Read the reconciliation rule alongside the report of al-Ḥasan."
+      ],
+      [
+        "basra-authority",
+        "Does a respected title confer political authority?",
+        "Distinguish the Quranic title from competing historical claims."
+      ],
+      [
+        "siffin-responsibility",
+        "What does a reported prediction establish?",
+        "Compare the prophetic reports and the attributed letter without assigning individual motives."
+      ]
+    ]
+  },
+  {
+    "id": "karbala-choices",
+    "title": "What can the sources establish about conscience and commitment?",
+    "label": "Karbala choices",
+    "intro": "Study attributed worship, allegiance, disputed representations, voluntary loyalty and repentance. These Quranic connections are thematic, and shared historical material is not independent confirmation.",
+    "steps": [
+      [
+        "hurr-prayer",
+        "Does religious deference establish allegiance?",
+        "Distinguish worship from explicitly stated authority."
+      ],
+      [
+        "yazid-pledge",
+        "What does the demand for allegiance promise?",
+        "Separate the reported condition from a guaranteed outcome."
+      ],
+      [
+        "negotiation-terms",
+        "Who actually reports the proposed terms?",
+        "Examine the claim and the accompanying witness's contrary testimony."
+      ],
+      [
+        "companions-choice",
+        "What did the companions agree to?",
+        "Separate permission from practical freedom and the reported replies."
+      ],
+      [
+        "hurr-return",
+        "What does acknowledgement of wrongdoing establish?",
+        "Compare the reported repentance with the earlier act of religious deference."
+      ]
+    ]
+  }
 ];
 
 export function readAt(path:string,step:number){
