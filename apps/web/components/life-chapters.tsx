@@ -54,6 +54,7 @@ export function LifeQuran({p,bio}:{p:HouseholdPerson;bio:LifeStory}){
   baqir:["5:55","21:105"],sadiq:["2:124","38:26","24:55"],rida:["3:61"],mahdi:["24:55","28:5","21:105","38:26"]
  };
  const selected=focus[p.id]??[];
+ const commentaryRefs=[...new Set([...selected,...bio.periods.flatMap(period=>period.verses)])].filter(ref=>Boolean(notesByVerse[ref]));
  const passages=[...new Set([...selected,...bio.periods.flatMap(period=>period.verses),...p.verses,...(r?verseKeys(r.verses):[]),...readings.map(s=>s.verses[0])])];
  return <section id="life-quran" className="life-quran">
   <div className="hh-eyebrow">Quran · {p.name}</div>
@@ -73,8 +74,8 @@ export function LifeQuran({p,bio}:{p:HouseholdPerson;bio:LifeStory}){
    <h3><Link prefetch={false} href={"/explore/"+s.id+"/"}>{s.title} →</Link></h3>
    <p>{s.argument}</p>
   </div>)}</div>}
-  {selected.length>0&&<><h3>Compare the commentaries</h3>
-   <nav className="life-books" aria-label="Commentaries discussed in relation to this life">{selected.map(ref=>
+  {commentaryRefs.length>0&&<><h3>Compare the commentaries</h3>
+   <nav className="life-books" aria-label="Commentaries discussed in relation to this life">{commentaryRefs.map(ref=>
     <Link key={ref} href={toVerse(ref)+"#tafsir"} prefetch={false}>{ref} · {notesByVerse[ref].title} →</Link>)}</nav>
   </>}
   <h3>Open a verse</h3>

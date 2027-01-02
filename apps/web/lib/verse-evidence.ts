@@ -15,6 +15,7 @@ import {topics} from "./topics";
 import {studies as themes} from "./theme-studies";
 import {chapters} from "./chapters";
 import reportContextNotes from "./report-context-tafsir.json";
+import biographyContextNotes from "./biography-context-tafsir.json";
 import notes from "./tafsir-readings.json";
 import imamNotes from "./imam-tafsir-readings.json";
 import imamContextNotes from "./imam-context-tafsir.json";
@@ -35,7 +36,7 @@ export interface CloseReading {
  related?:{label:string;href:string}[];
  supplementalContext?:{id:string;checked:string;note:string}[];
 }
-export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes,...prophetContextNotes,...narrativeContextNotes,...reportContextNotes};
+export const notesByVerse:Record<string,CloseReading>={...notes,...imamNotes,...thematicNotes,...imamContextNotes,...bookContextNotes,...prophetContextNotes,...narrativeContextNotes,...reportContextNotes,...biographyContextNotes};
 // Focal story links are editorial navigation, not reports on the occasion of revelation.
 // Explicitly map both pre-existing biography slugs rather than returning a broken link.
 for(const story of quranStories){

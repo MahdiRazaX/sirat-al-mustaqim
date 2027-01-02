@@ -33,7 +33,7 @@ test("Twelve additional book-linked verse readings retain individual addresses a
   assert.equal(verseIndex().filter(r=>r.ref===ref&&r.note).length,1,ref);
   assert.equal(notesByVerse[ref].title,n.title);
  }
- assert.equal(Object.keys(notesByVerse).length,289);
+ assert.equal(Object.keys(notesByVerse).length,309);
  assert.equal(verseIndex().flatMap(r=>r.questions).length,100);
  assert.match(added["59:7"].test,/shares Ibn Kath/);
  assert.match(added["16:43"].test,/al-Behbūdī ṣaḥīḥ/);

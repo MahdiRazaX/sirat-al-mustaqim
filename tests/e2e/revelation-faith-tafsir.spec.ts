@@ -4,7 +4,7 @@ for(const width of [390,1440])test("Revelation and faith: direct commentary rout
  test.setTimeout(150000);
  await page.setViewportSize({width,height:855});
  await page.goto("/quran/tafsir/");
- await expect(page.locator(".taf-coverage")).toContainText("289 in-context close readings");
+ await expect(page.locator(".taf-coverage")).toContainText("309 in-context close readings");
  await expect(page.getByRole("heading",{name:"Revelation, faith, mercy and the serene soul"})).toBeVisible();
  for(const ref of cases){
   const path="/quran/"+ref.replace(":","/")+"/#tafsir";
