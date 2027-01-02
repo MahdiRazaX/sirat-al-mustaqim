@@ -1949,3 +1949,25 @@ for(const width of [320,390,1280,1440]){
   }
  });
 }
+
+for(const width of [390,1440])test("grading provenance and source-specific follow-through at "+width,async({page})=>{
+ test.setTimeout(90000);
+ await page.setViewportSize({width,height:900});
+ await page.goto("/turath/reports/");
+ const nav=page.getByRole("navigation",{name:"Grading provenance"});
+ for(const [label,count] of [["Named individual evaluation",97],["Collection attribution only",98],["Chain characterization only",3],["Non-selection only",3],["Narrator evaluation only",1],["No individual grade recorded",42]] as const){
+  await nav.getByRole("link",{name:count+" · "+label,exact:true}).click();
+  await expect(page.locator("#reports-found")).toContainText(count+(count===1?" record":" records"));
+  await expect(page.locator(".rr-list a").first()).toContainText(label);
+ }
+ for(const [q,id,locator] of [["1/4/2/4","thaqalayn-1-4-2-4","p. 286"],["1/4/52/1","thaqalayn-1-4-52-1","p. 141"],["1/4/13/5","thaqalayn-1-4-13-5","p. 358"],["2/1/47/3","thaqalayn-2-1-47-3","p. 122"],["144","ibnmajah-144","no. 118"]]){
+  await page.goto("/turath/reports/?level=named-grade&q="+encodeURIComponent(q));
+  await page.locator('.rr-list a[href="/turath/reports/'+id+'/"]').click();
+  const panel=page.getByRole("region",{name:"Grading provenance"});
+  await expect(panel).toContainText("Named individual evaluation");
+  await expect(panel.getByRole("link",{name:new RegExp(locator.replace(".","\\."))})).toBeVisible();
+  await expect(panel).toContainText("not an independent authentication");
+  await expect(panel.getByRole("link",{name:"Other records in this grading category"})).toHaveAttribute("href","/turath/reports/?level=named-grade#reports-found");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+ }
+});

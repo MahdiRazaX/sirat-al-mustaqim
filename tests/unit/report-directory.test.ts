@@ -461,7 +461,7 @@ test("devotion and guidance audits connect actual routes, graded attribution, so
  assert.match(byId.get("thaqalayn-2-2-59-2")!.routes[0].join(" "),/Unspecified link/);
  assert.equal(new Set(byId.get("muslim-2699a")!.routes.map(x=>x.at(-1))).size,1);
  assert.match(byId.get("thaqalayn-1-4-59-1")!.audit!.limit,/Do not replace the Quran/);
- assert.match(byId.get("thaqalayn-2-1-47-3")!.audit!.grade!,/not established/);
+ assert.match(byId.get("thaqalayn-2-1-47-3")!.audit!.grade!,/ḍaʿīf.*8\/122/);
  assert.ok(findReports("١/٤/٥٩/١","Twelver Shia","","chains").some(x=>x.id==="thaqalayn-1-4-59-1"));
 });
 
@@ -526,7 +526,7 @@ test("Two Trusts, estate and consultation audits identify the displayed routes a
  assert.equal(new Set([...readings.keys(),...transmissionAudits.keys()]).size,244);
  assert.equal(reports.filter(r=>r.routes.length).length,239);
  assert.equal(reports.filter(r=>Boolean(r.passage||r.audit?.arabicLocator)).length,144);
- assert.equal(reports.filter(hasGradingAttribution).length,209);
+ assert.equal(reports.filter(hasGradingAttribution).length,198);
 });
 
  test("Context reports preserve exact Arabic source, named route limits and reciprocal reading links",()=>{
