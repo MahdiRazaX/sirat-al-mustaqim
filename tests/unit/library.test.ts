@@ -93,7 +93,7 @@ test("event links retain their anchors and lead to both traditions",()=>{
   assert.deepEqual(events.map(e=>e[0]),events.map(e=>e[0]).sort());
   assert.equal(new Set(events.map(e=>e[5])).size,events.length);
   assert.equal(events.find(e=>e[5]==="event-6")?.[6],"siffin");
-  assert.deepEqual(events.flatMap(e=>e[6]?[e[6]]:[]),["saqifah","fadak","jamal","siffin","karbala"]);
+  assert.deepEqual(events.flatMap(e=>e[6]?[e[6]]:[]),["migration","ghadir","saqifah","fadak","succession-634","council-644","accession-656","jamal","siffin","nahrawan","settlement-661","karbala"]);
   for(const [year,,,,,anchor,id] of events){
     assert.ok(eventCitations(anchor,year).length);
     if(!id)continue;

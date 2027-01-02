@@ -167,7 +167,7 @@ export function VerseConnections({verse,studies,witnesses,contexts,journeys,evid
     </article>)}</div></section>
    {shown==="history"&&<section><h2>People and events</h2>
     <nav className="vr-links">{people.map(p=><Link prefetch={false} key={p.id} href={p.href}>{p.name}</Link>)}<Link href="/timeline/household/">The household →</Link></nav>
-    {c.timeline.map(([date,title,,,,anchor])=><Link key={anchor} className="vr-row" href={"/timeline/#"+anchor}>{date} · {title}</Link>)}
+    {c.timeline.map(([date,title,,,,anchor,key])=><div key={anchor}><Link className="vr-row" href={"/timeline/#"+anchor}>{date} · {title}</Link>{key&&<Link className="vr-row" href={"/turath/history/#"+key}>Compare historical accounts · {title} →</Link>}</div>)}
     {c.episodes.map(e=><article key={e.href} className="vr-study">
      <small>{e.story} · {e.chapter}</small><h3><a href={e.href}>{e.passage.title} →</a></h3>
      <p>{e.passage.narrative}</p><a href={e.href}>Compare accounts and sources →</a></article>)}
