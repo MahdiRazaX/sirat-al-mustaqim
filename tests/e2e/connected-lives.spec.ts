@@ -1998,3 +1998,19 @@ for(const width of [390,1440])test("grading provenance and source-specific follo
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  }
 });
+
+for(const width of [390,1280])test("Kāmil Wārith numbering and translation attribution at "+width,async({page})=>{
+ test.setTimeout(90000);
+ await page.setViewportSize({width,height:850});
+ await page.goto("/turath/reports/thaqalayn-24-2-14-12/");
+ await page.getByRole("link",{name:"Compare the printed Arabic locator"}).click();
+ await expect(page.getByText("Translation credited to Sayyid Mohsen Al-Husayni Al-Milani",{exact:false})).toBeVisible();
+ await page.getByText("Browse matched passages (22)").click();
+ await page.getByRole("link",{name:/24\/2\/79\/5 · pp\. 374–377/}).click();
+ await page.getByText("Arabic comparison · pp. 374–377",{exact:false}).click();
+ await expect(page.getByText("printed [622] numbers it separately",{exact:false})).toBeVisible();
+ await expect(page.locator(".fw-reports").getByRole("link",{name:"English",exact:false})).toHaveAttribute("href","https://thaqalayn.com/hadith/24/2/79/5");
+ await expect(page.getByRole("link",{name:"p. 375 · chain and editorial footnote"})).toBeVisible();
+ await expect(page.getByRole("link",{name:"p. 377 · additional numbered route"})).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+});
