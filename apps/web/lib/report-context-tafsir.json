@@ -1,22 +1,505 @@
 {
   "31:34": {
-    "checked":"2027-01-01",
-    "title":"Knowledge of the Hour and what human beings can know",
-    "context":"The preceding verse, 31:33, urges responsibility before God. This closing verse turns from that duty to the limits of human foreknowledge: the Hour, rainfall, the womb, future gain and place of death. It does not frame uncertainty as a reason to abandon preparation.",
-    "sunni":"Ibn Kathīr relates the first clause to 7:187 and explicitly distinguishes God's ultimate knowledge from information that God discloses to His creatures. He cites the Gabriel account attributed to Abū Hurayrah and other accounts of the five keys of unseen knowledge.",
-    "shia":"Nūr connects the hidden timing of death and judgment to the need for persistent readiness, treating the examples of nearby unknown events as a reminder of human limits. On 7:187 it separately cites an attributed analogy between the Qāʾim's reappearance and the Hour.",
-    "test":"Bukhārī 50 explicitly cites 31:34, not 7:187. The latter association is interpretive. Distinguish predictions based on evidence from comprehensive divine knowledge, and the timing of the Hour from any attributed timing of the Qāʾim; the verse gives no deadline.",
-    "sources":[{"name":"Ibn Kathīr · English abridgement","locator":"31:34 · knowledge of the Hour and the Abū Hurayrah narration","url":"https://quran.com/31:34/tafsirs/en-tafisr-ibn-kathir"},{"name":"Nūr al-Qurʾān · English commentary","locator":"31:34 · concluding verse","url":"https://thaqalayn.com/quran/31/34"},{"name":"Al-Bukhārī · Ṣaḥīḥ","locator":"50 · Book 2 report 43","url":"https://sunnah.com/bukhari:50"}],
-    "related":[{"label":"The Hour and the reported analogy · 7:187","href":"/quran/7/187/#tafsir"}]
+    "checked": "2027-01-01",
+    "title": "Knowledge of the Hour and what human beings can know",
+    "context": "The preceding verse, 31:33, urges responsibility before God. This closing verse turns from that duty to the limits of human foreknowledge: the Hour, rainfall, the womb, future gain and place of death. It does not frame uncertainty as a reason to abandon preparation.",
+    "sunni": "Ibn Kathīr relates the first clause to 7:187 and explicitly distinguishes God's ultimate knowledge from information that God discloses to His creatures. He cites the Gabriel account attributed to Abū Hurayrah and other accounts of the five keys of unseen knowledge.",
+    "shia": "Nūr connects the hidden timing of death and judgment to the need for persistent readiness, treating the examples of nearby unknown events as a reminder of human limits. On 7:187 it separately cites an attributed analogy between the Qāʾim's reappearance and the Hour.",
+    "test": "Bukhārī 50 explicitly cites 31:34, not 7:187. The latter association is interpretive. Distinguish predictions based on evidence from comprehensive divine knowledge, and the timing of the Hour from any attributed timing of the Qāʾim; the verse gives no deadline.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "31:34 · knowledge of the Hour and the Abū Hurayrah narration",
+        "url": "https://quran.com/31:34/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "31:34 · concluding verse",
+        "url": "https://thaqalayn.com/quran/31/34"
+      },
+      {
+        "name": "Al-Bukhārī · Ṣaḥīḥ",
+        "locator": "50 · Book 2 report 43",
+        "url": "https://sunnah.com/bukhari:50"
+      }
+    ],
+    "related": [
+      {
+        "label": "The Hour and the reported analogy · 7:187",
+        "href": "/quran/7/187/#tafsir"
+      }
+    ]
   },
   "22:2": {
-    "checked":"2027-01-01",
-    "title":"Universal dread and the distinction from a selective gathering",
-    "context":"The opening address to all humanity in 22:1 is followed by images of the overwhelming fear of the Hour. The verse concerns the extraordinary state of people; it is not a statement about the conduct of a named community today.",
-    "sunni":"Ibn Kathīr cites the accounts attributed to ʿImrān ibn Ḥuṣayn and Abū Saʿīd concerning the fear of judgment and the Prophet's reassurance to his companions. These have different transmitters and wording even when they share the theme.",
-    "shia":"Nūr stresses the comprehensiveness of the opening address and interprets the imagery of 22:2 as the terror of the preparations for resurrection. Its distinct commentary on 27:83 interprets the selected gathering in that verse as rajʿah before universal resurrection.",
-    "test":"Bukhārī 6530 actually contains imagery of 22:2, not the wording of 27:83. Neither the verse nor the report resolves the differing Sunni and Twelver readings of selective gathering by itself. Compare the explicit evidence for each view and do not generalize an eschatological report into a present judgment on others.",
-    "sources":[{"name":"Ibn Kathīr · English abridgement","locator":"22:1–2 · Abū Saʿīd and ʿImrān versions","url":"https://quran.com/22:2/tafsirs/en-tafisr-ibn-kathir"},{"name":"Nūr al-Qurʾān · English commentary","locator":"22:1–2 · universal address","url":"https://thaqalayn.com/quran/22/2"},{"name":"Al-Bukhārī · Ṣaḥīḥ","locator":"6530 · Book 81 report 119","url":"https://sunnah.com/bukhari:6530"}],
-    "related":[{"label":"Compare the disputed selective gathering · 27:83","href":"/quran/27/83/#tafsir"}]
+    "checked": "2027-01-01",
+    "title": "Universal dread and the distinction from a selective gathering",
+    "context": "The opening address to all humanity in 22:1 is followed by images of the overwhelming fear of the Hour. The verse concerns the extraordinary state of people; it is not a statement about the conduct of a named community today.",
+    "sunni": "Ibn Kathīr cites the accounts attributed to ʿImrān ibn Ḥuṣayn and Abū Saʿīd concerning the fear of judgment and the Prophet's reassurance to his companions. These have different transmitters and wording even when they share the theme.",
+    "shia": "Nūr stresses the comprehensiveness of the opening address and interprets the imagery of 22:2 as the terror of the preparations for resurrection. Its distinct commentary on 27:83 interprets the selected gathering in that verse as rajʿah before universal resurrection.",
+    "test": "Bukhārī 6530 actually contains imagery of 22:2, not the wording of 27:83. Neither the verse nor the report resolves the differing Sunni and Twelver readings of selective gathering by itself. Compare the explicit evidence for each view and do not generalize an eschatological report into a present judgment on others.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "22:1–2 · Abū Saʿīd and ʿImrān versions",
+        "url": "https://quran.com/22:2/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "22:1–2 · universal address",
+        "url": "https://thaqalayn.com/quran/22/2"
+      },
+      {
+        "name": "Al-Bukhārī · Ṣaḥīḥ",
+        "locator": "6530 · Book 81 report 119",
+        "url": "https://sunnah.com/bukhari:6530"
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare the disputed selective gathering · 27:83",
+        "href": "/quran/27/83/#tafsir"
+      }
+    ]
+  },
+  "2:45": {
+    "checked": "2027-01-01",
+    "title": "Patience and prayer before the return to God",
+    "context": "The preceding address reproaches those who teach righteousness while neglecting it themselves (2:44). The appeal to patience and prayer is followed in 2:46 by confidence in the encounter with God. The emphasis is not merely endurance but a corrective discipline.",
+    "sunni": "Ibn Kathīr records interpretations of ṣabr as fasting and restraint from sin, then discusses whether the burden described by the feminine pronoun refers particularly to prayer or to the preceding advice together. He relates the command to practical perseverance rather than passive resignation.",
+    "shia": "Nūr interprets patience as an inner resource and prayer as appeal to God, with fasting as one reported application. It connects humility with the expectation of return in the next verse. In al-Faqīh, two consecutive short reports attributed to al-Ṣādiq explicitly cite 2:45 in relation to fasting and prayer.",
+    "test": "The short reports do not display a complete upstream chain; the digital al-Behbūdī field does not select them and is not an explicit individual grade. Their fasting application does not exhaust the wording of ṣabr. Compare the fresh address to believers at 2:153; neither commentary licenses indifference to wrongdoing.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "2:45 · ṣabr and the pronoun",
+        "url": "https://quran.com/2:45/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "2:45 · patience, prayer and humility",
+        "url": "https://thaqalayn.com/quran/2/45"
+      },
+      {
+        "name": "Al-Ṣadūq · Man lā yaḥḍuruhu al-faqīh",
+        "locator": "35/2/2/7",
+        "url": "https://thaqalayn.com/hadith/35/2/2/7"
+      },
+      {
+        "name": "Al-Ṣadūq · Man lā yaḥḍuruhu al-faqīh",
+        "locator": "35/2/2/8",
+        "url": "https://thaqalayn.com/hadith/35/2/2/8"
+      }
+    ],
+    "related": [
+      {
+        "label": "Compare the direct address to believers · 2:153",
+        "href": "/quran/2/153/#tafsir"
+      },
+      {
+        "label": "Prayer and conduct · 29:45",
+        "href": "/quran/29/45/#tafsir"
+      }
+    ]
+  },
+  "2:153": {
+    "checked": "2027-01-01",
+    "title": "Steadfastness, prayer and divine companionship",
+    "context": "The appeal to believers follows remembrance and gratitude at 2:152 and precedes the separate statement about those killed in God’s way at 2:154. The verse associates endurance and prayer with divine support, without stating that hardship will disappear.",
+    "sunni": "Ibn Kathīr treats endurance as obedience, refraining from disobedience and bearing trials. The report in Muslim 2999 attributed to Ṣuhayb via ʿAbd al-Raḥmān ibn Abī Laylā contrasts gratitude in prosperity and patience in adversity; that report conveys a related principle, not a quotation of this verse.",
+    "shia": "Nūr cites the report from al-ʿAyyāshī attributed to al-Bāqir through Fuḍayl, associating the command with piety, restraint of the tongue and hands, and prayer. The quoted commentary does not establish a complete chain grade.",
+    "test": "The two al-Faqīh reports on 2:45 are specific to the earlier verse. They are relevant comparison, not additional witnesses that explicitly quote 2:153. Ṣuhayb’s report has different attribution and addresses a broader life pattern. The two commentaries converge on active moral discipline, not passivity.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "2:153 · obedience, hardship and patience",
+        "url": "https://quran.com/2:153/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "2:153 · reported guidance of al-Bāqir",
+        "url": "https://thaqalayn.com/quran/2/153"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "2999 · individual report",
+        "url": "https://sunnah.com/muslim:2999"
+      },
+      {
+        "name": "Al-Ṣadūq · Man lā yaḥḍuruhu al-faqīh",
+        "locator": "35/2/2/7",
+        "url": "https://thaqalayn.com/hadith/35/2/2/7"
+      }
+    ],
+    "related": [
+      {
+        "label": "Earlier address on patience and prayer · 2:45",
+        "href": "/quran/2/45/#tafsir"
+      },
+      {
+        "label": "Capacity and responsibility · 2:286",
+        "href": "/quran/2/286/#tafsir"
+      }
+    ]
+  },
+  "2:286": {
+    "checked": "2027-01-01",
+    "title": "Capacity, acquired responsibility and the final supplications",
+    "context": "The conclusion of al-Baqarah follows the accounting described in 2:284 and the affirmation of faith in 2:285. It combines capacity, the consequences of what one acquires and several pleas for pardon, support and relief from undue burden.",
+    "sunni": "Ibn Kathīr distinguishes involuntary mental occurrences from responsible wrongdoing and links the supplications to the preceding concern over hidden thoughts. Muslim 126 records Ibn ʿAbbās through Saʿīd ibn Jubayr, Ādam ibn Sulaymān, Sufyān and Wakīʿ; several compiler routes converge, rather than producing several independent Companion witnesses.",
+    "shia": "Nūr distinguishes neglectful forgetfulness from inadvertence and reads the concluding requests as a curriculum of dependence on God in worldly and ultimate concerns. Capacity and acquired responsibility stand alongside mercy, rather than cancelling accountability.",
+    "test": "The wording does not promise that no person will experience an overwhelming situation or imply that every event is deserved punishment. Muslim 126 expressly connects the closing verses to the earlier apprehension; it supplies an attributed account, distinct from the revealed wording. Compare 2:45 and 2:153 without equating hardship and culpability.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "2:286 · accounting and accepted supplications",
+        "url": "https://quran.com/2:286/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "2:286 · capacity and the final pleas",
+        "url": "https://thaqalayn.com/quran/2/286"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "126 · individual report",
+        "url": "https://sunnah.com/muslim:126"
+      }
+    ],
+    "related": [
+      {
+        "label": "Patience and adversity · 2:153",
+        "href": "/quran/2/153/#tafsir"
+      },
+      {
+        "label": "Prayer and return · 2:45",
+        "href": "/quran/2/45/#tafsir"
+      }
+    ]
+  },
+  "4:1": {
+    "checked": "2027-01-01",
+    "title": "Common origin, human dignity and kinship",
+    "context": "The opening of al-Nisāʾ addresses humanity, relates a single origin and its mate, and connects this to kinship duties and divine watchfulness. It does not name Adam’s rib or describe its anatomy.",
+    "sunni": "Ibn Kathīr identifies the single self as Adam and the mate as Eve, taking her creation from him literally. Bukhārī 3331, from Abū Hurayrah, uses rib imagery in an exhortation to treat women well; it does not identify Adam’s left rib or give a specific anatomical count.",
+    "shia": "Nūr interprets the expression as the same human nature rather than a bodily limb and relates a contrary account attributed to al-Bāqir. Al-Faqīh 36/3/1/1 records Zurārah’s question to al-Ṣādiq and an explicit rejection of literal rib creation. The compiler’s subsequent comment discusses residual clay and must not be confused with the words attributed to the Imam.",
+    "test": "The Faqīh passage does not display the complete upstream chain and al-Behbūdī’s selection field is not an individual grade. The compiler’s declaration about a rib report is a distinct evaluation. This is a genuine interpretive disagreement; neither an inherited anatomical assertion nor the wording of the verse establishes a scientific count of ribs.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:1 · Adam, Eve and the rib tradition",
+        "url": "https://quran.com/4:1/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "4:1 · same origin and the attributed account",
+        "url": "https://thaqalayn.com/quran/4/1"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "3331 · individual report",
+        "url": "https://sunnah.com/bukhari:3331"
+      },
+      {
+        "name": "Al-Ṣadūq · Man lā yaḥḍuruhu al-faqīh",
+        "locator": "36/3/1/1",
+        "url": "https://thaqalayn.com/hadith/36/3/1/1"
+      },
+      {
+        "name": "Al-Faqīh · chapter and compiler comment",
+        "locator": "36/3/1 · comment following report 1",
+        "url": "https://thaqalayn.com/chapter/36/3/1"
+      }
+    ],
+    "related": [
+      {
+        "label": "Common human origin and responsibility · 49:13",
+        "href": "/quran/49/13/#tafsir"
+      }
+    ]
+  },
+  "16:90": {
+    "checked": "2027-01-01",
+    "title": "Justice, beneficence and kinship versus three prohibitions",
+    "context": "After the description of guidance and accountability, the verse sets justice, beneficence and generosity toward kin against indecency, wrongdoing and transgression. The succeeding verse turns to keeping covenants, giving the moral exhortation a concrete social setting.",
+    "sunni": "Ibn Kathīr contrasts just proportion with a more generous response, cross-referencing 16:126, 42:40 and 5:45. He reports Ibn Masʿūd’s assessment of the verse and relates the report about ʿUthmān ibn Maẓʿūn’s reception of the command, describing the cited Aḥmad report as ḥasan.",
+    "shia": "Nūr distinguishes justice from going beyond strict entitlement through beneficence and distinguishes kinds of covert and overt wrongdoing. It records an attributed instruction associated with al-Bāqir and the Friday sermon and also relates the account of ʿUthmān’s reception.",
+    "test": "The reception story occurs in both commentaries; that recurrence is not two independently established transmission routes. The named grade is Ibn Kathīr’s attribution, not a new assessment of Aḥmad’s original chain. This comparison is of the two direct commentaries; independent hadith editions and their routes remain to be collated.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "16:90 · justice, pardon and reception narrative",
+        "url": "https://quran.com/16:90/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "16:90 · six ethical demands and Friday sermon",
+        "url": "https://thaqalayn.com/quran/16/90"
+      }
+    ],
+    "related": [
+      {
+        "label": "The more generous response · 41:34",
+        "href": "/quran/41/34/#tafsir"
+      },
+      {
+        "label": "Kinship and obligation · 4:1",
+        "href": "/quran/4/1/#tafsir"
+      }
+    ]
+  },
+  "17:23": {
+    "checked": "2027-01-01",
+    "title": "Worship and kindness to parents",
+    "context": "The passage follows a warning against associating partners with God. The paired imperatives of exclusive worship and kindness to parents are followed at 17:24 by humility and a prayer for them. The minimum prohibition against disparaging speech particularly concerns their old age.",
+    "sunni": "Ibn Kathīr interprets qaḍā as a command, not a prediction that everyone will obey. He reports a reading expressed as wa-waṣṣā in the exegetical discussion, which is not an instruction to alter the received Quran text. Bukhārī 5971 from Abū Hurayrah prioritizes a mother repeatedly and then the father in the duty of companionship.",
+    "shia": "Nūr draws attention to the placement of the duties together and the prohibition of even slight disrespect. In Kāfī 2/1/69/11, Zakariyyā asks al-Ṣādiq about treating his Christian mother. The report concerns relations despite religious difference; al-Majlisī calls this route majhūl (Mirʾāt 8/423), while al-Behbūdī does not select it.",
+    "test": "The distinct Sunni report is a general instruction about good company, not the same narrative or direct citation of 17:23. The Imam’s report supplies a related application rather than a second independent prophetic quotation. Compare 31:15, which limits obedience when a parent urges association with God while retaining good companionship.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "17:23 · command, wording and parental duty",
+        "url": "https://quran.com/17:23/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "17:23 · minimum respect and worship",
+        "url": "https://thaqalayn.com/quran/17/23"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "5971 · individual report",
+        "url": "https://sunnah.com/bukhari:5971"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī",
+        "locator": "2/1/69/11",
+        "url": "https://thaqalayn.com/hadith/2/1/69/11"
+      }
+    ],
+    "related": [
+      {
+        "label": "Al-Sajjād · supplication for parents",
+        "href": "/turath/reading/sahifa-parents/"
+      },
+      {
+        "label": "Limits of parental obedience · 31:15",
+        "href": "/quran/31/15/#tafsir"
+      }
+    ]
+  },
+  "20:114": {
+    "checked": "2027-01-01",
+    "title": "Revelation, restraint and the prayer for knowledge",
+    "context": "The verse follows the description of the Quran’s Arabic revelation and its warnings (20:113). It affirms God’s exalted kingship, instructs the recipient not to hasten before revelation is completed, and concludes with a request for more knowledge.",
+    "sunni": "Ibn Kathīr compares 75:16–19, interpreting the instruction as listening before reciting. Bukhārī 5 attributes to Ibn ʿAbbās an explanation of the Prophet’s movement of his lips in receiving revelation. That report concerns reception and preservation, rather than defining the entire chronology of revelation.",
+    "shia": "Nūr draws a distinction between haste and timely action and interprets this verse in light of a prior whole revelation on the Night of Qadr and later gradual revelation. It relates the prayer for knowledge to the pursuit of learning, including Moses at 18:66, and an attributed exhortation cited in Nūr al-Thaqalayn.",
+    "test": "The prior whole revelation is an exegetical inference, not an explicit sentence of 20:114; Ibn ʿAbbās’s report does not settle that chronology. The cited Nūr al-Thaqalayn passage (vol. 3, p. 397 in the commentary’s reference) remains a locator lead here, not an independently checked chain or grade.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "20:114 · reception of revelation and 75:16–19",
+        "url": "https://quran.com/20:114/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "20:114 · haste, knowledge and revelation",
+        "url": "https://thaqalayn.com/quran/20/114"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "5 · individual report",
+        "url": "https://sunnah.com/bukhari:5"
+      }
+    ],
+    "related": [
+      {
+        "label": "Moses and the request to learn · 18:66",
+        "href": "/quran/18/66/#tafsir"
+      },
+      {
+        "label": "Quality of deeds · 67:2",
+        "href": "/quran/67/2/#tafsir"
+      }
+    ]
+  },
+  "21:107": {
+    "checked": "2027-01-01",
+    "title": "The Prophet’s universal mission of mercy",
+    "context": "The concluding passage of al-Anbiyāʾ places the message after a summary of worship and the inheritance of the righteous. The unrestricted description of mercy is followed by an affirmation of monotheism and an address to those who turn away.",
+    "sunni": "Ibn Kathīr takes the mission as mercy extended to humanity, with an important distinction between those who accept and those who reject it. He cites the Prophet’s refusal to curse in favor of his merciful mission; Muslim 2599 records Abū Hurayrah via Abū Ḥāzim, Yazīd ibn Kaysān and Marwān al-Fazārī, with the two compiler routes converging.",
+    "shia": "Nūr also treats mercy as wider than the believers and explains its consequences for humanity. It additionally relates an anecdote about Gabriel’s benefit from the mission; this is not the Sunni report just cited and a complete chain grade was not established from the commentary.",
+    "test": "Muslim 2599 has a related characterization of the Prophet rather than the whole wording or occasion of this verse. Agreement on universality cannot by itself establish every later story about the mission. Compare the bearing of mercy on moral action without converting the verse into a claim that all choices have equal consequences.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "21:107 · general mission and prophetic refusal to curse",
+        "url": "https://quran.com/21:107/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "21:107 · the scope of mercy",
+        "url": "https://thaqalayn.com/quran/21/107"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim",
+        "locator": "2599 · individual report",
+        "url": "https://sunnah.com/muslim:2599"
+      }
+    ],
+    "related": [
+      {
+        "label": "Good response to wrongdoing · 41:34",
+        "href": "/quran/41/34/#tafsir"
+      },
+      {
+        "label": "Justice and beneficence · 16:90",
+        "href": "/quran/16/90/#tafsir"
+      }
+    ]
+  },
+  "29:45": {
+    "checked": "2027-01-01",
+    "title": "Recitation, prayer and moral restraint",
+    "context": "The instruction to recite revelation and establish prayer follows a passage on the weakness of false supports. The succeeding verse prescribes an appropriate manner of discussion with the People of the Book. Prayer is placed in a context of accountability and conduct.",
+    "sunni": "Ibn Kathīr identifies moral restraint as a function of prayer and discusses remembrance as its greater purpose. He cites the Aḥmad narrative attributed to Abū Hurayrah about a person combining night prayer and theft; its individual grade and original complete route are not established in this reading.",
+    "shia": "Nūr distinguishes the degree of deterrence according to the quality of prayer and invokes the analogy of cleansing. Bukhārī 528 records a river analogy attributed to Abū Hurayrah about repeated prayer washing away sins; it is thematically related but has distinct wording from the night-prayer account.",
+    "test": "Both narratives may be attributed to Abū Hurayrah; they must not be counted as two independent Companion witnesses to one wording. The verse sets out the intended moral effect of prayer, not a warrant to claim that every worshipper never commits a sin, or that prayer is unnecessary when restraint is difficult.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "29:45 · prayer, remembrance and Aḥmad narrative",
+        "url": "https://quran.com/29:45/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "29:45 · deterrence and the cleansing analogy",
+        "url": "https://thaqalayn.com/quran/29/45"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "528 · individual report",
+        "url": "https://sunnah.com/bukhari:528"
+      }
+    ],
+    "related": [
+      {
+        "label": "Prayer and perseverance · 2:45",
+        "href": "/quran/2/45/#tafsir"
+      },
+      {
+        "label": "Prayer and divine support · 2:153",
+        "href": "/quran/2/153/#tafsir"
+      }
+    ]
+  },
+  "41:34": {
+    "checked": "2027-01-01",
+    "title": "Responding to harm with what is better",
+    "context": "The passage commends calling to God through good action (41:33), distinguishes good and bad responses and describes the possibility that hostility becomes friendship. Verse 35 associates that discipline with patience.",
+    "sunni": "Ibn Kathīr interprets the better response as doing good to one who has wronged another, illustrating the possibility of changed relations. He treats patience in the next verse as a difficult virtue rather than a mechanical prediction about others’ behavior.",
+    "shia": "Nūr connects this passage to the prayer for noble conduct attributed to al-Sajjād. Maʿānī al-akhbār 28/1/429/20 gives a distinct reading attributed to al-Ṣādiq through Sufyān ibn Saʿīd, Jaʿfar ibn Muḥammad ibn ʿUmārah and his father, Muḥammad ibn Zakariyyā al-Jawharī, al-Sukkarī and al-Qaṭṭān. Its discussion applies 41:34–35 to taqiyyah and restraint of speech.",
+    "test": "The Maʿānī passage expressly quotes these verses, but no named grade is supplied there and the chain requires independent assessment. The attributed application is not the sole possible meaning of the text. The verse encourages better conduct without guaranteeing reconciliation or prohibiting all lawful protection against harm.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "41:34 · responding with beneficence and 41:35",
+        "url": "https://quran.com/41:34/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "41:34 · ethical restraint and devotional application",
+        "url": "https://thaqalayn.com/quran/41/34"
+      },
+      {
+        "name": "Al-Ṣadūq · Maʿānī al-akhbār",
+        "locator": "28/1/429/20",
+        "url": "https://thaqalayn.com/hadith/28/1/429/20"
+      }
+    ],
+    "related": [
+      {
+        "label": "Al-Sajjād · supplication for noble conduct",
+        "href": "/turath/reading/sahifa-makarim-al-akhlaq/"
+      },
+      {
+        "label": "Justice and beneficence · 16:90",
+        "href": "/quran/16/90/#tafsir"
+      }
+    ]
+  },
+  "59:18": {
+    "checked": "2027-01-01",
+    "title": "Taqwā and responsibility for tomorrow",
+    "context": "The address to believers follows accounts of betrayal and failed assurances in the sūrah. The repeated call to taqwā frames the duty of every soul to attend to what it sends ahead. Verse 19 contrasts this vigilance with forgetting God and consequently oneself.",
+    "sunni": "Ibn Kathīr reads tomorrow as judgment and interprets the command as taking account of oneself before being held to account. In the succeeding verse he links forgetfulness to moral loss; this is an explanation of accountability rather than a calendar prediction.",
+    "shia": "Nūr connects the passage with the preceding account of Banū Naḍīr and the hypocrites, draws attention to the repetition of taqwā and the indefinite tomorrow, and emphasizes each soul’s responsibility. Kitāb al-Zuhd 31/2/12/19 attributes daily self-reckoning to al-Ṣādiq via Ḥammād ibn ʿĪsā and Ibrāhīm ibn ʿUmar.",
+    "test": "The Zuhd report calls for reviewing good actions and repentance for evil actions; it is a related attributed instruction, not a direct quotation of 59:18. The displayed route is limited to the named transmitters and no named grade is shown. Scripture, commentary and daily practical application should remain distinct.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "59:18 · judgment and individual accounting",
+        "url": "https://quran.com/59:18/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "59:18 · repeated taqwā and self-reckoning",
+        "url": "https://thaqalayn.com/quran/59/18"
+      },
+      {
+        "name": "Al-Ḥusayn ibn Saʿīd · Kitāb al-Zuhd",
+        "locator": "31/2/12/19",
+        "url": "https://thaqalayn.com/hadith/31/2/12/19"
+      }
+    ],
+    "related": [
+      {
+        "label": "Quality of deeds · 67:2",
+        "href": "/quran/67/2/#tafsir"
+      },
+      {
+        "label": "Acquired responsibility and pardon · 2:286",
+        "href": "/quran/2/286/#tafsir"
+      }
+    ]
+  },
+  "67:2": {
+    "checked": "2027-01-01",
+    "title": "The test of better deeds rather than more deeds",
+    "context": "The verse follows the affirmation of divine dominion and proceeds into the ordered creation described in 67:3–4. Death and life are related to a test of the quality of conduct, ending with divine power and forgiveness.",
+    "sunni": "Ibn Kathīr explicitly distinguishes superior deeds from their number, relates life and death to 2:28 and holds divine might together with forgiveness. Bukhārī 1 from ʿUmar ibn al-Khaṭṭāb gives a related example of the significance of motive, without explicitly citing 67:2.",
+    "shia": "Nūr likewise emphasizes the quality and intention behind deeds, citing guidance attributed to al-Ṣādiq. Kāfī 2/1/11/4 directly addresses 67:2 via ʿAlī ibn Ibrāhīm, his father, al-Qāsim ibn Muḥammad, al-Minqārī and Sufyān ibn ʿUyaynah. Al-Majlisī grades this route ḍaʿīf (Mirʾāt 7/77); al-Behbūdī did not select it in Ṣaḥīḥ al-Kāfī, a separate selection decision rather than an explicit second grade.",
+    "test": "The Imam report explicitly interprets the verse but its named grade is weak. Bukhārī 1 concerns the related principle of intention, not the same report or an independent witness to the Imam’s attribution. The direct wording of the verse supports a qualitative comparison without deciding every question about the number or form of worship.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "67:2 · life, death and the quality of deeds",
+        "url": "https://quran.com/67:2/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "67:2 · sincerity, knowledge and intention",
+        "url": "https://thaqalayn.com/quran/67/2"
+      },
+      {
+        "name": "Al-Kulaynī · al-Kāfī",
+        "locator": "2/1/11/4",
+        "url": "https://thaqalayn.com/hadith/2/1/11/4"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī",
+        "locator": "1 · individual report",
+        "url": "https://sunnah.com/bukhari:1"
+      }
+    ],
+    "related": [
+      {
+        "label": "Responsibility for future accounting · 59:18",
+        "href": "/quran/59/18/#tafsir"
+      },
+      {
+        "label": "Growth in knowledge · 20:114",
+        "href": "/quran/20/114/#tafsir"
+      }
+    ]
   }
 }
