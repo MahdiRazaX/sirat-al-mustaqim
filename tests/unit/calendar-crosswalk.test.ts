@@ -4,10 +4,10 @@ import {calendarConnections,calendarCoverage,annualConnections,readingConnection
 import {observances as annual} from "../../apps/web/lib/observances";
 import {observances as readings} from "../../apps/web/lib/prophet-observances";
 
-test("all 83 reading records are linked by identity without collapsing the 89 annual records",()=>{
- assert.deepEqual(calendarCoverage,{annual:89,reading:83,matchedAnnual:81,differentDates:3});
- assert.equal(new Set(calendarConnections.map(c=>c.readingId)).size,83);
- assert.equal(annual.filter(a=>!annualConnections(a.id).length).length,8);
+test("all 91 reading records are linked by identity without collapsing the 89 annual records",()=>{
+ assert.deepEqual(calendarCoverage,{annual:89,reading:91,matchedAnnual:89,differentDates:4});
+ assert.equal(new Set(calendarConnections.map(c=>c.readingId)).size,91);
+ assert.equal(annual.filter(a=>!annualConnections(a.id).length).length,0);
  for(const r of readings){
   const c=readingConnection(r.id)!;
   assert.ok(c);
@@ -21,7 +21,7 @@ test("all 83 reading records are linked by identity without collapsing the 89 an
  assert.equal(annualConnections("ziyarat-ashura").length,1);
 });
 test("date conflicts, combined cards and night notation cannot become extra independent witnesses",()=>{
- assert.deepEqual(calendarConnections.filter(c=>c.relation==="different date").map(c=>c.readingId),["mawlid-12","fatimiyya-notice","jawad-passing"]);
+ assert.deepEqual(calendarConnections.filter(c=>c.relation==="different date").map(c=>c.readingId),["karbala-burial","mawlid-12","fatimiyya-notice","jawad-passing"]);
  assert.deepEqual(annualConnections("prophet-birth").map(c=>c.readingId),["mawlid-12","mawlid-17"]);
  assert.deepEqual(annualConnections("prophet-hasan").map(c=>c.readingId),["prophet-death","hasan-death-28"]);
  assert.equal(readingConnection("muslim-aqil")?.relation,"combined record");
@@ -133,4 +133,23 @@ test("Raghaib recurs on a calculated Thursday, not a constant Hijri day",()=>{
  }
  assert.equal(days.size,7);
  assert.equal(readingDay(readings.find(x=>x.id==="dua-ummdawud")!,1448),15);
+});
+
+test("all remaining annual identities retain distinct historical and commemorative evidence",()=>{
+ for(const id of ["tasua","habib-zuhayr","karbala-burial","ruqayya","eid-zahra","ali-akbar-birth","mukhtar","masuma-birth"]){
+  const r=readings.find(x=>x.id===id)!;
+  const c=readingConnection(id)!;
+  assert.equal(c.annualId,id);
+  assert.ok(r.verses!.length>=2&&c.sources.length>=3,id);
+  assert.ok(c.sources.every(s=>s.locator&&s.href.startsWith("https://")));
+  assert.equal(new Set(c.sources.map(s=>s.href)).size,c.sources.length,id);
+ }
+ assert.equal(readingConnection("karbala-burial")!.relation,"different date");
+ assert.match(readingConnection("karbala-burial")!.note,/13 Muḥarram.*11 Muḥarram/);
+ assert.match(readingConnection("tasua")!.sources[0].text,/without an individual grade/);
+ assert.match(readingConnection("ruqayya")!.note,/no early source checked here/);
+ assert.match(readingConnection("ali-akbar-birth")!.sources[1].text,/al-Aṣghar.*al-Akbar/);
+ assert.match(readingConnection("mukhtar")!.sources[3].text,/ḥasan/);
+ assert.match(readingConnection("masuma-birth")!.sources[3].text,/unnamed intermediary/);
+ assert.deepEqual(readingConnection("eid-zahra")!.sources[1].href,readingConnection("minor-occultation")!.sources[0].href);
 });
