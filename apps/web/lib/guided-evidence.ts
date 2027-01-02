@@ -1,7 +1,7 @@
 // Original reading exercises, not Mizan assessments or new corpus evidence.
 // Exact source locators are drawn from the existing dossiers and verse readings.
 type Witness={label:string;url:string;observation:string};
-type Checkpoint={verse:string;quran:string;sunni:Witness;shia:Witness;limit:string;test:string};
+type Checkpoint={checked?:string;verse:string;quran:string;sunni:Witness;shia:Witness;limit:string;test:string};
 const report=(label:string,url:string,observation:string):Witness=>({label,url,observation});
 const s=(label:string,id:string,observation:string)=>report(label,"https://sunnah.com/"+id,observation);
 const t=(label:string,id:string,observation:string)=>report(label,"https://thaqalayn.com/hadith/"+id,observation);
@@ -187,6 +187,111 @@ export const guidedEvidence:Record<string,Checkpoint>={
   shia:t("Al-Kāfī · 1/4/130/12 · Aḥmad ibn Muḥammad ibn ʿĪsā ibn Yazīd; Mirʾāt 6/273","1/4/130/12","The attributed written reply defines benefit to include profit from trade, cultivation after expenses and gifts. The recipient of the question is not named in the displayed wording; al-Majlisī grades the record majhūl, and al-Behbūdī did not select it."),
   limit:"The delegation report does not settle the extension to ordinary income, and the later letter is evidence of a distinct interpretation with a transmission gap. A broader definition of gain need not alone establish the full method of assessing khums.",
   test:"Distinguish the verse's setting, the report's wording about spoils and the later definition of benefit. Seek an expressly applicable, separately graded early instruction on non-war gains before extending the legal rule."
+ },
+ "dry-ablution":{
+  checked:"2 January 2027",verse:"4:43",quran:"The verse permits clean earth for purification in the stated conditions and names the face and hands. Its wording does not describe every motion or settle the extent of the hands.",
+  sunni:report("Ṣaḥīḥ al-Bukhārī · 338 · ʿAmmār via ʿAbd al-Raḥmān ibn Abzā","https://sunnah.com/bukhari:338","The attributed demonstration for ʿAmmār uses the face and hands; the collector presents this as a prophetic response to a purification question. This is collection attribution, not a newly assigned grade."),
+  shia:report("Al-Kāfī · 3/1/40/1 · Zurārah; Mirʾāt 13/171; Ṣaḥīḥ al-Kāfī 1/205","https://thaqalayn.com/hadith/3/1/40/1","The demonstration attributed to al-Bāqir specifies his forehead and hands once. Two collection-side routes converge at Aḥmad ibn Muḥammad ibn Abī Naṣr before Ibn Bukayr and Zurārah. Al-Majlisī gives ḥasan or muwaththaq; al-Behbūdī ṣaḥīḥ."),
+  limit:"The witnesses describe distinct attributed demonstrations, not identical wording or independent witnesses of the very same lesson. Neither report alone settles every detail of the practice.",
+  test:"Compare the Arabic terms for face, forehead and hands in the respective locators. Which further report would settle the boundary of wiping rather than merely repeat the general permission?"
+ },
+ "travel-prayer":{
+  checked:"2 January 2027",verse:"4:101",quran:"The verse links travel and fear in its permission to shorten prayer; read the subsequent instructions for prayer in danger before inferring the rule for safe travel.",
+  sunni:report("Ṣaḥīḥ Muslim · 686a · Yaʿlā ibn Umayyah from ʿUmar","https://sunnah.com/muslim:686a","The Arabic identifies Yaʿlā (the English display says Yahya). He asks ʿUmar about shortening despite safety; ʿUmar attributes to the Prophet an answer treating it as a concession from God. Collection attribution."),
+  shia:report("Tahdhīb al-Aḥkām · 43/2/7/12 · Zurārah; al-Ghaffārī 3/334","https://thaqalayn.com/hadith/43/2/7/12","Zurārah asks al-Bāqir about prayer during fear and during travel. The attributed answer includes both, with stronger grounds in fear. Al-Ghaffārī grades ṣaḥīḥ; al-Behbūdī did not select this report."),
+  limit:"Both materials bear on shortening without fear, but they answer different questions and do not have a shared transmitter here. An allowed concession does not by itself establish whether shortening is obligatory.",
+  test:"Identify which claim concerns eligibility in safety and which concerns obligation. Look for an expressly graded report addressing the latter rather than assume the ordinary meaning of concession settles it."
+ },
+ "food-scripture":{
+  checked:"2 January 2027",verse:"5:5",quran:"The verse grants reciprocal permissibility of the food of the People of the Book. Read this alongside the prohibitions in 5:3; the scope of the food term is the issue.",
+  sunni:report("Ibn Kathīr · Quran.com English abridgement · 5:5, food section","https://quran.com/5:5/tafsirs/en-tafisr-ibn-kathir","The commentary interprets the food term as their slaughtered animals and lists earlier authorities for that interpretation. Its statement of consensus is the author's claim, not an individual grade or proof of every circumstance."),
+  shia:report("Al-Kāfī · 6/5/16/2 · Samāʿa; Mirʾāt 22/60","https://thaqalayn.com/hadith/6/5/16/2","Samāʿa asks al-Ṣādiq about permissible food and the attributed answer specifies grains. The chain includes Muḥammad ibn Sinān and ʿAmmār ibn Marwān. Al-Majlisī grades weak by the prevalent view; al-Behbūdī did not select it."),
+  limit:"These are different interpretive propositions: a commentary's cited opinions and a particular, disputed-grade report. They cannot independently establish the absence of all restrictions or the validity of every slaughter method.",
+  test:"Set the claimed definition of food beside the other restrictions in 5:3. Seek a separately graded report explicitly addressing meat from the People of the Book before treating either definition as exhaustive."
+ },
+ "divorce-home":{
+  checked:"2 January 2027",verse:"65:1",quran:"The verse regulates divorce and its waiting period, including the instruction about residence and its stated exception. The application to different types of divorce requires separate examination.",
+  sunni:report("Ṣaḥīḥ Muslim · 1480a · Book 18, report 45 · Fāṭimah bint Qays","https://sunnah.com/muslim/18/45","Fāṭimah bint Qays's account concerns an irrevocable divorce, no maintenance and a different place of residence. It is a particular case in the collection, not a general ruling about every divorce."),
+  shia:report("Al-Kāfī · 6/2/28/5 · Saʿd ibn Abī Khalaf; Mirʾāt 21/154","https://thaqalayn.com/hadith/6/2/28/5","The answer attributed to Mūsā al-Kāẓim distinguishes the irrevocable case from the revocable waiting period and directly discusses the residence words of 65:1. Al-Majlisī grades ṣaḥīḥ; al-Behbūdī did not select it."),
+  limit:"The two different witnesses converge on the importance of the type of divorce; neither licenses ignoring the verse's instruction in a revocable case. Their reports do not exhaust all legal conditions or competing opinions.",
+  test:"Identify the precise scope of each witness before comparing maintenance and residence. What report or legal reasoning would extend or limit this case to a different type of divorce?"
+ },
+ "oath-expiation":{
+  checked:"2 January 2027",verse:"5:89",quran:"The verse distinguishes inadvertent speech from deliberate oaths. It names feeding, clothing or historical emancipation and a conditional three-day fast when unable to fulfill the alternatives.",
+  sunni:report("Ibn Kathīr · KSU Arabic digital tafsir · 5:89","https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya89.html","The commentary distinguishes intentional from unintentional speech and records multiple explanations of the ordinary food provision, including opinions on quantity. These are exegetical and juristic discussions, not a single eyewitness report."),
+  shia:report("Al-Kāfī · 7/7/16/8 · Abū Ḥamza al-Thumālī; Mirʾāt 24/339","https://thaqalayn.com/hadith/7/7/16/8","The answer attributed to al-Ṣādiq specifies a measure of food, historical emancipation and the consecutive-day fallback if unable. It omits clothing. Al-Majlisī grades ṣaḥīḥ; the digital entry records al-Behbūdī did not select it (لم يخرجه)."),
+  limit:"The report's shorter list is not a textual variant of the Quran and cannot remove a written alternative. The precise quantity or consecutiveness requires separate legal evidence; nonselection is not an individual weak grade.",
+  test:"Locate the alternatives and the conditional clause in the Quran, then compare the report's omissions and additions. What evidence would decide the legal application without treating a report as changed scripture?"
+ },
+ "uhud-pardon":{
+  checked:"2 January 2027",verse:"3:155",quran:"The verse acknowledges a lapse in the community, connects it with prior conduct and states forgiveness. It does not enumerate the people covered or grant a general exemption from later accountability.",
+  sunni:report("Ṣaḥīḥ al-Bukhārī · 3698 · ʿUthmān ibn Mawhab from Ibn ʿUmar","https://sunnah.com/bukhari:3698","In an exchange concerning ʿUthmān, Ibn ʿUmar acknowledges a lapse and invokes divine pardon. He separates other questions about ʿUthmān's conduct rather than deriving a single verdict from all of them. Collection attribution."),
+  shia:report("Nūr al-Qurʾān · Al-Islam.org · vol. 3 §16, 3:155 and explanations","https://al-islam.org/enlightening-commentary-light-holy-quran-vol-3/section-16-surah-aal-imran-verses-149-155-delinquency-dread-some-muslims-battle-uhud","The commentary distinguishes those forgiven from other moral categories and draws lessons concerning repentance. It notes disagreement over historical identifications; its categories are exposition rather than a separately graded named eyewitness report."),
+  limit:"Forgiveness of a described lapse and evaluation of other acts are distinct propositions. The commentary and Ibn ʿUmar's response do not furnish an agreed exhaustive roster, or guarantee either praise or blame for all subsequent conduct.",
+  test:"Read the reason and the pardon together. What named, independently sourced evidence would be needed to tie a separate act by an individual to this pardon?"
+ },
+ "hidden-hypocrisy":{
+  checked:"2 January 2027",verse:"9:101",quran:"The verse describes concealed hypocrisy among certain people around and within Medina and contrasts God's knowledge with what the Messenger does not know. It does not name the individuals.",
+  sunni:report("Ibn Kathīr · KSU Arabic digital tafsir · 9:101","https://quran.ksu.edu.sa/tafseer/katheer/sura9-aya101.html","Ibn Kathīr distinguishes discerning signs and particular revelations from knowing every individual. His cited Qatāda explanation warns against people presuming to allocate others to salvation or punishment."),
+  shia:report("Nūr al-Qurʾān · Thaqalayn digital commentary · 9:101","https://thaqalayn.com/quran/9/101","The commentary distinguishes the Prophet's ordinary knowledge from knowledge supplied by God through revelation. It calls attention to persistent hypocrisy without giving a comprehensive list of names."),
+  limit:"Both commentaries explain the same revealed words; they are not independent witnesses identifying hidden individuals. Selective divine disclosure does not follow as evidence that a particular unnamed person was hypocritical.",
+  test:"Compare 9:101 and 47:30. Distinguish a possible indication, an explicit report of identification and a later inference about a person's hidden belief."
+ },
+ "later-believers":{
+  checked:"2 January 2027",verse:"59:10",quran:"The prayer asks forgiveness for earlier believers and freedom from malice toward believers. Read it with 59:8–9 and distinguish its ethical scope from the preceding distribution context.",
+  sunni:report("Ibn Kathīr · KSU Arabic digital tafsir · 59:10","https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya10.html","Ibn Kathīr treats the later followers as the third category in the distribution discussion and describes following good examples; he cites 9:100 and records Mālik's restrictive legal inference and an attributed response from ʿĀʾishah."),
+  shia:report("Al-Ṣaḥīfah al-Sajjādiyyah · supplication 4, §§3 onward · Chittick translation","https://al-islam.org/sahifa-al-kamilah-al-sajjadiyya-imam-ali-zayn-al-abidin/4-blessing-upon-attesters-messengers","The supplication attributed to al-Sajjād praises the companions who fulfilled the demands of companionship and prays for faithful followers. This is a devotional witness with explicit qualifications, not a historical eyewitness survey of each companion."),
+  limit:"The prayer commends faith and faithful conduct. The tafsir's legal inference and the supplication's qualified praise are different kinds of evidence; neither establishes an exhaustive verdict on each individual.",
+  test:"Locate the qualifications in 59:10, the commentary's application and the supplication's wording. What new historical evidence about a particular act would be needed to judge that act separately?"
+ },
+ "hatib-letter":{
+  checked:"2 January 2027",verse:"60:1",quran:"The opening verse prohibits the forbidden relationship with hostile persecutors; 60:8 distinguishes those who do not engage in persecution. The identity and explanation of a particular person come from reports.",
+  sunni:report("Ṣaḥīḥ al-Bukhārī · 4890 · ʿUbayd Allāh ibn Abī Rāfiʿ from ʿAlī","https://sunnah.com/bukhari:4890","ʿAlī's transmitted account records Ḥāṭib's stated concern for his family and denial of disbelief, and the Prophet's acceptance of that explanation. Sufyān's closing comment distinguishes the transmitted account from the verse citation as circulated."),
+  shia:report("Nūr al-Qurʾān · Thaqalayn digital commentary · 60:1, occasion of revelation","https://thaqalayn.com/quran/60/1","The commentary, using al-Ṭabrisī's Majmaʿ al-Bayān narrative, connects the verse with Ḥāṭib and repeats the explanation concerning his family and the accepted excuse. It adds narrative particulars; it is later exegesis, not a new eyewitness chain."),
+  limit:"The reports are relevant to a specific explanation and ethical distinction; the common narrative does not establish independence for every detail. Neither a wrongful act nor a past merit alone identifies the hidden belief of every individual.",
+  test:"Compare the exact placement of the verse citation with the commentary's occasion claim, then distinguish the stated explanation from an inference about inward belief."
+ },
+ "slander-burden":{
+  checked:"2 January 2027",verse:"24:11",quran:"Verses 24:11–19 condemn circulating slander, assign individual responsibility and require evidence. Neither the name of the accused nor the details of a particular historical account are given in this verse.",
+  sunni:report("Ṣaḥīḥ al-Bukhārī · 4750 · ʿĀʾishah, Tafsīr of al-Nūr","https://sunnah.com/bukhari:4750","The account attributes a recollection of a false accusation and vindication to ʿĀʾishah. The compiler's chapter connects it with 24:12–13. This is collection attribution; the account is not proof of a different allegation."),
+  shia:report("Al-Kāfī · 2/1/148/2 · Ibn Abī ʿUmayr; Mirʾāt digital 0/429","https://thaqalayn.com/hadith/2/1/148/2","The warning attributed to al-Ṣādiq applies 24:19 to broadcasting harmful information even when directly perceived. Ibn Abī ʿUmayr transmits through an unnamed associate. Al-Majlisī gives ḥasan ka-l-ṣaḥīḥ; al-Behbūdī did not select it. The digital volume 0 requires print collation."),
+  limit:"A moral instruction about circulating harmful information is not a second eyewitness account of the earlier accusation. The chain gap and edition anomaly should remain visible; neither report warrants repeating an unsupported accusation.",
+  test:"Separate the historical account, the standard of evidence in the verse and the general warning in the later report. Ask which would actually substantiate a claim about an individual."
+ },
+ "earth-inheritance":{
+  checked:"2 January 2027",verse:"21:105",quran:"The verse promises inheritance to God's righteous servants and refers to Zabūr following the Reminder. It does not name the future leader or define precisely where the inheritance is realized.",
+  sunni:report("Ibn Kathīr · KSU Arabic digital tafsir · 21:105","https://quran.ksu.edu.sa/tafseer/katheer/sura21-aya105.html","Ibn Kathīr discusses inheritance in this world and the next, reports alternative explanations of Zabūr and the Reminder, and cites authorities who interpret the earth as Paradise."),
+  shia:report("Nūr al-Qurʾān · Al-Islam.org · vol. 10 §7, 21:105, Mahdi paragraphs","https://al-islam.org/enlightening-commentary-light-holy-quran-vol-10/section-7-righteous-shall-inherit-earth","The commentary reports from Majmaʿ al-Bayān an interpretation attributed to al-Bāqir that applies the righteous servants to followers of the Mahdi. Its accompanying shared Sunni and Twelver Mahdi traditions are not all individually graded in this passage."),
+  limit:"A particular application can fit a broader promise, but neither the verse nor repetition of the promise establishes a specific identity or time. The two commentaries are interpretations, not independent witnesses of a future event.",
+  test:"Compare the alternatives for earth and for the preceding scriptures. What separately verified report would connect the promise to an identified leader without excluding the broader reading?"
+ },
+ "religion-promise":{
+  checked:"2 January 2027",verse:"9:33",quran:"The verse states the purpose of sending the Messenger with guidance and true religion. The completion of that promise and its relationship to a future person are interpretive questions.",
+  sunni:report("Sunan Abī Dāwūd · 4284 · Book 38, report 6 · Umm Salamah","https://sunnah.com/abudawud/38/6","Through Saʿīd ibn al-Musayyab from Umm Salamah, the report attributes descent of the Mahdi from Fāṭimah to the Prophet. The digital entry gives al-Albānī's ṣaḥīḥ grade. It does not quote 9:33."),
+  shia:report("Kamāl al-Dīn · 39/2/55/16 · Abū Baṣīr from al-Ṣādiq","https://thaqalayn.com/hadith/39/2/55/16","The report cites 9:33 and attributes to al-Ṣādiq an interpretation whose realization is associated with the Qāʾim's emergence. The route includes ʿAlī ibn Abī Ḥamzah before Abū Baṣīr; no individual named grade is displayed."),
+  limit:"The lineage report and the exegetical attribution support different propositions; one is not a second witness to the words of the other. Neither the shared theme nor the verse identifies a particular date or proves the contested birth history.",
+  test:"Test separately the lineage claim and the interpretation of when the promise is realized. Seek a source expressly linking the two with a named, examinable route."
+ },
+ "selective-return":{
+  checked:"2 January 2027",verse:"27:83",quran:"The verse describes a gathering of a group from each community that denied the signs. Compare the universal gathering described in 18:47 and the questioning in the next verse.",
+  sunni:report("Ibn Kathīr · KSU Arabic digital tafsir · 27:83","https://quran.ksu.edu.sa/tafseer/katheer/sura27-aya83.html","The author places the gathering within the day of resurrection and understands a group from each people as groups of deniers assembled for questioning. He does not infer a separate worldly return."),
+  shia:report("Nūr al-Qurʾān · Al-Islam.org · vol. 13 §7, 27:83, rajʿah discussion","https://al-islam.org/enlightening-commentary-light-holy-quran-vol-13/section-7-coming-day-judgment","The commentary uses the distinction between a subset here and the universal gathering in 18:47 to argue for a return before resurrection. It also notes a minority interpretive view of return as renewed government."),
+  limit:"The same Quranic distinction permits rival chronological readings: groups within the general resurrection or a separate gathering before it. Neither commentary is an eyewitness; the verse does not enumerate returned individuals.",
+  test:"Read 27:83–85 and 18:47 together. Which further textual or separately graded report would establish that the subgroup must be gathered on a different occasion?"
+ },
+ "jesus-death":{
+  checked:"2 January 2027",verse:"4:159",quran:"The verse refers to belief before a death and to Jesus's testimony on the day of resurrection. The antecedent of the possessive expression is disputed and cannot be chosen simply from its translation.",
+  sunni:report("Ṣaḥīḥ al-Bukhārī · 3448 · Abū Hurayrah via Saʿīd ibn al-Musayyab","https://sunnah.com/bukhari:3448","The prophetic report predicts Jesus's descent. The Arabic then explicitly assigns the invitation to recite 4:159 to Abū Hurayrah, not to the quoted prophetic speech. Collection attribution."),
+  shia:report("Al-Ghaybah (al-Ṭūsī) · 27/1/30/6 · report 154, Abū Saʿīd al-Khudrī","https://thaqalayn.com/hadith/27/1/30/6","The abridged narrative attributed to the Prophet addresses Fāṭimah and links prayer by Jesus to a household Mahdi identified with the Husaynid line. Its opening refers to a preceding chain and lists a continuation via Abū Hārūn al-ʿAbdī; no individual grade is displayed."),
+  limit:"Abū Hurayrah's verse citation and the other report of prayer are different evidence. Even if both descent traditions are established, neither alone decides every reading of whose death the verse mentions.",
+  test:"Read the pronoun within 4:157–159 and mark exactly where Abū Hurayrah's comment begins. What direct exegetical report would settle the antecedent independently of a descent prediction?"
+ },
+ "jesus-sign":{
+  checked:"2 January 2027",verse:"43:61",quran:"Within the Jesus passage the verse connects a sign or knowledge with the Hour, with the precise referent debated. It does not name the leader of a prayer.",
+  sunni:report("Ṣaḥīḥ Muslim · 156 · Jābir ibn ʿAbd Allāh via Abū al-Zubayr","https://sunnah.com/muslim:156","The account attributes Jesus's descent and refusal to lead prayer to the Prophet; the commander is unnamed. Three upper routes converge at Ḥajjāj ibn Muḥammad before Ibn Jurayj and Abū al-Zubayr. Collection attribution."),
+  shia:report("ʿUyūn Akhbār al-Riḍā · 12/1/16/1 · vol. 2, 46-1 · al-Ḥasan ibn al-Jahm","https://thaqalayn.com/hadith/12/1/16/1","In the attributed dialogue with al-Maʾmūn, al-Riḍā identifies the leader as the Mahdi from his progeny and Jesus as praying behind him. The surrounding discussion rejects deification of prophets and Imams. No named individual grade is shown."),
+  limit:"The broader prayer motif and the specific identity claim occur in distinct transmissions. Neither report directly quotes 43:61, and the unnamed commander cannot be silently supplied with the later report's name or lineage.",
+  test:"Distinguish the verse's referent, the unnamed commander in Muslim and the specific attribution in ʿUyūn. Identify what further independent evidence would connect the verse to that particular person."
  }
 };
 export function checkpointVersePath(ref:string){return "/quran/"+ref.replace(":","/")+"/#tafsir";}

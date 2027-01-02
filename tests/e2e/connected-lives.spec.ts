@@ -1272,7 +1272,7 @@ for(const width of [320,390,1280,1440]){
 }
 
 test("each journey step exposes its actual contrasting sources and precise evidence routes",async({page})=>{
- test.setTimeout(180000);
+ test.setTimeout(240000);
  for(const path of paths){
   for(const [i,[id]] of path.steps.entries()){
    await page.goto(readAt(path.id,i+1));
@@ -1947,5 +1947,32 @@ for(const width of [320,390,1280,1440]){
     await expect(page.locator('.ve-note a[href="/turath/reports/'+id+'/"]').first()).toBeVisible();
    }
   }
+ });
+}
+
+
+for(const width of [390,1280]){
+ test("new guided reading reciprocal routes and sequence at "+width,async({page})=>{
+  test.setTimeout(60000);
+  await page.setViewportSize({width,height:855});
+  await page.goto("/research/?path=law-in-context&step=4");
+  await expect(page.getByText("41 of 100 studies have guided checkpoints · 10 journeys")).toBeVisible();
+  const region=page.getByRole("region",{name:"Evidence checkpoint"});
+  await expect(region).toContainText("Quran 65:1");
+  await page.getByRole("navigation",{name:"Next reading"}).getByRole("link",{name:/Next · Which alternatives/}).click();
+  await expect(region).toContainText("al-Behbūdī did not select");
+  await expect(region).toContainText("2 January 2027");
+  await region.getByRole("link",{name:"Inspect the source dossier →"}).click();
+  await expect(page).toHaveURL(/\/turath\/dossiers\/oath-expiation\/$/);
+  await page.getByRole("link",{name:"Guided reading →"}).click();
+  await expect(page).toHaveURL(/path=law-in-context&step=5/);
+  await region.getByRole("link",{name:"Read the verse commentary →"}).click();
+  await expect(page).toHaveURL(/\/quran\/5\/89\/#tafsir$/);
+  if(process.env.SIRAT_EMPTY_EDITION!=="1"){
+   const back=page.getByRole("navigation",{name:"Guided readings for this verse"}).getByRole("link",{name:/Law in context/});
+   await back.click();
+   await expect(page).toHaveURL(/path=law-in-context&step=5/);
+  }
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
  });
 }

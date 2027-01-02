@@ -18,50 +18,15 @@ import {findTexts,guidePath,textGuide} from "./turath-paths";
 import type {TextIndex} from "./text-study";
 import catalogue from "./library-works.json";
 
-export const paths=[
-  {id:"household",title:"Who belongs to the Household?",label:"The Household",intro:"Begin with a pronoun. Follow the people named in the reports, then ask what membership implies.",
-    steps:[["mubahilah","Who did the Prophet bring?","Read the three groups named in the verse. Which identities come from the reports?"],
-      ["purification","Who is addressed?","Compare the surrounding address with the account of the cloak. Does inclusion settle the boundary?"],
-      ["thaqalayn","What duty follows?","Look for a change from identifying the family to describing what believers owe them."]]},
-  {id:"appointment",title:"Who chooses a leader?",label:"Divine appointment",intro:"Follow the language of appointment from Adam to Abraham and the community.",
-    steps:[["context-2-30","Who does the appointing?","Identify the speaker and the office. What would carry this example into a later period?"],
-      ["imamate","Who is excluded?","Separate the making of a leader from the conditions attached to the covenant."],
-      ["context-21-73","How do leaders guide?","Compare the verb of appointment with the work expected of a leader."],
-      ["ghadir-khumm","What was announced?","Distinguish the wording of the verse from the reports connecting it with Ghadīr."]]},
-  {id:"consultation",title:"What makes a pledge binding?",label:"Consultation",intro:"Compare a command to consult, the first gathering and the later public pledge.",
-    steps:[["context-3-159","Who takes the decision?","Read what comes immediately after the instruction to consult."],
-      ["saqifah","Who was present?","Place the first gathering beside the wider pledge. What does each tell us about consent?"],
-      ["delayed-pledge","When did assent come?","Compare what a delay might establish with what the witnesses actually explain."],
-      ["prophetic-choice","Was the choice open?","Test whether accounts of earlier decisions settle the question of succession."]]},
-  {id:"karbala",title:"From Kufa to Karbala",label:"Karbala",intro:"Trace invitations, constrained choices and testimony. The verses in this journey are thematic parallels.",
-    steps:[["kufa-letters","Who wrote from Kufa?","Distinguish the number of letters from the number of independent witnesses."],
-      ["route-blocked","Could the party turn back?","Look for the point at which an invitation becomes a constraint."],
-      ["water-order","Who controlled the water?","Separate an instruction from its transmission and execution."],
-      ["ashura-eve","Why one more night?","What does a witness tell us about the request, and what does the verse illuminate?"],
-      ["kufa-court","How many witnesses?","Follow the names behind the accounts. Which sources repeat a single route?"]]},
-  {id:"worship",title:"How do revealed commands become worship practices?",label:"Worship and law",intro:"Compare an act of purification, the timing of prayers and the language of dawn. Separate the verse, reported practice and legal inference.",
-    steps:[["wudu-feet","Wiping or washing?","Inspect the grammatical attachment of the feet and the two differently attributed descriptions of ablution."],
-      ["combined-prayers","What does combining establish?","Compare the purpose attributed to the Prophet with the limits of a legal permission."],
-      ["fasting-dawn","What does a metaphor specify?","Compare the two traditions' reading of dawn and identify the common transmitter in the explanatory story."]]},
-  {id:"mahdi",title:"What identifies the promised Mahdi?",label:"Al-Qāʾim",intro:"Test three distinct propositions: descent, the naming variants, and the evidence for a particular hidden Imam. The Quran passages provide related contexts, not a list of names.",
-    steps:[["mahdi-lineage","What does descent establish?","Distinguish a prediction concerning Fāṭimah's descendants from a specifically identified line."],
-      ["mahdi-name","Which wording names a father?","Compare the compiler's labelled versions before treating the additional wording as unanimous."],
-      ["absence-birth","Does a prediction prove a birth?","Distinguish the prediction of an absence, the reports about a disputed birth, and evidence that a particular birth occurred."]]},
-  {id:"kinship-property",title:"What does kinship establish about rights and property?",label:"Kinship and inheritance",intro:"Distinguish family membership, succession in knowledge, inheritance of property and a claimed gift before death. Compare the fifth of gains as a different legal question, not an automatic extension of the Fadak dispute.",
-    steps:[["household-heirs","Who counts for which purpose?","Compare the wives and kinship clauses with the definition supplied in a report about charity and a reported interpretation of succession."],
-      ["context-19-6","What kind of inheritance?","Read Zakariyyā’s request and compare two reports about knowledge. Test whether their context establishes a universal estate rule."],
-      ["fadak","Estate or prior gift?","Distinguish Abū Bakr’s attributed rule and the later report of a gift. Ask which issue each would settle if its provenance were established."],
-      ["khums-gains","What counts as a gain?","Read the Badr setting, then compare the delegation instruction and the letter about ordinary gains. Separate the category of property from the rule applied to it."]]}
-];
+import {paths} from "./guided-paths";
+export {paths,readAt} from "./guided-paths";
+
 export function url(params:Record<string,string>={}){
   const query=new URLSearchParams(Object.entries(params).filter(([,v])=>v)).toString();
   return "/research/"+(query?"?"+query:"");
 }
 export function compare(study:string,mode="all"){
   return url({view:"compare",study,mode:mode==="all"?"":mode});
-}
-export function readAt(path:string,step:number){
-  return url({path,step:String(step)});
 }
 export type Query=Record<string,string|string[]|undefined>;
 export function selection(p:Query){
