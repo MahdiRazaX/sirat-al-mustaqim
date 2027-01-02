@@ -26,7 +26,7 @@ for(const width of [390,1440]){
    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
    if(process.env.SIRAT_EMPTY_EDITION!=="1"){
     await page.goto("/quran/"+verse.replace(":","/")+"/");
-    await expect(page.locator('.ve-note a[href="/turath/reading/'+id+'/"]').first()).toBeVisible();
+    await expect(page.getByLabel("Turath · Comparative guide readings (thematic links)").locator('a[href="/turath/reading/'+id+'/"]').first()).toBeVisible();
    }
   }
  });
