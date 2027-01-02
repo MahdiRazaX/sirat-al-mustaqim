@@ -1956,7 +1956,7 @@ for(const width of [390,1280]){
   test.setTimeout(60000);
   await page.setViewportSize({width,height:855});
   await page.goto("/research/?path=law-in-context&step=4");
-  await expect(page.getByText("71 of 100 studies have guided checkpoints · 16 journeys")).toBeVisible();
+  await expect(page.getByText("86 of 100 studies have guided checkpoints · 19 journeys")).toBeVisible();
   const region=page.getByRole("region",{name:"Evidence checkpoint"});
   await expect(region).toContainText("Quran 65:1");
   await page.getByRole("navigation",{name:"Next reading"}).getByRole("link",{name:/Next · Which alternatives/}).click();
@@ -2020,7 +2020,7 @@ for(const width of [390,1280])test("Kāmil Wārith numbering and translation att
 });
 
 
-for(const width of [390,1440])for(const id of ["prophetic-teaching","rank-deputyship","justice-trust","prayer-guidance","divine-uniqueness","household-address"]){
+for(const width of [390,1440])for(const id of ["prophetic-teaching","rank-deputyship","justice-trust","prayer-guidance","divine-uniqueness","household-address","promise-time","covenant-obedience","authority-representation"]){
  test(id+" source, dossier, and verse navigation at "+width,async({page})=>{
   test.setTimeout(180000);
   await page.setViewportSize({width,height:880});
@@ -2042,7 +2042,7 @@ for(const width of [390,1440])for(const id of ["prophetic-teaching","rank-deputy
    await expect(page).toHaveURL(new RegExp(checkpointVersePath(g.verse)+"$"));
    if(process.env.SIRAT_EMPTY_EDITION!=="1"){
     const nav=page.getByRole("navigation",{name:"Guided readings for this verse"});
-    if(g.verse==="7:142")await expect(nav.getByRole("link")).toHaveCount(2);
+    if(g.verse==="7:142"||g.verse==="7:187")await expect(nav.getByRole("link")).toHaveCount(2);
     await nav.locator('a[href="'+path+'"]').click();
    }else await page.goBack();
    await expect(panel).toContainText(g.limit);

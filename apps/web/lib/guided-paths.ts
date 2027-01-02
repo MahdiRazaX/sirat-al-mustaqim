@@ -330,6 +330,105 @@ export const paths=[
       "Distinguish believing followers from the audience of the warning."
     ]
   ]
+},
+{
+  "id": "promise-time",
+  "title": "What can promises of deliverance tell us about timing?",
+  "label": "Deliverance and timing",
+  "intro": "Move from the historical oppression in Egypt to later applications of the promise, the conditions of security and the distinction between an event, its duration and its date.",
+  "steps": [
+    [
+      "context-28-4",
+      "Who is oppressed in the first scene?",
+      "Identify the immediate referent before reading the promise."
+    ],
+    [
+      "occultation",
+      "How does the promise reach a later setting?",
+      "Separate historical reversal from an attributed later application."
+    ],
+    [
+      "context-24-55",
+      "What are the conditions of promised security?",
+      "Compare partial realizations, political interpretations and the future application."
+    ],
+    [
+      "hour-knowledge",
+      "What knowledge about the Hour is withheld?",
+      "Compare the two direct commentaries and the later analogy."
+    ],
+    [
+      "reappearance-date",
+      "Does a duration disclose a date?",
+      "Compare the distinct numerical claims and named grades without calculating a deadline."
+    ]
+  ]
+},
+{
+  "id": "covenant-obedience",
+  "title": "What distinguishes appointed leadership from fidelity?",
+  "label": "Covenant and obedience",
+  "intro": "Follow divine appointment, twelve representatives, covenant breach, the duty of obedience and the scope of collective allegiance. Test the claims of a particular office and its conditions.",
+  "steps": [
+    [
+      "context-32-24",
+      "Does a qualification confer an office?",
+      "Separate the act of appointment from patience and certainty."
+    ],
+    [
+      "twelve-successors",
+      "Which group of twelve is meant?",
+      "Compare Israelite representatives, the pledge delegates and the later succession reports."
+    ],
+    [
+      "context-5-13",
+      "Can a covenant be broken despite representation?",
+      "Identify the consequences and exceptions in the next verse."
+    ],
+    [
+      "obedience-scope",
+      "What is the scope of obedience?",
+      "Compare conditional authority and the infallibility argument."
+    ],
+    [
+      "context-5-56",
+      "Does a collective promise name one leader?",
+      "Distinguish the group outcome from a single officeholder."
+    ]
+  ]
+},
+{
+  "id": "authority-representation",
+  "title": "What do the reported words of authority establish?",
+  "label": "Authority and representation",
+  "intro": "Compare the walī description, the completion declaration, the mawlā formula, the representation at Mubāhalah and the different two-trust wordings. Keep the evidence for each claim separate.",
+  "steps": [
+    [
+      "wilayah",
+      "What does the walī description establish?",
+      "Read the competing exegesis and actual evaluation of transmitted accounts."
+    ],
+    [
+      "context-5-3",
+      "Which date is attached to completion?",
+      "Compare the contrary ʿArafah and Ghadīr accounts and the attribution boundary."
+    ],
+    [
+      "mawla-meaning",
+      "What does the short mawlā formula specify?",
+      "Compare the reported formula, its route and the later Imam's explanation."
+    ],
+    [
+      "delegation-rank",
+      "Does distinction establish every office?",
+      "Compare the Companion's account and the later mapping of the Quranic terms."
+    ],
+    [
+      "two-trusts-words",
+      "Which instructions occur in which reports?",
+      "Distinguish formulations and shared lower transmission."
+    ]
+  ]
 }
 ];
 

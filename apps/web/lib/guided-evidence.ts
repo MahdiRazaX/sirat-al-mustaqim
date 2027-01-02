@@ -802,6 +802,261 @@ export const guidedEvidence:Record<string,Checkpoint>={
     },
     "limit": "This is the same pair of commentary sections used at 26:214, not two new independent witnesses. Neither relational category by itself defines a hereditary right, and the reports of a summons remain separate from this ethical instruction.",
     "test": "Read 26:214–216 in order. Who is the audience of each instruction, and what additional testimony would connect the command to treat believing followers gently with a particular office?"
+  },
+  "context-28-4": {
+    "checked": "2 January 2027",
+    "verse": "28:4",
+    "quran": "The verse supplies the historical subjects immediately before the promise in 28:5–6: Pharaoh's domination of Egypt and a group subjected to oppression.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 28:4",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura28-aya4.html",
+      "observation": "Ibn Kathīr identifies the vulnerable group as the Children of Israel and explains Pharaoh's division of the inhabitants as a means of imposing his rule. He locates the threat to that rule in the later Moses narrative."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 28:4",
+      "url": "https://thaqalayn.com/quran/28/4",
+      "observation": "Nūr also identifies the oppressed as the Children of Israel and interprets social division as an instrument of oppressive government. It goes beyond the historical scene to argue that the pattern recurs."
+    },
+    "limit": "The two explanations share an immediate Quranic referent; the wider political pattern is inference, not an additional eyewitness report. The verse does not name a later Imam or predict the date of a later deliverance.",
+    "test": "Identify the people described in 28:4, then read the corresponding pronouns in 28:5–6. Which textual step takes the reader from the immediate history to a recurring model?"
+  },
+  "occultation": {
+    "checked": "2 January 2027",
+    "verse": "28:5",
+    "quran": "The promise reverses the oppression described in 28:4 and specifies leadership, inheritance and empowerment; 28:6 names Pharaoh and Hāmān again.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 28:5",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura28-aya5.html",
+      "observation": "Ibn Kathīr links the fulfillment to Israelite inheritance at 7:137 and 26:59. He sees the reversal within the Moses narrative as establishing God's power against Pharaoh's plans."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 28:5",
+      "url": "https://thaqalayn.com/quran/28/5",
+      "observation": "The shared commentary on 28:5–6 reads the deliverance as an instance of a wider principle and identifies the Mahdi as its prospective fullest realization. It cites an attributed recitation by ʿAlī in Nahj al-Balāghah, rather than naming the Mahdi in the Quranic words."
+    },
+    "limit": "The historical fulfillment and later application are distinct. Al-Kāfī 1/4/80/1 separately concerns fidelity in occultation, not the immediate referent of 28:5; al-Majlisī judges its route unknown or weak according to the prevalent view, and al-Behbūdī did not select it. A later application is not a proven exclusive original referent.",
+    "test": "Compare the named opponents in 28:6 and the wording of the later application. What additional evidence would identify the promised later leader or establish the date of his appearance?"
+  },
+  "context-24-55": {
+    "checked": "2 January 2027",
+    "verse": "24:55",
+    "quran": "The promise to people of faith and righteous conduct combines succession, religious establishment and an exchange of fear for security; continued monotheistic worship is its stated setting.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 24:55",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura24-aya55.html",
+      "observation": "Ibn Kathīr interprets early expansion under the Prophet and first caliphs as realization of the promise. He reads Jābir ibn Samurah's twelve-ruler report as a set of just Quraysh rulers (not necessarily consecutive), explicitly rejecting identification with the Twelve Imams because most did not exercise political rule; he includes the future Mahdi in that set."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 24:55",
+      "url": "https://thaqalayn.com/quran/24/55",
+      "observation": "Nūr presents different explanations of the earlier recipients and of the promised beneficiaries. It includes the first Muslims as a historical example and understands the Mahdi's government as the most complete extension, not the only possible fulfillment."
+    },
+    "limit": "Political rule is a substantive point of disagreement: Nūr distinguishes first realizations from a fuller Mahdi application. Neither interpretation gives a calendar deadline. Historical success alone does not prove that every ruler met the religious and moral conditions.",
+    "test": "List the verse's three promised changes and its moral conditions. What evidence would distinguish a partial realization from a complete one without assuming either a specific ruler or a deadline?"
+  },
+  "hour-knowledge": {
+    "checked": "2 January 2027",
+    "verse": "7:187",
+    "quran": "The question asks when the Hour will occur; the verse twice reserves its knowledge to God and describes its arrival as sudden.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 7:187",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura7-aya187.html",
+      "observation": "Ibn Kathīr records alternative accounts of the questioners and favors a Meccan context. He explains different interpretations of the burden upon heaven and earth and makes the exact timing God's knowledge alone."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 7:187",
+      "url": "https://thaqalayn.com/quran/7/187",
+      "observation": "Nūr distinguishes the beginning of resurrection from the subsequent reckoning and treats uncertainty about the time as compatible with belief in the event. It also transmits an analogy to the Qāʾim's appearance attributed through al-Riḍā in Nūr al-Thaqalayn."
+    },
+    "limit": "Both commentaries distinguish belief in the event from knowing its exact time. The analogy concerning the Qāʾim is a reported application in Nūr, not the original explicit subject of the Quranic question.",
+    "test": "Read the two statements reserving knowledge, then separate the question about resurrection from the later analogy. Does information about a sign disclose a date?"
+  },
+  "reappearance-date": {
+    "checked": "2 January 2027",
+    "verse": "7:187",
+    "quran": "This is a thematic comparison with the undisclosed timing of the Hour, not a Quranic statement of a numerical date for the Qāʾim.",
+    "sunni": {
+      "label": "Sunan Abī Dāwūd · 4285 · Abū Saʿīd; al-Albānī ḥasan",
+      "url": "https://sunnah.com/abudawud:4285",
+      "observation": "The attributed prophetic description of the Mahdi includes justice and a seven-year period of rule. The period describes duration, not a starting year; the page attributes a ḥasan grade to al-Albānī."
+    },
+    "shia": {
+      "label": "Al-Kāfī · 1/4/82/1 · Abū Ḥamzah; Mirʾāt 4/170",
+      "url": "https://thaqalayn.com/hadith/1/4/82/1",
+      "observation": "The attributed statement of al-Bāqir refers to earlier timings of seventy and one hundred forty and explicitly denies a further time disclosed to the Imams. Two upper paths converge at al-Ḥasan ibn Maḥbūb. Al-Majlisī: ṣaḥīḥ; al-Behbūdī did not select it."
+    },
+    "limit": "Neither report provides a present date. These are different propositions: a duration of rule and a reported conditional timetable subsequently withheld. The analogy at 7:187 cannot turn one into the other.",
+    "test": "Distinguish a duration, an earlier conditional timing and a disclosed future date. Which statement in either report would have to give a starting point for a modern calculation?"
+  },
+  "context-32-24": {
+    "checked": "2 January 2027",
+    "verse": "32:24",
+    "quran": "In the context of Moses and his Book in 32:23, God makes leaders among the people, with guidance by His command associated with patience and certainty.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 32:24",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura32-aya24.html",
+      "observation": "Ibn Kathīr treats patience in obeying and certainty in revelation as characteristics of leaders who guide to truth; he also describes the loss of that standing through changed conduct and cites Sufyān on the connection between patience, conviction and leadership."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 32:24",
+      "url": "https://thaqalayn.com/quran/32/24",
+      "observation": "Nūr distinguishes divine appointment from human desires and reads the continuing verbal forms as indicating enduring guidance and certainty. It cites an attributed explanation of al-Ṣādiq distinguishing leaders who guide by God's command from another kind of leadership."
+    },
+    "limit": "The verse attributes making such leaders to God and identifies qualities; it does not specify a later roster or imply that patience alone automatically grants an office. The two interpretations address the relationship between qualification and appointment differently.",
+    "test": "Mark the divine subject of the appointment, the leaders' stated activity and the moral conditions. What independent evidence would identify a particular later leader as appointed?"
+  },
+  "twelve-successors": {
+    "checked": "2 January 2027",
+    "verse": "5:12",
+    "quran": "The covenant explicitly concerns the Children of Israel and twelve representatives, while its promises are conditioned on named obligations.",
+    "sunni": {
+      "label": "Ibn Kathīr · Quran.com English abridgement · 5:12",
+      "url": "https://quran.com/5:12/tafsirs/en-tafisr-ibn-kathir",
+      "observation": "The abridgement describes tribal representatives in the Mosaic account and notes another group of twelve at the pledge of ʿAqabah. It does not equate the representatives with a line of twelve later caliphs."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 5:12",
+      "url": "https://thaqalayn.com/quran/5/12",
+      "observation": "Nūr interprets the number as a parallel for twelve successors and appeals to attributed reports naming ʿAlī first and the Mahdi last. Its own argument distinguishes Israelite tribal representatives from the later succession claim."
+    },
+    "limit": "Muslim 1821a reports Jābir ibn Samurah's account of twelve caliphs, with the Quraysh phrase conveyed by his father. It supplies a count and lineage category, not the twelve names. The number is compatible with the Twelver argument but cannot itself select a unique roster.",
+    "test": "Compare three different sets of twelve: Israelite representatives, the pledge delegates and the reported successors. Which wording gives a tribal category, and what additional report would identify each successor?"
+  },
+  "context-5-13": {
+    "checked": "2 January 2027",
+    "verse": "5:13",
+    "quran": "After the covenant and twelve representatives in 5:12, this verse describes breaches and their consequences, recognizes exceptions, and includes an instruction concerning forgiveness.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 5:13",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya13.html",
+      "observation": "Ibn Kathīr interprets the resulting hardness and displacement of words as consequences of breach. He notes differing views on the later applicability of the instruction to pardon."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 5:13",
+      "url": "https://thaqalayn.com/quran/5/13",
+      "observation": "Nūr connects the passage to the theme of keeping covenants in 5:1 and describes moral and spiritual consequences of breaking promises. It points to 9:77 as a parallel concerning hypocrisy."
+    },
+    "limit": "Appointing a set of representatives is not a guarantee about the fidelity of every member of the represented community. Do not transfer the rebuke to a contemporary religious population, or infer a judgment about later leaders solely from a numerical analogy.",
+    "test": "Read the covenant conditions in 5:12 and the consequences in 5:13 together. What exactly is said about breaches, exceptions and the individuals who hold representative roles?"
+  },
+  "obedience-scope": {
+    "checked": "2 January 2027",
+    "verse": "4:59",
+    "quran": "The verse commands obedience to God, the Messenger and those entrusted with authority, and directs disputes back to God and the Messenger.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 4:59",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya59.html",
+      "observation": "Ibn Kathīr discusses an Ibn ʿAbbās report about a deputed commander, and identifies the holders of authority broadly with rulers and people of knowledge. He conditions obedience on lawful commands and understands the referral clause through the Quran and Sunnah."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 4:59",
+      "url": "https://thaqalayn.com/quran/4/59",
+      "observation": "Nūr argues that unqualified obedience would require inerrancy and identifies the holders of authority with the Imams. It distinguishes those Imams from delegates to whom conditional obedience may be owed; the identities depend on attributed explanatory reports."
+    },
+    "limit": "The two readings differ on whether ordinary fallible authorities fit the category. The verse itself names neither a specific ruler nor a closed list; both scope and identity need argument. A report about obedience to a delegate need not answer the full theological question.",
+    "test": "Underline the two repeated obedience commands and the terms of the dispute clause. Test a command that conflicts with revelation under delegated and infallible-authority readings; then ask which report establishes who has the latter status."
+  },
+  "context-5-56": {
+    "checked": "2 January 2027",
+    "verse": "5:56",
+    "quran": "The concluding sentence follows the walī passage in 5:55 and describes those allied to God, the Messenger and the believers as the victorious party of God.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 5:56",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya56.html",
+      "observation": "Ibn Kathīr explains acceptance of this alliance as a source of success in this world and the hereafter. His short commentary retains the plural reference to believers."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 5:56",
+      "url": "https://thaqalayn.com/quran/5/56",
+      "observation": "Nūr sees the collective description and its promised victory as evidence for organized religious and governmental guardianship, rather than merely individual friendship. Its interpretation builds directly on its preceding reading of 5:55."
+    },
+    "limit": "A collective outcome can support a political reading but does not independently identify a single officeholder or settle the exclusivity of the preceding verse's description. The argument from 5:55 and its reports must be examined separately.",
+    "test": "Trace the three objects of allegiance and the group described as victorious. Which part of an argument about a single Imam comes from 5:55 rather than this statement of the outcome?"
+  },
+  "wilayah": {
+    "checked": "2 January 2027",
+    "verse": "5:55",
+    "quran": "The verse places the walī relationship alongside God and the Messenger and characterizes believers by prayer and zakāt in connection with bowing.",
+    "sunni": {
+      "label": "Ibn Kathīr · KSU Arabic digital · 5:55",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya55.html",
+      "observation": "Ibn Kathīr records the ring-charity explanations, including variants from Ibn Mardawayh, and explicitly rejects their chains as weak or containing unknown transmitters. He also cites al-Ṭabarī's account of Abū Jaʿfar treating ʿAlī as one of the believing group."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 5:55",
+      "url": "https://thaqalayn.com/quran/5/55",
+      "observation": "Nūr treats the ring-giving account as the occasion and reads the plural wording as referring specifically to ʿAlī, with walī denoting guardianship. The commentary appeals to the surrounding verses and links the interpretation to Ghadīr."
+    },
+    "limit": "A report found in Sunni exegesis is not thereby accepted by its commentator; Ibn Kathīr's negative judgments remain visible. Al-Kāfī 1/4/64/4 separately connects the verse and ʿAlī's authority; this is a later attributed explanation, not a second verified eyewitness of the ring event.",
+    "test": "Separate the lexical question about walī, the grammatical description of the believers and the claimed ring event. Which named routes and wording would establish the event and an exclusive designation rather than exemplary inclusion?"
+  },
+  "context-5-3": {
+    "checked": "2 January 2027",
+    "verse": "5:3",
+    "quran": "The completion declaration lies within a passage about dietary restrictions and divine favor; the verse does not state a calendar date or the words of an announcement.",
+    "sunni": {
+      "label": "Ibn Kathīr · Quran.com English abridgement · 5:3",
+      "url": "https://quran.com/5:3/tafsirs/en-tafisr-ibn-kathir",
+      "observation": "The English abridgement understands the declaration as the perfection of the religion and cites Ṭāriq ibn Shihāb's report of ʿUmar's dating to ʿArafah. It discusses the uncertainty about the Friday detail in one transmission."
+    },
+    "shia": {
+      "label": "Nūr al-Qurʾān · Thaqalayn English digital · 5:3",
+      "url": "https://thaqalayn.com/quran/5/3",
+      "observation": "Nūr identifies the day with Ghadīr and connects the completion of religion to ʿAlī's designation. It explicitly relates this conclusion to the promise in 24:55."
+    },
+    "limit": "Al-Kāfī 1/4/64/4 links the completion clause to wilāyah, but the Arabic marks Abū al-Jārūd as excepted from the final attribution; do not assign that clause to all six named lower transmitters. Al-Majlisī: ḥasan; al-Behbūdī did not select. The ʿArafah account is substantive contrary evidence, not proof of textual alteration.",
+    "test": "Compare the two reported dates and locate the exact completion clause in each source. What distinct testimony would establish the date of its initial revelation rather than a later recitation or explanation?"
+  },
+  "mawla-meaning": {
+    "checked": "2 January 2027",
+    "verse": "5:67",
+    "quran": "The verse emphatically commands the Messenger to convey revelation and promises protection; the Ghadīr formula itself is wording from a report rather than a verse.",
+    "sunni": {
+      "label": "Jāmiʿ al-Tirmidhī · 3713 · Abū Sarīḥah or Zayd; ḥasan gharīb",
+      "url": "https://sunnah.com/tirmidhi:3713",
+      "observation": "The short formula extends the Prophet's mawlā relationship to ʿAlī. Shuʿbah is uncertain whether the Companion was Abū Sarīḥah or Zayd ibn Arqam. Al-Tirmidhī calls it ḥasan gharīb; the display gives the Darussalam ṣaḥīḥ label."
+    },
+    "shia": {
+      "label": "Al-Amālī (al-Mufīd) · 29/1/26/2 · Abū Isḥāq",
+      "url": "https://thaqalayn.com/hadith/29/1/26/2",
+      "observation": "The attributed response of ʿAlī ibn al-Ḥusayn to Abū Isḥāq explains the formula as announcement of the Imam after the Prophet. It is an explicit interpretation by a later Imam, not an additional prophetic sentence. No individual grade is displayed."
+    },
+    "limit": "Ibn Kathīr at 5:67 reads proclamation generally, while Nūr connects the verse to Ghadīr and succession. The short formula supports a distinctive relation but does not use an explicit office title; the attributed later explanation supplies that interpretation, requiring its own transmission assessment.",
+    "test": "Compare the repeated word mawlā in the short report with the specific office named in the later response. What evidence could distinguish a declaration of governing authority from another form of allegiance?"
+  },
+  "delegation-rank": {
+    "checked": "2 January 2027",
+    "verse": "3:61",
+    "quran": "The invitation concerning Jesus lists sons, women and selves as participants; identification of the individual representatives comes from the transmitted accounts.",
+    "sunni": {
+      "label": "Ṣaḥīḥ Muslim · 2404d · Saʿd ibn Abī Waqqāṣ",
+      "url": "https://sunnah.com/muslim:2404d",
+      "observation": "Saʿd recounts three different virtues of ʿAlī; the third connects the invitation to the Prophet's summons of ʿAlī, Fāṭimah, al-Ḥasan and al-Ḥusayn. The report identifies the chosen persons but does not individually gloss the word anfusanā."
+    },
+    "shia": {
+      "label": "ʿUyūn Akhbār al-Riḍā · 11/2/23/1 · third verse in debate",
+      "url": "https://thaqalayn.com/hadith/11/2/23/1",
+      "observation": "In the debate attributed to al-Riḍā, he identifies ʿAlī with the selves expression and argues this constitutes distinctive honor. The passage also adduces a separate likeness report; it is later exegesis, not an independent eyewitness of the delegation."
+    },
+    "limit": "Both witnesses support distinctive representation, but one is a Companion's account of the occasion and the other an attributed later interpretation. Equality in every office, including prophethood, is not entailed by participation in this particular challenge.",
+    "test": "Distinguish names given by Saʿd, the specific mapping argued by al-Riḍā and the proposed transfer of office. Which additional premise would establish authority without erasing the differences between Prophet and representative?"
+  },
+  "two-trusts-words": {
+    "checked": "2 January 2027",
+    "verse": "3:103",
+    "quran": "The Quran commands collective adherence to God's rope and avoidance of division. The different two-trust formulations are hadith evidence, not wording of this verse.",
+    "sunni": {
+      "label": "Ṣaḥīḥ Muslim · 2408a · Zayd ibn Arqam",
+      "url": "https://sunnah.com/muslim:2408a",
+      "observation": "Zayd's account at Khumm explicitly urges adherence to the Book and reiterates responsibility toward the Prophet's family. In contrast, Tirmidhī 3788 uses a joint adherence formulation and the image of the Book as a rope."
+    },
+    "shia": {
+      "label": "Maʿānī al-Akhbār · 28/1/33/1 · Abū Saʿīd via ʿAṭiyyah",
+      "url": "https://thaqalayn.com/hadith/28/1/33/1",
+      "observation": "This attributed report joins the Book as a rope with the Prophet's kindred and says they will not separate before the pool. The route through Fuḍayl ibn Marzūq, ʿAṭiyyah and Abū Saʿīd overlaps at ʿAṭiyyah and Abū Saʿīd with one Tirmidhī 3788 route; no individual grade is displayed."
+    },
+    "limit": "Ibn Kathīr at 3:103 identifies the rope with the covenant or Quran; Nūr emphasizes collective unity. Muslim's family wording should not be replaced with Tirmidhī's joint adherence wording; the Shia and Sunni reports sharing ʿAṭiyyah and Abū Saʿīd do not supply independent lower witnesses.",
+    "test": "Compare what each report actually says about holding the Book, the kindred and their continued relationship. Which proposition has separate lower transmission and which is shared?"
   }
 };
 export function checkpointVersePath(ref:string){return "/quran/"+ref.replace(":","/")+"/#tafsir";}
