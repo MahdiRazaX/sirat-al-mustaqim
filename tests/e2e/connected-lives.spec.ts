@@ -2054,3 +2054,33 @@ for(const width of [390,1440])for(const id of ["prophetic-teaching","rank-deputy
   }
  });
 }
+
+for(const width of [390,1440])test("all five unmapped report provenance reviews at "+width,async({page})=>{
+ test.setTimeout(90000);
+ await page.setViewportSize({width,height:880});
+ await page.goto("/turath/reports/");
+ await expect(page.getByRole("region",{name:"Evidence coverage"})).toContainText("5 of 5 records without mapped routes have individual provenance reviews");
+ await page.getByRole("navigation",{name:"Documentation gaps"}).getByRole("link",{name:"5 without mapped routes",exact:true}).click();
+ await expect(page.locator("#reports-found")).toHaveText("5 records");
+ for(const [id,kind,source,detail] of [
+  ["thaqalayn-34-1-11-2","Omitted route","https://library.misbah-inc.com/faqih/1/46/","compiler’s prose"],
+  ["thaqalayn-9-2-5-12","Anthology extract","https://sunnah.com/tirmidhi:3788","not a witness to every"],
+  ["thaqalayn-32-1-156-3","Attributed text","https://babelmadina.com/livre/s_kanz/2977","not two independent routes"],
+  ["thaqalayn-32-1-67-2","Attributed text","https://sunnah.com/bukhari:6830","not the exact retort"],
+  ["thaqalayn-32-2-58-362","Attributed text","https://sunnah.com/bukhari:3181","do not give a connected transmission route"]
+ ]){
+  const card=page.locator('.rr-list a[href="/turath/reports/'+id+'/"]');
+  await expect(card).toContainText("Route provenance reviewed · "+kind);
+  await card.click();
+  const panel=page.getByRole("region",{name:"Route provenance review"});
+  await expect(panel).toContainText(kind+" · No selected route added");
+  await expect(panel).toContainText(detail);
+  await expect(panel.locator('a[href="'+source+'"]')).toBeVisible();
+  await expect(panel).toContainText("No grade or Mizan assessment changed");
+  await expect(page.getByText("No chain has been mapped for this record.",{exact:false})).toBeVisible();
+  await expect(page.locator("#transmission-audit a[href^='/quran/']").first()).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  await page.getByRole("navigation",{name:"Documentation still to check"}).getByRole("link",{name:"Other records without mapped routes"}).click();
+  await expect(page.locator("#reports-found")).toHaveText("5 records");
+ }
+});

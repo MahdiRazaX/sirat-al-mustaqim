@@ -26,6 +26,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
   const readingCount=new Set([...readings.keys(),...transmissionAudits.keys()]).size;
   const routeCount=reports.filter(r=>r.routes.length>0).length;
   const passageCount=reports.filter(hasArabicPassage).length;
+  const routeGapCount=reports.filter(r=>!r.routes.length&&r.routeGapReview).length;
   const gradeCount=reports.filter(hasGradingAttribution).length;
   const gradeBreakdown=Object.entries(gradeKinds).map(([key,label])=>({key,label,count:reports.filter(r=>r.grading===key).length}));
   const namedCount=reports.filter(r=>r.grading==="named-grade").length;
@@ -57,6 +58,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
       <ul>
        <li><strong>{readingCount}</strong> close readings with a finding and limitation</li>
        <li><strong>{routeCount}</strong> of {reports.length} records show at least one selected transmission route</li>
+       <li><strong>{routeGapCount}</strong> of {reports.length-routeCount} records without mapped routes have individual provenance reviews (not added chains)</li>
        <li><strong>{passageCount}</strong> records include an Arabic passage check</li>
        <li><strong>{namedCount}</strong> records have a named individual evaluation (including adverse or qualified evaluations)</li>
       </ul>
@@ -95,6 +97,7 @@ export default async function ReportIndex({searchParams}:{searchParams:Promise<P
         <strong>{r.audit?.title??r.reading?.title??r.work}</strong>
         <span>{r.reading||r.audit?r.label:r.locator}</span>
         <small>{gradeKinds[r.grading]}</small>
+        {r.routeGapReview&&<small>Route provenance reviewed · {r.routeGapReview.kind}</small>}
         <small>{r.routes.length?"Transmission route available · ":""}{study?r.links.find(l=>l.topic.id===study.id)?.role:r.links.length+" study "+(r.links.length===1?"link":"links")}</small>
       </Link>)}</div>
     {pager}

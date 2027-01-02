@@ -1,4 +1,5 @@
 import {reportKey} from "./report-path";
+import {routeGapReviews} from "./report-route-gaps";
 import {gradeKind,gradeKinds,gradeChecks} from "./report-grading-evidence";
 import {arabicReportChecks} from "./arabic-report-checks";
 import {ablutionReportLocations} from "./ablution-report-audits";
@@ -28,6 +29,7 @@ export const reports=locations.map(record=>{
   const reading=readings.get(record.id);
   const audit=transmissionAudits.get(record.id);
   const arabicCheck=arabicReportChecks.get(record.id);
+  const routeGapReview=routeGapReviews[record.id];
   const links=record.links.map(({study,role})=>({topic:byStudy.get(study)!,role}));
   const routes=audit?.routes??reading?.routes??record.routes;
   const grade=gradeChecks[record.id]?.grade||(audit??reading)?.grade||record.assessment||passage?.grade;
@@ -36,7 +38,7 @@ export const reports=locations.map(record=>{
   const label=record.work+" · "+record.locator;
   const key=evidenceKey([record.id,record.url,label,passage?.term,passage?.kind,passage?.summary,passage?.route.join(" "),reading?.terms,reading?.title,reading?.focus,audit?.terms,audit?.arabicLocator,arabicCheck?.locator,audit?.title,audit?.focus,
     routes.flat().join(" "),...links.map(l=>l.topic.name+" "+l.topic.id)].join(" "));
-  return {...record,passage,links,routes,label,key,reading,audit,arabicCheck,grade,grading,gradeCheck};
+  return {...record,passage,links,routes,label,key,reading,audit,arabicCheck,grade,grading,gradeCheck,routeGapReview};
 }).sort((a,b)=>Number(!!(b.reading||b.audit))-Number(!!(a.reading||a.audit))||a.work.localeCompare(b.work,"en"));
 export type ReportPage=typeof reports[number];
 export const byId=new Map(reports.map(r=>[r.id,r]));

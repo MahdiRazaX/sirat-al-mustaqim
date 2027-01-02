@@ -1,6 +1,7 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {gradeGroups,gradeChecks} from "../../apps/web/lib/report-grading-evidence";
+import {routeGapReviews} from "../../apps/web/lib/report-route-gaps";
 import {reports,findReports,hasArabicPassage,hasGradingAttribution} from "../../apps/web/lib/report-directory";
 test("documentation gap filters are exact complements, not authentication judgments",()=>{
  const filters=[
@@ -45,4 +46,23 @@ test("grading categories are exhaustive, disjoint, and record-specific",()=>{
  const patience=reports.find(r=>r.id==="thaqalayn-2-1-47-3")!;
  assert.equal(patience.routes[1][0],"ʿAlī ibn Muḥammad al-Qāsānī");
  assert.deepEqual(patience.routes[0].slice(2),patience.routes[1].slice(1));
+});
+
+test("the five unmapped route reviews do not invent chains or promote grades",()=>{
+ const gaps=findReports("","","","missing-chains");
+ assert.equal(reports.filter(r=>r.routes.length>0).length,239);
+ assert.deepEqual(Object.keys(routeGapReviews).sort(),gaps.map(r=>r.id).sort());
+ assert.deepEqual(reports.filter(r=>r.routeGapReview).map(r=>r.id).sort(),gaps.map(r=>r.id).sort());
+ for(const r of gaps){
+  const review=r.routeGapReview;
+  assert.equal(r.routes.length,0);
+  assert.notEqual(r.grading,"named-grade");
+  assert.equal(review.checked,"2 January 2027");
+  assert.ok(review.finding.length>100&&review.limit.length>100);
+  assert.ok(review.sources.length>=4&&review.sources.every(s=>s.label&&new URL(s.url).protocol==="https:"));
+  assert.equal(new Set(review.sources.map(s=>s.url)).size,review.sources.length);
+ }
+ assert.match(routeGapReviews["thaqalayn-34-1-11-2"].finding,/compiler’s prose/);
+ assert.match(routeGapReviews["thaqalayn-32-1-156-3"].limit,/not two independent routes/);
+ assert.match(routeGapReviews["thaqalayn-32-1-67-2"].finding,/not been individually collated/);
 });

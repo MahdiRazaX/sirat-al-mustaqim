@@ -59,6 +59,15 @@ export default async function Report({params}:Props){
     <section><h2>Transmission</h2>
       {r.routes.length?<><p>Selected links run from later transmitters toward the attributed speaker or witness. Highlighted names identify overlap within the displayed routes or with a comparison below.</p>
         <Chain row={r} marks={marks}/></>:<p>No chain has been mapped for this record. Its independence remains unassessed here.</p>}
+      {r.routeGapReview&&<section aria-label="Route provenance review" id="route-provenance-review">
+        <h3>Route provenance review</h3>
+        <p><b>{r.routeGapReview.kind}</b> · No selected route added</p>
+        <p>{r.routeGapReview.finding}</p>
+        <h4>Limits and missing evidence</h4>
+        <p>{r.routeGapReview.limit}</p>
+        <ul>{r.routeGapReview.sources.map(source=><li key={source.url}><a href={source.url}>{source.label} ↗</a></li>)}</ul>
+        <p className="rr-fine">Original AI analysis · {r.routeGapReview.checked} · Related witnesses are not a mapped route for this record. No grade or Mizan assessment changed.</p>
+      </section>}
       <section aria-label="Grading provenance" id="grading-provenance">
         <h3>Grading and attribution</h3>
         <p><b>{gradeKinds[r.grading]}</b> · {r.grade||"No individual grade recorded here."}</p>
