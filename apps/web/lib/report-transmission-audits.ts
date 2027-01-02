@@ -1,4 +1,4 @@
-import {finalRegisterReportAudits} from "./final-register-report-audits.ts";
+import {finalRegisterReportAudits} from "./final-register-report-audits";
 import {successionVerseReportAudits} from "./succession-verse-report-audits";
 import {earlyHistoryReportAudits} from "./early-history-report-audits";
 import {successionPrayerAudits} from "./succession-prayer-audits";
