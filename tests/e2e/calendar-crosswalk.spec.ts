@@ -25,3 +25,29 @@ test("calendar comparisons link both ways without merging dates",async({page})=>
  await page.goto("/calendar/tasua/");
  await expect(page.getByRole("region",{name:"Connected calendar comparison"})).toContainText("no corresponding dedicated reading");
 });
+
+for(const width of [390,1440])test("calendar historical readings and final-day variant at "+width,async({page})=>{
+ test.setTimeout(60000);
+ await page.setViewportSize({width,height:820});
+ for(const [id,source,verse] of [
+  ["uhud","Ṣaḥīḥ al-Bukhārī 4072","3/121"],
+  ["jamal","Battle of Jamal","49/9"],
+  ["jawad-passing","Al-Kāfī 1/4/122/0","19/12"],
+ ]){
+  await page.goto("/calendar/"+id+"/");
+  const compare=page.getByRole("region",{name:"Connected calendar comparison"});
+  await compare.locator('a[href*="event='+id+'"]').click();
+  await expect(page).toHaveURL(new RegExp("event="+id));
+  const annual=page.getByRole("region",{name:"Annual calendar comparison"});
+  if(id==="jawad-passing"){
+   await expect(annual).toContainText("Final day");
+   await expect(annual).toContainText("29 or 30");
+  }
+  await annual.getByText("Sources and limits").click();
+  await expect(annual.getByRole("link",{name:new RegExp(source)})).toBeVisible();
+  await expect(page.locator(".hc-reading a[href='/quran/"+verse+"/']")).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+  await annual.locator('a[href="/calendar/'+id+'/"]').click();
+  await expect(page).toHaveURL(new RegExp("/calendar/"+id+"/$"));
+ }
+});

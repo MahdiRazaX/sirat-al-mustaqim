@@ -756,7 +756,7 @@ for(const width of [320,390,1280,1440])test("new calendar evidence links and var
   await expect(annual).toContainText(phrase);
   await annual.locator('a[href*="event='+id+'"]').click();
   await expect(page).toHaveURL(new RegExp("event="+id));
-  await expect(page.getByText("63 reading records linked to 61 of 89 annual occasions")).toBeVisible();
+  await expect(page.getByText("71 reading records linked to 69 of 89 annual occasions")).toBeVisible();
   const record=page.locator(".hc-reading").filter({has:page.locator('a[href="/calendar/'+id+'/"]')});
   await expect(record).toContainText(phrase);
   await record.getByText("Sources and limits").click();
