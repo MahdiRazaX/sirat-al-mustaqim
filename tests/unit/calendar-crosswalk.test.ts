@@ -4,10 +4,10 @@ import {calendarConnections,calendarCoverage,annualConnections,readingConnection
 import {observances as annual} from "../../apps/web/lib/observances";
 import {observances as readings} from "../../apps/web/lib/prophet-observances";
 
-test("all 71 reading records are linked by identity without collapsing the 89 annual records",()=>{
- assert.deepEqual(calendarCoverage,{annual:89,reading:71,matchedAnnual:69,differentDates:3});
- assert.equal(new Set(calendarConnections.map(c=>c.readingId)).size,71);
- assert.equal(annual.filter(a=>!annualConnections(a.id).length).length,20);
+test("all 77 reading records are linked by identity without collapsing the 89 annual records",()=>{
+ assert.deepEqual(calendarCoverage,{annual:89,reading:77,matchedAnnual:75,differentDates:3});
+ assert.equal(new Set(calendarConnections.map(c=>c.readingId)).size,77);
+ assert.equal(annual.filter(a=>!annualConnections(a.id).length).length,14);
  for(const r of readings){
   const c=readingConnection(r.id)!;
   assert.ok(c);
@@ -17,7 +17,7 @@ test("all 71 reading records are linked by identity without collapsing the 89 an
   if(c.relation!=="different date")assert.equal(Number(a.rule.match(/\d+/)?.[0]),r.day,r.id);
  }
  assert.equal(readingConnection("mubahalah")?.annualId,"mubahilah");
- assert.equal(annualConnections("ziyarat-ashura").length,0);
+ assert.equal(annualConnections("ziyarat-ashura").length,1);
 });
 test("date conflicts, combined cards and night notation cannot become extra independent witnesses",()=>{
  assert.deepEqual(calendarConnections.filter(c=>c.relation==="different date").map(c=>c.readingId),["mawlid-12","fatimiyya-notice","jawad-passing"]);
@@ -80,4 +80,25 @@ test("eight historical readings preserve date variants and distinguish shared an
  assert.match(jawad.note,/29 or 30/);
  assert.ok(jawad.sources.some(s=>s.href.endsWith("/1/4/122/0")&&s.text.includes("does not specify 29")));
  assert.ok(jawad.sources.some(s=>s.href.includes("tarikh-baghdad")&&s.text.includes("6 and 5 Dhū al-Ḥijjah")));
+});
+
+test("six devotional and pilgrimage identities distinguish shared reports and date propositions",()=>{
+ for(const id of ["ziyarat-ashura","ziyarat-arbaeen","ziyarat-husayn-shaban","dua-arafah","tarwiyah","tashriq"]){
+  const r=readings.find(x=>x.id===id)!;
+  const c=readingConnection(id)!;
+  assert.equal(c.annualId,id);
+  assert.equal(c.relation,"same occasion");
+  assert.ok(r.verses!.length>=2&&c.sources.length>=2,id);
+  assert.ok(c.sources.every(s=>s.locator&&s.href.startsWith("https://")),id);
+  assert.equal(new Set(c.sources.map(s=>s.href)).size,c.sources.length,id);
+ }
+ assert.deepEqual(readingConnection("ziyarat-ashura")!.sources[1],readingConnection("ziyarat-husayn-shaban")!.sources[1]);
+ assert.deepEqual(readingConnection("ziyarat-ashura")!.sources[1],readingConnection("ziyarat-arbaeen")!.sources[2]);
+ assert.notEqual(readingConnection("ziyarat-ashura")!.annualId,readingConnection("ashura")!.annualId);
+ assert.notEqual(readingConnection("ziyarat-arbaeen")!.annualId,readingConnection("arbain")!.annualId);
+ assert.match(readingConnection("tarwiyah")!.sources[0].text,/ḥasan ka-l-ṣaḥīḥ/);
+ assert.match(readingConnection("tarwiyah")!.sources[1].text,/Muḥammad al-Bāqir/);
+ assert.match(readingConnection("tashriq")!.sources[2].text,/not a second independent companion/);
+ assert.match(readingConnection("ziyarat-husayn-shaban")!.sources[0].text,/unspecified group/);
+ assert.match(readingConnection("dua-arafah")!.sources[0].text,/Bishr and Bashīr/);
 });
