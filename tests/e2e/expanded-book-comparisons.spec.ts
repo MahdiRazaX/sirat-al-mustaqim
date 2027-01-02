@@ -66,6 +66,21 @@ const cases=[
  ["shomali-wilayah-witness","https://thaqalayn.com/hadith/1/4/9/4","not an exhaustive roster","4:41"],
  ["khalfan-physicians","https://sunnah.com/bukhari:5678","not a clinical trial","2:3"],
  ["nuri-names","https://sunnah.com/abudawud:4282","not a compilation of 182 independent chains","19:7"],
+
+ ["bhanji-bees","https://sunnah.com/bukhari:5684","not automatically an exclusive biological classification","16:68"],
+ ["leghaei-fingerprints","https://sunnah.com/bukhari:5684","not an empirical test","16:69"],
+ ["sadr-mahdi","https://thaqalayn.com/hadith/27/1/28/14","locator discrepancy between editions","28:5"],
+ ["yazdi-recognition","https://sunnah.com/muslim:1821a","not all twelve names","4:59"],
+ ["hayat-light","https://thaqalayn.com/hadith/14/2/15/5","do not establish one exclusive mapping","24:35"],
+ ["ayoub-husayn","https://sunnah.com/bukhari:4818","contrary exegetical witness","42:23"],
+ ["hayat-mubahilah-days","https://sunnah.com/muslim:2404d","not a verified duration of the whole debate","3:61"],
+ ["taff-ibn-sad","https://thaqalayn.com/hadith/2/1/72/3","not automatically provide three independent witnesses","49:6"],
+ ["qazwini-ghadir","https://sunnah.com/tirmidhi:3713","not two independent Companion witnesses","5:67"],
+ ["tawhid-speeches","https://sunnah.com/muslim:395a","different transmission and wording","10:31"],
+ ["haqq-yaqin-routes","https://thaqalayn.com/hadith/1/4/64/3","not a demonstrated textual alteration","5:55"],
+ ["qurashi-ali","https://sunnah.com/bukhari:4498","not independent eyewitness reports","2:178"],
+ ["mutahhari-nahj","https://sunnah.com/muslim:1827","not a verified pre-Raḍī witness","4:58"],
+ ["vittor-batin","https://thaqalayn.com/hadith/1/4/32/1","not identical to a report that names all twelve","35:32"],
 ] as const;
 
 for(const width of [390,1440]){
@@ -73,8 +88,8 @@ for(const width of [390,1440]){
   await page.setViewportSize({width,height:855});
   test.setTimeout(400000);
   await page.goto("/turath/books/?review=compared");
-  await expect(page.getByLabel("Book comparison coverage")).toContainText("86 of 100 original and expanded book guides");
-  await expect(page.locator(".tc-card")).toHaveCount(86);
+  await expect(page.getByLabel("Book comparison coverage")).toContainText("100 of 100 original and expanded book guides");
+  await expect(page.locator(".tc-card")).toHaveCount(100);
   for(const [id,url,phrase,verse] of cases){
    await page.goto("/turath/reading/"+id+"/");
    const c=page.locator(".passage-comparison");
@@ -92,25 +107,29 @@ for(const width of [390,1440]){
 }
 
 for(const width of [390,1440]){
- test("Uncompared book filter exposes precisely the remaining catalogue gaps at "+width,async({page})=>{
+ test("Completed book comparison filter shows the exact empty state at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
   await page.goto("/turath/books/");
   const nav=page.getByLabel("Filter book comparisons");
-  await nav.getByRole("link",{name:"Without passage comparisons · 14"}).click();
-  await expect(nav.getByRole("link",{name:"Without passage comparisons · 14"})).toHaveAttribute("aria-current","page");
-  await expect(page.locator(".tc-card")).toHaveCount(14);
+  await nav.getByRole("link",{name:"Without passage comparisons · 0"}).click();
+  await expect(nav.getByRole("link",{name:"Without passage comparisons · 0"})).toHaveAttribute("aria-current","page");
+  await expect(page.locator(".tc-card")).toHaveCount(0);
   const expected=[...originals,...expanded].filter(x=>!Object.hasOwn(comparisons.guides,x.id)).map(x=>x.id).sort();
   expect((await page.locator(".tc-card").evaluateAll(cards=>cards.map(c=>c.id))).sort()).toEqual(expected);
   await page.locator("#tc-lookup").fill("Ultimate Questions in Philosophy of Religion");
   await page.getByRole("button",{name:"Search",exact:true}).click();
   await expect(page).toHaveURL(/review=uncompared/);
-  await expect(page.locator(".tc-card")).toHaveCount(1);
-  await expect(page.locator("#leghaei-fingerprints")).toBeVisible();
+  await expect(page.locator(".tc-card")).toHaveCount(0);
+  await expect(page.getByText("Every original and expanded book guide now has a selected passage comparison.",{exact:false})).toBeVisible();
   await page.getByRole("link",{name:"Clear search"}).click();
-  await expect(page.locator(".tc-card")).toHaveCount(14);
+  await expect(page.locator(".tc-card")).toHaveCount(0);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  await page.getByRole("link",{name:"Browse all book comparisons"}).click();
+  await expect(page.locator(".tc-card")).toHaveCount(100);
+  await page.locator("#tc-lookup").fill("Ultimate Questions in Philosophy of Religion");
+  await page.getByRole("button",{name:"Search",exact:true}).click();
   await page.locator("#leghaei-fingerprints").getByRole("link",{name:"Read alongside the Quran"}).click();
   await expect(page).toHaveURL(/turath\/reading\/leghaei-fingerprints/);
-  await expect(page.locator(".passage-comparison")).toHaveCount(0);
+  await expect(page.locator(".passage-comparison")).toHaveCount(1);
  });
 }

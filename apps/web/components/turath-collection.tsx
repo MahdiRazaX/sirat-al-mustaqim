@@ -81,7 +81,7 @@ export function Collection({section,query,review}:{section:Section;query?:string
    {categories.map(cat=><a key={cat} href={"#guide-"+cat}>{books?cat:"Study guides"} ({guides.filter(g=>g.category===cat).length})</a>)}
    {reports.length>0&&<a href="#reports">Hadith ({reports.length})</a>}
   </nav>
-  {!local.length&&!rows.length&&<p>{reviewMode==="uncompared"?"No original or expanded book guides without a passage comparison match this search.":"No titles or guides matched."} Try a shorter phrase or <Link href={"/search/?q="+encodeURIComponent(q)}>search the whole collection</Link>.</p>}
+  {!local.length&&!rows.length&&<p>{reviewMode==="uncompared"?(coreCompared===coreBooks.length?"Every original and expanded book guide now has a selected passage comparison. These are not whole-book reviews.":"No original or expanded book guides without a passage comparison match this search."):"No titles or guides matched."} {reviewMode==="uncompared"&&coreCompared===coreBooks.length?<Link href={bookSearch("compared","")}>Browse all book comparisons</Link>:<>Try a shorter phrase or <Link href={"/search/?q="+encodeURIComponent(q)}>search the whole collection</Link>.</> }</p>}
   {groups.map(group=><details className="tc-group" key={group+":"+q} open={!!q||rows.length<12}>
    <summary>{names[group]} · {rows.filter(t=>t.section===group).length}</summary>
    <ul className="tc-index" aria-label={names[group]} id={"list-"+group}>{rows.filter(t=>t.section===group).map(t=>{const guide=textGuide(t);return <li key={t.id} id={"text-"+t.id}>
