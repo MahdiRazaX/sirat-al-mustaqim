@@ -13,10 +13,10 @@ for(const width of [390,1440])test("Every remaining book-linked verse has a dist
  await page.setViewportSize({width,height:855});
  await page.goto("/quran/tafsir/");
  const coverage=page.getByLabel("Tafsir coverage");
- await expect(coverage).toContainText("289 in-context close readings");
+ await expect(coverage).toContainText("309 in-context close readings");
  await expect(coverage).toContainText("78 of 78 expanded book guides also have notes at every linked verse (110 of 110 distinct book-linked verses)");
- await expect(coverage).toContainText("289 of 6,236 Quran verses (4.63%)");
- await expect(coverage).toContainText("5,947 do not");
+ await expect(coverage).toContainText("309 of 6,236 Quran verses (4.96%)");
+ await expect(coverage).toContainText("5,927 do not");
  for(const [ref,id] of cases){
   const path="/quran/"+ref.replace(":","/")+"/#tafsir";
   const q=width===390?ref.replace(/[0-9]/g,d=>"٠١٢٣٤٥٦٧٨٩"[Number(d)]):ref;
