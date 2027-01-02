@@ -6,6 +6,8 @@ import {readFileSync} from "node:fs";
 import {publishedStudies} from "../../apps/web/lib/archive-records";
 import {studySources} from "../../apps/web/lib/reassessment";
 import {atVerse,notesByVerse,verseIndex} from "../../apps/web/lib/verse-evidence";
+import {debates} from "../../apps/web/lib/debates";
+import {reportPairs} from "../../apps/web/lib/report-pairs";
 import {chapters} from "../../apps/web/lib/chapters";
 import {studies} from "../../apps/web/lib/theme-studies";
 import supplemental from "../../apps/web/lib/supplemental-sources.json";
@@ -70,6 +72,11 @@ test("only matched study records reach a verse, and missing or stale evidence st
  for(const s of all){
   const ref=s.surah+":"+s.ayah;
   const row=atVerse(s,ref);
+  if(s.edition?.digest!==debates[s.id]?.digest){
+   assert.equal(row,null,s.id);
+   assert.equal(atVerse(s,"0:0"),null);
+   continue;
+  }
   assert.ok(row,s.id);
   assert.ok(row.context&&row.reading&&row.test&&row.challenge,s.id);
   if(s.id.startsWith("context-")){
@@ -82,8 +89,11 @@ test("only matched study records reach a verse, and missing or stale evidence st
   assert.equal(atVerse(s,"0:0"),null);
   assert.equal(atVerse({...s,edition:{...s.edition!,digest:"0".repeat(64)}},ref),null);
  }
- assert.equal(contexts,34);
- assert.equal(paired,19);
+ const reviewed=new Set(all.filter(s=>s.edition?.digest===debates[s.id]?.digest).map(s=>s.id));
+ assert.equal(all.filter(s=>s.id.startsWith("context-")).length,34);
+ assert.equal(reportPairs().length,19);
+ assert.equal(contexts,[...reviewed].filter(id=>id.startsWith("context-")).length);
+ assert.equal(paired,reportPairs().filter(p=>reviewed.has(p.topic.id)).length);
 });
 
 test("authority and covenant comparisons preserve distinct claims and named grades",()=>{
