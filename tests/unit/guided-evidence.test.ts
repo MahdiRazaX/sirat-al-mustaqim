@@ -2,17 +2,19 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {paths,selection,readAt} from "../../apps/web/lib/research";
 import {guidedEvidence,checkpointVersePath} from "../../apps/web/lib/guided-evidence";
+import {guidedRoutesForVerse,guidedStudyCount} from "../../apps/web/lib/guided-paths";
 import {topics} from "../../apps/web/lib/topics";
 import {notesByVerse} from "../../apps/web/lib/verse-evidence";
 
 test("every existing journey step has a distinct evidence checkpoint at its actual focal verse",()=>{
  const steps=paths.flatMap(path=>path.steps.map(([id],i)=>({id,path:path.id,step:i+1})));
- assert.equal(steps.length,26);
+ assert.equal(steps.length,41);
  assert.deepEqual(Object.keys(guidedEvidence).sort(),steps.map(x=>x.id).sort());
  for(const {id,path,step} of steps){
   const g=guidedEvidence[id];
   assert.equal(g.verse,topics.find(t=>t.id===id)?.verse,id);
   assert.ok(notesByVerse[g.verse],id);
+  assert.ok(guidedRoutesForVerse(g.verse).some(route=>route.id===id&&route.href===readAt(path,step)),id);
   assert.equal(checkpointVersePath(g.verse),"/quran/"+g.verse.replace(":","/")+"/#tafsir");
   assert.ok(g.quran.length>35&&g.limit.length>45&&g.test.length>45,id);
   for(const w of [g.sunni,g.shia]){
@@ -23,7 +25,7 @@ test("every existing journey step has a distinct evidence checkpoint at its actu
   const req=selection(Object.fromEntries(new URL(readAt(path,step),"https://example.org").searchParams));
   assert.equal(req.path.steps[req.step-1][0],id);
  }
- assert.equal(new Set(Object.values(guidedEvidence).map(x=>x.test)).size,26);
+ assert.equal(new Set(Object.values(guidedEvidence).map(x=>x.test)).size,41);
 });
 test("the guided comparisons preserve the actual limits of the witnesses",()=>{
  assert.match(guidedEvidence.thaqalayn.limit,/Muslim's wording/);
@@ -56,4 +58,25 @@ test("kinship and property checkpoints distinguish the relevant propositions and
  assert.match(guidedEvidence.fadak.limit,/gift during life/);
  assert.match(guidedEvidence.fadak.shia.observation,/majhūl/);
  assert.match(guidedEvidence["khums-gains"].shia.observation,/recipient of the question is not named/);
+});
+
+
+test("new legal, ethical and future-promise checkpoints preserve provenance and editorial limits",()=>{
+ assert.equal(guidedStudyCount,41);
+ assert.deepEqual(guidedRoutesForVerse("99:99"),[]);
+ const groups=[{"id":"law-in-context","studies":["dry-ablution","travel-prayer","food-scripture","divorce-home","oath-expiation"]},{"id":"ethical-testimony","studies":["uhud-pardon","hidden-hypocrisy","later-believers","hatib-letter","slander-burden"]},{"id":"promise-return","studies":["earth-inheritance","religion-promise","selective-return","jesus-death","jesus-sign"]}];
+ for(const group of groups){
+  assert.deepEqual(paths.find(p=>p.id===group.id)?.steps.map(s=>s[0]),group.studies);
+  for(const id of group.studies)assert.equal(guidedEvidence[id].checked,"2 January 2027",id);
+ }
+ assert.match(guidedEvidence["dry-ablution"].shia.observation,/ḥasan or muwaththaq/);
+ assert.match(guidedEvidence["travel-prayer"].sunni.observation,/Yaʿlā/);
+ assert.match(guidedEvidence["food-scripture"].shia.observation,/weak by the prevalent view/);
+ assert.match(guidedEvidence["oath-expiation"].shia.observation,/al-Behbūdī did not select/);
+ assert.match(notesByVerse["5:89"].test,/al-Behbūdī did not select/);
+ assert.match(guidedEvidence["later-believers"].shia.observation,/devotional witness/);
+ assert.match(guidedEvidence["slander-burden"].shia.observation,/unnamed associate/);
+ assert.match(guidedEvidence["selective-return"].limit,/rival chronological readings/);
+ assert.match(guidedEvidence["jesus-death"].sunni.observation,/Abū Hurayrah, not/);
+ assert.match(guidedEvidence["jesus-sign"].limit,/Neither report directly quotes 43:61/);
 });

@@ -1,0 +1,487 @@
+{
+  "2:283": {
+    "checked": "2027-01-02",
+    "title": "A scribe, security and entrusted obligations",
+    "context": "After the written-debt instructions of 2:282, the travel clause uses kātiban (word 7), the object of finding. It provides an alternative of a retained pledge, followed by the obligations of trust and testimony.",
+    "sunni": "Ibn Kathīr relays Ibn ʿAbbās's explanation that writing equipment may be missing as well as a scribe. He records disagreement about whether possession makes a pledge binding and whether a journey is required; he cites the example of a pledge made in Medina.",
+    "shia": "Nūr similarly allows a pledge where writing is unavailable outside travel, stresses possession by the creditor, and reads the trust clause as an exception to the preceding safeguards. Concealing testimony is treated as a culpable inner choice.",
+    "test": "Both read the immediate legal setting as debt documentation. Word-form comparison with the final illness writing request distinguishes an available scribe from an instruction to write; neither commentator on this verse supplies the contents of an unwritten document. A claim about that event requires its own report wording and routes.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "2:283 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya283.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "2:283 · focal commentary",
+        "url": "https://thaqalayn.com/quran/2/283"
+      }
+    ]
+  },
+  "4:25": {
+    "checked": "2027-01-02",
+    "title": "A marriage payment does not determine duration",
+    "context": "The immediately adjacent marriage rule concerns historical enslavement and specified conditions of marriage. Ujūrahunna (word 27) is a payment noun with the feminine plural possessive suffix, not a term defining the duration of the marriage.",
+    "sunni": "Ibn Kathīr explains the payment as a marriage dower, payable fairly despite the women's enslaved status. His discussion distinguishes permission for the marriage from that payment.",
+    "shia": "Nūr also treats the clause as a dower and infers a right to possess lawfully acquired property. The commentator places it within the particular historical marriage provision, not a general definition of temporary marriage.",
+    "test": "The agreement over this noun provides a lexical control on 4:24: the shared payment vocabulary does not by itself settle the Sunni–Twelver disagreement over mutʿah. Duration, the interpretation of 4:24 and any asserted later prohibition require their own witnesses.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "4:25 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya25.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "4:25 · focal commentary",
+        "url": "https://thaqalayn.com/quran/4/25"
+      }
+    ]
+  },
+  "6:128": {
+    "checked": "2027-01-02",
+    "title": "Mutual benefit in an entirely different setting",
+    "context": "In the judgment scene the human allies of the jinn describe mutual benefit. The Form X verb istamtaʿa (word 15) has a reciprocal contextual object; the surrounding verses describe accountability rather than contracting marriage.",
+    "sunni": "Ibn Kathīr gives several explanations of the mutual advantage, including reliance on the jinn and the status the jinn derived from being obeyed. He records different explanations of the exception to the Fire.",
+    "shia": "Nūr likewise interprets the benefits as leadership and obedience on one side and embellished desires on the other, while distinguishing later interpretations of the appointed term.",
+    "test": "The verb shares a root with the debated wording of 4:24, but this use does not describe marriage at all. Shared derivation is evidence of lexical range, not a transfer of this scene's legal or moral judgment to the marriage question.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "6:128 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya128.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "6:128 · focal commentary",
+        "url": "https://thaqalayn.com/quran/6/128"
+      }
+    ]
+  },
+  "8:1": {
+    "checked": "2027-01-02",
+    "title": "Anfāl, reconciliation and the scope of public wealth",
+    "context": "The question uses al-anfāl at word 3 after a preposition and repeats it as the subject at word 5. The answer assigns its disposition to God and the Messenger, then commands reconciliation and obedience; 8:41 uses a different word for gains.",
+    "sunni": "Ibn Kathīr cites Saʿīd ibn Jubayr's question to Ibn ʿAbbās and the latter's association of the surah with Badr. He records early glosses that identify anfāl as spoils and discussions of their distribution.",
+    "shia": "Nūr also connects the opening to Badr but argues that the technical legal category extends to forms of public wealth and ownerless resources, beyond that immediate case.",
+    "test": "The common Badr association is not two independent primary reports. The extended Twelver legal category is an exegetical and jurisprudential claim; it does not follow from equating anfāl with the noun or fraction in 8:41. Examine the separate khums and anfāl reports before translating either term into a modern tax base.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "8:1 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura8-aya1.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "8:1 · focal commentary",
+        "url": "https://thaqalayn.com/quran/8/1"
+      }
+    ]
+  },
+  "65:6": {
+    "checked": "2027-01-02",
+    "title": "Housing, maintenance and consultation after divorce",
+    "context": "The plural imperative askinūhunna (word 1) introduces a housing obligation measured by means and bounded by the prohibition of harassment. Pregnancy, nursing and consultation follow; 65:7 applies a means-based rule.",
+    "sunni": "Ibn Kathīr relates the housing directive to the waiting period, identifies coercion by hardship as prohibited and records differing legal views on which divorced women receive maintenance and why.",
+    "shia": "Nūr's grouped reading treats housing and subsistence as duties and develops the consultation clause as cooperation over the child's welfare. It reads the pregnancy clause alongside the duration of the waiting period.",
+    "test": "The imperative and its conditions are direct textual evidence, but the status of distinct kinds of divorce and the precise maintenance schedule are juristic questions. This context is not an instruction to remain in an unsafe home; the comparison with 65:1 must retain the prohibition of harm.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "65:6 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura65-aya6.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "65:6–7 · grouped commentary, focal provision",
+        "url": "https://thaqalayn.com/quran/65/6"
+      }
+    ]
+  },
+  "7:188": {
+    "checked": "2027-01-02",
+    "title": "The unseen and the limits of claims to dates",
+    "context": "After the question about the Hour in 7:187, the first-person verb aʿlamu (word 14) is inside a counterfactual construction concerning benefit and harm. The verse identifies the Messenger's warning and good news.",
+    "sunni": "Ibn Kathīr explicitly distinguishes what God discloses from autonomous unseen knowledge. He discusses different early explanations of the benefit that would otherwise have been accumulated, favoring the commercial illustration over one about knowing the time of death.",
+    "shia": "Nūr reports a Meccan challenge about anticipating prices and environmental conditions, and draws a broader distinction between original divine power and dependent human capacities. It presents the Messenger's duty as the central response.",
+    "test": "Agreement on the denial of independent omniscience is not agreement on the range of knowledge granted by revelation. Neither text announces when the Hour or al-Qāʾim's reappearance occurs; that separate claim would need precise and reliable transmitted wording rather than a counterfactual verb.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "7:188 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura7-aya188.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "7:188 · focal commentary",
+        "url": "https://thaqalayn.com/quran/7/188"
+      }
+    ]
+  },
+  "4:158": {
+    "checked": "2027-01-02",
+    "title": "Jesus's raising and the antecedent of the next verse",
+    "context": "Following the repudiation of the claim in 4:157, this verse affirms that God raised Jesus. The antecedent is relevant to the pronouns of 4:159, but the short assertion does not itself assign every pronoun or narrate how raising occurred.",
+    "sunni": "Ibn Kathīr introduces several transmitted accounts of the raising; he describes one chain to Ibn ʿAbbās as sound and calls one account attributed to Wahb ibn Munabbih very unusual. The evaluations concern distinct reported accounts.",
+    "shia": "Nūr's grouped commentary takes 4:157–158 as denying that Jesus was killed or crucified, and treats his departure as extraordinary. Its discussion of atonement is the author's theological interpretation.",
+    "test": "The Quran's affirmation is not equivalent to endorsing every substitute narrative. The chain assessment quoted by Ibn Kathīr is to Ibn ʿAbbās, not direct eyewitness testimony; the timing of belief and death in 4:159 remains a separate question. Do not use the commentary's polemic as historical proof.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "4:158 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya158.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "4:157–158 · grouped commentary, raising clause",
+        "url": "https://thaqalayn.com/quran/4/158"
+      }
+    ]
+  },
+  "43:57": {
+    "checked": "2027-01-02",
+    "title": "The son of Mary as an example in an argument",
+    "context": "Word 3 is ibn, followed by Maryam; the argument is described in 43:58, and 43:59 calls Jesus a favoured servant. This supplied antecedent belongs to the immediate passage preceding the disputed sign in 43:61.",
+    "sunni": "Ibn Kathīr records several explanations of the audience's reaction and cites Ibn Isḥāq's report, introduced without a fully specified route there, of a polemical challenge involving the worship of Jesus. He later favors Jesus's descent as the interpretation of 43:61.",
+    "shia": "Nūr also understands the example through an objection to the condemnation of false worship, referring to 21:98 and subsequent verses, while relating several exegetical reports. It distinguishes Jesus's servanthood from later worship directed toward him.",
+    "test": "The shared argument motif is not independent corroboration of its exact historical dialogue. Tirmidhī 3253 concerns disputation and cites 43:58, not the subject of the pronoun in 43:61. The immediate mention of Jesus is relevant grammatical evidence, but the sign reading must still compare the competing interpretations.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "43:57–65 · grouped commentary, initial argument",
+        "url": "https://quran.com/43:57/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "43:57–60 · grouped commentary",
+        "url": "https://thaqalayn.com/quran/43/57"
+      },
+      {
+        "name": "Jāmiʿ al-Tirmidhī · Arabic and English",
+        "locator": "3253 · Abū Umāmah via Abū Ghālib and Ḥajjāj ibn Dīnār; Ibn Kathīr cites al-Tirmidhī’s ḥasan ṣaḥīḥ, portal displays Darussalam ḥasan",
+        "url": "https://sunnah.com/tirmidhi:3253"
+      }
+    ]
+  },
+  "33:4": {
+    "checked": "2027-01-02",
+    "title": "Naming, adoption and genealogical claims",
+    "context": "The verse rejects equating a socially adopted son with a biological son. The distinct words adʿiyāʾakum and abnāʾakum occur at positions 18 and 19, before an assertion about speech and truth; 33:5 develops naming practice.",
+    "sunni": "Ibn Kathīr connects the clause with Zayd ibn Ḥārithah and the change from a prior socially attributed patronymic. He distinguishes a verbal designation from biological descent.",
+    "shia": "Nūr discusses the pre-Islamic institution that treated adoption as establishing inheritance and marriage relationships. It likewise connects the distinction to Zayd and later explanation of the change in social practice.",
+    "test": "This shared story is not independent verification of a later genealogical report. The language distinguishes types of relationship, but provides no name, father or birth date for al-Mahdī. Competing naming variants must be tested using their actual transmission, not a generic rule about names.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "33:4 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya4.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "33:4 · focal commentary",
+        "url": "https://thaqalayn.com/quran/33/4"
+      }
+    ]
+  },
+  "4:98": {
+    "checked": "2027-01-02",
+    "title": "A genuine impediment is an explicit exception",
+    "context": "Al-mustaḍʿafīn (word 2) identifies vulnerable people in an exception to the preceding rebuke in 4:97. The double negative concerns capacity for a means and knowledge of a path, with hope of pardon in 4:99.",
+    "sunni": "Ibn Kathīr reads the clause as excusing people unable to leave oppressive circumstances or find a route. He reports early glosses that explain the path in concrete terms.",
+    "shia": "Nūr likewise differentiates actual incapacity from excuses made by those capable of acting. It cites a statement attributed to al-Bāqir through Tafsīr al-Ṣāfī, vol. 1 p. 454.",
+    "test": "The commentaries agree that capacity matters; Nūr's cited transmission is a secondary locator, not an independently examined or graded chain here. A modern or historical comparison with blocked travel needs evidence about circumstances, and cannot identify a particular Karbala participant merely from the shared vocabulary.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "4:98 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya98.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "4:98 · focal commentary",
+        "url": "https://thaqalayn.com/quran/4/98"
+      }
+    ]
+  },
+  "5:2": {
+    "checked": "2027-01-02",
+    "title": "Cooperation is morally bounded",
+    "context": "Taʿāwanū (word 38) is reciprocal cooperation; al-birr (word 40) is its first positive object after the preposition. The instruction comes after pilgrimage boundaries and a prohibition of hostile transgression; it is paired with a negative command against cooperation in wrongdoing.",
+    "sunni": "Ibn Kathīr's treatment distinguishes good cooperation from assistance in wrongdoing, embedded in a discussion of pilgrimage sanctity and the obligation not to transgress because of hostility.",
+    "shia": "Nūr expounds the breadth of birr through beliefs, covenant fulfilment, helping disadvantaged people and practical facilities for learning. It cites later devotional and ethical reports as applications.",
+    "test": "The moral criterion limits the cooperative act; neither the Form VI verb nor the noun proves that every alliance is righteous. The Dalālah links to prayer, righteousness and the Karbala water comparison are editorial applications, not claims of occasion of revelation. Later source citations require chain-specific checking.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "5:2 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya2.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "5:2 · focal commentary",
+        "url": "https://thaqalayn.com/quran/5/2"
+      }
+    ]
+  },
+  "4:69": {
+    "checked": "2027-01-02",
+    "title": "The favoured companions and the opening prayer",
+    "context": "Verse 69 uses anʿama (word 8) with God as the benefactor, specifying four classes of people in whose company obedient people may be. Compare the benefaction verb at 1:7; 4:70 places the reward in divine grace.",
+    "sunni": "Ibn Kathīr understands the companionship in terms of the Hereafter and cites ʿĀʾishah's report that the Prophet recited words from this verse during his final illness.",
+    "shia": "Nūr explicitly connects the favoured ones to the opening surah and describes the four groups, including the leadership of prophets. It relays an occasion-of-revelation account of a companion concerned about companionship in Paradise.",
+    "test": "The Quran explains the classes without furnishing a complete roster. The final-illness report and the companion's occasion account are different propositions, not two corroborating witnesses to a single event. A claim identifying particular members or exclusive authority requires separate transmitted evidence.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "4:69 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya69.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "4:69–70 · grouped commentary",
+        "url": "https://thaqalayn.com/quran/4/69"
+      }
+    ]
+  },
+  "50:16": {
+    "checked": "2027-01-02",
+    "title": "Two readings of the same nearness image",
+    "context": "The comparative aqrabu (word 10) follows creation and knowledge of inner whispers, using the jugular vein as the comparator. Verses 17–18 then describe the recording of human conduct.",
+    "sunni": "Ibn Kathīr reads the plural expression of nearness as the angels' proximity by God's enabling, rather than divine indwelling. He invokes the similar expression at 56:85 and the ensuing recording context.",
+    "shia": "Nūr takes the image as divine comprehensive knowledge, sustaining power and dependence of created existence on God. It warns against taking the image as a literal physical measure.",
+    "test": "This is a real exegetical difference: angelic mediation versus divine existential nearness. Both reject a spatially embodied deity. The comparative language in 2:186 and 50:16 does not itself decide which explanation fits every occurrence; account for the adjacent recording verses and the different predicates.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "50:16 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura50-aya16.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "50:16 · focal commentary",
+        "url": "https://thaqalayn.com/quran/50/16"
+      }
+    ]
+  },
+  "10:14": {
+    "checked": "2027-01-02",
+    "title": "Collective succession as a test of conduct",
+    "context": "Khalāʾif (word 3) is a plural description of a succeeding community after previous peoples. The purpose clause concerns what its members do; it follows the account of prior generations in 10:13.",
+    "sunni": "Ibn Kathīr reads collective succession as a trial of obedience and cites the report from Abū Saʿīd transmitted through Abū Naḍrah about successive generations in the world. The commentary then relates a separate account of a dream applied to ʿUmar.",
+    "shia": "Nūr likewise reads the replacement of earlier communities as a test of conduct rather than declaring the new community irreproachable, while interpreting the preceding judgment clause.",
+    "test": "The shared reading of a collective test does not establish an individual office or its occupant. Muslim 2742 supports the ethical test, not a roster of caliphs. Ibn Kathīr's dream account is separate from the Quran and the Muslim report; the application of the promise in 24:55 needs its own evidence.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "10:13–14 · grouped commentary, succession clause",
+        "url": "https://quran.com/10:14/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "10:14 · focal commentary",
+        "url": "https://thaqalayn.com/quran/10/14"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English",
+        "locator": "2742 · Abū Saʿīd through Abū Naḍrah; collection attribution",
+        "url": "https://sunnah.com/muslim:2742"
+      }
+    ]
+  },
+  "17:24": {
+    "checked": "2027-01-02",
+    "title": "The wing metaphor in care for parents",
+    "context": "The imperative ikhfiḍ (word 1) is addressed to a child in connection with two parents. The previous verse prohibits harsh speech; the image is qualified by mercy and followed by supplication acknowledging earlier care.",
+    "sunni": "Ibn Kathīr interprets the metaphor as humility expressed in conduct. He also records an interpretation attributed to Ibn ʿAbbās relating intercession for non-believing relatives to 9:113.",
+    "shia": "Nūr explains the image through sheltering and gentleness in reciprocation for childhood care. It cites advice attributed to al-Ṣādiq about the manner of speaking and looking at parents and discusses supplication for them.",
+    "test": "Comparison with 26:215 is a comparison of an ethical image, not a claim that parents and followers are the same grammatical recipients. Nūr's report attribution has not been separately traced or graded here. The limits on supplication and obedience likewise need their own verses.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "17:24 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya24.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "17:24 · focal commentary",
+        "url": "https://thaqalayn.com/quran/17/24"
+      }
+    ]
+  },
+  "4:80": {
+    "checked": "2027-01-02",
+    "title": "Obeying the Messenger: wording and later authority",
+    "context": "Yuṭiʿi (word 2) belongs to a conditional construction; the perfect aṭāʿa (word 5) in the consequence equates obedience to the Messenger with obedience to God. The second clause distinguishes responsibility for those who turn away.",
+    "sunni": "Ibn Kathīr uses prophetic obedience as obedience to revelation and cites Abū Hurayrah's report that also mentions the appointed commander. He reads the final clause as limiting the Messenger's responsibility for others' rejection.",
+    "shia": "Nūr also defends the authority of the Messenger's practice, and explicitly extends its argument through the tradition of the two weighty things to the practice of the Ahlul Bayt. That is an argument connecting distinct sources.",
+    "test": "Muslim 1835a–c records variants concerning command and obedience, including a route omitting the final disobedience clause. Its chapter qualifies obedience by the absence of sin. Nūr's Thaqalayn application and the commander report are different arguments, not independent corroboration of a named succession. Compare the separate wording of Muslim 2408 and related routes before extending the verse.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · English abridgement",
+        "locator": "4:80–81 · grouped commentary, obedience clause",
+        "url": "https://quran.com/4:80/tafsirs/en-tafisr-ibn-kathir"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "4:80 · focal commentary",
+        "url": "https://thaqalayn.com/quran/4/80"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English",
+        "locator": "1835a–c · Abū Hurayrah, variant routes; collection attribution",
+        "url": "https://sunnah.com/muslim:1835a"
+      },
+      {
+        "name": "Ṣaḥīḥ Muslim · Arabic and English",
+        "locator": "2408a · Zayd ibn Arqam, Khumm discourse; collection attribution, distinct from Abū Hurayrah's commander report",
+        "url": "https://sunnah.com/muslim:2408a"
+      }
+    ]
+  },
+  "4:23": {
+    "checked": "2027-01-02",
+    "title": "Motherhood as a defined family relation",
+    "context": "Ummahātukum (word 3) begins a list of prohibited marriage relations. It refers to the audience's mothers, alongside relations arising through birth, nursing and marriage. The plural noun alone does not define every other use of motherhood.",
+    "sunni": "Ibn Kathīr distinguishes prohibited relationships through descent, nursing and marital affinity, citing explanations attributed to Ibn ʿAbbās.",
+    "shia": "Nūr organizes the prohibitions around the same broad categories and supplies comparisons with earlier scriptural law. These comparisons are the commentator's explanatory framework.",
+    "test": "Compare 33:6, where the Prophet's wives are described as mothers of believers. An identical noun with a different possessive construction need not give every legal or genealogical consequence of 4:23. The concrete exclusion of remarriage in 33:53 is more specific evidence than a lexical analogy.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "4:23 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya23.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "4:23 · focal commentary",
+        "url": "https://thaqalayn.com/quran/4/23"
+      }
+    ]
+  },
+  "4:11": {
+    "checked": "2027-01-02",
+    "title": "A specified portion and a disputed estate",
+    "context": "Ḥaẓẓ (word 7) specifies a relative share among children, in a verse detailing inheritance allocations and conditions. It is a different root from naṣīb in 4:7; debts and bequests are expressly addressed.",
+    "sunni": "Ibn Kathīr situates this verse with 4:12 and 4:176 as foundational to the law of allotted shares, distinguishes the Quranic proportions from the larger juristic discipline and discusses the kinship categories.",
+    "shia": "Nūr also presents the allocations of the first class of heirs and contrasts the inclusion of women and children with earlier practice. Its framing includes the Twelver understanding of the Imam's role where there are no heirs.",
+    "test": "The two commentaries' recognition of women's allotted shares does not determine whether a particular property was a gift, estate asset or property governed by a special prophetic rule. Fāṭimah's Fadak claim needs separate property and transmission evidence; neither 4:7 nor 4:11 adjudicates it by itself.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "4:11 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya11.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "4:11 · focal commentary",
+        "url": "https://thaqalayn.com/quran/4/11"
+      }
+    ]
+  },
+  "69:45": {
+    "checked": "2027-01-02",
+    "title": "An emphatic consequence within a hypothetical",
+    "context": "The first word la-akhadhnā is emphatically marked and forms the consequence of the preceding hypothetical at 69:44. The relevant unit is 69:44–47, not an isolated report of a completed event.",
+    "sunni": "Ibn Kathīr explains alternative understandings of the right-hand expression as severe divine seizure or taking by the right hand, within the hypothetical about falsely attributing speech.",
+    "shia": "Nūr reads the right-hand language as an image of power and the four verses together as an argument for the authenticity of revelation. It extends the warning ethically beyond the direct address.",
+    "test": "The hypothetical is not a chronology of the Prophet's demise. A later report using related imagery would need its own context and reliable transmission; word association does not turn a conditional consequence into a recorded event.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "69:45 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura69-aya45.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "69:44–47 · grouped commentary, consequence clause",
+        "url": "https://thaqalayn.com/quran/69/45"
+      }
+    ]
+  },
+  "3:101": {
+    "checked": "2027-01-02",
+    "title": "Holding fast to God and the means of guidance",
+    "context": "The Form VIII verb yaʿtaṣim (word 11) governs attachment to God. It follows a rebuke about disbelief while God's signs are recited and the Messenger is present; guidance is the consequence.",
+    "sunni": "Ibn Kathīr reads attachment to and reliance on God as the mainstay of guidance, interpreting the presence of the Messenger and recitation of revelation as reasons against turning away.",
+    "shia": "Nūr stresses the need for guidance as well as law, and applies attachment to God to walking with His chosen guides. In a note it invokes the Jāmiʿah Kabīrah visitation attributed to al-Hādī.",
+    "test": "The broad use of the verb helps explain 3:103 without specifying each referent of the rope image. The devotional citation is a later transmission requiring its own evaluation, not an independent early witness of the verse's meaning or an exhaustive list of those meant by it.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "3:101 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya101.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "3:101 · focal commentary",
+        "url": "https://thaqalayn.com/quran/3/101"
+      }
+    ]
+  },
+  "8:75": {
+    "checked": "2027-01-02",
+    "title": "Blood relations and the order of inheritance",
+    "context": "The verse accepts later believers into the community and then describes precedence of blood relatives in God's book. Al-arḥām (word 11) specifies kinship; awlā (word 13) is comparative, not a proper name or a complete inheritance schedule.",
+    "sunni": "Ibn Kathīr understands the scope of the kinship expression broadly rather than as only the technical category called dhawū al-arḥām. He reports the interpretation that kinship inheritance superseded earlier arrangements based on alliance and brotherhood.",
+    "shia": "Nūr also interprets the clause in terms of inheritance precedence, treating later migrants as full participants in communal obligations and distinguishing those obligations from the law of estates.",
+    "test": "The shared interpretation of precedence is not evidence that every right is hereditary. Compare 33:6 and the explicit shares in 4:11: an additional report or legal argument is needed to move from estate rules to political or spiritual authority, or to determine the status of a particular asset.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "8:75 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura8-aya75.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "8:75 · focal commentary",
+        "url": "https://thaqalayn.com/quran/8/75"
+      }
+    ]
+  },
+  "9:100": {
+    "checked": "2027-01-02",
+    "title": "Praise with specified descriptions",
+    "context": "The passage commends the foremost among emigrants and helpers and those following them in good conduct. It precedes the distinct description of hidden hypocrisy in 9:101; neither passage lists all individuals.",
+    "sunni": "Ibn Kathīr records different early specifications of the foremost: those associated with the pledge at al-Ḥudaybiyah and those who prayed toward both directions. These are exegetical specifications rather than wording of the verse.",
+    "shia": "Nūr expounds the three described groups and cites traditions and scholarly claims concerning Khadījah and ʿAlī's precedence in embracing Islam. These personal applications go beyond the unnamed categories in the verse.",
+    "test": "The text supports praise of those described, while 9:101 distinguishes a different group. The differing tests of precedence and named applications require individual source checks. Neither universal condemnation nor an unrestricted guarantee for every person associated with the community follows from this lexical comparison.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "9:100 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura9-aya100.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "9:100 · focal commentary",
+        "url": "https://thaqalayn.com/quran/9/100"
+      }
+    ]
+  },
+  "60:8": {
+    "checked": "2027-01-02",
+    "title": "Kindness and justice without a blanket alignment",
+    "context": "The permissive clause concerns those who have not fought on account of religion or displaced the community. Verse 9 specifies contrary behaviour, so the distinction is between described actions, not merely group labels.",
+    "sunni": "Ibn Kathīr reads birr and equity as permitted toward non-hostile people and relates Asmāʾ bint Abī Bakr's question about maintaining ties with her mother.",
+    "shia": "Nūr reads the two verses together and differentiates the treatment of those who engage in religious persecution or expulsion from the permission for kindness and just dealing toward those who do not.",
+    "test": "Bukhārī 2620, through Hishām, ʿUrwah and Asmāʾ, records permission to maintain family ties; it does not name the verse as its revelatory occasion. The two commentaries' thematic agreement is not an independent route to that report. A comparison with the letter episode in 60:1 must preserve the distinct relationship and circumstances.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "60:8 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura60-aya8.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "60:8–9 · grouped commentary",
+        "url": "https://thaqalayn.com/quran/60/8"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "2620 · Hishām ibn ʿUrwah, ʿUrwah, Asmāʾ; collection attribution",
+        "url": "https://sunnah.com/bukhari:2620"
+      }
+    ]
+  }
+}

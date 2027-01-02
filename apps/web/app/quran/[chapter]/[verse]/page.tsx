@@ -1,3 +1,5 @@
+import Link from "next/link";
+import {guidedRoutesForVerse} from "../../../../lib/guided-paths";
 import {VerseJourneys} from "../../../../components/prophet-connections";
 import {notFound} from "next/navigation";
 import {chapters} from "../../../../lib/chapters";
@@ -28,9 +30,10 @@ export default async function Page(props:Props){
  const ref=book.number+":"+ayah;
  const initial=released?publicChapter(book.number,ayah):null;
  const note=notesByVerse[ref];
+ const guides=guidedRoutesForVerse(ref);
  const rows=initial?.studies.length?verseEvidence(await publicResearch(),ref):[];
  const evidence={ref,title:note?.title,count:rows.length,
-  tafsir:note||rows.length?<>{note&&<ReadTogether note={note}/>}<TafsirNotes rows={rows}/></>:null,
+  tafsir:note||rows.length?<>{note&&<ReadTogether note={note}/>}<TafsirNotes rows={rows}/>{guides.length>0&&<nav className="ve-guided" aria-label="Guided readings for this verse"><h3>Guided reading checkpoints</h3><ul>{guides.map(g=><li key={g.id}><Link href={g.href} prefetch={false}>{g.label} · {g.title} →</Link></li>)}</ul></nav>}</>:null,
   reports:rows.some(r=>r.reports.length||r.pairs.length)?<ReportNotes rows={rows}/>:null};
  return <SingleVerse evidence={evidence} journeys={<VerseJourneys verse={ref}/>} chapter={book.number} ayah={ayah} initial={initial}/>;
 }
