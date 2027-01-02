@@ -28,7 +28,7 @@ test("Eight existing Ṣaḥīfah guides have source-specific comparisons and pr
   assert.ok(c.challenge.includes(limitation),id);
   assert.ok(guidesByPerson.sajjad.includes(id),id);
  }
- assert.equal(Object.keys(closeReadings.guides).length,54);
+ assert.equal(Object.keys(closeReadings.guides).length,62);
  assert.equal(Object.keys(closeReadings.karbala).length,6);
 });
 
@@ -141,8 +141,8 @@ test("All 22 original books now have passage-specific comparisons, not a claim a
  }
  const books=researchGuides.filter(g=>g.category!=="Dua"&&g.category!=="Ziyarat");
  assert.equal(books.length,200);
- assert.equal(books.filter(g=>closeReadings.guides[g.id]).length,30);
- assert.equal(Object.keys(closeReadings.guides).length,54);
+ assert.equal(books.filter(g=>closeReadings.guides[g.id]).length,38);
+ assert.equal(Object.keys(closeReadings.guides).length,62);
  assert.match(closeReadings.guides["glimpses-musnad"].challenge,/specific chain weak/);
  assert.match(closeReadings.guides["mizan-al-hikmah"].challenge,/Neither re-publication constitutes an independent chain/);
  assert.match(closeReadings.guides["fatimah-fadak"].reading,/30:38/);
