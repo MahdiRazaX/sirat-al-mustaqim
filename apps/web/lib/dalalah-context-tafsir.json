@@ -483,5 +483,335 @@
         "url": "https://sunnah.com/bukhari:2620"
       }
     ]
+  },
+  "58:4": {
+    "checked": "2027-01-02",
+    "title": "Ordered remedies and the limit of analogy",
+    "context": "The ẓihār remedy continues from 58:3. The successive conditional clauses specify alternatives when the preceding remedy cannot be undertaken, and the prefixed lām marks the duty in each applicable clause.",
+    "sunni": "Ibn Kathīr reads the remedies in sequence and discusses the preceding cases together with a report in the two Ṣaḥīḥ collections concerning a different violation. His analogy concerns the ordered alternatives, not an assertion that the offences are identical.",
+    "shia": "Nūr discusses the consecutiveness requirement and acknowledges differences in how jurists construe it, including the Twelver view of continuity. It also treats the next remedy as conditional and relates the law to faith and accountability.",
+    "test": "Compare 5:89: shared obligation morphology and a conditional remedy do not make the two offences or their conditions interchangeable. Neither lexical comparison nor this note determines an individual's legal obligations or settles the jurisprudential differences.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "58:4 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura58-aya4.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "Vol. 18 · Sūrat al-Mujādilah 58:4",
+        "url": "https://al-islam.org/sw/node/29768"
+      }
+    ],
+    "editionNote": "Nūr read in the Al-Islam.org edition at the named verse; the alternate direct locator is retained."
+  },
+  "6:153": {
+    "checked": "2027-01-02",
+    "title": "A single path amid the adjacent commands",
+    "context": "The demonstrative in 6:153 follows the commands in 6:151–152; the singular path is contrasted with plural divergent ways. The identity of a particular guide is not supplied by the singular noun alone.",
+    "sunni": "Ibn Kathīr cites an Ibn ʿAbbās gloss about unity and the Ibn Masʿūd line-and-branches illustration. Multiple transmissions through ʿĀṣim reach Ibn Masʿūd via different pupils; the quoted judgment of al-Ḥākim and the differently transmitted Jābir material are not blanket grades for every version.",
+    "shia": "Nūr reads this as the culminating command in the preceding ethical sequence: adherence to God's path gathers together monotheism and the moral commands, in contrast to ways that lead to division.",
+    "test": "The direct commentaries support a singular normative path. Different intermediaries reaching one Companion are not separate Companion witnesses. Identifying the path specifically with an Imam requires a distinct attributed report or argument beyond the singular/plural contrast.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "6:153 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya153.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "Vol. 5 · Section 17 · 6:151–154, focal 6:153",
+        "url": "https://al-islam.org/fr/node/29394"
+      }
+    ],
+    "editionNote": "Nūr read in the Al-Islam.org edition at the named verse; the alternate direct locator is retained."
+  },
+  "24:15": {
+    "checked": "2027-01-02",
+    "title": "Hearsay is not knowledge",
+    "context": "The surrounding verses address the circulated slander introduced in 24:11. In 24:15 the contrast between receiving speech on tongues and speaking without knowledge exposes the gap between repeating a statement and verifying it.",
+    "sunni": "Ibn Kathīr relays early explanations from Mujāhid and Saʿīd about hearsay passed from one person to another. He records a reading attributed to ʿĀʾishah in al-Bukhārī, distinguishing it from the majority reading; the contextual report concerns a wife of the Prophet.",
+    "shia": "Nūr treats 24:15–18 as a sequence of failures: accepting an unverified accusation, transmitting it and treating its gravity as negligible. Its emphasis is the ethical discipline of withholding such speech.",
+    "test": "The shared condemnation of unverified transmission is directly relevant to testing competing historical reports. Neither repetition nor an exegete's attribution supplies independently checked evidence; an attributed reading variant does not establish a change to the received Quran.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "24:15 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura24-aya15.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "24:15 · focal commentary",
+        "url": "https://thaqalayn.com/quran/24/15"
+      }
+    ]
+  },
+  "33:53": {
+    "checked": "2027-01-02",
+    "title": "After the Prophet: a particular household restriction",
+    "context": "The verse regulates entry into the Prophet's homes, conduct at meals, requests addressed to his wives and their marriage after his death. The final temporal clause qualifies that particular ban.",
+    "sunni": "Ibn Kathīr connects the privacy rule to the wedding of Zaynab bint Jaḥsh through Anas and mentions ʿUmar's suggestion. He records competing reported years, including three and five AH; those attributions are not one agreed chronology.",
+    "shia": "Nūr distinguishes general permission and hospitality from the wives' particular screen and subsequent marriage obligations. It illustrates permission etiquette with a report involving the Prophet, Jābir and Fāṭimah; that is a secondary attribution here, not a separately graded chain.",
+    "test": "The exact Anas account in al-Bukhārī 4791 (book 65, report 313) confirms the wedding context within that Sunni collection, not a date or a separate witness to Ibn Kathīr's citation. The temporal wording does not appoint a successor; that question requires its own textual and historical argument.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "33:53 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya53.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "33:53 · focal commentary",
+        "url": "https://thaqalayn.com/quran/33/53"
+      },
+      {
+        "name": "Ṣaḥīḥ al-Bukhārī · Arabic and English",
+        "locator": "4791 · book 65, report 313 · Anas b. Mālik",
+        "url": "https://sunnah.com/bukhari/65/313"
+      }
+    ],
+    "editionNote": "Parallel checked: Ṣaḥīḥ al-Bukhārī 4791, book 65, hadith 313 (https://sunnah.com/bukhari/65/313), Anas through Abū Mijlaz, Sulaymān al-Taymī and Muʿtamir. Collection attribution, not a fresh chain grade."
+  },
+  "11:114": {
+    "checked": "2027-01-02",
+    "title": "Prayer and repair across distinct time expressions",
+    "context": "The command locates prayer at the two ends of the day and portions of the night, then connects good actions with the removal of wrongs. The phrase is not an enumerated list of all daily prayer times.",
+    "sunni": "Ibn Kathīr records several identifications of the time expressions, including differences over the afternoon and evening prayers, and considers whether the verse preceded the full five-prayer obligation. He also discusses reports of prayer and forgiveness.",
+    "shia": "Nūr reads the two expressions as morning and evening and places the night prayer in the following clause, while directing readers to other verses for midday and afternoon. Its discussion also emphasizes moral restoration.",
+    "test": "The two readings differ in mapping the time expressions. Compare the Quran's other prayer-time passages and independently evaluated practice reports before drawing a legal schedule; neither the number of nouns nor the lexical context alone resolves Sunni–Twelver practice.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "11:114 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura11-aya114.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "11:114 · focal commentary",
+        "url": "https://thaqalayn.com/quran/11/114"
+      }
+    ]
+  },
+  "39:54": {
+    "checked": "2027-01-02",
+    "title": "Returning in action, not merely expecting pardon",
+    "context": "Following the assurance of mercy at 39:53, imperatives to turn back and submit precede a warning about the arrival of judgment. The sequence qualifies hope with responsive conduct.",
+    "sunni": "Ibn Kathīr reads the verse as an urgent return to God through repentance and submission before punishment arrives, connecting the instruction to the chance to rectify conduct.",
+    "shia": "Nūr also treats repentance and submission as the active response to the preceding assurance of mercy, distinguishing a change of life from mere confidence that one will be forgiven.",
+    "test": "The adjacent verses complement rather than cancel each other: 39:53 supplies hope and 39:54 commands returning. This lexical parallel illuminates responsive obedience without establishing a named representative or eliminating duties owed to others.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "39:54 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura39-aya54.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "39:54 · focal commentary",
+        "url": "https://thaqalayn.com/quran/39/54"
+      }
+    ]
+  },
+  "6:130": {
+    "checked": "2027-01-02",
+    "title": "A collective address and its limits",
+    "context": "The question addresses jinn and humans together at judgment. Their reply uses anfusinā after a preposition, and the collective address leaves open how a duty is distributed among its members.",
+    "sunni": "Ibn Kathīr disputes the inference that the collective wording proves prophets arose from both groups. He records al-Ḍaḥḥāk's differing view and an Ibn ʿAbbās distinction between human messengers and jinn warners.",
+    "shia": "Nūr likewise prefers human prophets while treating the address as including both groups, and refers to an Ibn ʿAbbās attribution concerning communication with the jinn. This is not an independently inspected chain.",
+    "test": "A plural of nafs can refer to a collective of distinct beings, as it does here. The overlapping Ibn ʿAbbās attribution is not independent confirmation. This lexical control cannot identify the historical referents or the rank of a particular person in 3:61.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "6:130 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya130.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "6:130 · focal commentary",
+        "url": "https://thaqalayn.com/quran/6/130"
+      }
+    ]
+  },
+  "7:23": {
+    "checked": "2027-01-02",
+    "title": "Two speakers make a collective admission",
+    "context": "The dual verb qālā identifies two speakers, while anfusanā is the accusative object with a collective first-person possessive suffix. Its function is to say whom the speakers wronged.",
+    "sunni": "Ibn Kathīr cites al-Ḍaḥḥāk's identification of the admission with the words Adam received in 2:37. That links the request for mercy to the earlier account of repentance.",
+    "shia": "Nūr interprets Adam and Eve's admission in terms of a forfeited benefit and failure to follow a recommended action, rather than treating it as proof of a punishable prophetic offence.",
+    "test": "Both commentaries explain the admission in the immediate narrative, but the theological nature of the act remains a separate question. Two distinct persons can use the plural of nafs; this does not establish identical rank or identify participants in an unrelated verse.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "7:23 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura7-aya23.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "7:23 · focal commentary",
+        "url": "https://thaqalayn.com/quran/7/23"
+      }
+    ]
+  },
+  "24:61": {
+    "checked": "2027-01-02",
+    "title": "Greeting one's people as greeting oneself",
+    "context": "The verse names households and shared meals, then directs those entering houses to greet anfusikum. The same plural possessive form occurs in the earlier permissive clause, but its role in each phrase differs.",
+    "sunni": "Ibn Kathīr records alternate grounds for removing hesitation about meals, including concerns about eating with disabled people. He transmits Mujāhid's and Qatādah's explanations of greeting one's family and the salutation when a house is empty.",
+    "shia": "Nūr situates the permission in the preceding privacy rules, and cites two attributed explanations from Imam al-Bāqir: the household returns a greeting and an empty home has a distinct salutation. These are cited by the commentary; their chains have not been separately graded here.",
+    "test": "The phrase illustrates how addressing another member of a social group can be described with a reflexive collective. It does not make the individuals ontologically identical. Similar food and greeting explanations in later commentaries must not be counted as independent early witnesses.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "24:61 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura24-aya61.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "24:61 · focal commentary",
+        "url": "https://thaqalayn.com/quran/24/61"
+      }
+    ]
+  },
+  "9:71": {
+    "checked": "2027-01-02",
+    "title": "Reciprocal solidarity and concrete duties",
+    "context": "The contrast with the description of hypocrites in 9:67 is followed by a reciprocal expression, believing men and women being awliyāʾ of one another. The following duties specify manifestations of that relationship.",
+    "sunni": "Ibn Kathīr explains the reciprocal relationship as mutual aid and strengthening, citing familiar Sunni reports comparing the faithful to a building and to a single body. The verse continues with acts of worship and obedience.",
+    "shia": "Nūr similarly expounds mutual guardianship through five practical obligations, contrasting them with the preceding portrait of hypocrites. Support of others through almsgiving is one part of that contrast.",
+    "test": "The reciprocal syntax is a strong lexical control for walāyah as solidarity, not proof that every context of walī has the same sense. A singular or qualified relationship such as 5:55 requires attention to its own grammar and reported circumstances.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "9:71 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura9-aya71.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "9:71 · focal commentary",
+        "url": "https://thaqalayn.com/quran/9/71"
+      }
+    ]
+  },
+  "47:11": {
+    "checked": "2027-01-02",
+    "title": "Divine protection and the preceding consequence",
+    "context": "The demonstrative connects the previous verse's consequence to a contrast: God is mawlā of believers, and disbelievers lack such a protector. The verse identifies its own referent explicitly.",
+    "sunni": "Ibn Kathīr illustrates the contrast with the reported exchange at Uḥud in which the believers affirm God's protection in response to their opponents. It is an example of how he understands mawlā in this passage.",
+    "shia": "Nūr reads 47:11 back to 47:10 and treats divine support as linked with faith and commitment to God's religion, rather than the apparent effectiveness of worldly patrons.",
+    "test": "Both commentaries construe divine support as the immediate theme. The reference to God here constrains this instance of mawlā, not every use in human relationships; compare the wording and circumstances of each Ghadīr witness separately.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "47:11 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura47-aya11.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "Vol. 17 · Sūrat Muḥammad · 47:11",
+        "url": "https://al-islam.org/book/export/html/29731"
+      }
+    ],
+    "editionNote": "Nūr read in the Al-Islam.org edition at the named verse; the alternate direct locator is retained."
+  },
+  "8:40": {
+    "checked": "2027-01-02",
+    "title": "Mawlā alongside the helper",
+    "context": "Following the command in 8:39, the response to continued opposition is assurance of God's protection. Mawlākum is coordinated in the concluding praise with naṣīr, a term of assistance.",
+    "sunni": "Ibn Kathīr explains God as both master and supporter in the face of continued opposition. The commentary includes a historical account transmitted through ʿUrwah concerning the early community's persecution.",
+    "shia": "Nūr emphasizes God's continuing protection for those following obedience even if the opponents turn away. Its reading focuses on divine aid rather than a human succession claim.",
+    "test": "The adjacent term naṣīr explains why help is central to these commentaries without requiring mawlā to be identical to it in every application. Using this verse to settle a human authority dispute would require arguments from the focal wording and independently examined reports.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "8:40 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura8-aya40.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "8:40 · focal commentary",
+        "url": "https://thaqalayn.com/quran/8/40"
+      }
+    ]
+  },
+  "6:165": {
+    "checked": "2027-01-02",
+    "title": "Successive generations and differentiated responsibilities",
+    "context": "The closing verse of Sūrat al-Anʿām applies the plural khalāʾif to its audience and links differing degrees to testing. The expression is broader than a specific individual's appointment.",
+    "sunni": "Ibn Kathīr interprets the term as successive generations inhabiting the earth and refers to Ibn Zayd and parallel verses. He explains the differences among people as part of the test of what they receive.",
+    "shia": "Nūr emphasizes human stewardship and the purpose of differing talents and abilities. It explicitly distinguishes differences arising from exploitation and wrongdoing from those arising through creation.",
+    "test": "The readings overlap in responsibility but differ in emphasis on succession and stewardship. Neither the plural label nor the fact of different degrees identifies a particular political office or excuses injustice. Compare 2:30 and actual appointment reports on their own terms.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "6:165 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya165.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "6:165 · focal commentary",
+        "url": "https://thaqalayn.com/quran/6/165"
+      }
+    ]
+  },
+  "2:22": {
+    "checked": "2027-01-02",
+    "title": "Making the earth habitable",
+    "context": "The relative clause continues the call to worship in 2:21 and describes what God made for humanity. Jaʿala in this construction describes provision of a habitable earth, not appointment to a named office.",
+    "sunni": "Ibn Kathīr reads the provision of earth, sky and sustenance as a reason for worshipping the Creator alone. He cites parallel wording in 40:64 and a report attributed to Ibn Masʿūd about associating rivals with God.",
+    "shia": "Nūr explains the earth's suitability for human life and cites an attributed explanation from Imam ʿAlī ibn al-Ḥusayn about habitable conditions. Its reported statement and the commentary's modern physical illustrations are distinct from the Quran wording.",
+    "test": "The verb's construction and objects control its meaning rather than its root alone. Neither this occurrence nor the attributed explanation establishes an appointment formula; questions about cosmology or the report's chain would require separate evidence.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "2:22 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya22.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "2:22 · focal commentary",
+        "url": "https://thaqalayn.com/quran/2/22"
+      }
+    ]
+  },
+  "28:41": {
+    "checked": "2027-01-02",
+    "title": "Leadership can direct away from guidance",
+    "context": "The preceding account concerns Pharaoh and his followers; the plural aʾimmah in 28:41 is qualified by what they invite others toward. The same root used of guidance elsewhere can describe its opposite here.",
+    "sunni": "Ibn Kathīr understands these as exemplars for those who follow their rejection of the messengers. The verse denies them support at judgment rather than conferring a praiseworthy rank.",
+    "shia": "Nūr, reading verses 41–42 together, treats their misguiding leadership as a consequence of their choices under God's order, not divine approval. It contrasts 21:73 and cites a distinction attributed to Imam al-Ṣādiq without establishing its chain here.",
+    "test": "The designation alone does not guarantee righteousness: the qualifying invitation and conduct matter. The Twelver argument for guided leaders must therefore be evaluated through its distinct positive criteria, reports and historical identifications, not the presence of the root alone.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "28:41 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura28-aya41.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "Vol. 13 · Section 4 · 28:41–42",
+        "url": "https://al-islam.org/enlightening-commentary-light-holy-quran-vol-13/section-4-moses-commissioned-apostleship"
+      }
+    ],
+    "editionNote": "Nūr read in the Al-Islam.org edition at the named verse; the alternate direct locator is retained."
+  },
+  "11:17": {
+    "checked": "2027-01-02",
+    "title": "A guiding book and a disputed witness",
+    "context": "The book of Moses is described as imām and mercy; a separate earlier clause concerns a witness from Him. The grammatical referent of the title and the identity of the witness are different questions.",
+    "sunni": "Ibn Kathīr reads the Torah as guidance for its community and reports Gabriel and Muhammad as explanations of the witness, considering those close in meaning. He expressly rejects the attribution to ʿAlī as insufficiently established.",
+    "shia": "Nūr reads Muhammad as the bearer of clear evidence, identifies ʿAlī as the witness and regards the earlier Torah as corroboration. These are the commentator's specific identifications, not names supplied by the verse itself.",
+    "test": "Both treat the earlier book as guidance; they substantively disagree about the witness. The title applied to a book shows lexical range, while the ʿAlī identification requires separate evaluation of its early transmissions. The disagreements are alternative readings, not mutually confirming independent reports.",
+    "sources": [
+      {
+        "name": "Ibn Kathīr · Arabic (KSU)",
+        "locator": "11:17 · focal commentary",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura11-aya17.html"
+      },
+      {
+        "name": "Nūr al-Qurʾān · English commentary",
+        "locator": "11:17 · focal commentary",
+        "url": "https://thaqalayn.com/quran/11/17"
+      }
+    ]
   }
 }

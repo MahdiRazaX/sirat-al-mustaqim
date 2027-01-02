@@ -20,7 +20,7 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  assert.equal(new Set(rows.map(r=>r.ref)).size,rows.length);
  assert.equal(rows.flatMap(r=>r.questions).length,100);
  assert.equal(rows.filter(r=>r.questions.length).length,82);
- assert.equal(rows.filter(r=>r.note).length,411);
+ assert.equal(rows.filter(r=>r.note).length,427);
  assert.equal(rows.flatMap(r=>r.readings.filter(t=>t.verses[0]===r.ref)).length,studies.length);
  for(const r of rows){
   assert.ok(r.a>=1&&r.a<=chapters[r.s-1].ayahCount,r.ref);
@@ -28,9 +28,9 @@ test("the tafsir index counts each focal verse once and distinguishes related pa
  }
  for(const [verse,item] of Object.entries(notesByVerse)){
   assert.ok(item.sunni&&item.shia&&item.test&&item.context&&item.title);
-  const pairOnly=new Set(["2:2","3:1","31:1","42:2","2:4","28:7","7:69","7:73","7:82","11:71","12:86","12:4","21:83","7:85","21:85","38:23","27:19","37:125","6:86","19:25","27:32","2:259","18:95","18:35","28:77","105:1","85:7","36:20","7:164","16:90","11:73","59:7","15:9","4:46","16:125","8:61","3:169","48:18","37:102","37:107","3:123","8:9","2:251","5:27","6:87","7:124","7:125","7:126","11:54","11:55","11:56","11:84","11:85","19:3","21:84","27:18","37:112","37:123","37:130","66:10","73:2","91:12","91:13","91:14","2:283","4:25","6:128","8:1","65:6","7:188","4:158","33:4","4:98","5:2","4:69","50:16","17:24","4:23","4:11","69:45","3:101","8:75","9:100"]);
+  const pairOnly=new Set(["58:4","6:153","24:15","11:114","39:54","6:130","7:23","24:61","9:71","47:11","8:40","6:165","2:22","28:41","11:17","2:2","3:1","31:1","42:2","2:4","28:7","7:69","7:73","7:82","11:71","12:86","12:4","21:83","7:85","21:85","38:23","27:19","37:125","6:86","19:25","27:32","2:259","18:95","18:35","28:77","105:1","85:7","36:20","7:164","16:90","11:73","59:7","15:9","4:46","16:125","8:61","3:169","48:18","37:102","37:107","3:123","8:9","2:251","5:27","6:87","7:124","7:125","7:126","11:54","11:55","11:56","11:84","11:85","19:3","21:84","27:18","37:112","37:123","37:130","66:10","73:2","91:12","91:13","91:14","2:283","4:25","6:128","8:1","65:6","7:188","4:158","33:4","4:98","5:2","4:69","50:16","17:24","4:23","4:11","69:45","3:101","8:75","9:100"]);
   assert.ok(item.sources.length>=(pairOnly.has(verse)?2:3),verse); // Do not pad a direct comparison with an unrelated report.
-  const arabicKsu=new Set(["2:283", "4:25", "6:128", "8:1", "65:6", "7:188", "4:158", "33:4", "4:98", "5:2", "4:69", "50:16", "17:24", "4:23", "4:11", "69:45", "3:101", "8:75", "9:100", "60:8"]);
+  const arabicKsu=new Set(["58:4","6:153","24:15","33:53","11:114","39:54","6:130","7:23","24:61","9:71","47:11","8:40","6:165","2:22","28:41","11:17","2:283", "4:25", "6:128", "8:1", "65:6", "7:188", "4:158", "33:4", "4:98", "5:2", "4:69", "50:16", "17:24", "4:23", "4:11", "69:45", "3:101", "8:75", "9:100", "60:8"]);
   assert.equal(new URL(item.sources[0].url).hostname,verse==="21:86"?"almiras.org":arabicKsu.has(verse)?"quran.ksu.edu.sa":"quran.com");
   assert.ok(new URL(item.sources[1].url).hostname==="al-islam.org" || (verse==="19:14"&&item.sources[1].url==="https://thaqalayn.com/quran/19/15") || (verse==="19:3"&&item.sources[1].url==="https://thaqalayn.com/quran/19/2") || (verse==="38:48"&&item.sources[1].url==="https://thaqalayn.com/quran/38/47") || item.sources[1].url==="https://thaqalayn.com/quran/"+verse.replace(":","/"),verse);
   for(const link of item.sources)assert.ok(link.name&&link.locator&&new URL(link.url).protocol==="https:");

@@ -16,7 +16,7 @@ const cases=[
  ["19:87","https://najafdesertlibrary.com/book/بحار-الأنوار/v/92/p/339","do not establish a textual change"]
 ] as const;
 test("Twelve further verse readings distinguish direct commentaries, application and transmission boundaries",()=>{
- assert.equal(Object.keys(notesByVerse).length,411);
+ assert.equal(Object.keys(notesByVerse).length,427);
  for(const [v,source,phrase] of cases){
   const n=notesByVerse[v];assert.ok(n,v);
   assert.equal(n.sources[0].url,"https://quran.com/"+v+"/tafsirs/en-tafisr-ibn-kathir");

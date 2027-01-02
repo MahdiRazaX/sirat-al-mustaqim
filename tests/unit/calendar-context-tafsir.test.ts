@@ -7,7 +7,7 @@ test("All 76 distinct calendar verse links resolve to one standalone reading, wi
  const refs=new Set(observances.flatMap(o=>o.verses??[]));
  assert.equal(refs.size,76);
  assert.equal(Object.keys(newNotes).length,29);
- assert.equal(Object.keys(notesByVerse).length,411);
+ assert.equal(Object.keys(notesByVerse).length,427);
  const index=verseIndex();
  for(const o of observances)for(const ref of o.verses??[]){
    assert.equal(index.filter(x=>x.ref===ref&&x.note).length,1,ref);
