@@ -23,15 +23,23 @@ const cases=[
  ["qurashi-hasan", "https://babelmadina.com/livre/irshad/124", "not the wording of the actual agreement", "49:9"],
  ["qurashi-zayn", "https://thaqalayn.com/hadith/2/1/32/2", "does not identify the audience or date", "16:125"],
  ["nahj-sermon-three", "https://sunnah.com/muslim:1823a", "not proof that everyone accepted", "42:38"],
+ ["kermani-light", "https://thaqalayn.com/hadith/1/4/13/1", "one exclusive mapping", "64:8"],
+ ["pooya-revelation", "https://sunnah.com/bukhari:2", "A shared verb does not equal a shared office", "16:68"],
+ ["foroutan-prophethood", "https://thaqalayn.com/hadith/1/4/3/2", "majhūl", "42:51"],
+ ["jafri-reason", "https://sunnah.com/bukhari:2", "not empirical proof", "2:3"],
+ ["haqq-knowledge", "https://quran.com/26:193/tafsirs/en-tafisr-ibn-kathir", "without specifying a physical mechanism", "26:193"],
+ ["pooya-unseen", "https://sunnah.com/bukhari:50", "not possession", "6:59"],
+ ["golpaygani-unseen", "https://thaqalayn.com/hadith/39/2/31/19", "not two independent witnesses", "2:3"],
+ ["mutahhari-unseen", "https://thaqalayn.com/hadith/2/1/14/5", "does not establish identical doctrines", "49:14"],
 ] as const;
 
 for(const width of [390,1440]){
  test("expanded book close readings, cited reports and reader backlinks at "+width,async({page})=>{
   await page.setViewportSize({width,height:855});
-  test.setTimeout(150000);
+  test.setTimeout(210000);
   await page.goto("/turath/books/?review=compared");
-  await expect(page.getByLabel("Book comparison coverage")).toContainText("46 of 100 original and expanded book guides");
-  await expect(page.locator(".tc-card")).toHaveCount(46);
+  await expect(page.getByLabel("Book comparison coverage")).toContainText("54 of 100 original and expanded book guides");
+  await expect(page.locator(".tc-card")).toHaveCount(54);
   for(const [id,url,phrase,verse] of cases){
    await page.goto("/turath/reading/"+id+"/");
    const c=page.locator(".passage-comparison");

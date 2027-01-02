@@ -2727,6 +2727,335 @@
           "url": "https://sunnah.com/bukhari:3700"
         }
       ]
+    },
+    "kermani-light": {
+      "title": "What can two uses of light establish?",
+      "reading": "Kermani distinguishes the revealed light of 64:8 from the parable of 24:35 and discusses applications to the Prophetic household. Ibn Kathīr treats the light sent down in 64:8 as revelation; his reading of the lamp in 24:35 includes faith and the Quran. Nūr discusses guidance and reports applications to the Imams. In al-Kāfī 1/4/13/1 Abū Khālid al-Kābulī asks al-Bāqir about 64:8, and the answer identifies the Imams with the light. The Arabic quotation identifies 64:8 even though the digital English link points elsewhere. Al-Kāfī 1/4/13/5 gives a different mapping of lamp, glass and niche, attributed to al-Ṣādiq.",
+      "challenge": "The parable does not by itself establish one exclusive mapping or a physical form of divine light. Al-Majlisī's Mirʾāt 2/352 records a weak judgment according to the common opinion for the first route; the grading of the second and the full collation of Kermani's cited reports remain open. Several applications of the same metaphor are not automatically independent confirmations.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Azizullah Afshar Kermani · Message of Thaqalayn 14, no. 2 (2013) · Jabir Chandoo translation · Al-Islam.org",
+          "locator": "Opening discussion of light · compare 24:35 with 64:8",
+          "url": "https://al-islam.org/message-thaqalayn/vol-14-no-2-summer-2013/probe-meaning-light-quran-hadith-kermani/probe-meaning"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 64:8 · the revealed Quran",
+          "url": "https://quran.com/64:8/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 64:8 · reported application to the Imams",
+          "url": "https://thaqalayn.com/quran/64/8"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 24:35 · faith and the Quran in the parable",
+          "url": "https://quran.com/24:35/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 24:35 · the parable and reported applications",
+          "url": "https://thaqalayn.com/quran/24/35"
+        },
+        {
+          "name": "Thaqalayn · Arabic and English",
+          "locator": "Al-Kāfī, book 4, chapter 13, report 1 · Abū Khālid from al-Bāqir; Mirʾāt 2/352",
+          "url": "https://thaqalayn.com/hadith/1/4/13/1"
+        },
+        {
+          "name": "Thaqalayn · Arabic and English",
+          "locator": "Al-Kāfī, book 4, chapter 13, report 5 · distinct mapping attributed to al-Ṣādiq",
+          "url": "https://thaqalayn.com/hadith/1/4/13/5"
+        }
+      ]
+    },
+    "pooya-revelation": {
+      "title": "Does the verb waḥy always mean prophetic revelation?",
+      "reading": "Pooya's chapter distinguishes the bee's guidance (16:68), the mother's instruction (28:7), the sense of right and wrong (91:8) and hostile prompting (6:121). Ibn Kathīr describes the guidance of the bee as an inspired disposition. Nūr distinguishes the broader uses of waḥy from the revelation entrusted to a messenger; the instruction to Moses's mother has a particular human addressee and purpose. In Bukhārī 2 ʿĀʾishah transmits the Prophet's account of distinct experiences of revelation.",
+      "challenge": "A shared verb does not equal a shared office. The bee passage does not establish animal prophethood, and the mother's instruction does not establish that a later claim of inspiration is true. The report is a separately attributed account of prophetic experience, not a chain for Pooya's philosophical argument.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Mirza Mahdi Pooya · English edition · Al-Islam.org",
+          "locator": "Chapter 3 · passage citing 16:68 on the bee",
+          "url": "https://al-islam.org/essence-holy-quran-eternal-light-mirza-mahdi-pooya/chapter-3-revelation"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 16:68 · inspiration in the bee",
+          "url": "https://quran.com/16:68/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 16:68 · broader use of revelation language",
+          "url": "https://thaqalayn.com/quran/16/68"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 28:7 · the command to Moses's mother",
+          "url": "https://quran.com/28:7/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 28:7 · inspiration to the mother of Moses",
+          "url": "https://thaqalayn.com/quran/28/7"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+          "locator": "Beginning of Revelation, report 2 · ʿĀʾishah on forms of revelation",
+          "url": "https://sunnah.com/bukhari:2"
+        }
+      ]
+    },
+    "foroutan-prophethood": {
+      "title": "What distinguishes created guidance from a message?",
+      "reading": "Foroutan describes the bee's disposition and the particular instruction to Moses's mother before contrasting the manners of revelation in 42:51. Ibn Kathīr distinguishes inspiration into the heart, speech behind a veil and delivery by a messenger. Nūr distinguishes legislative revelation from other divine guidance. Bukhārī 2 reports the Prophet's experience through ʿĀʾishah. Al-Kāfī 1/4/3/2 attributes to al-Riḍā a distinction between the messenger who sees and hears and the Imam who hears without seeing the angel.",
+      "challenge": "The report is an attributed explanation of the Imam's office, not independent authentication of every claim to inspiration. Al-Majlisī identifies this route as majhūl in Mirʾāt 2/288; al-Behbūdī has not selected it in the displayed edition. The Sunni account of the Prophet's experience does not establish a subsequent Imam's office.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Behrouz Foroutan · English edition · Al-Islam.org",
+          "locator": "Chapter 3 · discussion of inspiration in animals and the bee",
+          "url": "https://al-islam.org/introduction-quranic-theology-behrouz-foroutan/chapter-3-prophethood"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 16:68 · the bee's disposition",
+          "url": "https://quran.com/16:68/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 16:68 · non-legislative guidance",
+          "url": "https://thaqalayn.com/quran/16/68"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 42:51 · three manners of revelation",
+          "url": "https://quran.com/42:51/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 42:51 · distinction between varieties of divine communication",
+          "url": "https://thaqalayn.com/quran/42/51"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+          "locator": "Beginning of Revelation, report 2 · prophetic experience",
+          "url": "https://sunnah.com/bukhari:2"
+        },
+        {
+          "name": "Thaqalayn · Arabic and English",
+          "locator": "Al-Kāfī, book 4, chapter 3, report 2 · al-Ḥasan ibn al-ʿAbbās al-Maʿrūfī from al-Riḍā; Mirʾāt 2/288",
+          "url": "https://thaqalayn.com/hadith/1/4/3/2"
+        }
+      ]
+    },
+    "jafri-reason": {
+      "title": "Can private certainty become evidence for another reader?",
+      "reading": "Jafri's chapter contrasts acquired knowledge and knowledge by presence, grouping intuition, vision, unveiling and revelation under the latter. The Quran's categories of divine communication in 42:51 are not merely categories of human confidence. Ibn Kathīr and Nūr each distinguish the modes of address. Bukhārī 2 preserves an account of the Prophet's experience; al-Kāfī 1/4/3/2 offers a distinct report attributed to al-Riḍā about the Imam and messenger. The two reports describe different addressees.",
+      "challenge": "An epistemological classification is not empirical proof of a particular experience. Both direct commentaries on 2:3 discuss faith in the unseen; neither makes subjective confidence a sufficient demonstration that God has communicated with an individual. The al-Kāfī route is majhūl according to al-Majlisī, Mirʾāt 2/288.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Syed Hasan Raza Jafri · English edition · Al-Islam.org",
+          "locator": "Chapter 11 · discussion of intuition, spiritual vision and revelation",
+          "url": "https://al-islam.org/god-and-god-science-syed-hasan-raza-jafri/chapter-11-reason-vs-revelation"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 42:51 · modes of divine communication",
+          "url": "https://quran.com/42:51/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 42:51 · forms of revelation",
+          "url": "https://thaqalayn.com/quran/42/51"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 2:3 · faith in the unseen",
+          "url": "https://quran.com/2:3/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 2:3 · general faith and attributed application",
+          "url": "https://thaqalayn.com/quran/2/3"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+          "locator": "Beginning of Revelation, report 2 · ʿĀʾishah",
+          "url": "https://sunnah.com/bukhari:2"
+        },
+        {
+          "name": "Thaqalayn · Arabic and English",
+          "locator": "Al-Kāfī, book 4, chapter 3, report 2 · attributed to al-Riḍā; Mirʾāt 2/288",
+          "url": "https://thaqalayn.com/hadith/1/4/3/2"
+        }
+      ]
+    },
+    "haqq-knowledge": {
+      "title": "Does delivery by an angel explain the mechanism of revelation?",
+      "reading": "Al-Haqq compares accounts that emphasize the recipient's inner experience with accounts that emphasize external angelic agency. The Quran in 26:192–194 attributes the message to the Lord and its delivery to the trusted spirit upon the Prophet's heart. Ibn Kathīr identifies the spirit as Gabriel; Nūr discusses these verses together as revelation. Bukhārī 2 describes variations in prophetic experience, including the angel appearing in human form. Al-Kāfī 1/4/3/2 describes a difference between messenger and Imam.",
+      "challenge": "The article is an analysis of epistemology, not an independent report of an encounter. The Quran identifies the source, messenger and recipient without specifying a physical mechanism. Al-Majlisī's majhūl judgment (Mirʾāt 2/288) limits the weight of the cited al-Kāfī route; the two attributed accounts cannot settle every philosophical theory.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Jalal al-Haqq · Al-Tawhid 4, no. 2 · Al-Islam.org",
+          "locator": "Discussion of revelation and the angelic messenger",
+          "url": "https://al-islam.org/al-tawhid/vol-4-no-2/epistemology-prophethood-islam-jalal-al-haqq/epistemology-prophethood-islam"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 26:193 · the trusted spirit as Gabriel",
+          "url": "https://quran.com/26:193/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 26:193 · revelation in 26:192–196",
+          "url": "https://thaqalayn.com/quran/26/193"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 42:51 · the modes of address",
+          "url": "https://quran.com/42:51/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 42:51 · distinctions among divine communication",
+          "url": "https://thaqalayn.com/quran/42/51"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+          "locator": "Beginning of Revelation, report 2 · reported modes of experience",
+          "url": "https://sunnah.com/bukhari:2"
+        },
+        {
+          "name": "Thaqalayn · Arabic and English",
+          "locator": "Al-Kāfī, book 4, chapter 3, report 2 · al-Riḍā; Mirʾāt 2/288",
+          "url": "https://thaqalayn.com/hadith/1/4/3/2"
+        }
+      ]
+    },
+    "pooya-unseen": {
+      "title": "Does belief in the unseen grant knowledge of it?",
+      "reading": "Pooya opens the appendix with 2:3 and argues that ordinary sensation is not the limit of reality. The author also makes particular claims about invisible realms and the Twelfth Imam; these require their own evidence. Ibn Kathīr reads 2:3 as general faith, while Nūr includes reported applications to the Mahdi. Both commentaries on 6:59 link the hidden keys to God's knowledge. Bukhārī 50 attributes to Abū Hurayrah the account distinguishing faith, Islam and excellence and leaving the Hour unknown.",
+      "challenge": "Belief in the unseen is not possession of God's knowledge of it. The book's claims about particular invisible realities are not empirical proof nor does the general verse directly name a later individual. The shared Sunni witness establishes a distinct proposition about faith rather than the individual identity or existence of an Imam.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Mirza Mahdi Pooya · English edition · Al-Islam.org",
+          "locator": "Appendix 1 · The Invisible World · opening passage",
+          "url": "https://al-islam.org/fundamentals-islam-mirza-mahdi-pooya/appendix-1-invisible-world"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 2:3 · faith in the unseen",
+          "url": "https://quran.com/2:3/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 2:3 · general meaning and particular applications",
+          "url": "https://thaqalayn.com/quran/2/3"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 6:59 · the keys of the unseen",
+          "url": "https://quran.com/6:59/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 6:59 · the scope of God's knowledge",
+          "url": "https://thaqalayn.com/quran/6/59"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+          "locator": "Book of Faith, report 50 · Abū Hurayrah, faith and the Hour",
+          "url": "https://sunnah.com/bukhari:50"
+        }
+      ]
+    },
+    "golpaygani-unseen": {
+      "title": "One application or the entire meaning of the unseen?",
+      "reading": "Golpāygānī's first item in Section One (no. 310) cites Kamāl al-Dīn, vol. 2, ch. 33, p. 340, no. 19 and the following annotation distinguishes a general meaning from a particular instance. Thaqalayn 39/2/31/19 and 39/1/5/2 share Dāwūd ibn Kathīr al-Riqqī from al-Ṣādiq and the compiler-side transmission; the modern English book prints Muḥammad ibn ʿAbd al-ʿAzīz where the displayed Arabic has ʿUmar ibn ʿAbd al-ʿAzīz. The nearby 39/1/5/3 uses the route through Yaḥyā ibn Abī al-Qāsim and expresses a related application differently. Ibn Kathīr gives a general reading of 2:3; Nūr includes the reported Mahdi application.",
+      "challenge": "A repeated shared route is not two independent witnesses. The name discrepancy requires collation of printed witnesses, not speculation about textual alteration or motive. The digital report records do not display an individual grade. Applying a general expression to a hidden proof does not, by itself, establish the date of a birth or exclusive semantics.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Luṭfullāh Ṣāfī Golpāygānī · Volume 2 · English edition · Al-Islam.org",
+          "locator": "Section One · item 1 · citation of 2:3 and its annotations",
+          "url": "https://al-islam.org/selected-narrations-about-twelfth-imam-volume-2-lutfullah-safi-golpaygani/section-one"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 2:3 · general faith in the unseen",
+          "url": "https://quran.com/2:3/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 2:3 · general meaning and Mahdi application",
+          "url": "https://thaqalayn.com/quran/2/3"
+        },
+        {
+          "name": "Thaqalayn · Arabic and English",
+          "locator": "Kamāl al-Dīn, vol. 2, digital chapter 31, report 19 · Dāwūd al-Riqqī",
+          "url": "https://thaqalayn.com/hadith/39/2/31/19"
+        },
+        {
+          "name": "Thaqalayn · Arabic and English",
+          "locator": "Kamāl al-Dīn, vol. 1, digital chapter 5, report 2 · repeated Dāwūd route",
+          "url": "https://thaqalayn.com/hadith/39/1/5/2"
+        },
+        {
+          "name": "Thaqalayn · Arabic and English",
+          "locator": "Kamāl al-Dīn, vol. 1, digital chapter 5, report 3 · Yaḥyā ibn Abī al-Qāsim",
+          "url": "https://thaqalayn.com/hadith/39/1/5/3"
+        }
+      ]
+    },
+    "mutahhari-unseen": {
+      "title": "Can outward submission establish inward faith?",
+      "reading": "Muṭahharī begins his discourse by contrasting the Bedouins' outward submission in 49:14 with faith in the unseen in 2:3. Ibn Kathīr discusses the distinction between outward Islam and inward belief; Nūr stresses that faith must enter the heart. Bukhārī 50, through Abū Hurayrah, distinguishes faith, Islam and excellence. In al-Kāfī 2/1/14/5 Abū Baṣīr transmits from al-Bāqir a distinction referencing 49:14. Al-Majlisī describes the route as muwaththaq resembling ṣaḥīḥ (Mirʾāt 7/126).",
+      "challenge": "The shared distinction does not establish identical doctrines; the two reports have different witnesses and settings. The verse does not permit a reader to judge an individual's hidden faith solely from outward status. Al-Behbūdī's absence of selection in the displayed edition is not a second named negative grade.",
+      "reviewedOn": "1 January 2027",
+      "sources": [
+        {
+          "name": "Murtaḍā Muṭahharī · English edition · Al-Islam.org",
+          "locator": "Discourse 12 · opening comparison of belief and submission",
+          "url": "https://al-islam.org/spiritual-discourses-murtadha-mutahhari/discourse-12-belief-unseen"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 49:14 · outward Islam and inward belief",
+          "url": "https://quran.com/49:14/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 49:14 · faith entering the heart",
+          "url": "https://thaqalayn.com/quran/49/14"
+        },
+        {
+          "name": "Ibn Kathīr · abridged English tafsir",
+          "locator": "Quran.com · 2:3 · faith in the unseen",
+          "url": "https://quran.com/2:3/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "name": "Nūr al-Qurʾān · An Enlightening Commentary",
+          "locator": "Thaqalayn · 2:3 · faith and its manifestations",
+          "url": "https://thaqalayn.com/quran/2/3"
+        },
+        {
+          "name": "Ṣaḥīḥ al-Bukhārī · Sunnah.com",
+          "locator": "Book of Faith, report 50 · Abū Hurayrah on faith, Islam and excellence",
+          "url": "https://sunnah.com/bukhari:50"
+        },
+        {
+          "name": "Thaqalayn · Arabic and English",
+          "locator": "Al-Kāfī, book 1, chapter 14, report 5 · Abū Baṣīr from al-Bāqir; Mirʾāt 7/126",
+          "url": "https://thaqalayn.com/hadith/2/1/14/5"
+        }
+      ]
     }
   }
 }
