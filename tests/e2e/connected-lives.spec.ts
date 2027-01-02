@@ -1960,9 +1960,13 @@ for(const width of [390,1280]){
   const region=page.getByRole("region",{name:"Evidence checkpoint"});
   await expect(region).toContainText("Quran 65:1");
   await page.getByRole("navigation",{name:"Next reading"}).getByRole("link",{name:/Next · Which alternatives/}).click();
+  await expect(page).toHaveURL(/path=law-in-context&step=5#passage$/);
+  await expect(region).toContainText("Quran 5:89");
   await expect(region).toContainText("al-Behbūdī did not select");
   await expect(region).toContainText("2 January 2027");
-  await region.getByRole("link",{name:"Inspect the source dossier →"}).click();
+  const dossier=region.getByRole("link",{name:"Inspect the source dossier →"});
+  await expect(dossier).toHaveAttribute("href","/turath/dossiers/oath-expiation/");
+  await dossier.click();
   await expect(page).toHaveURL(/\/turath\/dossiers\/oath-expiation\/$/);
   await page.getByRole("link",{name:"Guided reading →"}).click();
   await expect(page).toHaveURL(/path=law-in-context&step=5/);
